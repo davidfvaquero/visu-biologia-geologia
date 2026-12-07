@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Revisión VISU Biología y Geología</title>
+<meta name="theme-color" content="#0e1412">
+<style>
+:root{
+  --sala:#0e1412; --fieltro:#1a2521; --luz:#283731; --cartulina:#ece5d3;
+  --tinta:#231e18; --tinta-suave:#675e50; --laton:#b9a26c;
+  --texto:#e8e3d8; --texto-suave:#9ea7a2; --verde:#2b6640; --ocre:#7d5a17;
+  --rojo:#9b3326; --bien:#8fc9a2;
+  --serif:"Old Standard TT","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sala);color:var(--texto);font-family:var(--sans);font-size:17px;line-height:1.45}
+button{font-family:inherit}
+.cinta{position:sticky;top:0;z-index:10;background:var(--fieltro);border-bottom:1px solid rgba(185,162,108,.35);padding:10px 12px;padding-top:calc(10px + env(safe-area-inset-top))}
+.cinta h1{margin:0;font-family:var(--serif);font-weight:700;font-size:1.25rem;letter-spacing:.02em}
+.cinta .sub{margin:2px 0 8px;font-family:var(--serif);font-style:italic;color:var(--texto-suave);font-size:.9rem}
+.contadores{display:flex;gap:8px;flex-wrap:wrap;font-family:var(--serif);font-size:.95rem}
+.pastilla{background:var(--luz);border:1px solid rgba(185,162,108,.4);border-radius:999px;padding:3px 11px;font-variant-numeric:tabular-nums}
+.pastilla b{font-variant-numeric:tabular-nums lining-nums}
+.resumen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 10px;margin:8px 0 0;font-family:var(--serif);font-size:.82rem;color:var(--texto-suave);max-height:5.2em;overflow:auto}
+.resumen span{display:flex;justify-content:space-between;gap:6px;font-variant-numeric:tabular-nums}
+.resumen .ok{color:var(--bien)}
+.resumen .falta{color:var(--laton)}
+main{padding:12px;padding-bottom:120px;max-width:900px;margin:0 auto}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.filtros input[type=search]{flex:1 1 100%;min-height:46px;font-size:1.05rem;padding:8px 12px;border-radius:4px;border:1px solid rgba(185,162,108,.5);background:var(--cartulina);color:var(--tinta);font-family:var(--serif)}
+.filtros select{min-height:44px;font-size:1rem;border-radius:4px;border:1px solid rgba(185,162,108,.5);background:var(--cartulina);color:var(--tinta);padding:6px 10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:44px;padding:6px 14px;border-radius:999px;border:1px solid rgba(185,162,108,.5);background:var(--luz);color:var(--texto);font-size:.98rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--cartulina);color:var(--tinta);border-color:var(--cartulina);font-weight:700}
+.barra-acciones{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.accion{min-height:46px;padding:8px 14px;border-radius:4px;border:1px solid rgba(185,162,108,.5);background:var(--verde);color:#fff;font-size:1rem;cursor:pointer;font-family:var(--serif)}
+.accion.sec{background:var(--luz);color:var(--texto)}
+.accion.peligro{background:transparent;color:var(--rojo);border-color:var(--rojo)}
+.anuncio{margin:0 0 12px;padding:8px 12px;border-radius:4px;background:var(--luz);font-size:.95rem;display:none}
+.anuncio.on{display:block}
+details.grupo{margin:0 0 12px;border:1px solid rgba(185,162,108,.3);border-radius:6px;background:var(--fieltro);overflow:hidden}
+details.grupo.oculto{display:none}
+.fila.oculto{display:none}
+summary.cab{list-style:none;cursor:pointer;padding:12px;display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-family:var(--serif);font-style:italic;font-size:1.15rem}
+summary.cab::-webkit-details-marker{display:none}
+summary.cab .cuenta{font-style:normal;font-family:var(--sans);font-size:.85rem;color:var(--texto-suave);font-variant-numeric:tabular-nums;white-space:nowrap}
+summary.cab .tri{margin-right:8px;color:var(--laton)}
+.filas{padding:0 10px 10px}
+.fila{background:var(--cartulina);color:var(--tinta);border-radius:5px;padding:10px;margin:0 0 8px;border-left:5px solid var(--laton)}
+.fila.quitada{border-left-color:var(--rojo);opacity:.72}
+.fila.quitada .cien{text-decoration:line-through}
+.fila.dudosa{border-left-color:var(--ocre)}
+.fila .cien{font-family:var(--serif);font-weight:700;font-size:1.18rem;line-height:1.15}
+.fila .comun{font-family:var(--serif);font-style:italic;color:var(--tinta-suave);font-size:1rem}
+.fila .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 8px;font-size:.86rem;color:var(--tinta-suave)}
+.prio{font-weight:700;font-family:var(--serif);border:1.5px solid currentColor;border-radius:4px;padding:0 6px}
+.prio.A{color:var(--rojo)}.prio.B{color:var(--ocre)}.prio.C{color:var(--tinta-suave)}
+.existente{color:var(--verde);font-weight:700}
+.fila .acciones{display:flex;gap:8px;flex-wrap:wrap}
+.fila button{min-height:44px;min-width:44px;padding:6px 12px;border-radius:4px;border:1px solid rgba(35,30,24,.35);background:#f6f0e1;color:var(--tinta);font-size:1rem;cursor:pointer;font-weight:600}
+.fila button.on{background:var(--rojo);color:#fff;border-color:var(--rojo)}
+.fila button.btndudo.on{background:var(--ocre);border-color:var(--ocre)}
+.fila button.deshacer{background:transparent;font-weight:400}
+.fila button:disabled{opacity:.35}
+.fila .nota{margin-top:8px;width:100%;min-height:44px;font-size:1rem;padding:8px;border-radius:4px;border:1px solid rgba(35,30,24,.3);background:#fff;color:var(--tinta);font-family:var(--sans)}
+.aviso{font-family:var(--serif);font-style:italic;color:var(--texto-suave);padding:10px}
+footer{position:fixed;left:0;right:0;bottom:0;background:var(--fieltro);border-top:1px solid rgba(185,162,108,.35);padding:8px 12px;padding-bottom:calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px;justify-content:center;z-index:10}
+footer .accion{flex:1;max-width:240px}
+dialog{border:1px solid var(--laton);border-radius:6px;background:var(--fieltro);color:var(--texto);padding:16px;max-width:92vw;width:340px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog label{display:block;font-family:var(--serif);margin:10px 0 4px}
+dialog input,dialog select{width:100%;min-height:46px;font-size:1rem;padding:8px;border-radius:4px;border:1px solid rgba(185,162,108,.5);background:var(--cartulina);color:var(--tinta)}
+dialog menu{display:flex;gap:8px;justify-content:flex-end;margin:16px 0 0;padding:0}
+</style>
+</head>
+<body>
+<header class="cinta">
+  <h1>Revisión de muestras</h1>
+  <p class="sub">VISU Biología y Geología — toca un grupo para verlo</p>
+  <div class="contadores">
+    <span class="pastilla">Muestras: <b id="c-total">–</b></span>
+    <span class="pastilla">Cambios: <b id="c-cambios">0</b></span>
+    <span class="pastilla">A (<b id="c-a">0</b>) B (<b id="c-b">0</b>) C (<b id="c-c">0</b>)</span>
+  </div>
+  <div class="resumen" id="resumen"></div>
+</header>
+
+<main>
+  <div class="filtros">
+    <input type="search" id="busca" placeholder="Buscar nombre (sin tildes)…" aria-label="Buscar">
+    <select id="sel-grupo" aria-label="Filtrar por grupo"><option value="">Todos los grupos</option></select>
+    <div class="chips" id="chips" role="group" aria-label="Filtros">
+      <button class="chip" data-f="prio" data-v="A" aria-pressed="false">Prioridad A</button>
+      <button class="chip" data-f="prio" data-v="B" aria-pressed="false">Prioridad B</button>
+      <button class="chip" data-f="prio" data-v="C" aria-pressed="false">Prioridad C</button>
+      <button class="chip" data-f="cambios" data-v="1" aria-pressed="false">Con cambios</button>
+    </div>
+  </div>
+  <div class="barra-acciones">
+    <button class="accion sec" id="anadir">➕ Añadir muestra</button>
+    <button class="accion sec" id="abrir">Abrir todo</button>
+    <button class="accion sec" id="cerrar">Cerrar todo</button>
+  </div>
+  <p class="anuncio" id="anuncio"></p>
+  <div id="lista"><p class="aviso">Cargando lista…</p></div>
+</main>
+
+<footer>
+  <button class="accion" id="copiar">📋 Copiar mis cambios</button>
+  <button class="accion sec" id="descargar">⬇ Descargar</button>
+  <button class="accion peligro" id="reiniciar">Reiniciar</button>
+</footer>
+
+<dialog id="dlg-anadir">
+  <form method="dialog">
+    <strong style="font-family:var(--serif);font-size:1.2rem">Añadir muestra</strong>
+    <label for="a-nombre">Nombre</label>
+    <input id="a-nombre" required maxlength="80" placeholder="p. ej. Dolomita">
+    <label for="a-grupo">Grupo</label>
+    <select id="a-grupo"></select>
+    <label for="a-nota">Nota (opcional)</label>
+    <input id="a-nota" maxlength="120">
+    <menu>
+      <button class="accion sec" value="cancel">Cancelar</button>
+      <button class="accion" value="ok" id="a-ok">Añadir</button>
+    </menu>
+  </form>
+</dialog>
+
+<script>
+"use strict";
+const CLAVE = "visu_revision_v1";
+let DATOS = null;
+let estado = cargar();
+let filtro = { q:"", grupo:"", prio:new Set(), cambios:false };
+
+function cargar(){
+  try{
+    const s = JSON.parse(localStorage.getItem(CLAVE) || "{}");
+    return { quitar:s.quitar||{}, dudo:s.dudo||{}, nota:s.nota||{}, anadir:s.anadir||[] };
+  }catch(e){ return { quitar:{}, dudo:{}, nota:{}, anadir:[] }; }
+}
+function guardar(){ localStorage.setItem(CLAVE, JSON.stringify(estado)); }
+
+const sinTildes = t => (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+function idNormal(){ return "anadido-" + Date.now().toString(36) + "-" + Math.floor(Math.random()*1000); }
+
+function totalCambios(){
+  const ids = new Set([...Object.keys(estado.quitar), ...Object.keys(estado.dudo), ...Object.keys(estado.nota)]);
+  return ids.size + estado.anadir.length;
+}
+function estaCambiado(id){
+  return !!(estado.quitar[id] || estado.dudo[id] || (estado.nota[id] && estado.nota[id].trim()));
+}
+
+/* ---------- construccion ---------- */
+function fila(m, esAnadida){
+  const div = document.createElement("div");
+  div.className = "fila";
+  div.dataset.id = m.id;
+  div.dataset.prio = m.prioridad || "";
+  div.dataset.anadida = esAnadida ? "1" : "0";
+  div.dataset.busca = sinTildes([m.cientifico, m.comun, m.comunidades, m.grupo, m.id].join(" "));
+  if(estado.quitar[m.id]) div.classList.add("quitada");
+  if(estado.dudo[m.id]) div.classList.add("dudosa");
+
+  const info = document.createElement("div");
+  const cien = document.createElement("div");
+  cien.className = "cien";
+  cien.textContent = m.cientifico || m.nombre || m.id;
+  const exc = document.createElement("span");
+  if(m.existente){ exc.className="existente"; exc.textContent=" ✓ ya en la app"; cien.appendChild(exc); }
+  info.appendChild(cien);
+  if(m.comun){ const c=document.createElement("div"); c.className="comun"; c.textContent=m.comun; info.appendChild(c); }
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  if(m.prioridad){ const p=document.createElement("span"); p.className="prio "+m.prioridad; p.textContent="Prioridad "+m.prioridad; meta.appendChild(p); }
+  if(m.comunidades){ const s=document.createElement("span"); s.textContent="📍 "+m.comunidades; meta.appendChild(s); }
+  info.appendChild(meta);
+  div.appendChild(info);
+
+  const acc = document.createElement("div");
+  acc.className = "acciones";
+  const bq = document.createElement("button"); bq.className="btnquitar"; bq.type="button"; bq.textContent="Quitar";
+  const bd = document.createElement("button"); bd.className="btndudo"; bd.type="button"; bd.textContent="Dudo";
+  const bh = document.createElement("button"); bh.className="deshacer"; bh.type="button"; bh.textContent="Deshacer";
+  acc.appendChild(bq); acc.appendChild(bd); acc.appendChild(bh);
+  div.appendChild(acc);
+
+  const nota = document.createElement("input");
+  nota.className = "nota"; nota.type="text"; nota.maxLength=160; nota.placeholder="Nota (opcional)";
+  nota.value = estado.nota[m.id] || "";
+  div.appendChild(nota);
+
+  function refresca(){
+    div.classList.toggle("quitada", !!estado.quitar[m.id]);
+    div.classList.toggle("dudosa", !!estado.dudo[m.id]);
+    bq.classList.toggle("on", !!estado.quitar[m.id]);
+    bd.classList.toggle("on", !!estado.dudo[m.id]);
+    bh.disabled = !estaCambiado(m.id);
+    document.getElementById("c-cambios").textContent = totalCambios();
+  }
+  bq.onclick = () => {
+    if(estado.quitar[m.id]){ delete estado.quitar[m.id]; }
+    else { estado.quitar[m.id]=true; delete estado.dudo[m.id]; }
+    guardar(); refresca(); aplicaFiltro();
+  };
+  bd.onclick = () => {
+    if(estado.dudo[m.id]){ delete estado.dudo[m.id]; }
+    else { estado.dudo[m.id]=true; delete estado.quitar[m.id]; }
+    guardar(); refresca(); aplicaFiltro();
+  };
+  bh.onclick = () => {
+    delete estado.quitar[m.id]; delete estado.dudo[m.id]; delete estado.nota[m.id];
+    nota.value=""; guardar(); refresca(); aplicaFiltro();
+  };
+  let t;
+  nota.oninput = () => { clearTimeout(t); t=setTimeout(()=>{
+    const v = nota.value.trim();
+    if(v) estado.nota[m.id]=v; else delete estado.nota[m.id];
+    guardar(); refresca(); aplicaFiltro();
+  }, 400); };
+  refresca();
+  return div;
+}
+
+function render(){
+  const cont = document.getElementById("lista");
+  cont.innerHTML = "";
+  const frag = document.createDocumentFragment();
+
+  // agrupar
+  const porGrupo = new Map();
+  for(const g of DATOS.grupos) porGrupo.set(g.nombre, {objetivo:g.objetivo, muestras:[]});
+  for(const m of DATOS.muestras){ if(!porGrupo.has(m.grupo)) porGrupo.set(m.grupo,{objetivo:null,muestras:[]}); porGrupo.get(m.grupo).muestras.push(m); }
+
+  for(const [nombre, info] of porGrupo){
+    const det = document.createElement("details");
+    det.className = "grupo";
+    det.dataset.grupo = nombre;
+    const sum = document.createElement("summary");
+    sum.className = "cab";
+    const n = info.muestras.length;
+    const obj = info.objetivo;
+    const titulo = document.createElement("span");
+    titulo.innerHTML = '<span class="tri">▸</span>' + nombre;
+    const cuenta = document.createElement("span");
+    cuenta.className = "cuenta";
+    cuenta.dataset.n = n; cuenta.dataset.obj = obj==null?"":obj;
+    cuenta.textContent = n + (obj!=null? " / "+obj : "");
+    sum.appendChild(titulo); sum.appendChild(cuenta);
+    det.appendChild(sum);
+    const filas = document.createElement("div");
+    filas.className = "filas";
+    const fr = document.createDocumentFragment();
+    for(const m of info.muestras) fr.appendChild(fila(m,false));
+    filas.appendChild(fr);
+    det.appendChild(filas);
+    frag.appendChild(det);
+  }
+
+  // anadidas (si hay)
+  if(estado.anadir.length){
+    const det = document.createElement("details");
+    det.className="grupo"; det.dataset.grupo="__anadidas__"; det.open=true;
+    const sum=document.createElement("summary"); sum.className="cab";
+    sum.innerHTML='<span><span class="tri">▸</span>Añadidas por mí</span><span class="cuenta" data-n="'+estado.anadir.length+'">'+estado.anadir.length+'</span>';
+    det.appendChild(sum);
+    const filas=document.createElement("div"); filas.className="filas";
+    for(const a of estado.anadir){
+      const m={id:a.id, cientifico:a.nombre, grupo:a.grupo, prioridad:"", comunidades:"", existente:false};
+      const d=fila(m,true);
+      d.dataset.anadidas="1";
+      // boton borrar anadida
+      const del=document.createElement("button"); del.className="deshacer"; del.type="button"; del.textContent="Borrar";
+      del.onclick=()=>{ estado.anadir=estado.anadir.filter(x=>x.id!==a.id); guardar(); render(); };
+      d.querySelector(".acciones").appendChild(del);
+      filas.appendChild(d);
+    }
+    det.appendChild(filas);
+    frag.appendChild(det);
+  }
+  cont.appendChild(frag);
+  aplicaFiltro();
+}
+
+/* ---------- filtro ---------- */
+function aplicaFiltro(){
+  const q = sinTildes(filtro.q.trim());
+  const hayFiltro = !!(q || filtro.grupo || filtro.prio.size || filtro.cambios);
+  const grupos = document.querySelectorAll("details.grupo");
+  let primerConResultados = null;
+  let totalVisibles = 0;
+  for(const det of grupos){
+    const filas = det.querySelectorAll(".fila");
+    let visibles = 0;
+    for(const f of filas){
+      let ok = true;
+      if(q && f.dataset.busca.indexOf(q) === -1) ok = false;
+      if(ok && filtro.grupo && det.dataset.grupo !== filtro.grupo) ok = false;
+      if(ok && filtro.prio.size && !filtro.prio.has(f.dataset.prio)) ok = false;
+      if(ok && filtro.cambios && !estaCambiado(f.dataset.id)) ok = false;
+      f.classList.toggle("oculto", !ok);
+      if(ok) visibles++;
+    }
+    const visibleGrupo = !filtro.grupo || det.dataset.grupo === filtro.grupo;
+    const conRes = visibles > 0 && visibleGrupo;
+    det.classList.toggle("oculto", hayFiltro && !conRes);
+    const cuenta = det.querySelector(".cuenta");
+    if(hayFiltro){ cuenta.textContent = visibles + " resultados"; }
+    else { const n=cuenta.dataset.n; const o=cuenta.dataset.obj; cuenta.textContent = n + (o? " / "+o : ""); }
+    if(conRes){ totalVisibles += visibles; if(!primerConResultados) primerConResultados = det; }
+    det.open = false;
+  }
+  if(hayFiltro){
+    // abrir solo el primer grupo con resultados (rendimiento)
+    if(primerConResultados) primerConResultados.open = true;
+    const an = document.getElementById("anuncio");
+    an.textContent = totalVisibles + " muestras coinciden con el filtro.";
+    an.classList.add("on");
+  } else {
+    document.getElementById("anuncio").classList.remove("on");
+  }
+}
+
+/* ---------- texto de cambios ---------- */
+function textoCambios(){
+  const lineas = [];
+  for(const m of DATOS.muestras){
+    const id = m.id, nombre = m.cientifico || m.id, nota = (estado.nota[id]||"").trim();
+    if(estado.quitar[id]) lineas.push("QUITAR | "+id+" | "+nombre+" | "+nota);
+    else if(estado.dudo[id]) lineas.push("DUDO | "+id+" | "+nombre+" | "+nota);
+    else if(nota) lineas.push("NOTA | "+id+" | "+nombre+" | "+nota);
+  }
+  for(const a of estado.anadir){
+    lineas.push("AÑADIR | "+a.id+" | "+a.nombre+" | "+(a.nota||"").trim());
+  }
+  return lineas.length ? lineas.join("\n") : "(sin cambios)";
+}
+
+/* ---------- eventos ---------- */
+function montarControles(){
+  const chips = document.querySelectorAll(".chip");
+  for(const ch of chips){
+    ch.onclick = () => {
+      const f = ch.dataset.f, v = ch.dataset.v;
+      if(f === "prio"){
+        if(filtro.prio.has(v)) filtro.prio.delete(v); else filtro.prio.add(v);
+        ch.setAttribute("aria-pressed", filtro.prio.has(v));
+      } else {
+        filtro.cambios = !filtro.cambios;
+        ch.setAttribute("aria-pressed", filtro.cambios);
+      }
+      aplicaFiltro();
+    };
+  }
+  let tb;
+  document.getElementById("busca").oninput = (e) => { clearTimeout(tb); const val=e.target.value; tb=setTimeout(()=>{filtro.q=val; aplicaFiltro();},200); };
+  document.getElementById("sel-grupo").onchange = (e) => { filtro.grupo=e.target.value; aplicaFiltro(); };
+  document.getElementById("abrir").onclick = () => document.querySelectorAll("details.grupo:not(.oculto)").forEach(d=>d.open=true);
+  document.getElementById("cerrar").onclick = () => document.querySelectorAll("details.grupo").forEach(d=>d.open=false);
+
+  document.getElementById("copiar").onclick = async () => {
+    const t = textoCambios();
+    try{ await navigator.clipboard.writeText(t); aviso("Copiado ✔ Ya puedes pegarlo en Telegram."); }
+    catch(e){ aviso("No se pudo copiar. Usa «Descargar»."); }
+  };
+  document.getElementById("descargar").onclick = () => {
+    const blob = new Blob([textoCambios()], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "mis_cambios_visu.txt";
+    document.body.appendChild(a); a.click(); a.remove();
+  };
+  document.getElementById("reiniciar").onclick = () => {
+    if(confirm("¿Reiniciar? Se borrarán TODOS tus cambios.")){ localStorage.removeItem(CLAVE); location.reload(); }
+  };
+
+  const dlg = document.getElementById("dlg-anadir");
+  const sel = document.getElementById("a-grupo");
+  for(const g of DATOS.grupos){ const o=document.createElement("option"); o.value=g.nombre; o.textContent=g.nombre; sel.appendChild(o); }
+  document.getElementById("anadir").onclick = () => { document.getElementById("dlg-anadir").showModal(); };
+  dlg.addEventListener("close", () => {
+    if(dlg.returnValue !== "ok") return;
+    const nombre = document.getElementById("a-nombre").value.trim();
+    const grupo = document.getElementById("a-grupo").value;
+    const nota = document.getElementById("a-nota").value.trim();
+    if(!nombre) return;
+    estado.anadir.push({id:idNormal(), nombre, grupo, nota});
+    guardar();
+    document.getElementById("a-nombre").value=""; document.getElementById("a-nota").value="";
+    render(); aviso("Añadida: "+nombre);
+  });
+}
+function aviso(msj){
+  const an = document.getElementById("anuncio");
+  an.textContent = msj; an.classList.add("on");
+  setTimeout(()=>{ if(an.textContent===msj) an.classList.remove("on"); }, 4000);
+}
+/* llama al pulsar de nuevo en la tarjeta cuando el usuario vuelve con datos */
+window.contarMuestras = () => DATOS ? DATOS.muestras.length : 0;
+window.__visuDatos = () => DATOS;
+
+async function arranca(){
+  try{
+    const r = await fetch("lista.json", {cache:"no-cache"});
+    if(!r.ok) throw new Error(r.status);
+    DATOS = await r.json();
+  }catch(e){
+    document.getElementById("lista").innerHTML = '<p class="aviso">No se pudo cargar la lista. Recarga la página.</p>';
+    return;
+  }
+  document.getElementById("c-total").textContent = DATOS.total;
+  document.getElementById("c-a").textContent = DATOS.prioridades.A;
+  document.getElementById("c-b").textContent = DATOS.prioridades.B;
+  document.getElementById("c-c").textContent = DATOS.prioridades.C;
+
+  const res = document.getElementById("resumen");
+  const selG = document.getElementById("sel-grupo");
+  for(const g of DATOS.grupos){
+    const n = DATOS.muestras.filter(m=>m.grupo===g.nombre).length;
+    const s = document.createElement("span");
+    s.innerHTML = "<span>"+g.nombre+"</span><b class=\""+(n===g.objetivo?"ok":"falta")+"\">"+n+" / "+g.objetivo+"</b>";
+    res.appendChild(s);
+    const o=document.createElement("option"); o.value=g.nombre; o.textContent=g.nombre; selG.appendChild(o);
+  }
+  render();
+  montarControles();
+  document.getElementById("c-cambios").textContent = totalCambios();
+}
+arranca();
+</script>
+</body>
+</html>
