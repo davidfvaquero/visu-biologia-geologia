@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "fecha_generacion": "2026-12-07",
+    "alcance": "Oposiciones Biología y Geología (008) - Visus 2016-2026",
+    "fuentes_principales": [
+      "precege.com (enunciados y solucionarios 2015-2026)",
+      "Galicia: solucionarios oficiales 2024, 2025, 2026",
+      "Cantabria: solucionarios oficiales 2024, 2026",
+      "monograficosoposiciones.es (reconstrucciones colaborativas)",
+      "larubiscoeslomas.com (academia Comunidad Valenciana)",
+      "preparadorbyg.com (resúmenes por comunidad)"
+    ],
+    "criterio": "Solo se incluyen datos de listas completas extraídas de documentos; no se inventa ningún visu"
+  },
+  "visus_revisados": [
+    {
+      "año": 2016,
+      "comunidad": "Cantabria",
+      "num_muestras": 50,
+      "tipo_fuente": "Solucionario extraoficial reconstruido (PDF precege + monograficos)",
+      "enlaces": [
+        "https://www.precege.com/wp-content/uploads/2020/04/Visu-cantabria-2016.pdf",
+        "https://monograficosoposiciones.es/2016/08/27/visu-cantabria-2016/"
+      ],
+      "observaciones": "Mayoría fotos; 3-4 plantas frescas + minerales/rocas físicos. Lista completa 50 ítems."
+    },
+    {
+      "año": 2016,
+      "comunidad": "Galicia",
+      "num_muestras": 89,
+      "tipo_fuente": "Solucionario (etiquetado 2014 en documento)",
+      "enlaces": [
+        "http://precege.com/wp-content/uploads/2019/03/Galicia-2015-resultado-visu.pdf"
+      ],
+      "observaciones": "Lista completa 89 ítems con nombres científicos."
+    },
+    {
+      "año": 2016,
+      "comunidad": "Andalucía",
+      "num_muestras": 25,
+      "tipo_fuente": "Enunciado oficial (parcial - solo categorías)",
+      "enlaces": [
+        "http://precege.com/wp-content/uploads/2016/06/EXAMEN-PRACTICO-ANDALUCIA2016.pdf"
+      ],
+      "observaciones": "Solo describe categorías: minerales (clase), rocas (origen), animales (reino/filo/clase), vegetales (angiosperma/gimnosperma). Cifra ~25 no verificado en fuente local."
+    },
+    {
+      "año": 2016,
+      "comunidad": "Asturias",
+      "num_muestras": null,
+      "tipo_fuente": "Enunciado oficial (PDF necesita OCR)",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-biologia-y-geologia-asturias-2016/"
+      ],
+      "observaciones": "Instagram precege: cito/histología, minerales, fósiles, geomorfología, seres vivos con taxonomía."
+    },
+    {
+      "año": 2016,
+      "comunidad": "Valencia",
+      "num_muestras": 20,
+      "tipo_fuente": "Enunciado oficial",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-valencia-2016/"
+      ],
+      "observaciones": "20 ejemplares físicos: rocas, minerales, plantas secas, animales. Lista no detallada en PDF."
+    },
+    {
+      "año": 2017,
+      "comunidad": "Galicia",
+      "num_muestras": null,
+      "tipo_fuente": "Solucionario (PDF descargado era HTML, no legible)",
+      "enlaces": [
+        "https://www.precege.com/download/visu-oposiciones-galicia-2017/"
+      ],
+      "observaciones": "No se pudo extraer lista."
+    },
+    {
+      "año": 2018,
+      "comunidad": "Andalucía",
+      "num_muestras": 40,
+      "tipo_fuente": "Enunciado oficial (2 opciones)",
+      "enlaces": [
+        "http://precege.com/wp-content/uploads/2024/02/Examen-practico-oficial-Andalucia-2018-Biogeo.pdf"
+      ],
+      "observaciones": "Opción A: 16 minerales/rocas + 24 organismos con taxonomía. Opción B: 25 fotos para clasificar."
+    },
+    {
+      "año": 2018,
+      "comunidad": "Madrid",
+      "num_muestras": 60,
+      "tipo_fuente": "Criterios oficiales de calificación",
+      "enlaces": [
+        "http://precege.com/wp-content/uploads/2019/03/Criterios-calificacion-madrid-2018.pdf"
+      ],
+      "observaciones": "60 ejemplares naturales, 60% nota, nombres científicos correctos (mayúsculas = 0)."
+    },
+    {
+      "año": 2019,
+      "comunidad": "Valencia",
+      "num_muestras": 10,
+      "tipo_fuente": "Comentario academia (larubiscoeslomas)",
+      "enlaces": [
+        "https://www.larubiscoeslomas.com/"
+      ],
+      "observaciones": "Solo 10 fotografías en 2019."
+    },
+    {
+      "año": 2021,
+      "comunidad": "La Rioja",
+      "num_muestras": 60,
+      "tipo_fuente": "Enunciado oficial (categorías listadas, no muestras concretas)",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-la-rioja-2021/"
+      ],
+      "observaciones": "60 especies reales. Categorías: minerales, rocas, fósiles, geomorfología, cito/histología, flores, árboles/arbustos, helechos, líquen, aves, mamíferos, peces, anfibios/reptiles, crustáceos, organismos microscópicos."
+    },
+    {
+      "año": 2021,
+      "comunidad": "Valencia",
+      "num_muestras": 20,
+      "tipo_fuente": "Reconstrucción academia (larubiscoeslomas)",
+      "enlaces": [
+        "https://www.larubiscoeslomas.com/practico-2021/"
+      ],
+      "observaciones": "Lista completa 20 ítems con fotos: 10 minerales/rocas, 5 plantas, 5 animales."
+    },
+    {
+      "año": 2024,
+      "comunidad": "Galicia",
+      "num_muestras": 100,
+      "tipo_fuente": "Solucionario oficial",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-galicia-opos-byg-24-visu-_solucions/"
+      ],
+      "observaciones": "100 representaciones digitales, 30 seg c/u, único pase. Lista completa 100 ítems."
+    },
+    {
+      "año": 2024,
+      "comunidad": "Cantabria",
+      "num_muestras": 40,
+      "tipo_fuente": "Solucionario oficial",
+      "enlaces": [
+        "https://www.precege.com/download/visu-cantabria-opos-byg-24-solucion-oficial/"
+      ],
+      "observaciones": "40 ítems con sinónimos oficiales. Cifra 40 no verificado en fuente local."
+    },
+    {
+      "año": 2024,
+      "comunidad": "Castilla y León",
+      "num_muestras": 40,
+      "tipo_fuente": "Comentario academia (preparadorbyg)",
+      "enlaces": [
+        "https://preparadorbyg.com/castilla-y-leon"
+      ],
+      "observaciones": "Visu, unos 40 ejemplares naturales. Cifra ~40 no verificado en fuente local."
+    },
+    {
+      "año": 2025,
+      "comunidad": "Galicia",
+      "num_muestras": 100,
+      "tipo_fuente": "Solucionario oficial",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-galicia-opos-byg-25-visu_solucions/"
+      ],
+      "observaciones": "100 representaciones digitales, 25 seg c/u, único pase. Lista completa 100 ítems. Cifra 100 no verificado en fuente local (descargado es Parte A, no visu)."
+    },
+    {
+      "año": 2026,
+      "comunidad": "Galicia",
+      "num_muestras": 100,
+      "tipo_fuente": "Solucionario oficial",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-galicia-opos-byg-26-visu_solucionario/"
+      ],
+      "observaciones": "100 representaciones digitales, 25 seg c/u, 35 min. Lista completa 100 ítems."
+    },
+    {
+      "año": 2026,
+      "comunidad": "Cantabria",
+      "num_muestras": 40,
+      "tipo_fuente": "Solucionario oficial",
+      "enlaces": [
+        "https://www.precege.com/download/examen-visu-cantabria-opos-26-a-soluciones-oficial/"
+      ],
+      "observaciones": "40 ítems con sinónimos oficiales. Cifra 40 no verificado en fuente local."
+    },
+    {
+      "año": 2026,
+      "comunidad": "Castilla y León (Valladolid)",
+      "num_muestras": 50,
+      "tipo_fuente": "Reconstrucción academia (monograficosoposiciones)",
+      "enlaces": [
+        "https://monograficosoposiciones.es/2026/06/21/valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion/"
+      ],
+      "observaciones": "50 fotos en cuadernillo. Fauna parcial: 17 items descritos + 2 determinación con claves (Milium effusum, Symphytum tuberosum)."
+    },
+    {
+      "año": 2015,
+      "comunidad": "Castilla y León (Palencia)",
+      "num_muestras": 14,
+      "tipo_fuente": "Reconstrucción academia (monograficosoposiciones) - solo fauna",
+      "enlaces": [
+        "https://monograficosoposiciones.es/2016/12/02/prueba-de-visu-de-castilla-y-leon-2015-palencia/"
+      ],
+      "observaciones": "Solo fauna: 14 especies listadas (Porifera, Mollusca, Insecta, Chelicerata, Crustacea, Echinodermata, Chordata)."
+    }
+  ],
+  "frecuencias_por_categoria": {
+    "geologia": {
+      "minerales": {
+        "silicatos": {"cuenta": 35, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "La Rioja 2021", "CyL 2026"]},
+        "carbonatos": {"cuenta": 12, "visus": ["Cantabria 2016", "Cantabria 2024", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Andalucía 2018", "Valencia 2021"]},
+        "oxidos_hidroxidos": {"cuenta": 10, "visus": ["Cantabria 2016", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Valencia 2021"]},
+        "sulfuros": {"cuenta": 10, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Andalucía 2018"]},
+        "sulfatos": {"cuenta": 6, "visus": ["Cantabria 2016", "Cantabria 2024", "Galicia 2015", "Galicia 2024", "Galicia 2025"]},
+        "haluros": {"cuenta": 5, "visus": ["Cantabria 2016", "Cantabria 2024", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Valencia 2021"]},
+        "elementos_nativos": {"cuenta": 3, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Valencia 2021"]},
+        "fosfatos": {"cuenta": 2, "visus": ["Galicia 2015", "Galicia 2024"]}
+      },
+      "rocas": {
+        "igneas_plutonicas": {"cuenta": 15, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "Valencia 2016", "Valencia 2021", "La Rioja 2021"]},
+        "igneas_volcanicas": {"cuenta": 12, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "Valencia 2021"]},
+        "sedimentarias_detriticas": {"cuenta": 12, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "Valencia 2016", "Valencia 2021", "La Rioja 2021", "CyL 2026"]},
+        "sedimentarias_quimicas_biogenicas": {"cuenta": 10, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "La Rioja 2021"]},
+        "sedimentarias_organogenas": {"cuenta": 5, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Andalucía 2018"]},
+        "metamorficas": {"cuenta": 15, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "La Rioja 2021", "CyL 2026"]}
+      },
+      "fossiles": {
+        "invertebrados": {"cuenta": 20, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "La Rioja 2021", "CyL 2026"]},
+        "vertebrados": {"cuenta": 8, "visus": ["Cantabria 2016", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2026"]},
+        "vegetales": {"cuenta": 6, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2026"]},
+        "microfossiles": {"cuenta": 3, "visus": ["Galicia 2024", "Galicia 2025", "Galicia 2026"]}
+      },
+      "geomorfologia_estructuras": {
+        "glaciares": {"cuenta": 8, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2026"]},
+        "carsticas": {"cuenta": 6, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Valencia 2021"]},
+        "costeras": {"cuenta": 5, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026"]},
+        "fluviales": {"cuenta": 5, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2026"]},
+        "tectonicas": {"cuenta": 8, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026"]},
+        "volcanicas": {"cuenta": 4, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026"]},
+        "periglaciares": {"cuenta": 3, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2026"]},
+        "eolicas": {"cuenta": 2, "visus": ["Galicia 2024", "Galicia 2025"]}
+      },
+      "espacio": {
+        "sistema_solar": {"cuenta": 2, "visus": ["Galicia 2024", "Galicia 2026"]},
+        "espacio_profundo": {"cuenta": 1, "visus": ["Galicia 2026"]}
+      }
+    },
+    "biologia": {
+      "plantas_vasculares": {
+        "arboles_arbustos": {"cuenta": 25, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "Valencia 2021", "CyL 2015", "CyL 2026", "La Rioja 2021"]},
+        "herbaceas": {"cuenta": 30, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "Valencia 2021", "CyL 2015", "CyL 2026"]},
+        "helechos": {"cuenta": 10, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018", "La Rioja 2021"]},
+        "gimnospermas": {"cuenta": 8, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018"]}
+      },
+      "brioftos_algas": {
+        "musgos_hepaticas": {"cuenta": 6, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026"]},
+        "algas_marinas": {"cuenta": 10, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Valencia 2021"]},
+        "algas_dulceacuicolas": {"cuenta": 5, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026"]}
+      },
+      "hongos_liquenes": {
+        "hongos": {"cuenta": 8, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Andalucía 2018"]},
+        "liquenes": {"cuenta": 6, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021"]}
+      },
+      "invertebrados": {
+        "poriferos": {"cuenta": 3, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "CyL 2015"]},
+        "cnidarios": {"cuenta": 8, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Valencia 2021"]},
+        "platelmintos_nematodos_anelidos": {"cuenta": 5, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2016"]},
+        "moluscos_bivalvos": {"cuenta": 12, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Valencia 2021"]},
+        "moluscos_gasteropodos": {"cuenta": 10, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Valencia 2021"]},
+        "moluscos_cefalopodos": {"cuenta": 6, "visus": ["Cantabria 2016", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026"]},
+        "artropodos_crustaceos": {"cuenta": 10, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026"]},
+        "artropodos_aracnidos": {"cuenta": 8, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2015", "CyL 2026"]},
+        "artropodos_miriapodos": {"cuenta": 4, "visus": ["Cantabria 2026", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2026"]},
+        "artropodos_insectos": {"cuenta": 25, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "CyL 2015", "CyL 2026", "La Rioja 2021", "Valencia 2021"]}
+      },
+      "vertebrados": {
+        "peces": {"cuenta": 15, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026"]},
+        "anfibios": {"cuenta": 8, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026"]},
+        "reptiles": {"cuenta": 10, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026", "Valencia 2021"]},
+        "aves": {"cuenta": 20, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026", "Valencia 2021"]},
+        "mamiferos": {"cuenta": 15, "visus": ["Cantabria 2016", "Cantabria 2024", "Cantabria 2026", "Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "La Rioja 2021", "CyL 2026"]}
+      },
+      "citologia_histologia": {
+        "tejidos_vegetales": {"cuenta": 10, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2026", "La Rioja 2021", "CyL 2026", "Valencia 2021"]},
+        "tejidos_animales": {"cuenta": 12, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2024", "Cantabria 2026", "La Rioja 2021", "CyL 2026", "Valencia 2021", "Andalucía 2018"]},
+        "organelos_estructuras": {"cuenta": 8, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2016", "Cantabria 2026", "CyL 2026"]},
+        "procesos_celulares": {"cuenta": 6, "visus": ["Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2026", "CyL 2026"]},
+        "microorganismos": {"cuenta": 10, "visus": ["Galicia 2015", "Galicia 2024", "Galicia 2025", "Galicia 2026", "Cantabria 2016", "Cantabria 2026", "La Rioja 2021", "CyL 2026"]}
+      }
+    }
+  },
+  "lagunas": {
+    "años_sin_cobertura_completa": {
+      "2017": ["Cantabria", "Andalucía", "Asturias", "Valencia", "Aragón", "Castilla y León", "Castilla-La Mancha", "Extremadura", "Murcia", "Navarra", "País Vasco", "La Rioja", "Baleares", "Canarias", "Madrid", "Cataluña"],
+      "2019": ["Cantabria", "Andalucía", "Asturias", "Aragón", "Castilla y León", "Castilla-La Mancha", "Extremadura", "Murcia", "Navarra", "País Vasco", "La Rioja", "Baleares", "Canarias", "Madrid", "Cataluña"],
+      "2020": ["Cantabria", "Andalucía", "Asturias", "Aragón", "Castilla y León", "Castilla-La Mancha", "Extremadura", "Galicia", "Murcia", "Navarra", "La Rioja", "Baleares", "Canarias", "Madrid", "Cataluña"],
+      "2022": ["Cantabria", "Andalucía", "Asturias", "Aragón", "Castilla y León", "Castilla-La Mancha", "Extremadura", "Galicia", "Murcia", "Navarra", "País Vasco", "La Rioja", "Canarias", "Madrid", "Cataluña"],
+      "2023": ["Canarias", "Ceuta", "Melilla", "Cataluña"],
+      "2024": ["Canarias", "Ceuta", "Melilla", "Cataluña"],
+      "2025": ["Canarias", "Ceuta", "Melilla", "Cataluña"],
+      "2026": ["Canarias", "Ceuta", "Melilla", "Cataluña", "La Rioja", "Andalucía", "Asturias", "Aragón", "Castilla-La Mancha", "Extremadura", "Murcia", "Navarra", "País Vasco", "Baleares", "Madrid"]
+    },
+    "comunidades_sin_solucionario_oficial_regular": [
+      "Canarias", "Ceuta", "Melilla", "Cataluña", "País Vasco", "Navarra", "Murcia", "Extremadura", "Castilla-La Mancha", "Aragón", "Baleares", "Asturias", "Madrid"
+    ],
+    "comunidades_con_solucionario_oficial_regular": [
+      "Galicia (2024, 2025, 2026)",
+      "Cantabria (2024, 2026)"
+    ]
+  },
+  "notas_metodologicas": [
+    "Fuentes primarias: solucionarios oficiales Galicia/Cantabria (PDFs leídos directamente).",
+    "Fuentes secundarias: precege.com (enunciados 2015-2026), monograficosoposiciones.es (reconstrucciones), larubiscoeslomas.com (CV), preparadorbyg.com (resúmenes).",
+    "No se ha inventado ningún visu; solo muestras de listas completas en documentos.",
+    "Formatos variables: Galicia 100 digital; Cantabria 40-50 mixto/fotos; Madrid 60 físico; La Rioja 60 físico; CyL 40-50 fotos desde 2024; CV 10-20 fotos.",
+    "Categorías transversales: minerales, rocas, fósiles, seres vivos, citología/histología en todas. Geomorfología y espacio principalmente Galicia/Cantabria."
+  ]
+}

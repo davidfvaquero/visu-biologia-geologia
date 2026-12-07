@@ -1,0 +1,358 @@
+{
+  "year": 2016,
+  "comunidad": "Cantabria",
+  "samples": [
+    {
+      "name": "Actinia equina/Anemone sulcata",
+      "category": "FAUNA",
+      "subcategory": "Cnidarios",
+      "raw": "Actinia equina/Anemone sulcata (dudas)",
+      "group": "Cnidarios"
+    },
+    {
+      "name": "Felimare cantabrica (= Hypselodoris cantabrica)",
+      "category": "FAUNA",
+      "subcategory": "Moluscos",
+      "raw": "Felimare cantabrica (= Hypselodoris cantabrica)",
+      "group": "Moluscos"
+    },
+    {
+      "name": "Patella pellucida",
+      "category": "FAUNA",
+      "subcategory": "Moluscos",
+      "raw": "Patella pellucida",
+      "group": "Moluscos"
+    },
+    {
+      "name": "Pholas dactylus",
+      "category": "FAUNA",
+      "subcategory": "Moluscos",
+      "raw": "Pholas dactylus",
+      "group": "Moluscos"
+    },
+    {
+      "name": "Eulalia viridis",
+      "category": "FAUNA",
+      "subcategory": "Anélidos",
+      "raw": "Eulalia viridis",
+      "group": "Anélidos"
+    },
+    {
+      "name": "Rosalia alpina",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Rosalia alpina",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Iris oratoria",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Iris oratoria",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Thaumetopoea pityocampa (larva)",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Thaumetopoea pityocampa (larva)",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Rhipicephalus sanguineus",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Rhipicephalus sanguineus (dudas)",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Necora puber",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Necora puber",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Perforatus perforatus (= Balanus perforatus)",
+      "category": "FAUNA",
+      "subcategory": "Artrópodos",
+      "raw": "Perforatus perforatus (= Balanus perforatus)",
+      "group": "Artrópodos"
+    },
+    {
+      "name": "Ophiothrix fragilis/Ophioderma longicauda",
+      "category": "FAUNA",
+      "subcategory": "Equinodermos",
+      "raw": "Ophiothrix fragilis/Ophioderma longicauda (dudas)",
+      "group": "Equinodermos"
+    },
+    {
+      "name": "Lophius piscatorius",
+      "category": "FAUNA",
+      "subcategory": "Peces",
+      "raw": "Lophius piscatorius",
+      "group": "Peces"
+    },
+    {
+      "name": "Trachinus draco",
+      "category": "FAUNA",
+      "subcategory": "Peces",
+      "raw": "Trachinus draco",
+      "group": "Peces"
+    },
+    {
+      "name": "Lissotriton boscai",
+      "category": "FAUNA",
+      "subcategory": "Anfibios",
+      "raw": "Lissotriton boscai",
+      "group": "Anfibios"
+    },
+    {
+      "name": "Alytes obstetricans",
+      "category": "FAUNA",
+      "subcategory": "Anfibios",
+      "raw": "Alytes obstetricans",
+      "group": "Anfibios"
+    },
+    {
+      "name": "Vipera seoanei",
+      "category": "FAUNA",
+      "subcategory": "Reptiles",
+      "raw": "Vipera seoanei",
+      "group": "Reptiles"
+    },
+    {
+      "name": "Lacerta schreiberi",
+      "category": "FAUNA",
+      "subcategory": "Reptiles",
+      "raw": "Lacerta schreiberi",
+      "group": "Reptiles"
+    },
+    {
+      "name": "Regulus ignicapilla",
+      "category": "FAUNA",
+      "subcategory": "Aves",
+      "raw": "Regulus ignicapilla",
+      "group": "Aves"
+    },
+    {
+      "name": "Neophron percnopterus",
+      "category": "FAUNA",
+      "subcategory": "Aves",
+      "raw": "Neophron percnopterus",
+      "group": "Aves"
+    },
+    {
+      "name": "Branta leucopsis",
+      "category": "FAUNA",
+      "subcategory": "Aves",
+      "raw": "Branta leucopsis",
+      "group": "Aves"
+    },
+    {
+      "name": "Eliomys quercinus",
+      "category": "FAUNA",
+      "subcategory": "Mamíferos",
+      "raw": "Eliomys quercinus",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Mustela erminea",
+      "category": "FAUNA",
+      "subcategory": "Mamíferos",
+      "raw": "Mustela erminea",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Crocidura russula",
+      "category": "FAUNA",
+      "subcategory": "Mamíferos",
+      "raw": "Crocidura russula(dudas)",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Dictyota dichotoma",
+      "category": "FLORA",
+      "subcategory": "Algas",
+      "raw": "Dictyota dichotoma (dudas)",
+      "group": "Algas"
+    },
+    {
+      "name": "Ellisolandia elongata (= Corallina mediterranea)",
+      "category": "FLORA",
+      "subcategory": "Algas",
+      "raw": "Ellisolandia elongata (= Corallina mediterranea)",
+      "group": "Algas"
+    },
+    {
+      "name": "Macrolepiota procera",
+      "category": "FLORA",
+      "subcategory": "Hongos y líquenes",
+      "raw": "Macrolepiota procera",
+      "group": "Hongos/Líquenes"
+    },
+    {
+      "name": "Usnea florida",
+      "category": "FLORA",
+      "subcategory": "Hongos y líquenes",
+      "raw": "Usnea florida",
+      "group": "Hongos/Líquenes"
+    },
+    {
+      "name": "Lunularia cruciata",
+      "category": "FLORA",
+      "subcategory": "Hepáticas",
+      "raw": "Lunularia cruciata",
+      "group": "Briófitos"
+    },
+    {
+      "name": "Osmunda regalis",
+      "category": "FLORA",
+      "subcategory": "Helechos",
+      "raw": "Osmunda regalis",
+      "group": "Helechos"
+    },
+    {
+      "name": "Ceterach officinarum",
+      "category": "FLORA",
+      "subcategory": "Helechos",
+      "raw": "Ceterach officinarum",
+      "group": "Helechos"
+    },
+    {
+      "name": "Lunaria annua",
+      "category": "FLORA",
+      "subcategory": "Plantas",
+      "raw": "Lunaria annua",
+      "group": "Plantas vasculares"
+    },
+    {
+      "name": "Sorbus aria",
+      "category": "FLORA",
+      "subcategory": "Plantas",
+      "raw": "Sorbus aria",
+      "group": "Plantas vasculares"
+    },
+    {
+      "name": "Cornus sanguinea",
+      "category": "FLORA",
+      "subcategory": "Plantas",
+      "raw": "Cornus sanguinea",
+      "group": "Plantas vasculares"
+    },
+    {
+      "name": "Briza minor",
+      "category": "FLORA",
+      "subcategory": "Plantas",
+      "raw": "Briza minor",
+      "group": "Plantas vasculares"
+    },
+    {
+      "name": "Hepatocito",
+      "category": "MICROSCOPÍA",
+      "subcategory": null,
+      "raw": "Hepatocito",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Núcleo celular",
+      "category": "MICROSCOPÍA",
+      "subcategory": null,
+      "raw": "Núcleo celular",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Plasmodesmos",
+      "category": "MICROSCOPÍA",
+      "subcategory": null,
+      "raw": "Plasmodesmos",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "(otra imagen sin identificar)",
+      "category": "MICROSCOPÍA",
+      "subcategory": null,
+      "raw": "(otra imagen sin identificar)",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Spirograptus",
+      "category": "FÓSILES",
+      "subcategory": null,
+      "raw": "Spirograptus",
+      "group": "Fósiles"
+    },
+    {
+      "name": "Lepidolita",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Lepidolita (dudas)",
+      "group": "Minerales"
+    },
+    {
+      "name": "Moscovita",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Moscovita",
+      "group": "Minerales"
+    },
+    {
+      "name": "Celestina",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Celestina",
+      "group": "Minerales"
+    },
+    {
+      "name": "Yeso",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Yeso",
+      "group": "Minerales"
+    },
+    {
+      "name": "Goethita",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Goethita",
+      "group": "Minerales"
+    },
+    {
+      "name": "Cuarzo ahumado",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Cuarzo ahumado",
+      "group": "Minerales"
+    },
+    {
+      "name": "Yeso alabastrino/Andalucita",
+      "category": "MINERALES",
+      "subcategory": null,
+      "raw": "Yeso alabastrino/Andalucita (dudas)",
+      "group": "Minerales"
+    },
+    {
+      "name": "Travertino",
+      "category": "ROCAS",
+      "subcategory": null,
+      "raw": "Travertino",
+      "group": "Rocas"
+    },
+    {
+      "name": "Caliza",
+      "category": "ROCAS",
+      "subcategory": null,
+      "raw": "Caliza",
+      "group": "Rocas"
+    },
+    {
+      "name": "Esquisto",
+      "category": "ROCAS",
+      "subcategory": null,
+      "raw": "Esquisto",
+      "group": "Rocas"
+    }
+  ],
+  "count": 50,
+  "source": "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
+}

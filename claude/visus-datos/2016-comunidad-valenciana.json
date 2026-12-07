@@ -1,0 +1,15 @@
+{
+  "year": 2016,
+  "comunidad": "Comunidad Valenciana",
+  "samples": {
+    "categories": [
+      "rocas",
+      "minerales",
+      "plantas",
+      "animales"
+    ],
+    "count": 20,
+    "note": "Lista completa no extraída; solo categorías y conteo"
+  },
+  "source": "Enunciado oficial (PDF precege: examen-practico-valencia-2016.pdf)"
+}

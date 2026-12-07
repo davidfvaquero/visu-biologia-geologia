@@ -1,0 +1,16 @@
+{
+  "year": 2018,
+  "comunidad": "Andalucía",
+  "samples": {
+    "opcion_a": {
+      "minerales_rocas": 16,
+      "organismos": 24,
+      "total": 40
+    },
+    "opcion_b": {
+      "fotos": 25
+    },
+    "note": "Listas completas no extraídas del PDF (texto ilegible); solo estructura conocida"
+  },
+  "source": "Enunciado oficial (PDF precege: Examen-practico-oficial-Andalucia-2018-Biogeo.pdf)"
+}

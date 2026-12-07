@@ -1,0 +1,608 @@
+{
+  "year": 2026,
+  "comunidad": "Galicia",
+  "samples": [
+    {
+      "number": 1,
+      "name": "Fratercula arctica",
+      "raw": "1 Fratercula arctica",
+      "group": "Aves"
+    },
+    {
+      "number": 26,
+      "name": "Polytrichum juniperinum",
+      "raw": "26 Polytrichum juniperinum",
+      "group": "Briófitos"
+    },
+    {
+      "number": 2,
+      "name": "Glóbulos vermellos en hoz. Anemia falciforme.",
+      "raw": "2 Glóbulos vermellos en hoz. Anemia falciforme.",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 27,
+      "name": "Nubes Kelvin-Helmholtz",
+      "raw": "27 Nubes Kelvin-Helmholtz",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 3,
+      "name": "Simethis mattiazzi",
+      "raw": "3 Simethis mattiazzi",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 28,
+      "name": "Larva de Anopheles sp.",
+      "raw": "28 Larva de Anopheles sp.",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 4,
+      "name": "Tubipora musica",
+      "raw": "4 Tubipora musica",
+      "group": "Cnidarios"
+    },
+    {
+      "number": 29,
+      "name": "Circo glaciar. Aristas. Horn. Pico piramidal.",
+      "raw": "29 Circo glaciar. Aristas. Horn. Pico piramidal.",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 5,
+      "name": "Oidium quercinum",
+      "raw": "5 Oidium quercinum",
+      "group": "Hongos"
+    },
+    {
+      "number": 30,
+      "name": "Posta de Stramonita haemastoma",
+      "raw": "30 Posta de Stramonita haemastoma",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 6,
+      "name": "Trivia monacha",
+      "raw": "6 Trivia monacha",
+      "group": "Moluscos"
+    },
+    {
+      "number": 31,
+      "name": "Peridermis. Lenticela.",
+      "raw": "31 Peridermis. Lenticela.",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 7,
+      "name": "Phyllitis scolopendrium. Asplenium",
+      "raw": "7 Phyllitis scolopendrium. Asplenium",
+      "group": "Helechos"
+    },
+    {
+      "number": 32,
+      "name": "Areísca. Pedra de gra. Arcosa",
+      "raw": "32 Areísca. Pedra de gra. Arcosa",
+      "group": "Rocas"
+    },
+    {
+      "number": 8,
+      "name": "Crucibulum laeve",
+      "raw": "8 Crucibulum laeve",
+      "group": "Hongos"
+    },
+    {
+      "number": 33,
+      "name": "Inmunoglobulina M",
+      "raw": "33 Inmunoglobulina M",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 9,
+      "name": "Xeso fibroso",
+      "raw": "9 Xeso fibroso",
+      "group": "Minerales"
+    },
+    {
+      "number": 34,
+      "name": "Troglodytes troglodytes",
+      "raw": "34 Troglodytes troglodytes",
+      "group": "Aves"
+    },
+    {
+      "number": 10,
+      "name": "Otolitos de Argyrosomus regius (corvina)",
+      "raw": "10 Otolitos de Argyrosomus regius (corvina)",
+      "group": "Fósiles"
+    },
+    {
+      "number": 35,
+      "name": "Didymograptus",
+      "raw": "35 Didymograptus",
+      "group": "Fósiles"
+    },
+    {
+      "number": 11,
+      "name": "Crataegus monogyna",
+      "raw": "11 Crataegus monogyna",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 36,
+      "name": "Ixodes ricinus",
+      "raw": "36 Ixodes ricinus",
+      "group": "Insectos"
+    },
+    {
+      "number": 12,
+      "name": "Ooteca de Blatta sp.",
+      "raw": "12 Ooteca de Blatta sp.",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 37,
+      "name": "Niños de vespa alfareira. Eumeninae.",
+      "raw": "37 Niños de vespa alfareira. Eumeninae.",
+      "group": "Insectos"
+    },
+    {
+      "number": 13,
+      "name": "Sorosilicato",
+      "raw": "13 Sorosilicato",
+      "group": "Minerales"
+    },
+    {
+      "number": 38,
+      "name": "Martes foina",
+      "raw": "38 Martes foina",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 14,
+      "name": "Actinia equina",
+      "raw": "14 Actinia equina",
+      "group": "Cnidarios"
+    },
+    {
+      "number": 39,
+      "name": "Folículo piloso",
+      "raw": "39 Folículo piloso",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 15,
+      "name": "Linaria triornithophora",
+      "raw": "15 Linaria triornithophora",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 40,
+      "name": "Aspergillus sp.",
+      "raw": "40 Aspergillus sp.",
+      "group": "Hongos"
+    },
+    {
+      "number": 16,
+      "name": "Lanterna de Aristóteles.",
+      "raw": "16 Lanterna de Aristóteles.",
+      "group": "Equinodermos"
+    },
+    {
+      "number": 41,
+      "name": "Turritella sp.",
+      "raw": "41 Turritella sp.",
+      "group": "Moluscos"
+    },
+    {
+      "number": 17,
+      "name": "Posta de Aplysia sp.",
+      "raw": "17 Posta de Aplysia sp.",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 42,
+      "name": "Eulalia viridis",
+      "raw": "42 Eulalia viridis",
+      "group": "Insectos"
+    },
+    {
+      "number": 18,
+      "name": "Cinabrio",
+      "raw": "18 Cinabrio",
+      "group": "Minerales"
+    },
+    {
+      "number": 43,
+      "name": "Grantia compressa",
+      "raw": "43 Grantia compressa",
+      "group": "Poríferos"
+    },
+    {
+      "number": 19,
+      "name": "Tricomas de Olea europaea",
+      "raw": "19 Tricomas de Olea europaea",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 44,
+      "name": "Hornblenda ou andesita",
+      "raw": "44 Hornblenda ou andesita",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 20,
+      "name": "Escamas placoideas ou dérmicas de",
+      "raw": "20 Escamas placoideas ou dérmicas de",
+      "group": "Minerales"
+    },
+    {
+      "number": 45,
+      "name": "Virus do mosaico do tabaco",
+      "raw": "45 Virus do mosaico do tabaco",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 21,
+      "name": "Woodwardia radicans",
+      "raw": "21 Woodwardia radicans",
+      "group": "Helechos"
+    },
+    {
+      "number": 46,
+      "name": "Davallia canariensis",
+      "raw": "46 Davallia canariensis",
+      "group": "Helechos"
+    },
+    {
+      "number": 22,
+      "name": "Armillaria mellea",
+      "raw": "22 Armillaria mellea",
+      "group": "Hongos"
+    },
+    {
+      "number": 47,
+      "name": "Hemociania (Oxihemocianina)",
+      "raw": "47 Hemociania (Oxihemocianina)",
+      "group": "Otros/Desconocido"
+    },
+    {
+      "number": 23,
+      "name": "Scenedesmus sp.",
+      "raw": "23 Scenedesmus sp.",
+      "group": "Algas"
+    },
+    {
+      "number": 48,
+      "name": "Fotorreceptores. Conos e bastóns. Retina",
+      "raw": "48 Fotorreceptores. Conos e bastóns. Retina",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 24,
+      "name": "Triturus marmoratus",
+      "raw": "24 Triturus marmoratus",
+      "group": "Anfibios"
+    },
+    {
+      "number": 49,
+      "name": "ATPasa. ATP sintetasa. Partícula F",
+      "raw": "49 ATPasa. ATP sintetasa. Partícula F",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 25,
+      "name": "Vipera latastei",
+      "raw": "25 Vipera latastei",
+      "group": "Reptiles"
+    },
+    {
+      "number": 50,
+      "name": "Aragonito fibroso",
+      "raw": "50 Aragonito fibroso",
+      "group": "Minerales"
+    },
+    {
+      "number": 51,
+      "name": "Calceola sandalina",
+      "raw": "51 Calceola sandalina",
+      "group": "Fósiles"
+    },
+    {
+      "number": 76,
+      "name": "Cepaea hortensis",
+      "raw": "76 Cepaea hortensis",
+      "group": "Moluscos"
+    },
+    {
+      "number": 52,
+      "name": "Spirulina sp.",
+      "raw": "52 Spirulina sp.",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 77,
+      "name": "Morus bassanus (Sula bassana)",
+      "raw": "77 Morus bassanus (Sula bassana)",
+      "group": "Aves"
+    },
+    {
+      "number": 53,
+      "name": "Saccorhiza polyschides",
+      "raw": "53 Saccorhiza polyschides",
+      "group": "Algas"
+    },
+    {
+      "number": 78,
+      "name": "Clostridium tetani",
+      "raw": "78 Clostridium tetani",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 54,
+      "name": "Araneus diadematus",
+      "raw": "54 Araneus diadematus",
+      "group": "Insectos"
+    },
+    {
+      "number": 79,
+      "name": "Sarcómeros. Músculo estriado. Unidade",
+      "raw": "79 Sarcómeros. Músculo estriado. Unidade",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 55,
+      "name": "Carcinus maenas",
+      "raw": "55 Carcinus maenas",
+      "group": "Crustáceos"
+    },
+    {
+      "number": 80,
+      "name": "Schistostega pennata",
+      "raw": "80 Schistostega pennata",
+      "group": "Hongos"
+    },
+    {
+      "number": 56,
+      "name": "Gneis. Neis",
+      "raw": "56 Gneis. Neis",
+      "group": "Rocas"
+    },
+    {
+      "number": 81,
+      "name": "Ortosa. Feldespato potásico",
+      "raw": "81 Ortosa. Feldespato potásico",
+      "group": "Minerales"
+    },
+    {
+      "number": 57,
+      "name": "Chthamalus stellatus",
+      "raw": "57 Chthamalus stellatus",
+      "group": "Insectos"
+    },
+    {
+      "number": 82,
+      "name": "Disxunción columnar do basalto. Diaclasado",
+      "raw": "82 Disxunción columnar do basalto. Diaclasado",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 58,
+      "name": "Cercis siliquastrum",
+      "raw": "58 Cercis siliquastrum",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 83,
+      "name": "Parede celular vexetal. Lámina media",
+      "raw": "83 Parede celular vexetal. Lámina media",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 59,
+      "name": "Espliciosoma. Maduración do ARN. Splicing",
+      "raw": "59 Espliciosoma. Maduración do ARN. Splicing",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 84,
+      "name": "Pregamento tumbado",
+      "raw": "84 Pregamento tumbado",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 60,
+      "name": "Turritopsis nutricula",
+      "raw": "60 Turritopsis nutricula",
+      "group": "Cnidarios"
+    },
+    {
+      "number": 85,
+      "name": "Potamogeton polygonifolius",
+      "raw": "85 Potamogeton polygonifolius",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 61,
+      "name": "Timon lepidus. Lacerta lapida",
+      "raw": "61 Timon lepidus. Lacerta lapida",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 86,
+      "name": "Vibrio cholerae",
+      "raw": "86 Vibrio cholerae",
+      "group": "Insectos"
+    },
+    {
+      "number": 62,
+      "name": "Lunularia cruciata",
+      "raw": "62 Lunularia cruciata",
+      "group": "Briófitos"
+    },
+    {
+      "number": 87,
+      "name": "Aspitrigla cuculus. Chelidonychthys cuculus",
+      "raw": "87 Aspitrigla cuculus. Chelidonychthys cuculus",
+      "group": "Peces"
+    },
+    {
+      "number": 63,
+      "name": "Hemorrhois hippocrepis",
+      "raw": "63 Hemorrhois hippocrepis",
+      "group": "Reptiles"
+    },
+    {
+      "number": 88,
+      "name": "Thujopsis dolabrata",
+      "raw": "88 Thujopsis dolabrata",
+      "group": "Gimnospermas"
+    },
+    {
+      "number": 64,
+      "name": "Prehnita",
+      "raw": "64 Prehnita",
+      "group": "Minerales"
+    },
+    {
+      "number": 89,
+      "name": "Pirolusita dendrítica. Dendritas de pirulosita",
+      "raw": "89 Pirolusita dendrítica. Dendritas de pirulosita",
+      "group": "Minerales"
+    },
+    {
+      "number": 65,
+      "name": "Fósil Pink. 2022. Homo affinis erectus.",
+      "raw": "65 Fósil Pink. 2022. Homo affinis erectus.",
+      "group": "Fósiles"
+    },
+    {
+      "number": 90,
+      "name": "Tecido muscular cardíaco. Discos intercalares",
+      "raw": "90 Tecido muscular cardíaco. Discos intercalares",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 66,
+      "name": "Ribozima",
+      "raw": "66 Ribozima",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 91,
+      "name": "Pyrochroa coccinea",
+      "raw": "91 Pyrochroa coccinea",
+      "group": "Insectos"
+    },
+    {
+      "number": 67,
+      "name": "Oscillatoria limosa",
+      "raw": "67 Oscillatoria limosa",
+      "group": "Algas"
+    },
+    {
+      "number": 92,
+      "name": "Fuligo septica",
+      "raw": "92 Fuligo septica",
+      "group": "Hongos"
+    },
+    {
+      "number": 68,
+      "name": "Daucus carota",
+      "raw": "68 Daucus carota",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 93,
+      "name": "CRISPR CAS9. CRISPR CAS",
+      "raw": "93 CRISPR CAS9. CRISPR CAS",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 69,
+      "name": "Lepidolita",
+      "raw": "69 Lepidolita",
+      "group": "Minerales"
+    },
+    {
+      "number": 94,
+      "name": "Galemys pyrenaicus",
+      "raw": "94 Galemys pyrenaicus",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 70,
+      "name": "Lithobius forficatus",
+      "raw": "70 Lithobius forficatus",
+      "group": "Insectos"
+    },
+    {
+      "number": 95,
+      "name": "Olivino",
+      "raw": "95 Olivino",
+      "group": "Minerales"
+    },
+    {
+      "number": 71,
+      "name": "Flysch. Plataforma de abrasión. Rasa mareal.",
+      "raw": "71 Flysch. Plataforma de abrasión. Rasa mareal.",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 96,
+      "name": "Aquilegia vulgaris",
+      "raw": "96 Aquilegia vulgaris",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 72,
+      "name": "Corvus corone",
+      "raw": "72 Corvus corone",
+      "group": "Aves"
+    },
+    {
+      "number": 97,
+      "name": "Anclaxe ou estrutura basal flaxelo bacteriano",
+      "raw": "97 Anclaxe ou estrutura basal flaxelo bacteriano",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 73,
+      "name": "Diplodus sargus",
+      "raw": "73 Diplodus sargus",
+      "group": "Peces"
+    },
+    {
+      "number": 98,
+      "name": "Canis lupus",
+      "raw": "98 Canis lupus",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 74,
+      "name": "Evernia prunastri",
+      "raw": "74 Evernia prunastri",
+      "group": "Líquenes"
+    },
+    {
+      "number": 99,
+      "name": "Tirosina",
+      "raw": "99 Tirosina",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 75,
+      "name": "Coccothraustes coccothraustes",
+      "raw": "75 Coccothraustes coccothraustes",
+      "group": "Aves"
+    },
+    {
+      "number": 100,
+      "name": "Megaptera novaeangliae",
+      "raw": "100 Megaptera novaeangliae",
+      "group": "Mamíferos"
+    }
+  ],
+  "count": 100,
+  "source": "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+}

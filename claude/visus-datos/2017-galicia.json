@@ -1,0 +1,452 @@
+{
+  "year": 2017,
+  "comunidad": "Galicia",
+  "samples": [
+    {
+      "name": "Picus viridis",
+      "category": "AVES",
+      "raw": "Picus viridis",
+      "group": "Aves"
+    },
+    {
+      "name": "Erithacus rubecula",
+      "category": "AVES",
+      "raw": "Erithacus rubecula",
+      "group": "Aves"
+    },
+    {
+      "name": "Phoenicurus ochruros",
+      "category": "AVES",
+      "raw": "Phoenicurus ochruros",
+      "group": "Aves"
+    },
+    {
+      "name": "Sterna paradisaea",
+      "category": "AVES",
+      "raw": "Sterna paradisaea",
+      "group": "Aves"
+    },
+    {
+      "name": "Macronectes giganteus",
+      "category": "AVES",
+      "raw": "Macronectes giganteus",
+      "group": "Aves"
+    },
+    {
+      "name": "Catharacta skua/Stercorarius skua",
+      "category": "AVES",
+      "raw": "Catharacta skua/Stercorarius skua",
+      "group": "Otros/Desconocido"
+    },
+    {
+      "name": "Genetta genetta",
+      "category": "MAMÍFEROS",
+      "raw": "Genetta genetta",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Megaptera novaeangliae",
+      "category": "MAMÍFEROS",
+      "raw": "Megaptera novaeangliae",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Halichoerus grypus/Mirounga angusturostris",
+      "category": "MAMÍFEROS",
+      "raw": "Halichoerus grypus/Mirounga angusturostris",
+      "group": "Mamíferos"
+    },
+    {
+      "name": "Vipera seoanei",
+      "category": "REPTILES",
+      "raw": "Vipera seoanei",
+      "group": "Reptiles"
+    },
+    {
+      "name": "Parablennius gattorugine/Scorpaena scrofa",
+      "category": "PECES",
+      "raw": "Parablennius gattorugine/Scorpaena scrofa",
+      "group": "Peces"
+    },
+    {
+      "name": "Gadus morhua",
+      "category": "PECES",
+      "raw": "Gadus morhua",
+      "group": "Peces"
+    },
+    {
+      "name": "Belone belone",
+      "category": "PECES",
+      "raw": "Belone belone",
+      "group": "Peces"
+    },
+    {
+      "name": "Graphosoma lineatum",
+      "category": "INSECTOS",
+      "raw": "Graphosoma lineatum",
+      "group": "Insectos"
+    },
+    {
+      "name": "Periplaneta americana",
+      "category": "INSECTOS",
+      "raw": "Periplaneta americana",
+      "group": "Insectos"
+    },
+    {
+      "name": "Vespa velutina",
+      "category": "INSECTOS",
+      "raw": "Vespa velutina",
+      "group": "Insectos"
+    },
+    {
+      "name": "Nido de Vespa velutina",
+      "category": "INSECTOS",
+      "raw": "Nido de Vespa velutina",
+      "group": "Insectos"
+    },
+    {
+      "name": "Lutraria lutraria",
+      "category": "MOLUSCOS",
+      "raw": "Lutraria lutraria",
+      "group": "Moluscos"
+    },
+    {
+      "name": "Haliotis lamellosa",
+      "category": "MOLUSCOS",
+      "raw": "Haliotis lamellosa",
+      "group": "Moluscos"
+    },
+    {
+      "name": "Physalia physalis",
+      "category": "CNIDARIOS",
+      "raw": "Physalia physalis",
+      "group": "Cnidarios"
+    },
+    {
+      "name": "Cerianthus membranaceus",
+      "category": "CNIDARIOS",
+      "raw": "Cerianthus membranaceus",
+      "group": "Cnidarios"
+    },
+    {
+      "name": "Corystes cassivelaunus",
+      "category": "CRUSTÁCEOS",
+      "raw": "Corystes cassivelaunus",
+      "group": "Crustáceos"
+    },
+    {
+      "name": "Munidopsis polymorpha",
+      "category": "CRUSTÁCEOS",
+      "raw": "Munidopsis polymorpha",
+      "group": "Crustáceos"
+    },
+    {
+      "name": "Scyllarus arctus",
+      "category": "CRUSTÁCEOS",
+      "raw": "Scyllarus arctus",
+      "group": "Crustáceos"
+    },
+    {
+      "name": "Ophiura ophiura",
+      "category": "EQUINODERMOS",
+      "raw": "Ophiura ophiura",
+      "group": "Equinodermos"
+    },
+    {
+      "name": "Sipunculus nudus",
+      "category": "SIPUNCÚLIDOS",
+      "raw": "Sipunculus nudus",
+      "group": "Anélidos"
+    },
+    {
+      "name": "Botryllus schlosseri",
+      "category": "ASCIDIÁCEOS",
+      "raw": "Botryllus schlosseri",
+      "group": "Tunicados"
+    },
+    {
+      "name": "Ascophyllum nodosum",
+      "category": "ALGAS",
+      "raw": "Ascophyllum nodosum",
+      "group": "Algas"
+    },
+    {
+      "name": "Undaria pinnatifida",
+      "category": "ALGAS",
+      "raw": "Undaria pinnatifida",
+      "group": "Algas"
+    },
+    {
+      "name": "Laminaria saccharina",
+      "category": "ALGAS",
+      "raw": "Laminaria saccharina",
+      "group": "Algas"
+    },
+    {
+      "name": "Liriodendron tulipifera",
+      "category": "PLANTAS",
+      "raw": "Liriodendron tulipifera",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Pseudotsuga menziesii",
+      "category": "PLANTAS",
+      "raw": "Pseudotsuga menziesii",
+      "group": "Gimnospermas"
+    },
+    {
+      "name": "Arbutus unedo",
+      "category": "PLANTAS",
+      "raw": "Arbutus unedo",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Passiflora caerulea",
+      "category": "PLANTAS",
+      "raw": "Passiflora caerulea",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Linaria triornithophora",
+      "category": "PLANTAS",
+      "raw": "Linaria triornithophora",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Datura stramonium",
+      "category": "PLANTAS",
+      "raw": "Datura stramonium",
+      "group": "Herbáceas"
+    },
+    {
+      "name": "Eringium maritimum",
+      "category": "PLANTAS",
+      "raw": "Eringium maritimum",
+      "group": "Herbáceas"
+    },
+    {
+      "name": "Armeria maritima",
+      "category": "PLANTAS",
+      "raw": "Armeria maritima",
+      "group": "Herbáceas"
+    },
+    {
+      "name": "Cymbalaria muralis",
+      "category": "PLANTAS",
+      "raw": "Cymbalaria muralis",
+      "group": "Herbáceas"
+    },
+    {
+      "name": "Vaccinum mytilus",
+      "category": "PLANTAS",
+      "raw": "Vaccinum mytilus",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Berberis darwinii",
+      "category": "PLANTAS",
+      "raw": "Berberis darwinii",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Helichrysum stoechas",
+      "category": "PLANTAS",
+      "raw": "Helichrysum stoechas?",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Arctotheca calendula",
+      "category": "PLANTAS",
+      "raw": "Arctotheca calendula?",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Sedum album",
+      "category": "PLANTAS",
+      "raw": "Sedum album?",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "name": "Woodwardia radicans",
+      "category": "PLANTAS",
+      "raw": "Woodwardia radicans",
+      "group": "Helechos"
+    },
+    {
+      "name": "Marchantia polymorpha",
+      "category": "PLANTAS",
+      "raw": "Marchantia polymorpha",
+      "group": "Briófitos"
+    },
+    {
+      "name": "Gramínea: Bromus sterilis",
+      "category": "PLANTAS",
+      "raw": "Gramínea: Bromus sterilis",
+      "group": "Herbáceas"
+    },
+    {
+      "name": "Zostera noltii",
+      "category": "PLANTAS",
+      "raw": "Zostera noltii",
+      "group": "Algas"
+    },
+    {
+      "name": "Morchella conica/Morchella elata",
+      "category": "HONGOS",
+      "raw": "Morchella conica/Morchella elata",
+      "group": "Hongos"
+    },
+    {
+      "name": "Lepista nuda",
+      "category": "HONGOS",
+      "raw": "Lepista nuda",
+      "group": "Hongos"
+    },
+    {
+      "name": "Fistulina hepatica",
+      "category": "HONGOS",
+      "raw": "Fistulina hepatica",
+      "group": "Hongos"
+    },
+    {
+      "name": "Caloplaca (no está clara la especie)",
+      "category": "LÍQUENES",
+      "raw": "Caloplaca (no está clara la especie)",
+      "group": "Líquenes"
+    },
+    {
+      "name": "Lasallia pustulata",
+      "category": "LÍQUENES",
+      "raw": "Lasallia pustulata",
+      "group": "Líquenes"
+    },
+    {
+      "name": "Colar de perlas",
+      "category": "MICROFOTOGRAFÍAS",
+      "raw": "Colar de perlas",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Polirribosoma",
+      "category": "MICROFOTOGRAFÍAS",
+      "raw": "Polirribosoma",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Conjugación de Escherichia coli",
+      "category": "MICROFOTOGRAFÍAS",
+      "raw": "Conjugación de Escherichia coli",
+      "group": "Microorganismos"
+    },
+    {
+      "name": "Espículas de porífero",
+      "category": "MICROFOTOGRAFÍAS",
+      "raw": "Espículas de porífero",
+      "group": "Poríferos"
+    },
+    {
+      "name": "Belemnites",
+      "category": "FÓSILES",
+      "raw": "Belemnites",
+      "group": "Fósiles"
+    },
+    {
+      "name": "Granodiorita/granito de 2 micas",
+      "category": "ROCAS",
+      "raw": "Granodiorita/granito de 2 micas?",
+      "group": "Rocas"
+    },
+    {
+      "name": "Macla Cruz de San Andrés de la Estaurolita",
+      "category": "MINERALES",
+      "raw": "Macla Cruz de San Andrés de la Estaurolita",
+      "group": "Minerales"
+    },
+    {
+      "name": "Azurita/lapislázuli",
+      "category": "MINERALES",
+      "raw": "Azurita/lapislázuli?",
+      "group": "Minerales"
+    },
+    {
+      "name": "Malaquita",
+      "category": "MINERALES",
+      "raw": "Malaquita",
+      "group": "Minerales"
+    },
+    {
+      "name": "Fluorita",
+      "category": "MINERALES",
+      "raw": "Fluorita",
+      "group": "Minerales"
+    },
+    {
+      "name": "Cuarzo con turmalina",
+      "category": "MINERALES",
+      "raw": "Cuarzo con turmalina?",
+      "group": "Minerales"
+    },
+    {
+      "name": "Macla casiterita con cuarzo",
+      "category": "MINERALES",
+      "raw": "Macla casiterita con cuarzo?",
+      "group": "Minerales"
+    },
+    {
+      "name": "Pliegue tumbado del Caurel",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Pliegue tumbado del Caurel",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Rasa mareal/Facies flysch",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Rasa mareal/Facies flysch",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Cerro testigo",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Cerro testigo",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Podzol",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Podzol",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Presa de Castor canadensis (Tierra de Fuego)",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Presa de Castor canadensis (Tierra de Fuego)",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Permafros",
+      "category": "GEOMORFOLOGÍA",
+      "raw": "Permafros",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "name": "Esfenoides",
+      "category": "OTROS",
+      "raw": "Esfenoides",
+      "group": "Minerales"
+    },
+    {
+      "name": "Corte de tejido nervioso. Células de Purkinje",
+      "category": "OTROS",
+      "raw": "Corte de tejido nervioso. Células de Purkinje?",
+      "group": "Citología/Histología"
+    },
+    {
+      "name": "Corte petrográfico (una roca con mica)",
+      "category": "OTROS",
+      "raw": "Corte petrográfico (una roca con mica)",
+      "group": "Rocas"
+    }
+  ],
+  "count": 74,
+  "source": "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+}

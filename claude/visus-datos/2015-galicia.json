@@ -1,0 +1,542 @@
+{
+  "year": 2015,
+  "comunidad": "Galicia",
+  "samples": [
+    {
+      "number": 1,
+      "name": "Cistus ladanifer",
+      "raw": "1. Cistus ladanifer",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 2,
+      "name": "Aragonito en piña",
+      "raw": "2. Aragonito en piña",
+      "group": "Minerales"
+    },
+    {
+      "number": 3,
+      "name": "Galena argentífera",
+      "raw": "3. Galena argentífera",
+      "group": "Minerales"
+    },
+    {
+      "number": 4,
+      "name": "Malaquita",
+      "raw": "4. Malaquita",
+      "group": "Minerales"
+    },
+    {
+      "number": 5,
+      "name": "Macla de Estaurolita",
+      "raw": "5. Macla de Estaurolita",
+      "group": "Minerales"
+    },
+    {
+      "number": 6,
+      "name": "Pirolusita dendrítica",
+      "raw": "6. Pirolusita dendrítica",
+      "group": "Minerales"
+    },
+    {
+      "number": 7,
+      "name": "Taxus baccata",
+      "raw": "7. Taxus baccata",
+      "group": "Gimnospermas"
+    },
+    {
+      "number": 8,
+      "name": "Asplenium trichomanes",
+      "raw": "8. Asplenium trichomanes",
+      "group": "Helechos"
+    },
+    {
+      "number": 9,
+      "name": "Eryngium maritimum",
+      "raw": "9. Eryngium maritimum",
+      "group": "Otros/Desconocido"
+    },
+    {
+      "number": 10,
+      "name": "Lagurus ovatus",
+      "raw": "10. Lagurus ovatus",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 11,
+      "name": "Ophrys apifera",
+      "raw": "11. Ophrys apifera",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 12,
+      "name": "Araucaria araucana",
+      "raw": "12. Araucaria araucana",
+      "group": "Gimnospermas"
+    },
+    {
+      "number": 13,
+      "name": "Sorbus aucuparia",
+      "raw": "13. Sorbus aucuparia",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 14,
+      "name": "Vorticella sp.",
+      "raw": "14. Vorticella sp.",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 15,
+      "name": "Araneus diadematus",
+      "raw": "15. Araneus diadematus",
+      "group": "Insectos"
+    },
+    {
+      "number": 16,
+      "name": "Conchoderma virgatum",
+      "raw": "16. Conchoderma virgatum",
+      "group": "Crustáceos"
+    },
+    {
+      "number": 17,
+      "name": "Ascophyllum nodosum",
+      "raw": "17. Ascophyllum nodosum",
+      "group": "Algas"
+    },
+    {
+      "number": 18,
+      "name": "Himanthalia elongata",
+      "raw": "18. Himanthalia elongata",
+      "group": "Algas"
+    },
+    {
+      "number": 19,
+      "name": "Chondrus crispus",
+      "raw": "19. Chondrus crispus",
+      "group": "Algas"
+    },
+    {
+      "number": 20,
+      "name": "Arenicola marina",
+      "raw": "20. Arenicola marina",
+      "group": "Anélidos"
+    },
+    {
+      "number": 21,
+      "name": "Chaetopterus variopedatus",
+      "raw": "21. Chaetopterus variopedatus",
+      "group": "Anélidos"
+    },
+    {
+      "number": 22,
+      "name": "Globicephala melas",
+      "raw": "22. Globicephala melas",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 23,
+      "name": "Genetta genetta",
+      "raw": "23. Genetta genetta",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 24,
+      "name": "Martes foina",
+      "raw": "24. Martes foina",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 25,
+      "name": "Felis silvestris",
+      "raw": "25. Felis silvestris",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 26,
+      "name": "Ovis musimon",
+      "raw": "26. Ovis musimon",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 27,
+      "name": "Capreolus capreolus",
+      "raw": "27. Capreolus capreolus",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 28,
+      "name": "Macaca sylvanus",
+      "raw": "28. Macaca sylvanus",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 29,
+      "name": "Apodemus sylvaticus",
+      "raw": "29. Apodemus sylvaticus",
+      "group": "Mamíferos"
+    },
+    {
+      "number": 30,
+      "name": "Andalucita variedad. Quiastolita",
+      "raw": "30. Andalucita variedad. Quiastolita",
+      "group": "Minerales"
+    },
+    {
+      "number": 31,
+      "name": "Lacerta viridis",
+      "raw": "31. Lacerta viridis",
+      "group": "Reptiles"
+    },
+    {
+      "number": 32,
+      "name": "Natrix natrix",
+      "raw": "32. Natrix natrix",
+      "group": "Reptiles"
+    },
+    {
+      "number": 33,
+      "name": "Triturus vulgaris",
+      "raw": "33. Triturus vulgaris",
+      "group": "Anfibios"
+    },
+    {
+      "number": 34,
+      "name": "Chalcides bedriagai",
+      "raw": "34. Chalcides bedriagai",
+      "group": "Reptiles"
+    },
+    {
+      "number": 35,
+      "name": "Coprinus comatus",
+      "raw": "35. Coprinus comatus",
+      "group": "Hongos"
+    },
+    {
+      "number": 36,
+      "name": "Sparassis crispa",
+      "raw": "36. Sparassis crispa",
+      "group": "Hongos"
+    },
+    {
+      "number": 37,
+      "name": "Umbilicus rupestris",
+      "raw": "37. Umbilicus rupestris",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 38,
+      "name": "Neuropteris",
+      "raw": "38. Neuropteris",
+      "group": "Fósiles"
+    },
+    {
+      "number": 39,
+      "name": "Equiseto fósil. Annularia",
+      "raw": "39. Equiseto fósil. Annularia",
+      "group": "Fósiles"
+    },
+    {
+      "number": 40,
+      "name": "Turritella fósil",
+      "raw": "40. Turritella fósil",
+      "group": "Fósiles"
+    },
+    {
+      "number": 41,
+      "name": "Dalmanites sociales",
+      "raw": "41. Dalmanites sociales",
+      "group": "Fósiles"
+    },
+    {
+      "number": 42,
+      "name": "Accipiter gentilis",
+      "raw": "42. Accipiter gentilis",
+      "group": "Aves"
+    },
+    {
+      "number": 43,
+      "name": "Fratercula arctica",
+      "raw": "43. Fratercula arctica",
+      "group": "Aves"
+    },
+    {
+      "number": 44,
+      "name": "Chimeneas de hadas",
+      "raw": "44. Chimeneas de hadas",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 45,
+      "name": "Valle en U",
+      "raw": "45. Valle en U",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 46,
+      "name": "Piedras caballeras",
+      "raw": "46. Piedras caballeras",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 47,
+      "name": "Disyunción columnar del basalto",
+      "raw": "47. Disyunción columnar del basalto",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 48,
+      "name": "Gelifracción",
+      "raw": "48. Gelifracción",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 49,
+      "name": "Aporrhais pes-pelicani",
+      "raw": "49. Aporrhais pes-pelicani",
+      "group": "Moluscos"
+    },
+    {
+      "number": 50,
+      "name": "Glaucus atlanticus (Nudibranquio)",
+      "raw": "50. Glaucus atlanticus (Nudibranquio)",
+      "group": "Moluscos"
+    },
+    {
+      "number": 51,
+      "name": "Glycimeris glycimeris",
+      "raw": "51. Glycimeris glycimeris",
+      "group": "Moluscos"
+    },
+    {
+      "number": 52,
+      "name": "Aequipecten opercularis",
+      "raw": "52. Aequipecten opercularis",
+      "group": "Moluscos"
+    },
+    {
+      "number": 53,
+      "name": "Argonauta argo",
+      "raw": "53. Argonauta argo",
+      "group": "Moluscos"
+    },
+    {
+      "number": 54,
+      "name": "Solen marginatus",
+      "raw": "54. Solen marginatus",
+      "group": "Moluscos"
+    },
+    {
+      "number": 55,
+      "name": "Cariotipo masculino",
+      "raw": "55. Cariotipo masculino",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 56,
+      "name": "Axonema (cilios yflagelos)",
+      "raw": "56. Axonema (cilios yflagelos)",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 57,
+      "name": "Raiz secundaria de dicotiledónea",
+      "raw": "57. Raiz secundaria de dicotiledónea",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 58,
+      "name": "Tallo de monocotiledónea",
+      "raw": "58. Tallo de monocotiledónea",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 59,
+      "name": "Musculo estriado",
+      "raw": "59. Musculo estriado",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 60,
+      "name": "Aparato de Golgi",
+      "raw": "60. Aparato de Golgi",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 61,
+      "name": "Zeus faber",
+      "raw": "61. Zeus faber",
+      "group": "Peces"
+    },
+    {
+      "number": 62,
+      "name": "Marchantia polymorpha",
+      "raw": "62. Marchantia polymorpha",
+      "group": "Briófitos"
+    },
+    {
+      "number": 63,
+      "name": "Ophiothris fragilis",
+      "raw": "63. Ophiothris fragilis",
+      "group": "Equinodermos"
+    },
+    {
+      "number": 64,
+      "name": "Falla inversa",
+      "raw": "64. Falla inversa",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 65,
+      "name": "Solanum tuberosum",
+      "raw": "65. Solanum tuberosum",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 66,
+      "name": "Drosera rotudifolia",
+      "raw": "66. Drosera rotudifolia",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 67,
+      "name": "Cottus bubalis",
+      "raw": "67. Cottus bubalis",
+      "group": "Peces"
+    },
+    {
+      "number": 68,
+      "name": "Scarabaeus sp",
+      "raw": "68. Scarabaeus sp",
+      "group": "Insectos"
+    },
+    {
+      "number": 69,
+      "name": "Cúmulo (nube)",
+      "raw": "69. Cúmulo (nube)",
+      "group": "Espacio"
+    },
+    {
+      "number": 70,
+      "name": "Pyrrhula pyrrhula",
+      "raw": "70. Pyrrhula pyrrhula",
+      "group": "Aves"
+    },
+    {
+      "number": 71,
+      "name": "Basalto con olivino",
+      "raw": "71. Basalto con olivino",
+      "group": "Rocas"
+    },
+    {
+      "number": 72,
+      "name": "Gneis ollo de sapo",
+      "raw": "72. Gneis ollo de sapo",
+      "group": "Rocas"
+    },
+    {
+      "number": 73,
+      "name": "Osmunda regalis",
+      "raw": "73. Osmunda regalis",
+      "group": "Helechos"
+    },
+    {
+      "number": 74,
+      "name": "Pulex irritans",
+      "raw": "74. Pulex irritans",
+      "group": "Insectos"
+    },
+    {
+      "number": 75,
+      "name": "Escherichia coli",
+      "raw": "75. Escherichia coli",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 76,
+      "name": "Pholas dactylus",
+      "raw": "76. Pholas dactylus",
+      "group": "Moluscos"
+    },
+    {
+      "number": 77,
+      "name": "Asbesto",
+      "raw": "77. Asbesto",
+      "group": "Minerales"
+    },
+    {
+      "number": 78,
+      "name": "Nepa cinérea",
+      "raw": "78. Nepa cinérea",
+      "group": "Insectos"
+    },
+    {
+      "number": 79,
+      "name": "Morus basana",
+      "raw": "79. Morus basana",
+      "group": "Aves"
+    },
+    {
+      "number": 80,
+      "name": "Zygaena filipendulae",
+      "raw": "80. Zygaena filipendulae",
+      "group": "Insectos"
+    },
+    {
+      "number": 81,
+      "name": "Virus bacteriófago",
+      "raw": "81. Virus bacteriófago",
+      "group": "Microorganismos"
+    },
+    {
+      "number": 82,
+      "name": "Yeso. Rosa del desierto",
+      "raw": "82. Yeso. Rosa del desierto",
+      "group": "Minerales"
+    },
+    {
+      "number": 83,
+      "name": "Lepista nuda",
+      "raw": "83. Lepista nuda",
+      "group": "Hongos"
+    },
+    {
+      "number": 84,
+      "name": "Narcissus pseudonarcissus",
+      "raw": "84. Narcissus pseudonarcissus",
+      "group": "Herbáceas"
+    },
+    {
+      "number": 85,
+      "name": "Horizonte del suelo ABC",
+      "raw": "85. Horizonte del suelo ABC",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 86,
+      "name": "Lava cordada",
+      "raw": "86. Lava cordada",
+      "group": "Geomorfología/Estructuras"
+    },
+    {
+      "number": 87,
+      "name": "Corema álbum",
+      "raw": "87. Corema álbum",
+      "group": "Árboles/arbustos"
+    },
+    {
+      "number": 88,
+      "name": "Tejido cartilaginoso",
+      "raw": "88. Tejido cartilaginoso",
+      "group": "Citología/Histología"
+    },
+    {
+      "number": 89,
+      "name": "Espato de islandia",
+      "raw": "89. Espato de islandia",
+      "group": "Minerales"
+    }
+  ],
+  "count": 89,
+  "source": "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+}

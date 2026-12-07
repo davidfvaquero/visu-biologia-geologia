@@ -1,0 +1,26 @@
+{
+  "year": 2021,
+  "comunidad": "La Rioja",
+  "samples": {
+    "categories": [
+      "minerales",
+      "rocas",
+      "fósiles",
+      "geomorfología",
+      "cito/histología",
+      "flores",
+      "árboles/arbustos",
+      "helechos",
+      "líquen",
+      "aves",
+      "mamíferos",
+      "peces",
+      "anfibios/reptiles",
+      "crustáceos",
+      "organismos microscópicos"
+    ],
+    "count": 60,
+    "note": "Lista completa no extraída del PDF; solo categorías conocidas"
+  },
+  "source": "Enunciado oficial (PDF precege: examen-practico-la-rioja-2021.pdf)"
+}
