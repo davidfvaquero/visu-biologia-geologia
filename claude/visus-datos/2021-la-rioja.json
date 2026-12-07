@@ -1,6 +1,7 @@
 {
   "year": 2021,
   "comunidad": "La Rioja",
+  "prioridad": "alta",
   "samples": {
     "categories": [
       "minerales",
@@ -20,7 +21,9 @@
       "organismos microscópicos"
     ],
     "count": 60,
-    "note": "Lista completa no extraída del PDF; solo categorías conocidas"
+    "list": null,
+    "note": "La Rioja 2021: solo categorías, sin lista de especies. El enunciado dice \"VISU: 60 especies. Ejemplares reales\" y solo enumera las 15 categorías; no publica los nombres."
   },
+  "url": "https://www.precege.com/download/examen-practico-la-rioja-2021/",
   "source": "Enunciado oficial (PDF precege: examen-practico-la-rioja-2021.pdf)"
 }

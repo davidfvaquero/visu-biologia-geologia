@@ -115,6 +115,16 @@
       "observaciones": "60 especies reales. Categorías: minerales, rocas, fósiles, geomorfología, cito/histología, flores, árboles/arbustos, helechos, líquen, aves, mamíferos, peces, anfibios/reptiles, crustáceos, organismos microscópicos."
     },
     {
+      "año": 2025,
+      "comunidad": "La Rioja",
+      "num_muestras": 50,
+      "tipo_fuente": "Enunciado oficial (fotos de ejemplares, sin nombres)",
+      "enlaces": [
+        "https://www.precege.com/download/examen-practico-la-rioja-opos-byg-25/"
+      ],
+      "observaciones": "La Rioja 2025: solo categorías, sin lista de especies. 50 fotos de ejemplares (págs. 6-18, 4 por página) numeradas 1-50, sin nombre alguno; hoja de respuestas con 50 huecos. Reparto aproximado por grupos: 19 minerales/rocas, 8 plantas, 7 animales, 6 fósiles, 4 citología/histología, 4 geomorfología, 2 hongos."
+    },
+    {
       "año": 2021,
       "comunidad": "Valencia",
       "num_muestras": 20,
@@ -313,7 +323,7 @@
     "Fuentes primarias: solucionarios oficiales Galicia/Cantabria (PDFs leídos directamente).",
     "Fuentes secundarias: precege.com (enunciados 2015-2026), monograficosoposiciones.es (reconstrucciones), larubiscoeslomas.com (CV), preparadorbyg.com (resúmenes).",
     "No se ha inventado ningún visu; solo muestras de listas completas en documentos.",
-    "Formatos variables: Galicia 100 digital; Cantabria 40-50 mixto/fotos; Madrid 60 físico; La Rioja 60 físico; CyL 40-50 fotos desde 2024; CV 10-20 fotos.",
+    "Formatos variables: Galicia 100 digital; Cantabria 40-50 mixto/fotos; Madrid 60 físico; La Rioja 60 físico (2021) y 50 fotos (2025), sin lista de especies en ninguno; CyL 40-50 fotos desde 2024; CV 10-20 fotos.",
     "Categorías transversales: minerales, rocas, fósiles, seres vivos, citología/histología en todas. Geomorfología y espacio principalmente Galicia/Cantabria."
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "year": 2025,
+  "comunidad": "La Rioja",
+  "prioridad": "alta",
+  "samples": {
+    "count": 50,
+    "list": null,
+    "note": "La Rioja 2025: solo categorías, sin lista de especies. El PDF trae 50 fotos de ejemplares (págs. 6-18, 4 por página) numeradas 1-50, sin ningún nombre; la hoja de respuestas tiene 50 huecos. Reparto aproximado por grupos leído de las fotos: 19 minerales/rocas, 8 plantas, 7 animales, 6 fósiles, 4 citología/histología, 4 geomorfología, 2 hongos.",
+    "grupos_aprox": {
+      "minerales_rocas": 19,
+      "plantas": 8,
+      "animales": 7,
+      "fosiles": 6,
+      "citologia_histologia": 4,
+      "geomorfologia": 4,
+      "hongos": 2
+    }
+  },
+  "url": "https://www.precege.com/download/examen-practico-la-rioja-opos-byg-25/",
+  "source": "Enunciado oficial (PDF precege: examen-practico-la-rioja-opos-byg-25.pdf)"
+}
