@@ -1,7 +1,128 @@
 [
   {
+    "muestra": "osmunda regalis",
+    "veces": 9,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Helechos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "capreolus capreolus",
+    "veces": 6,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2024
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "carcinus maenas",
+    "veces": 6,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2026
+    ],
+    "grupos": [
+      "Crustáceos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "lunularia cruciata",
+    "veces": 6,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Briófitos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "Lobaria pulmonaria",
+    "veces": 5,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "La Rioja"
+    ],
+    "anos": [
+      2021,
+      2024,
+      2026
+    ],
+    "grupos": [
+      "Líquenes"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "Vanellus vanellus",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2024,
+      2026
+    ],
+    "grupos": [
+      "Aves"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
     "muestra": "actinia equina",
-    "veces": 2,
+    "veces": 4,
     "comunidades": [
       "Cantabria",
       "Galicia"
@@ -14,8 +135,411 @@
       "Cnidarios"
     ],
     "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "arenicola marina",
+    "veces": 4,
+    "comunidades": [
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2026
+    ],
+    "grupos": [
+      "Anélidos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "asplenium trichomanes",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2024
+    ],
+    "grupos": [
+      "Helechos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "briza minor",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2015,
+      2016
+    ],
+    "grupos": [
+      "Herbáceas",
+      "Plantas vasculares"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "ceterach officinarum",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Helechos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "chalcides bedriagai",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2024
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "cymbalaria muralis",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2017,
+      2024
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "dictyota dichotoma",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Algas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "eulalia viridis",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Anélidos",
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "fistulina hepatica",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2017,
+      2026
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "lacerta schreiberi",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "lagurus ovatus",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "lepidolita",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "pholas dactylus",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2016
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "pórfido",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2024,
+      2026
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "sorbus aria",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Plantas vasculares",
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "taxus baccata",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2015,
+      2024
+    ],
+    "grupos": [
+      "Gimnospermas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "thaumetopoea pityocampa",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León"
+    ],
+    "anos": [
+      2016,
+      2026
+    ],
+    "grupos": [
+      "Artrópodos",
+      "Insectos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "vipera seoanei",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2016,
+      2017
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "woodwardia radicans",
+    "veces": 4,
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
+    "anos": [
+      2017,
+      2026
+    ],
+    "grupos": [
+      "Helechos"
+    ],
+    "fuentes": [
+      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "spirograptus",
+    "veces": 3,
+    "comunidades": [
+      "Cantabria",
+      "La Rioja"
+    ],
+    "anos": [
+      2016,
+      2021,
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "Estaurolita",
+    "veces": 2,
+    "comunidades": [
+      "Cantabria",
+      "La Rioja"
+    ],
+    "anos": [
+      2021,
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
     ],
     "prioridad": "A"
   },
@@ -33,7 +557,6 @@
       "Insectos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
     ],
     "prioridad": "A"
@@ -52,29 +575,44 @@
       "Algas"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
   },
   {
-    "muestra": "eulalia viridis",
+    "muestra": "felimare cantabrica",
     "veces": 2,
     "comunidades": [
       "Cantabria",
-      "Galicia"
+      "La Rioja"
     ],
     "anos": [
       2016,
-      2026
+      2021
     ],
     "grupos": [
-      "Anélidos",
-      "Insectos"
+      "Moluscos"
     ],
     "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "felis silvestris",
+    "veces": 2,
+    "comunidades": [
+      "Castilla y León",
+      "Galicia"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
     ],
     "prioridad": "A"
   },
@@ -92,7 +630,6 @@
       "Aves"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
     ],
     "prioridad": "A"
@@ -111,8 +648,26 @@
       "Mamíferos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "globicephala melas",
+    "veces": 2,
+    "comunidades": [
+      "Galicia",
+      "La Rioja"
+    ],
+    "anos": [
+      2015,
+      2021
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
     ],
     "prioridad": "A"
   },
@@ -130,28 +685,7 @@
       "Geomorfología/Estructuras"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "A"
-  },
-  {
-    "muestra": "lepidolita",
-    "veces": 2,
-    "comunidades": [
-      "Cantabria",
-      "Galicia"
-    ],
-    "anos": [
-      2016,
-      2026
-    ],
-    "grupos": [
-      "Minerales"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
     ],
     "prioridad": "A"
   },
@@ -169,7 +703,6 @@
       "Hongos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
@@ -188,28 +721,7 @@
       "Árboles/arbustos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
-    ],
-    "prioridad": "A"
-  },
-  {
-    "muestra": "lunularia cruciata",
-    "veces": 2,
-    "comunidades": [
-      "Cantabria",
-      "Galicia"
-    ],
-    "anos": [
-      2016,
-      2026
-    ],
-    "grupos": [
-      "Briófitos"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
     ],
     "prioridad": "A"
   },
@@ -227,7 +739,6 @@
       "Minerales"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
@@ -246,7 +757,6 @@
       "Briófitos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
@@ -265,7 +775,6 @@
       "Mamíferos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
     ],
     "prioridad": "A"
@@ -284,48 +793,26 @@
       "Mamíferos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
   },
   {
-    "muestra": "osmunda regalis",
+    "muestra": "olivino",
     "veces": 2,
     "comunidades": [
-      "Cantabria",
-      "Galicia"
+      "Galicia",
+      "La Rioja"
     ],
     "anos": [
-      2015,
-      2016
+      2021,
+      2026
     ],
     "grupos": [
-      "Helechos"
+      "Minerales"
     ],
     "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "A"
-  },
-  {
-    "muestra": "pholas dactylus",
-    "veces": 2,
-    "comunidades": [
-      "Cantabria",
-      "Galicia"
-    ],
-    "anos": [
-      2015,
-      2016
-    ],
-    "grupos": [
-      "Moluscos"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
     ],
     "prioridad": "A"
   },
@@ -343,49 +830,2497 @@
       "Gimnospermas"
     ],
     "fuentes": [
-      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF",
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "A"
-  },
-  {
-    "muestra": "vipera seoanei",
-    "veces": 2,
-    "comunidades": [
-      "Cantabria",
-      "Galicia"
-    ],
-    "anos": [
-      2016,
-      2017
-    ],
-    "grupos": [
-      "Reptiles"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)",
       "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "A"
   },
   {
-    "muestra": "woodwardia radicans",
+    "muestra": "squilla mantis",
     "veces": 2,
     "comunidades": [
+      "Galicia",
+      "La Rioja"
+    ],
+    "anos": [
+      2021,
+      2024
+    ],
+    "grupos": [
+      "Crustáceos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "trachinus draco",
+    "veces": 2,
+    "comunidades": [
+      "Cantabria",
+      "La Rioja"
+    ],
+    "anos": [
+      2016,
+      2021
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "triturus marmoratus",
+    "veces": 2,
+    "comunidades": [
+      "Castilla y León",
       "Galicia"
     ],
     "anos": [
-      2017,
+      2026
+    ],
+    "grupos": [
+      "Anfibios"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "A"
+  },
+  {
+    "muestra": "Acanthocardia aculeata",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Actitis hypoleucos",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Aves"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Adiantum capillus-veneris",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
       2026
     ],
     "grupos": [
       "Helechos"
     ],
     "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)",
-      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
     ],
-    "prioridad": "A"
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Alnus glutinosa",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Annularia stellata",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Anomia ephippium",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Aplita",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Aporia crataegi",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Arca noae",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Argiope bruennichi",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Arácnidos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Asterias rubens",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Asterionella formosa",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Algas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Atropa belladonna",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Bacterias Gram positivas y Gram negativas",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Microorganismos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Balistes capriscus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Baritina",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Bauxita",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Betula pendula",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Bifurcaria bifurcata",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Algas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Blenda / Esfalerita acaramelada",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Bloque errático",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Geomorfología/Estructuras"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Briza media",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Buthus occitanus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Arácnidos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Calceola",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Caloplaca marina",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Líquenes"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Caprimulgus europaeus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Aves"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Cedrus libani",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Gimnospermas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Centaurea aspera",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Chalcides striatus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Chioglossa lusitanica",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Anfibios"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Chrysaora hysoscella",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Cnidarios"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Cicindela campestris",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Clathrus archeri",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Clavelina lepadiformis",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Tunicados"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Claviceps purpurea",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Clytus arietis",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Colias croceus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Colénquima",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Conos y bastones de la retina",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Convalaria majalis var. rosea",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Cuarcita",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Célula de Purkinje",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Célula de Schwann / Vaina de mielina",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Dasypogon diadema",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Desmosomas",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Diabasa",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Diceras bubalinum",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Didymograptus murchisoni",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Diorita",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Diploschistes muscorum",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Líquenes"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ebolavirus sp.",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Microorganismos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Echinaster sepositus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Echinocardium cordatum",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Engraulis encrasicolus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Epidalea calamita",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Anfibios"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Epitelio pseudoestratificado ciliado traqueal",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Erinaceus europaeus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Esquisto granatífero",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Esquisto micáceo",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Estibina",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Eunicella verrucosa",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Cnidarios"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Fomes fomentarius",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Fraxinus excelsior",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Fumaria officinalis",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Garrulus glandarius",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Aves"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Gelidium sesquipedale",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Algas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Giardia sp.",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Microorganismos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Gneis",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Gonepteryx cleopatra",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Graellsia isabellae",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Grimmia pulvinata",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Briófitos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Gryllotalpa gryllotalpa",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Haliotis tuberculata",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Helvella crispa",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Hexagonaria",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Huellas de Meles meles",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Jacinto de Compostela",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Juniperus oxycedrus",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Gimnospermas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Lacerta lepida / Timon lepidus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Laetiporus sulphureus",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Hongos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Lathraea clandestina",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Lepidodendron",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Lepidorhombus whiffiagonis",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Lissotriton helveticus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Anfibios"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Loligo vulgaris",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Macroglossum stellatarum",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Macroprotodon brevis",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Malpolon monspessulanus",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Reptiles"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Marcasita",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Marcasita cresta de gallo",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Marcasita en cresta de gallo",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Melitaea phoebe",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Micraster sp.",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Myrmeleon formicarius",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Neomys anomalus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Nummulites",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Oedipoda caerulescens",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ofita",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ophioderma longicaudum",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ophioglossum vulgatum",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Helechos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ophrys bombyliflora",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Padina pavonica",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Algas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Paracentrotus lividus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Paronychia argentea",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Peridotita / Dunita (Olivino)",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Rocas",
+      "Rocas/Minerales"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Perla marginata",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Phlomis lychnitis",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pholcus phalangioides",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Arácnidos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pieris rapae",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pinguicola grandiflora",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pirolusita",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Placa cribosa de floema",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Platycladus orientalis",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Gimnospermas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Plecotus austriacus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Mamíferos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pumita",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Rocas"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Pyrrhocoris apterus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Quiastolita / Andalucita",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Minerales"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Rhamnus alaternus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Rhizocarpon geographicum",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Líquenes"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Rhynchonella sp.",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Rumina decollata",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Ruscus aculeatus",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Árboles/arbustos"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sardina pilchardus",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Scolopax rusticola",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Aves"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sección axonema de cilio o flagelo",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sección estalactita",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Geomorfología/Estructuras"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sección tubo seminífero",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sección vasos conductores (xilema+floema)",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sideritis hyssopifolia",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Herbáceas"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Sinclinal colgado",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Geomorfología/Estructuras"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Solea solea",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Peces"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Spatangus purpureus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Equinodermos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Spongia officinalis",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2015
+    ],
+    "grupos": [
+      "Poríferos"
+    ],
+    "fuentes": [
+      "Enunciado oficial (PDF precege: EXAMEN-PRaCTICO-DE-CyLeon-2015.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Stigmaria sp.",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Fósiles"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Stomoxys calcitrans",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Insectos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Stramonita haemastoma",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Tafoni",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Geomorfología/Estructuras"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Tejido pancreático de Mus musculus",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Traqueidas",
+    "veces": 1,
+    "comunidades": [
+      "La Rioja"
+    ],
+    "anos": [
+      2021
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Rúbrica y soluciones visu y planta 2021 (PDF precege: Rubrica-y-soluciones-visu-y-planta.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Tricoma peltado de Olea europaea",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Citología/Histología"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Tritia reticulata",
+    "veces": 1,
+    "comunidades": [
+      "Cantabria"
+    ],
+    "anos": [
+      2024
+    ],
+    "grupos": [
+      "Moluscos"
+    ],
+    "fuentes": [
+      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Trypanosoma evansi",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Microorganismos"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
+  },
+  {
+    "muestra": "Velella velella",
+    "veces": 1,
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "anos": [
+      2026
+    ],
+    "grupos": [
+      "Cnidarios"
+    ],
+    "fuentes": [
+      "Reconstrucción academia (monograficosoposiciones.es: valladolid-2026-biologia-y-geologia-propuesta-de-visu-y-determinacion)"
+    ],
+    "prioridad": "B"
   },
   {
     "muestra": "accipiter gentilis",
@@ -728,23 +3663,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "arenicola marina",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Anélidos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "arenisca",
     "veces": 1,
     "comunidades": [
@@ -911,23 +3829,6 @@
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "asplenium trichomanes",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Helechos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
     ],
     "prioridad": "B"
   },
@@ -1204,23 +4105,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "briza minor",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Plantas vasculares"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "bubo bubo",
     "veces": 1,
     "comunidades": [
@@ -1357,23 +4241,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "capreolus capreolus",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Mamíferos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "carabus galicianus",
     "veces": 1,
     "comunidades": [
@@ -1387,23 +4254,6 @@
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "carcinus maenas",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2026
-    ],
-    "grupos": [
-      "Crustáceos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
     ],
     "prioridad": "B"
   },
@@ -1544,23 +4394,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "ceterach officinarum",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Helechos"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "chaetopterus variopedatus",
     "veces": 1,
     "comunidades": [
@@ -1571,23 +4404,6 @@
     ],
     "grupos": [
       "Anélidos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "chalcides bedriagai",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Reptiles"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
@@ -2105,23 +4921,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "cymbalaria muralis",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2017
-    ],
-    "grupos": [
-      "Herbáceas"
-    ],
-    "fuentes": [
-      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "cystopteris fragilis",
     "veces": 1,
     "comunidades": [
@@ -2254,23 +5053,6 @@
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "dictyota dichotoma",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Algas"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
     ],
     "prioridad": "B"
   },
@@ -2802,40 +5584,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "felimare cantabrica",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Moluscos"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "felis silvestris",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Mamíferos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "filón de seixo",
     "veces": 1,
     "comunidades": [
@@ -2849,23 +5597,6 @@
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "fistulina hepatica",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2017
-    ],
-    "grupos": [
-      "Hongos"
-    ],
-    "fuentes": [
-      "Solucionario (PDF precege: visu-oposiciones-galicia-2017) - HTML guardado como PDF"
     ],
     "prioridad": "B"
   },
@@ -3118,23 +5849,6 @@
     ],
     "grupos": [
       "Moluscos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "globicephala melas",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Mamíferos"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
@@ -3567,23 +6281,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "lacerta schreiberi",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Reptiles"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "lacerta viridis",
     "veces": 1,
     "comunidades": [
@@ -3594,23 +6291,6 @@
     ],
     "grupos": [
       "Reptiles"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "lagurus ovatus",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Herbáceas"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
@@ -4410,23 +7090,6 @@
     ],
     "grupos": [
       "Hongos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "olivino",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2026
-    ],
-    "grupos": [
-      "Minerales"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
@@ -5335,23 +7998,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "pórfido",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2024
-    ],
-    "grupos": [
-      "Rocas"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "quercus rubra",
     "veces": 1,
     "comunidades": [
@@ -5760,23 +8406,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "sorbus aria",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Plantas vasculares"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "sorbus aucuparia",
     "veces": 1,
     "comunidades": [
@@ -5828,23 +8457,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "spirograptus",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Fósiles"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "spirulina sp.",
     "veces": 1,
     "comunidades": [
@@ -5858,23 +8470,6 @@
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "squilla mantis",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2024
-    ],
-    "grupos": [
-      "Crustáceos"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-24-visu-_solucions.pdf)"
     ],
     "prioridad": "B"
   },
@@ -5906,23 +8501,6 @@
     ],
     "grupos": [
       "Citología/Histología"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "taxus baccata",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2015
-    ],
-    "grupos": [
-      "Gimnospermas"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: Galicia-2015-resultado-visu.pdf)"
@@ -6032,23 +8610,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "thaumetopoea pityocampa",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Artrópodos"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "thujopsis dolabrata",
     "veces": 1,
     "comunidades": [
@@ -6117,23 +8678,6 @@
     "prioridad": "B"
   },
   {
-    "muestra": "trachinus draco",
-    "veces": 1,
-    "comunidades": [
-      "Cantabria"
-    ],
-    "anos": [
-      2016
-    ],
-    "grupos": [
-      "Peces"
-    ],
-    "fuentes": [
-      "Solucionario extraoficial reconstruido (PDF precege: Visu-cantabria-2016.pdf + Monográficos Oposiciones)"
-    ],
-    "prioridad": "B"
-  },
-  {
     "muestra": "tradescantia fluminensis",
     "veces": 1,
     "comunidades": [
@@ -6178,23 +8722,6 @@
     ],
     "grupos": [
       "Citología/Histología"
-    ],
-    "fuentes": [
-      "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
-    ],
-    "prioridad": "B"
-  },
-  {
-    "muestra": "triturus marmoratus",
-    "veces": 1,
-    "comunidades": [
-      "Galicia"
-    ],
-    "anos": [
-      2026
-    ],
-    "grupos": [
-      "Anfibios"
     ],
     "fuentes": [
       "Solucionario oficial (PDF precege: examen-practico-galicia-opos-byg-26-visu_solucionario.pdf)"
