@@ -1,7 +1,20 @@
 {
   "fluorita": {
-    "url": "https://commons.wikimedia.org/wiki/File:Fluorite-Quartz-54392.jpg",
     "autor": "Robert M. Lavinsky",
-    "licencia": "CC BY-SA 3.0"
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fluorite-Quartz-54392.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fluorite-Quartz-54392.jpg"
+  },
+  "nebulosa-orion": {
+    "autor": "NASA/JPL (Hubble)",
+    "licencia": "Dominio publico (NASA)",
+    "enlace": "https://images.nasa.gov/details-PIA04227",
+    "url": "https://images.nasa.gov/details-PIA04227"
+  },
+  "papilio-machaon": {
+    "autor": "Fyodor Pudovikov",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/280989662",
+    "url": "https://www.inaturalist.org/photos/280989662"
   }
 }

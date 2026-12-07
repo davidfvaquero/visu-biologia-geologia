@@ -37,7 +37,7 @@ from PIL import Image, ImageOps
 LADO = 800          # lado mayor de la foto final
 KB = 80             # tamaño máximo objetivo, en KB
 MARGEN = 0.03       # margen transparente alrededor de la muestra (3 % del lado)
-CALIDAD_MAX = 92    # se baja de 2 en 2 hasta colar en KB
+CALIDAD_MAX = 98    # se baja de 2 en 2 hasta colar en KB (así se acerca al tope)
 CALIDAD_MIN = 30
 
 
@@ -148,11 +148,12 @@ def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
         if modo == "sin_fondo":
             from rembg import remove, new_session
             im = remove(im, session=new_session(modelo), post_process_mask=True)
-        else:
-            im = im.convert("RGBA")
+            if im.getchannel("A").getextrema()[1] == 0:
+                raise SystemExit("rembg no encontró la muestra (foto entera transparente): "
+                                 "prueba --modo recorte, --recorte, o descarta la foto.")
 
-        # 3. encuadre y tamaño ~LADO px
-        im = _encajar(im, lado)
+        # 3. encuadre y tamaño ~LADO px (con margen transparente solo si se quitó el fondo)
+        im = _encajar(im, lado, MARGEN if modo == "sin_fondo" else 0)
 
         # 4. webp del tamaño pedido
         destino = os.path.join(app, "img", f"{id_}.webp")
@@ -166,13 +167,14 @@ def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
         Image.alpha_composite(blanco, im).convert("RGB").save(
             os.path.join(app, "img", f"{id_}.vista.png"))
 
-    # 5. créditos: solo enlace + autor + licencia
+    # 5. créditos: la app lee {autor, licencia, enlace}; se repite como url
     ruta_cred = os.path.join(app, "creditos.json")
     datos = {}
     if os.path.exists(ruta_cred):
         with open(ruta_cred, encoding="utf-8") as f:
             datos = json.load(f)
-    datos[id_] = {"url": enlace or origen, "autor": autor, "licencia": licencia}
+    enl = enlace or origen
+    datos[id_] = {"autor": autor, "licencia": licencia, "enlace": enl, "url": enl}
     with open(ruta_cred, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(datos.items())), f, ensure_ascii=False, indent=2)
 
@@ -209,8 +211,9 @@ def _autotest():
     assert max(out.size) <= LADO, out.size
     assert os.path.getsize(destino) <= KB * 1024, os.path.getsize(destino)
     cred = json.load(open(os.path.join(tmp, "creditos.json")))
-    assert cred["prueba"] == {"url": "http://ejemplo.invalido/x",
-                              "autor": "tester", "licencia": "CC0"}, cred
+    assert cred["prueba"] == {"autor": "tester", "licencia": "CC0",
+                              "enlace": "http://ejemplo.invalido/x",
+                              "url": "http://ejemplo.invalido/x"}, cred
     print(f"AUTOTEST OK  {out.size} {os.path.getsize(destino)/1024:.1f} KB  "
           f"alfa 0-255  creditos.json OK")
 

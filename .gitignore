@@ -1,0 +1,2 @@
+# Vistas previas de depuración (se generan con --vista y se borran tras revisar)
+*.vista.png
