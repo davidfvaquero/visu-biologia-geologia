@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<title>VISU ROCAS Y MINERALES</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Vitrina de museo en penumbra: la pieza iluminada sobre fieltro verde y, debajo, su etiqueta de colección en cartulina.
+     Una columna en el móvil; en pantallas anchas, vitrina a la izquierda y etiqueta a la derecha. */
+  --sala: #0e1412;
+  --fieltro: #1a2521;
+  --luz: #283731;
+  --cartulina: #ece5d3;
+  --tinta: #231e18;
+  --tinta-suave: #675e50;
+  --laton: #b9a26c;
+  --texto: #e8e3d8;
+  --texto-suave: #9ea7a2;
+  --verde: #2b6640;
+  --ocre: #7d5a17;
+  --rojo: #9b3326;
+  --bien: #8fc9a2;
+  --mal: #e69c8a;
+  --serif: "Old Standard TT", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --vitrina-escribiendo: 220px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { background: var(--sala); color: var(--texto); font-family: var(--sans); font-size: 17px; line-height: 1.45; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body.con-zoom { overflow: hidden; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:disabled { cursor: default; opacity: .5; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--laton); outline-offset: 3px; }
+h1, h2, h3 { text-wrap: balance; }
+
+.app { max-width: 560px; margin: 0 auto; min-height: 100%; padding: 12px 16px 18px; display: flex; flex-direction: column; }
+.vista { display: flex; flex-direction: column; gap: 14px; flex: 1 1 auto; }
+
+/* ---------- elementos comunes ---------- */
+.enlace { background: none; border: 0; padding: 8px 2px; color: var(--texto-suave); font-size: .95rem; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(158, 167, 162, .45); }
+.enlace:hover { color: var(--texto); }
+.nota { margin: 0; color: var(--texto-suave); font-size: .95rem; }
+.boton-claro { background: var(--cartulina); color: var(--tinta); border: 0; border-radius: 4px; padding: 12px 18px; font-weight: 700; }
+.boton-borde { background: transparent; color: var(--texto); border: 1px solid rgba(232, 227, 216, .35); border-radius: 4px; padding: 11px 16px; }
+.boton-peligro { background: transparent; color: var(--mal); border: 1px solid rgba(230, 156, 138, .5); border-radius: 4px; padding: 10px 14px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+.vitrina { position: relative; display: block; width: 100%; border: 0; padding: 0; border-radius: 8px; overflow: hidden;
+  background: radial-gradient(125% 95% at 50% 36%, var(--luz) 0%, var(--fieltro) 64%);
+  box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .32), inset 0 1px 0 rgba(255, 255, 255, .06), 0 18px 40px -24px rgba(0, 0, 0, .8); }
+.vitrina::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: linear-gradient(112deg, transparent 0 38%, rgba(255, 255, 255, .035) 44%, transparent 50%), linear-gradient(180deg, rgba(255, 255, 255, .045), transparent 16%); }
+.mini { display: block; aspect-ratio: 4 / 3; padding: 8px; border-radius: 6px; background: radial-gradient(120% 100% at 50% 35%, var(--luz), var(--fieltro) 70%); box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .25); }
+.mini img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 6px 7px rgba(0, 0, 0, .55)); }
+.pips { display: inline-flex; gap: 3px; vertical-align: middle; }
+.pips i { width: 13px; height: 5px; border-radius: 1px; background: rgba(185, 162, 108, .22); }
+.pips i.on { background: var(--laton); }
+
+/* ---------- inicio ---------- */
+.vista-inicio { justify-content: center; gap: 22px; padding: 6px 0 10px; }
+.portada { display: grid; gap: 8px; }
+.marca:focus { outline: none; }
+.marca { font-family: var(--serif); font-weight: 700; font-size: clamp(2.6rem, 13vw, 3.6rem); letter-spacing: .06em; line-height: 1; margin: 0; }
+.marca span { display: block; margin-top: .3em; font-size: .4em; letter-spacing: .16em; color: var(--laton); }
+.lema { margin: 0; font-family: var(--serif); font-style: italic; color: var(--texto-suave); font-size: 1.08rem; }
+.coleccion { display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); gap: 8px; padding: 18px 14px; min-height: 150px; align-items: center; }
+button.coleccion { cursor: pointer; color: inherit; transition: box-shadow .15s ease; }
+button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), inset 0 1px 0 rgba(255, 255, 255, .06), 0 18px 40px -24px rgba(0, 0, 0, .8); }
+.coleccion .hueco { height: 112px; display: grid; place-items: center; }
+.coleccion-pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin-top: -8px; }
+.coleccion-pie .nota { flex: 1 1 190px; }
+.coleccion img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 9px 10px rgba(0, 0, 0, .55)); }
+.coleccion .vacia { grid-column: 1 / -1; text-align: center; color: var(--texto-suave); font-family: var(--serif); font-style: italic; }
+.pregunta { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; line-height: 1.2; margin: 0 0 12px; }
+.tandas-botones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.tandas-botones button { height: 74px; background: var(--cartulina); color: var(--tinta); border: 0; border-radius: 3px; font-family: var(--serif); font-weight: 700; font-size: 2rem; font-variant-numeric: lining-nums;
+  box-shadow: inset 0 0 0 4px var(--cartulina), inset 0 0 0 5px rgba(35, 30, 24, .5), 0 10px 22px -12px rgba(0, 0, 0, .9); transition: transform .12s ease; }
+.tandas-botones button:hover:not(:disabled) { transform: translateY(-2px); }
+.tandas-botones button:active:not(:disabled) { transform: translateY(1px); }
+.reglas { margin-top: 12px; font-size: .9rem; line-height: 1.4; }
+
+/* ---------- sesión ---------- */
+.vista-sesion { gap: 10px; }
+.barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 38px; }
+.contador { font-family: var(--serif); font-size: 1.1rem; color: var(--texto-suave); font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.contador b { color: var(--texto); }
+.progreso { height: 2px; background: rgba(185, 162, 108, .18); border-radius: 1px; overflow: hidden; flex: 0 0 auto; }
+.progreso span { display: block; height: 100%; width: 0; background: var(--laton); transition: width .35s ease; }
+.vitrina-pieza { flex: 1 1 auto; min-height: 210px; max-height: 64vh; cursor: zoom-in; }
+.con-ficha .vitrina-pieza { min-height: 170px; }
+.vitrina-pieza img { position: absolute; left: 6%; top: 7%; width: 88%; height: 84%; object-fit: contain; opacity: 0; transform: scale(.985);
+  filter: drop-shadow(0 14px 16px rgba(0, 0, 0, .55)) drop-shadow(0 2px 3px rgba(0, 0, 0, .4)); transition: opacity .3s ease, transform .35s ease; }
+.vitrina-pieza img.lista { opacity: 1; transform: none; }
+.vitrina-pieza .error-img { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; color: var(--texto-suave); font-family: var(--serif); font-style: italic; }
+.lupa { position: absolute; right: 10px; bottom: 10px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(14, 20, 18, .6); color: var(--texto-suave); box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .35); }
+.escribiendo .barra { display: none; }
+.escribiendo .vitrina-pieza { flex: 0 0 auto; height: var(--vitrina-escribiendo); min-height: 90px; }
+
+.etiqueta { flex: 0 0 auto; min-width: 0; background: var(--cartulina); color: var(--tinta); padding: 5px; border-radius: 3px; box-shadow: 0 1px 0 rgba(0, 0, 0, .5), 0 14px 30px -12px rgba(0, 0, 0, .75); }
+.etiqueta-in { border: 1.5px solid var(--tinta); box-shadow: inset 0 0 0 2.5px var(--cartulina), inset 0 0 0 3.5px rgba(35, 30, 24, .5); padding: 13px 15px 15px; }
+.etiqueta :focus-visible { outline-color: var(--tinta); }
+.etiqueta.agitar { animation: agitar .32s ease; }
+@keyframes agitar { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
+
+.preguntar { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 0; }
+.campo-cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 10px; }
+.rotulo { font-family: var(--serif); font-style: italic; color: var(--tinta-suave); font-size: 1rem; }
+.cabecera-derecha { display: inline-flex; align-items: center; gap: 12px; margin-left: auto; }
+.pista-boton { background: transparent; color: var(--ocre); border: 1px solid rgba(125, 90, 23, .6); border-radius: 999px; padding: 3px 12px 4px; font-size: .88rem; font-weight: 700; line-height: 1.25; white-space: nowrap; }
+.pista-boton:disabled { opacity: .4; }
+.agujeros { display: inline-flex; gap: 7px; }
+.agujeros i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--tinta); transition: background .2s ease; }
+.agujeros i.usado { background: var(--sala); border-color: var(--sala); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .7); }
+.agujeros i.pista { background: var(--ocre); border-color: var(--ocre); box-shadow: none; }
+.pistas { display: grid; gap: 4px; padding: 6px 10px 7px; border-left: 3px solid var(--ocre); background: rgba(125, 90, 23, .09); border-radius: 0 3px 3px 0; font-size: .9rem; line-height: 1.3; }
+.pistas p { margin: 0; }
+.pistas b { font-family: var(--serif); font-style: italic; color: var(--ocre); margin-right: .2em; }
+.campo { display: flex; gap: 8px; align-items: flex-end; }
+#respuesta { flex: 1 1 auto; width: 100%; min-width: 0; font-family: var(--serif); font-size: 1.35rem; color: var(--tinta); background: transparent; border: 0; border-bottom: 1.5px solid var(--tinta); border-radius: 0; padding: 6px 2px 5px; }
+#respuesta::placeholder { color: rgba(103, 94, 80, .7); font-style: italic; }
+#respuesta:focus { outline: none; box-shadow: 0 1.5px 0 0 var(--tinta); }
+.primario { background: var(--tinta); color: var(--cartulina); border: 0; border-radius: 4px; padding: 11px 16px; font-weight: 700; font-size: 1rem; white-space: nowrap; }
+.secundario { background: transparent; color: var(--tinta); border: 1px solid rgba(35, 30, 24, .45); border-radius: 4px; padding: 8px 14px; font-size: .95rem; white-space: nowrap; }
+.campo-pie { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 40px; }
+.mensaje { margin: 0; font-size: .95rem; line-height: 1.3; }
+.mensaje.error { color: var(--rojo); font-weight: 700; }
+.mensaje.aviso { color: var(--tinta-suave); }
+
+.ficha { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; }
+.ficha-cabecera { display: flex; justify-content: space-between; gap: 10px; font-family: var(--serif); font-style: italic; color: var(--tinta-suave); font-size: .95rem; }
+.inv { font-style: normal; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.ficha-titulo { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-bottom: 1px solid rgba(35, 30, 24, .3); padding-bottom: 7px; }
+.ficha-titulo h2 { font-family: var(--serif); font-weight: 700; font-size: 1.9rem; line-height: 1.05; margin: 0; }
+.ficha-titulo h2:focus { outline: none; }
+.sello { font-family: var(--serif); font-weight: 700; letter-spacing: .02em; font-size: .9rem; padding: 2px 9px 3px; border: 2px solid currentColor; border-radius: 4px; white-space: nowrap; transform: rotate(-4deg); opacity: .92; animation: sello .34s cubic-bezier(.2, .9, .3, 1.25) both; }
+.sello.bien { color: var(--verde); }
+.sello.medio { color: var(--ocre); }
+.sello.mal { color: var(--rojo); }
+@keyframes sello { from { transform: rotate(-4deg) scale(1.7); opacity: 0; } to { transform: rotate(-4deg) scale(1); opacity: .92; } }
+.respuestas { margin: 0; font-size: .9rem; color: var(--tinta-suave); }
+.datos { margin: 0; display: grid; gap: 6px; font-family: var(--serif); font-size: 1.02rem; line-height: 1.38; }
+.datos div { margin: 0; }
+.datos dt { display: inline; font-style: italic; color: var(--tinta-suave); margin-right: .25em; }
+.datos dd { display: inline; margin: 0; }
+.ficha-pie { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0 2px; position: sticky; bottom: 0; background: var(--cartulina); box-shadow: 0 -10px 12px -12px rgba(35, 30, 24, .45); }
+.nivel { font-size: .88rem; color: var(--tinta-suave); display: inline-flex; align-items: center; gap: 7px; }
+.etiqueta .pips i { background: rgba(35, 30, 24, .16); }
+.etiqueta .pips i.on { background: var(--tinta); }
+
+/* ---------- resumen ---------- */
+.cabecera-vista { display: grid; gap: 4px; }
+.cabecera-vista h2 { font-family: var(--serif); font-size: 2rem; line-height: 1.1; margin: 0; }
+.cabecera-vista h2:focus { outline: none; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.cifra { border-top: 1px solid rgba(185, 162, 108, .5); padding-top: 8px; display: grid; gap: 4px; }
+.cifra strong { font-family: var(--serif); font-size: 2.5rem; line-height: 1; font-variant-numeric: tabular-nums lining-nums; }
+.cifra.ok strong { color: var(--bien); }
+.cifra.ko strong { color: var(--mal); }
+.cifra span { color: var(--texto-suave); font-size: .9rem; line-height: 1.25; }
+.subtitulo { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.2rem; margin: 6px 0 10px; }
+.piezas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; }
+.piezas li { display: grid; gap: 5px; align-content: start; }
+.piezas b { font-family: var(--serif); font-size: 1.08rem; }
+.piezas span { color: var(--texto-suave); font-size: .86rem; line-height: 1.25; }
+
+/* ---------- estadísticas ---------- */
+.sync { display: flex; gap: 8px; align-items: baseline; }
+.sync::before { content: ""; flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: var(--texto-suave); transform: translateY(-1px); }
+.sync.cuenta::before { background: var(--bien); }
+.sync.sin-respuesta::before { background: var(--mal); }
+.tabla-est { list-style: none; margin: 0; padding: 0; display: grid; }
+.fila { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(232, 227, 216, .1); }
+.fila .mini { width: 64px; aspect-ratio: 1; padding: 6px; }
+.fila-nombre { display: grid; gap: 5px; font-family: var(--serif); font-size: 1.12rem; line-height: 1.15; }
+.fila-nombre small { font-family: var(--sans); font-size: .8rem; color: var(--texto-suave); display: inline-flex; gap: 8px; align-items: center; }
+.fila-cifras { text-align: right; display: grid; gap: 1px; }
+.fila-cifras strong { font-family: var(--serif); font-size: 1.4rem; line-height: 1.1; font-variant-numeric: tabular-nums lining-nums; }
+.fila-cifras small { color: var(--texto-suave); font-size: .8rem; }
+.reinicio { display: grid; gap: 10px; justify-items: start; padding-top: 6px; }
+.confirmar { border: 1px solid rgba(230, 156, 138, .45); border-radius: 6px; padding: 12px 14px; display: grid; gap: 10px; }
+.confirmar p { margin: 0; }
+
+/* ---------- la colección ---------- */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: transparent; color: var(--texto); border: 1px solid rgba(232, 227, 216, .3); border-radius: 999px; padding: 6px 14px 7px; font-size: .95rem; line-height: 1.2; }
+.chip span { margin-left: .4em; color: var(--texto-suave); font-variant-numeric: tabular-nums lining-nums; }
+.chip[aria-pressed="true"] { background: var(--cartulina); border-color: var(--cartulina); color: var(--tinta); font-weight: 700; }
+.chip[aria-pressed="true"] span { color: var(--tinta-suave); font-weight: 400; }
+.buscar { width: 100%; font: inherit; color: var(--texto); background: rgba(232, 227, 216, .06); border: 1px solid rgba(232, 227, 216, .25); border-radius: 6px; padding: 10px 12px; -webkit-appearance: none; appearance: none; }
+.buscar::placeholder { color: var(--texto-suave); }
+.buscar:focus { outline: none; border-color: var(--laton); }
+.grupos { display: grid; gap: 26px; }
+.grupo { display: grid; gap: 12px; }
+.grupo-titulo { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0; padding-bottom: 6px; border-bottom: 1px solid rgba(185, 162, 108, .35); font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 1.3rem; line-height: 1.2; }
+.grupo-titulo span { font-family: var(--sans); font-style: normal; font-size: .88rem; color: var(--texto-suave); }
+.vitrinas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px 12px; }
+.tarjeta { display: grid; gap: 7px; width: 100%; padding: 0; border: 0; background: none; color: var(--texto); text-align: left; }
+.tarjeta .mini { aspect-ratio: 1; padding: 10px; transition: box-shadow .15s ease; }
+.tarjeta:hover .mini { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .65); }
+.tarjeta-nombre { font-family: var(--serif); font-size: 1.1rem; line-height: 1.15; }
+.tarjeta .pips i { width: 11px; height: 4px; }
+.vista-muestra { gap: 10px; }
+.vista-muestra .vitrina-pieza { flex: 0 0 auto; height: min(46vh, 400px); min-height: 220px; }
+.estado-muestra { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; font-size: .88rem; color: var(--tinta-suave); }
+
+/* ---------- ampliación ---------- */
+.zoom { position: fixed; inset: 0; z-index: 10; background: #090d0b; display: flex; flex-direction: column; }
+.zoom-lienzo { position: relative; flex: 1 1 auto; overflow: hidden; touch-action: none; cursor: grab; }
+.zoom-lienzo img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 14px; object-fit: contain; transform-origin: center; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; }
+.zoom-ayuda { margin: 0; text-align: center; color: var(--texto-suave); font-size: .85rem; padding: 0 16px; }
+.zoom-barra { display: flex; justify-content: center; gap: 10px; padding: 12px 16px 18px; }
+.zoom-barra .redondo { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(232, 227, 216, .35); background: transparent; color: var(--texto); font-size: 1.5rem; line-height: 1; }
+
+@media (min-width: 900px) {
+  .app { max-width: 1120px; padding: 20px 28px 28px; }
+  .app[data-vista="inicio"], .app[data-vista="resumen"], .app[data-vista="estadisticas"] { max-width: 640px; }
+  .vista-sesion, .vista-muestra { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr); grid-template-rows: auto auto 1fr; column-gap: 28px; row-gap: 12px; align-items: start; }
+  .vista-muestra { grid-template-rows: auto 1fr; }
+  .vista-sesion .barra, .vista-sesion .progreso, .vista-muestra .barra { grid-column: 1 / -1; }
+  .vitrina-pieza { grid-row: 3; height: calc(100vh - 128px); min-height: 420px; max-height: none; }
+  .vista-muestra .vitrina-pieza { grid-row: 2; height: calc(100vh - 110px); min-height: 420px; }
+  .con-ficha .vitrina-pieza { min-height: 420px; }
+  .etiqueta { grid-row: 3; align-self: center; }
+  .vista-muestra .etiqueta { grid-row: 2; }
+  .vitrinas { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 20px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<div class="app" id="app" data-vista="inicio">
+
+  <section class="vista vista-inicio" id="v-inicio" aria-labelledby="marca">
+    <header class="portada">
+      <h1 class="marca" id="marca" tabindex="-1">VISU <span>ROCAS Y MINERALES</span></h1>
+      <p class="lema">Repaso de visu para la oposición de Biología y Geología</p>
+    </header>
+    <button type="button" class="vitrina coleccion" id="coleccion" aria-label="Ver la colección"></button>
+    <div class="coleccion-pie">
+      <p class="nota" id="coleccion-nota"></p>
+      <button type="button" class="boton-borde" id="ir-coleccion">Ver la colección</button>
+    </div>
+    <div role="group" aria-labelledby="tandas-titulo">
+      <h2 class="pregunta" id="tandas-titulo">¿Cuántas diapositivas quieres hacer?</h2>
+      <div class="tandas-botones">
+        <button type="button" id="tanda-20" data-n="20">20</button>
+        <button type="button" id="tanda-30" data-n="30">30</button>
+        <button type="button" id="tanda-40" data-n="40">40</button>
+        <button type="button" id="tanda-50" data-n="50">50</button>
+      </div>
+      <p class="nota reglas" id="reglas">Tienes 3 intentos por muestra y puedes pedir hasta 2 pistas, pero cada pista gasta un intento. En una sesión no se repite ninguna muestra hasta que han salido todas, y las que más fallas salen antes y más a menudo.</p>
+    </div>
+    <div><button type="button" class="enlace" id="ir-estadisticas">Mis estadísticas</button></div>
+  </section>
+
+  <section class="vista vista-sesion" id="v-sesion" hidden aria-label="Sesión de repaso">
+    <div class="barra">
+      <button type="button" class="enlace" id="terminar">Terminar</button>
+      <span class="contador" id="contador" aria-live="polite"></span>
+    </div>
+    <div class="progreso" aria-hidden="true"><span id="progreso"></span></div>
+    <button type="button" class="vitrina vitrina-pieza" id="vitrina" aria-label="Ampliar la imagen">
+      <img id="pieza" alt="Muestra que tienes que identificar" draggable="false">
+      <span class="error-img" id="error-img" hidden>No se ha podido cargar la imagen.</span>
+      <span class="lupa" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.2 15.2 20.5 20.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+    </button>
+    <article class="etiqueta" id="etiqueta">
+      <div class="etiqueta-in">
+        <form class="preguntar" id="preguntar" autocomplete="off" novalidate>
+          <div class="campo-cabecera">
+            <label class="rotulo" for="respuesta">Nombre de la muestra</label>
+            <span class="cabecera-derecha">
+              <button type="button" class="pista-boton" id="pedir-pista" aria-label="Pedir una pista (gasta un intento)" title="Pedir una pista (gasta un intento)">Pista</button>
+              <span class="agujeros" id="agujeros" role="img" aria-label="Intentos usados: 0 de 3"><i></i><i></i><i></i></span>
+            </span>
+          </div>
+          <div class="pistas" id="pistas" hidden aria-live="polite"></div>
+          <div class="campo">
+            <input id="respuesta" name="respuesta" type="text" size="1" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" placeholder="Escribe el nombre">
+            <button type="submit" class="primario" id="comprobar">Comprobar</button>
+          </div>
+          <div class="campo-pie">
+            <p class="mensaje" id="mensaje" aria-live="polite"></p>
+            <button type="button" class="secundario" id="nolose">No lo sé</button>
+          </div>
+        </form>
+        <section class="ficha" id="ficha" hidden>
+          <div class="ficha-cabecera"><span id="f-coleccion"></span><span class="inv" id="f-inv"></span></div>
+          <div class="ficha-titulo">
+            <h2 id="f-nombre" tabindex="-1"></h2>
+            <span class="sello" id="f-sello"></span>
+          </div>
+          <p class="respuestas" id="f-respuestas" hidden></p>
+          <dl class="datos" id="f-datos"></dl>
+          <div class="ficha-pie">
+            <button type="button" class="primario" id="siguiente">Siguiente</button>
+            <span class="nivel" id="f-nivel"></span>
+          </div>
+        </section>
+      </div>
+    </article>
+  </section>
+
+  <section class="vista vista-resumen" id="v-resumen" hidden aria-labelledby="r-titulo">
+    <header class="cabecera-vista">
+      <h2 id="r-titulo" tabindex="-1">Sesión terminada</h2>
+      <p class="nota" id="r-sub"></p>
+    </header>
+    <div class="cifras">
+      <div class="cifra ok"><strong id="r-primera">0</strong><span>a la primera</span></div>
+      <div class="cifra"><strong id="r-luego">0</strong><span>con más intentos</span></div>
+      <div class="cifra ko"><strong id="r-falladas">0</strong><span>no acertadas</span></div>
+    </div>
+    <div id="r-repasar-bloque">
+      <h3 class="subtitulo">Para repasar</h3>
+      <ul class="piezas" id="r-lista"></ul>
+    </div>
+    <p class="nota" id="r-perfecto" hidden>Todas a la primera. Ninguna muestra que repasar.</p>
+    <div class="acciones">
+      <button type="button" class="boton-claro" id="r-repasar">Repasar las falladas</button>
+      <button type="button" class="boton-borde" id="r-otra">Otra sesión</button>
+      <button type="button" class="enlace" id="r-estadisticas">Mis estadísticas</button>
+    </div>
+  </section>
+
+  <section class="vista vista-estadisticas" id="v-estadisticas" hidden aria-labelledby="e-titulo">
+    <div class="barra"><button type="button" class="enlace" id="e-volver">Volver</button></div>
+    <header class="cabecera-vista">
+      <h2 id="e-titulo" tabindex="-1">Mis estadísticas</h2>
+      <p class="nota sync" id="e-sync"></p>
+    </header>
+    <p class="nota" id="e-resumen"></p>
+    <ul class="tabla-est" id="e-lista"></ul>
+    <div class="reinicio">
+      <button type="button" class="boton-peligro" id="e-reiniciar">Reiniciar estadísticas</button>
+      <div class="confirmar" id="e-confirmar" hidden>
+        <p>Se borrarán el nivel y los aciertos de todas las muestras, también en tus otros dispositivos.</p>
+        <div class="acciones">
+          <button type="button" class="boton-peligro" id="e-si">Sí, reiniciar</button>
+          <button type="button" class="boton-borde" id="e-no">Cancelar</button>
+        </div>
+      </div>
+      <p class="nota" id="e-hecho" hidden>Estadísticas reiniciadas.</p>
+    </div>
+  </section>
+
+  <section class="vista vista-coleccion" id="v-coleccion" hidden aria-labelledby="c-titulo">
+    <div class="barra"><button type="button" class="enlace" id="c-volver">Volver</button></div>
+    <header class="cabecera-vista">
+      <h2 id="c-titulo" tabindex="-1">La colección</h2>
+      <p class="nota" id="c-nota"></p>
+    </header>
+    <div class="filtros" id="c-filtros" role="group" aria-label="Qué muestras ver"></div>
+    <input class="buscar" id="c-buscar" type="search" placeholder="Buscar por nombre" aria-label="Buscar por nombre" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="search">
+    <div class="grupos" id="c-grupos"></div>
+    <p class="nota" id="c-vacio" hidden>Ninguna muestra se llama así.</p>
+  </section>
+
+  <section class="vista vista-muestra" id="v-muestra" hidden aria-labelledby="m-nombre">
+    <div class="barra">
+      <button type="button" class="enlace" id="m-volver">Volver a la colección</button>
+      <span class="contador" id="m-pos"></span>
+    </div>
+    <button type="button" class="vitrina vitrina-pieza" id="m-vitrina" aria-label="Ampliar la imagen">
+      <img id="m-img" alt="" draggable="false">
+      <span class="error-img" id="m-error" hidden>No se ha podido cargar la imagen.</span>
+      <span class="lupa" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.2 15.2 20.5 20.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+    </button>
+    <article class="etiqueta" id="m-etiqueta">
+      <div class="etiqueta-in">
+        <section class="ficha">
+          <div class="ficha-cabecera"><span id="m-coleccion"></span><span class="inv" id="m-inv"></span></div>
+          <div class="ficha-titulo"><h2 id="m-nombre" tabindex="-1"></h2></div>
+          <p class="respuestas" id="m-alternativas" hidden></p>
+          <dl class="datos" id="m-datos"></dl>
+          <p class="estado-muestra" id="m-estado"></p>
+          <div class="ficha-pie">
+            <button type="button" class="secundario" id="m-anterior">Anterior</button>
+            <button type="button" class="primario" id="m-siguiente">Siguiente</button>
+          </div>
+        </section>
+      </div>
+    </article>
+  </section>
+</div>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <div class="zoom-lienzo" id="zoom-lienzo"><img id="zoom-img" alt="" draggable="false"></div>
+  <p class="zoom-ayuda" id="zoom-ayuda">Pellizca o toca dos veces para acercar.</p>
+  <div class="zoom-barra">
+    <button type="button" class="redondo" id="zoom-menos" aria-label="Alejar">&minus;</button>
+    <button type="button" class="redondo" id="zoom-mas" aria-label="Acercar">+</button>
+    <button type="button" class="boton-claro" id="zoom-cerrar">Cerrar</button>
+  </div>
+</div>
+
+<script src="deck.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const app = $("app");
+  const DECK = window.DECK || { titulo: "Muestras de visu", tarjetas: [] };
+  const MAX_INTENTOS = 3;
+  const MAX_PISTAS = 2; // cada pista gasta un intento y siempre queda al menos uno para responder
+
+  // ---------- colección ----------
+  function norm(s) {
+    return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ").trim()
+      .replace(/^(el|la|los|las|un|una|unos|unas|lo)\s+/, "").replace(/\s+/g, " ");
+  }
+  const TIPOS = {
+    "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"] },
+    "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"] },
+    "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"] },
+    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] }
+  };
+  const tarjetas = [];
+  const porId = new Map();
+  (DECK.tarjetas || []).forEach((t, i) => {
+    if (!t || !t.imagen || !t.nombre) return;
+    let id = String(t.id || String(t.imagen).split("/").pop().replace(/\.[^.]+$/, "")).trim() || "muestra-" + (i + 1);
+    if (porId.has(id)) id += "-" + (i + 1);
+    const tipo = norm(t.tipo).replace(/\s+/g, "-");
+    const c = {
+      id, inv: i + 1, tipo: TIPOS[tipo] ? tipo : null, imagen: String(t.imagen), nombre: String(t.nombre),
+      alternativas: Array.isArray(t.alternativas) ? t.alternativas.map(String) : [],
+      pistas: Array.isArray(t.pistas) ? t.pistas.map(String).filter((p) => p.trim()) : [],
+      info: Array.isArray(t.info) ? t.info.map(String) : []
+    };
+    c.grupo = grupoDe(c, t.grupo);
+    tarjetas.push(c);
+    porId.set(id, c);
+  });
+  // Grupo de la colección: las rocas, por su origen, que se deduce de la primera línea de la ficha (gana la palabra
+  // que sale antes: «roca organógena en el límite con el metamorfismo» es sedimentaria) o del campo opcional `grupo`.
+  function grupoDe(c, dado) {
+    if (!c.tipo) return "otra";
+    if (c.tipo !== "roca") return c.tipo;
+    const g = norm(dado);
+    if (g === "ignea" || g === "sedimentaria" || g === "metamorfica") return g;
+    const texto = norm(c.info[0]);
+    const claves = [
+      ["ignea", /\b(ignea|plutonica|volcanica|filoniana|ultrabasica|ultramafica|piroclast)/],
+      ["sedimentaria", /\b(sedimentaria|organogena|evaporita|detritica)/],
+      ["metamorfica", /\bmetamorf/]
+    ];
+    let mejor = "roca", pos = Infinity;
+    claves.forEach(([clave, re]) => { const m = re.exec(texto); if (m && m.index < pos) { pos = m.index; mejor = clave; } });
+    return mejor;
+  }
+  const aceptados = (c) => [c.nombre].concat(c.alternativas).map(norm).filter(Boolean);
+  // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
+  function pistasDe(c) {
+    const articulo = { "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo" };
+    const nombre = c.nombre.trim(), palabras = nombre.split(/\s+/);
+    const inicial = "Su nombre empieza por «" + nombre.charAt(0).toUpperCase() + "»";
+    const extra = [];
+    if (c.tipo) extra.push("Es " + articulo[c.tipo] + " de la " + TIPOS[c.tipo].coleccion.charAt(0).toLowerCase() + TIPOS[c.tipo].coleccion.slice(1) + ".");
+    extra.push(inicial + ".");
+    extra.push(inicial + (palabras.length > 1 ? " y tiene " + palabras.length + " palabras." : " y tiene " + nombre.length + " letras."));
+    return c.pistas.slice(0, MAX_PISTAS).concat(extra).slice(0, MAX_PISTAS);
+  }
+
+  // ---------- estadísticas (este navegador y, si se puede, la cuenta) ----------
+  const CLAVE = "visu-machine:estadisticas:v1";
+  const vacio = () => ({ v: 1, reinicio: 0, muestras: {} });
+  const num = (x) => (Number.isFinite(+x) && +x > 0 ? Math.floor(+x) : 0);
+  function sanear(o) {
+    const r = vacio();
+    if (!o || typeof o !== "object") return r;
+    r.reinicio = num(o.reinicio);
+    const ms = o.muestras && typeof o.muestras === "object" ? o.muestras : {};
+    for (const id of Object.keys(ms)) {
+      const m = ms[id];
+      if (!m || typeof m !== "object") continue;
+      r.muestras[id] = { nivel: Math.min(5, num(m.nivel)), vistas: num(m.vistas), primera: num(m.primera), luego: num(m.luego), falladas: num(m.falladas), t: num(m.t) };
+    }
+    return r;
+  }
+  function canon(e) {
+    const ms = {};
+    Object.keys(e.muestras).sort().forEach((k) => { ms[k] = e.muestras[k]; });
+    return JSON.stringify({ v: 1, reinicio: e.reinicio, muestras: ms });
+  }
+  function fusionar(a, b) {
+    const r = vacio();
+    r.reinicio = Math.max(a.reinicio, b.reinicio);
+    const ids = new Set(Object.keys(a.muestras).concat(Object.keys(b.muestras)));
+    ids.forEach((id) => {
+      const x = a.muestras[id], y = b.muestras[id];
+      const m = !x ? y : !y ? x : y.t > x.t ? y : x;
+      if (m && m.t > r.reinicio) r.muestras[id] = m;
+    });
+    return r;
+  }
+  function cargarLocal() {
+    try { const t = localStorage.getItem(CLAVE); if (t) return sanear(JSON.parse(t)); } catch (e) {}
+    return vacio();
+  }
+  function guardarLocal() { try { localStorage.setItem(CLAVE, canon(est)); } catch (e) {} }
+  let est = cargarLocal();
+  const dato = (id) => est.muestras[id] || { nivel: 0, vistas: 0, primera: 0, luego: 0, falladas: 0, t: 0 };
+  const nivel = (id) => dato(id).nivel;
+  // Prioridad de cada muestra en el sorteo: crece con la frecuencia de errores (cada «no acertada» cuenta 1 y cada
+  // acierto con más intentos o con pista, 0,5), suavizada para que una sola respuesta no lo decida todo, y un poco
+  // con el nivel. Nunca vista: 4,5; fallada siempre: 7–11; acertada siempre a la primera: 1–1,6.
+  function peso(id) {
+    const d = dato(id);
+    const e = (d.falladas + 0.5 * d.luego + 1) / (d.vistas + 2);
+    return (1 + 8 * e * e) * (1 + 0.1 * (5 - d.nivel));
+  }
+
+  function registrar(id, resultado) {
+    const m = Object.assign({}, dato(id));
+    m.vistas += 1;
+    if (resultado === "primera") { m.primera += 1; m.nivel = Math.min(5, m.nivel + 1); }
+    else if (resultado === "luego") { m.luego += 1; m.nivel = Math.max(0, m.nivel - 1); }
+    else { m.falladas += 1; m.nivel = 0; }
+    m.t = Math.max(Date.now(), dato(id).t + 1, est.reinicio + 1);
+    est.muestras[id] = m;
+    guardarLocal();
+    programarEscritura();
+  }
+  function reiniciar() {
+    est = vacio();
+    est.reinicio = Date.now();
+    guardarLocal();
+    programarEscritura();
+  }
+
+  const nube = { estado: "local", ref: null, remoto: null, escribiendo: false, pendiente: false, temporizador: 0 };
+  async function conectarNube() {
+    if (!window.claude || typeof window.claude.use !== "function") return;
+    nube.estado = "conectando"; pintarSync();
+    let db = null, usuario = null, uid = null;
+    try { [db, usuario] = await Promise.all([window.claude.use("db"), window.claude.use("user")]); } catch (e) {}
+    if (db && usuario && typeof usuario.id === "function") { try { uid = await usuario.id(); } catch (e) {} }
+    if (!db || !uid) { nube.estado = "local"; pintarSync(); return; }
+    try { nube.ref = db.collection("data/users/" + uid).doc("visu-machine"); } catch (e) { nube.estado = "local"; pintarSync(); return; }
+    const espera = setTimeout(() => { if (nube.estado === "conectando") { nube.estado = "sin-respuesta"; pintarSync(); } }, 10000);
+    nube.ref.onSnapshot((snap) => {
+      const remoto = snap.exists ? sanear(snap.data()) : vacio();
+      nube.remoto = canon(remoto);
+      est = fusionar(est, remoto);
+      guardarLocal();
+      if (!snap.metadata || !snap.metadata.fromCache) { clearTimeout(espera); nube.estado = "cuenta"; }
+      pintarSync();
+      refrescarDatos();
+      if (canon(est) !== nube.remoto) programarEscritura();
+    }, () => {
+      clearTimeout(espera);
+      nube.ref = null; nube.estado = "local";
+      pintarSync();
+    });
+  }
+  function programarEscritura() {
+    if (!nube.ref) return;
+    clearTimeout(nube.temporizador);
+    nube.temporizador = setTimeout(escribir, 700);
+  }
+  async function escribir() {
+    if (!nube.ref) return;
+    if (nube.escribiendo) { nube.pendiente = true; return; }
+    const cuerpo = canon(est);
+    if (cuerpo === nube.remoto) return;
+    nube.escribiendo = true;
+    try {
+      await nube.ref.set(JSON.parse(cuerpo));
+      nube.remoto = cuerpo;
+    } catch (e) {
+      const code = e && e.code;
+      if (code === "unavailable" || code === "resource_exhausted") setTimeout(programarEscritura, 1500 + Math.random() * 1500);
+      else { nube.ref = null; nube.estado = "local"; pintarSync(); }
+    } finally {
+      nube.escribiendo = false;
+      if (nube.pendiente) { nube.pendiente = false; programarEscritura(); }
+    }
+  }
+  function pintarSync() {
+    const el = $("e-sync");
+    const textos = {
+      "cuenta": "Se guardan en tu cuenta: las verás igual en el móvil y en el ordenador.",
+      "conectando": "Conectando con tu cuenta…",
+      "sin-respuesta": "Ahora no se puede llegar a tu cuenta. Se guardan en este navegador y se unirán al volver la conexión.",
+      "local": "Se guardan en este navegador."
+    };
+    el.textContent = textos[nube.estado] || textos.local;
+    el.className = "nota sync " + nube.estado;
+  }
+
+  // ---------- vistas ----------
+  let vista = "inicio", volverA = "inicio";
+  function mostrar(v, foco) {
+    vista = v;
+    ["inicio", "sesion", "resumen", "estadisticas", "coleccion", "muestra"].forEach((s) => { $("v-" + s).hidden = s !== v; });
+    app.dataset.vista = v;
+    app.classList.toggle("con-ficha", v === "sesion" && !!ses && ses.fase === "ficha");
+    window.scrollTo(0, 0);
+    if (foco) $(foco).focus({ preventScroll: true });
+  }
+  function refrescarDatos() {
+    if (vista === "estadisticas") pintarEstadisticas();
+    else if (vista === "inicio") pintarInicio();
+    else if (vista === "coleccion") actualizarPips();
+    else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) pintarEstadoMuestra(c); }
+  }
+  function pintarPips(n) {
+    const s = document.createElement("span");
+    s.className = "pips";
+    s.setAttribute("aria-hidden", "true");
+    for (let k = 0; k < 5; k++) { const i = document.createElement("i"); if (k < n) i.className = "on"; s.appendChild(i); }
+    return s;
+  }
+  function miniatura(c) {
+    const m = document.createElement("span");
+    m.className = "mini";
+    const img = document.createElement("img");
+    img.src = c.imagen; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+    m.appendChild(img);
+    return m;
+  }
+
+  function pintarInicio() {
+    const caja = $("coleccion");
+    caja.textContent = "";
+    tarjetas.slice(0, 8).forEach((c) => {
+      const f = document.createElement("span");
+      f.className = "hueco";
+      const img = document.createElement("img");
+      img.src = c.imagen; img.alt = ""; img.decoding = "async";
+      f.appendChild(img); caja.appendChild(f);
+    });
+    if (!tarjetas.length) { const p = document.createElement("span"); p.className = "vacia"; p.textContent = "La vitrina está vacía."; caja.appendChild(p); }
+    caja.disabled = $("ir-coleccion").disabled = !tarjetas.length;
+    const n = tarjetas.length, dominadas = tarjetas.filter((c) => nivel(c.id) >= 5).length;
+    let t = !n ? "Todavía no hay muestras en la colección." : n + (n === 1 ? " muestra" : " muestras") + " en la colección";
+    if (n > 8) t += ", 8 a la vista";
+    if (n) t += dominadas ? "; " + dominadas + (dominadas === 1 ? " dominada." : " dominadas.") : ".";
+    $("coleccion-nota").textContent = t;
+    document.querySelectorAll(".tandas-botones button").forEach((b) => { b.disabled = !n; });
+  }
+
+  // ---------- sesión ----------
+  let ses = null;
+  function barajar(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function sorteo(ids) {
+    let total = 0;
+    const pesos = ids.map((id) => { const w = peso(id); total += w; return w; });
+    let r = Math.random() * total;
+    for (let k = 0; k < ids.length; k++) { r -= pesos[k]; if (r < 0) return ids[k]; }
+    return ids[ids.length - 1];
+  }
+  // Por rondas: dentro de una sesión no se repite ninguna muestra hasta que han salido todas; entonces empieza
+  // otra ronda, evitando las últimas que han salido. En cada ronda, las que más fallas tienen más peso.
+  function elegir() {
+    const i = ses.historial.length;
+    if (ses.orden) return ses.orden[i];
+    if (!ses.restantes.length) ses.restantes = ses.pool.slice();
+    const k = Math.min(3, ses.pool.length - 1);
+    const recientes = new Set(k > 0 ? ses.historial.slice(-k) : []);
+    let cand = ses.restantes.filter((id) => !recientes.has(id));
+    if (!cand.length) cand = ses.restantes.filter((id) => id !== ses.historial[i - 1]);
+    if (!cand.length) cand = ses.restantes.slice();
+    const id = sorteo(cand);
+    ses.restantes.splice(ses.restantes.indexOf(id), 1);
+    return id;
+  }
+  function empezar(n, ids, modo) {
+    if (!ids.length) return;
+    ses = {
+      n, modo, pool: ids.slice(), orden: modo === "repaso" ? barajar(ids) : null, restantes: [],
+      historial: [], resultados: [], actual: null, siguiente: null,
+      intentos: 0, pistas: 0, usos: [], respuestas: [], fase: "preguntar", revelada: 0
+    };
+    ses.actual = elegir();
+    ses.historial.push(ses.actual);
+    mostrar("sesion");
+    pintarPregunta();
+    enfocarRespuesta();
+  }
+  function precargar(id) { const c = porId.get(id); if (c) { const im = new Image(); im.src = c.imagen; } }
+  function ponerImagen(c, revelada) {
+    const img = $("pieza");
+    img.alt = revelada ? c.nombre : "Muestra que tienes que identificar";
+    $("error-img").hidden = true;
+    if (img.getAttribute("src") !== c.imagen) {
+      img.classList.remove("lista");
+      img.src = c.imagen;
+      if (img.complete && img.naturalWidth) requestAnimationFrame(() => img.classList.add("lista"));
+    }
+  }
+  function decir(texto, tipo) { const m = $("mensaje"); m.textContent = texto || ""; m.className = "mensaje" + (tipo ? " " + tipo : ""); }
+  function pintarAgujeros() {
+    document.querySelectorAll("#agujeros i").forEach((h, k) => {
+      h.classList.toggle("usado", k < ses.intentos);
+      h.classList.toggle("pista", ses.usos[k] === "pista");
+    });
+    $("agujeros").setAttribute("aria-label", "Intentos usados: " + ses.intentos + " de " + MAX_INTENTOS + (ses.pistas ? " (" + ses.pistas + (ses.pistas === 1 ? " con pista)" : " con pistas)") : ""));
+  }
+  const puedePista = () => !!ses && ses.fase === "preguntar" && ses.pistas < MAX_PISTAS && MAX_INTENTOS - ses.intentos > 1;
+  function pintarPistas() {
+    const caja = $("pistas"), lista = pistasDe(porId.get(ses.actual));
+    caja.textContent = "";
+    for (let k = 0; k < ses.pistas; k++) {
+      const p = document.createElement("p");
+      const b = document.createElement("b"); b.textContent = "Pista " + (k + 1) + ".";
+      p.appendChild(b);
+      p.appendChild(document.createTextNode(" " + lista[k].replace(/(\d) (Ma|km|cm|mm|kg|°C|%)/g, "$1\u00a0$2")));
+      caja.appendChild(p);
+    }
+    caja.hidden = !ses.pistas;
+    $("pedir-pista").disabled = !puedePista();
+  }
+  function pintarContador() {
+    const pos = ses.historial.length;
+    $("contador").innerHTML = (ses.modo === "repaso" ? "Repaso " : "") + "<b>" + pos + "</b> / " + ses.n;
+  }
+  function pintarPregunta() {
+    const c = porId.get(ses.actual);
+    pintarContador();
+    $("progreso").style.width = ((ses.historial.length - 1) / ses.n) * 100 + "%";
+    app.classList.remove("con-ficha");
+    ponerImagen(c, false);
+    $("ficha").hidden = true;
+    $("preguntar").hidden = false;
+    $("respuesta").value = "";
+    decir("");
+    pintarAgujeros();
+    pintarPistas();
+  }
+  function enfocarRespuesta() { $("respuesta").focus({ preventScroll: true }); }
+
+  function comprobar(e) {
+    e.preventDefault();
+    if (!ses || ses.fase !== "preguntar") return;
+    const valor = $("respuesta").value;
+    const dado = norm(valor);
+    if (!dado) { decir("Escribe un nombre antes de comprobar.", "aviso"); enfocarRespuesta(); return; }
+    const c = porId.get(ses.actual);
+    if (aceptados(c).includes(dado)) { resolver(ses.intentos === 0 ? "primera" : "luego"); return; }
+    ses.intentos += 1;
+    ses.usos.push("fallo");
+    ses.respuestas.push(valor.trim());
+    const et = $("etiqueta"); et.classList.remove("agitar"); void et.offsetWidth; et.classList.add("agitar");
+    pintarAgujeros();
+    if (ses.intentos >= MAX_INTENTOS) { resolver("fallada"); return; }
+    $("pedir-pista").disabled = !puedePista();
+    const quedan = MAX_INTENTOS - ses.intentos;
+    decir("No es correcto. Te " + (quedan === 1 ? "queda 1 intento." : "quedan " + quedan + " intentos."), "error");
+    $("respuesta").select();
+  }
+  function pedirPista() {
+    if (!puedePista()) return;
+    // en el móvil, si el teclado estaba cerrado no se vuelve a abrir: así se ve la foto grande junto a la pista
+    const reenfocar = !tactil || document.activeElement === $("respuesta") || document.activeElement === $("pedir-pista");
+    ses.pistas += 1;
+    ses.intentos += 1;
+    ses.usos.push("pista");
+    pintarAgujeros();
+    pintarPistas();
+    const quedan = MAX_INTENTOS - ses.intentos;
+    decir("Pista " + ses.pistas + " de " + MAX_PISTAS + ": te " + (quedan === 1 ? "queda 1 intento." : "quedan " + quedan + " intentos."), "aviso");
+    if (reenfocar) enfocarRespuesta();
+    if (app.classList.contains("escribiendo")) ajustarVitrina(); // la etiqueta ha crecido: se encoge la vitrina
+    // si aun así no cabe todo, que se vean la pista y el campo
+    requestAnimationFrame(() => $("etiqueta").scrollIntoView({ block: "nearest" }));
+  }
+  function noLoSe() {
+    if (!ses || ses.fase !== "preguntar") return;
+    const v = $("respuesta").value.trim();
+    if (v) ses.respuestas.push(v);
+    resolver("fallada", true);
+  }
+  function resolver(resultado, rendido) {
+    const id = ses.actual;
+    const r = { id, resultado, intentos: ses.intentos, pistas: ses.pistas, respuestas: ses.respuestas.slice(), rendido: !!rendido };
+    ses.resultados.push(r);
+    registrar(id, resultado);
+    ses.fase = "ficha";
+    ses.revelada = performance.now();
+    ses.siguiente = ses.historial.length < ses.n ? elegir() : null;
+    if (ses.siguiente) precargar(ses.siguiente);
+    pintarFicha(r);
+  }
+  function pintarFicha(r) {
+    const c = porId.get(r.id);
+    const tipo = c.tipo ? TIPOS[c.tipo] : null;
+    $("f-coleccion").textContent = tipo ? tipo.coleccion : (DECK.titulo || "Colección");
+    $("f-inv").textContent = "Inv. " + String(c.inv).padStart(3, "0");
+    $("f-nombre").textContent = c.nombre;
+    const sello = $("f-sello");
+    sello.className = "sello";
+    void sello.offsetWidth;
+    if (r.resultado === "primera") { sello.classList.add("bien"); sello.textContent = "A la primera"; }
+    else if (r.resultado === "luego") {
+      sello.classList.add("medio");
+      sello.textContent = r.pistas ? (r.pistas === 1 ? "Con una pista" : "Con dos pistas") : r.intentos === 1 ? "Al segundo intento" : "Al tercer intento";
+    }
+    else { sello.classList.add("mal"); sello.textContent = "No identificada"; }
+    const resp = r.respuestas.filter(Boolean);
+    const notas = [];
+    if (resp.length) notas.push("Escribiste " + resp.map((x) => "«" + x + "»").join(", ") + ".");
+    if (r.pistas) notas.push(r.pistas === 1 ? "Pediste 1 pista." : "Pediste " + r.pistas + " pistas.");
+    $("f-respuestas").hidden = !notas.length;
+    $("f-respuestas").textContent = notas.join(" ");
+    pintarDatos($("f-datos"), c);
+    const nv = $("f-nivel");
+    nv.textContent = "";
+    nv.appendChild(pintarPips(nivel(c.id)));
+    nv.appendChild(document.createTextNode("Nivel " + nivel(c.id) + " de 5"));
+    $("siguiente").textContent = ses.siguiente ? "Siguiente" : "Ver el resultado";
+    $("preguntar").hidden = true;
+    $("ficha").hidden = false;
+    app.classList.add("con-ficha");
+    ponerImagen(c, true);
+    $("progreso").style.width = (ses.historial.length / ses.n) * 100 + "%";
+    $("respuesta").blur();
+    $("siguiente").focus({ preventScroll: true });
+  }
+  function siguiente() {
+    if (!ses || ses.fase !== "ficha") return;
+    if (performance.now() - ses.revelada < 350) return;
+    if (!ses.siguiente) { terminar(); return; }
+    ses.actual = ses.siguiente;
+    ses.siguiente = null;
+    ses.historial.push(ses.actual);
+    ses.intentos = 0;
+    ses.pistas = 0;
+    ses.usos = [];
+    ses.respuestas = [];
+    ses.fase = "preguntar";
+    pintarPregunta();
+    enfocarRespuesta();
+  }
+  function terminar() {
+    if (!ses) return;
+    ses.fase = "fin";
+    $("respuesta").blur();
+    pintarResumen();
+    mostrar("resumen", "r-titulo");
+  }
+
+  // ---------- resumen ----------
+  function pintarResumen() {
+    const res = ses.resultados;
+    const cuenta = (k) => res.filter((r) => r.resultado === k).length;
+    $("r-titulo").textContent = ses.modo === "repaso" ? "Repaso terminado" : "Sesión terminada";
+    $("r-sub").textContent = res.length === 1 ? "1 diapositiva respondida." : res.length + " diapositivas respondidas.";
+    $("r-primera").textContent = cuenta("primera");
+    $("r-luego").textContent = cuenta("luego");
+    $("r-falladas").textContent = cuenta("fallada");
+    const porRepasar = [], detalle = new Map();
+    res.forEach((r) => {
+      if (r.resultado === "primera") return;
+      if (!detalle.has(r.id)) { detalle.set(r.id, { fallada: 0, luego: 0, pistas: 0 }); porRepasar.push(r.id); }
+      detalle.get(r.id)[r.resultado] += 1;
+      detalle.get(r.id).pistas += r.pistas || 0;
+    });
+    const lista = $("r-lista");
+    lista.textContent = "";
+    porRepasar.forEach((id) => {
+      const c = porId.get(id), d = detalle.get(id);
+      const li = document.createElement("li");
+      li.appendChild(miniatura(c));
+      const b = document.createElement("b"); b.textContent = c.nombre; li.appendChild(b);
+      const s = document.createElement("span");
+      const partes = [];
+      if (d.fallada) partes.push(d.fallada === 1 ? "No acertada 1 vez" : "No acertada " + d.fallada + " veces");
+      if (d.luego) partes.push(d.luego === 1 ? "acertada con más intentos 1 vez" : "acertada con más intentos " + d.luego + " veces");
+      let texto = partes.join(" y ");
+      if (d.pistas) texto += d.pistas === 1 ? ", con 1 pista" : ", con " + d.pistas + " pistas";
+      s.textContent = texto.charAt(0).toUpperCase() + texto.slice(1) + ".";
+      li.appendChild(s);
+      lista.appendChild(li);
+    });
+    ses.porRepasar = porRepasar;
+    $("r-repasar-bloque").hidden = !porRepasar.length;
+    $("r-repasar").hidden = !porRepasar.length;
+    $("r-perfecto").hidden = !(res.length && !porRepasar.length);
+  }
+
+  // ---------- mis estadísticas ----------
+  function pintarEstadisticas() {
+    pintarSync();
+    const filas = tarjetas.map((c) => {
+      const d = dato(c.id);
+      return { c, d, pct: d.vistas ? Math.round(((d.primera + d.luego) / d.vistas) * 100) : -1 };
+    });
+    // mismo orden que la prioridad del sorteo: arriba, las que más fallas (y que más te van a salir)
+    filas.forEach((f) => { f.peso = peso(f.c.id); });
+    filas.sort((a, b) => b.peso - a.peso || b.d.vistas - a.d.vistas || a.c.nombre.localeCompare(b.c.nombre, "es"));
+    const lista = $("e-lista");
+    lista.textContent = "";
+    filas.forEach(({ c, d, pct }) => {
+      const li = document.createElement("li"); li.className = "fila";
+      li.appendChild(miniatura(c));
+      const nom = document.createElement("span"); nom.className = "fila-nombre";
+      nom.appendChild(document.createTextNode(c.nombre));
+      const sm = document.createElement("small");
+      sm.appendChild(pintarPips(d.nivel));
+      sm.appendChild(document.createTextNode("Nivel " + d.nivel + " de 5"));
+      nom.appendChild(sm);
+      li.appendChild(nom);
+      const cif = document.createElement("span"); cif.className = "fila-cifras";
+      const st = document.createElement("strong"); st.textContent = pct < 0 ? "—" : pct + " %";
+      const sm2 = document.createElement("small");
+      const ac = d.primera + d.luego;
+      sm2.textContent = d.vistas ? ac + " de " + d.vistas + (ac === 1 ? " acertada" : " acertadas") : "sin ver";
+      cif.appendChild(st); cif.appendChild(sm2);
+      li.appendChild(cif);
+      lista.appendChild(li);
+    });
+    const vistas = filas.reduce((s, f) => s + f.d.vistas, 0);
+    const media = tarjetas.length ? filas.reduce((s, f) => s + f.d.nivel, 0) / tarjetas.length : 0;
+    $("e-resumen").textContent = !tarjetas.length ? "Todavía no hay muestras en la colección."
+      : vistas ? "Nivel medio " + media.toFixed(1).replace(".", ",") + " de 5. Arriba, las que más fallas: son las que más te van a salir."
+      : "Todavía no has respondido ninguna muestra.";
+  }
+  function abrirEstadisticas() {
+    volverA = vista === "estadisticas" ? volverA : vista;
+    $("e-confirmar").hidden = true;
+    $("e-hecho").hidden = true;
+    $("e-reiniciar").hidden = false;
+    pintarEstadisticas();
+    mostrar("estadisticas", "e-titulo");
+  }
+
+  // ---------- las 6 líneas de una ficha (test y colección) ----------
+  function pintarDatos(dl, c) {
+    const tipo = c.tipo ? TIPOS[c.tipo] : null;
+    dl.textContent = "";
+    c.info.slice(0, 6).forEach((linea, k) => {
+      const fila = document.createElement("div");
+      if (tipo && tipo.campos[k]) { const dt = document.createElement("dt"); dt.textContent = tipo.campos[k] + "."; fila.appendChild(dt); }
+      const dd = document.createElement("dd"); dd.textContent = linea.replace(/(\d) (Ma|km|cm|mm|kg|°C|%)/g, "$1\u00a0$2"); fila.appendChild(dd);
+      dl.appendChild(fila);
+    });
+    dl.hidden = !c.info.length;
+  }
+  const enumerar = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1]);
+
+  // ---------- la colección: todas las muestras, por grupos, con su ficha ----------
+  const GRUPOS = [
+    ["ignea", "Rocas ígneas"], ["sedimentaria", "Rocas sedimentarias"], ["metamorfica", "Rocas metamórficas"], ["roca", "Otras rocas"],
+    ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"], ["otra", "Otras muestras"]
+  ];
+  const FILTROS = [["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"]];
+  const NOMBRES_TIPO = [["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"], ["ser-vivo", "ser vivo", "seres vivos"]];
+  const col = { tipo: "", q: "", lista: [], pos: 0, scroll: 0 };
+  const cuantas = (tipo) => tarjetas.filter((c) => c.tipo === tipo).length;
+  function abrirColeccion() {
+    col.tipo = ""; col.q = ""; $("c-buscar").value = "";
+    const n = tarjetas.length;
+    const partes = NOMBRES_TIPO.map(([t, uno, varios]) => { const k = cuantas(t); return k ? k + " " + (k === 1 ? uno : varios) : ""; }).filter(Boolean);
+    $("c-nota").textContent = !n ? "Todavía no hay muestras en la colección."
+      : n + (n === 1 ? " muestra" : " muestras") + (partes.length ? ": " + enumerar(partes) : "") + ". Toca una para ver su ficha.";
+    const caja = $("c-filtros");
+    caja.textContent = "";
+    FILTROS.forEach(([tipo, nombre]) => {
+      const k = tipo ? cuantas(tipo) : n;
+      if (tipo && !k) return;
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.dataset.tipo = tipo;
+      b.setAttribute("aria-pressed", String(tipo === col.tipo));
+      b.textContent = nombre;
+      const s = document.createElement("span"); s.textContent = k; b.appendChild(s);
+      caja.appendChild(b);
+    });
+    pintarGrupos();
+    mostrar("coleccion", "c-titulo");
+  }
+  function pintarGrupos() {
+    const q = norm(col.q);
+    const visibles = tarjetas.filter((c) => (!col.tipo || c.tipo === col.tipo) && (!q || [c.nombre].concat(c.alternativas).some((x) => norm(x).includes(q))));
+    const cont = $("c-grupos");
+    cont.textContent = "";
+    col.lista = [];
+    GRUPOS.forEach(([clave, titulo]) => {
+      const items = visibles.filter((c) => c.grupo === clave).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+      if (!items.length) return;
+      const sec = document.createElement("section"); sec.className = "grupo";
+      const h = document.createElement("h3"); h.className = "grupo-titulo"; h.textContent = titulo;
+      const s = document.createElement("span"); s.textContent = items.length; h.appendChild(s);
+      sec.appendChild(h);
+      const ul = document.createElement("ul"); ul.className = "vitrinas";
+      items.forEach((c) => {
+        col.lista.push(c.id);
+        const li = document.createElement("li");
+        const b = document.createElement("button"); b.type = "button"; b.className = "tarjeta"; b.dataset.id = c.id;
+        b.appendChild(miniatura(c));
+        const nm = document.createElement("span"); nm.className = "tarjeta-nombre"; nm.textContent = c.nombre; b.appendChild(nm);
+        b.appendChild(pintarPips(nivel(c.id)));
+        li.appendChild(b); ul.appendChild(li);
+      });
+      sec.appendChild(ul); cont.appendChild(sec);
+    });
+    $("c-vacio").hidden = !!visibles.length || !tarjetas.length;
+  }
+  function actualizarPips() {
+    document.querySelectorAll("#c-grupos .tarjeta").forEach((b) => {
+      const v = nivel(b.dataset.id);
+      b.querySelectorAll(".pips i").forEach((i, k) => i.classList.toggle("on", k < v));
+    });
+  }
+  function abrirMuestra(id) {
+    col.scroll = window.scrollY;
+    col.pos = Math.max(0, col.lista.indexOf(id));
+    mostrar("muestra");
+    pintarMuestra();
+    $("m-nombre").focus({ preventScroll: true });
+  }
+  function pintarMuestra() {
+    const c = porId.get(col.lista[col.pos]);
+    if (!c) return;
+    $("m-pos").innerHTML = "<b>" + (col.pos + 1) + "</b> / " + col.lista.length;
+    const img = $("m-img");
+    img.alt = c.nombre;
+    $("m-error").hidden = true;
+    if (img.getAttribute("src") !== c.imagen) {
+      img.classList.remove("lista");
+      img.src = c.imagen;
+      if (img.complete && img.naturalWidth) requestAnimationFrame(() => img.classList.add("lista"));
+    }
+    $("m-coleccion").textContent = c.tipo ? TIPOS[c.tipo].coleccion : (DECK.titulo || "Colección");
+    $("m-inv").textContent = "Inv. " + String(c.inv).padStart(3, "0");
+    $("m-nombre").textContent = c.nombre;
+    const otros = otrosNombres(c);
+    $("m-alternativas").hidden = !otros.length;
+    $("m-alternativas").textContent = otros.length ? "Otros nombres: " + enumerar(otros) + "." : "";
+    pintarDatos($("m-datos"), c);
+    pintarEstadoMuestra(c);
+    $("m-anterior").disabled = $("m-siguiente").disabled = col.lista.length < 2;
+    if (col.lista.length > 1) precargar(col.lista[(col.pos + 1) % col.lista.length]);
+    window.scrollTo(0, 0);
+  }
+  // De las respuestas aceptadas, solo los nombres de verdad distintos: fuera plurales, grafías (ph/f, letras dobles)
+  // y variedades que contienen el nombre («Basalto olivínico»).
+  function esqueleto(s) {
+    return norm(s).replace(/ph/g, "f").replace(/([a-z])\1+/g, "$1").split(" ").map((w) => {
+      for (let p = ""; p !== w;) { p = w; if (w.length > 4) w = /[lnrdzjs]es$/.test(w) ? w.slice(0, -2) : w.endsWith("s") ? w.slice(0, -1) : w; }
+      return w;
+    }).join(" ");
+  }
+  function distancia(a, b) {
+    const f = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      let diag = f[0]; f[0] = i;
+      for (let j = 1; j <= b.length; j++) { const t = f[j]; f[j] = Math.min(f[j] + 1, f[j - 1] + 1, diag + (a[i - 1] === b[j - 1] ? 0 : 1)); diag = t; }
+    }
+    return f[b.length];
+  }
+  function otrosNombres(c) {
+    const vistos = [esqueleto(c.nombre)], r = [];
+    c.alternativas.forEach((a) => {
+      const e = esqueleto(a);
+      if (!e || vistos.some((v) => v === e || v.includes(e) || e.includes(v) || distancia(v, e) <= 1)) return;
+      vistos.push(e); r.push(a);
+    });
+    return r;
+  }
+  function pintarEstadoMuestra(c) {
+    const d = dato(c.id), p = $("m-estado");
+    p.textContent = "";
+    if (!d.vistas) { p.textContent = "Todavía no ha salido en tus tests."; return; }
+    const ac = d.primera + d.luego;
+    p.appendChild(pintarPips(d.nivel));
+    p.appendChild(document.createTextNode("Nivel " + d.nivel + " de 5 · acertada " + ac + " de " + d.vistas + (d.vistas === 1 ? " vez" : " veces")));
+  }
+  function moverMuestra(paso) {
+    if (col.lista.length < 2) return;
+    col.pos = (col.pos + paso + col.lista.length) % col.lista.length;
+    pintarMuestra();
+  }
+  function volverColeccion() {
+    const id = col.lista[col.pos];
+    mostrar("coleccion");
+    window.scrollTo(0, col.scroll);
+    const b = Array.from(document.querySelectorAll("#c-grupos .tarjeta")).find((x) => x.dataset.id === id);
+    if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: "nearest" }); }
+  }
+
+  // ---------- teclado del móvil ----------
+  const tactil = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+  let altoBase = window.innerHeight;
+  function ajustarVitrina() {
+    const vv = window.visualViewport;
+    let h = Math.round(altoBase * 0.3);
+    if (vv && vv.height < altoBase * 0.85) h = Math.round(vv.height - $("etiqueta").getBoundingClientRect().height - 36);
+    h = Math.max(ses && ses.pistas ? 96 : 130, Math.min(h, Math.round(altoBase * 0.5)));
+    app.style.setProperty("--vitrina-escribiendo", h + "px");
+  }
+  window.addEventListener("resize", () => { if (app.classList.contains("escribiendo")) ajustarVitrina(); else altoBase = window.innerHeight; });
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", () => { if (app.classList.contains("escribiendo")) ajustarVitrina(); });
+  $("respuesta").addEventListener("focus", () => { if (!tactil) return; app.classList.add("escribiendo"); ajustarVitrina(); });
+  $("respuesta").addEventListener("blur", () => { app.classList.remove("escribiendo"); });
+  // los botones de la etiqueta no le quitan el foco al campo: el teclado no se cierra ni la página salta
+  ["comprobar", "nolose", "pedir-pista"].forEach((id) => $(id).addEventListener("mousedown", (e) => e.preventDefault()));
+
+  // ---------- ampliación ----------
+  const zoom = { s: 1, x: 0, y: 0, punteros: new Map(), inicio: null, movido: false, ultimoToque: 0 };
+  const lienzo = $("zoom-lienzo"), zimg = $("zoom-img");
+  function centro() { const r = lienzo.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height }; }
+  function aplicarZoom() {
+    const c = centro();
+    const mx = ((zoom.s - 1) * c.w) / 2, my = ((zoom.s - 1) * c.h) / 2;
+    zoom.x = Math.max(-mx, Math.min(mx, zoom.x));
+    zoom.y = Math.max(-my, Math.min(my, zoom.y));
+    zimg.style.transform = "translate(" + zoom.x + "px, " + zoom.y + "px) scale(" + zoom.s + ")";
+    lienzo.style.cursor = zoom.s > 1 ? "grab" : "zoom-in";
+  }
+  function zoomEn(px, py, nueva) {
+    nueva = Math.max(1, Math.min(6, nueva));
+    const k = nueva / zoom.s;
+    zoom.x = px - (px - zoom.x) * k;
+    zoom.y = py - (py - zoom.y) * k;
+    zoom.s = nueva;
+    aplicarZoom();
+  }
+  function gesto() {
+    const ps = Array.from(zoom.punteros.values());
+    if (!ps.length) return null;
+    const n = Math.min(ps.length, 2);
+    const mx = (ps[0].x + (n === 2 ? ps[1].x : ps[0].x)) / 2, my = (ps[0].y + (n === 2 ? ps[1].y : ps[0].y)) / 2;
+    const d = n === 2 ? Math.hypot(ps[0].x - ps[1].x, ps[0].y - ps[1].y) || 1 : 1;
+    return { n, mx, my, d, s: zoom.s, x: zoom.x, y: zoom.y };
+  }
+  lienzo.addEventListener("pointerdown", (e) => {
+    try { lienzo.setPointerCapture(e.pointerId); } catch (err) {}
+    zoom.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    zoom.inicio = gesto();
+    if (zoom.punteros.size === 1) zoom.movido = false;
+  });
+  lienzo.addEventListener("pointermove", (e) => {
+    if (!zoom.punteros.has(e.pointerId)) return;
+    zoom.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const g = gesto(), i = zoom.inicio;
+    if (!g || !i || g.n !== i.n) return;
+    const c = centro();
+    if (g.n === 2) {
+      const s = Math.max(1, Math.min(6, (i.s * g.d) / i.d));
+      zoom.x = g.mx - c.x - (s * (i.mx - c.x - i.x)) / i.s;
+      zoom.y = g.my - c.y - (s * (i.my - c.y - i.y)) / i.s;
+      zoom.s = s;
+      zoom.movido = true;
+      aplicarZoom();
+    } else {
+      const dx = g.mx - i.mx, dy = g.my - i.my;
+      if (Math.abs(dx) + Math.abs(dy) > 6) zoom.movido = true;
+      if (zoom.s > 1) { zoom.x = i.x + dx; zoom.y = i.y + dy; aplicarZoom(); }
+    }
+  });
+  function soltar(e) {
+    const eraToque = e.type === "pointerup" && !zoom.movido && zoom.punteros.size === 1;
+    zoom.punteros.delete(e.pointerId);
+    zoom.inicio = gesto();
+    if (!eraToque) return;
+    const ahora = performance.now();
+    if (ahora - zoom.ultimoToque < 320) {
+      const c = centro();
+      if (zoom.s > 1.05) { zoom.s = 1; zoom.x = 0; zoom.y = 0; aplicarZoom(); }
+      else zoomEn(e.clientX - c.x, e.clientY - c.y, 2.5);
+      zoom.ultimoToque = 0;
+    } else zoom.ultimoToque = ahora;
+  }
+  lienzo.addEventListener("pointerup", soltar);
+  lienzo.addEventListener("pointercancel", soltar);
+  lienzo.addEventListener("wheel", (e) => { e.preventDefault(); const c = centro(); zoomEn(e.clientX - c.x, e.clientY - c.y, zoom.s * Math.exp(-e.deltaY * 0.0015)); }, { passive: false });
+  function abrirZoom(fuente) {
+    const img = fuente && fuente.tagName === "IMG" ? fuente : $("pieza");
+    if (!img.getAttribute("src")) return;
+    $("respuesta").blur();
+    zimg.src = img.getAttribute("src");
+    zimg.alt = img.alt;
+    $("zoom-ayuda").textContent = tactil ? "Pellizca o toca dos veces para acercar." : "Usa la rueda o haz doble clic para acercar.";
+    $("zoom").hidden = false;
+    document.body.classList.add("con-zoom");
+    zoom.s = 1; zoom.x = 0; zoom.y = 0; zoom.punteros.clear();
+    aplicarZoom();
+    $("zoom-cerrar").focus({ preventScroll: true });
+  }
+  function cerrarZoom() {
+    $("zoom").hidden = true;
+    document.body.classList.remove("con-zoom");
+    if (vista === "muestra") $("m-vitrina").focus({ preventScroll: true });
+    else if (ses && ses.fase === "preguntar") enfocarRespuesta();
+    else if (ses && ses.fase === "ficha") $("siguiente").focus({ preventScroll: true });
+    else $("vitrina").focus({ preventScroll: true });
+  }
+
+  // ---------- eventos ----------
+  document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, tarjetas.map((c) => c.id), "normal")));
+  $("ir-estadisticas").addEventListener("click", abrirEstadisticas);
+  $("preguntar").addEventListener("submit", comprobar);
+  $("respuesta").addEventListener("input", () => { if ($("mensaje").classList.contains("aviso")) decir(""); });
+  $("nolose").addEventListener("click", noLoSe);
+  $("pedir-pista").addEventListener("click", pedirPista);
+  $("siguiente").addEventListener("click", siguiente);
+  $("vitrina").addEventListener("click", () => abrirZoom($("pieza")));
+  $("coleccion").addEventListener("click", abrirColeccion);
+  $("ir-coleccion").addEventListener("click", abrirColeccion);
+  $("c-volver").addEventListener("click", () => { pintarInicio(); mostrar("inicio", "marca"); });
+  $("c-filtros").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    col.tipo = b.dataset.tipo;
+    document.querySelectorAll("#c-filtros .chip").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    pintarGrupos();
+  });
+  $("c-buscar").addEventListener("input", () => { col.q = $("c-buscar").value; pintarGrupos(); });
+  $("c-buscar").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("c-buscar").blur(); } });
+  $("c-grupos").addEventListener("click", (e) => { const b = e.target.closest(".tarjeta"); if (b) abrirMuestra(b.dataset.id); });
+  $("m-volver").addEventListener("click", volverColeccion);
+  $("m-anterior").addEventListener("click", () => moverMuestra(-1));
+  $("m-siguiente").addEventListener("click", () => moverMuestra(1));
+  $("m-vitrina").addEventListener("click", () => abrirZoom($("m-img")));
+  $("m-img").addEventListener("load", () => $("m-img").classList.add("lista"));
+  $("m-img").addEventListener("error", () => { $("m-error").hidden = false; });
+  $("pieza").addEventListener("load", () => $("pieza").classList.add("lista"));
+  $("pieza").addEventListener("error", () => { $("error-img").hidden = false; });
+  let terminarArmado = 0;
+  $("terminar").addEventListener("click", () => {
+    if (Date.now() - terminarArmado < 3000) { terminarArmado = 0; $("terminar").textContent = "Terminar"; terminar(); return; }
+    terminarArmado = Date.now();
+    $("terminar").textContent = "¿Terminar ya? Toca otra vez";
+    setTimeout(() => { if (terminarArmado && Date.now() - terminarArmado >= 2900) { terminarArmado = 0; $("terminar").textContent = "Terminar"; } }, 3000);
+  });
+  $("r-repasar").addEventListener("click", () => { if (ses && ses.porRepasar && ses.porRepasar.length) empezar(ses.porRepasar.length, ses.porRepasar, "repaso"); });
+  $("r-otra").addEventListener("click", () => { pintarInicio(); mostrar("inicio", "marca"); });
+  $("r-estadisticas").addEventListener("click", abrirEstadisticas);
+  $("e-volver").addEventListener("click", () => {
+    if (volverA === "resumen" && ses) mostrar("resumen", "r-titulo");
+    else { pintarInicio(); mostrar("inicio", "marca"); }
+  });
+  $("e-reiniciar").addEventListener("click", () => { $("e-confirmar").hidden = false; $("e-reiniciar").hidden = true; $("e-hecho").hidden = true; $("e-no").focus(); });
+  $("e-no").addEventListener("click", () => { $("e-confirmar").hidden = true; $("e-reiniciar").hidden = false; $("e-reiniciar").focus(); });
+  $("e-si").addEventListener("click", () => {
+    reiniciar();
+    $("e-confirmar").hidden = true; $("e-reiniciar").hidden = false; $("e-hecho").hidden = false;
+    pintarEstadisticas();
+  });
+  $("zoom-cerrar").addEventListener("click", cerrarZoom);
+  $("zoom-mas").addEventListener("click", () => zoomEn(0, 0, zoom.s * 1.6));
+  $("zoom-menos").addEventListener("click", () => zoomEn(0, 0, zoom.s / 1.6));
+  document.addEventListener("keydown", (e) => {
+    if (!$("zoom").hidden) { if (e.key === "Escape") { e.preventDefault(); cerrarZoom(); } return; }
+    if (vista === "muestra" && !(e.target && e.target.closest && e.target.closest("input, textarea"))) {
+      // en la ficha de la colección: flechas para pasar de muestra y Escape para volver
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); moverMuestra(e.key === "ArrowRight" ? 1 : -1); }
+      else if (e.key === "Escape") { e.preventDefault(); volverColeccion(); }
+      return;
+    }
+    if (e.key !== "Enter" || e.repeat || vista !== "sesion" || !ses || ses.fase !== "ficha") return;
+    if (e.target && e.target.closest && e.target.closest("button, a")) return;
+    e.preventDefault();
+    siguiente();
+  });
+
+  pintarInicio();
+  pintarSync();
+  mostrar("inicio");
+  conectarNube();
+})();
+</script>
+</body>
+</html>
