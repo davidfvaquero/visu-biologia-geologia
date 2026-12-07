@@ -1,2 +1,7 @@
 # Vistas previas de depuración (se generan con --vista y se borran tras revisar)
 *.vista.png
+
+# scripts temporales de verificacion y fuentes pesadas descargadas
+/check_*.py
+/add_*.py
+claude/visus-fuentes/
