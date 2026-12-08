@@ -1,0 +1,377 @@
+[
+  {
+    "id": "osmunda-regalis",
+    "tipo": "planta",
+    "imagenes": ["img/osmunda-regalis-1.webp", "img/osmunda-regalis-2.webp"],
+    "nombre": "Osmunda regalis",
+    "alternativas": ["Helecho real", "Osmunda"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Osmundaceae",
+    "cientifico": "Osmunda regalis",
+    "pistas": [
+      "Planta vascular sin flores, de frondes grandes, que vive en suelos encharcados.",
+      "Lo más llamativo son los penachos de esporangios marrones del ápice, como flores secas."
+    ],
+    "info": [
+      "Familia Osmundaceae; es un helecho de gran porte (hasta 1,5 o 2 m).",
+      "Frondes grandes, bipinnadas, verde claro; los esporangios forman penachos marrones en la punta.",
+      "Bosques húmedos, orillas de arroyos y turberas; oeste peninsular y zonas frescas.",
+      "Perenne; se reproduce por esporas; los penachos fértiles apicales parecen flores mustias.",
+      "Su gran tamaño y las frondes fértiles en el ápice la separan de los demás helechos.",
+      "Ornamental; en regresión por pérdida de humedales y protegida en varias comunidades."
+    ]
+  },
+  {
+    "id": "lunularia-cruciata",
+    "tipo": "planta",
+    "imagenes": ["img/lunularia-cruciata-1.webp", "img/lunularia-cruciata-2.webp"],
+    "nombre": "Lunularia cruciata",
+    "alternativas": ["Hepática", "Lunularia"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Lunulariaceae",
+    "cientifico": "Lunularia cruciata",
+    "pistas": [
+      "Planta pequeña y rastrera, verde, que forma tapices en suelos húmedos y macetas.",
+      "En su cara superior lleva unas copitas con yemas; no tiene vasos ni flores."
+    ],
+    "info": [
+      "Hepática (briófito) de la familia Lunulariaceae.",
+      "Talo verde y rastrero, lobulado; en la cara superior, copitas (conceptáculos) con yemas.",
+      "Suelos húmedos y sombreados, paredes, macetas e invernaderos; muy común.",
+      "Se reproduce por esporas y, sobre todo, por yemas que la lluvia lanza desde las copitas.",
+      "Otras hepáticas talosas (p. ej. Marchantia) tienen poros y sombrillas; esta no.",
+      "Indicadora de humedad; aparece como 'mala hierba' en macetas y viveros."
+    ]
+  },
+  {
+    "id": "asplenium-trichomanes",
+    "tipo": "planta",
+    "imagenes": ["img/asplenium-trichomanes-1.webp", "img/asplenium-trichomanes-2.webp"],
+    "nombre": "Asplenium trichomanes",
+    "alternativas": ["Culantrillo", "Asplenium"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Aspleniaceae",
+    "cientifico": "Asplenium trichomanes",
+    "pistas": [
+      "Planta vascular pequeña de rocas y paredes, con frondes estrechas de tallo oscuro.",
+      "Las frondes salen en manojos; el nervio central es negro y brillante, con hojitas redondeadas."
+    ],
+    "info": [
+      "Familia Aspleniaceae; es un helecho pequeño y perenne.",
+      "Frondes estrechas y pinnadas, con el raquis (nervio central) negro y brillante y folíolos redondeados.",
+      "Grietas de rocas, paredes y muros viejos, a menudo calizos; común en toda España.",
+      "Se reproduce por esporas, en soros alargados en el envés de los folíolos.",
+      "El raquis oscuro y brillante la distingue de otros culantrillos de tallo verde.",
+      "Ornamental en jardines de rocalla; usada en medicina popular."
+    ]
+  },
+  {
+    "id": "briza-minor",
+    "tipo": "planta",
+    "imagenes": ["img/briza-minor-1.webp", "img/briza-minor-2.webp"],
+    "nombre": "Briza minor",
+    "alternativas": ["Caracolillo", "Gramínea"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Briza minor",
+    "pistas": [
+      "Hierba anual esbelta, de tallos finos y hojas estrechas, en prados y bordes.",
+      "Sus flores cuelgan de ramitas capilares y tiemblan con el viento; parecen gotitas."
+    ],
+    "info": [
+      "Familia Poaceae (gramíneas).",
+      "Hierba anual delgada; espiguillas pequeñas, triangulares, colgantes de pedicelos finísimos.",
+      "Prados, bordes de camino y terrenos frescos; común en toda la Península.",
+      "Anual; florece en primavera; las espiguillas se agitan con la brisa y parecen gotas.",
+      "Como Briza media, pero más pequeña y esbelta, y con las espiguillas más triangulares.",
+      "Sin interés agrícola; planta de prados y forraje ocasional."
+    ]
+  },
+  {
+    "id": "ceterach-officinarum",
+    "tipo": "planta",
+    "imagenes": ["img/ceterach-officinarum-1.webp", "img/ceterach-officinarum-2.webp"],
+    "nombre": "Ceterach officinarum",
+    "alternativas": ["Doradilla", "Asplenium ceterach"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Aspleniaceae",
+    "cientifico": "Ceterach officinarum",
+    "pistas": [
+      "Planta vascular pequeña de muros y rocas secas, con las frondes pegadas a la piedra.",
+      "Por el haz es verde; por el envés está cubierta de escamas doradas o rojizas."
+    ],
+    "info": [
+      "Familia Aspleniaceae (helecho); hoy se llama Asplenium ceterach.",
+      "Frondes lobuladas de 5 a 20 cm, con el haz verde y el envés cubierto de escamas doradas.",
+      "Grietas de muros, rocas y tapias soleadas; muy resistente a la sequía.",
+      "Revive con la lluvia: las frondes se enrollan en seco y se despliegan al humedecerse.",
+      "El envés escamoso y dorado la distingue de los demás helechos de muro.",
+      "Usada en medicina popular como diurética; ornamental en muros y rocallas."
+    ]
+  },
+  {
+    "id": "cymbalaria-muralis",
+    "tipo": "planta",
+    "imagenes": ["img/cymbalaria-muralis-1.webp", "img/cymbalaria-muralis-2.webp"],
+    "nombre": "Cymbalaria muralis",
+    "alternativas": ["Hierba del muro", "Cimbalaria"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Plantaginaceae",
+    "cientifico": "Cymbalaria muralis",
+    "pistas": [
+      "Planta rastrera de paredes viejas, con hojas redondas y flores pequeñas violáceas.",
+      "Sus flores recuerdan a la boca de un dragón y el fruto va a esconderse en las grietas."
+    ],
+    "info": [
+      "Familia Plantaginaceae (antes, escrofulariáceas).",
+      "Hojas redondeadas y lobuladas, de nervios claros; flores violáceas con mancha amarilla.",
+      "Paredes, tapias y rocas húmedas y sombreadas; común en toda España.",
+      "Rastrera y perenne; tras la flor, el pedúnculo esconde el fruto en una grieta.",
+      "Sus flores con espolón y labio inferior amarillo la diferencian de otras plantas de pared.",
+      "Ornamental; medicinal antiescorbútica en la tradición popular."
+    ]
+  },
+  {
+    "id": "dictyota-dichotoma",
+    "tipo": "planta",
+    "imagenes": ["img/dictyota-dichotoma-1.webp", "img/dictyota-dichotoma-2.webp"],
+    "nombre": "Dictyota dichotoma",
+    "alternativas": ["Alga parda", "Dictyota"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Dictyotaceae",
+    "cientifico": "Dictyota dichotoma",
+    "pistas": [
+      "Mata de cintas planas y ramificadas, de color pardo amarillento, en charcos de la orilla.",
+      "Cada cinta se divide en dos por igual (en horquilla), con el borde algo dentado."
+    ],
+    "info": [
+      "Alga parda (clase Phaeophyceae, familia Dictyotaceae).",
+      "Talo plano y membranoso, en cintas que se bifurcan en horquilla (dicotómicas).",
+      "Zona intermareal y submareal somera de costas rocosas; Atlántico y Mediterráneo.",
+      "Se fija por rizoides; se reproduce por esporas; el color pardo lo da la fucoxantina.",
+      "Su ramificación dicotómica la distingue de otras algas pardas de cinta.",
+      "Sin gran uso; bioindicadora de aguas limpias en la costa."
+    ]
+  },
+  {
+    "id": "lagurus-ovatus",
+    "tipo": "planta",
+    "imagenes": ["img/lagurus-ovatus-1.webp", "img/lagurus-ovatus-2.webp"],
+    "nombre": "Lagurus ovatus",
+    "alternativas": ["Cola de liebre", "Lagurus"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Lagurus ovatus",
+    "pistas": [
+      "Planta de bordes arenosos con una espiga blanda y peluda, como un pequeño copo.",
+      "Su inflorescencia es ovalada y suave al tacto, blanco verdosa; tierna y sedosa."
+    ],
+    "info": [
+      "Familia Poaceae (gramíneas).",
+      "Hierba anual; inflorescencia ovalada, peluda y sedosa, blanco verdosa.",
+      "Arenales, dunas y bordes de camino secos; litoral y zonas cálidas.",
+      "Anual; florece en primavera; las inflorescencias secas se usan en ramos.",
+      "Su espiga ovalada y lanuda la distingue de las demás gramíneas de duna.",
+      "Ornamental en floristería seca; es propia de arenales costeros."
+    ]
+  },
+  {
+    "id": "sorbus-aria",
+    "tipo": "planta",
+    "imagenes": ["img/sorbus-aria-1.webp", "img/sorbus-aria-2.webp"],
+    "nombre": "Sorbus aria",
+    "alternativas": ["Mostajo", "Aria edulis"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rosaceae",
+    "cientifico": "Sorbus aria",
+    "pistas": [
+      "Árbol o arbusto de montaña, con hojas verdes por el haz y blancas por el envés.",
+      "Da unos frutitos rojos; la hoja tiene lóbulos y dientes marcados, y es muy peluda."
+    ],
+    "info": [
+      "Familia Rosaceae; hoy se clasifica como Aria edulis.",
+      "Hojas simples, ovales, con lóbulos y dientes; haz verde y envés blanco y afieltrado.",
+      "Bosques de montaña y encinares frescos del norte; también en sierras del resto.",
+      "Perenne; flores blancas en corimbo y frutos rojo-anaranjados, nunca azules.",
+      "El envés blanco y la hoja lobulada la distinguen de otros mostajos y serbales.",
+      "Madera dura; ornamental y melífera; sus frutos son comestibles, aunque poco sabrosos."
+    ]
+  },
+  {
+    "id": "taxus-baccata",
+    "tipo": "planta",
+    "imagenes": ["img/taxus-baccata-1.webp", "img/taxus-baccata-2.webp"],
+    "nombre": "Taxus baccata",
+    "alternativas": ["Tejo", "Tejo común"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Taxaceae",
+    "cientifico": "Taxus baccata",
+    "pistas": [
+      "Árbol longevo y de sombra, con hojas aciculares verde oscuro y madera rojiza.",
+      "Sus semillas van dentro de una envuelta carnosa roja; todo lo demás es muy tóxico."
+    ],
+    "info": [
+      "Familia Taxaceae; es una conífera (gimnosperma) sin piñas leñosas.",
+      "Acículas planas y blandas en dos filas; la semilla va rodeada de un arilo rojo carnoso.",
+      "Bosques húmedos y umbríos; muy común en el norte y presente en sierras y santuarios.",
+      "Dioico (pies macho y hembra); muy longevo, más de 1000 años; crece muy despacio.",
+      "Otras coníferas tienen piñas; aquí la semilla va en un arilo rojo con forma de copa.",
+      "Muy tóxico salvo el arilo; ornamental, y de él se obtiene el taxol (quimioterapia)."
+    ]
+  },
+  {
+    "id": "woodwardia-radicans",
+    "tipo": "planta",
+    "imagenes": ["img/woodwardia-radicans-1.webp", "img/woodwardia-radicans-2.webp"],
+    "nombre": "Woodwardia radicans",
+    "alternativas": ["Woodwardia"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Blechnaceae",
+    "cientifico": "Woodwardia radicans",
+    "pistas": [
+      "Planta vascular grande de barrancos húmedos y sombríos, con frondes largas y colgantes.",
+      "En la punta de la fronde, si toca suelo húmedo, forma una nueva planta."
+    ],
+    "info": [
+      "Familia Blechnaceae; es un helecho de gran tamaño (frondes de 1 a 2 m).",
+      "Frondes grandes, bipinnadas, con la punta alargada que enraíza y forma plántulas.",
+      "Barrancos y bosques muy húmedos y sombríos (laurisilva); Macaronesia y puntos del sur peninsular.",
+      "Perenne; se reproduce por esporas y por los bulbillos de la punta de la fronde.",
+      "La punta de la fronde que enraíza la distingue de otros helechos grandes.",
+      "Relicto de laurisilva; está protegida y es ornamental en jardines húmedos."
+    ]
+  },
+  {
+    "id": "ascophyllum-nodosum",
+    "tipo": "planta",
+    "imagenes": ["img/ascophyllum-nodosum-1.webp", "img/ascophyllum-nodosum-2.webp"],
+    "nombre": "Ascophyllum nodosum",
+    "alternativas": ["Alga parda"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Fucaceae",
+    "cientifico": "Ascophyllum nodosum",
+    "pistas": [
+      "Cinta verde parduzca y ramificada que vive pegada a las rocas de la orilla.",
+      "Lleva a lo largo del tallo unas vejigas ovales que le sirven de flotador."
+    ],
+    "info": [
+      "Alga parda (clase Phaeophyceae, familia Fucaceae).",
+      "Talo ramificado en cintas, verde oliva o parduzco, con vejigas (flotadores) ovales.",
+      "Zona intermareal de costas rocosas del Atlántico norte; abundante en Galicia.",
+      "Se fija por un disco; se reproduce por gametos; crece despacio y vive muchos años.",
+      "Otras fucáceas (Fucus) no llevan las vejigas en serie a lo largo del talo.",
+      "Se recoge para fertilizantes y para extraer alginatos."
+    ]
+  },
+  {
+    "id": "linaria-triornithophora",
+    "tipo": "planta",
+    "imagenes": ["img/linaria-triornithophora-1.webp", "img/linaria-triornithophora-2.webp"],
+    "nombre": "Linaria triornithophora",
+    "alternativas": ["Pajarita", "Linaria"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Plantaginaceae",
+    "cientifico": "Linaria triornithophora",
+    "pistas": [
+      "Planta herbácea de tallos erguidos, con flores moradas de dos labios y espolón.",
+      "Sus flores se agrupan de tres en tres y tienen un espolón largo y curvado."
+    ],
+    "info": [
+      "Familia Plantaginaceae (antes, escrofulariáceas).",
+      "Hojas lineales; flores grandes, rosado-moradas, con dos labios y un espolón largo y curvo.",
+      "Claros y suelos frescos del noroeste peninsular (Galicia, Asturias, norte de Portugal).",
+      "Perenne; florece en primavera y verano; la polinizan los abejorros.",
+      "Sus flores en grupos de tres, con espolón curvo, la distinguen de otras linarias.",
+      "Endémica del noroeste ibérico; ornamental por sus llamativas flores."
+    ]
+  },
+  {
+    "id": "marchantia-polymorpha",
+    "tipo": "planta",
+    "imagenes": ["img/marchantia-polymorpha-1.webp", "img/marchantia-polymorpha-2.webp"],
+    "nombre": "Marchantia polymorpha",
+    "alternativas": ["Hepática", "Marchantia"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Marchantiaceae",
+    "cientifico": "Marchantia polymorpha",
+    "pistas": [
+      "Forma tapices verdes y rastreros sobre suelos húmedos, quemados o junto al agua.",
+      "En las copitas de la superficie lleva yemas; en algunos pies alza unas sombrillas."
+    ],
+    "info": [
+      "Hepática (briófito) talosa, de la familia Marchantiaceae.",
+      "Talo verde, plano y dicotómico, con nervio central; en la cara superior, copitas con yemas.",
+      "Suelos húmedos y desnudos, bordes de agua, invernaderos y terrenos quemados.",
+      "Se reproduce por esporas (en pedúnculos con forma de sombrilla) y por yemas de las copitas.",
+      "Sus copitas con yemas y el nervio central la distinguen de otras hepáticas talosas.",
+      "Muy usada en investigación; indicadora de humedad y de suelos alterados."
+    ]
+  },
+  {
+    "id": "pseudotsuga-menziesii",
+    "tipo": "planta",
+    "imagenes": ["img/pseudotsuga-menziesii-1.webp", "img/pseudotsuga-menziesii-2.webp"],
+    "nombre": "Pseudotsuga menziesii",
+    "alternativas": ["Abeto de Douglas", "Pino de Oregón"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pseudotsuga menziesii",
+    "pistas": [
+      "Conífera alta de acículas blandas y piñas que cuelgan, con escamas que sobresalen.",
+      "Entre las escamas de la piña asoman unas lengüetas de tres puntas, como pequeñas colas."
+    ],
+    "info": [
+      "Familia Pinaceae (conífera); es originaria del oeste de Norteamérica.",
+      "Acículas blandas y aplanadas, con dos bandas claras en el envés; piñas colgantes.",
+      "Plantada en repoblaciones y parques del norte; necesita clima húmedo.",
+      "Perenne y de crecimiento rápido; su madera es muy apreciada; introducida en Europa.",
+      "Las brácteas de tres puntas que asoman entre las escamas de la piña la hacen inconfundible.",
+      "Muy usada en silvicultura; da una de las mejores maderas para construcción."
+    ]
+  }
+]

@@ -1,4 +1,10 @@
 {
+  "actinia-equina-1": {
+    "autor": "Esculapio",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Actinia_equina_0009.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Actinia_equina_0009.JPG"
+  },
   "actinia-equina-2": {
     "autor": "Hans Hillewaert",
     "licencia": "CC BY-SA 4.0",
@@ -59,6 +65,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Asplenium_trichomanes_Maidenhair_Spleenwort_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%E1%83%A1%E1%83%AC%E1%83%90%E1%83%A0%E1%83%90.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Asplenium_trichomanes_Maidenhair_Spleenwort_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%E1%83%A1%E1%83%AC%E1%83%90%E1%83%A0%E1%83%90.JPG"
   },
+  "asterias-rubens-1": {
+    "autor": "Michel Langeveld",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Asterias_rubens_179263455.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Asterias_rubens_179263455.jpg"
+  },
   "asterias-rubens-2": {
     "autor": "Klaus Kevin Kristensen",
     "licencia": "CC BY 4.0",
@@ -88,6 +100,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg"
+  },
+  "capreolus-capreolus": {
+    "autor": "Tiia Monto",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Capreolus_capreolus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Capreolus_capreolus.jpg"
+  },
+  "capreolus-capreolus-1": {
+    "autor": "Vera Buhl",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2010-02-16_(108)_Reh,_Roe_deer,_Capreolus_capreolus.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:2010-02-16_(108)_Reh,_Roe_deer,_Capreolus_capreolus.JPG"
   },
   "celestina-1": {
     "autor": "Ivar Leidus",
@@ -191,6 +215,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg"
   },
+  "cumulo-3": {
+    "autor": "NASA, The Hubble Heritage Team, STScI, AURA",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg"
+  },
   "cymbalaria-muralis-1": {
     "autor": "Luis Miguel Bugallo Sánchez",
     "licencia": "CC BY-SA 4.0",
@@ -202,6 +232,12 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Cymbalaria_muralis_RF.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cymbalaria_muralis_RF.jpg"
+  },
+  "dictyota-dichotoma-1": {
+    "autor": "aqualydon",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/309355434",
+    "url": "https://www.inaturalist.org/observations/309355434"
   },
   "dictyota-dichotoma-2": {
     "autor": "Bernard Picton",
@@ -239,6 +275,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg"
   },
+  "estaurolita-3": {
+    "autor": "Dexter Perkins",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_261).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_261).jpg"
+  },
   "eulalia-viridis-1": {
     "autor": "Arne Nygren/Sjøfartsmuseet Akvariet Gøteborg",
     "licencia": "CC BY-SA 4.0",
@@ -246,10 +288,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis1.jpg"
   },
   "eulalia-viridis-2": {
-    "autor": "Patrice78500",
+    "autor": "Hartster",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis_%C3%A0_Baluden.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis_%C3%A0_Baluden.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eulialia_viridis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eulialia_viridis.jpg"
   },
   "felimare-cantabrica-1": {
     "autor": "Diego Delso",
@@ -264,10 +306,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Felimare_cantabrica),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-23,_DD_22.jpg"
   },
   "fistulina-hepatica-1": {
-    "autor": "alan_rockefeller",
+    "autor": "cardinal831",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/4678583",
-    "url": "https://www.inaturalist.org/observations/4678583"
+    "enlace": "https://www.inaturalist.org/observations/135358745",
+    "url": "https://www.inaturalist.org/observations/135358745"
   },
   "fistulina-hepatica-2": {
     "autor": "empressmoth",
@@ -282,10 +324,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Fluorite-Quartz-54392.jpg"
   },
   "fluorita-1": {
-    "autor": "Raimond Spekking",
+    "autor": "Ivar Leidus",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Fluorite._Wei%C3%9Feck,_Lungau,_Salzburg,_Austria-8997.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Fluorite._Wei%C3%9Feck,_Lungau,_Salzburg,_Austria-8997.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fluorite_-_Diana_Maria_mine,_Rogerley_quarry,_Stanhope,_County_Durham,_England.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fluorite_-_Diana_Maria_mine,_Rogerley_quarry,_Stanhope,_County_Durham,_England.jpg"
   },
   "fluorita-2": {
     "autor": "Raimond Spekking",
@@ -298,6 +340,24 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Fluorine_MHNT.MIN.2010.16.1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fluorine_MHNT.MIN.2010.16.1.jpg"
+  },
+  "fratercula-arctica": {
+    "autor": "Andreas Trepte",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_Fratercula_arctica.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_Fratercula_arctica.jpg"
+  },
+  "fratercula-arctica-1": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+  },
+  "genetta-genetta": {
+    "autor": "Simon Tonge",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg"
   },
   "goethita-1": {
     "autor": "Daderot",
@@ -784,6 +844,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG"
+  },
+  "troglodytes-troglodytes": {
+    "autor": "Alexis Lours",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg"
+  },
+  "troglodytes-troglodytes-1": {
+    "autor": "John Gerrard Keulemans",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_1869.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_1869.jpg"
   },
   "vanellus-vanellus": {
     "autor": "Eddy Van 3000",

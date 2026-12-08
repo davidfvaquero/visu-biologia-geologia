@@ -1,0 +1,77 @@
+[
+  {
+    "id": "lobaria-pulmonaria",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/lobaria-pulmonaria-1.webp", "img/lobaria-pulmonaria-2.webp"],
+    "nombre": "Lobaria pulmonaria",
+    "alternativas": ["Liquen pulmonar", "Liquen de roble"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Lobariaceae",
+    "cientifico": "Lobaria pulmonaria",
+    "pistas": [
+      "Costra verde y arrugada que crece sobre cortezas y rocas de bosques húmedos.",
+      "Su superficie tiene surcos y hoyos irregulares; por el envés es pálida y afieltrada."
+    ],
+    "info": [
+      "Es un liquen foliáceo (hongo ascomicete asociado a un alga verde), familia Lobariaceae.",
+      "Talo ancho, lobulado, de color verde oliva, con surcos y hoyos que le dan aspecto de encaje.",
+      "Cortezas y rocas de bosques húmedos y limpios; en declive por la contaminación.",
+      "Crece muy despacio; se reproduce por esporas y fragmentos; exige aire puro y mucha humedad.",
+      "Sus surcos y hoyos y su gran tamaño la distinguen de otros líquenes foliáceos.",
+      "Bioindicadora de bosques maduros y aire limpio; casi ha desaparecido en zonas contaminadas."
+    ]
+  },
+  {
+    "id": "fistulina-hepatica",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/fistulina-hepatica-1.webp", "img/fistulina-hepatica-2.webp"],
+    "nombre": "Fistulina hepatica",
+    "alternativas": ["Lengua de buey", "Hongo bistec"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Fistulinaceae",
+    "cientifico": "Fistulina hepatica",
+    "pistas": [
+      "Seta roja y carnosa que sale de troncos viejos de castaño y de roble.",
+      "Al cortarla suelta un jugo rojo como sangre, y su carne recuerda a un filete."
+    ],
+    "info": [
+      "Es un hongo basidiomicete, de la familia Fistulinaceae.",
+      "Cuerpo rojo sangre, carnoso y algo gelatinoso, en forma de lengua o riñón, sin pie.",
+      "Sobre troncos y tocones de castaños y robles, sobre todo en el norte.",
+      "Parásito o saprófito de la madera; provoca una pudrición parda; sale en verano y otoño.",
+      "Su color rojo y el jugo sanguíneo al cortarla lo hacen inconfundible.",
+      "Comestible de joven (algo ácido); daña los castaños; apreciado en Galicia."
+    ]
+  },
+  {
+    "id": "lepista-nuda",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/lepista-nuda-1.webp", "img/lepista-nuda-2.webp"],
+    "nombre": "Lepista nuda",
+    "alternativas": ["Pie azul", "Hongo lila"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Tricholomataceae",
+    "cientifico": "Lepista nuda",
+    "pistas": [
+      "Seta de color violeta con láminas apretadas, que crece en corros por el bosque.",
+      "Sus láminas son violetas y el sombrero pasa de violáceo a parduzco; huele a fruta."
+    ],
+    "info": [
+      "Es un hongo basidiomicete, de la familia Tricholomataceae.",
+      "Sombrero violáceo que se vuelve pardo; láminas apretadas, también violetas; pie fibroso.",
+      "Suelos con hojarasca y restos, jardines y bosques; en corros; otoño e invierno.",
+      "Saprófito; descompone la hojarasca y tolera bien las heladas.",
+      "Otras setas violeta (p. ej. Cortinarius) tienen cortina y esporada parda; esta no.",
+      "Comestible tras cocinarla; cruda puede sentar mal; se confunde con alguna tóxica."
+    ]
+  }
+]
