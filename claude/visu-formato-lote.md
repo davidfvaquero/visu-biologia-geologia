@@ -18,6 +18,7 @@ Antes de escribir una muestra, leer `claude/visu-depurar-foto.md` (cómo se cons
   {
     "id": "papilio-machaon",
     "tipo": "animal",
+    "categoria": "Insectos",
     "imagenes": ["img/papilio-machaon-1.webp", "img/papilio-machaon-2.webp"],
     "nombre": "Papilio machaon",
     "alternativas": ["Macaón", "Macáon", "Mariposa macaón"],
@@ -49,6 +50,7 @@ Antes de escribir una muestra, leer `claude/visu-depurar-foto.md` (cómo se cons
 | --- | --- | --- |
 | `id` | sí | Clave de la muestra y de sus estadísticas. Minúsculas, números y guiones; **sin tildes ni espacios** (`lince-iberico`). No puede repetirse en el lote ni estar ya en `deck.js`. |
 | `tipo` | sí | Uno de: `fosil`, `mineral`, `roca`, `ser-vivo`, `estructura-geologica`, `espacio`, `planta`, `hongo-liquen`, `animal`, `histologia`. Decide los rótulos de la ficha y la colección. |
+| `categoria` | no (se deriva) | Uno de los **18 grupos del encargo**: `Minerales`, `Rocas`, `Estructuras y relieve`, `Espacio`, `Fósiles`, `Plantas`, `Hongos y líquenes`, `Insectos`, `Otros artrópodos`, `Moluscos`, `Otros invertebrados`, `Peces`, `Anfibios`, `Reptiles`, `Aves`, `Mamíferos`, `Histología`, `Microorganismos`. Es la opción del menú del inicio. Si no viene, `montar_deck.py` la deriva del tipo y del grupo (abajo). |
 | `imagen` | una de las dos | Una foto: `img/<id>.webp`. |
 | `imagenes` | una de las dos | **Varias** fotos: `["img/<id>-1.webp", "img/<id>-2.webp", ...]`. En cada diapositiva sale una al azar; la primera es la de la miniatura. Compatible con `imagen`. |
 | `nombre` | sí | Respuesta principal (en seres vivos, el nombre científico). |
@@ -63,8 +65,31 @@ Antes de escribir una muestra, leer `claude/visu-depurar-foto.md` (cómo se cons
 | `cientifico` | seres vivos | Nombre científico completo (género con mayúscula y especie en minúscula). |
 
 La colección agrupa por **reino › grupo › orden/familia** (en orden alfabético). Los tipos geológicos se agrupan
-por su tipo y las rocas por su origen. En el inicio se puede elegir examinarse de todo mezclado, de un grupo
-concreto o solo de la prioridad A.
+por su tipo y las rocas por su origen. En el inicio, el menú «¿De qué te examinas?» ofrece **Todo mezclado**,
+**Solo prioridad A** y los **18 grupos del encargo** con su número de muestras (se pueden marcar varios); el
+detalle reino › grupo › orden queda solo en La colección.
+
+### De dónde sale `categoria`
+
+No hay que escribirla: `herramientas/montar_deck.py` la pone en la tarjeta nueva. Si el fragmento trae
+`categoria`, se respeta (se aceptan tildes y mayúsculas); si no, se deriva así:
+
+| `tipo` o `grupo` | `categoria` |
+| --- | --- |
+| `mineral` / `roca` / `estructura-geologica` / `espacio` / `fosil` / `planta` / `hongo-liquen` | Minerales / Rocas / Estructuras y relieve / Espacio / Fósiles / Plantas / Hongos y líquenes |
+| `histologia` o `ser-vivo` con reino `Bacteria`, `Protoctista`… (bacterias, cianobacterias, ciliados, virus) | Microorganismos |
+| `histologia` de tejidos y órganos | Histología |
+| `animal` con grupo `Insecta` | Insectos |
+| `animal` con grupo `Arachnida`, `Crustacea`, `Malacostraca`, `Myriapoda`… | Otros artrópodos |
+| `animal` con grupo `Mollusca`, `Bivalvia`, `Gastropoda`, `Cephalopoda`… | Moluscos |
+| `animal` con grupo `Anthozoa`, `Polychaeta`, `Asteroidea`, `Porifera`… | Otros invertebrados |
+| `animal` con grupo `Actinopterygii`, `Chondrichthyes`… | Peces |
+| `animal` con grupo `Amphibia` / `Reptilia` / `Aves` / `Mammalia` | Anfibios / Reptiles / Aves / Mamíferos |
+
+Si un animal trae un grupo que no está en la tabla, `montar_deck.py` se para con un aviso: se añade
+`categoria` a mano en el fragmento (o se amplía `POR_GRUPO` en la herramienta). Las tarjetas ya publicadas
+tienen su `categoria` puesta con la misma regla; `python3 herramientas/normalizar_categorias.py` la rellena en
+`deck.js` si alguna vez falta (es idempotente).
 
 ### Las 6 líneas, según el tipo
 
@@ -268,7 +293,8 @@ python3 herramientas/montar_deck.py                    # (sin lote: monta todos 
 ```
 
 `montar_deck.py` **no reordena** los ids ni toca las muestras que ya están: las nuevas se añaden al final, en
-orden (lote, fichero, posición). Volver a lanzarlo no cambia nada si los ids ya están.
+orden (lote, fichero, posición). Volver a lanzarlo no cambia nada si los ids ya están. A cada tarjeta nueva le
+añade su `categoria` derivada del tipo y del grupo (ver arriba).
 
 Tras montar, correr las pruebas de `claude/visu-pruebas.md` antes de publicar.
 

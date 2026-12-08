@@ -2,6 +2,7 @@
   {
     "id": "prueba-espacio",
     "tipo": "espacio",
+    "categoria": "Espacio",
     "imagenes": ["img/nebulosa-orion.webp", "img/fluorita.webp"],
     "nombre": "Nebulosa de Orión",
     "alternativas": ["Nebulosa de Orion", "M42", "NGC 1976"],
@@ -23,6 +24,7 @@
   {
     "id": "prueba-animal",
     "tipo": "animal",
+    "categoria": "Insectos",
     "imagen": "img/papilio-machaon.webp",
     "nombre": "Papilio machaon",
     "alternativas": ["Macaón", "Macáon", "Mariposa macaón"],
@@ -48,6 +50,7 @@
   {
     "id": "prueba-planta",
     "tipo": "planta",
+    "categoria": "Plantas",
     "imagen": "img/fluorita.webp",
     "nombre": "Lavandula stoechas",
     "alternativas": ["Cantueso", "Lavanda estoecas", "Tomillo borriquero"],

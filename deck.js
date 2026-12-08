@@ -3,6 +3,11 @@
 //   id           clave fija para las estadísticas (no cambiarla una vez creada)
 //   tipo         decide los rótulos de la ficha y la colección. Uno de:
 //                fosil, mineral, roca, ser-vivo, estructura-geologica, espacio, planta, hongo-liquen, animal, histologia
+//   categoria    uno de los 18 grupos del encargo (Minerales, Rocas, Estructuras y relieve, Espacio,
+//                Fósiles, Plantas, Hongos y líquenes, Insectos, Otros artrópodos, Moluscos, Otros
+//                invertebrados, Peces, Anfibios, Reptiles, Aves, Mamíferos, Histología, Microorganismos).
+//                Es lo que ofrece el menú del inicio; el detalle reino › grupo › orden se queda en La colección.
+//                Lo rellena herramientas/montar_deck.py (si falta, se deriva de tipo y grupo).
 //   imagen       foto depurada en img/ (WebP); o varias con `imagenes: [..]` (sale una al azar en cada diapositiva)
 //   nombre       respuesta principal; alternativas: otras respuestas válidas
 //   pistas       2 pistas que el usuario puede pedir (cada una gasta un intento): la 1, general
@@ -21,6 +26,7 @@ window.DECK = {
     {
       id: "trilobites",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/trilobites.webp",
       nombre: "Trilobites",
       alternativas: ["Trilobite"],
@@ -40,6 +46,7 @@ window.DECK = {
     {
       id: "ammonites",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/ammonites.webp",
       nombre: "Ammonites",
       alternativas: ["Amonites", "Ammonite", "Amonite", "Ammonoideo", "Amonoideo"],
@@ -59,6 +66,7 @@ window.DECK = {
     {
       id: "nummulites",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/nummulites.webp",
       nombre: "Nummulites",
       alternativas: ["Numulites", "Nummulite", "Numulite"],
@@ -78,6 +86,7 @@ window.DECK = {
     {
       id: "belemnites",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/belemnites.webp",
       nombre: "Belemnites",
       alternativas: ["Belemnite", "Belemnita", "Belemnoideo"],
@@ -97,6 +106,7 @@ window.DECK = {
     {
       id: "graptolitos",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/graptolitos.webp",
       nombre: "Graptolitos",
       alternativas: ["Graptolito", "Graptolites", "Graptolite", "Graptoloideo"],
@@ -116,6 +126,7 @@ window.DECK = {
     {
       id: "micraster",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/micraster.webp",
       nombre: "Micraster",
       alternativas: [],
@@ -135,6 +146,7 @@ window.DECK = {
     {
       id: "lepidodendron",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/lepidodendron.webp",
       nombre: "Lepidodendron",
       alternativas: ["Lepidodendro"],
@@ -154,6 +166,7 @@ window.DECK = {
     {
       id: "pizarra",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/pizarra.webp",
       nombre: "Pizarra",
       alternativas: ["Pizarras"],
@@ -173,6 +186,7 @@ window.DECK = {
     {
       id: "heteraster",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/heteraster.webp",
       nombre: "Heteraster",
       alternativas: [],
@@ -192,6 +206,7 @@ window.DECK = {
     {
       id: "marmol",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/marmol.webp",
       nombre: "Mármol",
       alternativas: ["Mármoles"],
@@ -211,6 +226,7 @@ window.DECK = {
     {
       id: "caliza-fosilifera",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/caliza-fosilifera.webp",
       nombre: "Caliza fosilífera",
       alternativas: ["Calizas fosilíferas", "Caliza bioclástica", "Caliza organógena", "Caliza con gasterópodos", "Caliza de gasterópodos"],
@@ -230,6 +246,7 @@ window.DECK = {
     {
       id: "marga",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/marga.webp",
       nombre: "Marga",
       alternativas: ["Margas"],
@@ -249,6 +266,7 @@ window.DECK = {
     {
       id: "brecha",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/brecha.webp",
       nombre: "Brecha",
       alternativas: ["Brechas"],
@@ -268,6 +286,7 @@ window.DECK = {
     {
       id: "antracita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/antracita.webp",
       nombre: "Antracita",
       alternativas: ["Antracitas"],
@@ -287,6 +306,7 @@ window.DECK = {
     {
       id: "pumita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/pumita.webp",
       nombre: "Pumita",
       alternativas: ["Pumitas", "Piedra pómez", "Pómez", "Pumicita"],
@@ -306,6 +326,7 @@ window.DECK = {
     {
       id: "sienita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/sienita.webp",
       nombre: "Sienita",
       alternativas: ["Sienitas"],
@@ -325,6 +346,7 @@ window.DECK = {
     {
       id: "yeso",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/yeso.webp",
       nombre: "Yeso",
       alternativas: ["Yesos", "Aljez", "Algez", "Yeso sacaroideo", "Roca de yeso"],
@@ -344,6 +366,7 @@ window.DECK = {
     {
       id: "arenisca",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/arenisca.webp",
       nombre: "Arenisca",
       alternativas: ["Areniscas", "Arenita", "Psamita", "Arenisca roja"],
@@ -363,6 +386,7 @@ window.DECK = {
     {
       id: "cuarcita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/cuarcita.webp",
       nombre: "Cuarcita",
       alternativas: ["Cuarcitas", "Metacuarcita"],
@@ -382,6 +406,7 @@ window.DECK = {
     {
       id: "gneis",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/gneis.webp",
       nombre: "Gneis",
       alternativas: ["Gneises", "Neis", "Gneiss", "Gneis bandeado"],
@@ -401,6 +426,7 @@ window.DECK = {
     {
       id: "gabro",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/gabro.webp",
       nombre: "Gabro",
       alternativas: ["Gabros", "Gabbro"],
@@ -420,6 +446,7 @@ window.DECK = {
     {
       id: "granito",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/granito.webp",
       nombre: "Granito",
       alternativas: ["Granitos"],
@@ -439,6 +466,7 @@ window.DECK = {
     {
       id: "peridotita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/peridotita.webp",
       nombre: "Peridotita",
       alternativas: ["Peridotitas", "Peridotita con granate", "Peridotita granatífera"],
@@ -458,6 +486,7 @@ window.DECK = {
     {
       id: "diorita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/diorita.webp",
       nombre: "Diorita",
       alternativas: ["Dioritas"],
@@ -477,6 +506,7 @@ window.DECK = {
     {
       id: "basalto",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/basalto.webp",
       nombre: "Basalto",
       alternativas: ["Basaltos", "Basalto olivínico"],
@@ -496,6 +526,7 @@ window.DECK = {
     {
       id: "andesita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/andesita.webp",
       nombre: "Andesita",
       alternativas: ["Andesitas", "Andesita anfibólica", "Andesita de hornblenda"],
@@ -515,6 +546,7 @@ window.DECK = {
     {
       id: "riolita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/riolita.webp",
       nombre: "Riolita",
       alternativas: ["Riolitas", "Liparita"],
@@ -534,6 +566,7 @@ window.DECK = {
     {
       id: "obsidiana",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/obsidiana.webp",
       nombre: "Obsidiana",
       alternativas: ["Obsidianas"],
@@ -553,6 +586,7 @@ window.DECK = {
     {
       id: "pegmatita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/pegmatita.webp",
       nombre: "Pegmatita",
       alternativas: ["Pegmatitas", "Pegmatita granítica"],
@@ -572,6 +606,7 @@ window.DECK = {
     {
       id: "fonolita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/fonolita.webp",
       nombre: "Fonolita",
       alternativas: ["Fonolitas"],
@@ -591,6 +626,7 @@ window.DECK = {
     {
       id: "cruziana",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/cruziana.webp",
       nombre: "Cruziana",
       alternativas: ["Cruzianas", "Bilobites", "Pista de trilobites", "Huella de trilobites", "Rastro de trilobites"],
@@ -610,6 +646,7 @@ window.DECK = {
     {
       id: "perisphinctes",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/perisphinctes.webp",
       nombre: "Perisphinctes",
       alternativas: ["Perisphintes", "Perisfinctes", "Perisfintes"],
@@ -629,6 +666,7 @@ window.DECK = {
     {
       id: "limonita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/limonita.webp",
       nombre: "Limonita",
       alternativas: ["Limonitas"],
@@ -648,6 +686,7 @@ window.DECK = {
     {
       id: "bauxita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/bauxita.webp?v=2",
       nombre: "Bauxita",
       alternativas: ["Bauxitas"],
@@ -667,6 +706,7 @@ window.DECK = {
     {
       id: "aragonito",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/aragonito.webp",
       nombre: "Aragonito",
       alternativas: ["Aragonita", "Aragonitos"],
@@ -686,6 +726,7 @@ window.DECK = {
     {
       id: "pirita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/pirita.webp",
       nombre: "Pirita",
       alternativas: ["Piritas"],
@@ -705,6 +746,7 @@ window.DECK = {
     {
       id: "granodiorita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/granodiorita.webp",
       nombre: "Granodiorita",
       alternativas: ["Granodioritas"],
@@ -724,6 +766,7 @@ window.DECK = {
     {
       id: "diabasa",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/diabasa.webp",
       nombre: "Diabasa",
       alternativas: ["Diabasas", "Dolerita", "Doleritas", "Ofita", "Ofitas", "Microgabro"],
@@ -743,6 +786,7 @@ window.DECK = {
     {
       id: "lapilli",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/lapilli.webp",
       nombre: "Lapilli",
       alternativas: ["Lapillis", "Lapillus", "Lapillo", "Lapilo", "Picón", "Rofe"],
@@ -762,6 +806,7 @@ window.DECK = {
     {
       id: "norita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/norita.webp",
       nombre: "Norita",
       alternativas: ["Noritas"],
@@ -781,6 +826,7 @@ window.DECK = {
     {
       id: "kimberlita",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/kimberlita.webp",
       nombre: "Kimberlita",
       alternativas: ["Kimberlitas"],
@@ -800,6 +846,7 @@ window.DECK = {
     {
       id: "lignito",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/lignito.webp",
       nombre: "Lignito",
       alternativas: ["Lignitos"],
@@ -819,6 +866,7 @@ window.DECK = {
     {
       id: "hulla",
       tipo: "roca",
+      "categoria": "Rocas",
       imagen: "img/hulla.webp",
       nombre: "Hulla",
       alternativas: ["Hullas"],
@@ -838,6 +886,7 @@ window.DECK = {
     {
       id: "opalo",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/opalo.webp",
       nombre: "Ópalo",
       alternativas: ["Ópalos", "Ópalo noble", "Ópalo precioso"],
@@ -857,6 +906,7 @@ window.DECK = {
     {
       id: "halita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/halita.webp",
       nombre: "Halita",
       alternativas: ["Sal gema", "Sal común", "Sal"],
@@ -876,6 +926,7 @@ window.DECK = {
     {
       id: "azufre",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/azufre.webp",
       nombre: "Azufre",
       alternativas: ["Azufre nativo"],
@@ -895,6 +946,7 @@ window.DECK = {
     {
       id: "sepiolita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/sepiolita.webp",
       nombre: "Sepiolita",
       alternativas: ["Espuma de mar"],
@@ -914,6 +966,7 @@ window.DECK = {
     {
       id: "amianto",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/amianto.webp",
       nombre: "Amianto",
       alternativas: ["Asbesto", "Amiantos", "Asbestos"],
@@ -933,6 +986,7 @@ window.DECK = {
     {
       id: "olivino",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/olivino.webp",
       nombre: "Olivino",
       alternativas: ["Olivina", "Peridoto"],
@@ -952,6 +1006,7 @@ window.DECK = {
     {
       id: "hornblenda",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/hornblenda.webp",
       nombre: "Hornblenda",
       alternativas: ["Hornblendas", "Anfíbol", "Anfíboles"],
@@ -971,6 +1026,7 @@ window.DECK = {
     {
       id: "amatista",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/amatista.webp",
       nombre: "Amatista",
       alternativas: ["Amatistas"],
@@ -990,6 +1046,7 @@ window.DECK = {
     {
       id: "talco",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/talco.webp",
       nombre: "Talco",
       alternativas: ["Esteatita", "Jaboncillo"],
@@ -1009,6 +1066,7 @@ window.DECK = {
     {
       id: "moscovita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/moscovita.webp",
       nombre: "Moscovita",
       alternativas: ["Muscovita", "Moscovitas", "Mica blanca"],
@@ -1028,6 +1086,7 @@ window.DECK = {
     {
       id: "azurita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/azurita.webp",
       nombre: "Azurita",
       alternativas: ["Azuritas", "Chesilita"],
@@ -1047,6 +1106,7 @@ window.DECK = {
     {
       id: "magnetita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/magnetita.webp",
       nombre: "Magnetita",
       alternativas: ["Magnetitas", "Piedra imán"],
@@ -1066,6 +1126,7 @@ window.DECK = {
     {
       id: "cinabrio",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/cinabrio.webp",
       nombre: "Cinabrio",
       alternativas: ["Cinabarita", "Bermellón"],
@@ -1085,6 +1146,7 @@ window.DECK = {
     {
       id: "galena",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/galena.webp",
       nombre: "Galena",
       alternativas: ["Galenas"],
@@ -1104,6 +1166,7 @@ window.DECK = {
     {
       id: "rosa-del-desierto",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/rosa-del-desierto.webp",
       nombre: "Rosa del desierto",
       alternativas: ["Rosas del desierto"],
@@ -1123,6 +1186,7 @@ window.DECK = {
     {
       id: "siderita",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/siderita.webp",
       nombre: "Siderita",
       alternativas: ["Sideritas", "Siderosa", "Chalibita"],
@@ -1142,6 +1206,7 @@ window.DECK = {
     {
       id: "cobre",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/cobre.webp",
       nombre: "Cobre",
       alternativas: ["Cobre nativo"],
@@ -1161,6 +1226,7 @@ window.DECK = {
     {
       id: "apatito",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/apatito.webp",
       nombre: "Apatito",
       alternativas: ["Apatita", "Apatitos"],
@@ -1180,6 +1246,7 @@ window.DECK = {
     {
       id: "corindon",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/corindon.webp",
       nombre: "Corindón",
       alternativas: ["Corindones"],
@@ -1199,6 +1266,7 @@ window.DECK = {
     {
       id: "baritina",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/baritina.webp",
       nombre: "Baritina",
       alternativas: ["Barita", "Baritinas", "Espato pesado"],
@@ -1218,6 +1286,7 @@ window.DECK = {
     {
       id: "topacio",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/topacio.webp",
       nombre: "Topacio",
       alternativas: ["Topacios"],
@@ -1237,6 +1306,7 @@ window.DECK = {
     {
       id: "blenda-acaramelada",
       tipo: "mineral",
+      "categoria": "Minerales",
       imagen: "img/blenda-acaramelada.webp",
       nombre: "Blenda acaramelada",
       alternativas: ["Blenda", "Blendas", "Esfalerita", "Esfalerita acaramelada"],
@@ -1256,6 +1326,7 @@ window.DECK = {
     {
       id: "orthoceras",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/orthoceras.webp",
       nombre: "Orthoceras",
       alternativas: ["Ortoceras", "Ortocerátido", "Ortoceratido", "Ortocerátidos"],
@@ -1275,6 +1346,7 @@ window.DECK = {
     {
       id: "goniatites",
       tipo: "fosil",
+      "categoria": "Fósiles",
       imagen: "img/goniatites.webp",
       nombre: "Goniatites",
       alternativas: ["Goniatite", "Goniatítido", "Goniatitido", "Goniatítidos"],
@@ -1294,6 +1366,7 @@ window.DECK = {
     {
       "id": "triturus-marmoratus",
       "tipo": "animal",
+      "categoria": "Anfibios",
       "imagenes": [
         "img/triturus-marmoratus.webp",
         "img/triturus-marmoratus-1.webp"
@@ -1330,6 +1403,7 @@ window.DECK = {
     {
       "id": "chioglossa-lusitanica",
       "tipo": "animal",
+      "categoria": "Anfibios",
       "imagenes": [
         "img/chioglossa-lusitanica-1.webp"
       ],
@@ -1364,6 +1438,7 @@ window.DECK = {
     {
       "id": "vanellus-vanellus",
       "tipo": "animal",
+      "categoria": "Aves",
       "imagenes": [
         "img/vanellus-vanellus.webp",
         "img/vanellus-vanellus-1.webp"
@@ -1398,6 +1473,7 @@ window.DECK = {
     {
       "id": "troglodytes-troglodytes",
       "tipo": "animal",
+      "categoria": "Aves",
       "imagenes": [
         "img/troglodytes-troglodytes.webp"
       ],
@@ -1432,6 +1508,7 @@ window.DECK = {
     {
       "id": "fratercula-arctica",
       "tipo": "animal",
+      "categoria": "Aves",
       "imagenes": [
         "img/fratercula-arctica.webp",
         "img/fratercula-arctica-1.webp"
@@ -1466,6 +1543,7 @@ window.DECK = {
     {
       "id": "cumulo",
       "tipo": "espacio",
+      "categoria": "Espacio",
       "imagenes": [
         "img/cumulo-1.webp",
         "img/cumulo-2.webp"
@@ -1494,6 +1572,7 @@ window.DECK = {
     {
       "id": "lava-cordada",
       "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
       "imagenes": [
         "img/lava-cordada-1.webp",
         "img/lava-cordada-3.webp"
@@ -1522,6 +1601,7 @@ window.DECK = {
     {
       "id": "circo-glaciar",
       "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
       "imagenes": [
         "img/circo-glaciar-1.webp",
         "img/circo-glaciar-2.webp",
@@ -1548,6 +1628,7 @@ window.DECK = {
     {
       "id": "gryphaea",
       "tipo": "fosil",
+      "categoria": "Fósiles",
       "imagenes": [
         "img/gryphaea-2.webp",
         "img/gryphaea-3.webp"
@@ -1576,6 +1657,7 @@ window.DECK = {
     {
       "id": "musculo-estriado",
       "tipo": "histologia",
+      "categoria": "Histología",
       "imagenes": [
         "img/musculo-estriado-1.webp",
         "img/musculo-estriado-2.webp"
@@ -1608,6 +1690,7 @@ window.DECK = {
     {
       "id": "musculo-cardiaco",
       "tipo": "histologia",
+      "categoria": "Histología",
       "imagenes": [
         "img/musculo-cardiaco-1.webp",
         "img/musculo-cardiaco-2.webp"
@@ -1640,6 +1723,7 @@ window.DECK = {
     {
       "id": "hepatocito",
       "tipo": "histologia",
+      "categoria": "Histología",
       "imagenes": [
         "img/hepatocito-1.webp"
       ],
@@ -1671,6 +1755,7 @@ window.DECK = {
     {
       "id": "seccion-vasos",
       "tipo": "histologia",
+      "categoria": "Histología",
       "imagenes": [
         "img/seccion-vasos-1.webp",
         "img/seccion-vasos-2.webp"
@@ -1703,6 +1788,7 @@ window.DECK = {
     {
       "id": "lobaria-pulmonaria",
       "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
       "imagenes": [
         "img/lobaria-pulmonaria-1.webp",
         "img/lobaria-pulmonaria-2.webp"
@@ -1737,6 +1823,7 @@ window.DECK = {
     {
       "id": "fistulina-hepatica",
       "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
       "imagenes": [
         "img/fistulina-hepatica-1.webp",
         "img/fistulina-hepatica-2.webp"
@@ -1771,6 +1858,7 @@ window.DECK = {
     {
       "id": "lepista-nuda",
       "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
       "imagenes": [
         "img/lepista-nuda-1.webp",
         "img/lepista-nuda-2.webp"
@@ -1804,6 +1892,7 @@ window.DECK = {
     {
       "id": "thaumetopoea-pityocampa",
       "tipo": "animal",
+      "categoria": "Insectos",
       "imagenes": [
         "img/thaumetopoea-pityocampa-1.webp",
         "img/thaumetopoea-pityocampa-2.webp"
@@ -1838,6 +1927,7 @@ window.DECK = {
     {
       "id": "pieris-rapae",
       "tipo": "animal",
+      "categoria": "Insectos",
       "imagenes": [
         "img/pieris-rapae-1.webp",
         "img/pieris-rapae-2.webp"
@@ -1871,6 +1961,7 @@ window.DECK = {
     {
       "id": "rosalia-alpina",
       "tipo": "animal",
+      "categoria": "Insectos",
       "imagenes": [
         "img/rosalia-alpina-1.webp",
         "img/rosalia-alpina-2.webp"
@@ -1904,6 +1995,7 @@ window.DECK = {
     {
       "id": "apodemus-sylvaticus",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/apodemus-sylvaticus.webp",
         "img/apodemus-sylvaticus-1.webp"
@@ -1938,6 +2030,7 @@ window.DECK = {
     {
       "id": "canis-lupus",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/canis-lupus.webp",
         "img/canis-lupus-1.webp"
@@ -1973,6 +2066,7 @@ window.DECK = {
     {
       "id": "globicephala-melas",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/globicephala-melas.webp"
       ],
@@ -2007,6 +2101,7 @@ window.DECK = {
     {
       "id": "macaca-sylvanus",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/macaca-sylvanus.webp",
         "img/macaca-sylvanus-1.webp"
@@ -2042,6 +2137,7 @@ window.DECK = {
     {
       "id": "eliomys-quercinus",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/eliomys-quercinus-1.webp"
       ],
@@ -2076,6 +2172,7 @@ window.DECK = {
     {
       "id": "felis-silvestris",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/felis-silvestris.webp"
       ],
@@ -2110,6 +2207,7 @@ window.DECK = {
     {
       "id": "martes-foina",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/martes-foina-1.webp"
       ],
@@ -2143,6 +2241,7 @@ window.DECK = {
     {
       "id": "megaptera-novaeangliae",
       "tipo": "animal",
+      "categoria": "Mamíferos",
       "imagenes": [
         "img/megaptera-novaeangliae.webp",
         "img/megaptera-novaeangliae-1.webp"
@@ -2177,6 +2276,7 @@ window.DECK = {
     {
       "id": "escherichia-coli",
       "tipo": "histologia",
+      "categoria": "Microorganismos",
       "imagenes": [
         "img/escherichia-coli-1.webp",
         "img/escherichia-coli-2.webp"
@@ -2210,6 +2310,7 @@ window.DECK = {
     {
       "id": "spirulina-sp",
       "tipo": "histologia",
+      "categoria": "Microorganismos",
       "imagenes": [
         "img/spirulina-sp-1.webp",
         "img/spirulina-sp-2.webp"
@@ -2244,6 +2345,7 @@ window.DECK = {
     {
       "id": "vorticella-sp",
       "tipo": "histologia",
+      "categoria": "Microorganismos",
       "imagenes": [
         "img/vorticella-sp-1.webp"
       ],
@@ -2277,6 +2379,7 @@ window.DECK = {
     {
       "id": "clostridium-tetani",
       "tipo": "histologia",
+      "categoria": "Microorganismos",
       "imagenes": [
         "img/clostridium-tetani-1.webp"
       ],
@@ -2309,6 +2412,7 @@ window.DECK = {
     {
       "id": "virus-bacteriofago",
       "tipo": "histologia",
+      "categoria": "Microorganismos",
       "imagenes": [
         "img/virus-bacteriofago-1.webp",
         "img/virus-bacteriofago-2.webp"
@@ -2343,6 +2447,7 @@ window.DECK = {
     {
       "id": "malaquita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/malaquita-1.webp",
         "img/malaquita-2.webp",
@@ -2370,6 +2475,7 @@ window.DECK = {
     {
       "id": "celestina",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/celestina-1.webp",
         "img/celestina-3.webp"
@@ -2396,6 +2502,7 @@ window.DECK = {
     {
       "id": "fluorita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/fluorita-1.webp",
         "img/fluorita-2.webp",
@@ -2423,6 +2530,7 @@ window.DECK = {
     {
       "id": "hematites",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/hematites-1.webp",
         "img/hematites-2.webp",
@@ -2454,6 +2562,7 @@ window.DECK = {
     {
       "id": "lepidolita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/lepidolita-1.webp",
         "img/lepidolita-2.webp",
@@ -2481,6 +2590,7 @@ window.DECK = {
     {
       "id": "estaurolita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/estaurolita-1.webp",
         "img/estaurolita-2.webp"
@@ -2506,6 +2616,7 @@ window.DECK = {
     {
       "id": "goethita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/goethita-3.webp"
       ],
@@ -2530,6 +2641,7 @@ window.DECK = {
     {
       "id": "pirolusita",
       "tipo": "mineral",
+      "categoria": "Minerales",
       "imagenes": [
         "img/pirolusita-3.webp"
       ],
@@ -2554,6 +2666,7 @@ window.DECK = {
     {
       "id": "pholas-dactylus",
       "tipo": "animal",
+      "categoria": "Moluscos",
       "imagenes": [
         "img/pholas-dactylus-1.webp"
       ],
@@ -2588,6 +2701,7 @@ window.DECK = {
     {
       "id": "felimare-cantabrica",
       "tipo": "animal",
+      "categoria": "Moluscos",
       "imagenes": [
         "img/felimare-cantabrica-1.webp",
         "img/felimare-cantabrica-2.webp"
@@ -2621,6 +2735,7 @@ window.DECK = {
     {
       "id": "loligo-vulgaris",
       "tipo": "animal",
+      "categoria": "Moluscos",
       "imagenes": [
         "img/loligo-vulgaris-1.webp",
         "img/loligo-vulgaris-2.webp"
@@ -2654,6 +2769,7 @@ window.DECK = {
     {
       "id": "haliotis-tuberculata",
       "tipo": "animal",
+      "categoria": "Moluscos",
       "imagenes": [
         "img/haliotis-tuberculata-1.webp",
         "img/haliotis-tuberculata-2.webp"
@@ -2688,6 +2804,7 @@ window.DECK = {
     {
       "id": "araneus-diadematus",
       "tipo": "animal",
+      "categoria": "Otros artrópodos",
       "imagenes": [
         "img/araneus-diadematus-1.webp",
         "img/araneus-diadematus-2.webp"
@@ -2721,6 +2838,7 @@ window.DECK = {
     {
       "id": "argiope-bruennichi",
       "tipo": "animal",
+      "categoria": "Otros artrópodos",
       "imagenes": [
         "img/argiope-bruennichi-1.webp",
         "img/argiope-bruennichi-2.webp"
@@ -2754,6 +2872,7 @@ window.DECK = {
     {
       "id": "carcinus-maenas",
       "tipo": "animal",
+      "categoria": "Otros artrópodos",
       "imagenes": [
         "img/carcinus-maenas-1.webp",
         "img/carcinus-maenas-2.webp"
@@ -2789,6 +2908,7 @@ window.DECK = {
     {
       "id": "squilla-mantis",
       "tipo": "animal",
+      "categoria": "Otros artrópodos",
       "imagenes": [
         "img/squilla-mantis-1.webp"
       ],
@@ -2822,6 +2942,7 @@ window.DECK = {
     {
       "id": "buthus-occitanus",
       "tipo": "animal",
+      "categoria": "Otros artrópodos",
       "imagenes": [
         "img/buthus-occitanus-1.webp",
         "img/buthus-occitanus-2.webp"
@@ -2855,6 +2976,7 @@ window.DECK = {
     {
       "id": "actinia-equina",
       "tipo": "animal",
+      "categoria": "Otros invertebrados",
       "imagenes": [
         "img/actinia-equina-1.webp",
         "img/actinia-equina-2.webp"
@@ -2889,6 +3011,7 @@ window.DECK = {
     {
       "id": "arenicola-marina",
       "tipo": "animal",
+      "categoria": "Otros invertebrados",
       "imagenes": [
         "img/arenicola-marina-1.webp"
       ],
@@ -2923,6 +3046,7 @@ window.DECK = {
     {
       "id": "eulalia-viridis",
       "tipo": "animal",
+      "categoria": "Otros invertebrados",
       "imagenes": [
         "img/eulalia-viridis-1.webp"
       ],
@@ -2955,6 +3079,7 @@ window.DECK = {
     {
       "id": "asterias-rubens",
       "tipo": "animal",
+      "categoria": "Otros invertebrados",
       "imagenes": [
         "img/asterias-rubens-1.webp",
         "img/asterias-rubens-2.webp"
@@ -2987,6 +3112,7 @@ window.DECK = {
     {
       "id": "sardina-pilchardus",
       "tipo": "animal",
+      "categoria": "Peces",
       "imagenes": [
         "img/sardina-pilchardus.webp",
         "img/sardina-pilchardus-1.webp"
@@ -3022,6 +3148,7 @@ window.DECK = {
     {
       "id": "lophius-piscatorius",
       "tipo": "animal",
+      "categoria": "Peces",
       "imagenes": [
         "img/lophius-piscatorius-1.webp"
       ],
@@ -3057,6 +3184,7 @@ window.DECK = {
     {
       "id": "osmunda-regalis",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/osmunda-regalis-1.webp",
         "img/osmunda-regalis-2.webp"
@@ -3092,6 +3220,7 @@ window.DECK = {
     {
       "id": "lunularia-cruciata",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/lunularia-cruciata-1.webp"
       ],
@@ -3126,6 +3255,7 @@ window.DECK = {
     {
       "id": "asplenium-trichomanes",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/asplenium-trichomanes-1.webp",
         "img/asplenium-trichomanes-2.webp"
@@ -3160,6 +3290,7 @@ window.DECK = {
     {
       "id": "briza-minor",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/briza-minor-1.webp",
         "img/briza-minor-2.webp"
@@ -3194,6 +3325,7 @@ window.DECK = {
     {
       "id": "ceterach-officinarum",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/ceterach-officinarum-1.webp",
         "img/ceterach-officinarum-2.webp"
@@ -3228,6 +3360,7 @@ window.DECK = {
     {
       "id": "cymbalaria-muralis",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/cymbalaria-muralis-1.webp",
         "img/cymbalaria-muralis-2.webp"
@@ -3262,6 +3395,7 @@ window.DECK = {
     {
       "id": "dictyota-dichotoma",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/dictyota-dichotoma-1.webp",
         "img/dictyota-dichotoma-2.webp"
@@ -3296,6 +3430,7 @@ window.DECK = {
     {
       "id": "lagurus-ovatus",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/lagurus-ovatus-1.webp",
         "img/lagurus-ovatus-2.webp"
@@ -3330,6 +3465,7 @@ window.DECK = {
     {
       "id": "sorbus-aria",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/sorbus-aria-1.webp",
         "img/sorbus-aria-2.webp"
@@ -3364,6 +3500,7 @@ window.DECK = {
     {
       "id": "taxus-baccata",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/taxus-baccata-1.webp",
         "img/taxus-baccata-2.webp"
@@ -3398,6 +3535,7 @@ window.DECK = {
     {
       "id": "woodwardia-radicans",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/woodwardia-radicans-1.webp",
         "img/woodwardia-radicans-2.webp"
@@ -3431,6 +3569,7 @@ window.DECK = {
     {
       "id": "ascophyllum-nodosum",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/ascophyllum-nodosum-1.webp",
         "img/ascophyllum-nodosum-2.webp"
@@ -3463,6 +3602,7 @@ window.DECK = {
     {
       "id": "linaria-triornithophora",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/linaria-triornithophora-1.webp",
         "img/linaria-triornithophora-2.webp"
@@ -3496,6 +3636,7 @@ window.DECK = {
     {
       "id": "marchantia-polymorpha",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/marchantia-polymorpha-1.webp"
       ],
@@ -3528,6 +3669,7 @@ window.DECK = {
     {
       "id": "pseudotsuga-menziesii",
       "tipo": "planta",
+      "categoria": "Plantas",
       "imagenes": [
         "img/pseudotsuga-menziesii-1.webp",
         "img/pseudotsuga-menziesii-2.webp"
@@ -3561,6 +3703,7 @@ window.DECK = {
     {
       "id": "chalcides-bedriagai",
       "tipo": "animal",
+      "categoria": "Reptiles",
       "imagenes": [
         "img/chalcides-bedriagai-1.webp"
       ],
@@ -3595,6 +3738,7 @@ window.DECK = {
     {
       "id": "lacerta-schreiberi",
       "tipo": "animal",
+      "categoria": "Reptiles",
       "imagenes": [
         "img/lacerta-schreiberi.webp",
         "img/lacerta-schreiberi-1.webp"
@@ -3630,6 +3774,7 @@ window.DECK = {
     {
       "id": "vipera-seoanei",
       "tipo": "animal",
+      "categoria": "Reptiles",
       "imagenes": [
         "img/vipera-seoanei.webp",
         "img/vipera-seoanei-1.webp"
@@ -3665,6 +3810,7 @@ window.DECK = {
     {
       "id": "porfido",
       "tipo": "roca",
+      "categoria": "Rocas",
       "imagenes": [
         "img/porfido-1.webp"
       ],
