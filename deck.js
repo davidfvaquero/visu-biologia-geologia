@@ -4425,7 +4425,8 @@ window.DECK = {
       "tipo": "histologia",
       "categoria": "Histología",
       "imagenes": [
-        "img/tejido-pancreatico-1.webp"
+        "img/tejido-pancreatico-1.webp",
+        "img/tejido-pancreatico-2.webp"
       ],
       "nombre": "Tejido pancreático",
       "alternativas": [

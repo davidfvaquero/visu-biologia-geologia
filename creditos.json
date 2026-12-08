@@ -1068,16 +1068,16 @@
     "url": "https://www.inaturalist.org/observations/188909387"
   },
   "epitelio-pseudoestratificado-1": {
-    "autor": "Eugeenia Wen",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Histology-_Pseudostratified_ciliated_columnar_epithelium_t.s._trachea.png",
-    "url": "https://commons.wikimedia.org/wiki/File:Histology-_Pseudostratified_ciliated_columnar_epithelium_t.s._trachea.png"
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915090687).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915090687).jpg"
   },
   "epitelio-pseudoestratificado-2": {
-    "autor": "Magscope",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png",
-    "url": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png"
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg"
   },
   "equisetum-telmateia-1": {
     "autor": "Krzysztof Ziarnek, Kenraiz",
@@ -2646,10 +2646,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989335717).jpg"
   },
   "tejido-pancreatico-1": {
-    "autor": "علاء (Alaa)",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg"
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Larger_Islets_of_Langerhans_Near_the_Main_Interlobular_Ducts_in_the_Human_Pancreas_(32757253077).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Larger_Islets_of_Langerhans_Near_the_Main_Interlobular_Ducts_in_the_Human_Pancreas_(32757253077).jpg"
+  },
+  "tejido-pancreatico-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Encapsulated_Islet_of_Langerhans_(47725287851).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Encapsulated_Islet_of_Langerhans_(47725287851).jpg"
   },
   "thaumetopoea-pityocampa-1": {
     "autor": "Fernando Losada Rodríguez",

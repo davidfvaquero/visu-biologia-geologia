@@ -2,7 +2,7 @@
   {
     "id": "tejido-pancreatico",
     "tipo": "histologia",
-    "imagenes": ["img/tejido-pancreatico-1.webp"],
+    "imagenes": ["img/tejido-pancreatico-1.webp", "img/tejido-pancreatico-2.webp"],
     "nombre": "Tejido pancreático",
     "alternativas": ["Páncreas exocrino y endocrino", "Islote de Langerhans", "Glándula pancreática"],
     "prioridad": "B",

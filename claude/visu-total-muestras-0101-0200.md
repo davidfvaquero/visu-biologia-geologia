@@ -249,20 +249,21 @@
 - **Nombre**: Tejido pancreático
 - **Grupo / orden**: Tejido epitelial / Glándula mixta
 - **Prioridad**: B · **Comunidades**: Castilla y León
-- **Fotos** (1):
-  - tejido-pancreatico-1.webp — Alaa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg
+- **Fotos** (2):
+  - tejido-pancreatico-1.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Larger_Islets_of_Langerhans_Near_the_Main_Interlobular_Ducts_in_the_Human_Pancreas_(32757253077).jpg
+  - tejido-pancreatico-2.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Encapsulated_Islet_of_Langerhans_(47725287851).jpg
 - **Fuentes ficha**: fila `tejido-pancreatico` de visu-total-lista.md, bibliografía histológica estándar
-- **Dudas**: ninguna; micrografo H&E real de páncreas (acinos + islote), sin texto ni rótulos.
+- **Dudas**: ninguna; micrografos H&E reales de páncreas (acinos + islotes pálidos), sin texto, flechas ni viñeta. Sustituidas el 8-12-2026 (t_bce0d263).
 
 ### 2. epitelio-pseudoestratificado
 - **Nombre**: Epitelio pseudoestratificado ciliado traqueal
 - **Grupo / orden**: Tejido epitelial / Epitelio pseudoestratificado
 - **Prioridad**: B · **Comunidades**: Cantabria
 - **Fotos** (2):
-  - epitelio-pseudoestratificado-1.webp — Eugeenia Wen, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Histology-_Pseudostratified_ciliated_columnar_epithelium_t.s._trachea.png
-  - epitelio-pseudoestratificado-2.webp — Magscope, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png
+  - epitelio-pseudoestratificado-1.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915090687).jpg
+  - epitelio-pseudoestratificado-2.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg
 - **Fuentes ficha**: fila `epitelio-pseudoestratificado` de visu-total-lista.md, bibliografía histológica estándar
-- **Dudas**: ninguna; micrografas H&E reales de tráquea con epitelio ciliado, sin texto ni rótulos.
+- **Dudas**: ninguna; micrografos H&E de tráquea con borde ciliado y células caliciformes, sin texto ni barras. Sustituidas el 8-12-2026 (t_bce0d263).
 
 ### 3. colenquima
 - **Nombre**: Colénquima
@@ -293,7 +294,9 @@
 - **Fuentes ficha**: fila `blepharisma-sp` de visu-total-lista.md, bibliología de protistas estándar
 - **Dudas**: ninguna; micrografo al microscopio de luz, sin texto ni rótulos.
 
-**Nota lote 2 (Histología y Microorganismos)**: 5 muestras nuevas (4 Histología + 1 Microorganismos), prioridad B. epitelio-pseudoestratificado y tejido-pancreatico eran pendientes de foto del lote 1. hepatocito y clostridium-tetani del lote 1 conservan su(s) foto(s); se añadió segunda foto a hepatocito (hepatocito-2). No se consiguió segunda foto limpia para clostridium-tetani ni para tejido-pancreatico (descartadas por no cumplir mínimo de 700 px o por ser ilustración antigua); se dejaron con 1 foto cada una.
+**Nota lote 2 (Histología y Microorganismos)**: 5 muestras nuevas (4 Histología + 1 Microorganismos), prioridad B. epitelio-pseudoestratificado y tejido-pancreatico eran pendientes de foto del lote 1. hepatocito y clostridium-tetani del lote 1 conservan su(s) foto(s); se añadió segunda foto a hepatocito (hepatocito-2). No se consiguió segunda foto limpia para clostridium-tetani (descartadas por no cumplir mínimo de 700 px o por ser ilustración antigua); se dejó con 1 foto.
+
+**Nota reparación (t_bce0d263, 8-12-2026)**: `tejido-pancreatico` y `epitelio-pseudoestratificado` rehacen sus fotos con micrografos de la colección CC0 del Berkshire Community College (Wikimedia Commons). Páncreas: 2 fotos (acinos + islotes pálidos), sin viñeta ni rótulos. Tráquea: 2 fotos (epitelio pseudoestratificado ciliado con caliciformes), la segunda en detalle. Las cuatro se recortaron y pasaron a webp de 760-800 px y menos de 90 KB. Las dos muestras salen de `lotes/pendientes-foto/` y quedan publicadas con sus rutas corregidas en `deck.js`.
 
 ## Plantas (13 muestras) · lote 2, prioridad B
 

@@ -15,8 +15,8 @@ Están en el fragmento con su ficha y pistas completas y `imagenes: []`. Reinten
 | scyliorhinus-canicula | Peces (`Peces.json`) | A | `scyliorhinus-canicula`: fondo negro recortado (los seres vivos conservan su fondo) |
 | trachinus-draco | Peces (`Peces.json`) | A | `trachinus-draco`: fondo negro recortado |
 | spirograptus | Fósiles (`Fosiles.json`) | A | `spirograptus`: grabado en pizarra, no se distingue el graptolito |
-| tejido-pancreatico | Histología (`Histologia.json`) | B | `tejido-pancreatico-1`: dibujos, números, flechas y logo 40x; `tejido-pancreatico-2`: viñeta de microscopio, tejido no identificable |
-| epitelio-pseudoestratificado | Histología (`Histologia.json`) | B | `epitelio-pseudoestratificado-1`: parece epitelio plano estratificado, no ciliado (era su única foto) |
+| tejido-pancreatico | Histología (`Histologia.json`) | B | RESUELTA (lote 2, t_bce0d263): 2 fotos CC0 de Commons (acinos + islotes). Antes: `-1` con dibujos, números, flechas y logo 40x; `-2` con viñeta de microscopio |
+| epitelio-pseudoestratificado | Histología (`Histologia.json`) | B | RESUELTA (lote 2, t_bce0d263): 2 fotos CC0 de Commons (epitelio ciliado con caliciformes). Antes: `-1` parecía plano estratificado |
 
 ## 2. Fotos en duda retiradas del lote y guardadas en `img/dudosas/`
 
