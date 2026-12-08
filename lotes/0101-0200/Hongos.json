@@ -1,0 +1,239 @@
+[
+  {
+    "id": "amanita-caesarea",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/amanita-caesarea-1.webp",
+      "img/amanita-caesarea-2.webp"
+    ],
+    "nombre": "Amanita caesarea",
+    "alternativas": [
+      "Oronja",
+      "Huevo de rey",
+      "Amanita de los césares"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita caesarea",
+    "pistas": [
+      "Seta de sombrero naranja brillante, láminas y pie amarillos, y una bolsa blanca en la base.",
+      "Nace envuelta en una bolsa blanca; crece en encinares y alcornocales en verano y otoño."
+    ],
+    "info": [
+      "Basidiomiceto del orden Agaricales, familia Amanitaceae.",
+      "Sombrero anaranjado liso, láminas amarillas, pie amarillo con anillo y volva blanca en saco; carne blanca.",
+      "Bosques mediterráneos de encina, alcornoque y castaño; verano y otoño, más común en el sur y el oeste.",
+      "Micorrizógeno; el carpóforo sale de un «huevo» y se expande; esporas blancas.",
+      "La falsa oronja (A. muscaria) tiene láminas blancas, verrugas en el sombrero y volva con escamas.",
+      "Excelente comestible muy apreciado, siempre que se confirme la determinación."
+    ]
+  },
+  {
+    "id": "coprinus-comatus",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/coprinus-comatus-1.webp",
+      "img/coprinus-comatus-2.webp"
+    ],
+    "nombre": "Coprinus comatus",
+    "alternativas": [
+      "Matacandil",
+      "Barbuda",
+      "Coprino blanco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Agaricaceae",
+    "cientifico": "Coprinus comatus",
+    "pistas": [
+      "Seta blanca alargada con escamas, que al madurar se ennegrece y se deshace en tinta.",
+      "Sale en grupos en céspedes y bordes de camino, sobre suelos ricos en materia orgánica."
+    ],
+    "info": [
+      "Basidiomiceto del orden Agaricales, familia Agaricaceae.",
+      "Sombrero cilíndrico blanco cubierto de escamas; láminas apretadas que pasan de blancas a negras; pie con anillo.",
+      "Céspedes, bordes de caminos, jardines y suelos nitrogenados; común en toda España.",
+      "Saprófito; madura por autodigestión (delicuescencia) que convierte el sombrero en tinta negra.",
+      "Otros coprinos grises tienen el sombrero más delgado y acanalado desde el principio.",
+      "Buen comestible de joven, antes de que ennegrezca; no se debe mezclar con alcohol."
+    ]
+  },
+  {
+    "id": "macrolepiota-procera",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/macrolepiota-procera-1.webp",
+      "img/macrolepiota-procera-2.webp"
+    ],
+    "nombre": "Macrolepiota procera",
+    "alternativas": [
+      "Parasol",
+      "Seta de parasol",
+      "Matacandiles grandes"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Agaricaceae",
+    "cientifico": "Macrolepiota procera",
+    "pistas": [
+      "Sombrero de escamas pardas concéntricas sobre fondo claro, con pie largo jaspeado y anillo doble.",
+      "Crece en prados y claros, sola o en corro, en verano y otoño."
+    ],
+    "info": [
+      "Basidiomiceto del orden Agaricales, familia Agaricaceae.",
+      "Sombrero de hasta 30 cm con escamas pardas concéntricas; láminas blancas; pie atigrado con anillo doble y bulbo.",
+      "Prados, claros de bosque y bordes de caminos; frecuente en la Península.",
+      "Saprófito; el sombrero se abre como un paraguas al madurar y puede soltar esporas blancas.",
+      "Las lepiotas pequeñas (L. brunneoincarnata) son tóxicas y no tienen el pie atigrado.",
+      "Excelente comestible; solo se come el sombrero, y nunca si no hay seguridad total."
+    ]
+  },
+  {
+    "id": "fomes-fomentarius",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/fomes-fomentarius-1.webp",
+      "img/fomes-fomentarius-2.webp"
+    ],
+    "nombre": "Fomes fomentarius",
+    "alternativas": [
+      "Yesquero",
+      "Hongo de yesca",
+      "Fomes"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Polyporaceae",
+    "cientifico": "Fomes fomentarius",
+    "pistas": [
+      "Repisa leñosa gris en forma de casco, con bandas, pegada al tronco como un escalón.",
+      "Crece sobre hayas y abedules; su carne seca servía para encender el fuego."
+    ],
+    "info": [
+      "Basidiomiceto del orden Polyporales, familia Polyporaceae.",
+      "Carpóforo perenne, duro como la madera, en forma de casco o pezuña, gris con bandas concéntricas; poros en la cara inferior.",
+      "Troncos y tocones de haya, abedul y otras frondosas; norte peninsular.",
+      "Parásito y saprófito del leño: produce pudrición blanca en el interior del árbol.",
+      "Otras repisas leñosas son pardas o rojizas y su forma y huésped son distintos.",
+      "De su carne se hacía la yesca para encender fuego; no es comestible por su dureza."
+    ]
+  },
+  {
+    "id": "laetiporus-sulphureus",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/laetiporus-sulphureus-1.webp",
+      "img/laetiporus-sulphureus-2.webp"
+    ],
+    "nombre": "Laetiporus sulphureus",
+    "alternativas": [
+      "Pollo del bosque",
+      "Políporo azufrado",
+      "Seta de azufre"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Fomitopsidaceae",
+    "cientifico": "Laetiporus sulphureus",
+    "pistas": [
+      "Repisas amarillas apiladas como tejas sobre troncos de roble o castaño.",
+      "Su carne blanda recuerda a la de un ave; provoca pudrición parda en la madera."
+    ],
+    "info": [
+      "Basidiomiceto del orden Polyporales, familia Fomitopsidaceae.",
+      "Carpóforos en repisas imbricadas de color amarillo azufre a anaranjado; poros amarillos; carne blanca y blanda.",
+      "Troncos vivos o muertos de quercíneas y castaño; oeste y norte peninsular.",
+      "Parásito de la madera que causa pudrición parda; aparece en verano y otoño.",
+      "Otras setas de repisa son pardas o grises y leñosas, no amarillas y carnosas.",
+      "Comestible de joven, aunque puede provocar molestias digestivas en algunas personas."
+    ]
+  },
+  {
+    "id": "rhizocarpon-geographicum",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/rhizocarpon-geographicum-1.webp",
+      "img/rhizocarpon-geographicum-2.webp"
+    ],
+    "nombre": "Rhizocarpon geographicum",
+    "alternativas": [
+      "Liquen mapa",
+      "Liquen geográfico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Rhizocarpaceae",
+    "cientifico": "Rhizocarpon geographicum",
+    "pistas": [
+      "Costra amarillo verdosa sobre roca, dividida en parcelas por líneas negras que dibujan fronteras.",
+      "Vive en rocas silíceas desnudas de montaña y crece tan despacio que sirve para datar superficies."
+    ],
+    "info": [
+      "Liquen crustáceo formado por un hongo ascomicete y un alga verde.",
+      "Talo areolado amarillo verdoso con un protalo negro entre las areolas; apotecios negros hundidos.",
+      "Rocas silíceas desnudas, sobre todo en montaña y zonas frías; norte y sistemas montañosos.",
+      "Crece muy lentamente (décimas de milímetro al año); se reproduce por esporas y por fragmentos.",
+      "Otras costras amarillas no tienen el dibujo negro que separa las areolas.",
+      "Se usa en liquenometría para datar morrenas y superficies rocosas recientes."
+    ]
+  },
+  {
+    "id": "evernia-prunastri",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/evernia-prunastri-1.webp",
+      "img/evernia-prunastri-2.webp"
+    ],
+    "nombre": "Evernia prunastri",
+    "alternativas": [
+      "Musgo de roble",
+      "Liquen de las ramas",
+      "Evernia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Parmeliaceae",
+    "cientifico": "Evernia prunastri",
+    "pistas": [
+      "Talo colgante y aplanado, verde grisáceo por un lado y blanco por el otro, sobre corteza.",
+      "Su olor dulce y terroso se ha usado en perfumería durante siglos."
+    ],
+    "info": [
+      "Liquen folioso-fruticuloso de hongo ascomicete y alga verde, familia Parmeliaceae.",
+      "Talo ramificado y aplanado, verde grisáceo por arriba y blanco por debajo; soredios en los bordes.",
+      "Ramas y troncos de árboles, en bosques y setos; común en zonas húmedas de la Península.",
+      "Simbiosis de hongo y alga; se propaga sobre todo por soredios que arrastra el viento.",
+      "Ramalina y Pseudevernia tienen las dos caras del mismo color o el talo más rígido.",
+      "Base de perfumes (el llamado musgo de roble); también bioindicador de calidad del aire."
+    ]
+  }
+]

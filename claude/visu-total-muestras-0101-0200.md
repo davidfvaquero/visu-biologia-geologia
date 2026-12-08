@@ -294,3 +294,208 @@
 - **Dudas**: ninguna; micrografo al microscopio de luz, sin texto ni rótulos.
 
 **Nota lote 2 (Histología y Microorganismos)**: 5 muestras nuevas (4 Histología + 1 Microorganismos), prioridad B. epitelio-pseudoestratificado y tejido-pancreatico eran pendientes de foto del lote 1. hepatocito y clostridium-tetani del lote 1 conservan su(s) foto(s); se añadió segunda foto a hepatocito (hepatocito-2). No se consiguió segunda foto limpia para clostridium-tetani ni para tejido-pancreatico (descartadas por no cumplir mínimo de 700 px o por ser ilustración antigua); se dejaron con 1 foto cada una.
+
+## Plantas (13 muestras) · lote 2, prioridad B
+
+### 1. adiantum-capillus-veneris
+- **Nombre**: Adiantum capillus-veneris
+- **Grupo / orden**: Pteridofitas / Pteridaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - adiantum-capillus-veneris-1.webp — Krzysztof Ziarnek, Kenraiz, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_kz08.jpg
+  - adiantum-capillus-veneris-2.webp — Syrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_01.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 2. betula-pendula
+- **Nombre**: Betula pendula
+- **Grupo / orden**: Angiospermas / Betulaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - betula-pendula-1.webp — DimiTalen, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Betula_pendula_male_catkins_2.jpg
+  - betula-pendula-2.webp — Andrey Butko, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Betula_pendula_in_Sedovo_1.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 3. alnus-glutinosa
+- **Nombre**: Alnus glutinosa
+- **Grupo / orden**: Angiospermas / Betulaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - alnus-glutinosa-1.webp — AEngelhardt, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_(Schwarzerle).jpg
+  - alnus-glutinosa-2.webp — Willow, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 4. juniperus-oxycedrus
+- **Nombre**: Juniperus oxycedrus
+- **Grupo / orden**: Gimnospermas / Cupressaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - juniperus-oxycedrus-1.webp — Balles2601 (iNaturalist profile: Balles2601), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus_2601.jpg
+  - juniperus-oxycedrus-2.webp — David Gaya, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 5. ruscus-aculeatus
+- **Nombre**: Ruscus aculeatus
+- **Grupo / orden**: Angiospermas / Asparagaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - ruscus-aculeatus-1.webp — Josep Gesti, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus,_Santa_Coloma_de_Farners.jpg
+  - ruscus-aculeatus-2.webp — Xemenendura, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus_c.JPG
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 6. arbutus-unedo
+- **Nombre**: Arbutus unedo
+- **Grupo / orden**: Angiospermas / Ericaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - arbutus-unedo-1.webp — Calistemon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arbutus_unedo_in_Golden_Valley_Tree_Park,_May_2022_01.jpg
+  - arbutus-unedo-2.webp — Luis Fernández García, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arbutus_unedo_20241115a.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 7. cistus-ladanifer
+- **Nombre**: Cistus ladanifer
+- **Grupo / orden**: Angiospermas / Cistaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - cistus-ladanifer-1.webp — Alvesgaspar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cistus_ladanifer_April_2026-1.jpg
+  - cistus-ladanifer-2.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cistus_ladanifer_kz08.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 8. crataegus-monogyna
+- **Nombre**: Crataegus monogyna
+- **Grupo / orden**: Angiospermas / Rosaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - crataegus-monogyna-1.webp — Zeynel Cebeci, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_-_Common_hawthorn,_Adana_2016_01-1.jpg
+  - crataegus-monogyna-2.webp — Krzysztof Golik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_in_Aveyron_02.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 9. sambucus-nigra
+- **Nombre**: Sambucus nigra
+- **Grupo / orden**: Angiospermas / Adoxaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - sambucus-nigra-1.webp — Willow, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg
+  - sambucus-nigra-2.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sambucus_nigra_kz18.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 10. equisetum-telmateia
+- **Nombre**: Equisetum telmateia
+- **Grupo / orden**: Pteridofitas / Equisetaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - equisetum-telmateia-1.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_kz03.jpg
+  - equisetum-telmateia-2.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_subsp._telmateia_kz01.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 11. ophrys-apifera
+- **Nombre**: Ophrys apifera
+- **Grupo / orden**: Angiospermas / Orchidaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - ophrys-apifera-1.webp — JackyM59, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ophrys_abeille,Ophrys_apifera.jpg
+  - ophrys-apifera-2.webp — (Hans Hillewaert), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ophrys_apifera_(autopollination).jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 12. narcissus-pseudonarcissus
+- **Nombre**: Narcissus pseudonarcissus
+- **Grupo / orden**: Angiospermas / Amaryllidaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - narcissus-pseudonarcissus-1.webp — Agadez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_%E2%80%93_front.jpg
+  - narcissus-pseudonarcissus-2.webp — Meneerke bloem, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_side_view2.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 13. chondrus-crispus
+- **Nombre**: Chondrus crispus
+- **Grupo / orden**: Algas rojas / Gigartinaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - chondrus-crispus-1.webp — Ryan Hodnett, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Gooseberry_Cove_Provincial_Park,_Newfoundland_2019-08-10.jpg
+  - chondrus-crispus-2.webp — Ryan Hodnett, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Tor_Bay_Provincial_Park,_Nova_Scotia_2022-07-27_(02).jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+## Hongos y líquenes (7 muestras) · lote 2, prioridad B
+
+### 1. amanita-caesarea
+- **Nombre**: Amanita caesarea
+- **Grupo / orden**: Basidiomicetos / Amanitaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - amanita-caesarea-1.webp — GLJIVARSKO DRUSTVO NIS from Serbia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:AMANITA_CAESAREA_(Scorp._Fr.)_Quelet_(5981754604).jpg
+  - amanita-caesarea-2.webp — Amanita_caesarea.JPG: User:Archenzo derivative work: Ak ccm (talk), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Amanita_caesarea_cropped.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 2. coprinus-comatus
+- **Nombre**: Coprinus comatus
+- **Grupo / orden**: Basidiomicetos / Agaricaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - coprinus-comatus-1.webp — Shonebrooks, CC0, https://commons.wikimedia.org/wiki/File:Coprinus_comatus_(Shaggy_Ink_Cap)_Mushroom.jpg
+  - coprinus-comatus-2.webp — Jörg Hempel, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Coprinus_comatus_LC0117.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 3. macrolepiota-procera
+- **Nombre**: Macrolepiota procera
+- **Grupo / orden**: Basidiomicetos / Agaricaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - macrolepiota-procera-1.webp — Chrumps, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Macrolepiota-procera.jpg
+  - macrolepiota-procera-2.webp — George Chernilevsky, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Macrolepiota_procera_2020_G3.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 4. fomes-fomentarius
+- **Nombre**: Fomes fomentarius
+- **Grupo / orden**: Basidiomicetos / Polyporaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - fomes-fomentarius-1.webp — George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2009_G2.jpg
+  - fomes-fomentarius-2.webp — George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 5. laetiporus-sulphureus
+- **Nombre**: Laetiporus sulphureus
+- **Grupo / orden**: Basidiomicetos / Fomitopsidaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - laetiporus-sulphureus-1.webp — George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2010_G1.jpg
+  - laetiporus-sulphureus-2.webp — George Chernilevsky, Public domain, https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 6. rhizocarpon-geographicum
+- **Nombre**: Rhizocarpon geographicum
+- **Grupo / orden**: Ascomicetos / Rhizocarpaceae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - rhizocarpon-geographicum-1.webp — Christopher Stephens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_103573728.jpg
+  - rhizocarpon-geographicum-2.webp — William Stephens, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_158137833.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+
+### 7. evernia-prunastri
+- **Nombre**: Evernia prunastri
+- **Grupo / orden**: Ascomicetos / Parmeliaceae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - evernia-prunastri-1.webp — Björn S..., CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Evernia_prunastri_(34507040112).jpg
+  - evernia-prunastri-2.webp — Vesa Oikonen, CC0, https://commons.wikimedia.org/wiki/File:Evernia_prunastri_93980733.jpg
+- **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
+- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+

@@ -47,6 +47,36 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg"
   },
+  "amanita-caesarea-1": {
+    "autor": "GLJIVARSKO DRUSTVO NIS from Serbia",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:AMANITA_CAESAREA_(Scorp._Fr.)_Quelet_(5981754604).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:AMANITA_CAESAREA_(Scorp._Fr.)_Quelet_(5981754604).jpg"
+  },
+  "amanita-caesarea-2": {
+    "autor": "Amanita_caesarea.JPG: User:Archenzo derivative work: Ak ccm (talk)",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Amanita_caesarea_cropped.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Amanita_caesarea_cropped.jpg"
+  },
+  "annularia-stellata-1": {
+    "autor": "Woudloper",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia_Stellata.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia_Stellata.jpg"
+  },
+  "annularia-stellata-2": {
+    "autor": "Luis Fernández García",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia_stellata_20170301.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia_stellata_20170301.jpg"
+  },
+  "annularia-stellata-3": {
+    "autor": "Hectonichus",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calamitaceae_-_Annularia_stellata.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Calamitaceae_-_Annularia_stellata.JPG"
+  },
   "apodemus-sylvaticus": {
     "autor": "Christian Fischer",
     "licencia": "CC BY-SA 4.0",
@@ -162,10 +192,16 @@
     "url": "https://www.inaturalist.org/observations/419108827"
   },
   "betula-pendula-1": {
-    "autor": "Percita at Flickr",
-    "licencia": "CC BY-SA 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg"
+    "autor": "DimiTalen",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Betula_pendula_male_catkins_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Betula_pendula_male_catkins_2.jpg"
+  },
+  "betula-pendula-2": {
+    "autor": "Andrey Butko",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Betula_pendula_in_Sedovo_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Betula_pendula_in_Sedovo_1.jpg"
   },
   "blepharisma-1": {
     "autor": "Fritzmann2002",
@@ -186,10 +222,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg"
   },
   "bufo-bufo-1": {
-    "autor": "(c) Diego González Dopico, some rights reserved (CC BY)",
-    "licencia": "cc-by",
-    "enlace": "https://www.inaturalist.org/observations/419267064",
-    "url": "https://www.inaturalist.org/observations/419267064"
+    "autor": "Holger Krisp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Bufo-bufo-erdkroete-maennlich.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bufo-bufo-erdkroete-maennlich.jpg"
   },
   "buthus-occitanus-1": {
     "autor": "Benjamin Carbuccia",
@@ -270,10 +306,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Gooseberry_Cove_Provincial_Park,_Newfoundland_2019-08-10.jpg"
   },
   "chondrus-crispus-2": {
-    "autor": "Ansgar Gruber",
+    "autor": "Ryan Hodnett",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_2015-09-08_ag_M0010183.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_2015-09-08_ag_M0010183.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Tor_Bay_Provincial_Park,_Nova_Scotia_2022-07-27_(02).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Tor_Bay_Provincial_Park,_Nova_Scotia_2022-07-27_(02).jpg"
   },
   "chrysaora-hysoscella-1": {
     "autor": "jeremy_capelle",
@@ -370,6 +406,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/396417471",
     "url": "https://www.inaturalist.org/photos/396417471"
+  },
+  "coprinus-comatus-1": {
+    "autor": "Shonebrooks",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_(Shaggy_Ink_Cap)_Mushroom.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_(Shaggy_Ink_Cap)_Mushroom.jpg"
+  },
+  "coprinus-comatus-2": {
+    "autor": "Jörg Hempel",
+    "licencia": "CC BY-SA 2.0 de",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_LC0117.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coprinus_comatus_LC0117.jpg"
   },
   "corystes-cassivelaunus-1": {
     "autor": "bernardpicton",
@@ -509,6 +557,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Escherichia_coli_Gram_Stain.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Escherichia_coli_Gram_Stain.jpg"
   },
+  "esfalerita-1": {
+    "autor": "Ivar Leidus",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Creede,_Mineral_County,_Colorado,_USA.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Creede,_Mineral_County,_Colorado,_USA.jpg"
+  },
   "estaurolita-1": {
     "autor": "Zbynek Burival",
     "licencia": "CC BY-SA 4.0",
@@ -526,6 +580,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis1.jpg"
+  },
+  "evernia-prunastri-1": {
+    "autor": "Björn S...",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Evernia_prunastri_(34507040112).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Evernia_prunastri_(34507040112).jpg"
+  },
+  "evernia-prunastri-2": {
+    "autor": "Vesa Oikonen",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Evernia_prunastri_93980733.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Evernia_prunastri_93980733.jpg"
   },
   "felimare-cantabrica-1": {
     "autor": "Diego Delso",
@@ -586,6 +652,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Fluorine_MHNT.MIN.2010.16.1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fluorine_MHNT.MIN.2010.16.1.jpg"
+  },
+  "fomes-fomentarius-1": {
+    "autor": "George Chernilevsky",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2009_G2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2009_G2.jpg"
+  },
+  "fomes-fomentarius-2": {
+    "autor": "George Chernilevsky",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg"
   },
   "fratercula-arctica": {
     "autor": "Andreas Trepte",
@@ -707,6 +785,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Human_liver.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Human_liver.jpg"
   },
+  "hexagonaria-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hexagonaria_percarinata_(fossil_coral)_(Traverse_Group,_Middle_Devonian;_Michigan,_USA)_1_(41494451384).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hexagonaria_percarinata_(fossil_coral)_(Traverse_Group,_Middle_Devonian;_Michigan,_USA)_1_(41494451384).jpg"
+  },
   "juniperus-oxycedrus-1": {
     "autor": "Balles2601 (iNaturalist profile: Balles2601)",
     "licencia": "CC BY-SA 4.0",
@@ -714,10 +798,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus_2601.jpg"
   },
   "juniperus-oxycedrus-2": {
-    "autor": "Xemenendura",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus_mi.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus_mi.JPG"
+    "autor": "David Gaya",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Juniperus_oxycedrus.jpg"
   },
   "lacerta-schreiberi": {
     "autor": "Adrian198cm",
@@ -730,6 +814,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg"
+  },
+  "laetiporus-sulphureus-1": {
+    "autor": "George Chernilevsky",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2010_G1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2010_G1.jpg"
+  },
+  "laetiporus-sulphureus-2": {
+    "autor": "George Chernilevsky",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg"
   },
   "lagurus-ovatus-1": {
     "autor": "Fernando Losada Rodríguez",
@@ -881,6 +977,18 @@
     "enlace": "https://www.inaturalist.org/photos/715108688",
     "url": "https://www.inaturalist.org/photos/715108688"
   },
+  "macrolepiota-procera-1": {
+    "autor": "Chrumps",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Macrolepiota-procera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Macrolepiota-procera.jpg"
+  },
+  "macrolepiota-procera-2": {
+    "autor": "George Chernilevsky",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Macrolepiota_procera_2020_G3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Macrolepiota_procera_2020_G3.jpg"
+  },
   "malaquita-1": {
     "autor": "TheFurther21",
     "licencia": "CC BY-SA 4.0",
@@ -953,6 +1061,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_%E2%80%93_front.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_%E2%80%93_front.jpg"
   },
+  "narcissus-pseudonarcissus-2": {
+    "autor": "Meneerke bloem",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_side_view2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_side_view2.jpg"
+  },
   "nebulosa-orion": {
     "autor": "NASA/JPL (Hubble)",
     "licencia": "Dominio publico (NASA)",
@@ -976,6 +1090,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/127456861",
     "url": "https://www.inaturalist.org/photos/127456861"
+  },
+  "neuropteris-1": {
+    "autor": "Remove \"cropped\" from file name and see original file",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg"
+  },
+  "neuropteris-3": {
+    "autor": "Bloopityboop",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_ovata.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_ovata.jpg"
   },
   "oedipoda-caerulescens-1": {
     "autor": "kostaszontanos",
@@ -1127,6 +1253,30 @@
     "enlace": "https://www.inaturalist.org/photos/473232125",
     "url": "https://www.inaturalist.org/photos/473232125"
   },
+  "rhizocarpon-geographicum-1": {
+    "autor": "Christopher Stephens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_103573728.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_103573728.jpg"
+  },
+  "rhizocarpon-geographicum-2": {
+    "autor": "William Stephens",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_158137833.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_158137833.jpg"
+  },
+  "rhynchonella-1": {
+    "autor": "porshunta",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG"
+  },
+  "rhynchonella-2": {
+    "autor": "porshunta",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Leptaena_sp_%2B_Rhynchonella_sp.2_-_Silurico_medio.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Leptaena_sp_%2B_Rhynchonella_sp.2_-_Silurico_medio.JPG"
+  },
   "rosalia-alpina-1": {
     "autor": "IvanHabiprot",
     "licencia": "CC BY 4.0",
@@ -1164,10 +1314,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus,_Santa_Coloma_de_Farners.jpg"
   },
   "ruscus-aculeatus-2": {
-    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "autor": "Xemenendura",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus_kz03.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus_kz03.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus_c.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus_c.JPG"
   },
   "sambucus-nigra-1": {
     "autor": "Willow",
@@ -1241,6 +1391,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_kz03.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_kz03.jpg"
   },
+  "spirograptus-1": {
+    "autor": "Wlodzimierz",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg"
+  },
   "spirulina-sp-1": {
     "autor": "Mélissa José",
     "licencia": "CC BY-SA 4.0",
@@ -1258,6 +1414,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg"
+  },
+  "stigmaria-sp-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg"
+  },
+  "stigmaria-sp-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_1.jpg"
   },
   "taxus-baccata-1": {
     "autor": "sylvainm_53",

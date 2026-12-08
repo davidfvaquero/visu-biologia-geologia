@@ -1,0 +1,441 @@
+[
+  {
+    "id": "adiantum-capillus-veneris",
+    "tipo": "planta",
+    "imagenes": [
+      "img/adiantum-capillus-veneris-1.webp",
+      "img/adiantum-capillus-veneris-2.webp"
+    ],
+    "nombre": "Adiantum capillus-veneris",
+    "alternativas": [
+      "Culantrillo de pozo",
+      "Culantrillo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Pteridaceae",
+    "cientifico": "Adiantum capillus-veneris",
+    "pistas": [
+      "Helecho pequeño de frondes finísimas; al mojarse, el agua resbala sin empapar la hoja.",
+      "Vive en grietas húmedas de paredones calizos y junto a fuentes; hojas divididas en abanicos."
+    ],
+    "info": [
+      "Pteridáceas (Pteridaceae), familia de helechos con esporangios al borde de la hoja.",
+      "Frondes finas, dos o tres veces divididas, con foliolos en abanico de borde dentado; raquis oscuro.",
+      "Roquedos calizos sombreados, grietas, fuentes y muros húmedos; en casi toda la Península, Baleares y Canarias.",
+      "Helecho con rizoma rastrero; se reproduce por esporas reunidas en soros marginales, sin indusio verdadero, ocultos bajo el borde doblado.",
+      "Otros helechos de pared tienen frondes enteras o poco divididas; este los divide en segmentos acuñados.",
+      "Muy usado en jardinería de interior y en infusión como expectorante suave."
+    ]
+  },
+  {
+    "id": "betula-pendula",
+    "tipo": "planta",
+    "imagenes": [
+      "img/betula-pendula-1.webp",
+      "img/betula-pendula-2.webp"
+    ],
+    "nombre": "Betula pendula",
+    "alternativas": [
+      "Abedul",
+      "Abedul común",
+      "Abedul péndulo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Betulaceae",
+    "cientifico": "Betula pendula",
+    "pistas": [
+      "Árbol de tronco blanco que se desprende en tiras de papel y ramillas colgantes.",
+      "Hojas romboidales de borde aserrado y amentos largos que cuelgan; pierde la hoja en invierno."
+    ],
+    "info": [
+      "Betuláceas (Betulaceae), familia de árboles de flor unisexual en amentos.",
+      "Corteza blanca papirácea con fisuras negras; hojas romboidales, glabras y aserradas; amentos péndulos.",
+      "Suelos frescos y ácidos, bordes de turberas y claros de montaña; norte peninsular y Pirineos, escaso en el resto.",
+      "Caducifolio y monoico; floración temprana antes de las hojas; polinización por viento y semillas aladas.",
+      "El abedul pubescente (B. pubescens) tiene hojas más redondeadas y pelosas y ramas no colgantes.",
+      "Madera clara y ligera; su corteza se usó para curtir y como yesca, y es especie pionera tras incendios."
+    ]
+  },
+  {
+    "id": "alnus-glutinosa",
+    "tipo": "planta",
+    "imagenes": [
+      "img/alnus-glutinosa-1.webp",
+      "img/alnus-glutinosa-2.webp"
+    ],
+    "nombre": "Alnus glutinosa",
+    "alternativas": [
+      "Aliso",
+      "Aliso negro",
+      "Alno"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Betulaceae",
+    "cientifico": "Alnus glutinosa",
+    "pistas": [
+      "Árbol de ribera con hojas redondeadas, escotadas en la punta y pegajosas de jóvenes.",
+      "Sus raíces viven encharcadas y fijan nitrógeno; las piñas leñosas pequeñas quedan todo el invierno."
+    ],
+    "info": [
+      "Betuláceas (Betulaceae); pariente del abedul, con amentos y frutos en conos leñosos.",
+      "Hojas orbiculares, algo escotadas en el ápice, dentadas y viscosas; corteza parda agrietada; conos femeninos pequeños.",
+      "Orillas de ríos y arroyos, suelos encharcados y alisedas; común en la Península salvo el sureste más árido.",
+      "Caducifolio y monoico; fija nitrógeno atmosférico gracias a bacterias del género Frankia en sus raíces.",
+      "El avellano tiene hojas puntiagudas y amentos masculinos en racimos colgantes largos.",
+      "Su madera aguanta bajo el agua: se usó en pilotes y entibaciones; sus raíces sujetan las márgenes."
+    ]
+  },
+  {
+    "id": "juniperus-oxycedrus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/juniperus-oxycedrus-1.webp",
+      "img/juniperus-oxycedrus-2.webp"
+    ],
+    "nombre": "Juniperus oxycedrus",
+    "alternativas": [
+      "Enebro rojo",
+      "Cade",
+      "Enebro de la miera"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Cupressaceae",
+    "cientifico": "Juniperus oxycedrus",
+    "pistas": [
+      "Arbusto pinchudo de hojas rígidas con dos bandas blancas por debajo y bolitas rojizas.",
+      "Vive en matorrales secos y calizos; de su leña se destila un aceite oscuro de olor fuerte."
+    ],
+    "info": [
+      "Cupresáceas (Cupressaceae), conífera de hojas aciculares y conos carnosos.",
+      "Hojas aciculares rígidas y punzantes con dos bandas estomáticas blancas en el envés; gálbulos esféricos rojizos.",
+      "Matorrales secos, encinares y pinares sobre suelos calizos; casi toda la Península y Baleares.",
+      "Arbusto o arbolillo dioico y perennifolio; los conos femeninos carnosos maduran al segundo año.",
+      "El enebro común (J. communis) tiene una sola banda blanca en la hoja y gálbulos azulados.",
+      "De su madera se obtiene por destilación la miera, usada para curar heridas del ganado."
+    ]
+  },
+  {
+    "id": "ruscus-aculeatus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ruscus-aculeatus-1.webp",
+      "img/ruscus-aculeatus-2.webp"
+    ],
+    "nombre": "Ruscus aculeatus",
+    "alternativas": [
+      "Rusco",
+      "Arrayán salvaje",
+      "Brusco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asparagaceae",
+    "cientifico": "Ruscus aculeatus",
+    "pistas": [
+      "Arbustillo de hojas falsas ovales que acaban en punta dura; parece no tener hojas de verdad.",
+      "En primavera da flores verdosas diminutas en el centro de esas hojas y luego bayas rojas."
+    ],
+    "info": [
+      "Asparagáceas (Asparagaceae), antes entre las liliáceas.",
+      "Tallos verdes y cladodios ovales con punta espinosa; flores pequeñas verdosas y bayas rojas.",
+      "Sotobosques y matorrales mediterráneos sombreados; Península y Baleares.",
+      "Perenne y dioico, con rizoma; los cladodios son tallos aplanados que hacen de hoja.",
+      "El arrayán verdadero (Myrtus) tiene hojas reales y flores blancas con muchos estambres.",
+      "Ornamental y medicinal: sus rizomas se usan en preparados para la circulación venosa."
+    ]
+  },
+  {
+    "id": "arbutus-unedo",
+    "tipo": "planta",
+    "imagenes": [
+      "img/arbutus-unedo-1.webp",
+      "img/arbutus-unedo-2.webp"
+    ],
+    "nombre": "Arbutus unedo",
+    "alternativas": [
+      "Madroño",
+      "Madroñera"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Arbutus unedo",
+    "pistas": [
+      "Arbolillo de hoja perenne y coriácea con campanillas blancas y frutos redondos rojos rugosos.",
+      "Florece en otoño mientras aún cuelgan los frutos del año anterior; vive en suelos ácidos."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae), la familia del brezo y la gayuba.",
+      "Hojas lanceoladas, coriáceas y aserradas; flores blancas acampanadas en panículas; frutos rojos con verrugas.",
+      "Bosques y matorrales sobre sustratos silíceos, sobre todo en el oeste y el sur; también Baleares.",
+      "Perennifolio; florece en otoño y el fruto tarda un año en madurar, por eso coinciden flores y frutos.",
+      "El labiérnago (Phillyrea) tiene hojas parecidas pero frutos negruzcos pequeños.",
+      "Frutos comestibles en mermeladas y licores; su nombre latino sugiere que basta uno, por su sabor."
+    ]
+  },
+  {
+    "id": "cistus-ladanifer",
+    "tipo": "planta",
+    "imagenes": [
+      "img/cistus-ladanifer-1.webp",
+      "img/cistus-ladanifer-2.webp"
+    ],
+    "nombre": "Cistus ladanifer",
+    "alternativas": [
+      "Jara pringosa",
+      "Jara",
+      "Estepa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Cistaceae",
+    "cientifico": "Cistus ladanifer",
+    "pistas": [
+      "Arbusto de hojas alargadas y pegajosas, con flores blancas grandes y una mancha roja en la base.",
+      "Toda la planta huele a resina; invade suelos ácidos y rebrota tras los incendios."
+    ],
+    "info": [
+      "Cistáceas (Cistaceae), familia de jaras y estepas.",
+      "Hojas lanceoladas, viscosas y aromáticas; flores blancas de pétalos arrugados con mancha granate en la uña.",
+      "Matorrales y claros sobre suelos ácidos; oeste y centro peninsular, rara en Baleares.",
+      "Arbusto perennifolio; florece en primavera, polinizado por abejas; sus semillas duras germinan tras el fuego.",
+      "La jara blanca (C. monspeliensis) tiene flores pequeñas y hojas estrechas sin mancha.",
+      "Del láudano que segregan sus hojas salen perfumes; da mieles oscuras muy apreciadas."
+    ]
+  },
+  {
+    "id": "crataegus-monogyna",
+    "tipo": "planta",
+    "imagenes": [
+      "img/crataegus-monogyna-1.webp",
+      "img/crataegus-monogyna-2.webp"
+    ],
+    "nombre": "Crataegus monogyna",
+    "alternativas": [
+      "Espino albar",
+      "Majuelo",
+      "Espino blanco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rosaceae",
+    "cientifico": "Crataegus monogyna",
+    "pistas": [
+      "Arbusto de ramas leñosas con pinchos, flores de cinco pétalos en ramillete y bayas rojas.",
+      "Forma setos impenetrables; sus hojas están divididas en lóbulos y huelen a almendra en flor."
+    ],
+    "info": [
+      "Rosáceas (Rosaceae), la familia del manzano y la zarza.",
+      "Hojas lobuladas, lampiñas; flores blancas con cinco pétalos en corimbos; frutos rojos con un hueso.",
+      "Setos, bordes de bosque y matorrales; común en casi toda la Península y Baleares.",
+      "Caducifolio y espinoso; floración primaveral muy olorosa, polinizada por insectos; frutos dispersados por aves.",
+      "El azeri (C. laevigata) tiene hojas apenas lobuladas y dos estilos por flor.",
+      "Sus flores y hojas se usan en infusión para la tensión; planta clásica de setos vivos."
+    ]
+  },
+  {
+    "id": "sambucus-nigra",
+    "tipo": "planta",
+    "imagenes": [
+      "img/sambucus-nigra-1.webp",
+      "img/sambucus-nigra-2.webp"
+    ],
+    "nombre": "Sambucus nigra",
+    "alternativas": [
+      "Saúco",
+      "Saúco negro",
+      "Sabuco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Adoxaceae",
+    "cientifico": "Sambucus nigra",
+    "pistas": [
+      "Arbusto de hojas compuestas y flores blancas en sombrilla plana, con fuerte olor dulce.",
+      "Sus bolitas negras cuelgan en racimos; el corazón del tallo es blando y blanco."
+    ],
+    "info": [
+      "Adoxáceas (Adoxaceae), antes entre las caprifoliáceas.",
+      "Hojas compuestas con 5-7 foliolos aserrados; flores blancas en corimbos; bayas negras en racimos.",
+      "Bosques húmedos, setos, orillas y escombreras; común en la Península y Baleares.",
+      "Caducifolio; floración primaveral de olor intenso, polinizada por insectos; las aves dispersan las semillas.",
+      "El yezgo (S. ebulus) es herbáceo, con tallos verdes y flores en corimbos más erguidos.",
+      "Las flores se usan para bebidas y buñuelos; los frutos, cocinados, y crudos son tóxicos."
+    ]
+  },
+  {
+    "id": "equisetum-telmateia",
+    "tipo": "planta",
+    "imagenes": [
+      "img/equisetum-telmateia-1.webp",
+      "img/equisetum-telmateia-2.webp"
+    ],
+    "nombre": "Equisetum telmateia",
+    "alternativas": [
+      "Cola de caballo mayor",
+      "Equiseto mayor"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Equisetaceae",
+    "cientifico": "Equisetum telmateia",
+    "pistas": [
+      "Tallos verdes huecos, articulados y con verticilos de ramillas; parece un pino en miniatura.",
+      "Crece en suelos muy húmedos; en primavera saca un tallo pálido acabado en una maza de esporas."
+    ],
+    "info": [
+      "Equisetáceas (Equisetaceae), único género vivo de los equisetofitos.",
+      "Tallos estériles verdes, estriados y articulados, con ramillas en verticilos; tallos fértiles parduzcos con estróbilo.",
+      "Suelos húmedos y rezumantes, fuentes, taludes y bordes de arroyo; frecuente en la Península.",
+      "Pteridofito con dos tipos de tallo; se reproduce por esporas y se extiende por un rizoma profundo.",
+      "Otras colas de caballo tienen ramillas más finas y tallos con menos costillas marcadas.",
+      "Antiguamente se usaba para pulir metales por su sílice; hoy es ornamental y medicinal."
+    ]
+  },
+  {
+    "id": "ophrys-apifera",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ophrys-apifera-1.webp",
+      "img/ophrys-apifera-2.webp"
+    ],
+    "nombre": "Ophrys apifera",
+    "alternativas": [
+      "Orquídea abeja",
+      "Abejera",
+      "Ophrys abeja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Orchidaceae",
+    "cientifico": "Ophrys apifera",
+    "pistas": [
+      "Planta de flor llamativa cuyo pétalo inferior, aterciopelado y pardo, imita un insecto peludo.",
+      "Florece en prados calizos a finales de primavera; se fecunda a sí misma sin ayuda de insectos."
+    ],
+    "info": [
+      "Orquidáceas (Orchidaceae), la familia más diversa de plantas con flor.",
+      "Labelo pardo aterciopelado con pelos y manchas que imita una abeja; sépalos rosados; hojas basales lanceoladas.",
+      "Prados, claros y matorrales calizos; Península y Baleares, más escasa en el noroeste.",
+      "Geófita con dos tubérculos; es autógama: el polinio cae sobre el estigma sin intervención de insectos.",
+      "Otras abejeras dependen de insectos y su labelo y época de floración son distintos.",
+      "El labelo imita a una hembra de abeja para atraer machos, aunque esta especie ya no los necesita."
+    ]
+  },
+  {
+    "id": "narcissus-pseudonarcissus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/narcissus-pseudonarcissus-1.webp",
+      "img/narcissus-pseudonarcissus-2.webp"
+    ],
+    "nombre": "Narcissus pseudonarcissus",
+    "alternativas": [
+      "Narciso trompeta",
+      "Narciso silvestre",
+      "Trompeta de campo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Amaryllidaceae",
+    "cientifico": "Narcissus pseudonarcissus",
+    "pistas": [
+      "Flor de primavera con corona central amarilla y pétalos pálidos, sobre un tallo sin hojas.",
+      "Sale de un bulbo en prados húmedos de montaña; toda la planta es venenosa."
+    ],
+    "info": [
+      "Amarilidáceas (Amaryllidaceae), familia de plantas bulbosas.",
+      "Flor solitaria con corona en trompeta y tépalos pálidos; hojas lineales y retorcidas; bulbo con túnicas.",
+      "Prados, claros y bosques húmedos de montaña; norte peninsular y zonas frescas del interior.",
+      "Bulbosa y perenne; florece al principio de la primavera; contiene alcaloides tóxicos como la licorina.",
+      "El narciso de los poetas (N. poeticus) tiene corona corta y plana, no en trompeta.",
+      "Muy cultivado como ornamental; tóxico para el ganado y confundible con cebollas silvestres."
+    ]
+  },
+  {
+    "id": "chondrus-crispus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/chondrus-crispus-1.webp",
+      "img/chondrus-crispus-2.webp"
+    ],
+    "nombre": "Chondrus crispus",
+    "alternativas": [
+      "Musgo de Irlanda",
+      "Alga carragenina",
+      "Chondrus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas rojas",
+    "orden": "Gigartinaceae",
+    "cientifico": "Chondrus crispus",
+    "pistas": [
+      "Talo cartilaginoso de charcas de marea, ramificado en abanico, rojizo o amarillento.",
+      "Al hervirlo suelta una gelatina que se usa para espesar helados y medicinas."
+    ],
+    "info": [
+      "Gigartináceas (Gigartinaceae), algas rojas de talo cartilaginoso.",
+      "Talo aplanado y ramificado dicotómicamente, púrpura rojizo o verdoso si está al sol; extremos curvados.",
+      "Charcas y rocas del intermareal atlántico; costas de Galicia, Asturias y Cantabria.",
+      "Alga roja con alternancia de generaciones; acumula carragenina en la pared celular.",
+      "Otras algas rojas ramificadas son más finas o tienen el talo cilíndrico, no acintado.",
+      "Fuente de carragenina, espesante alimentario; en Irlanda se tomaba cocida con leche."
+    ]
+  }
+]
