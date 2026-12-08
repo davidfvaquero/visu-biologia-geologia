@@ -1,0 +1,122 @@
+[
+  {
+    "id": "conos-y-bastones",
+    "tipo": "histologia",
+    "imagenes": ["img/conos-y-bastones-1.webp", "img/conos-y-bastones-2.webp"],
+    "nombre": "Conos y bastones de la retina",
+    "alternativas": ["Fotorreceptores", "Retina neurosensorial", "Segmentos externos de los fotorreceptores"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Retina",
+    "pistas": [
+      "En la pared posterior del globo ocular: células alargadas en empalizada, con discos apilados en la punta.",
+      "Las más numerosas trabajan con poca luz y su extremo es cilíndrico; las otras, más cortas, distinguen colores."
+    ],
+    "info": [
+      "Retina neurosensorial: capa de fotorreceptores del ojo.",
+      "Corte teñido con hematoxilina-eosina; aumento alto, unos 400x.",
+      "Segmentos externos alargados y apretados como una empalizada, con discos apilados; núcleos en varias capas por encima.",
+      "Los conos son más cortos y de punta cónica, y responden al color con luz intensa; los bastones son más numerosos y alargan su segmento externo cilíndrico para ver con poca luz.",
+      "Fotorrecepción: convierten la luz en una señal nerviosa que sale por el nervio óptico.",
+      "En la retina, junto al epitelio pigmentario de la pared posterior del globo ocular."
+    ]
+  },
+  {
+    "id": "celula-de-purkinje",
+    "tipo": "histologia",
+    "imagenes": ["img/celula-de-purkinje-1.webp", "img/celula-de-purkinje-2.webp"],
+    "nombre": "Célula de Purkinje",
+    "alternativas": ["Neurona de Purkinje", "Purkinje"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Cerebelo",
+    "pistas": [
+      "Soma grande y en pera, con un abanico de ramas en un plano, como un árbol podado.",
+      "Una hilera de somas entre dos capas de un órgano que coordina el equilibrio y el movimiento."
+    ],
+    "info": [
+      "Neurona de la corteza del cerebelo, con soma grande y árbol dendrítico plano y muy ramificado.",
+      "Tinción argéntica o de Nissl; aumento alto, unos 400x.",
+      "Soma voluminoso en pera en la hilera media de la corteza; dendritas que suben a la capa molecular y axón que baja a la granular.",
+      "Las células granulares son pequeñas y muy numerosas; las neuronas de la corteza cerebral no tienen el árbol dendrítico tan plano y en abanico.",
+      "Es la única salida de la corteza cerebelosa: integra las señales y las envía a los núcleos profundos para coordinar el movimiento.",
+      "En la corteza del cerebelo, en una hilera entre la capa molecular y la granular."
+    ]
+  },
+  {
+    "id": "tubo-seminifero",
+    "tipo": "histologia",
+    "imagenes": ["img/tubo-seminifero-1.webp", "img/tubo-seminifero-2.webp"],
+    "nombre": "Tubo seminífero",
+    "alternativas": ["Túbulo seminífero", "Sección de testículo"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Espermatogénesis",
+    "pistas": [
+      "Cortes redondos u ovalados con una luz en el centro y muchas capas de células en su pared.",
+      "En su pared maduran células que acaban con cola; entre uno y otro hay tejido que fabrica hormonas masculinas."
+    ],
+    "info": [
+      "Túbulo del testículo tapizado por el epitelio seminífero.",
+      "Hematoxilina-eosina; aumento bajo o medio, de 100 a 200x.",
+      "Contorno redondeado con luz central; varias capas de células desde la basal hasta espermátidas y espermatozoides en la luz; células de Sertoli intercaladas.",
+      "El conducto del epidídimo tiene un contorno irregular y estereocilios; el ovario muestra folículos, no túbulos.",
+      "Produce espermatozoides de forma continua; las células de Leydig del intersticio fabrican testosterona.",
+      "En los lobulillos del testículo."
+    ]
+  },
+  {
+    "id": "tejido-cartilaginoso",
+    "tipo": "histologia",
+    "imagenes": ["img/tejido-cartilaginoso-1.webp", "img/tejido-cartilaginoso-2.webp"],
+    "nombre": "Tejido cartilaginoso hialino",
+    "alternativas": ["Cartílago hialino", "Tejido cartilaginoso"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Cartílago",
+    "pistas": [
+      "Matriz lisa y uniforme con células metidas en huecos, muchas veces en parejas o en grupos.",
+      "Recubre las superficies articulares y da forma a la tráquea; no tiene vasos ni nervios propios."
+    ],
+    "info": [
+      "Tejido conectivo de sostén: cartílago hialino.",
+      "Hematoxilina-eosina; aumento de 100 a 200x.",
+      "Matriz homogénea, rosada o basófila, con condrocitos en lagunas, a menudo en grupos isógenos; pericondrio en el borde.",
+      "El cartílago elástico tiene fibras elásticas en la matriz y el fibroso, haces de colágeno; el hueso muestra osteocitos y conductos.",
+      "Soporta peso y amortigua sin deformarse; su matriz permite el crecimiento del esqueleto.",
+      "Superficies articulares, tráquea, bronquios, nariz y cartílagos costales."
+    ]
+  },
+  {
+    "id": "raiz-secundaria",
+    "tipo": "histologia",
+    "imagenes": ["img/raiz-secundaria-1.webp", "img/raiz-secundaria-2.webp"],
+    "nombre": "Raíz secundaria de dicotiledónea",
+    "alternativas": ["Raíz con crecimiento secundario", "Corte transversal de raíz leñosa"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Raíz",
+    "pistas": [
+      "Anillos concéntricos con radios claros; lo leñoso ocupa el centro y lo conductor fino, el borde.",
+      "Órgano subterráneo; al engrosarse gana capas de leño y de líber y se cubre de súber."
+    ],
+    "info": [
+      "Órgano vegetal: raíz de dicotiledónea con crecimiento secundario.",
+      "Corte transversal teñido con safranina-fast green; aumento bajo, de 40 a 100x.",
+      "Contorno circular; súber y felógeno por fuera, floema, cambium y xilema secundario con radios medulares; el xilema ocupa el centro.",
+      "La raíz primaria joven muestra el xilema en estrella y endodermis; el tallo, haces vasculares en anillo y médula central.",
+      "Fija la planta y absorbe agua y sales; el cambium añade leño y líber y engrosa la raíz.",
+      "Bajo el suelo, en plantas leñosas y en raíces viejas de herbáceas."
+    ]
+  }
+]

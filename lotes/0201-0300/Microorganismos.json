@@ -1,0 +1,76 @@
+[
+  {
+    "id": "bacterias-gram",
+    "tipo": "histologia",
+    "imagenes": ["img/bacterias-gram-1.webp", "img/bacterias-gram-2.webp"],
+    "nombre": "Bacterias Gram positivas y Gram negativas",
+    "alternativas": ["Tinción de Gram", "Gram positivas y gram negativas"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Bacteria",
+    "grupo": "Bacteria",
+    "orden": "Tinción de Gram",
+    "pistas": [
+      "Extendido al microscopio con puntos y bastones de dos colores: unos azulados y otros rosados.",
+      "El color depende del grosor de la pared celular; sirve para elegir antibiótico."
+    ],
+    "info": [
+      "Extendido bacteriano teñido para separar dos grandes grupos según su pared.",
+      "Tinción de Gram (cristal violeta, yodo, alcohol y safranina); aumento de 1000x con inmersión.",
+      "Las Gram positivas quedan azul-violeta (pared gruesa de peptidoglicano); las Gram negativas, rosadas (pared fina con membrana externa).",
+      "La tinción no identifica especies: la forma (cocos, bacilos) y el color separan grupos, no géneros.",
+      "La estructura de la pared decide la retención del colorante y la respuesta a los antibióticos.",
+      "En extendidos de muestras clínicas o ambientales: esputo, orina, agua, suelo."
+    ]
+  },
+  {
+    "id": "giardia-sp",
+    "tipo": "histologia",
+    "imagenes": ["img/giardia-sp-1.webp", "img/giardia-sp-2.webp"],
+    "nombre": "Giardia sp.",
+    "alternativas": ["Giardia", "Giardia lamblia", "Giardia duodenalis", "Giardia intestinalis"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Protoctista",
+    "grupo": "Metamonada",
+    "orden": "Diplomonadida",
+    "cientifico": "Giardia sp.",
+    "pistas": [
+      "Microorganismo con forma de lágrima, dos núcleos y varios flagelos; vive pegado a la pared del tubo digestivo.",
+      "Sus quistes llegan con agua contaminada y provocan diarreas; se busca al microscopio en heces."
+    ],
+    "info": [
+      "Protozoo flagelado parásito del intestino delgado (orden Diplomonadida).",
+      "Tinción de Giemsa o microscopía de contraste de fases y electrónica; aumento de 400 a 1000x.",
+      "Trofozoíto en forma de pera con dos núcleos, dos axonemas, disco adhesivo ventral y varios flagelos.",
+      "Los quistes son ovalados y con pared; el trofozoíto tiene simetría bilateral y dos núcleos bien visibles.",
+      "Se adhiere a la mucosa, se multiplica y causa diarrea; se transmite por quistes en agua o alimentos.",
+      "Intestino delgado de mamíferos, incluido el ser humano."
+    ]
+  },
+  {
+    "id": "trypanosoma-evansi",
+    "tipo": "histologia",
+    "imagenes": ["img/trypanosoma-evansi-1.webp"],
+    "nombre": "Trypanosoma evansi",
+    "alternativas": ["Tripanosoma", "Surra"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Protoctista",
+    "grupo": "Kinetoplastea",
+    "orden": "Trypanosomatida",
+    "cientifico": "Trypanosoma evansi",
+    "pistas": [
+      "Alargado y curvado, con un flagelo que recorre el cuerpo y acaba libre; vive en el plasma.",
+      "Enferma a caballos y camellos; lo pasan moscas que chupan sangre."
+    ],
+    "info": [
+      "Protozoo flagelado de la sangre y los tejidos (orden Trypanosomatida); causa la surra en animales.",
+      "Extendido de sangre teñido con Giemsa; aumento de 1000x con inmersión.",
+      "Cuerpo alargado y curvado con núcleo central, cinetoplasto pequeño y flagelo ondulante libre en un extremo.",
+      "Trypanosoma brucei, que causa la enfermedad del sueño, es morfológicamente casi igual; la especie se confirma por el hospedador y pruebas moleculares.",
+      "Vive en el plasma, se multiplica por fisión y cambia su cubierta para escapar del sistema inmune.",
+      "Sangre de caballos, camélidos, perros y otros mamíferos; lo transmiten moscas tabánidas."
+    ]
+  }
+]

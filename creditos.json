@@ -11,6 +11,18 @@
     "enlace": "https://www.inaturalist.org/photos/636201459",
     "url": "https://www.inaturalist.org/photos/636201459"
   },
+  "accipiter-gentilis-1": {
+    "autor": "Валерия Ковалева",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/107460492",
+    "url": "https://www.inaturalist.org/observations/107460492"
+  },
+  "accipiter-gentilis-2": {
+    "autor": "Валерия Ковалева",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/107460492",
+    "url": "https://www.inaturalist.org/observations/107460492"
+  },
   "actinia-equina-1": {
     "autor": "Esculapio",
     "licencia": "CC BY-SA 3.0",
@@ -22,6 +34,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg"
+  },
+  "actitis-hypoleucos-1": {
+    "autor": "Liliana Ramírez-Freire",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/199380573",
+    "url": "https://www.inaturalist.org/observations/199380573"
+  },
+  "actitis-hypoleucos-2": {
+    "autor": "Saryu Mae 前 朝琉",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/257745919",
+    "url": "https://www.inaturalist.org/observations/257745919"
   },
   "adiantum-capillus-veneris-1": {
     "autor": "Krzysztof Ziarnek, Kenraiz",
@@ -454,6 +478,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/264727441",
     "url": "https://www.inaturalist.org/observations/264727441"
+  },
+  "caprimulgus-europaeus-1": {
+    "autor": "Andrew Bazdyrev",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/97243486",
+    "url": "https://www.inaturalist.org/observations/97243486"
+  },
+  "caprimulgus-europaeus-2": {
+    "autor": "Andrew Bazdyrev",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/97243486",
+    "url": "https://www.inaturalist.org/observations/97243486"
   },
   "carcinus-maenas-1": {
     "autor": "Hans Hillewaert",
@@ -1451,6 +1487,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Hematite_(Cavradi_Gorge,_Switzerland)_5.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hematite_(Cavradi_Gorge,_Switzerland)_5.jpg"
   },
+  "hemorrhois-hippocrepis-1": {
+    "autor": "Vítor Jorge",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/172206675",
+    "url": "https://www.inaturalist.org/observations/172206675"
+  },
+  "hemorrhois-hippocrepis-2": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/265637503",
+    "url": "https://www.inaturalist.org/observations/265637503"
+  },
   "hepatocito-1": {
     "autor": "Wikimedia Commons",
     "licencia": "CC BY-SA 3.0",
@@ -2296,6 +2344,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG"
+  },
+  "scolopax-rusticola-1": {
+    "autor": "Guy Babineau",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/223451195",
+    "url": "https://www.inaturalist.org/observations/223451195"
+  },
+  "scolopax-rusticola-2": {
+    "autor": "no rights reserved",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/383847937",
+    "url": "https://www.inaturalist.org/observations/383847937"
   },
   "scyllarus-arctus-1": {
     "autor": "Diego Delso",
