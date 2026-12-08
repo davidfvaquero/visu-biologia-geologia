@@ -52,7 +52,7 @@
   {
     "id": "natrix-astreptophora",
     "tipo": "animal",
-    "imagenes": ["img/natrix-astreptophora.webp", "img/natrix-astreptophora-1.webp"],
+    "imagenes": ["img/natrix-astreptophora.webp"],
     "nombre": "Natrix astreptophora",
     "alternativas": ["Culebra de collar", "Natrix natrix", "Culebra de agua", "Collar snake"],
     "prioridad": "A",

@@ -751,8 +751,8 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Prioridad**: A
 - **Comunidades**: Asturias, Galicia
 - **Fotos**:
-  - natrix-astreptophora.webp — Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg
-  - natrix-astreptophora-1.webp — Nicolas Weghaupt, CC0, https://commons.wikimedia.org/wiki/File:Natrix_natrix_(11).JPG
+  - natrix-astreptophora.webp — CREAC Calafell, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Iberian_Grass_Snake_(Natrix_astreptophora).jpg (credito comprobado comparando la imagen con Commons)
+  - (foto 2 retirada: no se pudo confirmar que fuera Natrix astreptophora; la muestra queda con 1 foto)
 - **Fuentes ficha**: Wikipedia (Natrix astreptophora / Natrix natrix); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
 - **Dudas**: La fuente de exámenes dice «Natrix natrix»; se mantiene la taxonomía actual ibérica (`natrix-astreptophora`) y se aceptan «Natrix natrix» y «culebra de collar» como alternativas. La ficha aclara que antes se citaba como Natrix natrix.
 
