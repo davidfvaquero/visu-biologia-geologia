@@ -1,0 +1,176 @@
+[
+  {
+    "id": "bloque-erratico",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/bloque-erratico-1.webp",
+      "img/bloque-erratico-2.webp"
+    ],
+    "nombre": "Bloque errático",
+    "alternativas": [
+      "Piedra errática"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Roca enorme y aislada que descansa sobre un terreno que no es el suyo.",
+      "La dejó un glaciar al fundirse el hielo; viajó kilómetros sobre la lengua de hielo."
+    ],
+    "info": [
+      "Forma del relieve glacial: bloque errático.",
+      "El hielo arranca la roca, la transporta y la abandona al fundirse el glaciar.",
+      "Bloque grande y aislado, de un tipo de roca distinto al suelo que lo rodea.",
+      "No es una piedra caballera: esa se apoya en equilibrio sobre roca del mismo sitio.",
+      "Ejemplos en el Pirineo y en la Cordillera Cantábrica, junto a antiguos glaciares.",
+      "Prueba que allí hubo hielo; su composición indica de qué montaña vino."
+    ]
+  },
+  {
+    "id": "chimeneas-de-hadas",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/chimeneas-de-hadas-1.webp",
+      "img/chimeneas-de-hadas-2.webp"
+    ],
+    "nombre": "Chimeneas de hadas",
+    "alternativas": [
+      "Hoodoo",
+      "Cheminée de fée",
+      "Chimenea de tierra"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Columnas de roca blanda coronadas por un bloque duro que las protege.",
+      "La lluvia excava la base y el sombrero defiende la punta; quedan agujas altas."
+    ],
+    "info": [
+      "Forma de erosión: chimeneas de hadas (hoodoos).",
+      "La lluvia y el viento excavan la roca blanda bajo un bloque duro que hace de sombrero.",
+      "Columnas o agujas de roca con un bloque más resistente en la punta.",
+      "El lapiaz son surcos en la roca; aquí quedan columnas aisladas con capucha.",
+      "Ejemplos en la Ciudad Encantada (Cuenca) y en el Desierto de las Bardenas.",
+      "El sombrero protege del golpe del agua; cuando cae, la columna se destruye rápido."
+    ]
+  },
+  {
+    "id": "morrena",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/morrena-2.webp"
+    ],
+    "nombre": "Morrena",
+    "alternativas": [
+      "Morrena lateral",
+      "Morrena terminal",
+      "Morrena de fondo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Loma alargada de piedras y barro que deja un glaciar al retirarse.",
+      "Marca hasta dónde llegó el hielo; sus cantos están sueltos y sin orden."
+    ],
+    "info": [
+      "Depósito glacial: morrena.",
+      "El glaciar empuja y arrastra piedras y barro que deja al retirarse.",
+      "Loma alargada y curva de cantos sueltos, sin estratificar.",
+      "El till es el material; la morrena es la forma que toma al depositarse.",
+      "Ejemplos en el Pirineo (Ordesa), en los Picos de Europa y en los lagos de Sanabria.",
+      "Su posición marca el frente del hielo y ayuda a reconstruir glaciares antiguos."
+    ]
+  },
+  {
+    "id": "tafoni",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/tafoni-1.webp",
+      "img/tafoni-2.webp"
+    ],
+    "nombre": "Tafoni",
+    "alternativas": [
+      "Tafone",
+      "Alveolos de meteorización",
+      "Alveolo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "pistas": [
+      "Cuevas redondeadas y alineadas que dejan la roca como un panal.",
+      "La sal cristaliza dentro de la piedra y la desmenuza; el viento barre los huecos."
+    ],
+    "info": [
+      "Meteorización: tafoni (alveolos).",
+      "La sal cristaliza dentro de la roca y la desmenuza; el viento limpia los huecos.",
+      "Cavidades redondeadas y alineadas que dejan la roca con aspecto de panal.",
+      "El lapiaz se forma por disolución de la caliza; aquí la roca es granítica y salada.",
+      "Ejemplos en las costas graníticas de Galicia y en los berrocales de Guadarrama.",
+      "Indican ambientes costeros o desérticos con sales; delatan humedad y viento."
+    ]
+  },
+  {
+    "id": "pliegue-anticlinal",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/pliegue-anticlinal-1.webp"
+    ],
+    "nombre": "Pliegue anticlinal",
+    "alternativas": [
+      "Anticlinal"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "La Rioja"
+    ],
+    "pistas": [
+      "Los estratos, antes planos, se doblan en arco hacia arriba.",
+      "En su núcleo aflora lo más antiguo; las capas se inclinan alejándose del eje."
+    ],
+    "info": [
+      "Estructura tectónica: pliegue anticlinal.",
+      "La compresión lateral dobla los estratos sin romperlos (deformación dúctil).",
+      "Estratos en arco hacia arriba; en el núcleo, los más antiguos; los flancos buzan fuera.",
+      "En el sinclinal el arco es cóncavo y el núcleo es el más moderno.",
+      "Ejemplos en el Pirineo, la Cordillera Cantábrica y el Prebético.",
+      "Guía la búsqueda de petróleo y gas: se acumulan en la cresta del pliegue."
+    ]
+  },
+  {
+    "id": "discordancia",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/discordancia-1.webp",
+      "img/discordancia-2.webp"
+    ],
+    "nombre": "Discordancia angular",
+    "alternativas": [
+      "Discordancia",
+      "Unconformity",
+      "Discordancia erosiva"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Navarra"
+    ],
+    "pistas": [
+      "Capas inclinadas cortadas en plano y cubiertas por otras horizontales encima.",
+      "Delata un tiempo sin sedimento: lo de abajo se plegó, se erosionó y luego se cubrió."
+    ],
+    "info": [
+      "Estructura sedimentaria: discordancia angular.",
+      "Unos estratos se pliegan y se erosionan; después se depositan otros encima.",
+      "Capas inclinadas cortadas por una superficie plana y cubiertas por capas horizontales.",
+      "En la paraconformidad las capas son paralelas; aquí el corte en ángulo es evidente.",
+      "Ejemplos en los acantilados de Zumaia y en el Sistema Ibérico.",
+      "Cada discordancia es un trozo de historia que falta: erosión sin registro."
+    ]
+  }
+]

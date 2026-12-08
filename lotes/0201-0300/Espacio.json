@@ -1,0 +1,134 @@
+[
+  {
+    "id": "jupiter",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/jupiter-1.webp",
+      "img/jupiter-2.webp"
+    ],
+    "nombre": "Júpiter",
+    "alternativas": [
+      "Jupiter",
+      "Planeta Júpiter"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "El mayor del sistema solar; franjas de nubes y una gran tormenta rojiza en su cara.",
+      "Gira tan rápido que un día dura diez horas y tiene decenas de lunas heladas."
+    ],
+    "info": [
+      "Planeta gigante gaseoso, el mayor del sistema solar.",
+      "A unos 778 millones de km del Sol; 143.000 km de diámetro, once veces la Tierra.",
+      "Bandas claras y oscuras paralelas al ecuador y la Gran Mancha Roja, un anticiclón.",
+      "Es gaseoso y con muchas lunas; Saturno es algo menor y tiene anillos helados.",
+      "Se formó de gas y hielo hace 4.600 millones de años; rota en unas diez horas.",
+      "La Gran Mancha Roja es una tormenta mayor que la Tierra, activa desde hace siglos."
+    ]
+  },
+  {
+    "id": "saturno",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/saturno-1.webp"
+    ],
+    "nombre": "Saturno",
+    "alternativas": [
+      "Planeta Saturno"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Gigante pálido rodeado por anillos finos, visibles con un telescopio pequeño.",
+      "Es menos denso que el agua y su luna mayor, Titán, tiene atmósfera densa."
+    ],
+    "info": [
+      "Planeta gigante gaseoso con el sistema de anillos más llamativo.",
+      "A unos 1.430 millones de km del Sol; 120.500 km de diámetro sin los anillos.",
+      "Disco pálido y amarillento rodeado por anillos finos y concéntricos.",
+      "Júpiter es mayor y no tiene anillos tan visibles; Urano los tiene oscuros y delgados.",
+      "Los anillos son hielo y polvo de lunas rotas, y se van oscureciendo con el tiempo.",
+      "Sus anillos se ven desde la Tierra con un telescopio modesto; de canto casi desaparecen."
+    ]
+  },
+  {
+    "id": "marte",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/marte-1.webp"
+    ],
+    "nombre": "Marte",
+    "alternativas": [
+      "Planeta Marte",
+      "Planeta rojo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Suelo rojizo con piedras y polvo; el color viene del óxido de hierro.",
+      "Tuvo ríos y lagos; hoy es frío y seco y guarda el mayor volcán conocido."
+    ],
+    "info": [
+      "Planeta rocoso, el cuarto desde el Sol.",
+      "A unos 228 millones de km del Sol; 6.800 km de diámetro y gravedad de un tercio.",
+      "Suelo rojizo con piedras, dunas y cielo rosado; grandes volcanes y cañones.",
+      "La Tierra tiene atmósfera densa y agua líquida; Marte, aire tenue y hielo.",
+      "Se formó como los demás rocosos; perdió su atmósfera y hoy es frío y seco.",
+      "El óxido de hierro le da el color; el monte Olimpo es el mayor volcán conocido."
+    ]
+  },
+  {
+    "id": "meteorito",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/meteorito-1.webp",
+      "img/meteorito-2.webp"
+    ],
+    "nombre": "Meteorito",
+    "alternativas": [
+      "Meteorito rocoso",
+      "Condrita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Trozo de roca del espacio que cae y llega al suelo; a veces deja un cráter.",
+      "Su corteza oscura y sus hoyos delatan el calor del choque con la atmósfera."
+    ],
+    "info": [
+      "Fragmento de roca o de hierro del espacio que alcanza la superficie terrestre.",
+      "Restos de asteroides; miden desde centímetros hasta metros.",
+      "Corteza de fusión oscura, hoyos en la superficie y aspecto pétreo o metálico.",
+      "El meteoroide es la roca en el espacio; el meteoro es el trazo luminoso al entrar.",
+      "Chocan a gran velocidad, se calientan y se fragmentan; los mayores dejan cráter.",
+      "Se analizan para datar el sistema solar; algunos guardan agua y materia orgánica."
+    ]
+  },
+  {
+    "id": "tektita",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/tektita-1.webp",
+      "img/tektita-2.webp"
+    ],
+    "nombre": "Tektita",
+    "alternativas": [
+      "Indochinita",
+      "Moldavita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Pieza de vidrio negro nacida al fundirse el suelo en un gran choque cósmico.",
+      "Se talla como un vidrio volcánico, pero su origen no es un volcán sino un impacto."
+    ],
+    "info": [
+      "Vidrio natural formado por el impacto de un gran asteroide.",
+      "De pocos centímetros; las asiáticas tienen entre 700.000 y 800.000 años.",
+      "Piezas negras, redondeadas o alargadas, con hoyos y superficie lisa.",
+      "El vidrio volcánico no viene de un impacto y suele ser más brillante y ligero.",
+      "Se forma al fundirse y salpicar la roca del suelo durante el choque.",
+      "Las moldavitas de Bohemia son verdes y se usan en joyería."
+    ]
+  }
+]

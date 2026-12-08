@@ -772,3 +772,291 @@
 
 ### Pendiente que sigue fuera del lote
 - **scyliorhinus-canicula** (Peces, prioridad A): tercer intento fallido. Revisadas de nuevo 10 observaciones de iNaturalist y búsquedas en Commons: solo aparecen cápsulas de huevos, ejemplares muertos en la arena o fotos con manos, cubos o fondos negros recortados. Sigue en `lotes/pendientes-foto/Peces.json` con su ficha y pistas.
+
+## Geología y espacio (27 muestras) · lote 3, prioridad B (espacio y algunas estructuras en C)
+
+
+### Minerales (6 muestras)
+
+#### 1. cuarzo-ahumado
+- **Nombre**: Cuarzo ahumado
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - cuarzo-ahumado-1.webp — Elena Ternovaja, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Quarz,_Rauchquarz,_Schweiz.jpg
+  - cuarzo-ahumado-2.webp — Dario Crespi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Quarzo_morione.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 2. ortosa
+- **Nombre**: Ortosa
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - ortosa-1.webp — Didier Descouens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:OrthoclaseBresil.jpg
+  - ortosa-2.webp — Didier Descouens, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:AdulaireSuisse2.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 3. prehnita
+- **Nombre**: Prehnita
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - prehnita-1.webp — CEphoto, Uwe Aranas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 4. serpentina
+- **Nombre**: Serpentina
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - serpentina-1.webp — Shannon Heinle, CC0, https://commons.wikimedia.org/wiki/File:Serpentine_(GeoDIL_number_-_1678).jpg
+  - serpentina-2.webp — John Sobolewski (JSS), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Antigorite-339279.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 5. yeso-alabastrino
+- **Nombre**: Yeso alabastrino
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - yeso-alabastrino-1.webp — uploaded with permission from User Lanzi by Ra'ike on de.wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alabaster.jpg
+  - yeso-alabastrino-2.webp — Darla Sondrol, CC0, https://commons.wikimedia.org/wiki/File:Alabaster_(gypsum)_(GeoDIL_number_-_629).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 6. macla-cruz
+- **Nombre**: Macla en cruz de estaurolita
+- **Grupo / tipo**: mineral
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - macla-cruz-1.webp — Aangelo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Staurolite_0028.jpg
+  - macla-cruz-2.webp — Shannon Heinle, CC0, https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_838).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+
+### Rocas (5 muestras)
+
+#### 7. dolomia
+- **Nombre**: Dolomía
+- **Grupo / tipo**: sedimentaria
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (2):
+  - dolomia-1.webp — Nessa Eull, CC0, https://commons.wikimedia.org/wiki/File:Potosi_Dolomite_(GeoDIL_number_-_495).jpg
+  - dolomia-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dolostone_(Paleozoic;_Ohio,_USA).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 8. esquisto-micaceo
+- **Nombre**: Esquisto micáceo
+- **Grupo / tipo**: metamorfica
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - esquisto-micaceo-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tourmaline-mica_schist_(near_Custer,_South_Dakota,_USA)_(40158163570).jpg
+  - esquisto-micaceo-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Staurolite_mica_schist_(Charlestown,_Sullivan_County,_New_Hampshire,_USA)_(41334396675).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 9. esquisto-granatifero
+- **Nombre**: Esquisto granatífero
+- **Grupo / tipo**: metamorfica
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - esquisto-granatifero-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Garnet_schist_1_(16735443408).jpg
+  - esquisto-granatifero-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Garnet_schist_3_(49072390578).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 10. travertino
+- **Nombre**: Travertino
+- **Grupo / tipo**: sedimentaria
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (1):
+  - travertino-1.webp — Bobjgalindo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Travertine_hot_spring_deposit.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 11. pudinga
+- **Nombre**: Pudinga
+- **Grupo / tipo**: sedimentaria
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - pudinga-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Travertine-cemented_conglomerate_11.jpg
+  - pudinga-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Travertine-cemented_conglomerate_8.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+
+### Fósiles (5 muestras)
+
+#### 12. ostrea
+- **Nombre**: Ostrea
+- **Grupo / tipo**: fosil
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (2):
+  - ostrea-1.webp — H. Zell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ostrea_stentina_03.jpg
+  - ostrea-2.webp — Hectonichus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ostreidae_-_Ostrea_edulis.JPG
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 13. calceola-sandalina
+- **Nombre**: Calceola sandalina
+- **Grupo / tipo**: fosil
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - calceola-sandalina-1.webp — porshunta, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Calceola_sandalina.3_-_Devonico.JPG
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 14. diceras-bubalinum
+- **Nombre**: Diceras
+- **Grupo / tipo**: fosil
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - diceras-bubalinum-1.webp — Ghedoghedo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Diceras_arietinum_Naturalis.JPG
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 15. didymograptus-murchisoni
+- **Nombre**: Didymograptus murchisoni
+- **Grupo / tipo**: fosil
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (1):
+  - didymograptus-murchisoni-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Didymograptus_fossil_graptolites_in_black_shale_(Ledbetter_Shale,_Ordovician;_Oreille_County,_Washington_State,_USA)_(16769139434).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 16. estromatolitos
+- **Nombre**: Estromatolitos
+- **Grupo / tipo**: fosil
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (2):
+  - estromatolitos-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Silicified_stromatolite_(Strelley_Pool_Formation,_Paleoarchean,_3.35-3.46_Ga;_East_Strelley_Greenstone_Belt,_Pilbara_Craton,_Western_Australia)_(15177778617).jpg
+  - estromatolitos-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Stromatolite_(Strelley_Pool_Formation,_Paleoarchean,_3.35-3.46_Ga;_East_Strelley_Greenstone_Belt,_Pilbara_Craton,_Western_Australia)_1_(17346619166).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+
+### Estructuras geológicas (6 muestras)
+
+#### 17. bloque-erratico
+- **Nombre**: Bloque errático
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - bloque-erratico-1.webp — Marty Aligata, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Glacial_Erratic_in_Ledyard,_CT.jpg
+  - bloque-erratico-2.webp — John Phelan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Boulder_Park_glacial_erratic,_Chester_MA.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 18. chimeneas-de-hadas
+- **Nombre**: Chimeneas de hadas
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - chimeneas-de-hadas-1.webp — Wolfgang Staudt from Saarbruecken, Germany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hoodoo_(2263791546).jpg
+  - chimeneas-de-hadas-2.webp — John Good, Public domain, https://commons.wikimedia.org/wiki/File:A_hoodoo_in_Hoodoo_Basin.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 19. morrena
+- **Nombre**: Morrena
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - morrena-2.webp — National Park Service, Alaska Region, Public domain, https://commons.wikimedia.org/wiki/File:Lateral_Moraine_of_the_Kennicott_Glacier_(21410118458).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 20. tafoni
+- **Nombre**: Tafoni
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - tafoni-1.webp — Cardioceras, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tafoni_weathering_in_monzonite_near_Corbara_in_Corsica.jpg
+  - tafoni-2.webp — Aotemulung, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tafoni_honeycomb_weathering_sandstone_in_Mopungchuket_village.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 21. pliegue-anticlinal
+- **Nombre**: Pliegue anticlinal
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: C · **Comunidades**: La Rioja
+- **Fotos** (1):
+  - pliegue-anticlinal-1.webp — Rudi Winter, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Sunset_at_Allt_Wen_-_geograph.org.uk_-_1751729.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 22. discordancia
+- **Nombre**: Discordancia angular
+- **Grupo / tipo**: estructura-geologica
+- **Prioridad**: C · **Comunidades**: Navarra
+- **Fotos** (2):
+  - discordancia-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Angular_unconformity_-_Flagstaff_Formation_over_Twist_Gulch_Formation_(Salina_Canyon,_central_Utah,_USA)_55.jpg
+  - discordancia-2.webp — Penny Higgins (paleololigo on Flickr) https://www.flickr.com/photos/paleololigo/, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Angular_Unconformity_in_Wyoming.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+
+### Espacio (5 muestras)
+
+#### 23. jupiter
+- **Nombre**: Júpiter
+- **Grupo / tipo**: espacio
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (2):
+  - jupiter-1.webp — NASA/JPL-Caltech, Dominio público (NASA), https://images.nasa.gov/details/PIA02873
+  - jupiter-2.webp — NASA/JPL-Caltech, Dominio público (NASA), https://images.nasa.gov/details/PIA21395
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 24. saturno
+- **Nombre**: Saturno
+- **Grupo / tipo**: espacio
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (1):
+  - saturno-1.webp — NASA/JPL-Caltech, Dominio público (NASA), https://images.nasa.gov/details/PIA06193
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 25. marte
+- **Nombre**: Marte
+- **Grupo / tipo**: espacio
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (1):
+  - marte-1.webp — NASA/JPL-Caltech, Dominio público (NASA), https://images.nasa.gov/details/PIA24765
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 26. meteorito
+- **Nombre**: Meteorito
+- **Grupo / tipo**: espacio
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (2):
+  - meteorito-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chelyabinsk_Meteorite_(impact-brecciated_LL5_ordinary_chondrite)_(4.452-4.538_Ga;_impacted_15_February_2013_in_the_Chelyabinsk_area,_southern_Russia)_1_(15056095260).jpg
+  - meteorito-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Chelyabinsk_Meteorite_(impact-brecciated_LL5_ordinary_chondrite)_(4.452-4.538_Ga;_impacted_15_February_2013_in_the_Chelyabinsk_area,_southern_Russia)_2_(15056026249).jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+#### 27. tektita
+- **Nombre**: Tektita
+- **Grupo / tipo**: espacio
+- **Prioridad**: C · **Comunidades**: —
+- **Fotos** (2):
+  - tektita-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_4.jpg
+  - tektita-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_6.jpg
+- **Fuentes ficha**: fila de visu-total-lista.md; mineralogía/petrología/estratigrafía de manual y fichas de Mindat / USGS / NASA según el caso
+- **Dudas**: ver notas al final.
+
+
+### Notas del bloque de geología y espacio
+- Fotos: todas de Wikimedia Commons (CC0, CC BY, CC BY-SA o dominio público) salvo las de espacio, de NASA/JPL (dominio público).
+- Descartadas por no encontrar foto limpia: **ofita** y **aplita** (solo aparecían canteras, secciones y fotos con etiquetas o escala) e **ignimbrita** (la única muestra válida salió a 293 px). En su lugar entró **pudinga**; el grupo Rocas queda con 5 muestras.
+- **travertino**, **morrena** y **saturno** quedan con una sola foto: las segundas candidatas salieron recortadas por el quitafondos (una tira de 271 px) o pesaban más de 90 KB.
+- **macla-cruz**: la estaurolita ya existe como mineral suelto (`estaurolita`); aquí la muestra es la macla en cruz (cruz de San Andrés), que es lo que se pregunta aparte.
+- **diceras-bubalinum**: la ficha se queda en el género (Diceras); la foto de Commons es de *Diceras arietinum*, así que no se afirma la especie.
+- **meteorito** y **tektita** entran en Espacio (prioridad C por el temario complementario).
+

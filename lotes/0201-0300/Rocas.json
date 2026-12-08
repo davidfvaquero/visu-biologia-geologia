@@ -1,0 +1,151 @@
+[
+  {
+    "id": "dolomia",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/dolomia-1.webp",
+      "img/dolomia-2.webp"
+    ],
+    "nombre": "Dolomía",
+    "alternativas": [
+      "Dolomita (roca)",
+      "Dolostona"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Roca carbonatada de grano fino, parda o gris, que forma bancos espesos y duros.",
+      "Solo reacciona con el ácido si se pulveriza; de ahí que su polvo se llame harina."
+    ],
+    "info": [
+      "Roca sedimentaria carbonatada: dolomía.",
+      "Más de la mitad de dolomita, CaMg(CO3)2, con algo de calcita, cuarzo o yeso.",
+      "Grano fino, masiva o en bancos; a veces porosa por disolución.",
+      "Se forma al sustituir la caliza por magnesio (dolomitización) o por precipitación directa.",
+      "La caliza efervesce con el ácido y es más blanda; la dolomía apenas reacciona en bloque.",
+      "Árido, fundente y piedra de construcción; aflora en la Cordillera Bética y en los Pirineos."
+    ]
+  },
+  {
+    "id": "esquisto-micaceo",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/esquisto-micaceo-1.webp",
+      "img/esquisto-micaceo-2.webp"
+    ],
+    "nombre": "Esquisto micáceo",
+    "alternativas": [
+      "Esquisto de mica",
+      "Micaesquisto"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Roca brillante que se parte en hojas finas, como un libro de láminas.",
+      "Sus láminas son escamas brillantes y cuarzo; al frotarla suelta destellos."
+    ],
+    "info": [
+      "Roca metamórfica: esquisto micáceo, de grado medio.",
+      "Cuarzo y micas (moscovita y biotita), con clorita y a veces granate.",
+      "Esquistosidad fina: hojas brillantes que se separan en láminas.",
+      "Procede de lutitas y arcillas deformadas por presión y calor dirigidos.",
+      "La filita es más sedosa y de grano menor; el gneis alterna bandas claras y oscuras.",
+      "Poco usada como piedra de obra; muy abundante en el Macizo Ibérico y el Sistema Central."
+    ]
+  },
+  {
+    "id": "esquisto-granatifero",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/esquisto-granatifero-1.webp",
+      "img/esquisto-granatifero-2.webp"
+    ],
+    "nombre": "Esquisto granatífero",
+    "alternativas": [
+      "Esquisto con granates",
+      "Esquisto de granate"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Láminas brillantes con bolitas rojizas y duras incrustadas, como granos de mijo.",
+      "Se separa en hojas y las bolitas rayan el vidrio por su gran dureza."
+    ],
+    "info": [
+      "Roca metamórfica: esquisto con granates, de grado medio a alto.",
+      "Micas y cuarzo con granate almandino; puede llevar estaurolita o cianita.",
+      "Granates rojizos en relieve sobre una matriz micácea muy brillante.",
+      "Nace de pelitas ricas en alúmina sometidas a más calor que un esquisto normal.",
+      "El esquisto micáceo común no tiene granates; aquí se ven a simple vista.",
+      "Indica condiciones del metamorfismo; aparece en Galicia y en la sierra de Guadarrama."
+    ]
+  },
+  {
+    "id": "travertino",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/travertino-1.webp"
+    ],
+    "nombre": "Travertino",
+    "alternativas": [
+      "Toba calcárea",
+      "Travertino calcáreo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Piedra clara y esponjosa, llena de agujeros alargados y bandas.",
+      "Se forma donde el agua cargada de calcio pierde gas y suelta carbonato."
+    ],
+    "info": [
+      "Roca sedimentaria carbonatada: travertino, una toba calcárea.",
+      "Calcita con huecos, moldes de plantas e impurezas de hierro.",
+      "Bandas claras y porosas, con oquedades alargadas y aspecto esponjoso.",
+      "Precipita el carbonato al perder CO2 aguas ricas en calcio, en fuentes y cascadas.",
+      "La caliza es compacta y sin poros; el mármol está cristalizado y no tiene huecos.",
+      "Piedra decorativa y de construcción; se forma en fuentes y ríos calcáreos de la Península."
+    ]
+  },
+  {
+    "id": "pudinga",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/pudinga-1.webp",
+      "img/pudinga-2.webp"
+    ],
+    "nombre": "Pudinga",
+    "alternativas": [
+      "Conglomerado",
+      "Pudding stone"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Piedras redondeadas de colores, del tamaño de garbanzos, pegadas en una pasta.",
+      "Los cantos están gastados por el roce: viajaron mucho antes de cementarse."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica: pudinga, un conglomerado de cantos redondeados.",
+      "Cantos de rocas variadas, de más de 2 mm, unidos por una matriz arenosa o calcárea.",
+      "Grano grueso; los cantos se ven a simple vista y a veces se desprenden.",
+      "Se consolida a partir de gravas de ríos y playas, tras mucho transporte.",
+      "La brecha tiene cantos angulosos; en la pudinga están redondeados por el roce.",
+      "Árido y piedra de construcción; aparece en abanicos aluviales y terrazas fluviales."
+    ]
+  }
+]

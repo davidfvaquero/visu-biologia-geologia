@@ -1,0 +1,141 @@
+[
+  {
+    "id": "ostrea",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/ostrea-1.webp",
+      "img/ostrea-2.webp"
+    ],
+    "nombre": "Ostrea",
+    "alternativas": [
+      "Ostra",
+      "Ostra fósil",
+      "Ostreidae"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Concha gruesa y rugosa con láminas en capas, una valva encajada en la otra.",
+      "Vive pegada a las rocas en bancos de agua salada; en el plato es un manjar."
+    ],
+    "info": [
+      "Bivalvo marino: orden Ostreida, familia Ostreidae.",
+      "Del Jurásico a la actualidad; muy abundante en yacimientos del Neógeno.",
+      "Valvas gruesas e irregulares, con láminas concéntricas; una suele estar pegada al sustrato.",
+      "La Gryphaea fósil tiene la valva inferior muy arqueada en gancho; aquí es plana.",
+      "Vivía en bancos sobre fondos someros, fijada a conchas o a rocas.",
+      "Fósil frecuente en el Neógeno mediterráneo y especie comestible muy apreciada."
+    ]
+  },
+  {
+    "id": "calceola-sandalina",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/calceola-sandalina-1.webp"
+    ],
+    "nombre": "Calceola sandalina",
+    "alternativas": [
+      "Calceola"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Fósil con forma de zueco, con una tapadera que cerraba su cavidad.",
+      "Vivió en mares cálidos del Devónico; es típico de los yacimientos del Eifel."
+    ],
+    "info": [
+      "Coral rugoso: Cnidaria, Anthozoa, orden Rugosa.",
+      "Devónico, hace unos 390 millones de años.",
+      "Corallito triangular y aplanado, con un opérculo que cerraba la cavidad.",
+      "Ningún otro coral de su grupo lleva tapa; los demás cuernos de coral no la tienen.",
+      "Vivía en mares cálidos y someros, sobre fondos de arena y fango.",
+      "Fósil guía del Devónico; yacimientos clásicos en el Eifel y en el Atlas marroquí."
+    ]
+  },
+  {
+    "id": "diceras-bubalinum",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/diceras-bubalinum-1.webp"
+    ],
+    "nombre": "Diceras",
+    "alternativas": [
+      "Diceras arietinum",
+      "Rudista"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Concha de dos valvas gruesas y retorcidas, como cuernos enroscados.",
+      "Formaba arrecifes en mares cálidos del Jurásico junto a otros bivalvos gigantes."
+    ],
+    "info": [
+      "Bivalvo rudista: Mollusca, Bivalvia, grupo de los rudistas.",
+      "Jurásico superior, hace unos 150 millones de años.",
+      "Dos valvas gruesas y arrolladas en espiral, con aspecto de cuerno retorcido.",
+      "Los rudistas con forma de cono (Hippurites) no se enroscan; aquí la concha gira.",
+      "Formaba arrecifes en mares cálidos y someros del Tethys.",
+      "Fósil característico del Jurásico marino; abunda en los Alpes y en el Atlas."
+    ]
+  },
+  {
+    "id": "didymograptus-murchisoni",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/didymograptus-murchisoni-1.webp"
+    ],
+    "nombre": "Didymograptus murchisoni",
+    "alternativas": [
+      "Didymograptus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Dos varillas finas en forma de Y sobre pizarra oscura, resto de una colonia flotante.",
+      "Sirve para datar pizarras del Ordovícico; vivía en el plancton marino."
+    ],
+    "info": [
+      "Graptolito: hemicordado planctónico del orden Graptoloidea.",
+      "Ordovícico, hace unos 470 millones de años.",
+      "Dos ramas finas y alargadas en forma de Y, conservadas sobre pizarra oscura.",
+      "Otros graptolitos tienen una sola rama o dientes de sierra; este se abre en dos brazos.",
+      "Flotaba en el plancton de mares abiertos y sus colonias caían al fondo.",
+      "Fósil guía del Ordovícico; permite datar pizarras sin otros restos."
+    ]
+  },
+  {
+    "id": "estromatolitos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/estromatolitos-1.webp",
+      "img/estromatolitos-2.webp"
+    ],
+    "nombre": "Estromatolitos",
+    "alternativas": [
+      "Estromatolito",
+      "Stromatolite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Láminas finas y onduladas apiladas, como coliflores de piedra de hace miles de millones de años.",
+      "Las construyeron cianobacterias en aguas someras; están entre los fósiles más antiguos."
+    ],
+    "info": [
+      "Fósil: estromatolito, estructura construida por cianobacterias.",
+      "Arcaico a la actualidad; los de Australia superan los 3.400 millones de años.",
+      "Láminas finas, cóncavas y apiladas en domos o columnas.",
+      "El oncolito forma capas concéntricas esféricas; aquí las láminas son planas y onduladas.",
+      "Crecían en aguas someras, donde la bacteria atrapaba granos de sedimento.",
+      "Son la prueba más antigua de vida en la Tierra; hoy se forman en Australia y Brasil."
+    ]
+  }
+]

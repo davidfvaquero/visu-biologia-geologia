@@ -1,0 +1,177 @@
+[
+  {
+    "id": "cuarzo-ahumado",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/cuarzo-ahumado-1.webp",
+      "img/cuarzo-ahumado-2.webp"
+    ],
+    "nombre": "Cuarzo ahumado",
+    "alternativas": [
+      "Cuarzo fumado",
+      "Cuarzo morión",
+      "Smoky quartz"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Prisma hexagonal con punta piramidal; el color va del gris claro al pardo oscuro.",
+      "Se oscurece de forma natural por radiación; tiene dureza 7 y fractura como el vidrio."
+    ],
+    "info": [
+      "Tectosilicato: óxido de silicio (SiO2); variedad gris o parda del cuarzo.",
+      "Cristales prismáticos hexagonales con pirámide terminal; también en masas.",
+      "Dureza 7, sin exfoliación, fractura concoidal y brillo vítreo.",
+      "La amatista es violeta, la calcedonia es masiva y opaca; aquí el tono es gris o pardo.",
+      "Cristaliza en pegmatitas y filones hidrotermales; el color lo crea la radiación natural.",
+      "Se usa poco en joyería; buenos ejemplares en Suiza, Brasil y los Urales."
+    ]
+  },
+  {
+    "id": "ortosa",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/ortosa-1.webp",
+      "img/ortosa-2.webp"
+    ],
+    "nombre": "Ortosa",
+    "alternativas": [
+      "Ortoclasa",
+      "Feldespato potásico",
+      "Feldespato ortosa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Cristal tabular de tono rosado que se exfolia en dos planos casi perpendiculares.",
+      "Es uno de los minerales esenciales del granito y se altera a arcilla blanca."
+    ],
+    "info": [
+      "Tectosilicato: feldespato potásico, KAlSi3O8.",
+      "Cristales tabulares o prismáticos, a menudo maclados según la ley de Carlsbad.",
+      "Dureza 6, dos exfoliaciones casi perpendiculares, brillo vítreo; rosa, blanca o amarillenta.",
+      "La plagioclasa tiene exfoliación oblicua y vetas de crecimiento; la microclina se separa al microscopio.",
+      "Mineral esencial de granitos, sienitas y pegmatitas; se altera a caolinita.",
+      "Se usa en cerámica y porcelana; cristales notables en Brasil y Madagascar."
+    ]
+  },
+  {
+    "id": "prehnita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/prehnita-1.webp"
+    ],
+    "nombre": "Prehnita",
+    "alternativas": [
+      "Prehnita"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Racimos reniformes de color verde pálido tapizando cavidades de roca volcánica.",
+      "Dureza 6, brillo perlado, tacto algo áspero; suele acompañar a las zeolitas."
+    ],
+    "info": [
+      "Silicato (filosilicato): Ca2Al(AlSi3O10)(OH)2, del grupo de la prehnita.",
+      "Cristales tabulares o agregados botrioidales, incoloros o verde pálido.",
+      "Dureza 6-6,5, una exfoliación marcada, brillo vítreo a perlado y fractura irregular.",
+      "Se distingue de la calcita por no efervescer y de la apofilita por el agregado en racimo.",
+      "Mineral hidrotermal de baja temperatura en cavidades de basaltos y diques.",
+      "Apreciada como gema de colección; buenos ejemplos en Australia, Escocia e India."
+    ]
+  },
+  {
+    "id": "serpentina",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/serpentina-1.webp",
+      "img/serpentina-2.webp"
+    ],
+    "nombre": "Serpentina",
+    "alternativas": [
+      "Serpentina (antigorita)",
+      "Serpentinita"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Bloque verde y untuoso, blando, con vetas claras que recuerdan una piel de ofidio.",
+      "Nace al alterarse rocas ultrabásicas ricas en magnesio y se talla como piedra ornamental."
+    ],
+    "info": [
+      "Filosilicato: grupo de la serpentina, Mg3Si2O5(OH)4 en la antigorita.",
+      "Casi siempre masiva u hojosa, en tonos verdes con vetas blancas; rara vez en cristales.",
+      "Dureza 2,5-4, brillo graso o sedoso y tacto jabonoso.",
+      "Es más blanda y untuosa que el clorito y no tiene la fibra recta del crisotilo.",
+      "Se forma por alteración hidrotermal de peridotitas y dunitas.",
+      "Mena de magnesio y roca ornamental; en España, en Galicia y en Sierra Bermeja."
+    ]
+  },
+  {
+    "id": "yeso-alabastrino",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/yeso-alabastrino-1.webp",
+      "img/yeso-alabastrino-2.webp"
+    ],
+    "nombre": "Yeso alabastrino",
+    "alternativas": [
+      "Alabastro yesoso",
+      "Alabastro de yeso"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "pistas": [
+      "Bloque blanco y translúcido, tan blando que se raya con la uña.",
+      "Se talló desde la Antigüedad para vasos y ventanas; precipita al secarse lagunas."
+    ],
+    "info": [
+      "Sulfato hidratado: CaSO4·2H2O, en su variedad masiva y translúcida.",
+      "Masivo, sin caras visibles; blanco, crema o con bandas, translúcido.",
+      "Dureza 2 (se raya con la uña), brillo céreo y exfoliación fácil.",
+      "La calcita efervesce con ácido y es más dura; el alabastro calcáreo es más resistente.",
+      "Precipita por evaporación en lagunas y cuevas, o recristaliza en arcillas.",
+      "Escultura y decoración desde la Antigüedad; canteras en Almería, Zaragoza y Toledo."
+    ]
+  },
+  {
+    "id": "macla-cruz",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/macla-cruz-1.webp",
+      "img/macla-cruz-2.webp"
+    ],
+    "nombre": "Macla en cruz de estaurolita",
+    "alternativas": [
+      "Cruz de San Andrés",
+      "Estaurolita maclada",
+      "Macla de estaurolita"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Dos prismas pardos que se juntan en ángulo recto y parecen un símbolo religioso.",
+      "Aparece en esquistos metamórficos y es tan dura que aguanta el transporte en arenas."
+    ],
+    "info": [
+      "Silicato (neosilicato): estaurolita, silicato de hierro y aluminio, en macla de penetración.",
+      "Dos prismas que se cruzan en cruz recta (90°) o en aspa (unos 60°).",
+      "Dureza 7-7,5, brillo vítreo apagado y color pardo rojizo; muy resistente a la meteorización.",
+      "La andalucita y la cianita no forman ese cruce; la cruz es exclusiva de la macla.",
+      "Se forma en el metamorfismo regional de grado medio, en esquistos micáceos.",
+      "Mineral índice del metamorfismo; buenos ejemplares en Galicia, Suiza y Nuevo México."
+    ]
+  }
+]
