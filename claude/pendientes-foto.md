@@ -43,3 +43,10 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
 - QUITAR (borradas): martes-foina, goethita-1, pirolusita-1, hepatocito-2, epitelio-pseudoestratificado-1, clostridium-tetani-2, porfido-2.
 - SIN RESPONDER: celestina-2 (sigue en img/dudosas/ y en la pagina de progreso).
 - **Reponer segunda foto** (quedan con 1 sola foto por estas decisiones; buscar otra limpia y segura en lotes posteriores): martes-foina, goethita, pirolusita, hepatocito, clostridium-tetani, porfido. Y epitelio-pseudoestratificado sigue SIN foto (esta en lotes/pendientes-foto/).
+
+## 4. Lote 2 (prioridad B, grupos de geología) — 8-12-2026
+
+- **spirograptus**: resuelta; sale de `lotes/pendientes-foto/` y entra en `lotes/0101-0200/Fosiles.json` con dos fotos nuevas (Commons: Spirograptus spiralis 2, dominio público; Oktavites spiralis cropped, CC BY-SA 4.0).
+- **Segunda foto repuesta** para goethita (`goethita-4`), pirolusita (`pirolusita-4`) y porfido (`porfido-3`), ya añadidas a sus `imagenes` en `lotes/0001-0100/`.
+- Siguen sin segunda foto: martes-foina, hepatocito, clostridium-tetani (no son de estos grupos; quedan para otros lotes).
+

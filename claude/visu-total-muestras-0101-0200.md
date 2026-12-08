@@ -499,3 +499,330 @@
 - **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
 - **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
 
+
+## Lote 2 · geología y fósiles (prioridad B) — 19 muestras (8-12-2026)
+
+Fragmentos nuevos en `lotes/0101-0200/`: `Fosiles.json` (6), `Minerales.json` (6), `Rocas.json` (4), `Estructuras.json` (3).
+Fotos de Wikimedia Commons (crédito con autor y licencia en `creditos.json`); minerales, rocas y fósiles con fondo recortado y las estructuras con la foto completa.
+El circo glaciar se retiró del fragmento porque ya estaba en el lote 1 (`deck.js`).
+Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`), pirolusita (`pirolusita-4`) y porfido (`porfido-3`).
+
+
+### Fósiles (6 muestras)
+
+#### 1. spirograptus
+- **Nombre**: Spirograptus
+- **Grupo**: fosil
+- **Prioridad**: A · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - `spirograptus-1.webp` — Wlodzimierz, Public domain, https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg
+  - `spirograptus-2.webp` — Abyssal (Wikimedia Commons), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Oktavites_spiralis_cropped.jpg
+- **Ficha** (6 líneas):
+  - *Grupo*: Graptolito: hemicordado colonial marino; el antiguo Spirograptus spiralis se llama hoy Oktavites spiralis.
+  - *Edad*: Silúrico (unos 430 millones de años).
+  - *Rasgos*: Colonia enrollada en espiral, con hileras de tecas aserradas en una banda.
+  - *Diferencias*: Se distingue de otros graptolitos de varilla (Monograptus) por su forma en espiral.
+  - *Vida y ambiente*: Vivía flotando en mares abiertos; se conserva aplastado en pizarras.
+  - *Interés*: Fósil-guía del Silúrico: sirve para datar las rocas.
+- **Fuentes ficha**: fila `spirograptus` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 2. rhynchonella
+- **Nombre**: Rhynchonella
+- **Grupo**: fosil
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (2):
+  - `rhynchonella-1.webp` — porshunta, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG
+  - `rhynchonella-2.webp` — porshunta, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Leptaena_sp_%2B_Rhynchonella_sp.2_-_Silurico_medio.JPG
+- **Ficha** (6 líneas):
+  - *Grupo*: Braquiópodo articulado, orden Rhynchonellida.
+  - *Edad*: Típico del Jurásico (el orden va del Ordovícico a la actualidad).
+  - *Rasgos*: Concha de dos valvas con costillas radiales y comisura frontal en zigzag.
+  - *Diferencias*: Se distingue de Terebratula por las costillas y el borde ondulado; de un bivalvo, por la simetría de las valvas.
+  - *Vida y ambiente*: Vivía fijo al fondo marino por un pedúnculo, en mares someros.
+  - *Interés*: Muy común en las calizas jurásicas de las cordilleras alpinas.
+- **Fuentes ficha**: fila `rhynchonella` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 3. hexagonaria
+- **Nombre**: Hexagonaria
+- **Grupo**: fosil
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - `hexagonaria-1.webp` — Adam Kelliher / Rubble Rock and Gem, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Petoskey_stones_(Hexagonaria_coral)_rough,_Michigan,_USA.jpg
+  - `hexagonaria-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hexagonaria_percarinata_(fossil_coral)_(Traverse_Group,_Middle_Devonian;_Michigan,_USA)_1_(41494451384).jpg
+- **Ficha** (6 líneas):
+  - *Grupo*: Cnidario rugoso colonial (coral).
+  - *Edad*: Devónico, unos 390-380 millones de años.
+  - *Rasgos*: Cálices de seis lados pegados unos a otros, con tabiques radiales en estrella.
+  - *Diferencias*: Se distingue de Favosites porque sus celdas son mayores y llevan tabiques radiales visibles.
+  - *Vida y ambiente*: Vivía en arrecifes marinos cálidos y poco profundos.
+  - *Interés*: Es la «piedra de Petoskey», emblema del estado de Michigan.
+- **Fuentes ficha**: fila `hexagonaria` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 4. neuropteris
+- **Nombre**: Neuropteris
+- **Grupo**: fosil
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `neuropteris-1.webp` — Abyssal (Wikimedia Commons), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg
+  - `neuropteris-3.webp` — Bloopityboop, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Neuropteris_ovata.jpg
+- **Ficha** (6 líneas):
+  - *Grupo*: Pteridosperma: planta vascular con semillas, de aspecto de helecho.
+  - *Edad*: Carbonífero, unos 320-300 millones de años.
+  - *Rasgos*: Fronde con pinnas alargadas y de punta redondeada, con nervio medio marcado.
+  - *Diferencias*: Se distingue de Pecopteris por las pinnas más anchas y de nervios curvos, no paralelos.
+  - *Vida y ambiente*: Crecía en bosques pantanosos que dieron las capas de carbón.
+  - *Interés*: Fósil frecuente en las pizarras de las cuencas hulleras.
+- **Fuentes ficha**: fila `neuropteris` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 5. annularia-stellata
+- **Nombre**: Annularia stellata
+- **Grupo**: fosil
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (3):
+  - `annularia-stellata-1.webp` — Woudloper, Public domain, https://commons.wikimedia.org/wiki/File:Annularia_Stellata.jpg
+  - `annularia-stellata-2.webp` — Luis Fernández García, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Annularia_stellata_20170301.jpg
+  - `annularia-stellata-3.webp` — Hectonichus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Calamitaceae_-_Annularia_stellata.JPG
+- **Ficha** (6 líneas):
+  - *Grupo*: Equiseto fósil (Sphenophyta), ramas de Calamites.
+  - *Edad*: Carbonífero superior, unos 300 millones de años.
+  - *Rasgos*: Verticilos de hojas aciculares soldadas en la base, formando estrellas.
+  - *Diferencias*: Se distingue de otros equisetos fósiles por las estrellas de hojas soldadas y sus tallos articulados.
+  - *Vida y ambiente*: Vivía en zonas húmedas y pantanosas junto a los grandes Calamites.
+  - *Interés*: Fósil abundante en las pizarras carboníferas de León y Asturias.
+- **Fuentes ficha**: fila `annularia-stellata` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 6. stigmaria-sp
+- **Nombre**: Stigmaria
+- **Grupo**: fosil
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - `stigmaria-sp-1.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg
+  - `stigmaria-sp-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_1.jpg
+- **Ficha** (6 líneas):
+  - *Grupo*: Raíz fósil de un licopodio arbóreo (Lepidodendron).
+  - *Edad*: Carbonífero, unos 320-300 millones de años.
+  - *Rasgos*: Rizoma cilíndrico y tumbado, con cicatrices redondas en espiral donde salían las raicillas.
+  - *Diferencias*: Se distingue de un tallo por sus cicatrices dispersas y sin hojas; es la base del tronco.
+  - *Vida y ambiente*: Vivía en suelos fangosos de bosques pantanosos.
+  - *Interés*: Aparece en el suelo fósil bajo las capas de carbón.
+- **Fuentes ficha**: fila `stigmaria-sp` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+
+### Minerales (6 muestras)
+
+#### 7. esfalerita
+- **Nombre**: Esfalerita
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (3):
+  - `esfalerita-1.webp` — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sphalerite_-_Creede,_Mineral_County,_Colorado,_USA.jpg
+  - `esfalerita-2.webp` — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sphalerite_-_Iron_Cap_mine,_Graham,_Arizona,_USA.jpg
+  - `esfalerita-3.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sphalerite_(mine_near_Carthage,_Tennessee,_USA)_1_(44862884385).jpg
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Sulfuro: ZnS (sulfuro de zinc); clase de los sulfuros.
+  - *Cristales*: Cristales cúbicos y tetraédricos, a menudo en agregados; maclas frecuentes.
+  - *Propiedades*: Dureza 3,5-4; exfoliación perfecta; brillo adamantino a resinoso; del miel al negro.
+  - *Diferencias*: Se distingue de la galena por el brillo no metálico y el color; la galena es gris-plomo y muy densa.
+  - *Génesis*: Se forma en filones hidrotermales, junto a galena y pirita.
+  - *Usos y yacimientos*: Mena principal de zinc; yacimiento clásico de Reocín (Cantabria).
+- **Fuentes ficha**: fila `esfalerita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 8. estibina
+- **Nombre**: Estibina
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (3):
+  - `estibina-1.webp` — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stibnite_-_Herja_mine,_Maramures,_Romania.jpg
+  - `estibina-2.webp` — Darla Sondrol, CC0, https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1138).jpg
+  - `estibina-3.webp` — Darla Sondrol, CC0, https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1144).jpg
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Sulfuro: Sb2S3 (sulfuro de antimonio).
+  - *Cristales*: Cristales prismáticos y aciculares, a veces en haces radiados; maclas.
+  - *Propiedades*: Dureza 2; exfoliación perfecta; brillo metálico; gris-plomo, a veces con irisaciones.
+  - *Diferencias*: Se distingue de la galena por su dureza muy baja y por sus cristales en agujas.
+  - *Génesis*: Se forma en filones hidrotermales de baja temperatura.
+  - *Usos y yacimientos*: Mena de antimonio, usado en aleaciones y como retardante de llama.
+- **Fuentes ficha**: fila `estibina` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 9. marcasita
+- **Nombre**: Marcasita
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - `marcasita-1.webp` — Didier Descouens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MarcassiteII.jpg
+  - `marcasita-3.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Sulfuro: FeS2, la forma ortorrómbica de la pirita.
+  - *Cristales*: Cristales tabulares y aciculares, a menudo en agregados en «cresta de gallo».
+  - *Propiedades*: Dureza 6-6,5; brillo metálico; color bronce pálido amarillento; se altera a limonita.
+  - *Diferencias*: Se distingue de la pirita por la forma de tabla y por ser menos estable, y por su color más pálido.
+  - *Génesis*: Se forma en ambientes sedimentarios e hidrotermales de baja temperatura.
+  - *Usos y yacimientos*: Mena menor de azufre; aparece en calizas y pizarras, como en Reocín.
+- **Fuentes ficha**: fila `marcasita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 10. andalucita
+- **Nombre**: Andalucita
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (3):
+  - `andalucita-1.webp` — Shannon Heinle, CC0, https://commons.wikimedia.org/wiki/File:Andalusite_(chiastolite)_(GeoDIL_number_-_388).jpg
+  - `andalucita-2.webp` — Moha112100, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite)12.jpg
+  - `andalucita-3.webp` — Moha112100, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite).jpg
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Nesosilicato: Al2SiO5; clase de los silicatos.
+  - *Cristales*: Cristales prismáticos casi cuadrados; la variedad quiastolita lleva inclusiones de grafito en cruz.
+  - *Propiedades*: Dureza 7-7,5; exfoliación buena; color rosado, pardo o gris; la cruz se ve al cortarla.
+  - *Diferencias*: Se distingue de la cianita y la sillimanita, de igual composición, por su dureza y su prisma casi cuadrado.
+  - *Génesis*: Se forma en el metamorfismo de contacto de rocas arcillosas.
+  - *Usos y yacimientos*: Material refractario y gema; la variedad con cruz aparece en pizarras de Galicia y Zamora.
+- **Fuentes ficha**: fila `andalucita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 11. silvina
+- **Nombre**: Silvina
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (2):
+  - `silvina-1.webp` — Luis Miguel Bugallo Sánchez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mineral_Silvina_GDFL105.jpg
+  - `silvina-2.webp` — Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sylvite_with_a_bit_of_limonite_01.jpg
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Haluro: KCl (cloruro de potasio).
+  - *Cristales*: Cristales cúbicos, a menudo en agregados granudos.
+  - *Propiedades*: Dureza 2; exfoliación cúbica perfecta; muy soluble; sabor salado-amargo.
+  - *Diferencias*: Se distingue de la halita por el sabor amargo y porque la halita es NaCl.
+  - *Génesis*: Se forma por evaporación de salmueras en cuencas cerradas.
+  - *Usos y yacimientos*: Mena de potasio para fertilizantes; aparece con halita y carnalita.
+- **Fuentes ficha**: fila `silvina` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 12. espato-de-islandia
+- **Nombre**: Espato de Islandia
+- **Grupo**: mineral
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `espato-de-islandia-1.webp` — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Calcite,_variety_Iceland_spar,_Reytharfjorthur,_Iceland_-_Natural_History_Museum,_London_-_DSC05195.jpg
+  - `espato-de-islandia-2.webp` — Parent Géry, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG
+- **Ficha** (6 líneas):
+  - *Clase y fórmula*: Carbonato: CaCO3; variedad transparente de la calcita.
+  - *Cristales*: Romboedros incoloros y muy transparentes, de caras planas.
+  - *Propiedades*: Dureza 3; exfoliación romboédrica perfecta; birrefringencia muy fuerte, dobla las imágenes.
+  - *Diferencias*: Se distingue del cuarzo por su exfoliación y su dureza baja; el cuarzo no tiene exfoliación.
+  - *Génesis*: Se forma en cavidades hidrotermales y en calizas.
+  - *Usos y yacimientos*: Se usa en óptica; el nombre le viene de los yacimientos de Islandia.
+- **Fuentes ficha**: fila `espato-de-islandia` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+
+### Rocas (4 muestras)
+
+#### 13. filita
+- **Nombre**: Filita
+- **Grupo**: roca · metamorfica
+- **Prioridad**: B · **Comunidades**: Andalucía
+- **Fotos** (2):
+  - `filita-1.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Metcalf_Phyllite_(Neoproterozoic;_Laurel_Creek_Road_outcrop,_Great_Smoky_Mountains,_Tennessee,_USA)_10_(37006402171).jpg
+  - `filita-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Phyllites_(Anakeesta_Formation).jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Roca metamórfica, de grado bajo a medio.
+  - *Composición*: Cuarzo y micas finas (sericita, moscovita), con algo de clorita.
+  - *Textura*: Foliación fina y brillo sedoso; grano tan fino que no se ven cristales a simple vista.
+  - *Origen*: Se distingue de la pizarra por el brillo sedoso y de los esquistos por el tamaño de grano, mucho menor.
+  - *Diferencias*: Procede de pizarras y arcillas transformadas por presión y temperatura.
+  - *Usos y afloramientos*: Piedra de construcción y tejados; abunda en el Macizo Ibérico.
+- **Fuentes ficha**: fila `filita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 14. eclogita
+- **Nombre**: Eclogita
+- **Grupo**: roca · metamorfica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `eclogita-1.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_21.jpg
+  - `eclogita-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_22.jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Roca metamórfica de alta presión.
+  - *Composición*: Granate (almandino) y piroxeno (omfacita), sin feldespato.
+  - *Textura*: Textura granoblástica y masiva; granates rojizos sobre fondo verde.
+  - *Origen*: Se distingue de otras rocas verdes con granate por la ausencia de feldespato y su gran densidad.
+  - *Diferencias*: Se forma en la corteza profunda y en zonas de subducción.
+  - *Usos y afloramientos*: Sin uso industrial; aparece en Noruega, los Alpes y macizos de alta presión.
+- **Fuentes ficha**: fila `eclogita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 15. turbidita
+- **Nombre**: Turbidita
+- **Grupo**: roca · sedimentaria
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `turbidita-2.webp` — Eurico Zimbres, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Turbidite-3.jpeg
+  - `turbidita-3.webp` — Eurico Zimbres, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Turbidite-California.jpeg
+- **Ficha** (6 líneas):
+  - *Tipo*: Roca sedimentaria detrítica.
+  - *Composición*: Alternancia de arenisca y lutita en secuencias repetidas.
+  - *Textura*: Gradación: grano grueso abajo y fino arriba en cada capa, con base neta.
+  - *Origen*: Se distingue de una serie tranquila de capas por la gradación y la repetición rítmica.
+  - *Diferencias*: Se forma por corrientes de turbidez que bajan por el talud continental.
+  - *Usos y afloramientos*: Sin uso; marca la evolución de cuencas marinas profundas.
+- **Fuentes ficha**: fila `turbidita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 16. caliza
+- **Nombre**: Caliza
+- **Grupo**: roca · sedimentaria
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - `caliza-1.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg
+  - `caliza-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fossil_charcoal_in_limestone_(Upper_Mercer_Limestone,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_1_(23473361688).jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Roca sedimentaria carbonatada.
+  - *Composición*: Calcita (CaCO3), con restos fósiles y algo de arcilla.
+  - *Textura*: Textura micrítica o bioclástica; grano fino o con fósiles y oolitos.
+  - *Origen*: Se distingue de la dolomía porque reacciona con el ácido en frío; la dolomía solo en polvo.
+  - *Diferencias*: Se forma por precipitación química y por acumulación de restos de organismos marinos.
+  - *Usos y afloramientos*: Cemento, construcción y fábrica de cal; forma el karst (Torcal, Picos de Europa).
+- **Fuentes ficha**: fila `caliza` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+
+### Estructuras geológicas y geomorfología (3 muestras)
+
+#### 17. valle-en-u
+- **Nombre**: Valle en U
+- **Grupo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `valle-en-u-1.webp` — DanHobley, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:U-shaped_valley_at_the_head_of_Leh_valley,_Ladakh.JPG
+  - `valle-en-u-2.webp` — NPS Natural Resources, Public domain, https://commons.wikimedia.org/wiki/File:Glacier_Landforms_U-Shaped_Valley,_Glacier_Bay_National_Park_(32239264760).jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Forma de relieve glaciar: valle excavado por un glaciar.
+  - *Cómo se forma*: El hielo arranca y pule el fondo y las paredes al deslizarse cuesta abajo.
+  - *Rasgos para reconocerla*: Perfil transversal en U: fondo plano y ancho, paredes verticales, hombreras en los flancos.
+  - *Diferencias*: Se distingue del valle fluvial, que es estrecho y en V.
+  - *Ejemplo en España*: En España, Ordesa y los valles altos del Pirineo, Picos de Europa y Gredos.
+  - *Interés*: Indica glaciaciones antiguas y ayuda a leer el paisaje de montaña.
+- **Fuentes ficha**: fila `valle-en-u` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 18. disyuncion-columnar
+- **Nombre**: Disyunción columnar
+- **Grupo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `disyuncion-columnar-1.webp` — Nemracc, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Columnar_basalt_in_B%C3%BChren,_district_G%C3%B6ttingen_02.jpg
+  - `disyuncion-columnar-2.webp` — N Chadwick, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Columnar_jointing_in_basalt_-_geograph.org.uk_-_7381301.jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Estructura volcánica propia de rocas como el basalto.
+  - *Cómo se forma*: Al enfriarse la lava, se contrae y se agrieta en prismas perpendiculares a la superficie.
+  - *Rasgos para reconocerla*: Columnas prismáticas, casi siempre hexagonales, encajadas y alineadas.
+  - *Diferencias*: Se distingue de la estratificación sedimentaria porque las columnas son verticales y cortan la roca.
+  - *Ejemplo en España*: Castellfollit de la Roca (Girona) y las islas Canarias muestran columnas de basalto.
+  - *Interés*: Explica la forma de acantilados y de los llamados órganos basálticos.
+- **Fuentes ficha**: fila `disyuncion-columnar` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+#### 19. lapiaz-estructural
+- **Nombre**: Lapiaz
+- **Grupo**: estructura-geologica
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - `lapiaz-estructural-2.webp` — JMGuyon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_terrain_of_Inishmore_is_composed_of_limestone_pavements_-_Pavement_calcaire_de_l%27%C3%AEle_d%27Inis_Mor_(Inishmore).jpg
+  - `lapiaz-estructural-3.webp` — Ajznponar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Orlek_limestone_pavement.jpg
+- **Ficha** (6 líneas):
+  - *Tipo*: Forma de relieve kárstica de disolución superficial.
+  - *Cómo se forma*: El agua de lluvia disuelve la roca siguiendo diaclasas y planos de estratificación.
+  - *Rasgos para reconocerla*: Surcos y crestas (lenares) separados por fisuras anchas.
+  - *Diferencias*: Se distingue de una dolina, que es una depresión cerrada, y de una sima, que es un pozo vertical.
+  - *Ejemplo en España*: El Burren (Irlanda) es el ejemplo clásico; en España, el Torcal de Antequera y el karst de Larra.
+  - *Interés*: Indica un macizo de roca soluble con lluvia abundante.
+- **Fuentes ficha**: fila `lapiaz-estructural` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "spirograptus",
+    "tipo": "fosil",
+    "imagenes": ["img/spirograptus-1.webp", "img/spirograptus-2.webp"],
+    "nombre": "Spirograptus",
+    "alternativas": ["Graptolito", "Spirograptus spiralis", "Oktavites spiralis"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Fósil con forma de concha arrollada y bordes aserrados, aplastado en pizarras oscuras.",
+      "Colonia marina flotante del Silúrico; sirve para datar esas rocas."
+    ],
+    "info": [
+      "Graptolito: hemicordado colonial marino; el antiguo Spirograptus spiralis se llama hoy Oktavites spiralis.",
+      "Silúrico (unos 430 millones de años).",
+      "Colonia enrollada en espiral, con hileras de tecas aserradas en una banda.",
+      "Se distingue de otros graptolitos de varilla (Monograptus) por su forma en espiral.",
+      "Vivía flotando en mares abiertos; se conserva aplastado en pizarras.",
+      "Fósil-guía del Silúrico: sirve para datar las rocas."
+    ]
+  },
+  {
+    "id": "rhynchonella",
+    "tipo": "fosil",
+    "imagenes": ["img/rhynchonella-1.webp", "img/rhynchonella-2.webp"],
+    "nombre": "Rhynchonella",
+    "alternativas": ["Rhynchonella sp.", "Rincónela"],
+    "prioridad": "B",
+    "comunidades": ["Andalucía"],
+    "pistas": [
+      "Concha de dos valvas, redondeada y con costillas radiales marcadas.",
+      "El borde donde se juntan las valvas hace zigzag; vivió fija al fondo marino."
+    ],
+    "info": [
+      "Braquiópodo articulado, orden Rhynchonellida.",
+      "Típico del Jurásico (el orden va del Ordovícico a la actualidad).",
+      "Concha de dos valvas con costillas radiales y comisura frontal en zigzag.",
+      "Se distingue de Terebratula por las costillas y el borde ondulado; de un bivalvo, por la simetría de las valvas.",
+      "Vivía fijo al fondo marino por un pedúnculo, en mares someros.",
+      "Muy común en las calizas jurásicas de las cordilleras alpinas."
+    ]
+  },
+  {
+    "id": "hexagonaria",
+    "tipo": "fosil",
+    "imagenes": ["img/hexagonaria-1.webp", "img/hexagonaria-2.webp"],
+    "nombre": "Hexagonaria",
+    "alternativas": ["Coral hexagonaria", "Piedra de Petoskey"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Fósil con la superficie dividida en celdas de seis lados, como un panal.",
+      "Colonial y de agua cálida; en pulido se ven los tabiques radiales de cada celda."
+    ],
+    "info": [
+      "Cnidario rugoso colonial (coral).",
+      "Devónico, unos 390-380 millones de años.",
+      "Cálices de seis lados pegados unos a otros, con tabiques radiales en estrella.",
+      "Se distingue de Favosites porque sus celdas son mayores y llevan tabiques radiales visibles.",
+      "Vivía en arrecifes marinos cálidos y poco profundos.",
+      "Es la «piedra de Petoskey», emblema del estado de Michigan."
+    ]
+  },
+  {
+    "id": "neuropteris",
+    "tipo": "fosil",
+    "imagenes": ["img/neuropteris-1.webp", "img/neuropteris-3.webp"],
+    "nombre": "Neuropteris",
+    "alternativas": ["Helecho con semilla", "Fronde de neuropteris"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "pistas": [
+      "Impresión de fronda con hojitas alargadas y redondeadas en pizarras oscuras.",
+      "Planta de los bosques pantanosos que dieron el carbón, hace unos 300 millones de años."
+    ],
+    "info": [
+      "Pteridosperma: planta vascular con semillas, de aspecto de helecho.",
+      "Carbonífero, unos 320-300 millones de años.",
+      "Fronde con pinnas alargadas y de punta redondeada, con nervio medio marcado.",
+      "Se distingue de Pecopteris por las pinnas más anchas y de nervios curvos, no paralelos.",
+      "Crecía en bosques pantanosos que dieron las capas de carbón.",
+      "Fósil frecuente en las pizarras de las cuencas hulleras."
+    ]
+  },
+  {
+    "id": "annularia-stellata",
+    "tipo": "fosil",
+    "imagenes": ["img/annularia-stellata-1.webp", "img/annularia-stellata-2.webp", "img/annularia-stellata-3.webp"],
+    "nombre": "Annularia stellata",
+    "alternativas": ["Annularia", "Equiseto fósil"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "pistas": [
+      "Impresión de hojas finas soldadas en estrella alrededor de un tallo.",
+      "Vivía en zonas húmedas del Carbonífero, junto a grandes tallos articulados."
+    ],
+    "info": [
+      "Equiseto fósil (Sphenophyta), ramas de Calamites.",
+      "Carbonífero superior, unos 300 millones de años.",
+      "Verticilos de hojas aciculares soldadas en la base, formando estrellas.",
+      "Se distingue de otros equisetos fósiles por las estrellas de hojas soldadas y sus tallos articulados.",
+      "Vivía en zonas húmedas y pantanosas junto a los grandes Calamites.",
+      "Fósil abundante en las pizarras carboníferas de León y Asturias."
+    ]
+  },
+  {
+    "id": "stigmaria-sp",
+    "tipo": "fosil",
+    "imagenes": ["img/stigmaria-sp-1.webp", "img/stigmaria-sp-2.webp"],
+    "nombre": "Stigmaria",
+    "alternativas": ["Stigmaria sp.", "Raíz de Lepidodendron"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "pistas": [
+      "Fósil cilíndrico con cicatrices redondas en espiral, marcadas en la roca.",
+      "Eran las raíces de un árbol de los bosques del Carbonífero; aparece bajo las capas de carbón."
+    ],
+    "info": [
+      "Raíz fósil de un licopodio arbóreo (Lepidodendron).",
+      "Carbonífero, unos 320-300 millones de años.",
+      "Rizoma cilíndrico y tumbado, con cicatrices redondas en espiral donde salían las raicillas.",
+      "Se distingue de un tallo por sus cicatrices dispersas y sin hojas; es la base del tronco.",
+      "Vivía en suelos fangosos de bosques pantanosos.",
+      "Aparece en el suelo fósil bajo las capas de carbón."
+    ]
+  }
+]

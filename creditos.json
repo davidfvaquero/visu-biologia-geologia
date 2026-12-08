@@ -47,6 +47,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg"
   },
+  "alytes-obstetricans-1": {
+    "autor": "Christian Fischer",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:AlytesObstet.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:AlytesObstet.jpg"
+  },
   "amanita-caesarea-1": {
     "autor": "GLJIVARSKO DRUSTVO NIS from Serbia",
     "licencia": "CC BY 2.0",
@@ -58,6 +64,24 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Amanita_caesarea_cropped.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Amanita_caesarea_cropped.jpg"
+  },
+  "andalucita-1": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Andalusite_(chiastolite)_(GeoDIL_number_-_388).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Andalusite_(chiastolite)_(GeoDIL_number_-_388).jpg"
+  },
+  "andalucita-2": {
+    "autor": "Moha112100",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite)12.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite)12.jpg"
+  },
+  "andalucita-3": {
+    "autor": "Moha112100",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Andalusite_(Chiastolite).jpg"
   },
   "annularia-stellata-1": {
     "autor": "Woudloper",
@@ -239,6 +263,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg"
   },
+  "caliza-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg"
+  },
+  "caliza-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossil_charcoal_in_limestone_(Upper_Mercer_Limestone,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_1_(23473361688).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_charcoal_in_limestone_(Upper_Mercer_Limestone,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_1_(23473361688).jpg"
+  },
   "canis-lupus": {
     "autor": "Bernard Landgraf",
     "licencia": "CC BY-SA 3.0",
@@ -346,18 +382,6 @@
     "licencia": "cc-by",
     "enlace": "https://www.inaturalist.org/photos/749501309",
     "url": "https://www.inaturalist.org/photos/749501309"
-  },
-  "circo-glaciar-1": {
-    "autor": "Vyacheslav Argenberg",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Mountain_lake,_Mylgval_mountain_cirque,_Western_Caucasus.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Mountain_lake,_Mylgval_mountain_cirque,_Western_Caucasus.jpg"
-  },
-  "circo-glaciar-2": {
-    "autor": "Vyacheslav Argenberg",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg"
   },
   "circo-glaciar-3": {
     "autor": "Vyacheslav Argenberg",
@@ -485,6 +509,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Dictyota_dichotoma_116218037.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dictyota_dichotoma_116218037.jpg"
   },
+  "disyuncion-columnar-1": {
+    "autor": "Nemracc",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Columnar_basalt_in_B%C3%BChren,_district_G%C3%B6ttingen_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Columnar_basalt_in_B%C3%BChren,_district_G%C3%B6ttingen_02.jpg"
+  },
+  "disyuncion-columnar-2": {
+    "autor": "N Chadwick",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Columnar_jointing_in_basalt_-_geograph.org.uk_-_7381301.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Columnar_jointing_in_basalt_-_geograph.org.uk_-_7381301.jpg"
+  },
   "echinaster-sepositus-1": {
     "autor": "mirela88",
     "licencia": "CC0",
@@ -502,6 +538,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/426250193",
     "url": "https://www.inaturalist.org/photos/426250193"
+  },
+  "eclogita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_21.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_21.jpg"
+  },
+  "eclogita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_22.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eclogite_(Late_Silurian_to_Early_Devonian,_~400-423_Ma;_Almenningen,_Vestland,_Norway)_22.jpg"
   },
   "eliomys-quercinus-1": {
     "autor": "Jan Ebr",
@@ -563,6 +611,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Creede,_Mineral_County,_Colorado,_USA.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Creede,_Mineral_County,_Colorado,_USA.jpg"
   },
+  "esfalerita-2": {
+    "autor": "Ivar Leidus",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Iron_Cap_mine,_Graham,_Arizona,_USA.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sphalerite_-_Iron_Cap_mine,_Graham,_Arizona,_USA.jpg"
+  },
+  "esfalerita-3": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sphalerite_(mine_near_Carthage,_Tennessee,_USA)_1_(44862884385).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sphalerite_(mine_near_Carthage,_Tennessee,_USA)_1_(44862884385).jpg"
+  },
+  "espato-de-islandia-1": {
+    "autor": "Daderot",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calcite,_variety_Iceland_spar,_Reytharfjorthur,_Iceland_-_Natural_History_Museum,_London_-_DSC05195.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calcite,_variety_Iceland_spar,_Reytharfjorthur,_Iceland_-_Natural_History_Museum,_London_-_DSC05195.jpg"
+  },
+  "espato-de-islandia-2": {
+    "autor": "Parent Géry",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG"
+  },
   "estaurolita-1": {
     "autor": "Zbynek Burival",
     "licencia": "CC BY-SA 4.0",
@@ -574,6 +646,24 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg"
+  },
+  "estibina-1": {
+    "autor": "Ivar Leidus",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stibnite_-_Herja_mine,_Maramures,_Romania.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stibnite_-_Herja_mine,_Maramures,_Romania.jpg"
+  },
+  "estibina-2": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1138).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1138).jpg"
+  },
+  "estibina-3": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1144).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1144).jpg"
   },
   "eulalia-viridis-1": {
     "autor": "Arne Nygren/Sjøfartsmuseet Akvariet Gøteborg",
@@ -616,6 +706,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg"
+  },
+  "filita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Metcalf_Phyllite_(Neoproterozoic;_Laurel_Creek_Road_outcrop,_Great_Smoky_Mountains,_Tennessee,_USA)_10_(37006402171).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Metcalf_Phyllite_(Neoproterozoic;_Laurel_Creek_Road_outcrop,_Great_Smoky_Mountains,_Tennessee,_USA)_10_(37006402171).jpg"
+  },
+  "filita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Phyllites_(Anakeesta_Formation).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Phyllites_(Anakeesta_Formation).jpg"
   },
   "fistulina-hepatica-1": {
     "autor": "cardinal831",
@@ -688,6 +790,12 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg"
+  },
+  "goethita-4": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Goethite_pseudomorphous_after_pyrite_(GeoDIL_number_-_146).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Goethite_pseudomorphous_after_pyrite_(GeoDIL_number_-_146).jpg"
   },
   "gonepteryx-cleopatra-1": {
     "autor": "kostaszontanos",
@@ -785,6 +893,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Human_liver.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Human_liver.jpg"
   },
+  "hexagonaria-1": {
+    "autor": "Adam Kelliher / Rubble Rock and Gem",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Petoskey_stones_(Hexagonaria_coral)_rough,_Michigan,_USA.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Petoskey_stones_(Hexagonaria_coral)_rough,_Michigan,_USA.jpg"
+  },
   "hexagonaria-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -838,6 +952,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus_kz02.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus_kz02.jpg"
+  },
+  "lapiaz-estructural-2": {
+    "autor": "JMGuyon",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_terrain_of_Inishmore_is_composed_of_limestone_pavements_-_Pavement_calcaire_de_l%27%C3%AEle_d%27Inis_Mor_(Inishmore).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_terrain_of_Inishmore_is_composed_of_limestone_pavements_-_Pavement_calcaire_de_l%27%C3%AEle_d%27Inis_Mor_(Inishmore).jpg"
+  },
+  "lapiaz-estructural-3": {
+    "autor": "Ajznponar",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Orlek_limestone_pavement.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Orlek_limestone_pavement.jpg"
   },
   "lava-cordada-1": {
     "autor": "Brocken Inaglory",
@@ -1007,6 +1133,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg"
   },
+  "marcasita-1": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:MarcassiteII.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MarcassiteII.jpg"
+  },
+  "marcasita-3": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg"
+  },
   "marchantia-polymorpha-1": {
     "autor": "alex_abair",
     "licencia": "CC BY",
@@ -1092,7 +1230,7 @@
     "url": "https://www.inaturalist.org/photos/127456861"
   },
   "neuropteris-1": {
-    "autor": "Remove \"cropped\" from file name and see original file",
+    "autor": "Abyssal (Wikimedia Commons)",
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg"
@@ -1211,6 +1349,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
   },
+  "pirolusita-4": {
+    "autor": "Aram Dulyan (User:Aramgutang)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
+  },
   "placa-cribosa-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
     "licencia": "CC0",
@@ -1222,6 +1366,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:%22Imperial_Porphyry%22_-_porphyritic_metadacite_to_porphyritic_meta-andesite_(Dokhan_Volcanics,_Neoproterozoic,_~593-602_Ma;_Mons_Porphyrites,_Red_Sea_Mountains,_Egypt)_2_(30040632451).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:%22Imperial_Porphyry%22_-_porphyritic_metadacite_to_porphyritic_meta-andesite_(Dokhan_Volcanics,_Neoproterozoic,_~593-602_Ma;_Mons_Porphyrites,_Red_Sea_Mountains,_Egypt)_2_(30040632451).jpg"
+  },
+  "porfido-3": {
+    "autor": "Joseph H. Hartman",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Trachyte_porphyry_(GeoDIL_number_-_77).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Trachyte_porphyry_(GeoDIL_number_-_77).jpg"
   },
   "pseudotsuga-menziesii-1": {
     "autor": "nolepi",
@@ -1367,6 +1517,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Annual_Rings_in_Two_Year_Tilia_(35124896436).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Annual_Rings_in_Two_Year_Tilia_(35124896436).jpg"
   },
+  "silvina-1": {
+    "autor": "Luis Miguel Bugallo Sánchez",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Mineral_Silvina_GDFL105.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mineral_Silvina_GDFL105.jpg"
+  },
+  "silvina-2": {
+    "autor": "Kritzolina",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sylvite_with_a_bit_of_limonite_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sylvite_with_a_bit_of_limonite_01.jpg"
+  },
   "solen-marginatus-1": {
     "autor": "tim-johnson",
     "licencia": "CC BY",
@@ -1396,6 +1558,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg"
+  },
+  "spirograptus-2": {
+    "autor": "Abyssal (Wikimedia Commons)",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oktavites_spiralis_cropped.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oktavites_spiralis_cropped.jpg"
   },
   "spirulina-sp-1": {
     "autor": "Mélissa José",
@@ -1504,6 +1672,30 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg"
+  },
+  "turbidita-2": {
+    "autor": "Eurico Zimbres",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Turbidite-3.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Turbidite-3.jpeg"
+  },
+  "turbidita-3": {
+    "autor": "Eurico Zimbres",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Turbidite-California.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Turbidite-California.jpeg"
+  },
+  "valle-en-u-1": {
+    "autor": "DanHobley",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:U-shaped_valley_at_the_head_of_Leh_valley,_Ladakh.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:U-shaped_valley_at_the_head_of_Leh_valley,_Ladakh.JPG"
+  },
+  "valle-en-u-2": {
+    "autor": "NPS Natural Resources",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_U-Shaped_Valley,_Glacier_Bay_National_Park_(32239264760).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_U-Shaped_Valley,_Glacier_Bay_National_Park_(32239264760).jpg"
   },
   "vanellus-vanellus": {
     "autor": "Eddy Van 3000",

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "esfalerita",
+    "tipo": "mineral",
+    "imagenes": ["img/esfalerita-1.webp", "img/esfalerita-2.webp", "img/esfalerita-3.webp"],
+    "nombre": "Esfalerita",
+    "alternativas": ["Blenda", "Blenda acaramelada", "Sulfuro de zinc"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Cristales de color miel o parduzco, con brillo resinoso y exfoliación en cubos.",
+      "Es la mena principal de un metal que se usa para galvanizar el acero."
+    ],
+    "info": [
+      "Sulfuro: ZnS (sulfuro de zinc); clase de los sulfuros.",
+      "Cristales cúbicos y tetraédricos, a menudo en agregados; maclas frecuentes.",
+      "Dureza 3,5-4; exfoliación perfecta; brillo adamantino a resinoso; del miel al negro.",
+      "Se distingue de la galena por el brillo no metálico y el color; la galena es gris-plomo y muy densa.",
+      "Se forma en filones hidrotermales, junto a galena y pirita.",
+      "Mena principal de zinc; yacimiento clásico de Reocín (Cantabria)."
+    ]
+  },
+  {
+    "id": "estibina",
+    "tipo": "mineral",
+    "imagenes": ["img/estibina-1.webp", "img/estibina-2.webp", "img/estibina-3.webp"],
+    "nombre": "Estibina",
+    "alternativas": ["Antimonita", "Sulfuro de antimonio"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "pistas": [
+      "Agujas grises de brillo metálico, agrupadas en haces, muy blandas y pesadas.",
+      "Es la mena de un metal que se usa en aleaciones y en retardantes de llama."
+    ],
+    "info": [
+      "Sulfuro: Sb2S3 (sulfuro de antimonio).",
+      "Cristales prismáticos y aciculares, a veces en haces radiados; maclas.",
+      "Dureza 2; exfoliación perfecta; brillo metálico; gris-plomo, a veces con irisaciones.",
+      "Se distingue de la galena por su dureza muy baja y por sus cristales en agujas.",
+      "Se forma en filones hidrotermales de baja temperatura.",
+      "Mena de antimonio, usado en aleaciones y como retardante de llama."
+    ]
+  },
+  {
+    "id": "marcasita",
+    "tipo": "mineral",
+    "imagenes": ["img/marcasita-1.webp", "img/marcasita-3.webp"],
+    "nombre": "Marcasita",
+    "alternativas": ["Marcasita cresta de gallo", "Pirita blanca"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Cristales de color bronce pálido en forma de tabla o de punta de flecha.",
+      "Se altera y se deshace en polvo; tiene la misma composición que un cubo amarillo famoso."
+    ],
+    "info": [
+      "Sulfuro: FeS2, la forma ortorrómbica de la pirita.",
+      "Cristales tabulares y aciculares, a menudo en agregados en «cresta de gallo».",
+      "Dureza 6-6,5; brillo metálico; color bronce pálido amarillento; se altera a limonita.",
+      "Se distingue de la pirita por la forma de tabla y por ser menos estable, y por su color más pálido.",
+      "Se forma en ambientes sedimentarios e hidrotermales de baja temperatura.",
+      "Mena menor de azufre; aparece en calizas y pizarras, como en Reocín."
+    ]
+  },
+  {
+    "id": "andalucita",
+    "tipo": "mineral",
+    "imagenes": ["img/andalucita-1.webp", "img/andalucita-2.webp", "img/andalucita-3.webp"],
+    "nombre": "Andalucita",
+    "alternativas": ["Quiastolita", "Andalucita quiastolita"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "pistas": [
+      "Prismas pardos o rosados que, cortados, muestran una cruz oscura de inclusiones.",
+      "Mineral de aluminio típico de rocas metamórficas de contacto; es muy refractario."
+    ],
+    "info": [
+      "Nesosilicato: Al2SiO5; clase de los silicatos.",
+      "Cristales prismáticos casi cuadrados; la variedad quiastolita lleva inclusiones de grafito en cruz.",
+      "Dureza 7-7,5; exfoliación buena; color rosado, pardo o gris; la cruz se ve al cortarla.",
+      "Se distingue de la cianita y la sillimanita, de igual composición, por su dureza y su prisma casi cuadrado.",
+      "Se forma en el metamorfismo de contacto de rocas arcillosas.",
+      "Material refractario y gema; la variedad con cruz aparece en pizarras de Galicia y Zamora."
+    ]
+  },
+  {
+    "id": "silvina",
+    "tipo": "mineral",
+    "imagenes": ["img/silvina-1.webp", "img/silvina-2.webp"],
+    "nombre": "Silvina",
+    "alternativas": ["Cloruro de potasio", "Silvita"],
+    "prioridad": "B",
+    "comunidades": ["Andalucía"],
+    "pistas": [
+      "Cubos incoloros o algo rosados, muy blandos, solubles y de sabor amargo.",
+      "Se extrae de salmueras evaporadas y sirve para fabricar abonos."
+    ],
+    "info": [
+      "Haluro: KCl (cloruro de potasio).",
+      "Cristales cúbicos, a menudo en agregados granudos.",
+      "Dureza 2; exfoliación cúbica perfecta; muy soluble; sabor salado-amargo.",
+      "Se distingue de la halita por el sabor amargo y porque la halita es NaCl.",
+      "Se forma por evaporación de salmueras en cuencas cerradas.",
+      "Mena de potasio para fertilizantes; aparece con halita y carnalita."
+    ]
+  },
+  {
+    "id": "espato-de-islandia",
+    "tipo": "mineral",
+    "imagenes": ["img/espato-de-islandia-1.webp", "img/espato-de-islandia-2.webp"],
+    "nombre": "Espato de Islandia",
+    "alternativas": ["Calcita transparente", "Espato calizo"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "pistas": [
+      "Romboedros incoloros que, al mirar a través, duplican lo que hay detrás.",
+      "Variedad óptica de un carbonato de calcio; se usó en los primeros polarizadores."
+    ],
+    "info": [
+      "Carbonato: CaCO3; variedad transparente de la calcita.",
+      "Romboedros incoloros y muy transparentes, de caras planas.",
+      "Dureza 3; exfoliación romboédrica perfecta; birrefringencia muy fuerte, dobla las imágenes.",
+      "Se distingue del cuarzo por su exfoliación y su dureza baja; el cuarzo no tiene exfoliación.",
+      "Se forma en cavidades hidrotermales y en calizas.",
+      "Se usa en óptica; el nombre le viene de los yacimientos de Islandia."
+    ]
+  }
+]

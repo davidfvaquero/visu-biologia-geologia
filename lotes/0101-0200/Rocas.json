@@ -1,0 +1,90 @@
+[
+  {
+    "id": "filita",
+    "tipo": "roca",
+    "imagenes": ["img/filita-1.webp", "img/filita-2.webp"],
+    "nombre": "Filita",
+    "alternativas": ["Filitas", "Pizarra filítica"],
+    "prioridad": "B",
+    "comunidades": ["Andalucía"],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca de grano finísimo con brillo sedoso que se parte en láminas delgadas y onduladas.",
+      "Grano finísimo y foliación ondulada: el escalón intermedio antes de los esquistos de grano grueso."
+    ],
+    "info": [
+      "Roca metamórfica, de grado bajo a medio.",
+      "Cuarzo y micas finas (sericita, moscovita), con algo de clorita.",
+      "Foliación fina y brillo sedoso; grano tan fino que no se ven cristales a simple vista.",
+      "Se distingue de la pizarra por el brillo sedoso y de los esquistos por el tamaño de grano, mucho menor.",
+      "Procede de pizarras y arcillas transformadas por presión y temperatura.",
+      "Piedra de construcción y tejados; abunda en el Macizo Ibérico."
+    ]
+  },
+  {
+    "id": "eclogita",
+    "tipo": "roca",
+    "imagenes": ["img/eclogita-1.webp", "img/eclogita-2.webp"],
+    "nombre": "Eclogita",
+    "alternativas": ["Eclogita de granate", "Roca de granate y omfacita"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca verde con granates rojizos, muy densa y sin feldespato visible.",
+      "Se forma a gran profundidad, donde la presión es altísima; típica de zonas de subducción."
+    ],
+    "info": [
+      "Roca metamórfica de alta presión.",
+      "Granate (almandino) y piroxeno (omfacita), sin feldespato.",
+      "Textura granoblástica y masiva; granates rojizos sobre fondo verde.",
+      "Se distingue de otras rocas verdes con granate por la ausencia de feldespato y su gran densidad.",
+      "Se forma en la corteza profunda y en zonas de subducción.",
+      "Sin uso industrial; aparece en Noruega, los Alpes y macizos de alta presión."
+    ]
+  },
+  {
+    "id": "turbidita",
+    "tipo": "roca",
+    "imagenes": ["img/turbidita-2.webp", "img/turbidita-3.webp"],
+    "nombre": "Turbidita",
+    "alternativas": ["Secuencia turbidítica", "Ritmita turbidítica"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Capas repetidas de arena y lodo, con el grano más grueso abajo y más fino arriba.",
+      "Se depositó por avalanchas de sedimento que bajan por el talud marino."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica.",
+      "Alternancia de arenisca y lutita en secuencias repetidas.",
+      "Gradación: grano grueso abajo y fino arriba en cada capa, con base neta.",
+      "Se distingue de una serie tranquila de capas por la gradación y la repetición rítmica.",
+      "Se forma por corrientes de turbidez que bajan por el talud continental.",
+      "Sin uso; marca la evolución de cuencas marinas profundas."
+    ]
+  },
+  {
+    "id": "caliza",
+    "tipo": "roca",
+    "imagenes": ["img/caliza-1.webp", "img/caliza-2.webp"],
+    "nombre": "Caliza",
+    "alternativas": ["Roca caliza", "Caliza fosilífera"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca clara que da efervescencia con un ácido y suele llevar fósiles marinos.",
+      "Es la roca del karst: se disuelve con el agua y forma cuevas y simas."
+    ],
+    "info": [
+      "Roca sedimentaria carbonatada.",
+      "Calcita (CaCO3), con restos fósiles y algo de arcilla.",
+      "Textura micrítica o bioclástica; grano fino o con fósiles y oolitos.",
+      "Se distingue de la dolomía porque reacciona con el ácido en frío; la dolomía solo en polvo.",
+      "Se forma por precipitación química y por acumulación de restos de organismos marinos.",
+      "Cemento, construcción y fábrica de cal; forma el karst (Torcal, Picos de Europa)."
+    ]
+  }
+]

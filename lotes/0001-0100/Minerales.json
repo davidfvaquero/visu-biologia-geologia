@@ -123,7 +123,7 @@
   {
     "id": "goethita",
     "tipo": "mineral",
-    "imagenes": ["img/goethita-3.webp"],
+    "imagenes": ["img/goethita-3.webp", "img/goethita-4.webp"],
     "nombre": "Goethita",
     "prioridad": "B",
     "comunidades": ["Cantabria"],
@@ -143,7 +143,7 @@
   {
     "id": "pirolusita",
     "tipo": "mineral",
-    "imagenes": ["img/pirolusita-3.webp"],
+    "imagenes": ["img/pirolusita-3.webp", "img/pirolusita-4.webp"],
     "nombre": "Pirolusita",
     "prioridad": "B",
     "comunidades": ["Cantabria"],
