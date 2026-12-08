@@ -2,7 +2,7 @@
   {
     "id": "pholas-dactylus",
     "tipo": "animal",
-    "imagenes": ["img/pholas-dactylus-1.webp", "img/pholas-dactylus-2.webp"],
+    "imagenes": ["img/pholas-dactylus-1.webp"],
     "nombre": "Pholas dactylus",
     "alternativas": ["Almeja brava", "Barrena", "Folas"],
     "prioridad": "A",

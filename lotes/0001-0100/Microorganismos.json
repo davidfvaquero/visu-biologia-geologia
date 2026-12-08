@@ -52,7 +52,7 @@
   {
     "id": "vorticella-sp",
     "tipo": "histologia",
-    "imagenes": ["img/vorticella-sp-1.webp", "img/vorticella-sp-2.webp"],
+    "imagenes": ["img/vorticella-sp-1.webp"],
     "nombre": "Vorticella sp.",
     "alternativas": ["Vorticela", "Ciliado pedunculado", "Campanilla"],
     "prioridad": "B",
@@ -77,7 +77,7 @@
   {
     "id": "clostridium-tetani",
     "tipo": "histologia",
-    "imagenes": ["img/clostridium-tetani-1.webp", "img/clostridium-tetani-2.webp"],
+    "imagenes": ["img/clostridium-tetani-1.webp"],
     "nombre": "Clostridium tetani",
     "alternativas": ["Bacilo tetánico", "Clostridio tetánico"],
     "prioridad": "B",

@@ -27,7 +27,7 @@
   {
     "id": "chioglossa-lusitanica",
     "tipo": "animal",
-    "imagenes": ["img/chioglossa-lusitanica.webp", "img/chioglossa-lusitanica-1.webp"],
+    "imagenes": ["img/chioglossa-lusitanica-1.webp"],
     "nombre": "Chioglossa lusitanica",
     "alternativas": ["Salamandra rabilarga", "Salamandra de cola larga", "Saramaganta"],
     "prioridad": "A",

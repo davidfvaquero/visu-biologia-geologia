@@ -27,7 +27,7 @@
   {
     "id": "lunularia-cruciata",
     "tipo": "planta",
-    "imagenes": ["img/lunularia-cruciata-1.webp", "img/lunularia-cruciata-2.webp"],
+    "imagenes": ["img/lunularia-cruciata-1.webp"],
     "nombre": "Lunularia cruciata",
     "alternativas": ["Hepática", "Lunularia"],
     "prioridad": "A",
@@ -327,7 +327,7 @@
   {
     "id": "marchantia-polymorpha",
     "tipo": "planta",
-    "imagenes": ["img/marchantia-polymorpha-1.webp", "img/marchantia-polymorpha-2.webp"],
+    "imagenes": ["img/marchantia-polymorpha-1.webp"],
     "nombre": "Marchantia polymorpha",
     "alternativas": ["Hepática", "Marchantia"],
     "prioridad": "A",

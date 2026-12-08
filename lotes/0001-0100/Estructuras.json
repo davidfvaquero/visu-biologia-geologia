@@ -2,7 +2,7 @@
   {
     "id": "lava-cordada",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/lava-cordada-1.webp", "img/lava-cordada-2.webp", "img/lava-cordada-3.webp"],
+    "imagenes": ["img/lava-cordada-1.webp", "img/lava-cordada-3.webp"],
     "nombre": "Lava cordada",
     "alternativas": ["Pahoehoe"],
     "prioridad": "A",

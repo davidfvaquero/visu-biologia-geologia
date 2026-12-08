@@ -2,7 +2,7 @@
   {
     "id": "chalcides-bedriagai",
     "tipo": "animal",
-    "imagenes": ["img/chalcides-bedriagai.webp", "img/chalcides-bedriagai-1.webp"],
+    "imagenes": ["img/chalcides-bedriagai-1.webp"],
     "nombre": "Chalcides bedriagai",
     "alternativas": ["Escíncido de Bedriaga", "Lución de Bedriaga", "Chalcides"],
     "prioridad": "A",
@@ -47,31 +47,6 @@
       "Diurno, termorregulador; se alimenta de invertebrados y pequeños vertebrados; ovíparo (4-22 huevos); hiberna en grietas rocosas.",
       "El lagarto ocelado (Timon lepidus) es mayor, tiene ocelos azules en los flancos y vive en zonas más bajas y secas; el lagarto verde (Lacerta viridis) carece de garganta azul y vive al este de su área.",
       "Endémico del noroeste y centro-oeste ibérico; vulnerable por pérdida de prados de montaña y cambio climático; Annex II/IV Directiva Hábitats."
-    ]
-  },
-  {
-    "id": "natrix-astreptophora",
-    "tipo": "animal",
-    "imagenes": ["img/natrix-astreptophora.webp"],
-    "nombre": "Natrix astreptophora",
-    "alternativas": ["Culebra de collar", "Natrix natrix", "Culebra de agua", "Collar snake"],
-    "prioridad": "A",
-    "comunidades": ["Asturias", "Galicia"],
-    "reino": "Animalia",
-    "grupo": "Reptilia",
-    "orden": "Squamata",
-    "cientifico": "Natrix astreptophora",
-    "pistas": [
-      "Serpiente grisácea o parda con marca nucal clara, a menudo ausente; pupilas redondas.",
-      "Muy ligada al medio acuático; nada y bucea bien; finge la muerte y expulsa mal olor si amenazada."
-    ],
-    "info": [
-      "Reptil escamoso de la familia Natricidae (antes Colubridae), orden Squamata.",
-      "Cuerpo gris, pardo u oliva con manchas laterales alternas; collar nucal amarillo/naranja/blanco (a veces ausente); pupilas redondas; escamas quilladas.",
-      "Península Ibérica, sur de Francia y noroeste de África; orillas de ríos, lagunas, humedales y prados húmedos; hasta 2500 m.",
-      "Semacuática, excelente nadadora; se alimenta de anfibios (ranas, renacuajos), peces y lombrices; ovípara (10-40 huevos en montones de vegetación); hiberna en grupo.",
-      "La culebra viperina (Natrix maura) tiene patrón en zigzag dorsal y vive en aguas más mediterráneas; la víbora (Vipera) tiene pupila vertical, cabeza triangular y escamas quilladas más marcadas. Antes se citaba como Natrix natrix, hoy separada como especie ibérica.",
-      "Común y ampliamente distribuida; indicadora de calidad de humedales; protegida por Convenio de Berna y legislación nacional."
     ]
   },
   {

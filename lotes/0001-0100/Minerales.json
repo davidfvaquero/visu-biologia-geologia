@@ -22,7 +22,7 @@
   {
     "id": "celestina",
     "tipo": "mineral",
-    "imagenes": ["img/celestina-1.webp", "img/celestina-2.webp", "img/celestina-3.webp"],
+    "imagenes": ["img/celestina-1.webp", "img/celestina-3.webp"],
     "nombre": "Celestina",
     "prioridad": "A",
     "comunidades": ["Andalucía", "Cantabria"],
@@ -103,7 +103,7 @@
   {
     "id": "estaurolita",
     "tipo": "mineral",
-    "imagenes": ["img/estaurolita-1.webp", "img/estaurolita-2.webp", "img/estaurolita-3.webp"],
+    "imagenes": ["img/estaurolita-1.webp", "img/estaurolita-2.webp"],
     "nombre": "Estaurolita",
     "prioridad": "A",
     "comunidades": ["Cantabria"],
@@ -123,7 +123,7 @@
   {
     "id": "goethita",
     "tipo": "mineral",
-    "imagenes": ["img/goethita-1.webp", "img/goethita-2.webp", "img/goethita-3.webp"],
+    "imagenes": ["img/goethita-3.webp"],
     "nombre": "Goethita",
     "prioridad": "B",
     "comunidades": ["Cantabria"],
@@ -143,7 +143,7 @@
   {
     "id": "pirolusita",
     "tipo": "mineral",
-    "imagenes": ["img/pirolusita-1.webp", "img/pirolusita-2.webp", "img/pirolusita-3.webp"],
+    "imagenes": ["img/pirolusita-3.webp"],
     "nombre": "Pirolusita",
     "prioridad": "B",
     "comunidades": ["Cantabria"],

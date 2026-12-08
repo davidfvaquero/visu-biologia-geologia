@@ -2,7 +2,7 @@
   {
     "id": "cumulo",
     "tipo": "espacio",
-    "imagenes": ["img/cumulo-1.webp", "img/cumulo-2.webp", "img/cumulo-3.webp"],
+    "imagenes": ["img/cumulo-1.webp", "img/cumulo-2.webp"],
     "nombre": "Cúmulo globular",
     "alternativas": ["Cúmulo estelar"],
     "prioridad": "B",

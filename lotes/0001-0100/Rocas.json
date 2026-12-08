@@ -2,7 +2,7 @@
   {
     "id": "porfido",
     "tipo": "roca",
-    "imagenes": ["img/porfido-1.webp", "img/porfido-2.webp"],
+    "imagenes": ["img/porfido-1.webp"],
     "nombre": "Pórfido",
     "prioridad": "A",
     "comunidades": ["Cantabria", "Galicia"],

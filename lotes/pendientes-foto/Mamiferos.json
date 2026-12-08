@@ -1,0 +1,52 @@
+[
+  {
+    "id": "capreolus-capreolus",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Capreolus capreolus",
+    "alternativas": ["Corzo", "Corzo europeo", "Ciervo corzo"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Artiodactyla",
+    "cientifico": "Capreolus capreolus",
+    "pistas": [
+      "Cérvido pequeño, pelaje rojizo en verano y grisáceo en invierno; espejo anal blanco en forma de corazón.",
+      "Macho con cuerna simple de tres puntas que renueva cada año; activo al amanecer y atardecer."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Cervidae, orden Artiodactyla.",
+      "Cuerpo elegante, pelaje rojizo-ocre en verano y gris-pardo en invierno; espejo anal blanco (corazón en hembras, riñón en machos); cuerna del macho pequeña, licorneada o con 2-3 puntas, se cae en otoño.",
+      "Bosques caducifolios y mixtos con claros, matorrales, bordes de cultivo; toda la Península salvo suroeste; desde nivel del mar hasta alta montaña.",
+      "Ramoneador selectivo: brotes, hojas, frutos, hongos; territorial en primavera-verano; celo en julio-agosto (fecundación diferida); 1-2 crías en mayo-junio; solitario o en pequeños grupos familiares.",
+      "El ciervo (Cervus elaphus) es mucho mayor, tiene cuerna ramificada y espejo anal amarillento; el gamo (Dama dama) tiene manchas blancas en verano y cuerna palmeada.",
+      "Especie cinegética principal; poblaciones estables o en expansión; daños en agricultura y forestación; indicador de mosaico bosque-claro."
+    ]
+  },
+  {
+    "id": "genetta-genetta",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Genetta genetta",
+    "alternativas": ["Gineta", "Gineta común"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Genetta genetta",
+    "pistas": [
+      "Carnívoro esbelto, pelaje grisáceo con manchas negras alineadas y cola anillada; máscara facial blanca y negra.",
+      "Trepador nato de bosques y matorrales; emite maullido agudo; introducida en época histórica."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Viverridae, orden Carnivora.",
+      "Cuerpo alargado y bajo, patas cortas; pelaje gris pálido con hileras de manchas negras; cola larga con 8-10 anillos negros; máscara facial blanca con manchas negras alrededor de ojos y hocico; garras semirretractiles.",
+      "Bosques mediterráneos y atlánticos, matorrales, dehesas, roquedos; mayormente en la mitad sur y oeste peninsular; introducida en época musulmana desde norte de África.",
+      "Nocturna y solitaria; trepa con agilidad; dieta oportunista (micromamíferos, aves, reptiles, invertebrados, frutos); 1-4 crías en primavera; longevidad 8-13 años.",
+      "La marta (Martes martes) es mayor, pelaje pardo uniforme, gola amarilla y no trepa tan bien; el tejón (Meles meles) es corpulento, cara blanca con franjas negras y cola corta.",
+      "Especie naturalizada (introducción antigua); no amenazada; controlada en algunas zonas por depredación sobre cinegéticas; Annex V Directiva Hábitats."
+    ]
+  }
+]

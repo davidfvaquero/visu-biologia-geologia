@@ -1,0 +1,23 @@
+[
+  {
+    "id": "spirograptus",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Spirograptus",
+    "alternativas": ["Graptolito"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Fósil en forma de espiral con bordes aserrados, aplastado en pizarras oscuras.",
+      "Colonia marina flotante del Silúrico; sirve para datar esas rocas."
+    ],
+    "info": [
+      "Graptolito: hemicordado colonial marino, del grupo de los graptolitos.",
+      "Silúrico (unos 430 millones de años).",
+      "Colonia enrollada en espiral, con hileras de tecas aserradas en una banda.",
+      "Se distingue de otros graptolitos de varilla (Monograptus) por su forma en espiral.",
+      "Vivía flotando en mares abiertos; se conserva aplastado en pizarras.",
+      "Fósil-guía del Silúrico: sirve para datar las rocas."
+    ]
+  }
+]

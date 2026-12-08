@@ -1,0 +1,38 @@
+# Lote 1 — muestras y fotos pendientes (2026-12-08)
+
+Decisiones aplicadas de la verificación visual (`claude/verificacion-fotos-lote1-haiku.md`).
+Las fichas y pistas se conservan; sólo se han retirado fotos.
+
+## 1. Muestras sin ninguna foto válida → `lotes/pendientes-foto/` (no se publican en el lote 1)
+
+Están en el fragmento con su ficha y pistas completas y `imagenes: []`. Reintentar con foto en el lote 2.
+
+| Muestra | Grupo / fichero | Prioridad | Motivo (fotos retiradas) |
+|---|---|---|---|
+| capreolus-capreolus | Mamíferos (`Mamiferos.json`) | A | `capreolus-capreolus`: taxidermia en vitrina con cartel; `capreolus-capreolus-1`: animal diminuto en campo nevado |
+| genetta-genetta | Mamíferos (`Mamiferos.json`) | A | `genetta-genetta`: foto de una foto impresa (borde y fondo de madera); `genetta-genetta-1`: animal diminuto en el hueco de un tronco |
+| natrix-astreptophora | Reptiles (`Reptiles.json`) | A | `natrix-astreptophora`: culebra verde con manchas, no aspecto Natrix (duda de especie); la foto 2 ya se había retirado antes |
+| scyliorhinus-canicula | Peces (`Peces.json`) | A | `scyliorhinus-canicula`: fondo negro recortado (los seres vivos conservan su fondo) |
+| trachinus-draco | Peces (`Peces.json`) | A | `trachinus-draco`: fondo negro recortado |
+| spirograptus | Fósiles (`Fosiles.json`) | A | `spirograptus`: grabado en pizarra, no se distingue el graptolito |
+| tejido-pancreatico | Histología (`Histologia.json`) | B | `tejido-pancreatico-1`: dibujos, números, flechas y logo 40x; `tejido-pancreatico-2`: viñeta de microscopio, tejido no identificable |
+| epitelio-pseudoestratificado | Histología (`Histologia.json`) | B | `epitelio-pseudoestratificado-1`: parece epitelio plano estratificado, no ciliado (era su única foto) |
+
+## 2. Fotos en duda retiradas del lote y guardadas en `img/dudosas/`
+
+No se publican hasta que David las revise. Si se aceptan: devolver el fichero a `img/`, volver a añadirlo a `imagenes` de su muestra y **re-añadir su crédito a `creditos.json`** (aquí queda el crédito que tenían).
+
+| Foto | Muestra | Motivo | Autor | Licencia | Enlace |
+|---|---|---|---|---|---|
+| felis-silvestris-1 | felis-silvestris | primer plano; gato montés o doméstico | Michael Gäbler | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg |
+| martes-foina | martes-foina | animal aparentemente muerto sobre pavimento | Nikola Veljković | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Kuna_belica_(Martes_foina)_Beech_marten.jpg |
+| celestina-2 | celestina | aspecto de baritina o selenita | Didier Descouens | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:CelestineTunisie.jpg |
+| goethita-1 | goethita | acicular negro | Robert M. Lavinsky | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Goethite-162473.jpg |
+| pirolusita-1 | pirolusita | rojizo-oscuro con vetas naranjas | Shannon Heinle | CC0 | https://commons.wikimedia.org/wiki/File:Pyrolusite_(GeoDIL_number_-_36).jpg |
+| porfido-2 | porfido | aspecto de roca vesicular o toba | Joseph H. Hartman | CC0 | https://commons.wikimedia.org/wiki/File:Rhyolite_Porphyry_(GeoDIL_number_-_53).jpg |
+| hepatocito-2 | hepatocito | tejido poco característico | Ed Uthman | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ground-Glass_Hepatocytes,_Liver_(6032096639).jpg |
+| epitelio-pseudoestratificado-1 | epitelio-pseudoestratificado | parece epitelio plano estratificado, no ciliado | Berkshire Community College Bioscience Image Library | CC0 | https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(41783111911).jpg |
+| clostridium-tetani-2 | clostridium-tetani | pocos bacilos, poco contraste | CDC/Dr. L. V. Holdeman | Public Domain | https://phil.cdc.gov/Details.aspx?pid=12056 |
+| vorticella-sp-2 | vorticella-sp | ciliado grande, no claro | Berkshire Community College Bioscience Image Library | CC0 | https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png |
+
+Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirolusita (pirolusita-3), porfido (porfido-1), hepatocito (hepatocito-1), clostridium-tetani (clostridium-tetani-1), vorticella-sp (vorticella-sp-1), felis-silvestris (felis-silvestris.webp), martes-foina (martes-foina-1).

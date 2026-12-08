@@ -27,7 +27,7 @@
   {
     "id": "troglodytes-troglodytes",
     "tipo": "animal",
-    "imagenes": ["img/troglodytes-troglodytes.webp", "img/troglodytes-troglodytes-1.webp"],
+    "imagenes": ["img/troglodytes-troglodytes.webp"],
     "nombre": "Troglodytes troglodytes",
     "alternativas": ["Chochín", "Chochín común", "Reyezuelo"],
     "prioridad": "A",

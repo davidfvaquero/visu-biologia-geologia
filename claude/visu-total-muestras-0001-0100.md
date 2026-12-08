@@ -1,16 +1,16 @@
 # Registro de muestras del lote 0001-0100
 
-## Histología (6 muestras)
+**Actualización 2026-12-08**: aplicadas las decisiones de la verificación visual (haiku). Se han retirado 26 fotos descartadas y las 10 fotos en duda (guardadas en `img/dudosas/`), y 8 muestras se han pasado a `lotes/pendientes-foto/` (ver `claude/pendientes-foto.md`). El lote queda en 74 muestras y 133 fotos.
+
+## Histología (4 muestras)
 
 ### 1. tejido-pancreatico
 - **Nombre**: Tejido pancreático
 - **Prioridad**: B
 - **Comunidades**: Castilla y León
-- **Fotos**:
-  - tejido-pancreatico-1.webp — Organização Morfofuncional e Desenvolvimento Humano, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:L%C3%A2mina_de_p%C3%A2ncreas_40x.png
-  - tejido-pancreatico-2.webp — Alaa (علاء), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Fila `tejido-pancreático` de visu-total-lista.md (Histología, B, Castilla y León), conocimientos estándar de histología
-- **Dudas**: Sustituye a `sangre-extendido`, que no tenía fila en visu-total-lista.md (solo aparecía como ejemplo en visu-formato-lote.md). Ambas fotos son microscopía óptica H&E real, no TEM/SEM.
+- **Dudas**: Sustituye a `sangre-extendido`, que no tenía fila en visu-total-lista.md (solo aparecía como ejemplo en visu-formato-lote.md). Ambas fotos son microscopía óptica H&E real, no TEM/SEM. Retiradas en la verificación visual (haiku): tejido-pancreatico-1 (dibujos, números, flechas y logo 40x sobre la imagen); tejido-pancreatico-2 (viñeta de microscopio, tejido no identificable). **SIN FOTO**: movida a `lotes/pendientes-foto/Histologia.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 2. musculo-estriado
 - **Nombre**: Músculo estriado esquelético
@@ -38,18 +38,16 @@
 - **Comunidades**: Cantabria
 - **Fotos**:
   - hepatocito-1.webp — CIL Contributors, Public Domain, https://cellimagelibrary.org/images/39088
-  - hepatocito-2.webp — James D. Jamieson / Yale University School of Medicine, Public Domain, https://cellimagelibrary.org/images/37190
 - **Fuentes ficha**: Encargo (apartado 5), CIL descriptions, conocimientos estándar de histología
-- **Dudas**: Imágenes son SEM (hepatocito-1) y TEM (hepatocito-2), no microscopia óptica H&E típica; hepatocito-2 reducido a 780px para cumplir límite de 90 KB
+- **Dudas**: Imágenes son SEM (hepatocito-1) y TEM (hepatocito-2), no microscopia óptica H&E típica; hepatocito-2 reducido a 780px para cumplir límite de 90 KB. Foto en duda retirada del lote y guardada en `img/dudosas/`: hepatocito-2 (tejido poco característico); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### 5. epitelio-pseudoestratificado
 - **Nombre**: Epitelio pseudoestratificado ciliado traqueal
 - **Prioridad**: B
 - **Comunidades**: Cantabria
-- **Fotos**:
-  - epitelio-pseudoestratificado-1.webp — University of Michigan Histology, Public Domain, https://cellimagelibrary.org/images/41544
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Encargo (apartado 5), CIL description (slide 40 UMich Histology), conocimientos estándar de histología
-- **Dudas**: Solo 1 foto disponible (histología óptica, buena); imagen es recorte de lámina completa
+- **Dudas**: Solo 1 foto disponible (histología óptica, buena); imagen es recorte de lámina completa. Foto en duda retirada del lote y guardada en `img/dudosas/`: epitelio-pseudoestratificado-1 (parece epitelio plano estratificado, no ciliado); se restaurará(n) o retirará(n) cuando David la(s) revise. **SIN FOTO**: movida a `lotes/pendientes-foto/Histologia.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 6. seccion-vasos
 - **Nombre**: Sección de vasos conductores (xilema y floema)
@@ -89,9 +87,8 @@
 - **Comunidades**: Galicia
 - **Fotos**:
   - vorticella-sp-1.webp — Ghostomelon, CC BY, https://www.inaturalist.org/photos/685776476
-  - vorticella-sp-2.webp — Ghostomelon, CC BY, https://www.inaturalist.org/photos/685776498
 - **Fuentes ficha**: Encargo (apartado 5), iNaturalist observations, conocimientos estándar de protistología
-- **Dudas**: Imágenes son microscopia óptica; re-depuradas a ~800 px desde los originales de iNaturalist (2048 px) el 2026-12-08. El fondo negro es el viñeteado del campo del microscopio, no un rótulo.
+- **Dudas**: Imágenes son microscopia óptica; re-depuradas a ~800 px desde los originales de iNaturalist (2048 px) el 2026-12-08. El fondo negro es el viñeteado del campo del microscopio, no un rótulo. Foto en duda retirada del lote y guardada en `img/dudosas/`: vorticella-sp-2 (ciliado grande, no claro); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### 10. clostridium-tetani
 - **Nombre**: Clostridium tetani
@@ -99,9 +96,8 @@
 - **Comunidades**: Galicia
 - **Fotos**:
   - clostridium-tetani-1.webp — CDC/Dr. Lillian V. Holdeman, Public Domain, https://phil.cdc.gov/Details.aspx?pid=29045
-  - clostridium-tetani-2.webp — CDC/Dr. L. V. Holdeman, Public Domain, https://phil.cdc.gov/Details.aspx?pid=12056
 - **Fuentes ficha**: Encargo (apartado 5), CDC PHIL descriptions, conocimientos estándar de microbiología
-- **Dudas**: Reemplazadas las tres fotos pequeñas (221x182, 471x511 y 538x529) por las versiones lores completas de PHIL a 700 px de lado mayor; el máximo disponible con licencia permitida es 700 px (PHIL solo publica lores de 700 px y no hay alternativas libres mayores), así que se documenta el límite en vez de descartar la muestra. Se descartó la tercera foto (ilustración litográfica PHIL 14348, no micrografía)
+- **Dudas**: Reemplazadas las tres fotos pequeñas (221x182, 471x511 y 538x529) por las versiones lores completas de PHIL a 700 px de lado mayor; el máximo disponible con licencia permitida es 700 px (PHIL solo publica lores de 700 px y no hay alternativas libres mayores), así que se documenta el límite en vez de descartar la muestra. Se descartó la tercera foto (ilustración litográfica PHIL 14348, no micrografía). Foto en duda retirada del lote y guardada en `img/dudosas/`: clostridium-tetani-2 (pocos bacilos, poco contraste); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### 11. virus-bacteriofago
 - **Nombre**: Bacteriófago (fago T4)
@@ -116,9 +112,9 @@
 ---
 
 ## Resumen general
-- **Total muestras**: 11 (6 Histología + 5 Microorganismos)
-- **Total fotos**: 24
-- **Muestras con 1 sola foto**: 1 (epitelio-pseudoestratificado)
+- **Total muestras**: 9 (4 Histología + 5 Microorganismos)
+- **Total fotos**: 15
+- **Muestras con 1 sola foto**: 3 (hepatocito, vorticella-sp, clostridium-tetani)
 - **Muestras con 3 fotos**: 0
 - **Descartes**: sangre-extendido (sin fila en visu-total-lista.md) y la tercera foto de clostridium-tetani (ilustración, no micrografía)
 - **Dudas principales**:
@@ -148,9 +144,8 @@
 - **Comunidades**: Cantabria, Castilla y León, Galicia
 - **Fotos**:
   - lunularia-cruciata-1.webp — desconocido, Public domain, https://commons.wikimedia.org/wiki/File:Lunularia_cruciata.jpg
-  - lunularia-cruciata-2.webp — Duarte Frade, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Lunularia_cruciata_164234545.jpg
 - **Fuentes ficha**: Wikipedia/Wikispecies (Lunularia cruciata); GBIF
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): lunularia-cruciata-2 (planta no reconocible como Lunularia).
 
 ### 3. Asplenium trichomanes
 - **ID**: asplenium-trichomanes | **Tipo**: planta
@@ -268,9 +263,8 @@
 - **Comunidades**: Galicia
 - **Fotos**:
   - marchantia-polymorpha-1.webp — alex_abair, CC BY, https://www.inaturalist.org/observations/34275883
-  - marchantia-polymorpha-2.webp — lisopavlik, CC BY, https://www.inaturalist.org/observations/64662480
 - **Fuentes ficha**: Wikipedia/Wikispecies (Marchantia polymorpha); GBIF
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): marchantia-polymorpha-2 (musgo tipo Riccia, no Marchantia).
 
 ### 15. Pseudotsuga menziesii
 - **ID**: pseudotsuga-menziesii | **Tipo**: planta
@@ -317,14 +311,14 @@
 
 ## Resumen Plantas y Hongos (lote 1)
 - **Total muestras**: 18 (15 Plantas + 3 Hongos y líquenes), todas de **prioridad A**.
-- **Total fotos**: 36 (2 por muestra).
-- **Muestras con 1 sola foto**: ninguna.
+- **Total fotos**: 34.
+- **Muestras con 1 sola foto**: 2 (lunularia-cruciata, marchantia-polymorpha).
 - **Descartes**: 3 fotos iniciales rechazadas por salir con manos/dedos (fistulina-hepatica, lepista-nuda) o con regla de escala y fondo de estudio (taxus-baccata, sustituida); 1 foto de Dictyota no descargó (429 de Commons) y se sustituyó.
 - **Fuente de fotos**: Wikimedia Commons (11 muestras) e iNaturalist CC0/CC BY (7 + varias sustituidas).
 - **Dudas**: los datos de las fichas están tomados de fuentes estándar (Flora Iberica, Wikipedia/Wikispecies, WoRMS/AlgaeBase); revisar la ortografía del nombre científico antes del modo examen.
 
 
-## Geología: Minerales, Rocas, Estructuras geológicas, Espacio y Fósiles (14 muestras, lote 1)
+## Geología: Minerales, Rocas, Estructuras geológicas, Espacio y Fósiles (13 muestras, lote 1)
 
 ### G1. malaquita
 - **ID**: malaquita | **Tipo**: mineral
@@ -343,10 +337,9 @@
 - **Comunidades**: Andalucía, Cantabria
 - **Fotos**:
   - celestina-1.webp — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Celestine_-_Sakoany_deposit,_Katsepy,_Mitsinjo,_Boeny,_Madagascar.jpg
-  - celestina-2.webp — Didier Descouens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CelestineTunisie.jpg
   - celestina-3.webp — Ji-Elle, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:C%C3%A9lestine-Vall%C3%A9e_de_la_Sofia_(Madagascar).jpg
 - **Fuentes ficha**: Wikipedia (Celestine); Mindat; IGME (Montevive, Granada)
-- **Dudas**: ninguna.
+- **Dudas**: ninguna. Foto en duda retirada del lote y guardada en `img/dudosas/`: celestina-2 (aspecto de baritina o selenita); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### G3. fluorita
 - **ID**: fluorita | **Tipo**: mineral
@@ -388,9 +381,8 @@
 - **Fotos**:
   - estaurolita-1.webp — Zbynek Burival, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Staurolite-ostruzna-czech-republic.jpg
   - estaurolita-2.webp — «384», CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg
-  - estaurolita-3.webp — Dexter Perkins, CC0, https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_261).jpg
 - **Fuentes ficha**: Wikipedia (Staurolite); Mindat
-- **Dudas**: foto-3 son varios cristallitos sueltos; sirve de apoyo. Se descartó la foto de museo con etiqueta.
+- **Dudas**: foto-3 son varios cristallitos sueltos; sirve de apoyo. Se descartó la foto de museo con etiqueta. Retirada en la verificación visual (haiku): estaurolita-3 (fragmentos sueltos).
 
 ### G7. porfido
 - **ID**: porfido | **Tipo**: roca (ígnea)
@@ -398,9 +390,8 @@
 - **Comunidades**: Cantabria, Galicia
 - **Fotos**:
   - porfido-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:%22Imperial_Porphyry%22_-_porphyritic_metadacite_to_porphyritic_meta-andesite_(Dokhan_Volcanics,_Neoproterozoic,_~593-602_Ma;_Mons_Porphyrites,_Red_Sea_Mountains,_Egypt)_2_(30040632451).jpg
-  - porfido-2.webp — Joseph H. Hartman, CC0, https://commons.wikimedia.org/wiki/File:Rhyolite_Porphyry_(GeoDIL_number_-_53).jpg
 - **Fuentes ficha**: Wikipedia (Pórfido); conocimientos estándar de petrología
-- **Dudas**: **solo 2 fotos**: se descartó porfido-3 (traquita pórfida) porque al quitar el fondo quedó muy desvaída y no se reconocía. Varias fotos clásicas de pórfido (Älvdalen, Särna) llevaban regla de escala y se descartaron.
+- **Dudas**: **solo 2 fotos**: se descartó porfido-3 (traquita pórfida) porque al quitar el fondo quedó muy desvaída y no se reconocía. Varias fotos clásicas de pórfido (Älvdalen, Särna) llevaban regla de escala y se descartaron. Foto en duda retirada del lote y guardada en `img/dudosas/`: porfido-2 (aspecto de roca vesicular o toba); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### G8. lava-cordada
 - **ID**: lava-cordada | **Tipo**: estructura-geologica
@@ -408,43 +399,37 @@
 - **Comunidades**: Galicia
 - **Fotos**:
   - lava-cordada-1.webp — Brocken Inaglory, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_Lava_flow.JPG
-  - lava-cordada-2.webp — Frank Schulenburg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kalapana_Lava_Field,_Big_Island_(facing_East).jpg
   - lava-cordada-3.webp — Hawaii Volcano Observatory (USGS), Public domain, https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg
 - **Fuentes ficha**: Wikipedia (Lava cordada, Pahoehoe); USGS
-- **Dudas**: ninguna (paisaje, se conserva el fondo).
+- **Dudas**: ninguna (paisaje, se conserva el fondo). Retirada en la verificación visual (haiku): lava-cordada-2 (sujeto no claro, paisaje con vegetación).
 
 ### G9. goethita
 - **ID**: goethita | **Tipo**: mineral
 - **Prioridad**: B (completó el lote: pocas A en Geología)
 - **Comunidades**: Cantabria
 - **Fotos**:
-  - goethita-1.webp — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Goethite_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08554.jpg
-  - goethita-2.webp — Chris857, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Goethite_(A.E._Seaman_Mineral_Museum).jpg
   - goethita-3.webp — Didier Descouens, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg
 - **Fuentes ficha**: Wikipedia (Goethite); Mindat
-- **Dudas**: goethita-1 re-depurada desde el original de Commons (2026-12-08; queda a 626 px porque el espécimen ocupa solo esa parte del encuadre). goethita-3 era de 482 px y se amplió a 800 px desde la miniatura de 1280 px de Commons (el original no se pudo bajar: 429 de Wikimedia); se acepta por su nitidez. Sin monedas, rótulos ni marcas.
+- **Dudas**: goethita-1 re-depurada desde el original de Commons (2026-12-08; queda a 626 px porque el espécimen ocupa solo esa parte del encuadre). goethita-3 era de 482 px y se amplió a 800 px desde la miniatura de 1280 px de Commons (el original no se pudo bajar: 429 de Wikimedia); se acepta por su nitidez. Sin monedas, rótulos ni marcas. Retirada en la verificación visual (haiku): goethita-2 (irisación multicolor, no es goethita). Foto en duda retirada del lote y guardada en `img/dudosas/`: goethita-1 (acicular negro); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### G10. pirolusita
 - **ID**: pirolusita | **Tipo**: mineral
 - **Prioridad**: B (completó el lote)
 - **Comunidades**: Cantabria
 - **Fotos**:
-  - pirolusita-1.webp — Shannon Heinle, CC0, https://commons.wikimedia.org/wiki/File:Pyrolusite_(GeoDIL_number_-_36).jpg
-  - pirolusita-2.webp — Jon Zander (Digon3), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pyrolusite_Mineral_with_Dendrite_Macro.JPG
   - pirolusita-3.webp — Aram Dulyan, Public domain, https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg
 - **Fuentes ficha**: Wikipedia (Pyrolusite); Mindat
-- **Dudas**: se descartaron las 4 fotos USGS de pirolusita por salir con un bolígrafo rojo de escala.
+- **Dudas**: se descartaron las 4 fotos USGS de pirolusita por salir con un bolígrafo rojo de escala. Retirada en la verificación visual (haiku): pirolusita-2 (dendritas sobre pizarra, no mineral). Foto en duda retirada del lote y guardada en `img/dudosas/`: pirolusita-1 (rojizo-oscuro con vetas naranjas); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### G11. gryphaea
 - **ID**: gryphaea | **Tipo**: fosil
 - **Prioridad**: B (completó el lote)
 - **Comunidades**: Andalucía
 - **Fotos**:
-  - gryphaea-1.webp — H. Zell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gryphaea_arcuata_01.jpg
   - gryphaea-2.webp — Hallettx, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gryphaea_Fossil.jpg
   - gryphaea-3.webp — Kevin Walsh, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Gryphaea_fossil.jpg
 - **Fuentes ficha**: Wikipedia (Gryphaea); Mindat
-- **Dudas**: se descartaron varias fotos con moneda o con cartel de museo (Gryphaea sp. 1/3/4/9).
+- **Dudas**: se descartaron varias fotos con moneda o con cartel de museo (Gryphaea sp. 1/3/4/9). Retirada en la verificación visual (haiku): gryphaea-1 (montaje de 6 valvas sueltas sobre fondo negro).
 
 ### G12. circo-glaciar
 - **ID**: circo-glaciar | **Tipo**: estructura-geologica
@@ -464,26 +449,25 @@
 - **Fotos**:
   - cumulo-1.webp — ESA/Hubble & NASA, CC BY 4.0, https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg
   - cumulo-2.webp — ESA/Hubble & NASA, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg
-  - cumulo-3.webp — NASA/Hubble Heritage Team, Public domain, https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg
 - **Fuentes ficha**: Wikipedia (Cúmulo globular); ESA/Hubble
-- **Dudas**: **nombre genérico** «cúmulo» de la lista; se ha titulado «Cúmulo globular» (las fotos son de cúmulos globulares). Re-depuradas el 2026-12-08 a ~720–740 px y ~75 KB desde los originales de Commons, con un suavizado leve (el ruido de campo de estrellas no cabía en 90 KB a 800 px) y recortando el crédito impreso del borde inferior.
+- **Dudas**: **nombre genérico** «cúmulo» de la lista; se ha titulado «Cúmulo globular» (las fotos son de cúmulos globulares). Re-depuradas el 2026-12-08 a ~720–740 px y ~75 KB desde los originales de Commons, con un suavizado leve (el ruido de campo de estrellas no cabía en 90 KB a 800 px) y recortando el crédito impreso del borde inferior. Retirada en la verificación visual (haiku): cumulo-3 (recortes negros en las esquinas).
 
 ### G14. spirograptus
 - **ID**: spirograptus | **Tipo**: fosil
 - **Prioridad**: A
 - **Comunidades**: Cantabria
-- **Fotos**:
-  - spirograptus.webp — Wlodzimierz, Public domain, https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Wikipedia (Graptolithina / Spirograptus); Mindat
-- **Dudas**: **solo 1 foto**: casi todas las fotos de graptolitos de Commons llevan moneda o barra de escala. Se conservó la única limpia. En esta muestra la foto es del ejemplar aún en su roca (fondo no quitado: rembg no aislaba nada).
+- **Dudas**: **solo 1 foto**: casi todas las fotos de graptolitos de Commons llevan moneda o barra de escala. Se conservó la única limpia. En esta muestra la foto es del ejemplar aún en su roca (fondo no quitado: rembg no aislaba nada). Retirada en la verificación visual (haiku): spirograptus (grabado en pizarra, no se distingue el graptolito). **SIN FOTO**: movida a `lotes/pendientes-foto/Fosiles.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ## Resumen Geología (lote 1)
-- **Total muestras**: 14 (8 minerales, 1 roca, 2 estructuras, 1 espacio, 2 fósiles).
-- **Prioridad A**: 9 (malaquita, celestina, fluorita, hematites, lepidolita, estaurolita, porfido, lava-cordada, spirograptus).
+- **Total muestras**: 13 (8 minerales, 1 roca, 2 estructuras, 1 espacio, 1 fósil).
+- **Prioridad A**: 8 (malaquita, celestina, fluorita, hematites, lepidolita, estaurolita, porfido, lava-cordada).
 - **Prioridad B (para completar hasta ~14, al haber solo 9 A en estos grupos)**: 5 (goethita, pirolusita, gryphaea, circo-glaciar, cumulo).
-- **Total fotos**: 41.
-- **Muestras con 1 sola foto**: spirograptus (graptolitos de Commons casi siempre con escala/moneda).
-- **Muestras con 2 fotos**: porfido (descartada la 3ª por quedar desvaída).
+- **Total fotos**: 28.
+- **Muestras con 1 sola foto**: goethita, pirolusita, porfido.
+- **Muestras con 2 fotos**: celestina, estaurolita, lava-cordada, cumulo, gryphaea.
+- **Muestras con 3 fotos**: malaquita, fluorita, hematites, lepidolita, circo-glaciar.
 - **Descartes**: porfido-3 (desvaída tras quitar fondo); en porfido, fotos con regla (Älvdalen, Särna); en pirolusita, 4 fotos USGS con bolígrafo rojo; en gryphaea, varias con moneda o cartel; en malaquita, 2 con moneda; en hematites, 1 con moneda; en estaurolita, 1 de museo con etiqueta; en fluorita, 1 de museo con cartel.
 - **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
 - **Dudas**: el nombre del cúmulo («cumulo») era genérico y se ha concretado en «Cúmulo globular»; revisar ortografía y nombres antes del modo examen.
@@ -560,9 +544,8 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
 - **Comunidades**: Cantabria, Galicia
 - **Fotos**:
   - squilla-mantis-1.webp — desconocido, Public domain, https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg
-  - squilla-mantis-2.webp — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Squilla_mantis_-_Naturmuseum_Senckenberg_-_DSC02132.JPG
 - **Fuentes ficha**: WoRMS; Wikipedia (Squilla mantis)
-- **Dudas**: squilla-mantis-1 es dominio público con autor desconocido en Commons; squilla-mantis-2 es un ejemplar de museo. Se descartó una foto de un montón de galeras de mercado. squilla-mantis-1 (600×500) procede de un original pequeño y nítido: se acepta tal cual (2026-12-08).
+- **Dudas**: squilla-mantis-1 es dominio público con autor desconocido en Commons; squilla-mantis-2 es un ejemplar de museo. Se descartó una foto de un montón de galeras de mercado. squilla-mantis-1 (600×500) procede de un original pequeño y nítido: se acepta tal cual (2026-12-08). Retirada en la verificación visual (haiku): squilla-mantis-2 (duplicado casi idéntico de squilla-mantis-1).
 
 ### 8. buthus-occitanus
 - **ID**: buthus-occitanus | **Tipo**: animal
@@ -580,9 +563,8 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
 - **Comunidades**: Cantabria, Galicia
 - **Fotos**:
   - pholas-dactylus-1.webp — Holger Krisp, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dattelmuschel_Pholas_dactylus.jpg
-  - pholas-dactylus-2.webp — Xandrusrichter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pholas_dactylus_aus_Rodiles_(Asturias,_Nordspanien)_.jpg
 - **Fuentes ficha**: WoRMS; Murcia Natural; BioObs (Pholas dactylus)
-- **Dudas**: La ficha de Wikipedia en español da una distribución equivocada (Pacífico); se ha usado la correcta (Mediterráneo y Atlántico) de Murcia Natural/BioObs.
+- **Dudas**: La ficha de Wikipedia en español da una distribución equivocada (Pacífico); se ha usado la correcta (Mediterráneo y Atlántico) de Murcia Natural/BioObs. Retirada en la verificación visual (haiku): pholas-dactylus-2 (objeto pardo irreconocible).
 
 ### 10. felimare-cantabrica
 - **ID**: felimare-cantabrica | **Tipo**: animal
@@ -655,8 +637,8 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
 ## Resumen Invertebrados (lote 1)
 - **Total muestras**: 16 (3 Insectos, 5 Otros artrópodos, 4 Moluscos, 4 Otros invertebrados).
 - **Prioridad A**: 9 (las de la lista); **Prioridad B** (para completar hasta 16): 7.
-- **Total fotos**: 30.
-- **Muestras con 1 sola foto**: 2 (arenicola-marina, eulalia-viridis).
+- **Total fotos**: 28.
+- **Muestras con 1 sola foto**: 4 (arenicola-marina, eulalia-viridis, pholas-dactylus, squilla-mantis).
 - **Descartes**: 1 foto con la mano sujetando el gusano (eulalia-viridis) y 1 foto de un montón de galeras de mercado (squilla-mantis); varias fotos iniciales no se pudieron descargar por el límite 429 de Commons y se reintentaron o se sustituyeron por otras.
 - **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
 - **Dudas**: `araneus-diadematus` estaba mal clasificada como Insectos en la lista y se ha pasado a Arachnida; revisar la ortografía de los nombres científicos antes del modo examen.
@@ -664,9 +646,9 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
 
 ---
 
-## Vertebrados (Lote 1): Peces, Anfibios, Reptiles, Aves, Mamíferos (23 muestras)
+## Vertebrados (Lote 1): Peces, Anfibios, Reptiles, Aves, Mamíferos (18 muestras)
 
-Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinco grupos (Peces 4, Anfibios 2, Reptiles 4, Aves 3, Mamíferos 10). No fue necesario completar con prioridad B. Todas son prioridad A.
+Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinco grupos (Peces 4, Anfibios 2, Reptiles 4, Aves 3, Mamíferos 10). No fue necesario completar con prioridad B. Todas son prioridad A. Tras la verificación visual quedan 18 publicadas: 5 pasan a `lotes/pendientes-foto/` por no conservar ninguna foto válida (capreolus-capreolus, genetta-genetta, natrix-astreptophora, scyliorhinus-canicula, trachinus-draco).
 
 ### 1. Sardina pilchardus
 - **ID**: sardina-pilchardus | **Tipo**: animal
@@ -682,29 +664,26 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **ID**: scyliorhinus-canicula | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Galicia
-- **Fotos**:
-  - scyliorhinus-canicula.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Scyliorhinus_canicula.jpg
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: FishBase (Scyliorhinus canicula); Wikipedia (Scyliorhinus canicula); WoRMS
-- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429 o por contener mano/escala.
+- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429 o por contener mano/escala. Retirada en la verificación visual (haiku): scyliorhinus-canicula (fondo negro recortado; los seres vivos conservan su fondo). **SIN FOTO**: movida a `lotes/pendientes-foto/Peces.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 3. Lophius piscatorius
 - **ID**: lophius-piscatorius | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Cantabria
 - **Fotos**:
-  - lophius-piscatorius.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lophius_piscatorius.1_-_Aquarium_Finisterrae.JPG
   - lophius-piscatorius-1.webp — Randel Kreitsberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anglerfish.jpg
 - **Fuentes ficha**: FishBase (Lophius piscatorius); Wikipedia (Lophius piscatorius); WoRMS
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): lophius-piscatorius (dentro de un acuario, borde del tanque, borroso).
 
 ### 4. Trachinus draco
 - **ID**: trachinus-draco | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Cantabria
-- **Fotos**:
-  - trachinus-draco.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trachinus_draco.jpg
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: FishBase (Trachinus draco); Wikipedia (Trachinus draco); WoRMS
-- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429.
+- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429. Retirada en la verificación visual (haiku): trachinus-draco (fondo negro recortado). **SIN FOTO**: movida a `lotes/pendientes-foto/Peces.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 5. Triturus marmoratus
 - **ID**: triturus-marmoratus | **Tipo**: animal
@@ -721,20 +700,18 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Prioridad**: A
 - **Comunidades**: Asturias, Cantabria
 - **Fotos**:
-  - chioglossa-lusitanica.webp — Sobreira, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Saramaganta_rabilonga_(Chioglossa_lusitanica)_P080613_19.02.jpg
   - chioglossa-lusitanica-1.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg
 - **Fuentes ficha**: Wikipedia (Chioglossa lusitanica); IUCN (Vulnerable); Atlas y Libro Rojo de los Anfibios y Reptiles de España
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): chioglossa-lusitanica (animal casi no visible, un cable/tubo blanco cruza la foto).
 
 ### 7. Chalcides bedriagai
 - **ID**: chalcides-bedriagai | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Cantabria, Galicia
 - **Fotos**:
-  - chalcides-bedriagai.webp — Eibhia, Public domain, https://commons.wikimedia.org/wiki/File:Bedriagas_Skink.jpg
   - chalcides-bedriagai-1.webp — Nanosanchez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chalcides_bedriagai08.jpg
 - **Fuentes ficha**: Wikipedia (Chalcides bedriagai); IUCN (Near Threatened); Atlas y Libro Rojo de los Anfibios y Reptiles de España
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): chalcides-bedriagai (mano sujetando el animal).
 
 ### 8. Lacerta schreiberi
 - **ID**: lacerta-schreiberi | **Tipo**: animal
@@ -750,11 +727,9 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **ID**: natrix-astreptophora | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Galicia
-- **Fotos**:
-  - natrix-astreptophora.webp — CREAC Calafell, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Iberian_Grass_Snake_(Natrix_astreptophora).jpg (credito comprobado comparando la imagen con Commons)
-  - (foto 2 retirada: no se pudo confirmar que fuera Natrix astreptophora; la muestra queda con 1 foto)
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Wikipedia (Natrix astreptophora / Natrix natrix); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
-- **Dudas**: La fuente de exámenes dice «Natrix natrix»; se mantiene la taxonomía actual ibérica (`natrix-astreptophora`) y se aceptan «Natrix natrix» y «culebra de collar» como alternativas. La ficha aclara que antes se citaba como Natrix natrix.
+- **Dudas**: La fuente de exámenes dice «Natrix natrix»; se mantiene la taxonomía actual ibérica (`natrix-astreptophora`) y se aceptan «Natrix natrix» y «culebra de collar» como alternativas. La ficha aclara que antes se citaba como Natrix natrix. Retirada en la verificación visual (haiku): natrix-astreptophora (culebra verde con manchas, no aspecto Natrix). **SIN FOTO**: movida a `lotes/pendientes-foto/Reptiles.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 10. Vipera seoanei
 - **ID**: vipera-seoanei | **Tipo**: animal
@@ -782,9 +757,8 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Comunidades**: Asturias, Galicia
 - **Fotos**:
   - troglodytes-troglodytes.webp — Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg
-  - troglodytes-troglodytes-1.webp — John Gerrard Keulemans, Public domain, https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_1869.jpg
 - **Fuentes ficha**: Wikipedia (Troglodytes troglodytes); BirdLife International; SEO/BirdLife
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): troglodytes-troglodytes-1 (duplicado casi idéntico de la foto base).
 
 ### 13. Fratercula arctica
 - **ID**: fratercula-arctica | **Tipo**: animal
@@ -800,21 +774,17 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **ID**: capreolus-capreolus | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Cantabria, Castilla y León, Galicia
-- **Fotos**:
-  - capreolus-capreolus.webp — Tiia Monto, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Capreolus_capreolus.jpg
-  - capreolus-capreolus-1.webp — Vera Buhl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2010-02-16_(108)_Reh,_Roe_deer,_Capreolus_capreolus.JPG
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Wikipedia (Capreolus capreolus); IUCN (Least Concern); Atlas de los Mamíferos de España
-- **Dudas**: Ninguna.
+- **Dudas**: Retiradas en la verificación visual (haiku): capreolus-capreolus (taxidermia en vitrina con cartel); capreolus-capreolus-1 (animal diminuto en campo nevado). **SIN FOTO**: movida a `lotes/pendientes-foto/Mamiferos.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 15. Genetta genetta
 - **ID**: genetta-genetta | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Galicia
-- **Fotos**:
-  - genetta-genetta.webp — Simon Tonge, CC0, https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg
-  - genetta-genetta-1.webp — Peter Archdale, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Genetta_genetta_174004906.jpg
+- **Fotos**: ninguna (todas retiradas en la verificación visual)
 - **Fuentes ficha**: Wikipedia (Genetta genetta); IUCN (Least Concern); Atlas de los Mamíferos de España
-- **Dudas**: Ninguna.
+- **Dudas**: Retiradas en la verificación visual (haiku): genetta-genetta (foto de una foto impresa (borde y fondo de madera)); genetta-genetta-1 (animal diminuto en el hueco de un tronco). **SIN FOTO**: movida a `lotes/pendientes-foto/Mamiferos.json` para reintentar en el lote 2 (no se publica en el lote 1).
 
 ### 16. Apodemus sylvaticus
 - **ID**: apodemus-sylvaticus | **Tipo**: animal
@@ -842,9 +812,8 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Comunidades**: Cantabria, Galicia
 - **Fotos**:
   - globicephala-melas.webp — Aleuze, Public domain, https://commons.wikimedia.org/wiki/File:Globicephala_melas.jpg
-  - globicephala-melas-1.webp — Bouke ten Cate, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Long-finned_pilot_whale_(Globicephala_melas)_02.jpg
 - **Fuentes ficha**: Wikipedia (Globicephala melas); IUCN (Data Deficient); WoRMS; CMS
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): globicephala-melas-1 (solo cabeza y aleta, muy lejos).
 
 ### 19. Macaca sylvanus
 - **ID**: macaca-sylvanus | **Tipo**: animal
@@ -861,10 +830,9 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Prioridad**: A
 - **Comunidades**: Asturias, Cantabria
 - **Fotos**:
-  - eliomys-quercinus.webp — Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Eliomys_quercinus_02_MWNH_886.jpg
   - eliomys-quercinus-1.webp — Jan Ebr, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Eliomys_quercinus_168698377.jpg
 - **Fuentes ficha**: Wikipedia (Eliomys quercinus); IUCN (Least Concern); Atlas de los Mamíferos de España
-- **Dudas**: Ninguna.
+- **Dudas**: Retirada en la verificación visual (haiku): eliomys-quercinus (cráneo, no ejemplar entero).
 
 ### 21. Felis silvestris
 - **ID**: felis-silvestris | **Tipo**: animal
@@ -872,19 +840,17 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Comunidades**: Castilla y León, Galicia
 - **Fotos**:
   - felis-silvestris.webp — Lviatour, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_Luc_Viatour.jpg
-  - felis-silvestris-1.webp — Michael Gäbler, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg
 - **Fuentes ficha**: Wikipedia (Felis silvestris); IUCN (Least Concern); Atlas de los Mamíferos de España; LESRPE
-- **Dudas**: Hibridación con gato doméstico es la principal amenaza; se ha usado subespecie europea F. s. silvestris.
+- **Dudas**: Hibridación con gato doméstico es la principal amenaza; se ha usado subespecie europea F. s. silvestris. Foto en duda retirada del lote y guardada en `img/dudosas/`: felis-silvestris-1 (primer plano; gato montés o doméstico); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### 22. Martes foina
 - **ID**: martes-foina | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Galicia
 - **Fotos**:
-  - martes-foina.webp — Nikola Veljković, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuna_belica_(Martes_foina)_Beech_marten.jpg
   - martes-foina-1.webp — M.zlinko, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuna_domowa,_kamionka_(Martes_foina).JPG
 - **Fuentes ficha**: Wikipedia (Martes foina); IUCN (Least Concern); Atlas de los Mamíferos de España
-- **Dudas**: Ninguna.
+- **Dudas**: Foto en duda retirada del lote y guardada en `img/dudosas/`: martes-foina (animal aparentemente muerto sobre pavimento); se restaurará(n) o retirará(n) cuando David la(s) revise.
 
 ### 23. Megaptera novaeangliae
 - **ID**: megaptera-novaeangliae | **Tipo**: animal
@@ -897,9 +863,9 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Dudas**: Ninguna.
 
 ## Resumen Vertebrados (lote 1)
-- **Total muestras**: 23 (Peces 4, Anfibios 2, Reptiles 4, Aves 3, Mamíferos 10).
-- **Todas prioridad A**: 23 (no fue necesario completar con prioridad B).
-- **Total fotos**: 43 (21 muestras con 2 fotos, 2 muestras con 1 sola foto: scyliorhinus-canicula y trachinus-draco).
+- **Total muestras**: 18 (Peces 2, Anfibios 2, Reptiles 3, Aves 3, Mamíferos 8).
+- **Todas prioridad A**: 18 (no fue necesario completar con prioridad B).
+- **Total fotos**: 28 (10 muestras con 2 fotos, 8 con 1 sola foto: chioglossa-lusitanica, troglodytes-troglodytes, globicephala-melas, eliomys-quercinus, felis-silvestris, martes-foina, lophius-piscatorius y chalcides-bedriagai).
 - **Descartes**: Varias fotos de peces descartadas por límite 429 de Commons o por contener mano/escala; se conservaron las mejores disponibles.
 - **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
 - **Dudas**: Revisar la ortografía de los nombres científicos (género con mayúscula, especie con minúscula) antes del modo examen. Subespecie del lobo (C. l. signatus) usada como binomial por simplicidad del examen.

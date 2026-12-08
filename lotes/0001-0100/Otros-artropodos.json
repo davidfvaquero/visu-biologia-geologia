@@ -77,7 +77,7 @@
   {
     "id": "squilla-mantis",
     "tipo": "animal",
-    "imagenes": ["img/squilla-mantis-1.webp", "img/squilla-mantis-2.webp"],
+    "imagenes": ["img/squilla-mantis-1.webp"],
     "nombre": "Squilla mantis",
     "alternativas": ["Galera", "Cigala mantis"],
     "prioridad": "A",
