@@ -315,7 +315,6 @@ function aplicaFiltro(){
     if(hayFiltro){ cuenta.textContent = visibles + " resultados"; }
     else { const n=cuenta.dataset.n; const o=cuenta.dataset.obj; cuenta.textContent = n + (o? " / "+o : ""); }
     if(conRes){ totalVisibles += visibles; if(!primerConResultados) primerConResultados = det; }
-    det.open = false;
   }
   if(hayFiltro){
     // abrir solo el primer grupo con resultados (rendimiento)
@@ -338,7 +337,8 @@ function textoCambios(){
     else if(nota) lineas.push("NOTA | "+id+" | "+nombre+" | "+nota);
   }
   for(const a of estado.anadir){
-    lineas.push("AÑADIR | "+a.id+" | "+a.nombre+" | "+(a.nota||"").trim());
+    const nota = (estado.nota[a.id] || a.nota || "").trim();
+    lineas.push("AÑADIR | "+a.id+" | "+a.nombre+" | "+nota);
   }
   return lineas.length ? lineas.join("\n") : "(sin cambios)";
 }
