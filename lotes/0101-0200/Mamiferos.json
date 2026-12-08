@@ -1,0 +1,175 @@
+[
+  {
+    "id": "capreolus-capreolus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/capreolus-capreolus-1.webp",
+      "img/capreolus-capreolus-2.webp"
+    ],
+    "nombre": "Capreolus capreolus",
+    "alternativas": [
+      "Corzo",
+      "Corzo europeo",
+      "Ciervo corzo"
+    ],
+    "prioridad": "A",
+    "comunidades": [
+      "Cantabria",
+      "Castilla y León",
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cervidae",
+    "cientifico": "Capreolus capreolus",
+    "pistas": [
+      "Mamífero pequeño de bosque, con cuernos cortos de tres puntas.",
+      "Su grupa tiene una mancha blanca; vive en el norte de España."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Cervidae, el cérvido más pequeño de Europa.",
+      "60-75 cm de alzada y 20-30 kg; pardo rojizo en verano, gris en invierno, con mancha blanca en la grupa.",
+      "Bosques y bordes de bosque de Europa y Asia Menor; en España, Cordillera Cantábrica y Pirineos.",
+      "Solitario o en pequeños grupos; come hierba, hojas y brotes; los machos tienen cuernos de tres puntas.",
+      "El ciervo es mucho mayor y con astas ramificadas; el gamo tiene la grupa manchada.",
+      "Es el cérvido más antiguo de Europa; su población española es escasa y está protegida."
+    ]
+  },
+  {
+    "id": "genetta-genetta",
+    "tipo": "animal",
+    "imagenes": [
+      "img/genetta-genetta.webp"
+    ],
+    "nombre": "Genetta genetta",
+    "alternativas": [
+      "Gineta",
+      "Jineta",
+      "Gato almizclero"
+    ],
+    "prioridad": "A",
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Viverridae",
+    "cientifico": "Genetta genetta",
+    "pistas": [
+      "Carnívoro alargado, manchado, con cola anillada y hábitos nocturnos.",
+      "Trepa bien y come roedores, aves e insectos; vive en bosques ibéricos."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Viverridae, el único vivérrido europeo.",
+      "Cuerpo alargado de 40-55 cm más 40-50 cm de cola anillada; manchas oscuras y hocico puntiagudo.",
+      "Bosques y matorrales de la península ibérica, Baleares, sur de Francia y norte de Italia; también África.",
+      "Nocturna y trepadora; come roedores, aves, insectos y frutos.",
+      "El gato montés es más rechoncho y sin cola anillada; la garduña tiene la garganta blanca.",
+      "Probablemente introducida por el hombre en Europa; no está amenazada."
+    ]
+  },
+  {
+    "id": "cervus-elaphus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/cervus-elaphus-1.webp",
+      "img/cervus-elaphus-2.webp"
+    ],
+    "nombre": "Cervus elaphus",
+    "alternativas": [
+      "Ciervo",
+      "Ciervo rojo",
+      "Ciervo común",
+      "Venado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cervidae",
+    "cientifico": "Cervus elaphus",
+    "pistas": [
+      "Mamífero grande de bosque; los machos renuevan cada año unas astas ramificadas.",
+      "En otoño los machos berrean; vive en montañas y dehesas."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Cervidae, el ciervo rojo.",
+      "Hasta 2 m de cuerpo y 200 kg; pardo rojizo en verano y gris en invierno; astas ramificadas en los machos.",
+      "Bosques de Europa, Asia occidental y Magreb; en España, montañas del norte, centro y sur.",
+      "Herbívoro; la berrea ocurre en septiembre y octubre; los machos renuevan las astas cada año.",
+      "El gamo tiene la cola más larga y astas con palas; el corzo es mucho menor y con cuernos de tres puntas.",
+      "Es una especie cinegética clave; sus poblaciones se gestionan por cotos de caza."
+    ]
+  },
+  {
+    "id": "erinaceus-europaeus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/erinaceus-europaeus-1.webp",
+      "img/erinaceus-europaeus-2.webp"
+    ],
+    "nombre": "Erinaceus europaeus",
+    "alternativas": [
+      "Erizo",
+      "Erizo común",
+      "Erizo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Erinaceidae",
+    "cientifico": "Erinaceus europaeus",
+    "pistas": [
+      "Mamífero pequeño cubierto de púas que se enrolla en bola.",
+      "Sale de noche a comer insectos y caracoles; hiberna en invierno."
+    ],
+    "info": [
+      "Mamífero eulipotiflo de la familia Erinaceidae, el erizo europeo.",
+      "20-30 cm y hasta 1 kg; dorso cubierto de miles de púas rígidas y hocico móvil.",
+      "Bosques, setos, parques y jardines de Europa occidental; en España, sobre todo el norte.",
+      "Nocturno; come insectos, caracoles y frutos; hiberna de noviembre a marzo.",
+      "El erizo moruno (Atelerix algirus) es menor y vive en el sur; el de orejas largas tiene orejas grandes.",
+      "Se enrolla en bola como defensa; sufre atropellos y pérdida de setos."
+    ]
+  },
+  {
+    "id": "mustela-nivalis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/mustela-nivalis-1.webp",
+      "img/mustela-nivalis-2.webp"
+    ],
+    "nombre": "Mustela nivalis",
+    "alternativas": [
+      "Comadreja",
+      "Comadreja común",
+      "Comadreja menor"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Mustelidae",
+    "cientifico": "Mustela nivalis",
+    "pistas": [
+      "Carnívoro diminuto de cuerpo alargado y cola corta.",
+      "Entra en las galerías de los topillos para cazarlos."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae, el carnívoro más pequeño.",
+      "16-25 cm de cuerpo y cola corta; pardo en verano y blanco en invierno en el norte; vientre blanco.",
+      "Campos, setos y matorrales de Eurasia y Norteamérica; común en toda España.",
+      "Caza topillos y ratones metiéndose en sus galerías; no hace madrigueras propias.",
+      "El armiño es algo mayor y tiene la punta de la cola negra; la comadreja no.",
+      "Controla poblaciones de roedores; no está amenazada."
+    ]
+  }
+]

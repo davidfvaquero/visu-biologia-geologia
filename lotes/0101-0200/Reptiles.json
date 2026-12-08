@@ -1,0 +1,172 @@
+[
+  {
+    "id": "natrix-astreptophora",
+    "tipo": "animal",
+    "imagenes": [
+      "img/natrix-astreptophora-1.webp",
+      "img/natrix-astreptophora-2.webp"
+    ],
+    "nombre": "Natrix astreptophora",
+    "alternativas": [
+      "Culebra de collar",
+      "Culebra de collar mediterránea",
+      "Natrix natrix",
+      "Culebra de agua"
+    ],
+    "prioridad": "A",
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Colubridae",
+    "cientifico": "Natrix astreptophora",
+    "pistas": [
+      "Serpiente verdosa de ribera, con una banda clara detrás de la cabeza.",
+      "Nada y bucea; inofensiva, come anfibios y peces pequeños."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Colubridae; hasta hace poco se incluía en Natrix natrix.",
+      "Hasta 1 m; verde olivácea con manchas oscuras y una banda clara a modo de collar detrás de la cabeza.",
+      "Península ibérica, sur de Francia y costa del Magreb; ligada a cursos de agua y humedales.",
+      "Nada y bucea bien; come anfibios y peces pequeños; no es venenosa.",
+      "Antes se consideraba una subespecie de la culebra de collar centroeuropea; hoy es especie propia.",
+      "Inofensiva; se defiende fingiéndose muerta y liberando un líquido fétido."
+    ]
+  },
+  {
+    "id": "timon-lepidus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/timon-lepidus-1.webp",
+      "img/timon-lepidus-2.webp"
+    ],
+    "nombre": "Timon lepidus",
+    "alternativas": [
+      "Lagarto ocelado",
+      "Lacerta lepida",
+      "Lagarto ocelado ibérico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Lacertidae",
+    "cientifico": "Timon lepidus",
+    "pistas": [
+      "Reptil robusto y verde, con dos filas de manchas azules redondas en los costados.",
+      "El mayor de su grupo en Europa; toma el sol en muros y matorrales."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae; durante décadas se llamó Lacerta lepida.",
+      "Hasta 60-70 cm con la cola; robusto, verde o pardo, con dos franjas de ocelos azules en los costados.",
+      "Matorral mediterráneo, encinares y muros de España, Portugal y suroeste de Francia.",
+      "Caza insectos, caracoles, pequeños roedores y huevos; hiberna de noviembre a febrero.",
+      "El nombre antiguo Lacerta lepida ya no se usa: hoy se clasifica en el género Timon.",
+      "Es el lagarto mayor de Europa; especie protegida y vulnerable a la pérdida de matorral."
+    ]
+  },
+  {
+    "id": "malpolon-monspessulanus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/malpolon-monspessulanus-1.webp",
+      "img/malpolon-monspessulanus-2.webp"
+    ],
+    "nombre": "Malpolon monspessulanus",
+    "alternativas": [
+      "Culebra bastarda",
+      "Culebra de Montpellier"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Lamprophiidae",
+    "cientifico": "Malpolon monspessulanus",
+    "pistas": [
+      "Reptil muy largo y oliváceo, con 'cejas' de escamas salientes.",
+      "El mayor de Europa; caza lagartos y roedores y no es peligrosa."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lamprophiidae (antes Colubridae); venenosa opistoglifa.",
+      "Los machos superan los 2 m; color oliváceo o pardo y escamas supraoculares salientes que forman 'cejas'.",
+      "Matorrales secos, cultivos y dunas de la península ibérica, sur de Francia y norte de África.",
+      "Caza lagartos, roedores y otras serpientes; inocula el veneno con dientes situados al fondo de la boca.",
+      "La culebra de escalera tiene dibujo en escalera y no esas cejas; la de collar es menor y acuática.",
+      "Es la serpiente mayor de Europa; no es peligrosa, aunque una mordedura puede dar envenenamiento leve."
+    ]
+  },
+  {
+    "id": "vipera-latastei",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vipera-latastei-1.webp",
+      "img/vipera-latastei-2.webp"
+    ],
+    "nombre": "Vipera latastei",
+    "alternativas": [
+      "Víbora hocicuda",
+      "Víbora de Lataste",
+      "Vipera latasti"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Viperidae",
+    "cientifico": "Vipera latastei",
+    "pistas": [
+      "Serpiente de cuerpo grueso, hocico levantado y dibujo en zigzag.",
+      "Vive en matorrales secos; su mordedura requiere asistencia médica."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Viperidae, la víbora más común en la península ibérica.",
+      "Hasta 70 cm; hocico levantado, cuerpo grueso con zigzag dorsal y escamas aquilladas.",
+      "Matorrales y bosques secos de casi toda la Península, salvo el extremo norte y los Pirineos; también el Magreb.",
+      "Vivípara; caza pequeños roedores y lagartijas al acecho y no es agresiva.",
+      "La víbora áspid y la de Seoane tienen el hocico menos levantado; la culebra verdiamarilla no tiene zigzag.",
+      "Su veneno es el menos tóxico de las tres víboras españolas, pero su mordedura exige atención médica."
+    ]
+  },
+  {
+    "id": "chalcides-striatus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/chalcides-striatus-1.webp",
+      "img/chalcides-striatus-2.webp"
+    ],
+    "nombre": "Chalcides striatus",
+    "alternativas": [
+      "Eslizón tridáctilo",
+      "Eslizón tridáctilo ibérico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Scincidae",
+    "cientifico": "Chalcides striatus",
+    "pistas": [
+      "Reptil de cuerpo cilíndrico y brillante, con patas casi invisibles.",
+      "Solo tiene tres dedos; se desliza entre la hierba como si no tuviera patas."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Scincidae, un eslizón de patas diminutas.",
+      "Hasta 30 cm con la cola; cuerpo cilíndrico, escamas lisas y brillantes, con líneas oscuras longitudinales.",
+      "Praderas, matorral y bordes de bosque de casi toda España y Portugal; también sur de Francia e Italia.",
+      "Vivípara; se mueve entre la hierba como una serpiente y come insectos y arañas.",
+      "El eslizón ibérico (Chalcides bedriagai) es menor y tiene cinco dedos; este solo tiene tres.",
+      "Sus patas cortas son una adaptación a la vida entre la hojarasca; no es una serpiente."
+    ]
+  }
+]

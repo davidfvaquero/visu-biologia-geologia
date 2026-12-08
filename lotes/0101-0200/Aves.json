@@ -1,0 +1,173 @@
+[
+  {
+    "id": "carduelis-carduelis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/carduelis-carduelis-1.webp",
+      "img/carduelis-carduelis-2.webp"
+    ],
+    "nombre": "Carduelis carduelis",
+    "alternativas": [
+      "Jilguero",
+      "Jilguero europeo",
+      "Cardelina",
+      "Colorín"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Fringillidae",
+    "cientifico": "Carduelis carduelis",
+    "pistas": [
+      "Ave pequeña con la cara roja y una banda amarilla en las alas negras.",
+      "Come semillas de cardos y visita huertos y jardines."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Fringillidae, granívora.",
+      "12-13 cm; cara roja, cabeza negra y blanca, alas negras con banda amarilla y obispillo blanco.",
+      "Sotos, huertos, parques y campos de toda Europa, norte de África y Asia occidental.",
+      "Come semillas de cardos y otras plantas; nidifica en árboles y arbustos; residente en España.",
+      "El verdecillo es más verdoso y sin cara roja; el pardillo tiene la cabeza gris.",
+      "Muy apreciado como ave de jaula por su canto; protegido y no amenazado."
+    ]
+  },
+  {
+    "id": "falco-tinnunculus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/falco-tinnunculus-1.webp",
+      "img/falco-tinnunculus-2.webp"
+    ],
+    "nombre": "Falco tinnunculus",
+    "alternativas": [
+      "Cernícalo vulgar",
+      "Cernícalo",
+      "Cernícalo común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconidae",
+    "cientifico": "Falco tinnunculus",
+    "pistas": [
+      "Rapaz pequeña que se queda suspendida en el aire mirando el suelo.",
+      "Macho con cabeza gris y dorso bermejo manchado; anida en edificios."
+    ],
+    "info": [
+      "Ave rapaz diurna de la familia Falconidae, de tamaño pequeño.",
+      "34-38 cm; dorso bermejo con manchas negras, cabeza gris azulada en el macho y cola larga.",
+      "Campos, ciudades y acantilados de Europa, África y Asia; común en toda España.",
+      "Caza ratones, topillos e insectos; hace el 'cernido' quedándose suspendido en el aire.",
+      "El cernícalo primilla es más pálido, sin manchas en el dorso, y es migrador.",
+      "Anida en huecos de edificios y cortados; está protegido, aunque no amenazado."
+    ]
+  },
+  {
+    "id": "picus-viridis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/picus-viridis-1.webp",
+      "img/picus-viridis-2.webp"
+    ],
+    "nombre": "Picus viridis",
+    "alternativas": [
+      "Pito real",
+      "Pito real ibérico",
+      "Carpintero verde"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Picidae",
+    "cientifico": "Picus viridis",
+    "pistas": [
+      "Ave de plumaje verdoso con la coronilla roja y un grito que suena a relincho.",
+      "Busca hormigas en el suelo y en troncos con su lengua larga."
+    ],
+    "info": [
+      "Ave piciforme de la familia Picidae, de color verde.",
+      "30-36 cm; verde con obispillo amarillo, coronilla roja y antifaz negro.",
+      "Bosques, sotos, parques y jardines de Europa y oeste de Asia; en España falta en Baleares.",
+      "Prospecta hormigueros con su lengua larga y pegajosa; su canto suena a relincho.",
+      "El pito real ibérico (Picus sharpei) tiene la cara más oscura; el picapinos es blanco y negro con rojo.",
+      "Es el carpintero más común de Europa; no está amenazado."
+    ]
+  },
+  {
+    "id": "garrulus-glandarius",
+    "tipo": "animal",
+    "imagenes": [
+      "img/garrulus-glandarius-1.webp",
+      "img/garrulus-glandarius-2.webp"
+    ],
+    "nombre": "Garrulus glandarius",
+    "alternativas": [
+      "Arrendajo",
+      "Arrendajo euroasiático",
+      "Gayo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Corvidae",
+    "cientifico": "Garrulus glandarius",
+    "pistas": [
+      "Ave rosada con una mancha azul rayada en el ala; entierra bellotas.",
+      "Vive en bosques y come frutos, insectos y huevos."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae, pariente de urracas y cuervos.",
+      "32-35 cm; color rosado-pardo, obispillo blanco y una llamativa placa azul rayada en el ala.",
+      "Bosques templados y mediterráneos de Europa, norte de África y Asia; común en España.",
+      "Esconde bellotas y avellanas en otoño y dispersa robles; come insectos, frutos y huevos.",
+      "La urraca es blanca y negra con cola larga; el arrendajo tiene la placa azul inconfundible.",
+      "Su costumbre de enterrar semillas lo convierte en un gran sembrador de robledales."
+    ]
+  },
+  {
+    "id": "bubo-bubo",
+    "tipo": "animal",
+    "imagenes": [
+      "img/bubo-bubo-1.webp",
+      "img/bubo-bubo-2.webp"
+    ],
+    "nombre": "Bubo bubo",
+    "alternativas": [
+      "Búho real",
+      "Búho real europeo",
+      "Gran duque"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Strigidae",
+    "cientifico": "Bubo bubo",
+    "pistas": [
+      "Ave nocturna enorme, con penachos en la cabeza y ojos naranjas.",
+      "Caza de noche conejos y ratas; vive en roquedos y montañas."
+    ],
+    "info": [
+      "Ave estrigiforme de la familia Strigidae, uno de los búhos mayores.",
+      "60-70 cm y hasta 1,8 m de envergadura; penachos de plumas, ojos naranjas y plumaje pardo rayado.",
+      "Sierras, cortados y bosques de Eurasia; en España, sobre todo en montañas y roquedos.",
+      "Caza de noche conejos, ratas, erizos y otras aves; anida en repisas y cuevas.",
+      "El búho chico es mucho menor y sin penachos; el cárabo tiene los ojos negros.",
+      "Especie protegida; sufrió persecución y aún muere electrocutado en tendidos eléctricos."
+    ]
+  }
+]

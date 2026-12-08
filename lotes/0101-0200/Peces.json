@@ -1,0 +1,208 @@
+[
+  {
+    "id": "trachinus-draco",
+    "tipo": "animal",
+    "imagenes": [
+      "img/trachinus-draco-1.webp",
+      "img/trachinus-draco-2.webp"
+    ],
+    "nombre": "Trachinus draco",
+    "alternativas": [
+      "Pez araña",
+      "Araña de mar",
+      "Faneca brava",
+      "Escarapote"
+    ],
+    "prioridad": "A",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Trachinidae",
+    "cientifico": "Trachinus draco",
+    "pistas": [
+      "Pez de arena con una aleta dorsal corta y negra; sus espinas escuecen mucho.",
+      "Se entierra en el fondo dejando fuera los ojos; no lo pises en la orilla."
+    ],
+    "info": [
+      "Pez óseo de la familia Trachinidae, de cuerpo alargado y comprimido.",
+      "Hasta unos 30 cm; pardo verdoso con manchas, primera dorsal corta y negra con 5-7 espinas venenosas.",
+      "Fondos arenosos y fangosos del Atlántico oriental, Cantábrico y Mediterráneo, desde la orilla hasta unos 100 m.",
+      "Vive enterrado en la arena, con los ojos y el dorso asomando; caza peces y crustáceos al acecho.",
+      "La araña blanca (Trachinus vipera) es menor y tiene la dorsal más corta; otros peces de arena no tienen dorsal negra venenosa.",
+      "Su pinchazo es muy doloroso; conviene no pisar la arena descalzo ni tocarlo al sacarlo de la red."
+    ]
+  },
+  {
+    "id": "belone-belone",
+    "tipo": "animal",
+    "imagenes": [
+      "img/belone-belone-1.webp",
+      "img/belone-belone-2.webp"
+    ],
+    "nombre": "Belone belone",
+    "alternativas": [
+      "Aguja",
+      "Pez aguja",
+      "Ahulla",
+      "Aguja de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Belonidae",
+    "cientifico": "Belone belone",
+    "pistas": [
+      "Cuerpo larguísimo y plateado, con mandíbulas alargadas como un pico.",
+      "Nada cerca de la superficie; sus espinas son de color verde."
+    ],
+    "info": [
+      "Pez óseo beloniforme de la familia Belonidae, de cuerpo muy alargado y mandíbulas en pico.",
+      "Hasta unos 90 cm; dorso azul verdoso y vientre plateado; sus espinas son verdosas por la biliverdina.",
+      "Aguas templadas del Atlántico oriental, Mediterráneo, mar Negro y del Norte; nada en superficie.",
+      "Depredador veloz que captura pequeños peces; desova en primavera y verano entre algas.",
+      "Se distingue de sardinas y caballas por el pico largo y el cuerpo casi cilíndrico.",
+      "Sus huesos verdosos deben el color a un pigmento biliar inocuo; es apreciado en cocina y pesca deportiva."
+    ]
+  },
+  {
+    "id": "solea-solea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/solea-solea-1.webp",
+      "img/solea-solea-2.webp"
+    ],
+    "nombre": "Solea solea",
+    "alternativas": [
+      "Lenguado",
+      "Lenguado común",
+      "Solla"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Soleidae",
+    "cientifico": "Solea solea",
+    "pistas": [
+      "Pez plano y ovalado que descansa sobre un costado en el fondo arenoso.",
+      "Sus dos ojos miran al mismo lado y la boca está torcida; se entierra de día."
+    ],
+    "info": [
+      "Pez plano de la familia Soleidae (Pleuronectiformes); los dos ojos quedan en el lado derecho.",
+      "Hasta unos 60 cm; cuerpo ovalado y aplanado, pardo verdoso con manchas; el lado ciego es blanco.",
+      "Fondos arenosos y fangosos del Atlántico oriental y el Mediterráneo, desde la orilla hasta unos 100 m.",
+      "De día se entierra en la arena y de noche caza pequeños invertebrados; el ojo izquierdo migra al derecho en la larva.",
+      "Otros lenguados tienen la boca mayor o los ojos al revés; el rodaballo es mucho más ancho.",
+      "Muy apreciado en gastronomía; se pesca con redes de arrastre y de enmalle."
+    ]
+  },
+  {
+    "id": "zeus-faber",
+    "tipo": "animal",
+    "imagenes": [
+      "img/zeus-faber-1.webp",
+      "img/zeus-faber-2.webp"
+    ],
+    "nombre": "Zeus faber",
+    "alternativas": [
+      "Pez de San Pedro",
+      "San Pedro",
+      "Gallo de San Pedro"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Zeidae",
+    "cientifico": "Zeus faber",
+    "pistas": [
+      "Pez alto y comprimido, con una mancha oscura redonda en el costado.",
+      "Tiene espinas largas en la aleta dorsal y la boca sobresale para aspirar presas."
+    ],
+    "info": [
+      "Pez óseo zeiforme de la familia Zeidae, de cuerpo alto y comprimido.",
+      "Hasta 65 cm; verde oliva con una gran mancha oscura ribeteada de amarillo en el costado.",
+      "Fondos y aguas profundas del Atlántico oriental y el Mediterráneo, desde unos 5 hasta 400 m.",
+      "Caza al acecho peces y calamares; su boca protráctil absorbe la presa.",
+      "La mancha redonda del costado y el perfil alto lo separan de otros peces de fondo.",
+      "La leyenda dice que la mancha son las huellas de los dedos de San Pedro; es apreciado en la cocina."
+    ]
+  },
+  {
+    "id": "gadus-morhua",
+    "tipo": "animal",
+    "imagenes": [
+      "img/gadus-morhua-1.webp",
+      "img/gadus-morhua-2.webp"
+    ],
+    "nombre": "Gadus morhua",
+    "alternativas": [
+      "Bacalao",
+      "Bacalao común",
+      "Bacalao del Atlántico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadidae",
+    "cientifico": "Gadus morhua",
+    "pistas": [
+      "Pez alargado con tres aletas en el lomo y un filamento en la barbilla.",
+      "Vive en mares fríos del norte; de él sale el pescado salado más famoso."
+    ],
+    "info": [
+      "Pez óseo gadiforme de la familia Gadidae, del Atlántico norte.",
+      "Hasta 1,5 m y 40 kg; pardo verdoso con manchas, tres aletas dorsales y un barbillón en el mentón.",
+      "Aguas frías del Atlántico norte y ártico; en el Cantábrico y Galicia aparece en invierno.",
+      "Depredador oportunista de arenques, sardinas y crustáceos; migra y desova en bancos.",
+      "El abadejo y la faneca tienen también tres dorsales, pero sin barbillón tan marcado y de menor talla.",
+      "Base del bacalao salado y del pilpil; su pesca ha marcado la historia del Atlántico."
+    ]
+  },
+  {
+    "id": "diplodus-sargus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/diplodus-sargus-1.webp",
+      "img/diplodus-sargus-2.webp"
+    ],
+    "nombre": "Diplodus sargus",
+    "alternativas": [
+      "Sargo",
+      "Sargo común",
+      "Sargo blanco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "cientifico": "Diplodus sargus",
+    "pistas": [
+      "Pez plateado y alto, con bandas verticales oscuras y una mancha en la cola.",
+      "Come moluscos y algas en fondos rocosos del Mediterráneo."
+    ],
+    "info": [
+      "Pez óseo espárido de la familia Sparidae, común en el Mediterráneo.",
+      "Hasta 45 cm; cuerpo alto y plateado con bandas verticales oscuras y una mancha negra en la base de la cola.",
+      "Fondos rocosos y praderas de posidonia del Atlántico oriental y el Mediterráneo, hasta unos 50 m.",
+      "Come moluscos, crustáceos y algas; los juveniles viven en charcas y praderas someras.",
+      "El sargo real (Diplodus cervinus) tiene el hocico más puntiagudo; la dorada es más ancha y sin bandas.",
+      "Muy buscado por pescadores deportivos y en la cocina; abundante y no amenazado."
+    ]
+  }
+]

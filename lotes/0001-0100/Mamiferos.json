@@ -210,7 +210,8 @@
     "id": "martes-foina",
     "tipo": "animal",
     "imagenes": [
-      "img/martes-foina-1.webp"
+      "img/martes-foina-1.webp",
+      "img/martes-foina-2.webp"
     ],
     "nombre": "Martes foina",
     "alternativas": [

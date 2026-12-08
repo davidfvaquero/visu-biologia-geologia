@@ -1,0 +1,136 @@
+[
+  {
+    "id": "alytes-obstetricans",
+    "tipo": "animal",
+    "imagenes": [
+      "img/alytes-obstetricans-1.webp",
+      "img/alytes-obstetricans-2.webp"
+    ],
+    "nombre": "Alytes obstetricans",
+    "alternativas": [
+      "Sapo partero",
+      "Sapo partero común",
+      "Sapo partero ibérico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Alytidae",
+    "cientifico": "Alytes obstetricans",
+    "pistas": [
+      "Anfibio rechoncho de ojos saltones; el macho acarrea los huevos en las patas.",
+      "Canta de noche junto a fuentes y arroyos; es pequeño y de piel granulosa."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Alytidae, pequeño y rechoncho.",
+      "Unos 5 cm; ojos saltones con pupila vertical, piel granulosa y dos hileras de verrugas en los costados.",
+      "Arroyos lentos, fuentes y charcas de Europa occidental; en España, sobre todo el norte.",
+      "El macho lleva los huevos enroscados en las patas traseras hasta que eclosionan; canta de noche.",
+      "Los sapos comunes tienen piel más gruesa y no cargan huevos; las ranas tienen patas largas y saltan.",
+      "Especie protegida; sufre por la pérdida de charcas y por la quitridiomicosis."
+    ]
+  },
+  {
+    "id": "bufo-spinosus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/bufo-spinosus-1.webp",
+      "img/bufo-spinosus-2.webp"
+    ],
+    "nombre": "Bufo spinosus",
+    "alternativas": [
+      "Sapo común",
+      "Sapo común ibérico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Bufonidae",
+    "cientifico": "Bufo spinosus",
+    "pistas": [
+      "Anfibio grande y verrugoso, de glándulas abultadas detrás de los ojos.",
+      "Sale de noche por huertos y bosques húmedos; sus glándulas irritan si se tocan."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Bufonidae, el sapo grande de la península ibérica.",
+      "Hasta 22 cm en las hembras; piel con pústulas y glándulas parótidas grandes; color grisáceo, oliváceo o pardo.",
+      "Bosques, huertos y matorrales húmedos de España, Portugal, Francia occidental y el Magreb.",
+      "Sale de noche y come insectos, babosas y lombrices; se reproduce en charcas entre febrero y marzo.",
+      "Se separó del sapo común centroeuropeo (Bufo bufo) por su mayor tamaño, parótidas más grandes y más pústulas.",
+      "Sus glándulas segregan bufotoxina, irritante si se toca; no produce verrugas a las personas."
+    ]
+  },
+  {
+    "id": "hyla-arborea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/hyla-arborea-1.webp",
+      "img/hyla-arborea-2.webp"
+    ],
+    "nombre": "Hyla arborea",
+    "alternativas": [
+      "Ranita de San Antonio",
+      "Ranita arbórea",
+      "Ranita verde"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Hylidae",
+    "cientifico": "Hyla arborea",
+    "pistas": [
+      "Anfibio brillante de color esmeralda que trepa por juncos con discos en los dedos.",
+      "Su canto se oye lejos y aumenta cuando hay humedad; ojos dorados."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Hylidae, pequeña rana arborícola.",
+      "4,5-5 cm; verde brillante, ojos dorados y discos adhesivos en los dedos que le permiten trepar.",
+      "Setos, juncos y vegetación junto al agua en Europa central y meridional.",
+      "Canta con saco vocal, come insectos y cambia de color según la humedad y la luz.",
+      "La ranita meridional (Hyla meridionalis) es casi igual; se diferencian por el canto y el área de distribución.",
+      "Se la llama higrómetro biológico porque canta más cuando hay humedad."
+    ]
+  },
+  {
+    "id": "epidalea-calamita",
+    "tipo": "animal",
+    "imagenes": [
+      "img/epidalea-calamita-1.webp",
+      "img/epidalea-calamita-2.webp"
+    ],
+    "nombre": "Epidalea calamita",
+    "alternativas": [
+      "Sapo corredor",
+      "Sapo corredor meridional"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Bufonidae",
+    "cientifico": "Epidalea calamita",
+    "pistas": [
+      "Anfibio rechoncho con una fina línea amarilla en mitad del lomo.",
+      "Corre en vez de saltar por arenas y caminos; ojos verdosos."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Bufonidae, único del género Epidalea.",
+      "5-6 cm; verrugoso, con una línea amarilla o verde clara a lo largo del dorso y ojos verdosos.",
+      "Suelos arenosos, dunas y zonas abiertas de Europa occidental; común en España.",
+      "Corre más que salta, caza insectos de noche y cría en charcas temporales; aguanta bastante sequedad.",
+      "El sapo común no tiene esa línea dorsal y salta; el sapo de espuelas tampoco corre.",
+      "En regresión en algunos países por pérdida de charcas; en España sigue siendo abundante."
+    ]
+  }
+]

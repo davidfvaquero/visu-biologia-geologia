@@ -44,6 +44,15 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
 - SIN RESPONDER: celestina-2 (sigue en img/dudosas/ y en la pagina de progreso).
 - **Reponer segunda foto** (quedan con 1 sola foto por estas decisiones; buscar otra limpia y segura en lotes posteriores): martes-foina, goethita, pirolusita, hepatocito, clostridium-tetani, porfido. Y epitelio-pseudoestratificado sigue SIN foto (esta en lotes/pendientes-foto/).
 
+## 5. Lote 2 (prioridad B, vertebrados) — 8-12-2026
+
+- **Resueltas y pasadas a `lotes/0101-0200/`** (con foto nueva válida):
+  - `trachinus-draco` → `Peces.json`, 2 fotos de iNaturalist (CC BY).
+  - `capreolus-capreolus` → `Mamiferos.json`, 2 fotos (la que ya había, corzo saltando, y una nueva de iNaturalist CC0).
+  - `genetta-genetta` → `Mamiferos.json`, **1 foto** válida (gineta trepando, CC BY). La otra candidata llevaba comida y una cesta al lado; se descartó. Se deja con una sola foto antes que meter una dudosa.
+  - `natrix-astreptophora` → `Reptiles.json`, 2 fotos de iNaturalist (CC BY), especie confirmada por taxón de iNaturalist.
+- **Sigue pendiente**: `scyliorhinus-canicula` (Peces). Revisadas 12 fotos de iNaturalist y 7 de Commons: o son huevos, o el animal está cortado, o hay manos, anzuelos, cubetas o fondos negros. No se encontró ninguna limpia; no entra en el lote.
+
 ## 4. Lote 2 (prioridad B, grupos de geología) — 8-12-2026
 
 - **spirograptus**: resuelta; sale de `lotes/pendientes-foto/` y entra en `lotes/0101-0200/Fosiles.json` con dos fotos nuevas (Commons: Spirograptus spiralis 2, dominio público; Oktavites spiralis cropped, CC BY-SA 4.0).

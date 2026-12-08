@@ -351,11 +351,10 @@
 - **Nombre**: Arbutus unedo
 - **Grupo / orden**: Angiospermas / Ericaceae
 - **Prioridad**: B · **Comunidades**: Galicia
-- **Fotos** (2):
-  - arbutus-unedo-1.webp — Calistemon, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arbutus_unedo_in_Golden_Valley_Tree_Park,_May_2022_01.jpg
+- **Fotos** (1):
   - arbutus-unedo-2.webp — Luis Fernández García, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arbutus_unedo_20241115a.jpg
 - **Fuentes ficha**: fila de `visu-total-lista.md`, Wikimedia Commons y flora/micología ibérica estándar (Flora Iberica, GBIF)
-- **Dudas**: ninguna; fotos revisadas una a una (sujeto correcto, fondo natural, sin texto, manos ni rótulos).
+- **Dudas**: se retiró `arbutus-unedo-1.webp`: la foto mostraba un letrero con texto. Queda `arbutus-unedo-2.webp`.
 
 ### 7. cistus-ladanifer
 - **Nombre**: Cistus ladanifer
@@ -506,6 +505,7 @@ Fragmentos nuevos en `lotes/0101-0200/`: `Fosiles.json` (6), `Minerales.json` (6
 Fotos de Wikimedia Commons (crédito con autor y licencia en `creditos.json`); minerales, rocas y fósiles con fondo recortado y las estructuras con la foto completa.
 El circo glaciar se retiró del fragmento porque ya estaba en el lote 1 (`deck.js`).
 Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`), pirolusita (`pirolusita-4`) y porfido (`porfido-3`).
+- Se retiraron por resolución <700 px: `caliza-2.webp` (232 px), `spirograptus-2.webp` (436 px), `silvina-2.webp` (652 px) y `espato-de-islandia-1.webp` (575 px). Cada ficha conserva otra foto válida; fotos y créditos retirados.
 
 
 ### Fósiles (6 muestras)
@@ -514,9 +514,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Nombre**: Spirograptus
 - **Grupo**: fosil
 - **Prioridad**: A · **Comunidades**: Cantabria
-- **Fotos** (2):
+- **Fotos** (1):
   - `spirograptus-1.webp` — Wlodzimierz, Public domain, https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg
-  - `spirograptus-2.webp` — Abyssal (Wikimedia Commons), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Oktavites_spiralis_cropped.jpg
 - **Ficha** (6 líneas):
   - *Grupo*: Graptolito: hemicordado colonial marino; el antiguo Spirograptus spiralis se llama hoy Oktavites spiralis.
   - *Edad*: Silúrico (unos 430 millones de años).
@@ -681,9 +680,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Nombre**: Silvina
 - **Grupo**: mineral
 - **Prioridad**: B · **Comunidades**: Andalucía
-- **Fotos** (2):
+- **Fotos** (1):
   - `silvina-1.webp` — Luis Miguel Bugallo Sánchez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mineral_Silvina_GDFL105.jpg
-  - `silvina-2.webp` — Kritzolina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sylvite_with_a_bit_of_limonite_01.jpg
 - **Ficha** (6 líneas):
   - *Clase y fórmula*: Haluro: KCl (cloruro de potasio).
   - *Cristales*: Cristales cúbicos, a menudo en agregados granudos.
@@ -697,8 +695,7 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Nombre**: Espato de Islandia
 - **Grupo**: mineral
 - **Prioridad**: B · **Comunidades**: Galicia
-- **Fotos** (2):
-  - `espato-de-islandia-1.webp` — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Calcite,_variety_Iceland_spar,_Reytharfjorthur,_Iceland_-_Natural_History_Museum,_London_-_DSC05195.jpg
+- **Fotos** (1):
   - `espato-de-islandia-2.webp` — Parent Géry, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG
 - **Ficha** (6 líneas):
   - *Clase y fórmula*: Carbonato: CaCO3; variedad transparente de la calcita.
@@ -764,9 +761,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Nombre**: Caliza
 - **Grupo**: roca · sedimentaria
 - **Prioridad**: B · **Comunidades**: Cantabria
-- **Fotos** (2):
+- **Fotos** (1):
   - `caliza-1.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg
-  - `caliza-2.webp` — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Fossil_charcoal_in_limestone_(Upper_Mercer_Limestone,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_1_(23473361688).jpg
 - **Ficha** (6 líneas):
   - *Tipo*: Roca sedimentaria carbonatada.
   - *Composición*: Calcita (CaCO3), con restos fósiles y algo de arcilla.
@@ -826,3 +822,263 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
   - *Ejemplo en España*: El Burren (Irlanda) es el ejemplo clásico; en España, el Torcal de Antequera y el karst de Larra.
   - *Interés*: Indica un macizo de roca soluble con lluvia abundante.
 - **Fuentes ficha**: fila `lapiaz-estructural` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
+
+## Peces (6 muestras) · lote 2, prioridad A/B
+
+### 1. trachinus-draco
+- **Nombre**: Trachinus draco
+- **Grupo / orden**: Actinopterygii / Trachinidae
+- **Prioridad**: A · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - trachinus-draco-1.webp — Charlotte Kirchner, CC BY, https://www.inaturalist.org/observations/119583189
+  - trachinus-draco-2.webp — Dan Wrench, CC BY, https://www.inaturalist.org/observations/237719717
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 2. belone-belone
+- **Nombre**: Belone belone
+- **Grupo / orden**: Actinopterygii / Belonidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - belone-belone-1.webp — Sarah Faulwetter, CC BY, https://www.inaturalist.org/observations/130620757
+  - belone-belone-2.webp — Yves Bas, CC BY, https://www.inaturalist.org/observations/319552350
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 3. solea-solea
+- **Nombre**: Solea solea
+- **Grupo / orden**: Actinopterygii / Soleidae
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - solea-solea-1.webp — Julien Renoult, CC BY, https://www.inaturalist.org/observations/30268041
+  - solea-solea-2.webp — Roland Gromes, CC BY, https://www.inaturalist.org/observations/328665587
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 4. zeus-faber
+- **Nombre**: Zeus faber
+- **Grupo / orden**: Actinopterygii / Zeidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - zeus-faber-1.webp — Libby Keatley, CC BY, https://www.inaturalist.org/observations/262142217
+  - zeus-faber-2.webp — Bernard Picton, CC BY, https://www.inaturalist.org/observations/37069353
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 5. gadus-morhua
+- **Nombre**: Gadus morhua
+- **Grupo / orden**: Actinopterygii / Gadidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - gadus-morhua-1.webp — Klaus Kevin Kristensen, CC BY, https://www.inaturalist.org/observations/63248037
+  - gadus-morhua-2.webp — Nicola Faulks, CC BY, https://www.inaturalist.org/observations/238119124
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 6. diplodus-sargus
+- **Nombre**: Diplodus sargus
+- **Grupo / orden**: Actinopterygii / Sparidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - diplodus-sargus-1.webp — Kenny, CC0, https://www.inaturalist.org/observations/236869419
+  - diplodus-sargus-2.webp — Vasileia Sef, CC BY, https://www.inaturalist.org/observations/235948429
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+## Anfibios (4 muestras) · lote 2, prioridad A/B
+
+### 1. alytes-obstetricans
+- **Nombre**: Alytes obstetricans
+- **Grupo / orden**: Amphibia / Alytidae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - alytes-obstetricans-1.webp — Christian Fischer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:AlytesObstet.jpg
+  - alytes-obstetricans-2.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/219657798
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 2. bufo-spinosus
+- **Nombre**: Bufo spinosus
+- **Grupo / orden**: Amphibia / Bufonidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - bufo-spinosus-1.webp — Donald Davesne, CC BY, https://www.inaturalist.org/observations/215356780
+  - bufo-spinosus-2.webp — Jordi Rovira, CC0, https://www.inaturalist.org/observations/268902430
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 3. hyla-arborea
+- **Nombre**: Hyla arborea
+- **Grupo / orden**: Amphibia / Hylidae
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - hyla-arborea-1.webp — Johannes S., CC BY, https://www.inaturalist.org/observations/302881387
+  - hyla-arborea-2.webp — Ane Hos, CC BY, https://www.inaturalist.org/observations/53351306
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 4. epidalea-calamita
+- **Nombre**: Epidalea calamita
+- **Grupo / orden**: Amphibia / Bufonidae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - epidalea-calamita-1.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/324499936
+  - epidalea-calamita-2.webp — Juan C. Espinosa, CC BY, https://www.inaturalist.org/observations/188909387
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+## Reptiles (5 muestras) · lote 2, prioridad A/B
+
+### 1. natrix-astreptophora
+- **Nombre**: Natrix astreptophora
+- **Grupo / orden**: Reptilia / Colubridae
+- **Prioridad**: A · **Comunidades**: Asturias, Galicia
+- **Fotos** (2):
+  - natrix-astreptophora-1.webp — franciscodocampo, CC BY, https://www.inaturalist.org/observations/29454166
+  - natrix-astreptophora-2.webp — Carminda Santos, CC BY, https://www.inaturalist.org/observations/124621968
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 2. timon-lepidus
+- **Nombre**: Timon lepidus
+- **Grupo / orden**: Reptilia / Lacertidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - timon-lepidus-1.webp — milan kořínek, CC BY, https://www.inaturalist.org/observations/285435837
+  - timon-lepidus-2.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/358362077
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 3. malpolon-monspessulanus
+- **Nombre**: Malpolon monspessulanus
+- **Grupo / orden**: Reptilia / Lamprophiidae
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - malpolon-monspessulanus-1.webp — Sara Navarro, CC BY, https://www.inaturalist.org/observations/85968234
+  - malpolon-monspessulanus-2.webp — Jordi Casanovas, CC BY, https://www.inaturalist.org/observations/342728715
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 4. vipera-latastei
+- **Nombre**: Vipera latastei
+- **Grupo / orden**: Reptilia / Viperidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - vipera-latastei-1.webp — Marco Sommer, CC BY, https://www.inaturalist.org/observations/261971181
+  - vipera-latastei-2.webp — euqirneto, CC BY, https://www.inaturalist.org/observations/402411326
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 5. chalcides-striatus
+- **Nombre**: Chalcides striatus
+- **Grupo / orden**: Reptilia / Scincidae
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - chalcides-striatus-1.webp — Ane Hos, CC BY, https://www.inaturalist.org/observations/8008300
+  - chalcides-striatus-2.webp — Wouter Beukema, CC BY, https://www.inaturalist.org/observations/233758712
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+## Aves (5 muestras) · lote 2, prioridad A/B
+
+### 1. carduelis-carduelis
+- **Nombre**: Carduelis carduelis
+- **Grupo / orden**: Aves / Fringillidae
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - carduelis-carduelis-1.webp — Pierre Dalous, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_(2012).jpg
+  - carduelis-carduelis-2.webp — Francis C. Franklin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_close_up.jpg
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 2. falco-tinnunculus
+- **Nombre**: Falco tinnunculus
+- **Grupo / orden**: Aves / Falconidae
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - falco-tinnunculus-1.webp — Andreas Trepte, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg
+  - falco-tinnunculus-2.webp — Jakub Hałun, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Common_kestrel_on_a_tree_in_Krak%C3%B3w,_20250412_1051_3635.jpg
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 3. picus-viridis
+- **Nombre**: Picus viridis
+- **Grupo / orden**: Aves / Picidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - picus-viridis-1.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/148448012
+  - picus-viridis-2.webp — Rhys, CC BY, https://www.inaturalist.org/observations/371520413
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 4. garrulus-glandarius
+- **Nombre**: Garrulus glandarius
+- **Grupo / orden**: Aves / Corvidae
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - garrulus-glandarius-1.webp — Helen Bovill, CC BY, https://www.inaturalist.org/observations/273999502
+  - garrulus-glandarius-2.webp — Florin Feneru, CC BY, https://www.inaturalist.org/observations/40998906
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 5. bubo-bubo
+- **Nombre**: Bubo bubo
+- **Grupo / orden**: Aves / Strigidae
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - bubo-bubo-1.webp — Susan Marley, CC BY, https://www.inaturalist.org/observations/90584037
+  - bubo-bubo-2.webp — Artemy Savko, CC0, https://www.inaturalist.org/observations/232657564
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+## Mamíferos (5 muestras) · lote 2, prioridad A/B
+
+### 1. capreolus-capreolus
+- **Nombre**: Capreolus capreolus
+- **Grupo / orden**: Mammalia / Cervidae
+- **Prioridad**: A · **Comunidades**: Cantabria, Castilla y León, Galicia
+- **Fotos** (2):
+  - capreolus-capreolus-1.webp — Romzig, CC0, https://commons.wikimedia.org/wiki/File:Rehbock_(April_2025)_2.jpg
+  - capreolus-capreolus-2.webp — Sara Nowak, CC0, https://www.inaturalist.org/observations/264727441
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 2. genetta-genetta
+- **Nombre**: Genetta genetta
+- **Grupo / orden**: Mammalia / Viverridae
+- **Prioridad**: A · **Comunidades**: Asturias, Galicia
+- **Fotos** (1):
+  - genetta-genetta.webp — Pål A. Olsvik, CC BY, https://www.inaturalist.org/observations/132044363
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: solo una foto válida (la otra candidata tenía objetos artificiales al lado); se dejó una en vez de arriesgar una imagen dudosa.
+
+### 3. cervus-elaphus
+- **Nombre**: Cervus elaphus
+- **Grupo / orden**: Mammalia / Cervidae
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - cervus-elaphus-1.webp — Tim Worwood, CC BY, https://www.inaturalist.org/observations/405823358
+  - cervus-elaphus-2.webp — Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_deer_(Cervus_elaphus)_hind.jpg
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 4. erinaceus-europaeus
+- **Nombre**: Erinaceus europaeus
+- **Grupo / orden**: Mammalia / Erinaceidae
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - erinaceus-europaeus-1.webp — Michael Gäbler, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_(Linnaeus,_1758).jpg
+  - erinaceus-europaeus-2.webp — Hrald, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:West_European_Hedgehog_(Erinaceus_europaeus)1.jpg
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
+### 5. mustela-nivalis
+- **Nombre**: Mustela nivalis
+- **Grupo / orden**: Mammalia / Mustelidae
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - mustela-nivalis-1.webp — Emad Tahaei, CC BY, https://www.inaturalist.org/observations/149710566
+  - mustela-nivalis-2.webp — Istvan Sipos, CC0, https://www.inaturalist.org/observations/418733030
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+
