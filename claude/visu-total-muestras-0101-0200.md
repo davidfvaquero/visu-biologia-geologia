@@ -908,14 +908,14 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
 
 ### 3. hyla-arborea
-- **Nombre**: Hyla arborea
+- **Nombre**: Hyla molleri
 - **Grupo / orden**: Amphibia / Hylidae
 - **Prioridad**: B · **Comunidades**: Asturias
 - **Fotos** (2):
   - hyla-arborea-1.webp — Johannes S., CC BY, https://www.inaturalist.org/observations/302881387
   - hyla-arborea-2.webp — Ane Hos, CC BY, https://www.inaturalist.org/observations/53351306
-- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
-- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, GBIF (Hyla molleri, 2427580), IUCN (poblaciones ibéricas asignadas a H. molleri) y AmphibiaWeb.
+- **Dudas**: taxón corregido a Hyla molleri para Asturias; se conserva el id `hyla-arborea` como clave estable y el nombre antiguo queda como alternativa. Fotos del complejo H. arborea (Austria y Bulgaria), sin rasgos visibles que permitan separar la especie ibérica; no se cambian.
 
 ### 4. epidalea-calamita
 - **Nombre**: Epidalea calamita
@@ -951,7 +951,7 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 
 ### 3. malpolon-monspessulanus
 - **Nombre**: Malpolon monspessulanus
-- **Grupo / orden**: Reptilia / Lamprophiidae
+- **Grupo / orden**: Reptilia / Psammophiidae
 - **Prioridad**: B · **Comunidades**: Cantabria
 - **Fotos** (2):
   - malpolon-monspessulanus-1.webp — Sara Navarro, CC BY, https://www.inaturalist.org/observations/85968234
@@ -1008,8 +1008,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
 - **Fotos** (2):
   - picus-viridis-1.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/148448012
   - picus-viridis-2.webp — Rhys, CC BY, https://www.inaturalist.org/observations/371520413
-- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, Wikipedia en español (contrastada) y bibliografía zoológica estándar; distribución según GBIF/atlas de vertebrados de España.
-- **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto, manos ni marcas de agua).
+- **Fuentes ficha**: fila correspondiente de visu-total-lista.md, GBIF (Picus viridis, 2478523) y SEO/BirdLife; distribución según GBIF/atlas de vertebrados de España.
+- **Dudas**: se mantiene Picus viridis para las fotos, que son de la especie euroasiática (obs. de Bulgaria y Reino Unido); en la península ibérica la población se separa como Picus sharpei (Clements/SEO), y así se indica en la ficha.
 
 ### 4. garrulus-glandarius
 - **Nombre**: Garrulus glandarius

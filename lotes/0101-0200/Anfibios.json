@@ -73,11 +73,12 @@
       "img/hyla-arborea-1.webp",
       "img/hyla-arborea-2.webp"
     ],
-    "nombre": "Hyla arborea",
+    "nombre": "Hyla molleri",
     "alternativas": [
       "Ranita de San Antonio",
       "Ranita arbórea",
-      "Ranita verde"
+      "Ranita verde",
+      "Hyla arborea (nombre antiguo)"
     ],
     "prioridad": "B",
     "comunidades": [
@@ -86,17 +87,17 @@
     "reino": "Animalia",
     "grupo": "Amphibia",
     "orden": "Hylidae",
-    "cientifico": "Hyla arborea",
+    "cientifico": "Hyla molleri",
     "pistas": [
       "Anfibio brillante de color esmeralda que trepa por juncos con discos en los dedos.",
       "Su canto se oye lejos y aumenta cuando hay humedad; ojos dorados."
     ],
     "info": [
-      "Anfibio anuro de la familia Hylidae, pequeña rana arborícola.",
+      "Anfibio anuro de la familia Hylidae; la ranita de San Antonio ibérica, antes considerada Hyla arborea.",
       "4,5-5 cm; verde brillante, ojos dorados y discos adhesivos en los dedos que le permiten trepar.",
-      "Setos, juncos y vegetación junto al agua en Europa central y meridional.",
+      "Setos, juncos y vegetación junto al agua en la península ibérica y el sur de Francia; en Asturias es la única ranita verde arborícola.",
       "Canta con saco vocal, come insectos y cambia de color según la humedad y la luz.",
-      "La ranita meridional (Hyla meridionalis) es casi igual; se diferencian por el canto y el área de distribución.",
+      "La ranita meridional (Hyla meridionalis) es casi igual pero no llega al norte; Hyla arborea sensu stricto vive en Europa central y no en la Península.",
       "Se la llama higrómetro biológico porque canta más cuando hay humedad."
     ]
   },
@@ -126,7 +127,7 @@
     ],
     "info": [
       "Anfibio anuro de la familia Bufonidae, único del género Epidalea.",
-      "5-6 cm; verrugoso, con una línea amarilla o verde clara a lo largo del dorso y ojos verdosos.",
+      "31-71 mm los machos y 39-98 mm las hembras; verrugoso, con una línea amarilla o verde clara a lo largo del dorso y ojos verdosos.",
       "Suelos arenosos, dunas y zonas abiertas de Europa occidental; común en España.",
       "Corre más que salta, caza insectos de noche y cría en charcas temporales; aguanta bastante sequedad.",
       "El sapo común no tiene esa línea dorsal y salta; el sapo de espuelas tampoco corre.",

@@ -86,7 +86,7 @@
   {
     "id": "silvina",
     "tipo": "mineral",
-    "imagenes": ["img/silvina-1.webp", "img/silvina-2.webp"],
+    "imagenes": ["img/silvina-1.webp"],
     "nombre": "Silvina",
     "alternativas": ["Cloruro de potasio", "Silvita"],
     "prioridad": "B",
@@ -107,7 +107,7 @@
   {
     "id": "espato-de-islandia",
     "tipo": "mineral",
-    "imagenes": ["img/espato-de-islandia-1.webp", "img/espato-de-islandia-2.webp"],
+    "imagenes": ["img/espato-de-islandia-2.webp"],
     "nombre": "Espato de Islandia",
     "alternativas": ["Calcita transparente", "Espato calizo"],
     "prioridad": "B",

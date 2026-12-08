@@ -78,7 +78,7 @@
     "nombre": "Picus viridis",
     "alternativas": [
       "Pito real",
-      "Pito real ibérico",
+      "Pito real euroasiático",
       "Carpintero verde"
     ],
     "prioridad": "B",
@@ -94,11 +94,11 @@
       "Busca hormigas en el suelo y en troncos con su lengua larga."
     ],
     "info": [
-      "Ave piciforme de la familia Picidae, de color verde.",
+      "Ave piciforme de la familia Picidae; el pito real euroasiático (Picus viridis).",
       "30-36 cm; verde con obispillo amarillo, coronilla roja y antifaz negro.",
-      "Bosques, sotos, parques y jardines de Europa y oeste de Asia; en España falta en Baleares.",
+      "Bosques, sotos, parques y jardines de Europa templada y oeste de Asia; en la península ibérica la población se separa hoy como Picus sharpei.",
       "Prospecta hormigueros con su lengua larga y pegajosa; su canto suena a relincho.",
-      "El pito real ibérico (Picus sharpei) tiene la cara más oscura; el picapinos es blanco y negro con rojo.",
+      "El pito ibérico (Picus sharpei) tiene la cara más oscura y la bigotera negra; el picapinos es blanco y negro con rojo.",
       "Es el carpintero más común de Europa; no está amenazado."
     ]
   },

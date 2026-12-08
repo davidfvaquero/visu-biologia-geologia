@@ -2,9 +2,9 @@
   {
     "id": "spirograptus",
     "tipo": "fosil",
-    "imagenes": ["img/spirograptus-1.webp", "img/spirograptus-2.webp"],
-    "nombre": "Spirograptus",
-    "alternativas": ["Graptolito", "Spirograptus spiralis", "Oktavites spiralis"],
+    "imagenes": ["img/spirograptus-1.webp"],
+    "nombre": "Oktavites spiralis",
+    "alternativas": ["Spirograptus spiralis", "Spirograptus", "Graptolito"],
     "prioridad": "A",
     "comunidades": ["Cantabria"],
     "pistas": [

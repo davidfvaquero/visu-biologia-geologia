@@ -42,7 +42,7 @@
       "Epitelio pseudoestratificado columnar ciliado con elementos caliciformes.",
       "Tinción de hematoxilina-eosina o PAS; aumento de unos 400x.",
       "Elementos basales, columnares ciliados y caliciformes; núcleos escalonados; cilios en el borde libre.",
-      "El epitelio simple columnar tiene todos los núcleos a la misma altura y no todos ciliados.",
+      "En el simple columnar todas las células apoyan en la basal y llegan a la superficie; aquí todas tocan la basal pero solo algunas alcanzan la luz.",
       "Protege y limpia la vía aérea: los cilios mueven el moco con partículas hacia la faringe.",
       "Tráquea y bronquios principales."
     ]
@@ -83,7 +83,7 @@
     "grupo": "Tejido vascular",
     "orden": "Placa cribosa",
     "pistas": [
-      "Dos tejidos conductores juntos: uno lleva agua hacia arriba, el otro alimentos hacia abajo.",
+      "Dos tejidos conductores juntos: uno lleva agua hacia arriba; el otro, azúcares según la fuente y el sumidero.",
       "Uno queda hacia el centro del tallo; el otro, hacia la corteza."
     ],
     "info": [

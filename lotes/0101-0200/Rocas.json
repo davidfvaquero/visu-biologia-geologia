@@ -68,7 +68,7 @@
   {
     "id": "caliza",
     "tipo": "roca",
-    "imagenes": ["img/caliza-1.webp", "img/caliza-2.webp"],
+    "imagenes": ["img/caliza-1.webp"],
     "nombre": "Caliza",
     "alternativas": ["Roca caliza", "Caliza fosilífera"],
     "prioridad": "B",
