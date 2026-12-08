@@ -1,0 +1,73 @@
+[
+  {
+    "id": "prueba-espacio",
+    "tipo": "espacio",
+    "imagenes": ["img/nebulosa-orion.webp", "img/fluorita.webp"],
+    "nombre": "Nebulosa de Orión",
+    "alternativas": ["Nebulosa de Orion", "M42", "NGC 1976"],
+    "prioridad": "A",
+    "comunidades": ["Madrid"],
+    "pistas": [
+      "Mancha difusa y luminosa en la espada de un cazador celeste, visible a simple vista.",
+      "Vivero de estrellas a unos 1.300 años luz; en su centro brillan las jóvenes del Trapecio."
+    ],
+    "info": [
+      "Nebulosa de emisión y reflexión: una región de formación de estrellas.",
+      "A unos 1.344 años luz del Sol; mide unos 24 años luz de ancho.",
+      "Mancha difusa con tonos rosados y azulados; en el centro, el cúmulo del Trapecio.",
+      "No es un punto (estrella) ni un disco (planeta): es difusa, con brillo propio y reflejado.",
+      "Nube de gas y polvo iluminada y esculpida por las estrellas jóvenes nacidas en ella.",
+      "Se ve a simple vista en la espada de Orión; el Hubble fotografía en ella los «pilares» de gas."
+    ]
+  },
+  {
+    "id": "prueba-animal",
+    "tipo": "animal",
+    "imagen": "img/papilio-machaon.webp",
+    "nombre": "Papilio machaon",
+    "alternativas": ["Macaón", "Macáon", "Mariposa macaón"],
+    "prioridad": "B",
+    "comunidades": ["La Rioja", "Madrid"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Papilio machaon",
+    "pistas": [
+      "Insecto de alas amarillas con bandas negras y dos colas en las alas posteriores.",
+      "En las alas de atrás lleva dos manchas rojas con ojo; su oruga vive en hinojos y zanahorias."
+    ],
+    "info": [
+      "Insecto lepidóptero (mariposa diurna), familia Papilionidae.",
+      "Alas amarillas con bandas y manchas negras; en las posteriores, ocelos rojos y dos colas.",
+      "Prados, claros y herbazales con umbelíferas, de abril a septiembre; común en toda España.",
+      "Dos o tres generaciones al año; la oruga come hinojo, zanahoria o ruda y crisalida en tallos o el suelo.",
+      "Sus colas y ocelos imitan una cara para ahuyentar; otras papiliónidas no tienen ese patrón.",
+      "Común y no amenazada; en algunos países del norte está protegida."
+    ]
+  },
+  {
+    "id": "prueba-planta",
+    "tipo": "planta",
+    "imagen": "img/fluorita.webp",
+    "nombre": "Lavandula stoechas",
+    "alternativas": ["Cantueso", "Lavanda estoecas", "Tomillo borriquero"],
+    "prioridad": "C",
+    "comunidades": ["La Rioja"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Lavandula stoechas",
+    "pistas": [
+      "Mata aromática de flores moradas en espiga, con un penacho de brácteas en la punta.",
+      "Crece en matorrales secos del Mediterráneo; de ella se sacan aceite esencial y miel."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia de la lavanda y el romero.",
+      "Mata o arbusto de hojas lineales y grisáceas; flores moradas en espiga, con brácteas estériles en penacho.",
+      "Matorrales secos y soleados del Mediterráneo; común en casi toda la Península y las islas.",
+      "Perenne y aromática; florece en primavera; sus aceites atraen a las abejas.",
+      "El cantueso lleva el penacho de brácteas en la punta; la lavanda común (L. angustifolia) no.",
+      "Aromática y medicinal (infusiones); da perfumes y mieles monoflorales."
+    ]
+  }
+]

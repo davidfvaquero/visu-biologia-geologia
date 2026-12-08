@@ -1,16 +1,20 @@
-// Colección de VISU MACHINE.
+// Colección de VISU BIOLOGIA Y GEOLOGIA.
 // Cada tarjeta:
 //   id           clave fija para las estadísticas (no cambiarla una vez creada)
-//   tipo         "fosil", "mineral", "roca" o "ser-vivo" (decide los rótulos de la ficha)
-//   imagen       foto depurada en img/ (WebP con fondo transparente)
+//   tipo         decide los rótulos de la ficha y la colección. Uno de:
+//                fosil, mineral, roca, ser-vivo, estructura-geologica, espacio, planta, hongo-liquen, animal, histologia
+//   imagen       foto depurada en img/ (WebP); o varias con `imagenes: [..]` (sale una al azar en cada diapositiva)
 //   nombre       respuesta principal; alternativas: otras respuestas válidas
 //   pistas       2 pistas que el usuario puede pedir (cada una gasta un intento): la 1, general
 //                (qué es y en qué fijarse); la 2, más concreta. Nunca el nombre ni una alternativa.
-//   info         ficha de 6 líneas, en el orden de los rótulos de su tipo:
-//                fosil    → grupo, edad, rasgos, diferencias, vida y ambiente, interés
-//                mineral  → clase y fórmula, cristales, propiedades, diferencias, génesis, usos y yacimientos
-//                roca     → tipo, composición, textura, origen, diferencias, usos y afloramientos
-//                ser-vivo → clasificación, rasgos, hábitat, biología, diferencias, curiosidad
+//   info         ficha de 6 líneas, en el orden de los rótulos de su tipo (ver claude/visu-formato-lote.md)
+//   prioridad    (opcional) "A", "B" o "C" (cuántas veces ha caído en los visus)
+//   comunidades  (opcional) lista de comunidades donde ha caído: ["Madrid", "La Rioja", ...]
+//   reino        (opcional) reino, para seres vivos: "Animalia", "Plantae", "Fungi"...
+//   grupo        (opcional) filo o clase para seres vivos ("Aves", "Arthropoda"...);
+//                en las rocas, su origen: "ignea", "sedimentaria" o "metamorfica"
+//   orden        (opcional) orden o familia, para seres vivos
+//   cientifico   (opcional) nombre científico completo (género y especie), para seres vivos
 window.DECK = {
   titulo: "Muestras de visu",
   tarjetas: [

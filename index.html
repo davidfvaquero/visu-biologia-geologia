@@ -194,7 +194,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 .importar input[type="file"] { font-size: .9rem; color: var(--texto-suave); }
 
 /* ---------- la colección ---------- */
-.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtros { display: grid; gap: 9px; }
+.filtro-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filtro-etiqueta { flex: 0 0 auto; min-width: 82px; font-family: var(--serif); font-style: italic; color: var(--texto-suave); font-size: .9rem; }
+.selector { width: 100%; font: inherit; color: var(--texto); background: rgba(232, 227, 216, .06); border: 1px solid rgba(232, 227, 216, .25); border-radius: 6px; padding: 10px 12px; -webkit-appearance: none; appearance: none; }
+.selector:focus { outline: none; border-color: var(--laton); }
+.cientifico { margin: 0; font-family: var(--serif); font-style: italic; color: var(--tinta-suave); font-size: 1rem; }
 .chip { background: transparent; color: var(--texto); border: 1px solid rgba(232, 227, 216, .3); border-radius: 999px; padding: 6px 14px 7px; font-size: .95rem; line-height: 1.2; }
 .chip span { margin-left: .4em; color: var(--texto-suave); font-variant-numeric: tabular-nums lining-nums; }
 .chip[aria-pressed="true"] { background: var(--cartulina); border-color: var(--cartulina); color: var(--tinta); font-weight: 700; }
@@ -254,6 +259,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     <div class="coleccion-pie">
       <p class="nota" id="coleccion-nota"></p>
       <button type="button" class="boton-borde" id="ir-coleccion">Ver la colección</button>
+    </div>
+    <div role="group" aria-labelledby="examen-titulo">
+      <h2 class="pregunta" id="examen-titulo">¿De qué te examinas?</h2>
+      <select class="selector" id="examen-grupo" aria-label="Grupo del que te examinas"></select>
     </div>
     <div role="group" aria-labelledby="tandas-titulo">
       <h2 class="pregunta" id="tandas-titulo">¿Cuántas diapositivas quieres hacer?</h2>
@@ -412,6 +421,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
         <section class="ficha">
           <div class="ficha-cabecera"><span id="m-coleccion"></span><span class="inv" id="m-inv"></span></div>
           <div class="ficha-titulo"><h2 id="m-nombre" tabindex="-1"></h2></div>
+          <p class="cientifico" id="m-cientifico" hidden></p>
           <p class="respuestas" id="m-alternativas" hidden></p>
           <p class="credito" id="m-credito" hidden></p>
           <dl class="datos" id="m-datos"></dl>
@@ -456,20 +466,38 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"] },
     "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"] },
     "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"] },
-    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] }
+    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] },
+    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"] },
+    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"] },
+    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"] },
+    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"] },
+    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"] },
+    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"] }
   };
   const tarjetas = [];
   const porId = new Map();
   (DECK.tarjetas || []).forEach((t, i) => {
-    if (!t || !t.imagen || !t.nombre) return;
-    let id = String(t.id || String(t.imagen).split("/").pop().replace(/\.[^.]+$/, "")).trim() || "muestra-" + (i + 1);
+    if (!t || !t.nombre) return;
+    const imagenes = Array.isArray(t.imagenes) && t.imagenes.length ? t.imagenes.map(String)
+      : (t.imagen ? [String(t.imagen)] : []);
+    if (!imagenes.length) return;
+    let id = String(t.id || imagenes[0].split("/").pop().replace(/\.[^.]+$/, "")).trim() || "muestra-" + (i + 1);
     if (porId.has(id)) id += "-" + (i + 1);
     const tipo = norm(t.tipo).replace(/\s+/g, "-");
     const c = {
-      id, inv: i + 1, tipo: TIPOS[tipo] ? tipo : null, imagen: String(t.imagen), nombre: String(t.nombre),
+      id, inv: i + 1, tipo: TIPOS[tipo] ? tipo : null, imagen: imagenes[0], imagenes,
+      nombre: String(t.nombre),
       alternativas: Array.isArray(t.alternativas) ? t.alternativas.map(String) : [],
       pistas: Array.isArray(t.pistas) ? t.pistas.map(String).filter((p) => p.trim()) : [],
-      info: Array.isArray(t.info) ? t.info.map(String) : []
+      info: Array.isArray(t.info) ? t.info.map(String) : [],
+      // campos nuevos (opcionales; los de las 67 no los traen): prioridad A/B/C, comunidades donde ha caído,
+      // reino, grupo (filo o clase; en las rocas es ígnea/sedimentaria/metamórfica), orden o familia y nombre científico.
+      prioridad: /^[ABC]$/.test(String(t.prioridad || "").trim().toUpperCase()) ? String(t.prioridad).trim().toUpperCase() : "",
+      comunidades: Array.isArray(t.comunidades) ? t.comunidades.map(String).filter(Boolean) : [],
+      reino: t.reino ? String(t.reino) : "",
+      filo: tipo === "roca" ? "" : (t.grupo ? String(t.grupo) : ""),
+      orden: t.orden ? String(t.orden) : "",
+      cientifico: t.cientifico ? String(t.cientifico) : ""
     };
     c.grupo = grupoDe(c, t.grupo);
     tarjetas.push(c);
@@ -495,7 +523,11 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const aceptados = (c) => [c.nombre].concat(c.alternativas).map(norm).filter(Boolean);
   // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
   function pistasDe(c) {
-    const articulo = { "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo" };
+    const articulo = {
+      "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo",
+      "estructura-geologica": "una estructura geológica", "espacio": "un objeto del espacio",
+      "planta": "una planta", "hongo-liquen": "un hongo o un liquen", "animal": "un animal", "histologia": "un corte histológico"
+    };
     const nombre = c.nombre.trim(), palabras = nombre.split(/\s+/);
     const inicial = "Su nombre empieza por «" + nombre.charAt(0).toUpperCase() + "»";
     const extra = [];
@@ -593,28 +625,33 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     el.className = "nota sync local";
   }
 
-  // ---------- créditos de las fotos (creditos.json: id -> {autor, licencia, enlace}) ----------
+  // ---------- créditos de las fotos (creditos.json) ----------
+  // Claves: el nombre del fichero de la foto sin extensión (p. ej. «fluorita» o «animal-x-2»); si no está,
+  // se usa el id de la muestra. Así una muestra con varias fotos puede acreditar cada una por separado.
   let CREDITOS = {};
-  function creditoDe(id) {
-    const c = CREDITOS[id];
-    if (!c) return "";
-    if (typeof c === "string") return c;
+  function claveCredito(src) {
+    return String(src || "").split("?")[0].split("/").pop().replace(/\.[^.]+$/, "");
+  }
+  function creditoDe(c, src) {
+    const c2 = CREDITOS[claveCredito(src || c.imagen)] || CREDITOS[c.id];
+    if (!c2) return "";
+    if (typeof c2 === "string") return c2;
     const partes = [];
-    if (c.enlace) {
+    if (c2.enlace) {
       const a = document.createElement("a");
-      a.href = c.enlace; a.target = "_blank"; a.rel = "noopener";
-      a.textContent = c.autor || "enlace";
+      a.href = c2.enlace; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = c2.autor || "enlace";
       partes.push(a);
-    } else if (c.autor) {
-      partes.push(document.createTextNode(c.autor));
+    } else if (c2.autor) {
+      partes.push(document.createTextNode(c2.autor));
     }
-    if (c.licencia) partes.push(document.createTextNode(" · " + c.licencia));
+    if (c2.licencia) partes.push(document.createTextNode(" · " + c2.licencia));
     return partes;
   }
-  function pintarCredito(el, c) {
+  function pintarCredito(el, c, src) {
     el.textContent = "";
     el.hidden = true;
-    const contenido = creditoDe(c.id);
+    const contenido = creditoDe(c, src);
     if (!contenido) return;
     el.appendChild(document.createTextNode("Foto: "));
     if (Array.isArray(contenido)) contenido.forEach((n) => el.appendChild(n));
@@ -640,7 +677,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (vista === "estadisticas") pintarEstadisticas();
     else if (vista === "inicio") pintarInicio();
     else if (vista === "coleccion") actualizarPips();
-    else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) { pintarEstadoMuestra(c); pintarCredito($("m-credito"), c); } }
+    else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) { pintarEstadoMuestra(c); pintarCredito($("m-credito"), c, c.imagen); } }
   }
   function pintarPips(n) {
     const s = document.createElement("span");
@@ -676,6 +713,27 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (n) t += dominadas ? "; " + dominadas + (dominadas === 1 ? " dominada." : " dominadas.") : ".";
     $("coleccion-nota").textContent = t;
     document.querySelectorAll(".tandas-botones button").forEach((b) => { b.disabled = !n; });
+    pintarExamen();
+  }
+  // Inicio: elegir de qué se examina (todo mezclado, un grupo concreto o solo la prioridad A).
+  function pintarExamen() {
+    const sel = $("examen-grupo");
+    const previo = sel.value;
+    sel.textContent = "";
+    const opt = (valor, texto) => { const o = document.createElement("option"); o.value = valor; o.textContent = texto; sel.appendChild(o); };
+    opt("", "Todo mezclado (" + tarjetas.length + ")");
+    const secciones = new Map();
+    tarjetas.forEach((c) => { const t = seccionDe(c); secciones.set(t, (secciones.get(t) || 0) + 1); });
+    Array.from(secciones.keys()).sort((a, b) => a.localeCompare(b, "es")).forEach((t) => opt("g:" + t, t + " (" + secciones.get(t) + ")"));
+    const na = tarjetas.filter((c) => c.prioridad === "A").length;
+    if (na) opt("p:A", "Solo prioridad A (" + na + ")");
+    if (Array.from(sel.options).some((o) => o.value === previo)) sel.value = previo;
+  }
+  function poolExamen() {
+    const v = $("examen-grupo").value || "";
+    if (v.slice(0, 2) === "p:") return tarjetas.filter((c) => c.prioridad === v.slice(2)).map((c) => c.id);
+    if (v.slice(0, 2) === "g:") { const g = v.slice(2); return tarjetas.filter((c) => seccionDe(c) === g).map((c) => c.id); }
+    return tarjetas.map((c) => c.id);
   }
 
   // ---------- sesión ----------
@@ -707,7 +765,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (!ids.length) return;
     ses = {
       n, modo, pool: ids.slice(), orden: modo === "repaso" ? barajar(ids) : null, restantes: [],
-      historial: [], resultados: [], actual: null, siguiente: null,
+      historial: [], resultados: [], actual: null, siguiente: null, img: null,
       intentos: 0, pistas: 0, usos: [], respuestas: [], fase: "preguntar", revelada: 0
     };
     ses.actual = elegir();
@@ -716,14 +774,16 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     pintarPregunta();
     enfocarRespuesta();
   }
-  function precargar(id) { const c = porId.get(id); if (c) { const im = new Image(); im.src = c.imagen; } }
-  function ponerImagen(c, revelada) {
-    const img = $("pieza");
+  function precargar(id) { const c = porId.get(id); if (c) c.imagenes.forEach((s) => { const im = new Image(); im.src = s; }); }
+  // Varias fotos por muestra: en cada diapositiva sale una al azar (la primera es la de las miniaturas).
+  function imagenSlide(c) { return c.imagenes[Math.floor(Math.random() * c.imagenes.length)]; }
+  function ponerImagen(c, revelada, src) {
+    const img = $("pieza"), url = src || c.imagen;
     img.alt = revelada ? c.nombre : "Muestra que tienes que identificar";
     $("error-img").hidden = true;
-    if (img.getAttribute("src") !== c.imagen) {
+    if (img.getAttribute("src") !== url) {
       img.classList.remove("lista");
-      img.src = c.imagen;
+      img.src = url;
       if (img.complete && img.naturalWidth) requestAnimationFrame(() => img.classList.add("lista"));
     }
   }
@@ -758,7 +818,8 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     pintarContador();
     $("progreso").style.width = ((ses.historial.length - 1) / ses.n) * 100 + "%";
     app.classList.remove("con-ficha");
-    ponerImagen(c, false);
+    ses.img = imagenSlide(c);
+    ponerImagen(c, false, ses.img);
     $("ficha").hidden = true;
     $("preguntar").hidden = false;
     $("respuesta").value = "";
@@ -841,7 +902,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (r.pistas) notas.push(r.pistas === 1 ? "Pediste 1 pista." : "Pediste " + r.pistas + " pistas.");
     $("f-respuestas").hidden = !notas.length;
     $("f-respuestas").textContent = notas.join(" ");
-    pintarCredito($("f-credito"), c);
+    pintarCredito($("f-credito"), c, ses.img);
     pintarDatos($("f-datos"), c);
     const nv = $("f-nivel");
     nv.textContent = "";
@@ -851,7 +912,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     $("preguntar").hidden = true;
     $("ficha").hidden = false;
     app.classList.add("con-ficha");
-    ponerImagen(c, true);
+    ponerImagen(c, true, ses.img);
     $("progreso").style.width = (ses.historial.length / ses.n) * 100 + "%";
     $("respuesta").blur();
     $("siguiente").focus({ preventScroll: true });
@@ -983,44 +1044,97 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const enumerar = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1]);
 
   // ---------- la colección: todas las muestras, por grupos, con su ficha ----------
-  const GRUPOS = [
-    ["ignea", "Rocas ígneas"], ["sedimentaria", "Rocas sedimentarias"], ["metamorfica", "Rocas metamórficas"], ["roca", "Otras rocas"],
-    ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"], ["otra", "Otras muestras"]
+  // Sección de la colección: los tipos con reino/grupo/orden se agrupan por «reino · grupo · orden/familia»
+  // (en orden alfabético); los geológicos, por su tipo (las rocas, por su origen).
+  const GEO_TITULO = {
+    "mineral": "Minerales", "fosil": "Fósiles", "estructura-geologica": "Estructuras geológicas", "espacio": "Espacio",
+    "ser-vivo": "Seres vivos", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes", "animal": "Animales", "histologia": "Histología"
+  };
+  const ROCA_TITULO = { ignea: "Rocas ígneas", sedimentaria: "Rocas sedimentarias", metamorfica: "Rocas metamórficas", roca: "Otras rocas" };
+  function seccionDe(c) {
+    const niveles = [c.reino, c.filo, c.orden].filter(Boolean);
+    if (niveles.length) return niveles.join(" · ");
+    if (c.tipo === "roca") return ROCA_TITULO[c.grupo] || "Otras rocas";
+    return GEO_TITULO[c.tipo] || "Otras muestras";
+  }
+  const FILTROS = [
+    ["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"],
+    ["estructura-geologica", "Estructuras"], ["espacio", "Espacio"], ["planta", "Plantas"],
+    ["hongo-liquen", "Hongos y líquenes"], ["animal", "Animales"], ["histologia", "Histología"], ["ser-vivo", "Seres vivos"]
   ];
-  const FILTROS = [["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"]];
-  const NOMBRES_TIPO = [["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"], ["ser-vivo", "ser vivo", "seres vivos"]];
-  const col = { tipo: "", q: "", lista: [], pos: 0, scroll: 0 };
+  const NOMBRES_TIPO = [
+    ["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"],
+    ["estructura-geologica", "estructura geológica", "estructuras geológicas"], ["espacio", "objeto del espacio", "objetos del espacio"],
+    ["planta", "planta", "plantas"], ["hongo-liquen", "hongo o liquen", "hongos y líquenes"],
+    ["animal", "animal", "animales"], ["histologia", "corte histológico", "cortes histológicos"], ["ser-vivo", "ser vivo", "seres vivos"]
+  ];
+  const col = { tipo: "", prioridad: "", filo: "", comunidad: "", q: "", lista: [], pos: 0, scroll: 0 };
   const cuantas = (tipo) => tarjetas.filter((c) => c.tipo === tipo).length;
+  function nuevaFila(caja, etiqueta) {
+    const fila = document.createElement("div"); fila.className = "filtro-fila";
+    const et = document.createElement("span"); et.className = "filtro-etiqueta"; et.textContent = etiqueta;
+    fila.appendChild(et); caja.appendChild(fila); return fila;
+  }
+  function nuevoChip(fila, campo, valor, nombre, k, activo, tipo) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip";
+    b.dataset.filtro = campo; b.dataset.valor = valor;
+    if (tipo) b.dataset.tipo = valor;
+    b.setAttribute("aria-pressed", String(activo));
+    b.textContent = nombre;
+    const s = document.createElement("span"); s.textContent = k; b.appendChild(s);
+    fila.appendChild(b);
+  }
   function abrirColeccion() {
-    col.tipo = ""; col.q = ""; $("c-buscar").value = "";
+    col.tipo = ""; col.prioridad = ""; col.filo = ""; col.comunidad = ""; col.q = ""; $("c-buscar").value = "";
     const n = tarjetas.length;
     const partes = NOMBRES_TIPO.map(([t, uno, varios]) => { const k = cuantas(t); return k ? k + " " + (k === 1 ? uno : varios) : ""; }).filter(Boolean);
     $("c-nota").textContent = !n ? "Todavía no hay muestras en la colección."
       : n + (n === 1 ? " muestra" : " muestras") + (partes.length ? ": " + enumerar(partes) : "") + ". Toca una para ver su ficha.";
     const caja = $("c-filtros");
     caja.textContent = "";
+    const fTipo = nuevaFila(caja, "Colección");
     FILTROS.forEach(([tipo, nombre]) => {
       const k = tipo ? cuantas(tipo) : n;
       if (tipo && !k) return;
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "chip"; b.dataset.tipo = tipo;
-      b.setAttribute("aria-pressed", String(tipo === col.tipo));
-      b.textContent = nombre;
-      const s = document.createElement("span"); s.textContent = k; b.appendChild(s);
-      caja.appendChild(b);
+      nuevoChip(fTipo, "tipo", tipo, nombre, k, tipo === col.tipo, true);
     });
+    const prios = ["A", "B", "C"].filter((p) => tarjetas.some((c) => c.prioridad === p));
+    if (prios.length) {
+      const f = nuevaFila(caja, "Prioridad");
+      nuevoChip(f, "prioridad", "", "Todas", n, col.prioridad === "", false);
+      prios.forEach((p) => nuevoChip(f, "prioridad", p, "Prioridad " + p, tarjetas.filter((c) => c.prioridad === p).length, p === col.prioridad, false));
+    }
+    const filos = Array.from(new Set(tarjetas.map((c) => c.filo).filter(Boolean))).sort((a, b) => a.localeCompare(b, "es"));
+    if (filos.length) {
+      const f = nuevaFila(caja, "Grupo");
+      nuevoChip(f, "filo", "", "Todos", n, col.filo === "", false);
+      filos.forEach((g) => nuevoChip(f, "filo", g, g, tarjetas.filter((c) => c.filo === g).length, g === col.filo, false));
+    }
+    const coms = Array.from(new Set(tarjetas.flatMap((c) => c.comunidades))).sort((a, b) => a.localeCompare(b, "es"));
+    if (coms.length) {
+      const f = nuevaFila(caja, "Comunidad");
+      nuevoChip(f, "comunidad", "", "Todas", n, col.comunidad === "", false);
+      coms.forEach((g) => nuevoChip(f, "comunidad", g, g, tarjetas.filter((c) => c.comunidades.includes(g)).length, g === col.comunidad, false));
+    }
     pintarGrupos();
     mostrar("coleccion", "c-titulo");
   }
   function pintarGrupos() {
     const q = norm(col.q);
-    const visibles = tarjetas.filter((c) => (!col.tipo || c.tipo === col.tipo) && (!q || [c.nombre].concat(c.alternativas).some((x) => norm(x).includes(q))));
+    const visibles = tarjetas.filter((c) =>
+      (!col.tipo || c.tipo === col.tipo) &&
+      (!col.prioridad || c.prioridad === col.prioridad) &&
+      (!col.filo || c.filo === col.filo) &&
+      (!col.comunidad || c.comunidades.includes(col.comunidad)) &&
+      (!q || [c.nombre].concat(c.alternativas).some((x) => norm(x).includes(q))));
     const cont = $("c-grupos");
     cont.textContent = "";
     col.lista = [];
-    GRUPOS.forEach(([clave, titulo]) => {
-      const items = visibles.filter((c) => c.grupo === clave).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
-      if (!items.length) return;
+    const porSeccion = new Map();
+    visibles.forEach((c) => { const t = seccionDe(c); if (!porSeccion.has(t)) porSeccion.set(t, []); porSeccion.get(t).push(c); });
+    Array.from(porSeccion.keys()).sort((a, b) => a.localeCompare(b, "es")).forEach((titulo) => {
+      const items = porSeccion.get(titulo).slice().sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
       const sec = document.createElement("section"); sec.className = "grupo";
       const h = document.createElement("h3"); h.className = "grupo-titulo"; h.textContent = titulo;
       const s = document.createElement("span"); s.textContent = items.length; h.appendChild(s);
@@ -1067,10 +1181,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     $("m-coleccion").textContent = c.tipo ? TIPOS[c.tipo].coleccion : (DECK.titulo || "Colección");
     $("m-inv").textContent = "Inv. " + String(c.inv).padStart(3, "0");
     $("m-nombre").textContent = c.nombre;
+    $("m-cientifico").hidden = !c.cientifico;
+    $("m-cientifico").textContent = c.cientifico ? "Nombre científico: " + c.cientifico + "." : "";
     const otros = otrosNombres(c);
     $("m-alternativas").hidden = !otros.length;
     $("m-alternativas").textContent = otros.length ? "Otros nombres: " + enumerar(otros) + "." : "";
-    pintarCredito($("m-credito"), c);
+    pintarCredito($("m-credito"), c, c.imagen);
     pintarDatos($("m-datos"), c);
     pintarEstadoMuestra(c);
     $("m-anterior").disabled = $("m-siguiente").disabled = col.lista.length < 2;
@@ -1232,7 +1348,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   }
 
   // ---------- eventos ----------
-  document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, tarjetas.map((c) => c.id), "normal")));
+  document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, poolExamen(), "normal")));
   $("ir-estadisticas").addEventListener("click", abrirEstadisticas);
   $("preguntar").addEventListener("submit", comprobar);
   $("respuesta").addEventListener("input", () => { if ($("mensaje").classList.contains("aviso")) decir(""); });
@@ -1246,8 +1362,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   $("c-filtros").addEventListener("click", (e) => {
     const b = e.target.closest(".chip");
     if (!b) return;
-    col.tipo = b.dataset.tipo;
-    document.querySelectorAll("#c-filtros .chip").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const campo = b.dataset.filtro || "tipo";
+    col[campo] = b.dataset.valor;
+    document.querySelectorAll("#c-filtros .chip[data-filtro=\"" + campo + "\"]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     pintarGrupos();
   });
   $("c-buscar").addEventListener("input", () => { col.q = $("c-buscar").value; pintarGrupos(); });

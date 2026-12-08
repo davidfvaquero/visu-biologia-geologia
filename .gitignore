@@ -5,3 +5,6 @@
 /check_*.py
 /add_*.py
 claude/visus-fuentes/
+
+# caches de Python de las herramientas
+__pycache__/
