@@ -1,0 +1,43 @@
+[
+  {
+    "id": "lava-cordada",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/lava-cordada-1.webp", "img/lava-cordada-2.webp", "img/lava-cordada-3.webp"],
+    "nombre": "Lava cordada",
+    "alternativas": ["Pahoehoe"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "pistas": [
+      "Superficie volcánica arrugada en pliegues y cordones redondeados, como cuerdas.",
+      "Se forma cuando una colada muy fluida arruga su costra al fluir y enfriarse."
+    ],
+    "info": [
+      "Estructura superficial de las coladas volcánicas (tipo de lava fluida).",
+      "Al correr la colada, la capa superficial ya solidificada se arruga y se pliega en cordones.",
+      "Superficie lisa con cordones, arrugas y pliegues redondeados, como cuerdas.",
+      "Se distingue de la lava escoriácea (aa), rugosa y con bloques sueltos.",
+      "En España: coladas basálticas de los volcanes de La Palma y El Hierro (Canarias).",
+      "Indica lavas muy fluidas y pobres en gas, de erupciones tranquilas."
+    ]
+  },
+  {
+    "id": "circo-glaciar",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/circo-glaciar-1.webp", "img/circo-glaciar-2.webp", "img/circo-glaciar-3.webp"],
+    "nombre": "Circo glaciar",
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "pistas": [
+      "Anfiteatro de paredes escarpadas al pie de una montaña, con fondo plano y un lago.",
+      "Lo excavó el hielo de una lengua antigua; es típico de la alta montaña."
+    ],
+    "info": [
+      "Forma de erosión glaciar (modelado de alta montaña).",
+      "El hielo de una lengua glaciar excava una depresión semicircular al arrancar la roca.",
+      "Anfiteatro de paredes escarpadas con fondo plano, a menudo ocupado por un lago (ibón).",
+      "Se distingue del valle en U (artesa, alargado) y de los barrancos (erosión fluvial).",
+      "En España: los del Pirineo aragonés y catalán (ibones) y de los Picos de Europa.",
+      "Testimonia la presencia de glaciares durante las glaciaciones cuaternarias."
+    ]
+  }
+]

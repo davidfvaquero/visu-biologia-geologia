@@ -1,0 +1,163 @@
+[
+  {
+    "id": "malaquita",
+    "tipo": "mineral",
+    "imagenes": ["img/malaquita-1.webp", "img/malaquita-2.webp", "img/malaquita-3.webp"],
+    "nombre": "Malaquita",
+    "prioridad": "A",
+    "comunidades": ["Andalucía", "Galicia"],
+    "pistas": [
+      "Mineral verde de brillo sedoso que tapiza las rocas en bolitas o costras redondeadas.",
+      "Piedra verde que da efervescencia con los ácidos; aparece donde se alteran los minerales de cobre."
+    ],
+    "info": [
+      "Carbonato de cobre hidratado, Cu2CO3(OH)2; clase de los carbonatos.",
+      "Cristales monoclínicos finos y aciculares; suele formar agregados botrioidales o fibrosos.",
+      "Verde vivo; brillo sedoso o adamantino; dureza 3,5–4; raya verde clara; efervesce con ácidos.",
+      "Se distingue de la azurita (azul) y de la crisocola por su intenso color verde y su raya verde.",
+      "Mineral secundario: se forma en la zona de oxidación de los yacimientos de cobre.",
+      "Mena secundaria de cobre; buenos ejemplares en el Congo, Tsumeb (Namibia) y los Urales."
+    ]
+  },
+  {
+    "id": "celestina",
+    "tipo": "mineral",
+    "imagenes": ["img/celestina-1.webp", "img/celestina-2.webp", "img/celestina-3.webp"],
+    "nombre": "Celestina",
+    "prioridad": "A",
+    "comunidades": ["Andalucía", "Cantabria"],
+    "pistas": [
+      "Cristales azulados pálidos y pesados que tapizan geodas, a menudo junto al azufre.",
+      "Da color rojo a la llama; es un sulfato de un metal poco común, usado en pantallas y señales."
+    ],
+    "info": [
+      "Sulfato de estroncio, SrSO4; clase de los sulfatos.",
+      "Cristales rómbicos tabulares o prismáticos; también masiva o fibrosa, en geodas.",
+      "Incolora o azulada; brillo vítreo; dureza 3–3,5; densidad alta (3,9–4,0); colora la llama de rojo.",
+      "Se distingue de la baritina y del yeso por su tinte azul pálido y su peso (lleva estroncio).",
+      "De origen sedimentario-evaporítico: precipita junto a yeso, halita y azufre; también en filones.",
+      "Mena de estroncio (fuegos artificiales, imanes); en Madagascar, Sicilia y Montevive (Granada)."
+    ]
+  },
+  {
+    "id": "fluorita",
+    "tipo": "mineral",
+    "imagenes": ["img/fluorita-1.webp", "img/fluorita-2.webp", "img/fluorita-3.webp"],
+    "nombre": "Fluorita",
+    "prioridad": "A",
+    "comunidades": ["Andalucía", "Galicia"],
+    "pistas": [
+      "Cristales cúbicos de colores vivos que a veces brillan con luz ultravioleta.",
+      "Se parte en trozos con forma de doble pirámide; es el mineral de un elemento que llevan las pastas de dientes."
+    ],
+    "info": [
+      "Fluoruro de calcio, CaF2; clase de los haluros.",
+      "Cristales cúbicos, a veces octaédricos, con exfoliación perfecta en octaedros.",
+      "Muy variada de color (verde, violeta, azul, amarilla); dureza 4; a menudo fluorescente con luz UV.",
+      "Se distingue de la calcita y del cuarzo por su dureza 4 y su exfoliación en octaedros.",
+      "De origen hidrotermal: rellena filones y cavidades con galena, blenda y baritina.",
+      "Fuente de flúor, fundente en siderurgia y vidrio; se talla como gema; en Asturias (La Collada, Berbes)."
+    ]
+  },
+  {
+    "id": "hematites",
+    "tipo": "mineral",
+    "imagenes": ["img/hematites-1.webp", "img/hematites-2.webp", "img/hematites-3.webp"],
+    "nombre": "Hematites",
+    "alternativas": ["Oligisto", "Especularita"],
+    "prioridad": "A",
+    "comunidades": ["Andalucía", "Galicia"],
+    "pistas": [
+      "Mineral oscuro, a veces en bolitas brillantes, que deja una raya roja al rozarlo.",
+      "Su raya es roja y no atrae al imán; es la mena principal de un metal muy usado en construcción."
+    ],
+    "info": [
+      "Óxido de hierro, Fe2O3; clase de los óxidos.",
+      "Cristales romboédricos (especularita); también masiva, botrioidal u oolítica.",
+      "Gris metálico a rojo oscuro; brillo metálico; dureza 5–6,5; raya roja.",
+      "Se distingue de la magnetita por su raya roja y por no ser magnética.",
+      "Se forma en ambientes sedimentarios (hierro bandeado), hidrotermales y metamórficos.",
+      "Principal mena de hierro; se usa también como pigmento rojo (ocre)."
+    ]
+  },
+  {
+    "id": "lepidolita",
+    "tipo": "mineral",
+    "imagenes": ["img/lepidolita-1.webp", "img/lepidolita-2.webp", "img/lepidolita-3.webp"],
+    "nombre": "Lepidolita",
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "pistas": [
+      "Mineral de color lila que se separa en láminas finas y brillantes, típico de las pegmatitas.",
+      "De él se extrae el metal ligero de las baterías; su color lo distingue de las demás micas."
+    ],
+    "info": [
+      "Mica lilinífera: filosilicato de litio y aluminio, K(Li,Al)3(Al,Si)4O10(F,OH)2.",
+      "Masas escamosas y hojosas, de color lila o rosado.",
+      "Exfoliación basal perfecta en láminas finas y flexibles; brillo perlado; dureza 2,5–4.",
+      "Se distingue de la moscovita y de la biotita por su color lila o rosado.",
+      "Se forma en pegmatitas, junto al cuarzo, feldespato y turmalina.",
+      "Mena de litio (baterías y vidrios); también se colecciona por su color."
+    ]
+  },
+  {
+    "id": "estaurolita",
+    "tipo": "mineral",
+    "imagenes": ["img/estaurolita-1.webp", "img/estaurolita-2.webp", "img/estaurolita-3.webp"],
+    "nombre": "Estaurolita",
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Mineral pardo que forma cristales en forma de aspa dentro de rocas metamórficas.",
+      "Es un silicato duro y sin exfoliación que aparece en esquistos, a menudo maclado en cruz."
+    ],
+    "info": [
+      "Nesosilicato de hierro y aluminio; clase de los silicatos.",
+      "Cristales prismáticos, a menudo maclados en aspa (cruz de San Andrés).",
+      "Pardo rojizo a pardo oscuro; brillo vítreo a resinoso; dureza 7–7,5.",
+      "Sus maclas en aspa, casi únicas, la distinguen de la andalucita y del granate.",
+      "Mineral metamórfico: se forma en esquistos por metamorfismo regional.",
+      "Sin uso industrial; es un buen indicador de metamorfismo y se busca por sus maclas."
+    ]
+  },
+  {
+    "id": "goethita",
+    "tipo": "mineral",
+    "imagenes": ["img/goethita-1.webp", "img/goethita-2.webp", "img/goethita-3.webp"],
+    "nombre": "Goethita",
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Mineral terroso pardo o negruzco, a veces en bolitas, típico de zonas oxidadas.",
+      "Su raya es parda-amarilla; es un hidróxido de hierro, base de la limonita y de los ocres."
+    ],
+    "info": [
+      "Hidróxido de hierro, FeO(OH); clase de los óxidos-hidróxidos.",
+      "Masiva, terrosa o botrioidal; también en cristales aciculares.",
+      "Pardo a negro; raya parda-amarilla; brillo mate o sedoso; dureza 5–5,5.",
+      "Se distingue de la hematites (raya roja) por su raya parda-amarilla.",
+      "Mineral de alteración: se forma al oxidarse otros minerales de hierro; también sedimentario.",
+      "Mena de hierro y pigmento ocre; es el componente principal de la limonita."
+    ]
+  },
+  {
+    "id": "pirolusita",
+    "tipo": "mineral",
+    "imagenes": ["img/pirolusita-1.webp", "img/pirolusita-2.webp", "img/pirolusita-3.webp"],
+    "nombre": "Pirolusita",
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Mineral negro terroso o en ramificaciones de árbol (dendritas) sobre las rocas.",
+      "Su raya es negra; es la mena principal de un metal usado en aceros, pilas y vidrios."
+    ],
+    "info": [
+      "Óxido de manganeso, MnO2; clase de los óxidos.",
+      "Masiva, terrosa o botrioidal; también en cristales prismáticos.",
+      "Negra; raya negra; brillo metálico a mate; dureza 2 (terrosa) a 6,5 (cristales).",
+      "Muy blanda en su forma terrosa; su raya negra y sus dendritas la distinguen.",
+      "De origen sedimentario e hidrotermal; forma dendritas y nódulos en las rocas.",
+      "Mena principal de manganeso (pilas, acero, vidrio); da el negro a muchos pigmentos."
+    ]
+  }
+]

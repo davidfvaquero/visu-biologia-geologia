@@ -323,3 +323,168 @@
 - **Descartes**: 3 fotos iniciales rechazadas por salir con manos/dedos (fistulina-hepatica, lepista-nuda) o con regla de escala y fondo de estudio (taxus-baccata, sustituida); 1 foto de Dictyota no descargó (429 de Commons) y se sustituyó.
 - **Fuente de fotos**: Wikimedia Commons (11 muestras) e iNaturalist CC0/CC BY (7 + varias sustituidas).
 - **Dudas**: los datos de las fichas están tomados de fuentes estándar (Flora Iberica, Wikipedia/Wikispecies, WoRMS/AlgaeBase); revisar la ortografía del nombre científico antes del modo examen.
+
+
+## Geología: Minerales, Rocas, Estructuras geológicas, Espacio y Fósiles (14 muestras, lote 1)
+
+### G1. malaquita
+- **ID**: malaquita | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Andalucía, Galicia
+- **Fotos**:
+  - malaquita-1.webp — TheFurther21, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Botryoidal_malachite_01.jpg
+  - malaquita-2.webp — Luc Viatour, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Malachite_Congo_2_Luc_Viatour.jpg
+  - malaquita-3.webp — JJ Harrison, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg
+- **Fuentes ficha**: Wikipedia (Malachite); Mindat; conocimientos estándar de mineralogía
+- **Dudas**: foto-3 algo oscura pero legible; se descartaron fotos con moneda de escala.
+
+### G2. celestina
+- **ID**: celestina | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Andalucía, Cantabria
+- **Fotos**:
+  - celestina-1.webp — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Celestine_-_Sakoany_deposit,_Katsepy,_Mitsinjo,_Boeny,_Madagascar.jpg
+  - celestina-2.webp — Didier Descouens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CelestineTunisie.jpg
+  - celestina-3.webp — Ji-Elle, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:C%C3%A9lestine-Vall%C3%A9e_de_la_Sofia_(Madagascar).jpg
+- **Fuentes ficha**: Wikipedia (Celestine); Mindat; IGME (Montevive, Granada)
+- **Dudas**: ninguna.
+
+### G3. fluorita
+- **ID**: fluorita | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Andalucía, Galicia
+- **Fotos**:
+  - fluorita-1.webp — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fluorite_-_Diana_Maria_mine,_Rogerley_quarry,_Stanhope,_County_Durham,_England.jpg
+  - fluorita-2.webp — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fluorite,_Oltschi-Alp,_Brienzwiler,_Berner_Oberland,_Switzerland-8783.jpg
+  - fluorita-3.webp — Didier Descouens, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fluorine_MHNT.MIN.2010.16.1.jpg
+- **Fuentes ficha**: Wikipedia (Fluorite); Mindat; IGME (La Collada, Berbes)
+- **Dudas**: había ya un `img/fluorita.webp` de prueba (Lavinsky) que no se usa en la ficha nueva.
+
+### G4. hematites
+- **ID**: hematites | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Andalucía, Galicia
+- **Fotos**:
+  - hematites-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hematite_(Florence_Mine,_near_Egremont,_England).jpg
+  - hematites-2.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hematite_(Cavradi_Gorge,_Switzerland)_3.jpg
+  - hematites-3.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hematite_(Cavradi_Gorge,_Switzerland)_5.jpg
+- **Fuentes ficha**: Wikipedia (Hematite); Mindat
+- **Dudas**: ninguna.
+
+### G5. lepidolita
+- **ID**: lepidolita | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - lepidolita-1.webp — Zbynek Burival, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lepidolite_(trilithionite)_from_Ro%C5%BEn%C3%A1,_Czech_Republic.jpg
+  - lepidolita-2.webp — Zbynek Burival, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lepidolite_from_Rozna_Czech_Republic.jpg
+  - lepidolita-3.webp — Ra'ike, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg
+- **Fuentes ficha**: Wikipedia (Lepidolite); Mindat
+- **Dudas**: ninguna.
+
+### G6. estaurolita
+- **ID**: estaurolita | **Tipo**: mineral
+- **Prioridad**: A
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - estaurolita-1.webp — Zbynek Burival, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Staurolite-ostruzna-czech-republic.jpg
+  - estaurolita-2.webp — «384», CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Staurolite_specimen.jpg
+  - estaurolita-3.webp — Dexter Perkins, CC0, https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_261).jpg
+- **Fuentes ficha**: Wikipedia (Staurolite); Mindat
+- **Dudas**: foto-3 son varios cristallitos sueltos; sirve de apoyo. Se descartó la foto de museo con etiqueta.
+
+### G7. porfido
+- **ID**: porfido | **Tipo**: roca (ígnea)
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - porfido-1.webp — James St. John, CC BY 2.0, https://commons.wikimedia.org/wiki/File:%22Imperial_Porphyry%22_-_porphyritic_metadacite_to_porphyritic_meta-andesite_(Dokhan_Volcanics,_Neoproterozoic,_~593-602_Ma;_Mons_Porphyrites,_Red_Sea_Mountains,_Egypt)_2_(30040632451).jpg
+  - porfido-2.webp — Joseph H. Hartman, CC0, https://commons.wikimedia.org/wiki/File:Rhyolite_Porphyry_(GeoDIL_number_-_53).jpg
+- **Fuentes ficha**: Wikipedia (Pórfido); conocimientos estándar de petrología
+- **Dudas**: **solo 2 fotos**: se descartó porfido-3 (traquita pórfida) porque al quitar el fondo quedó muy desvaída y no se reconocía. Varias fotos clásicas de pórfido (Älvdalen, Särna) llevaban regla de escala y se descartaron.
+
+### G8. lava-cordada
+- **ID**: lava-cordada | **Tipo**: estructura-geologica
+- **Prioridad**: A
+- **Comunidades**: Galicia
+- **Fotos**:
+  - lava-cordada-1.webp — Brocken Inaglory, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_Lava_flow.JPG
+  - lava-cordada-2.webp — Frank Schulenburg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kalapana_Lava_Field,_Big_Island_(facing_East).jpg
+  - lava-cordada-3.webp — Hawaii Volcano Observatory (USGS), Public domain, https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg
+- **Fuentes ficha**: Wikipedia (Lava cordada, Pahoehoe); USGS
+- **Dudas**: ninguna (paisaje, se conserva el fondo).
+
+### G9. goethita
+- **ID**: goethita | **Tipo**: mineral
+- **Prioridad**: B (completó el lote: pocas A en Geología)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - goethita-1.webp — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Goethite_-_University_of_Arizona_Mineral_Museum_-_University_of_Arizona_-_Tucson,_AZ_-_DSC08554.jpg
+  - goethita-2.webp — Chris857, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Goethite_(A.E._Seaman_Mineral_Museum).jpg
+  - goethita-3.webp — Didier Descouens, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg
+- **Fuentes ficha**: Wikipedia (Goethite); Mindat
+- **Dudas**: ninguna.
+
+### G10. pirolusita
+- **ID**: pirolusita | **Tipo**: mineral
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - pirolusita-1.webp — Shannon Heinle, CC0, https://commons.wikimedia.org/wiki/File:Pyrolusite_(GeoDIL_number_-_36).jpg
+  - pirolusita-2.webp — Jon Zander (Digon3), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pyrolusite_Mineral_with_Dendrite_Macro.JPG
+  - pirolusita-3.webp — Aram Dulyan, Public domain, https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg
+- **Fuentes ficha**: Wikipedia (Pyrolusite); Mindat
+- **Dudas**: se descartaron las 4 fotos USGS de pirolusita por salir con un bolígrafo rojo de escala.
+
+### G11. gryphaea
+- **ID**: gryphaea | **Tipo**: fosil
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Andalucía
+- **Fotos**:
+  - gryphaea-1.webp — H. Zell, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gryphaea_arcuata_01.jpg
+  - gryphaea-2.webp — Hallettx, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gryphaea_Fossil.jpg
+  - gryphaea-3.webp — Kevin Walsh, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Gryphaea_fossil.jpg
+- **Fuentes ficha**: Wikipedia (Gryphaea); Mindat
+- **Dudas**: se descartaron varias fotos con moneda o con cartel de museo (Gryphaea sp. 1/3/4/9).
+
+### G12. circo-glaciar
+- **ID**: circo-glaciar | **Tipo**: estructura-geologica
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Galicia
+- **Fotos**:
+  - circo-glaciar-1.webp — Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mountain_lake,_Mylgval_mountain_cirque,_Western_Caucasus.jpg
+  - circo-glaciar-2.webp — Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Zagedan_Lakes,_Mountain_cirque,_Caucasus_Mountains.jpg
+  - circo-glaciar-3.webp — Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Zagedan_Ridge,_Zagedan_Valley,_Caucasus_Mountains,_Karachay-Cherkessia.jpg
+- **Fuentes ficha**: Wikipedia (Circo glaciar); IGME
+- **Dudas**: las fotos son circos del Cáucaso (con lago/ibón); no se encontró una limpia de un circo español.
+
+### G13. cumulo
+- **ID**: cumulo | **Tipo**: espacio
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Galicia
+- **Fotos**:
+  - cumulo-1.webp — ESA/Hubble & NASA, CC BY 4.0, https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg
+  - cumulo-2.webp — ESA/Hubble & NASA, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg
+  - cumulo-3.webp — NASA/Hubble Heritage Team, Public domain, https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg
+- **Fuentes ficha**: Wikipedia (Cúmulo globular); ESA/Hubble
+- **Dudas**: **nombre genérico** «cúmulo» de la lista; se ha titulado «Cúmulo globular» (las fotos son de cúmulos globulares). Se bajaron a 500–620 px porque las imágenes de campo de estrellas no bajaban de 90 KB a 800 px.
+
+### G14. spirograptus
+- **ID**: spirograptus | **Tipo**: fosil
+- **Prioridad**: A
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - spirograptus.webp — Wlodzimierz, Public domain, https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg
+- **Fuentes ficha**: Wikipedia (Graptolithina / Spirograptus); Mindat
+- **Dudas**: **solo 1 foto**: casi todas las fotos de graptolitos de Commons llevan moneda o barra de escala. Se conservó la única limpia. En esta muestra la foto es del ejemplar aún en su roca (fondo no quitado: rembg no aislaba nada).
+
+## Resumen Geología (lote 1)
+- **Total muestras**: 14 (8 minerales, 1 roca, 2 estructuras, 1 espacio, 2 fósiles).
+- **Prioridad A**: 9 (malaquita, celestina, fluorita, hematites, lepidolita, estaurolita, porfido, lava-cordada, spirograptus).
+- **Prioridad B (para completar hasta ~14, al haber solo 9 A en estos grupos)**: 5 (goethita, pirolusita, gryphaea, circo-glaciar, cumulo).
+- **Total fotos**: 41.
+- **Muestras con 1 sola foto**: spirograptus (graptolitos de Commons casi siempre con escala/moneda).
+- **Muestras con 2 fotos**: porfido (descartada la 3ª por quedar desvaída).
+- **Descartes**: porfido-3 (desvaída tras quitar fondo); en porfido, fotos con regla (Älvdalen, Särna); en pirolusita, 4 fotos USGS con bolígrafo rojo; en gryphaea, varias con moneda o cartel; en malaquita, 2 con moneda; en hematites, 1 con moneda; en estaurolita, 1 de museo con etiqueta; en fluorita, 1 de museo con cartel.
+- **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
+- **Dudas**: el nombre del cúmulo («cumulo») era genérico y se ha concretado en «Cúmulo globular»; revisar ortografía y nombres antes del modo examen.

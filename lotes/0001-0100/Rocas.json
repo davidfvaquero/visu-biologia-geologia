@@ -1,0 +1,23 @@
+[
+  {
+    "id": "porfido",
+    "tipo": "roca",
+    "imagenes": ["img/porfido-1.webp", "img/porfido-2.webp"],
+    "nombre": "Pórfido",
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca ígnea con cristales grandes, visibles a simple vista, sobre una pasta fina.",
+      "Se forma en dos etapas: los cristales crecen despacio y luego la pasta se enfría de golpe."
+    ],
+    "info": [
+      "Roca ígnea (volcánica o subvolcánica) con textura porfídica.",
+      "Matriz microcristalina con fenocristales de feldespato y, a veces, cuarzo.",
+      "Textura porfídica: cristales grandes (fenocristales) sobre un fondo fino.",
+      "Se forma en dos etapas: cristalización lenta en profundidad y enfriamiento rápido al subir.",
+      "Se distingue del granito (todo cristales gruesos) por su matriz fina o vítrea.",
+      "Usada como árido y piedra decorativa; el pórfido rojo imperial se explotó en Egipto."
+    ]
+  }
+]

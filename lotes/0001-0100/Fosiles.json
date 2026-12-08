@@ -1,0 +1,44 @@
+[
+  {
+    "id": "spirograptus",
+    "tipo": "fosil",
+    "imagen": "img/spirograptus.webp",
+    "nombre": "Spirograptus",
+    "alternativas": ["Graptolito"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Fósil en forma de espiral con bordes aserrados, aplastado en pizarras oscuras.",
+      "Colonia marina flotante del Silúrico; sirve para datar esas rocas."
+    ],
+    "info": [
+      "Graptolito: hemicordado colonial marino, del grupo de los graptolitos.",
+      "Silúrico (unos 430 millones de años).",
+      "Colonia enrollada en espiral, con hileras de tecas aserradas en una banda.",
+      "Se distingue de otros graptolitos de varilla (Monograptus) por su forma en espiral.",
+      "Vivía flotando en mares abiertos; se conserva aplastado en pizarras.",
+      "Fósil-guía del Silúrico: sirve para datar las rocas."
+    ]
+  },
+  {
+    "id": "gryphaea",
+    "tipo": "fosil",
+    "imagenes": ["img/gryphaea-1.webp", "img/gryphaea-2.webp", "img/gryphaea-3.webp"],
+    "nombre": "Gryphaea",
+    "alternativas": ["Ostra del diablo"],
+    "prioridad": "B",
+    "comunidades": ["Andalucía"],
+    "pistas": [
+      "Fósil marino con una valva gruesa y muy curvada, como un cuerno enrollado.",
+      "Bivalvo del Jurásico recostado en el fondo; su valva curvada se llama «copa del demonio»."
+    ],
+    "info": [
+      "Bivalvo (ostra fósil) del grupo de los moluscos.",
+      "Jurásico (unos 200–145 millones de años).",
+      "Valva izquierda grande y gruesa, curvada como un cuerno; la derecha, plana, hace de tapa.",
+      "Su fuerte curvatura la distingue de Ostrea (más plana) y de otros bivalvos.",
+      "Vivía en fondos marinos someros, recostada sobre el sustrato.",
+      "Fósil-guía del Jurásico (Lías); se la llama «ostra del diablo» por su forma."
+    ]
+  }
+]

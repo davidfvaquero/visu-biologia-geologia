@@ -11,6 +11,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg"
   },
+  "apodemus-sylvaticus": {
+    "autor": "Christian Fischer",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:ApodemusSylvaticus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ApodemusSylvaticus.jpg"
+  },
+  "apodemus-sylvaticus-1": {
+    "autor": "Rasbak",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg"
+  },
   "araneus-diadematus-1": {
     "autor": "Ivar Leidus",
     "licencia": "CC BY-SA 4.0",
@@ -100,6 +112,12 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg"
+  },
+  "canis-lupus": {
+    "autor": "Bernard Landgraf",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Canis_lupus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Canis_lupus.jpg"
   },
   "capreolus-capreolus": {
     "autor": "Tiia Monto",
@@ -288,10 +306,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis1.jpg"
   },
   "eulalia-viridis-2": {
-    "autor": "Hartster",
+    "autor": "Arne Nygren/Sjøfartsmuseet Akvariet Gøteborg",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Eulialia_viridis.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Eulialia_viridis.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eulalia_viridis2.jpg"
   },
   "felimare-cantabrica-1": {
     "autor": "Diego Delso",
@@ -358,6 +376,12 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg"
+  },
+  "genetta-genetta-1": {
+    "autor": "Peter Archdale",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_174004906.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Genetta_genetta_174004906.jpg"
   },
   "goethita-1": {
     "autor": "Daderot",
@@ -701,12 +725,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rhyolite_Porphyry_(GeoDIL_number_-_53).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Rhyolite_Porphyry_(GeoDIL_number_-_53).jpg"
   },
-  "porfido-3": {
-    "autor": "Darla Sondrol",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Trachyte_porphyry_(GeoDIL_number_-_2558).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Trachyte_porphyry_(GeoDIL_number_-_2558).jpg"
-  },
   "pseudotsuga-menziesii-1": {
     "autor": "nolepi",
     "licencia": "CC BY",
@@ -785,6 +803,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_kz03.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_kz03.jpg"
   },
+  "spirograptus": {
+    "autor": "Wlodzimierz",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg"
+  },
   "spirulina-sp-1": {
     "autor": "Thomas Gyselinck",
     "licencia": "CC BY",
@@ -798,10 +822,10 @@
     "url": "https://www.inaturalist.org/photos/730414019"
   },
   "squilla-mantis-1": {
-    "autor": "Juan Emilio Prades Bel",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Galeras_(Squilla_mantis).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Galeras_(Squilla_mantis).jpg"
+    "autor": "desconocido",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg"
   },
   "squilla-mantis-2": {
     "autor": "Hans Hillewaert",
