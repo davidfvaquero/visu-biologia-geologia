@@ -488,3 +488,177 @@
 - **Descartes**: porfido-3 (desvaída tras quitar fondo); en porfido, fotos con regla (Älvdalen, Särna); en pirolusita, 4 fotos USGS con bolígrafo rojo; en gryphaea, varias con moneda o cartel; en malaquita, 2 con moneda; en hematites, 1 con moneda; en estaurolita, 1 de museo con etiqueta; en fluorita, 1 de museo con cartel.
 - **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
 - **Dudas**: el nombre del cúmulo («cumulo») era genérico y se ha concretado en «Cúmulo globular»; revisar ortografía y nombres antes del modo examen.
+
+---
+
+## Invertebrados (Lote 1): Insectos, Otros artrópodos, Moluscos, Otros invertebrados (16 muestras)
+
+Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatro grupos. Se han hecho esas 9 más 7 de prioridad B (todas con Veces=1) para llegar a 16: pieris-rapae, rosalia-alpina, argiope-bruennichi, buthus-occitanus, loligo-vulgaris, haliotis-tuberculata y asterias-rubens. `araneus-diadematus` figura en la lista bajo el grupo «Insectos», pero es un arácnido: se ha clasificado como Arachnida y colocado en el fichero de Otros artrópodos.
+
+### 1. thaumetopoea-pityocampa
+- **ID**: thaumetopoea-pityocampa | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Castilla y León
+- **Fotos**:
+  - thaumetopoea-pityocampa-1.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thaumetopoea_pityocampa.001_-_Zamora.jpg
+  - thaumetopoea-pityocampa-2.webp — Arthur Badel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thaumetopoea_pityocampa_chenille.jpg
+- **Fuentes ficha**: Wikipedia (Thaumetopoea pityocampa)
+- **Dudas**: Ninguna.
+
+### 2. pieris-rapae
+- **ID**: pieris-rapae | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Castilla y León
+- **Fotos**:
+  - pieris-rapae-1.webp — Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Small_white_(Pieris_rapae)_underside.jpg
+  - pieris-rapae-2.webp — Yerpo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pieris_rapae_Dol.jpg
+- **Fuentes ficha**: Wikipedia (Pieris rapae)
+- **Dudas**: Ninguna.
+
+### 3. rosalia-alpina
+- **ID**: rosalia-alpina | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - rosalia-alpina-1.webp — IvanHabiprot, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rosalia_alpina_2.jpg
+  - rosalia-alpina-2.webp — Skot, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rosalia_alpina_%E2%80%93_tesa%C5%99%C3%ADk_alpsk%C3%BD_%E2%80%93_Bezd%C4%9Bzsk%C3%A1_vrchovina.jpg
+- **Fuentes ficha**: Wikipedia (Rosalia alpina); UICN (Vulnerable)
+- **Dudas**: Ninguna.
+
+### 4. araneus-diadematus
+- **ID**: araneus-diadematus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Galicia
+- **Fotos**:
+  - araneus-diadematus-1.webp — Ivar Leidus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Araneus_diadematus_-_Keila.jpg
+  - araneus-diadematus-2.webp — Quartl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Araneus_diadematus_qtl1.jpg
+- **Fuentes ficha**: Wikipedia (Araneus diadematus)
+- **Dudas**: La lista la agrupa en «Insectos», pero es un arácnido (Arachnida); se ha corregido el grupo.
+
+### 5. argiope-bruennichi
+- **ID**: argiope-bruennichi | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - argiope-bruennichi-1.webp — Laitche, Public domain, https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_QXGA.jpg
+  - argiope-bruennichi-2.webp — Syrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Argiope_bruennichi_Ragoli_02.jpg
+- **Fuentes ficha**: Wikipedia (Argiope bruennichi)
+- **Dudas**: Ninguna.
+
+### 6. carcinus-maenas
+- **ID**: carcinus-maenas | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Castilla y León, Galicia
+- **Fotos**:
+  - carcinus-maenas-1.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg
+  - carcinus-maenas-2.webp — Maria, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Carcinus_maenas_178011719.jpg
+- **Fuentes ficha**: WoRMS; Wikipedia (Carcinus maenas)
+- **Dudas**: WoRMS da la familia Carcinidae (antes en Portunidae).
+
+### 7. squilla-mantis
+- **ID**: squilla-mantis | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - squilla-mantis-1.webp — desconocido, Public domain, https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg
+  - squilla-mantis-2.webp — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Squilla_mantis_-_Naturmuseum_Senckenberg_-_DSC02132.JPG
+- **Fuentes ficha**: WoRMS; Wikipedia (Squilla mantis)
+- **Dudas**: squilla-mantis-1 es dominio público con autor desconocido en Commons; squilla-mantis-2 es un ejemplar de museo. Se descartó una foto de un montón de galeras de mercado.
+
+### 8. buthus-occitanus
+- **ID**: buthus-occitanus | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Castilla y León
+- **Fotos**:
+  - buthus-occitanus-1.webp — Benjamin Carbuccia, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Buthus_occitanus_156956507.jpg
+  - buthus-occitanus-2.webp — Ludivine Lamare, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Buthus_occitanus_395435458.jpg
+- **Fuentes ficha**: Wikipedia (Buthus occitanus)
+- **Dudas**: Ninguna.
+
+### 9. pholas-dactylus
+- **ID**: pholas-dactylus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - pholas-dactylus-1.webp — Holger Krisp, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Dattelmuschel_Pholas_dactylus.jpg
+  - pholas-dactylus-2.webp — Xandrusrichter, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pholas_dactylus_aus_Rodiles_(Asturias,_Nordspanien)_.jpg
+- **Fuentes ficha**: WoRMS; Murcia Natural; BioObs (Pholas dactylus)
+- **Dudas**: La ficha de Wikipedia en español da una distribución equivocada (Pacífico); se ha usado la correcta (Mediterráneo y Atlántico) de Murcia Natural/BioObs.
+
+### 10. felimare-cantabrica
+- **ID**: felimare-cantabrica | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - felimare-cantabrica-1.webp — Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Felimare_cantabrica),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2022-07-22,_DD_25.jpg
+  - felimare-cantabrica-2.webp — Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Felimare_cantabrica),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-23,_DD_22.jpg
+- **Fuentes ficha**: WoRMS; opistobranquis.info; Wikipedia EN (Felimare cantabrica)
+- **Dudas**: Ninguna.
+
+### 11. loligo-vulgaris
+- **ID**: loligo-vulgaris | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - loligo-vulgaris-1.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Loligo_vulgaris.jpg
+  - loligo-vulgaris-2.webp — Jocelyne Martin, Luisa Metral, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Encornet_commun_(Loligo_vulgaris)_(Ifremer_00682-79368).jpg
+- **Fuentes ficha**: Wikipedia (Loligo vulgaris)
+- **Dudas**: Ninguna.
+
+### 12. haliotis-tuberculata
+- **ID**: haliotis-tuberculata | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - haliotis-tuberculata-1.webp — Holger Krisp, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Gemeine_Seeohr_Haliotis_tuberculata_2.jpg
+  - haliotis-tuberculata-2.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Haliotis_tuberculata_tuberculata.jpg
+- **Fuentes ficha**: Wikipedia (Haliotis tuberculata)
+- **Dudas**: Ninguna.
+
+### 13. actinia-equina
+- **ID**: actinia-equina | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - actinia-equina-1.webp — Esculapio, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Actinia_equina_0009.JPG
+  - actinia-equina-2.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg
+- **Fuentes ficha**: WoRMS; Wikipedia (Actinia equina)
+- **Dudas**: Ninguna.
+
+### 14. arenicola-marina
+- **ID**: arenicola-marina | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Castilla y León, Galicia
+- **Fotos**:
+  - arenicola-marina-1.webp — Auguste Le Roux, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Arenicola_marina.JPG
+- **Fuentes ficha**: WoRMS; MarLIN (Arenicola marina)
+- **Dudas**: **solo 1 foto**: en Commons casi todas las fotos son de los montículos de arena que deja el animal, no del gusano; se conservó la única del ejemplar.
+
+### 15. eulalia-viridis
+- **ID**: eulalia-viridis | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - eulalia-viridis-1.webp — Arne Nygren/Sjøfartsmuseet Akvariet Göteborg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eulalia_viridis1.jpg
+- **Fuentes ficha**: WoRMS; MarLIN (Eulalia viridis)
+- **Dudas**: **solo 1 foto**: se descartaron dos fotos de Commons, una con la mano sujetando el gusano y otra en la que el gusano apenas se distinguía sobre las rocas.
+
+### 16. asterias-rubens
+- **ID**: asterias-rubens | **Tipo**: animal
+- **Prioridad**: B (completó el lote)
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - asterias-rubens-1.webp — Michel Langeveld, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Asterias_rubens_179263455.jpg
+  - asterias-rubens-2.webp — Klaus Kevin Kristensen, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Asterias_rubens_179028456.jpg
+- **Fuentes ficha**: Wikipedia (Asterias rubens)
+- **Dudas**: Ninguna.
+
+## Resumen Invertebrados (lote 1)
+- **Total muestras**: 16 (3 Insectos, 5 Otros artrópodos, 4 Moluscos, 4 Otros invertebrados).
+- **Prioridad A**: 9 (las de la lista); **Prioridad B** (para completar hasta 16): 7.
+- **Total fotos**: 30.
+- **Muestras con 1 sola foto**: 2 (arenicola-marina, eulalia-viridis).
+- **Descartes**: 1 foto con la mano sujetando el gusano (eulalia-viridis) y 1 foto de un montón de galeras de mercado (squilla-mantis); varias fotos iniciales no se pudieron descargar por el límite 429 de Commons y se reintentaron o se sustituyeron por otras.
+- **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
+- **Dudas**: `araneus-diadematus` estaba mal clasificada como Insectos en la lista y se ha pasado a Arachnida; revisar la ortografía de los nombres científicos antes del modo examen.
+

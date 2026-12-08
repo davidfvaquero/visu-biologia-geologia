@@ -1,0 +1,102 @@
+[
+  {
+    "id": "actinia-equina",
+    "tipo": "animal",
+    "imagenes": ["img/actinia-equina-1.webp", "img/actinia-equina-2.webp"],
+    "nombre": "Actinia equina",
+    "alternativas": ["Tomate de mar", "Actinia roja"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Actiniaria",
+    "cientifico": "Actinia equina",
+    "pistas": [
+      "Animal cilíndrico rojo con tentáculos que recoge al bajar la marea; vive pegado a las rocas.",
+      "Con los tentáculos extendidos parece una flor; al tocarla los esconde y queda como una bola."
+    ],
+    "info": [
+      "Cnidario (anémona de mar) de la familia Actiniidae.",
+      "Cuerpo cilíndrico rojo con puntos azules en el borde; tentáculos retráctiles.",
+      "Rocas y grietas de la zona intermareal, de 0 a 20 m; aguanta la bajamar con los tentáculos recogidos.",
+      "Carnívora; paraliza a sus presas con los cnidocitos de los tentáculos y las lleva a la boca.",
+      "Cerrada parece un tomate rojo; otras anémonas son mayores o de otros colores.",
+      "Su picadura apenas se nota en la piel humana."
+    ]
+  },
+  {
+    "id": "arenicola-marina",
+    "tipo": "animal",
+    "imagenes": ["img/arenicola-marina-1.webp"],
+    "nombre": "Arenicola marina",
+    "alternativas": ["Gusano de arena", "Gusano rojo", "Arenícola"],
+    "prioridad": "A",
+    "comunidades": ["Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Arenicolidae",
+    "cientifico": "Arenicola marina",
+    "pistas": [
+      "Vive enterrado en la orilla, dentro de un tubo en forma de U; es rojizo y anillado.",
+      "Traga la tierra y deja en la superficie montoncitos de sedimento retorcidos."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Arenicolidae.",
+      "Cuerpo cilíndrico y anillado, rojizo, con penachos branquiales; mide entre 12 y 20 cm.",
+      "Arena y fango del intermareal, donde excava una galería en forma de U.",
+      "Traga sedimento y digiere los restos orgánicos; deja montoncitos de arena en la superficie.",
+      "Sus galerías en U y los montículos de arena delatan su presencia aunque no se le vea.",
+      "Es un cebo de pesca muy apreciado."
+    ]
+  },
+  {
+    "id": "eulalia-viridis",
+    "tipo": "animal",
+    "imagenes": ["img/eulalia-viridis-1.webp"],
+    "nombre": "Eulalia viridis",
+    "alternativas": ["Gusano verde"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Phyllodocida",
+    "cientifico": "Eulalia viridis",
+    "pistas": [
+      "Animal marino alargado y de color esmeralda, con los lados en forma de hoja; se esconde en grietas.",
+      "Repta rápido por las rocas y atrapa pequeños invertebrados con una trompa que saca de golpe."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Phyllodocidae.",
+      "Cuerpo alargado de color verde brillante, con muchos segmentos y parápodos en forma de hoja.",
+      "Grietas y huecos de rocas del litoral del Atlántico nororiental; citada también en el Mediterráneo.",
+      "Depredador; se desplaza rápido y captura pequeños invertebrados con la trompa.",
+      "Su color verde intenso y sus parápodos foliáceos lo distinguen de otros poliquetos.",
+      "La amplísima distribución que se le atribuía está hoy en revisión."
+    ]
+  },
+  {
+    "id": "asterias-rubens",
+    "tipo": "animal",
+    "imagenes": ["img/asterias-rubens-1.webp", "img/asterias-rubens-2.webp"],
+    "nombre": "Asterias rubens",
+    "alternativas": ["Estrella de mar común"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Asteroidea",
+    "orden": "Forcipulatida",
+    "cientifico": "Asterias rubens",
+    "pistas": [
+      "Equinodermo de cinco brazos anaranjados cubiertos de espinas; vive en fondos de roca y grava.",
+      "Se alimenta de moluscos y puede sacar el estómago para digerirlos; regenera los brazos perdidos."
+    ],
+    "info": [
+      "Equinodermo de la clase Asteroidea, familia Asteriidae.",
+      "Cinco brazos acabados en punta, anaranjados o pardos, cubiertos de espinas calcáreas.",
+      "Fondos rocosos y de grava de las costas atlánticas europeas, hasta 200 m.",
+      "Depredador de moluscos; saca el estómago para digerir a la presa y regenera los brazos perdidos.",
+      "Sus cinco brazos puntiagudos con espinas y su tamaño (10 a 30 cm) la separan de otras estrellas.",
+      "Es la estrella de mar más común del Atlántico nororiental."
+    ]
+  }
+]

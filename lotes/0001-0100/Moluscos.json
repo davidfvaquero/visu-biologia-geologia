@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pholas-dactylus",
+    "tipo": "animal",
+    "imagenes": ["img/pholas-dactylus-1.webp", "img/pholas-dactylus-2.webp"],
+    "nombre": "Pholas dactylus",
+    "alternativas": ["Almeja brava", "Barrena", "Folas"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Myida",
+    "cientifico": "Pholas dactylus",
+    "pistas": [
+      "Vive dentro de un agujero que taladra en la roca blanda; su concha es blanca y erizada de estrías.",
+      "En la oscuridad emite una luz azul verdosa; es muy sensible a la luz y se retrae al descubrirla."
+    ],
+    "info": [
+      "Molusco bivalvo perforador de la familia Pholadidae.",
+      "Concha oval, blanca y alargada, con la superficie erizada de estrías; llega a los 15 cm.",
+      "Perfora rocas blandas, areniscas y madera sumergida del Mediterráneo y del Atlántico.",
+      "Vive dentro de la galería que excava; filtra el agua con sus sifones y es muy sensible a la luz.",
+      "Su concha erizada y la hendidura para el pie la separan de las demás almejas.",
+      "Es bioluminiscente: brilla en la oscuridad con una luz azul verdosa."
+    ]
+  },
+  {
+    "id": "felimare-cantabrica",
+    "tipo": "animal",
+    "imagenes": ["img/felimare-cantabrica-1.webp", "img/felimare-cantabrica-2.webp"],
+    "nombre": "Felimare cantabrica",
+    "alternativas": ["Babosa de mar", "Hypselodoris cantabrica"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Nudibranchia",
+    "cientifico": "Felimare cantabrica",
+    "pistas": [
+      "Molusco sin concha, de color azul vivo con líneas amarillas; repta sobre las rocas del fondo.",
+      "Respira por penachos que asoman del dorso y se alimenta de esponjas."
+    ],
+    "info": [
+      "Molusco gasterópodo nudibranquio de la familia Chromodorididae.",
+      "Cuerpo azul con líneas amarillas y manchas blancas; sin concha externa, con rinóforos y branquias.",
+      "Fondos rocosos y praderas marinas del Cantábrico y del Atlántico ibérico.",
+      "Se alimenta de esponjas; es hermafrodita y pone cintas de huevos.",
+      "Su dibujo azul con líneas amarillas la distingue de otras babosas de mar.",
+      "Antes se llamaba Hypselodoris cantabrica; su nombre alude a Cantabria."
+    ]
+  },
+  {
+    "id": "loligo-vulgaris",
+    "tipo": "animal",
+    "imagenes": ["img/loligo-vulgaris-1.webp", "img/loligo-vulgaris-2.webp"],
+    "nombre": "Loligo vulgaris",
+    "alternativas": ["Calamar común", "Calamar europeo"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Cephalopoda",
+    "orden": "Loliginidae",
+    "cientifico": "Loligo vulgaris",
+    "pistas": [
+      "Cefalópodo alargado con dos aletas en forma de rombo en la punta y diez brazos con ventosas.",
+      "Nada en bancos, cambia de color y suelta tinta oscura para escapar de los depredadores."
+    ],
+    "info": [
+      "Molusco cefalópodo de la familia Loliginidae.",
+      "Cuerpo cilíndrico con aletas romboidales en la punta y diez brazos con ventosas; manto de hasta 40 cm.",
+      "Aguas costeras del Atlántico nororiental y del Mediterráneo, desde la superficie hasta unos 500 m.",
+      "Nada en grupos, cambia de color y expulsa tinta para huir; captura peces y crustáceos.",
+      "Sus aletas romboidales, que ocupan dos tercios del manto, lo separan de sepias y pulpos.",
+      "Es una de las especies de cefalópodos más pescadas y consumidas."
+    ]
+  },
+  {
+    "id": "haliotis-tuberculata",
+    "tipo": "animal",
+    "imagenes": ["img/haliotis-tuberculata-1.webp", "img/haliotis-tuberculata-2.webp"],
+    "nombre": "Haliotis tuberculata",
+    "alternativas": ["Oreja de mar", "Señorina", "Abulón"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Haliotidae",
+    "cientifico": "Haliotis tuberculata",
+    "pistas": [
+      "Su concha plana, con una fila de agujeros por los que asoman tentáculos, tiene el interior nacarado.",
+      "Vive agarrada a las rocas del fondo y raspa las algas con una lengua áspera."
+    ],
+    "info": [
+      "Molusco gasterópodo marino de la familia Haliotidae.",
+      "Concha plana en espiral con una hilera de agujeros por donde asoman los tentáculos; interior nacarado.",
+      "Fondos rocosos y praderas marinas del Atlántico nororiental y del Mediterráneo, hasta 25 m.",
+      "Herbívoro; raspa las algas del fondo con su rádula y se fija a la roca con un pie musculoso.",
+      "La hilera de orificios de la concha es exclusiva de las orejas de mar.",
+      "Su concha se usa como adorno y su cultivo está en expansión."
+    ]
+  }
+]

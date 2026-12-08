@@ -1,0 +1,127 @@
+[
+  {
+    "id": "araneus-diadematus",
+    "tipo": "animal",
+    "imagenes": ["img/araneus-diadematus-1.webp", "img/araneus-diadematus-2.webp"],
+    "nombre": "Araneus diadematus",
+    "alternativas": ["Araña de la cruz", "Araña de jardín"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Araneus diadematus",
+    "pistas": [
+      "Teje una tela circular entre las ramas; el abdomen es pardo-anaranjado con manchas blancas en aspa.",
+      "No es peligrosa; chupa los insectos que caen en su red y muere al terminar la puesta."
+    ],
+    "info": [
+      "Arácnido (araña) de la familia Araneidae, las que tejen telas orbiculares.",
+      "Abdomen globoso pardo-anaranjado con una cruz de manchas blancas en el dorso.",
+      "Setos, jardines y bosques de toda Europa; tiende su tela circular entre ramas y muros.",
+      "Espera en el centro o al borde de la tela; captura insectos voladores y muere tras la puesta.",
+      "La cruz blanca del dorso la distingue de otras arañas de aspecto parecido.",
+      "No es peligrosa para el ser humano; su seda es muy elástica y resistente."
+    ]
+  },
+  {
+    "id": "argiope-bruennichi",
+    "tipo": "animal",
+    "imagenes": ["img/argiope-bruennichi-1.webp", "img/argiope-bruennichi-2.webp"],
+    "nombre": "Argiope bruennichi",
+    "alternativas": ["Araña tigre", "Araña avispa"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Argiope bruennichi",
+    "pistas": [
+      "Cuelga de una red entre hierbas altas; su abdomen tiene franjas amarillas, negras y blancas.",
+      "En el centro de la tela dibuja un zigzag blanco; la hembra es mucho mayor que el macho."
+    ],
+    "info": [
+      "Arácnido (araña) de la familia Araneidae, tejedora de telas orbiculares.",
+      "Abdomen con bandas amarillas, negras y blancas, como una avispa; patas rayadas.",
+      "Herbazales altos, juncos y bordes de cultivo; frecuente en toda la Península en verano.",
+      "Teje una tela con un zigzag blanco (estabilimento) en el centro; la hembra es mucho mayor que el macho.",
+      "Sus franjas de avispa y el zigzag de la tela la separan de otras arañas de jardín.",
+      "Su picadura apenas molesta; el zigzag quizá atrae insectos o avisa a las aves."
+    ]
+  },
+  {
+    "id": "carcinus-maenas",
+    "tipo": "animal",
+    "imagenes": ["img/carcinus-maenas-1.webp", "img/carcinus-maenas-2.webp"],
+    "nombre": "Carcinus maenas",
+    "alternativas": ["Cangrejo verde", "Cangrejo común"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Carcinus maenas",
+    "pistas": [
+      "Caparazón oscuro, más ancho que largo; vive en las charcas de la orilla, entre las piedras.",
+      "Tiene tres lóbulos redondeados entre los ojos y cinco dientes a cada lado del caparazón."
+    ],
+    "info": [
+      "Crustáceo decápodo (cangrejo) de la familia Carcinidae.",
+      "Caparazón verde oscuro, más ancho que largo, con cinco dientes a cada lado y pinzas fuertes.",
+      "Charcas y fondos de la zona intermareal y somera de las costas atlánticas; aguanta salinidades variables.",
+      "Omnívoro y carroñero; se alimenta de moluscos, gusanos y peces pequeños.",
+      "Su frente con tres lóbulos redondeados entre los ojos es muy típica frente a otros cangrejos.",
+      "Originario del Atlántico europeo, se ha vuelto invasor en América, África y Australia."
+    ]
+  },
+  {
+    "id": "squilla-mantis",
+    "tipo": "animal",
+    "imagenes": ["img/squilla-mantis-1.webp", "img/squilla-mantis-2.webp"],
+    "nombre": "Squilla mantis",
+    "alternativas": ["Galera", "Cigala mantis"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Stomatopoda",
+    "cientifico": "Squilla mantis",
+    "pistas": [
+      "Crustáceo alargado, amarillento con bordes azules; vive en galerías del fondo marino.",
+      "Sus patas delanteras, dentadas y plegables, atrapan presas de un golpe; los ojos van sobre pedúnculos."
+    ],
+    "info": [
+      "Crustáceo estomatópodo de la familia Squillidae.",
+      "Cuerpo alargado amarillento o salmón con bordes azules; el segundo par de patas es raptor y dentado.",
+      "Fondos fangosos y pedregosos del Mediterráneo y del Atlántico nororiental; vive en galerías.",
+      "Depredador; captura gusanos, moluscos y peces con sus pinzas raptoras.",
+      "Sus ojos sobre pedúnculos móviles y sus patas delanteras de navaja no aparecen en otros crustáceos.",
+      "Se pesca en gran cantidad aunque tiene poca carne; su nombre común es galera."
+    ]
+  },
+  {
+    "id": "buthus-occitanus",
+    "tipo": "animal",
+    "imagenes": ["img/buthus-occitanus-1.webp", "img/buthus-occitanus-2.webp"],
+    "nombre": "Buthus occitanus",
+    "alternativas": ["Escorpión común", "Alacrán"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Scorpiones",
+    "cientifico": "Buthus occitanus",
+    "pistas": [
+      "Arácnido amarillento con pinzas finas y una cola que acaba en aguijón; vive bajo las piedras.",
+      "Es nocturno y caza insectos; su picadura duele pero no suele ser grave."
+    ],
+    "info": [
+      "Arácnido escorpión de la familia Buthidae.",
+      "Cuerpo amarillento u ocre, pinzas delgadas y cola acabada en un aguijón con veneno.",
+      "Zonas secas y pedregosas, bajo piedras; común en el centro y sur de la Península.",
+      "Nocturno y depredador; caza insectos y otros invertebrados y no teje telas.",
+      "Sus pinzas finas y su cola con aguijón curvado lo separan de arañas y otros artrópodos.",
+      "Su picadura es dolorosa pero no grave; conviene no manipularlo."
+    ]
+  }
+]

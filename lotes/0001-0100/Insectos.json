@@ -1,0 +1,77 @@
+[
+  {
+    "id": "thaumetopoea-pityocampa",
+    "tipo": "animal",
+    "imagenes": ["img/thaumetopoea-pityocampa-1.webp", "img/thaumetopoea-pityocampa-2.webp"],
+    "nombre": "Thaumetopoea pityocampa",
+    "alternativas": ["Procesionaria del pino", "Oruga procesionaria"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Thaumetopoea pityocampa",
+    "pistas": [
+      "Mariposa nocturna parda; sus larvas peludas bajan del árbol en fila, una tras otra, al final del invierno.",
+      "Sus nidos de seda, blancos, cuelgan de las copas; el roce con los pelos de las larvas causa urticaria."
+    ],
+    "info": [
+      "Insecto lepidóptero (mariposa nocturna), familia Thaumetopoeidae.",
+      "Mariposa parda; su larva es peluda, con pelos urticantes, y avanza en fila formando una hilera.",
+      "Pinares de pino carrasco, piñonero y laricio; muy común en la España mediterránea.",
+      "Una generación al año; las larvas bajan del árbol a finales del invierno y se entierran para crisalidar.",
+      "Sus nidos de seda blancos, colgados del árbol, y la fila de larvas no se ven en otras orugas.",
+      "Sus pelos urticantes provocan alergias; las mariposas adultas vuelan en verano."
+    ]
+  },
+  {
+    "id": "pieris-rapae",
+    "tipo": "animal",
+    "imagenes": ["img/pieris-rapae-1.webp", "img/pieris-rapae-2.webp"],
+    "nombre": "Pieris rapae",
+    "alternativas": ["Blanquita de la col", "Mariposa de la col"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pieris rapae",
+    "pistas": [
+      "Alas blancas con la punta negra; revolotea sobre coles y berzas en huertos y jardines.",
+      "En reposo, el reverso verdoso la camufla entre las hojas; su oruga verde taladra las hortalizas."
+    ],
+    "info": [
+      "Insecto lepidóptero diurno (mariposa), familia Pieridae.",
+      "Alas blancas con el ápice negro; uno o dos puntos negros en el ala anterior y tono verdoso por debajo.",
+      "Huertos, cultivos, jardines y prados de toda España; muy común cerca del ser humano.",
+      "Varias generaciones al año; la oruga verde se alimenta de coles, berzas y otras crucíferas.",
+      "Menor y con menos venas negras que la mariposa de la col (Pieris brassicae), de mayor tamaño.",
+      "Es una de las mariposas más comunes del mundo y una plaga menor de las hortalizas."
+    ]
+  },
+  {
+    "id": "rosalia-alpina",
+    "tipo": "animal",
+    "imagenes": ["img/rosalia-alpina-1.webp", "img/rosalia-alpina-2.webp"],
+    "nombre": "Rosalia alpina",
+    "alternativas": ["Rosalía", "Escarabajo alpino"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Rosalia alpina",
+    "pistas": [
+      "Insecto de color gris azulado con manchas negras y antenas larguísimas, con anillos claros y oscuros.",
+      "Sus larvas crecen varios años en la madera muerta de las hayas; el adulto vive en hayedos del norte."
+    ],
+    "info": [
+      "Insecto coleóptero (escarabajo), familia Cerambycidae (longicornios).",
+      "Color gris azulado con manchas negras aterciopeladas y antenas muy largas con anillos.",
+      "Hayedos maduros del norte de España; los adultos se ven en troncos y flores en verano.",
+      "La larva vive tres o cuatro años en la madera muerta de hayas; el adulto apenas dura unas semanas.",
+      "Ningún otro escarabajo español reúne ese color azul grisáceo con unas antenas tan largas.",
+      "Especie vulnerable (UICN) y protegida; depende de los hayedos viejos con madera muerta."
+    ]
+  }
+]
