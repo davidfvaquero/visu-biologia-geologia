@@ -1,0 +1,135 @@
+[
+  {
+    "id": "velella-velella",
+    "tipo": "animal",
+    "imagenes": [
+      "img/velella-velella-1.webp",
+      "img/velella-velella-2.webp"
+    ],
+    "nombre": "Velella velella",
+    "alternativas": [
+      "Velero",
+      "Barquito de San Pedro",
+      "Velella"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Hydrozoa",
+    "orden": "Anthoathecata (Porpitidae)",
+    "cientifico": "Velella velella",
+    "pistas": [
+      "Disco azul con cámara de aire y una cresta triangular que hace de vela sobre el agua.",
+      "Es una colonia que deriva con el viento; en primavera miles varan en la costa."
+    ],
+    "info": [
+      "Cnidario hidrozoo colonial de la familia Porpitidae; no es una medusa.",
+      "Disco azul de 4 a 7 cm con cámara de aire y vela triangular; debajo, los pólipos.",
+      "Superficie del mar en aguas templadas y cálidas de todo el mundo.",
+      "Colonia flotante que deriva con el viento; cada vela orienta la colonia a un lado u otro.",
+      "La medusa nada y tiene tentáculos largos; esta flota y su cuerpo es una colonia.",
+      "En primavera, miles varan en las playas mediterráneas y atlánticas."
+    ]
+  },
+  {
+    "id": "spongia-officinalis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/spongia-officinalis-1.webp",
+      "img/spongia-officinalis-2.webp"
+    ],
+    "nombre": "Spongia officinalis",
+    "alternativas": [
+      "Esponja de baño",
+      "Esponja común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Porifera",
+    "orden": "Dictyoceratida (Spongiidae)",
+    "cientifico": "Spongia officinalis",
+    "pistas": [
+      "Masa negra o parda, rugosa, con ósculos grandes; elástica al apretarla y sin espículas duras.",
+      "Filtra el agua por los poros; se pescó siglos para el aseo y hoy escasea."
+    ],
+    "info": [
+      "Esponja del filo Porifera (clase Demospongiae); la esponja comercial clásica.",
+      "Masa negra o parda, rugosa, con ósculos grandes; esqueleto de fibras de espongina, sin espículas duras.",
+      "Fondos rocosos y con poca luz del Mediterráneo y del Atlántico oriental, de 1 a 100 m.",
+      "Filtra el agua por los poros y retiene partículas; es hermafrodita y se regenera.",
+      "Otras esponjas tienen espículas de sílice o caliza y son frágiles; esta es elástica y compresible.",
+      "Se pescó durante siglos para el baño; hoy escasea y está protegida en muchas zonas."
+    ]
+  },
+  {
+    "id": "eunicella-verrucosa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/eunicella-verrucosa-1.webp",
+      "img/eunicella-verrucosa-2.webp"
+    ],
+    "nombre": "Eunicella verrucosa",
+    "alternativas": [
+      "Gorgonia rosa",
+      "Abanico de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Alcyonacea (Gorgoniidae)",
+    "cientifico": "Eunicella verrucosa",
+    "pistas": [
+      "Colonia ramificada en un solo plano, de tonos claros, con verrugas donde salen los pólipos.",
+      "Filtra plancton; crece muy despacio y está amenazada por los arrastres y las anclas."
+    ],
+    "info": [
+      "Cnidario antozoo colonial de la familia Gorgoniidae; un coral blando.",
+      "Colonia ramificada en un plano, de rosa a blanca, con verrugas y pólipos; hasta 50 cm.",
+      "Fondos rocosos de 10 a 100 m del Atlántico nororiental y del Mediterráneo occidental.",
+      "Filtra plancton con los pólipos; crece muy despacio y puede vivir décadas.",
+      "Otras gorgonias, como Paramuricea, son más oscuras y ramificadas en varias direcciones.",
+      "Está catalogada como Vulnerable por la UICN: los arrastres y las anclas destruyen sus colonias."
+    ]
+  },
+  {
+    "id": "ophioderma-longicaudum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ophioderma-longicaudum-1.webp",
+      "img/ophioderma-longicaudum-2.webp"
+    ],
+    "nombre": "Ophioderma longicaudum",
+    "alternativas": [
+      "Ofiura",
+      "Estrella quebradiza"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Ophiuroidea",
+    "orden": "Ophiurida (Ophiodermatidae)",
+    "cientifico": "Ophioderma longicaudum",
+    "pistas": [
+      "Disco central pequeño con cinco brazos largos y delgados que mueve para desplazarse.",
+      "Se esconde en grietas de día y sale de noche; pierde brazos para escapar y los regenera."
+    ],
+    "info": [
+      "Equinodermo de la clase Ophiuroidea, emparentado con las estrellas de mar.",
+      "Disco central pequeño y cinco brazos largos y delgados de hasta 15 cm; pardo o rojizo.",
+      "Fondos rocosos y arenosos, en grietas y bajo piedras; Mediterráneo y Atlántico oriental.",
+      "Sale de noche a comer detritos y pequeños animales; se desplaza moviendo los brazos.",
+      "La estrella de mar tiene brazos gruesos unidos al disco; esta los tiene finos y muy móviles.",
+      "Pierde un brazo para escapar del depredador y lo regenera; de ahí su otro nombre."
+    ]
+  }
+]

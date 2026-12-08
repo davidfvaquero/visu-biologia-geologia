@@ -1,0 +1,133 @@
+[
+  {
+    "id": "munidopsis-polymorpha",
+    "tipo": "animal",
+    "imagenes": [
+      "img/munidopsis-polymorpha-1.webp",
+      "img/munidopsis-polymorpha-2.webp"
+    ],
+    "nombre": "Munidopsis polymorpha",
+    "alternativas": [
+      "Cangrejo ciego de Lanzarote",
+      "Jameito"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda (Munidopsidae)",
+    "cientifico": "Munidopsis polymorpha",
+    "pistas": [
+      "Crustáceo diminuto, blanco y sin ojos, con quelípedos y antenas muy largas.",
+      "Solo vive en los tubos volcánicos inundados de una isla canaria; come detritos."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Munidopsidae, emparentado con cangrejos de aguas profundas.",
+      "Diminuto (1 a 2 cm), blanco, sin pigmento ni ojos; quelípedos y antenas largas.",
+      "Exclusivo de los tubos volcánicos inundados de Lanzarote: Jameos del Agua y Túnel de la Atlántida.",
+      "Detritívoro; vive y se reproduce en agua salada estancada y sin luz.",
+      "Los demás cangrejos de la isla son costeros y tienen ojos; este es pálido y sin ellos.",
+      "Endemismo exclusivo de Lanzarote, uno de los animales de cueva más conocidos del mundo."
+    ]
+  },
+  {
+    "id": "scyllarus-arctus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/scyllarus-arctus-1.webp",
+      "img/scyllarus-arctus-2.webp"
+    ],
+    "nombre": "Scyllarus arctus",
+    "alternativas": [
+      "Cigarra de mar",
+      "Langosta chata"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda (Scyllaridae)",
+    "cientifico": "Scyllarus arctus",
+    "pistas": [
+      "Cuerpo aplanado, pardo rojizo, con antenas convertidas en placas anchas y sin pinzas.",
+      "Se esconde de día en grietas y cuevas y sale de noche a comer moluscos y restos."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Scyllaridae; una langosta chata y sin grandes pinzas.",
+      "Cuerpo aplanado y pardo rojizo; antenas en forma de placas anchas; 10 a 15 cm.",
+      "Fondos rocosos y praderas del Mediterráneo y del Atlántico oriental, de la orilla a unos 50 m.",
+      "De día se esconde en cuevas y grietas; de noche sale a comer moluscos y restos.",
+      "No tiene las antenas largas y espinosas de la langosta común ni las pinzas del bogavante.",
+      "Es comestible pero escasa; su forma recuerda a una piedra o a un crustáceo muerto."
+    ]
+  },
+  {
+    "id": "pagurus-bernhardus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pagurus-bernhardus-1.webp",
+      "img/pagurus-bernhardus-2.webp"
+    ],
+    "nombre": "Pagurus bernhardus",
+    "alternativas": [
+      "Cangrejo ermitaño",
+      "Ermitaño"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda (Paguridae)",
+    "cientifico": "Pagurus bernhardus",
+    "pistas": [
+      "Abdomen blando y curvado que protege dentro de una concha; la pinza derecha es mayor.",
+      "Cambia de concha al crecer y a veces lleva anémonas encima que le defienden."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Paguridae; el ermitaño común del Atlántico.",
+      "Cuerpo blando y asimétrico dentro de una concha de gasterópodo; pinza derecha grande, usada de tapón.",
+      "Zona intermareal y submareal rocosa del Atlántico nororiental y del Mediterráneo.",
+      "Cambia de concha al crecer; come carroña y detritos; a veces lleva anémonas sobre la concha.",
+      "Los demás cangrejos tienen caparazón duro; este tiene el abdomen blando y curvado.",
+      "La anémona que transporta le protege y aprovecha los restos de su comida."
+    ]
+  },
+  {
+    "id": "perforatus-perforatus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/perforatus-perforatus-1.webp",
+      "img/perforatus-perforatus-2.webp"
+    ],
+    "nombre": "Perforatus perforatus",
+    "alternativas": [
+      "Balanus perforatus",
+      "Bellota de mar",
+      "Bellota de mar común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Balanidae (Cirripedia)",
+    "cientifico": "Perforatus perforatus",
+    "pistas": [
+      "Concha cónica de placas violáceas que forma bandas apretadas en las rocas de la orilla.",
+      "Filtra con cirros cuando sube la marea y cierra al quedarse al descubierto."
+    ],
+    "info": [
+      "Crustáceo cirrípedo de la familia Balanidae; emparentado con los cangrejos, no con los moluscos.",
+      "Concha cónica de placas, violácea o parda, con base porosa; 1 a 2 cm; vive en bandas densas.",
+      "Rocas del intermareal bajo y de la rompiente; Mediterráneo y Atlántico oriental.",
+      "Filtra con los cirros cuando la marea lo cubre; es hermafrodita y vive en grupos densos.",
+      "Balanus balanus es mayor y de superficie lisa; Chthamalus es más pequeño y gris.",
+      "Su concha son placas que crecen con el animal; al bajar la marea cierra y guarda agua."
+    ]
+  }
+]

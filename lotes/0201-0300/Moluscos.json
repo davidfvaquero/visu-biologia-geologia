@@ -1,0 +1,203 @@
+[
+  {
+    "id": "argonauta-argo",
+    "tipo": "animal",
+    "imagenes": [
+      "img/argonauta-argo-1.webp",
+      "img/argonauta-argo-2.webp"
+    ],
+    "nombre": "Argonauta argo",
+    "alternativas": [
+      "Argonauta",
+      "Pulpo de papel",
+      "Nautilo de papel"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalopoda",
+    "orden": "Octopoda (Argonautidae)",
+    "cientifico": "Argonauta argo",
+    "pistas": [
+      "La hembra lleva una concha blanca y muy fina, con una quilla de tubérculos.",
+      "Es un cefalópodo de mar abierto; usa esa concha como cámara donde guarda los huevos."
+    ],
+    "info": [
+      "Cefalópodo octópodo de la familia Argonautidae, emparentado con los pulpos.",
+      "Hembra de 20 a 30 cm con una concha blanca y papirácea, de paredes finas y quilla tuberculada.",
+      "Mar abierto templado y cálido: Mediterráneo, Atlántico y otros mares cálidos.",
+      "La hembra fabrica la concha con un brazo y la usa como cámara de cría; el macho es diminuto.",
+      "No es un caracol: la concha no está unida al cuerpo, no tiene espira cerrada y el animal es un pulpo.",
+      "La concha flota y a veces llega vacía a la playa; de ahí el nombre de pulpo de papel."
+    ]
+  },
+  {
+    "id": "anomia-ephippium",
+    "tipo": "animal",
+    "imagenes": [
+      "img/anomia-ephippium-1.webp",
+      "img/anomia-ephippium-2.webp"
+    ],
+    "nombre": "Anomia ephippium",
+    "alternativas": [
+      "Ostra zapato",
+      "Anomia",
+      "Silla de montar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Ostreida (Anomiidae)",
+    "cientifico": "Anomia ephippium",
+    "pistas": [
+      "Concha fina e irregular, casi redonda, blanca o anaranjada, con una muesca junto al umbo.",
+      "Se fija a piedras y a otras conchas con un biso calcificado que sale por la muesca."
+    ],
+    "info": [
+      "Bivalvo de la familia Anomiidae; no es una ostra verdadera.",
+      "Concha fina, irregular y casi circular, de color variable (blanca, amarilla o naranja), con muesca bisal.",
+      "Fijada a rocas, piedras y conchas, del intermareal a unos 50 m; Mediterráneo y Atlántico.",
+      "Se sujeta con un biso calcificado que atraviesa la muesca de la valva inferior; filtra plancton.",
+      "La ostra (Ostrea) es más gruesa y asimétrica; esta es fina, translúcida y con la muesca.",
+      "Su nombre latino alude a una silla de montar, por la forma de la valva."
+    ]
+  },
+  {
+    "id": "aporrhais-pes-pelicani",
+    "tipo": "animal",
+    "imagenes": [
+      "img/aporrhais-pes-pelicani-1.webp",
+      "img/aporrhais-pes-pelicani-2.webp"
+    ],
+    "nombre": "Aporrhais pespelecani",
+    "alternativas": [
+      "Pie de pelícano",
+      "Aporrhais"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Littorinimorpha (Aporrhaidae)",
+    "cientifico": "Aporrhais pespelecani",
+    "pistas": [
+      "Concha con espira alta y varias prolongaciones en forma de dedo en el borde del labio.",
+      "Vive enterrada en arena y fango y sale a comer restos; los dedos guían sus sifones."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Aporrhaidae.",
+      "Concha de espira alta y tres o cuatro prolongaciones digitadas; 4 a 6 cm; crema o parda.",
+      "Fondos de arena y fango, de la orilla a unos 100 m; Mediterráneo y Atlántico oriental.",
+      "Se entierra en el sedimento y sale a comer detritos; los dedos del labio canalizan los sifones.",
+      "Otros caracoles marinos no tienen esas prolongaciones en el labio; la forma es inconfundible.",
+      "Su nombre latino significa pie de pelícano, por la forma de la abertura."
+    ]
+  },
+  {
+    "id": "cepaea-hortensis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/cepaea-hortensis-1.webp",
+      "img/cepaea-hortensis-2.webp"
+    ],
+    "nombre": "Cepaea hortensis",
+    "alternativas": [
+      "Caracol de labio blanco",
+      "Caracol de las huertas"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Stylommatophora (Helicidae)",
+    "cientifico": "Cepaea hortensis",
+    "pistas": [
+      "Concha globosa amarilla o con bandas pardas; el borde de la abertura es de color claro.",
+      "Vive en bosques húmedos y setos; en la Península aparece en el Pirineo y en La Rioja."
+    ],
+    "info": [
+      "Gasterópodo pulmonado terrestre de la familia Helicidae.",
+      "Concha globosa de 2 a 2,5 cm, amarilla o con bandas pardas; el labio de la abertura es blanco.",
+      "Bosques húmedos, setos y prados; en la Península solo en el Pirineo, el Sistema Ibérico y La Rioja.",
+      "Hermafrodita; se aparea con dardos calcáreos y pone huevos en el suelo húmedo.",
+      "Cepaea nemoralis tiene el labio pardo oscuro y está mucho más extendida.",
+      "Su concha se usó para estudiar la selección natural por el color y las bandas."
+    ]
+  },
+  {
+    "id": "stramonita-haemastoma",
+    "tipo": "animal",
+    "imagenes": [
+      "img/stramonita-haemastoma-1.webp",
+      "img/stramonita-haemastoma-2.webp"
+    ],
+    "nombre": "Stramonita haemastoma",
+    "alternativas": [
+      "Cañaílla",
+      "Busano",
+      "Púrpura"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Neogastropoda (Muricidae)",
+    "cientifico": "Stramonita haemastoma",
+    "pistas": [
+      "Concha gruesa y nudosa, gris o parda, con la boca teñida de naranja o rosa.",
+      "Depredador de la orilla: perfora bivalvos y cirrípedos y suelta un tinte violáceo."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Muricidae; un caracol depredador.",
+      "Concha gruesa y rugosa con nódulos, gris o parda, y abertura anaranjada o rosada; 4 a 8 cm.",
+      "Rocas del intermareal y del submareal somero; Mediterráneo y Atlántico oriental.",
+      "Perfora o abre bivalvos y bellotas de mar; segrega un tinte violáceo de la glándula branquial.",
+      "Otros murícidos, como Murex o Hexaplex, llevan espinas largas; esta es maciza y sin espinas.",
+      "De murícidos así se obtenía la púrpura de Tiro, el tinte de los emperadores romanos."
+    ]
+  },
+  {
+    "id": "glaucus-atlanticus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/glaucus-atlanticus-1.webp",
+      "img/glaucus-atlanticus-2.webp"
+    ],
+    "nombre": "Glaucus atlanticus",
+    "alternativas": [
+      "Dragón azul",
+      "Babosa de mar azul"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Nudibranchia (Glaucidae)",
+    "cientifico": "Glaucus atlanticus",
+    "pistas": [
+      "Flota boca abajo sobre el mar; dorso plateado y dedos laterales oscuros con puntas.",
+      "Come carabelas y veleros y guarda sus células urticantes para defenderse."
+    ],
+    "info": [
+      "Molusco nudibranquio pelágico de la familia Glaucidae.",
+      "Hasta 3 o 4 cm; dorso azul plateado y vientre claro; ceratas azul oscuro con puntas.",
+      "Mar abierto de aguas cálidas y templadas; flota en la superficie.",
+      "Nada boca abajo sobre la tensión superficial; come carabelas y veleros y guarda sus cnidocitos.",
+      "Otros nudibranquios viven en el fondo y no flotan; este pasa la vida en superficie.",
+      "Almacena las células urticantes de su presa y su contacto puede doler más que la carabela."
+    ]
+  }
+]

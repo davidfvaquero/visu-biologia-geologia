@@ -156,10 +156,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg"
   },
   "aporia-crataegi-1": {
-    "autor": "Mirko Ubović",
+    "autor": "Philip Precey",
     "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/287389744",
-    "url": "https://www.inaturalist.org/observations/287389744"
+    "enlace": "https://www.inaturalist.org/observations/249903662",
+    "url": "https://www.inaturalist.org/observations/249903662"
   },
   "aporia-crataegi-2": {
     "autor": "Svyatoslav Knyazev",
@@ -168,16 +168,16 @@
     "url": "https://www.inaturalist.org/observations/253371234"
   },
   "aporrhais-pes-pelicani-1": {
-    "autor": "Ron Pasieczna",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/100153650",
-    "url": "https://www.inaturalist.org/observations/100153650"
+    "autor": "Holger Krisp",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pelikanfu%C3%9F_Aporrhais_pespelecani.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pelikanfu%C3%9F_Aporrhais_pespelecani.jpg"
   },
   "aporrhais-pes-pelicani-2": {
-    "autor": "Paul Costica Oprea",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/56731908",
-    "url": "https://www.inaturalist.org/observations/56731908"
+    "autor": "Fernando Losada Rodríguez",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Aporrhais_pespelecani.001_-_MPM_San_Cibrao.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aporrhais_pespelecani.001_-_MPM_San_Cibrao.jpg"
   },
   "aquilegia-vulgaris-1": {
     "autor": "abumadsen",
@@ -282,13 +282,13 @@
     "url": "https://www.inaturalist.org/observations/59993690"
   },
   "aspitrigla-cuculus-1": {
-    "autor": "no rights reserved",
+    "autor": "jeremy_capelle",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/379015998",
     "url": "https://www.inaturalist.org/observations/379015998"
   },
   "aspitrigla-cuculus-2": {
-    "autor": "no rights reserved",
+    "autor": "jeremy_capelle",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/379015998",
     "url": "https://www.inaturalist.org/observations/379015998"
@@ -388,6 +388,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Unknown_Blepharisma_species_under_a_light_microscope.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Unknown_Blepharisma_species_under_a_light_microscope.jpg"
+  },
+  "branta-leucopsis-1": {
+    "autor": "alanawheat",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/417656824",
+    "url": "https://www.inaturalist.org/observations/417656824"
+  },
+  "branta-leucopsis-2": {
+    "autor": "alanawheat",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/417656824",
+    "url": "https://www.inaturalist.org/observations/417656824"
   },
   "briza-media-1": {
     "autor": "Peter de Lange",
@@ -617,6 +629,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Tor_Bay_Provincial_Park,_Nova_Scotia_2022-07-27_(02).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Tor_Bay_Provincial_Park,_Nova_Scotia_2022-07-27_(02).jpg"
   },
+  "chroicocephalus-ridibundus-1": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/369715830",
+    "url": "https://www.inaturalist.org/observations/369715830"
+  },
+  "chroicocephalus-ridibundus-2": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/369715830",
+    "url": "https://www.inaturalist.org/observations/369715830"
+  },
   "chrysaora-hysoscella-1": {
     "autor": "jeremy_capelle",
     "licencia": "CC0",
@@ -732,16 +756,28 @@
     "url": "https://www.inaturalist.org/observations/214664034"
   },
   "coccinella-septempunctata-1": {
-    "autor": "Helge Busch-Paulick",
-    "licencia": "CC BY-SA 3.0 de",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris_and_Coccinella_septempunctata_on_Cirsium_vulgare_A_2010-08-02_HPB.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Bombus_terrestris_and_Coccinella_septempunctata_on_Cirsium_vulgare_A_2010-08-02_HPB.jpg"
+    "autor": "Quartl",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_qtl1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_qtl1.jpg"
   },
   "coccinella-septempunctata-2": {
     "autor": "Stephan Sprinz",
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg"
+  },
+  "coccothraustes-coccothraustes-1": {
+    "autor": "Syd Cannings",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/70283108",
+    "url": "https://www.inaturalist.org/observations/70283108"
+  },
+  "coccothraustes-coccothraustes-2": {
+    "autor": "Syd Cannings",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/70283108",
+    "url": "https://www.inaturalist.org/observations/70283108"
   },
   "colenquima-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
@@ -1014,7 +1050,7 @@
     "url": "https://www.inaturalist.org/observations/66524309"
   },
   "engraulis-encrasicolus-2": {
-    "autor": "no rights reserved",
+    "autor": "serbianbiologist",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/129405558",
     "url": "https://www.inaturalist.org/observations/129405558"
@@ -1067,11 +1103,17 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:West_European_Hedgehog_(Erinaceus_europaeus)1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:West_European_Hedgehog_(Erinaceus_europaeus)1.jpg"
   },
+  "erithacus-rubecula-1": {
+    "autor": "Nigel Voaden",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/8640718",
+    "url": "https://www.inaturalist.org/observations/8640718"
+  },
   "erithacus-rubecula-2": {
-    "autor": "Alexis Lours",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_2.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_2.jpg"
+    "autor": "richyfourtytwo",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/352948289",
+    "url": "https://www.inaturalist.org/observations/352948289"
   },
   "eryngium-maritimum-1": {
     "autor": "Anna C",
@@ -1865,6 +1907,18 @@
     "enlace": "https://www.inaturalist.org/observations/223706567",
     "url": "https://www.inaturalist.org/observations/223706567"
   },
+  "morus-bassanus-1": {
+    "autor": "Brooke J.",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237827741",
+    "url": "https://www.inaturalist.org/observations/237827741"
+  },
+  "morus-bassanus-2": {
+    "autor": "Brooke J.",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237827741",
+    "url": "https://www.inaturalist.org/observations/237827741"
+  },
   "munidopsis-polymorpha-1": {
     "autor": "Donald Davesne",
     "licencia": "CC BY",
@@ -1998,10 +2052,10 @@
     "url": "https://www.inaturalist.org/observations/246168654"
   },
   "ophioderma-longicaudum-2": {
-    "autor": "Daniel Benák",
+    "autor": "Ben Jobson",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/294370468",
-    "url": "https://www.inaturalist.org/observations/294370468"
+    "enlace": "https://www.inaturalist.org/observations/213215467",
+    "url": "https://www.inaturalist.org/observations/213215467"
   },
   "ophrys-apifera-1": {
     "autor": "JackyM59",
@@ -2014,6 +2068,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_(autopollination).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_(autopollination).jpg"
+  },
+  "orcinus-orca-1": {
+    "autor": "stevestevens",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/163442610",
+    "url": "https://www.inaturalist.org/observations/163442610"
+  },
+  "orcinus-orca-2": {
+    "autor": "stevestevens",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/107777946",
+    "url": "https://www.inaturalist.org/observations/107777946"
   },
   "ortosa-1": {
     "autor": "Didier Descouens",
@@ -2118,13 +2184,13 @@
     "url": "https://www.inaturalist.org/observations/128164270"
   },
   "perforatus-perforatus-2": {
-    "autor": "Jay Pruett",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/212994815",
-    "url": "https://www.inaturalist.org/observations/212994815"
+    "autor": "Ryan Hodnett",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg"
   },
   "petromyzon-marinus-1": {
-    "autor": "no rights reserved",
+    "autor": "raffaele48",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/116319148",
     "url": "https://www.inaturalist.org/observations/116319148"
@@ -2261,6 +2327,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg"
   },
+  "regulus-ignicapilla-1": {
+    "autor": "stevestevens",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/209340989",
+    "url": "https://www.inaturalist.org/observations/209340989"
+  },
+  "regulus-ignicapilla-2": {
+    "autor": "egorbirder",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/71050263",
+    "url": "https://www.inaturalist.org/observations/71050263"
+  },
   "rhizocarpon-geographicum-1": {
     "autor": "Christopher Stephens",
     "licencia": "CC BY-SA 4.0",
@@ -2309,6 +2387,18 @@
     "enlace": "https://www.inaturalist.org/photos/281887517",
     "url": "https://www.inaturalist.org/photos/281887517"
   },
+  "rupicapra-rupicapra-1": {
+    "autor": "Nils",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/57107642",
+    "url": "https://www.inaturalist.org/observations/57107642"
+  },
+  "rupicapra-rupicapra-2": {
+    "autor": "Kristof Zyskowski",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/33215601",
+    "url": "https://www.inaturalist.org/observations/33215601"
+  },
   "ruscus-aculeatus-1": {
     "autor": "Josep Gesti",
     "licencia": "CC BY-SA 4.0",
@@ -2352,7 +2442,7 @@
     "url": "https://www.inaturalist.org/observations/223451195"
   },
   "scolopax-rusticola-2": {
-    "autor": "no rights reserved",
+    "autor": "tcager",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/383847937",
     "url": "https://www.inaturalist.org/observations/383847937"
@@ -2364,10 +2454,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Santiaguito_(Scyllarus_arctus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-09,_DD_15.jpg"
   },
   "scyllarus-arctus-2": {
-    "autor": "Vassil",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Acquario_di_Genova_27072015_01_Scyllarus_arctus.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Acquario_di_Genova_27072015_01_Scyllarus_arctus.jpg"
+    "autor": "Liné1",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Scyllarus_arctus_1_by_Line1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Scyllarus_arctus_1_by_Line1.jpg"
   },
   "seccion-vasos-1": {
     "autor": "Berkshire Community College  Bioscience Image Library",
@@ -2514,10 +2604,10 @@
     "url": "https://www.inaturalist.org/observations/252877387"
   },
   "stramonita-haemastoma-2": {
-    "autor": "Valentin Moser",
+    "autor": "Chris Taklis",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/28830834",
-    "url": "https://www.inaturalist.org/observations/28830834"
+    "enlace": "https://www.inaturalist.org/observations/27369598",
+    "url": "https://www.inaturalist.org/observations/27369598"
   },
   "talpa-talpa-1": {
     "autor": "Christoph Moning",

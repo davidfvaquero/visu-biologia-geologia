@@ -1,0 +1,331 @@
+[
+  {
+    "id": "aporia-crataegi",
+    "tipo": "animal",
+    "imagenes": [
+      "img/aporia-crataegi-1.webp",
+      "img/aporia-crataegi-2.webp"
+    ],
+    "nombre": "Aporia crataegi",
+    "alternativas": [
+      "Blanca del espino",
+      "Mariposa del espino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera (Pieridae)",
+    "cientifico": "Aporia crataegi",
+    "pistas": [
+      "Alas de color marfil con todas las venas marcadas en negro; vuela lenta y planea.",
+      "Sus orugas viven en grupo y comen hojas de majuelo y endrino, arbustos con pinchos."
+    ],
+    "info": [
+      "Mariposa diurna (Lepidoptera, Pieridae), emparentada con las blancas de la col.",
+      "Alas blancas con nervios negros muy marcados y borde oscuro; envergadura de 6 a 7 cm.",
+      "Prados, setos y bosques abiertos con majuelos y prunos; norte y montañas de la Península.",
+      "Una generación al año, de mayo a julio; la oruga vive en colonias sobre espino y endrino.",
+      "Otras piérides llevan manchas negras o el reverso amarillento; esta es blanca con nervios.",
+      "No está amenazada, pero en el norte de Europa ha retrocedido al perderse los setos."
+    ]
+  },
+  {
+    "id": "clytus-arietis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/clytus-arietis-1.webp",
+      "img/clytus-arietis-2.webp"
+    ],
+    "nombre": "Clytus arietis",
+    "alternativas": [
+      "Escarabajo avispa",
+      "Longicornio avispa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera (Cerambycidae)",
+    "cientifico": "Clytus arietis",
+    "pistas": [
+      "Cuerpo negro con bandas amarillas y patas rojizas; el dibujo imita a un himenóptero.",
+      "Sus larvas taladran ramas muertas de roble y haya; los adultos liban flores en mayo."
+    ],
+    "info": [
+      "Coleóptero de la familia Cerambycidae; forma parte de los longicornios con dibujo de aviso.",
+      "Élitros negros con bandas amarillas, patas rojizas y antenas cortas; mide 9 a 15 mm.",
+      "Bosques, setos y jardines con madera muerta; común en casi toda Europa y la Península.",
+      "La larva es xilófaga en ramas muertas; el adulto vuela de mayo a julio y visita umbelíferas.",
+      "Los demás longicornios llevan antenas larguísimas; este las tiene cortas y el dibujo de aviso.",
+      "Si se le molesta, imita los movimientos y el zumbido de una avispa."
+    ]
+  },
+  {
+    "id": "melitaea-phoebe",
+    "tipo": "animal",
+    "imagenes": [
+      "img/melitaea-phoebe-1.webp",
+      "img/melitaea-phoebe-2.webp"
+    ],
+    "nombre": "Melitaea phoebe",
+    "alternativas": [
+      "Doncella mayor",
+      "Damer"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera (Nymphalidae)",
+    "cientifico": "Melitaea phoebe",
+    "pistas": [
+      "Anaranjada con dibujo ajedrezado negro; la más grande de su género en la Península.",
+      "Dos vuelos al año; las orugas se crían en grupo en nidos de seda sobre cardos y llantén."
+    ],
+    "info": [
+      "Mariposa diurna (Nymphalidae), del grupo de las doncellas (Melitaea).",
+      "Anaranjada con dibujo ajedrezado negro y lúnulas claras; hasta 5,5 cm de envergadura.",
+      "Herbazales, prados y claros desde el nivel del mar hasta unos 2.600 m; Península y sur de Europa.",
+      "Bivoltina, de abril a septiembre; la oruga es gregaria en nidos de seda y come Centaurea y Plantago.",
+      "Muy parecida a Melitaea cinxia y M. trivia, y al complejo phoebe/pseudornata: se separan por el reverso.",
+      "Los adultos chupan sales de suelos húmedos, a veces en grupos con otras mariposas."
+    ]
+  },
+  {
+    "id": "myrmeleon-formicarius",
+    "tipo": "animal",
+    "imagenes": [
+      "img/myrmeleon-formicarius-1.webp",
+      "img/myrmeleon-formicarius-2.webp"
+    ],
+    "nombre": "Myrmeleon formicarius",
+    "alternativas": [
+      "Hormiga león",
+      "Hormigaleón"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Neuroptera (Myrmeleontidae)",
+    "cientifico": "Myrmeleon formicarius",
+    "pistas": [
+      "Alas largas y transparentes con manchas; antenas cortas que acaban en maza.",
+      "Su larva cava embudos en arena suelta y atrapa a los insectos que resbalan al fondo."
+    ],
+    "info": [
+      "Neuróptero de la familia Myrmeleontidae, las llamadas hormigas león.",
+      "Adulto de alas largas y transparentes con manchas, plegadas como tejado; 3,5 a 4,5 cm de envergadura.",
+      "Suelos arenosos, dunas y zonas secas con arena suelta; Europa y casi toda la Península.",
+      "La larva cava un embudo y captura presas que caen; el adulto es crepuscular y come insectos pequeños.",
+      "Parece una libélula, pero vuela flojo, lleva antenas en maza y pliega las alas en tejado.",
+      "La larva anda hacia atrás y no puede trepar por arena fina y suelta."
+    ]
+  },
+  {
+    "id": "stomoxys-calcitrans",
+    "tipo": "animal",
+    "imagenes": [
+      "img/stomoxys-calcitrans-1.webp",
+      "img/stomoxys-calcitrans-2.webp"
+    ],
+    "nombre": "Stomoxys calcitrans",
+    "alternativas": [
+      "Mosca de los establos",
+      "Mosca picadora"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Diptera (Muscidae)",
+    "cientifico": "Stomoxys calcitrans",
+    "pistas": [
+      "Díptero gris con bandas en el abdomen y trompa rígida hacia delante; se posa con la cabeza alta.",
+      "Macho y hembra chupan sangre; cría en estiércol y paja húmeda de cuadras y granjas."
+    ],
+    "info": [
+      "Díptero de la familia Muscidae, emparentado con la mosca doméstica.",
+      "Gris con abdomen a bandas y manchas; probóscide rígida y dirigida hacia delante; 5 a 7 mm.",
+      "Establos, cuadras y granjas; distribución cosmopolita, muy ligada al ganado.",
+      "Los dos sexos pican y chupan sangre; la larva se cría en estiércol y restos vegetales húmedos.",
+      "La mosca doméstica no pica y tiene la trompa blanda; esta pica y se posa con la cabeza erguida.",
+      "Es vector de anaplasmosis, carbunco y otras enfermedades del ganado."
+    ]
+  },
+  {
+    "id": "iris-oratoria",
+    "tipo": "animal",
+    "imagenes": [
+      "img/iris-oratoria-1.webp",
+      "img/iris-oratoria-2.webp"
+    ],
+    "nombre": "Iris oratoria",
+    "alternativas": [
+      "Mantis mediterránea",
+      "Mantis del Mediterráneo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Mantodea (Eremiaphilidae)",
+    "cientifico": "Iris oratoria",
+    "pistas": [
+      "Verde o parda, con el vientre manchado de rojo en un segmento; caza al acecho entre matorrales.",
+      "La hembra tiene las alas más cortas que el abdomen y al abrirlas muestra dos ocelos oscuros."
+    ],
+    "info": [
+      "Insecto mantodeo (familia Eremiaphilidae), distinto de la mantis religiosa europea (Mantidae).",
+      "Verde, rara vez parda; hasta 6,5 cm; hembra con alas cortas y mancha rojiza bajo el cuarto segmento.",
+      "Matorral seco y xerotérmico del Mediterráneo; presente en la España mediterránea.",
+      "Depredadora al acecho de insectos; pone la ooteca en otoño y los huevos pasan el invierno.",
+      "Al abrir las alas muestra ocelos violeta-pardos que la religiosa no tiene; sus cercos son más cortos.",
+      "Es mediterránea y se ha introducido en California; abre las alas para asustar."
+    ]
+  },
+  {
+    "id": "nepa-cinerea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/nepa-cinerea-1.webp",
+      "img/nepa-cinerea-2.webp"
+    ],
+    "nombre": "Nepa cinerea",
+    "alternativas": [
+      "Escorpión de agua",
+      "Chinche acuática"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hemiptera (Nepidae)",
+    "cientifico": "Nepa cinerea",
+    "pistas": [
+      "Cuerpo plano y oval, pardo, con patas delanteras de pinza y un tubo largo en la cola.",
+      "Vive en charcas y acequias con hojarasca; respira con ese tubo y vuela a otras lagunas."
+    ],
+    "info": [
+      "Hemíptero acuático de la familia Nepidae; no es un escorpión ni tiene aguijón.",
+      "Cuerpo plano y ovalado, pardo, de unos 2 cm; patas delanteras raptoras y sifón respiratorio largo.",
+      "Aguas quietas con hojarasca: charcas, acequias y remansos de ríos.",
+      "Acecha inmóvil y captura larvas e insectos acuáticos; respira con el sifón sin salir del agua.",
+      "No pica con la cola: el tubo es para respirar. La ninfa es parecida pero no tiene alas.",
+      "Puede volar y colonizar charcas nuevas; su picadura con la trompa duele mucho."
+    ]
+  },
+  {
+    "id": "pyrochroa-coccinea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pyrochroa-coccinea-1.webp",
+      "img/pyrochroa-coccinea-2.webp"
+    ],
+    "nombre": "Pyrochroa coccinea",
+    "alternativas": [
+      "Escarabajo cardenal",
+      "Cardenal"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera (Pyrochroidae)",
+    "cientifico": "Pyrochroa coccinea",
+    "pistas": [
+      "Élitros de rojo intenso con cabeza, antenas y patas negras; antenas en forma de sierra.",
+      "Sus larvas cazan bajo la corteza de troncos muertos; los adultos se ven en primavera."
+    ],
+    "info": [
+      "Coleóptero de la familia Pyrochroidae; no es una chinche ni una mariquita.",
+      "Élitros rojo vivo; cabeza, pronoto, patas y antenas negras; antenas aserradas; 14 a 18 mm.",
+      "Bosques húmedos con madera muerta; en la Península, sobre todo en la mitad norte.",
+      "La larva es depredadora bajo la corteza de troncos muertos; el adulto aparece en primavera.",
+      "Pyrrhocoris apterus también es rojo y negro, pero es una chinche de cuerpo blando y sin élitros.",
+      "Su color rojo avisa de que sabe mal: segrega una sustancia repelente."
+    ]
+  },
+  {
+    "id": "zygaena-filipendulae",
+    "tipo": "animal",
+    "imagenes": [
+      "img/zygaena-filipendulae-1.webp",
+      "img/zygaena-filipendulae-2.webp"
+    ],
+    "nombre": "Zygaena filipendulae",
+    "alternativas": [
+      "Gitanilla",
+      "Gitanilla de seis puntos",
+      "Pólibo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera (Zygaenidae)",
+    "cientifico": "Zygaena filipendulae",
+    "pistas": [
+      "Alas negras con brillo metálico y manchas rojas; vuela de día y lleva antenas en maza.",
+      "La oruga verde con manchas negras come loto y otras leguminosas; el adulto es tóxico."
+    ],
+    "info": [
+      "Polilla de la familia Zygaenidae, de vuelo diurno; no es una mariposa diurna verdadera.",
+      "Alas negras con brillo y seis manchas rojas; antenas en maza; 3 a 4 cm de envergadura.",
+      "Prados, taludes y claros con loto corniculado; Europa hasta el sur de Escandinavia.",
+      "Vuela de día en junio y agosto; la oruga verde con puntos negros come leguminosas.",
+      "Otras especies del género llevan cinco manchas; las doncellas son anaranjadas, no negras.",
+      "Acumula glucósidos cianogénicos de la planta y resulta tóxica para los pájaros."
+    ]
+  },
+  {
+    "id": "coccinella-septempunctata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/coccinella-septempunctata-1.webp",
+      "img/coccinella-septempunctata-2.webp"
+    ],
+    "nombre": "Coccinella septempunctata",
+    "alternativas": [
+      "Mariquita de siete puntos",
+      "Mariquita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera (Coccinellidae)",
+    "cientifico": "Coccinella septempunctata",
+    "pistas": [
+      "Élitros rojos salpicados de negro; el pronoto es oscuro con dos manchas claras.",
+      "Adultos y larvas devoran pulgones en huertos y cultivos; inverna en grupos."
+    ],
+    "info": [
+      "Coleóptero de la familia Coccinellidae; la mariquita más común de Europa.",
+      "Élitros rojos con siete puntos negros y pronoto negro con dos manchas blancas; 5 a 8 mm.",
+      "Prados, huertos, jardines y cultivos de toda la Península.",
+      "Adultos y larvas comen pulgones; varias generaciones al año e invernada en grupos al abrigo.",
+      "Otras especies tienen más puntos o son amarillas; el número siete es diagnóstico.",
+      "Se emplea en control biológico: una larva puede comer cientos de pulgones."
+    ]
+  }
+]

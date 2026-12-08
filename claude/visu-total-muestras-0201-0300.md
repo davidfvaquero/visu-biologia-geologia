@@ -277,3 +277,255 @@
   - trypanosoma-evansi-1.webp — Mohamed Ridha Rjeibi et al., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Parasite140104-fig2_Surra_(Trypanosoma_evansi_infection)_in_a_Tunisian_dog.png
 - **Fuentes ficha**: fila `trypanosoma-evansi` de visu-total-lista.md y el artículo de Parasite 2015 (Rjeibi et al.)
 - **Dudas**: solo se encontró una micrografía limpia de la especie; se dejó con una foto antes que meter otra dudosa. Se recortó la barra «5 µm».
+
+## Insectos (10 muestras) · lote 3, prioridad B
+
+### 1. aporia-crataegi
+- **Nombre**: Aporia crataegi
+- **Grupo / orden**: Insecta / Lepidoptera (Pieridae)
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - aporia-crataegi-1.webp — Philip Precey, CC0, https://www.inaturalist.org/observations/249903662
+  - aporia-crataegi-2.webp — Svyatoslav Knyazev, CC BY, https://www.inaturalist.org/observations/253371234
+- **Fuentes ficha**: fila `aporia-crataegi` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 2. clytus-arietis
+- **Nombre**: Clytus arietis
+- **Grupo / orden**: Insecta / Coleoptera (Cerambycidae)
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - clytus-arietis-1.webp — K.A.West, CC0, https://www.inaturalist.org/observations/215874231
+  - clytus-arietis-2.webp — Mike Kerry, CC BY, https://www.inaturalist.org/observations/214664034
+- **Fuentes ficha**: fila `clytus-arietis` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 3. melitaea-phoebe
+- **Nombre**: Melitaea phoebe
+- **Grupo / orden**: Insecta / Lepidoptera (Nymphalidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - melitaea-phoebe-1.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/219272886
+  - melitaea-phoebe-2.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/223706567
+- **Fuentes ficha**: fila `melitaea-phoebe` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 4. myrmeleon-formicarius
+- **Nombre**: Myrmeleon formicarius
+- **Grupo / orden**: Insecta / Neuroptera (Myrmeleontidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - myrmeleon-formicarius-1.webp — Maria G, CC BY, https://www.inaturalist.org/observations/222414627
+  - myrmeleon-formicarius-2.webp — Hanna Larsson, CC BY, https://www.inaturalist.org/observations/83364772
+- **Fuentes ficha**: fila `myrmeleon-formicarius` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: la foto 1 es un ejemplar sobre un muro de piedra liso; se aceptó por ser un sustrato natural y verse el animal entero.
+
+### 5. stomoxys-calcitrans
+- **Nombre**: Stomoxys calcitrans
+- **Grupo / orden**: Insecta / Diptera (Muscidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - stomoxys-calcitrans-1.webp — Jonnas Costa, CC BY, https://www.inaturalist.org/observations/208623067
+  - stomoxys-calcitrans-2.webp — Karol Ox, CC BY, https://www.inaturalist.org/observations/259078128
+- **Fuentes ficha**: fila `stomoxys-calcitrans` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 6. iris-oratoria
+- **Nombre**: Iris oratoria
+- **Grupo / orden**: Insecta / Mantodea (Eremiaphilidae)
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - iris-oratoria-1.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/183470597
+  - iris-oratoria-2.webp — Javier Sánchez Álvarez, CC BY, https://www.inaturalist.org/observations/195677603
+- **Fuentes ficha**: fila `iris-oratoria` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 7. nepa-cinerea
+- **Nombre**: Nepa cinerea
+- **Grupo / orden**: Insecta / Hemiptera (Nepidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - nepa-cinerea-1.webp — Attila Oláh, CC BY, https://www.inaturalist.org/observations/31907350
+  - nepa-cinerea-2.webp — Ruben Ciantia, CC BY, https://www.inaturalist.org/observations/61609919
+- **Fuentes ficha**: fila `nepa-cinerea` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 8. pyrochroa-coccinea
+- **Nombre**: Pyrochroa coccinea
+- **Grupo / orden**: Insecta / Coleoptera (Pyrochroidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - pyrochroa-coccinea-1.webp — Donald Davesne, CC BY, https://www.inaturalist.org/observations/219209731
+  - pyrochroa-coccinea-2.webp — saydelah, CC BY, https://www.inaturalist.org/observations/165098887
+- **Fuentes ficha**: fila `pyrochroa-coccinea` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 9. zygaena-filipendulae
+- **Nombre**: Zygaena filipendulae
+- **Grupo / orden**: Insecta / Lepidoptera (Zygaenidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - zygaena-filipendulae-1.webp — SteveM4560, CC BY, https://www.inaturalist.org/observations/167347103
+  - zygaena-filipendulae-2.webp — Louis Imbeau, CC BY, https://www.inaturalist.org/observations/14336386
+- **Fuentes ficha**: fila `zygaena-filipendulae` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 10. coccinella-septempunctata
+- **Nombre**: Coccinella septempunctata
+- **Grupo / orden**: Insecta / Coleoptera (Coccinellidae)
+- **Prioridad**: C · **Comunidades**: no ha caído (completa el grupo)
+- **Fotos** (2):
+  - coccinella-septempunctata-1.webp — Quartl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_qtl1.jpg
+  - coccinella-septempunctata-2.webp — Stephan Sprinz, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Siebenpunkt-Marienk%C3%A4fer_(Coccinella_septempunctata)_auf_Bl%C3%BCte_im_FFH-Gebiet_%22Viernheimer_Waldheide_und_angrenzende_Fl%C3%A4chen%22.jpg
+- **Fuentes ficha**: fila `coccinella-septempunctata` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+
+## Otros artrópodos (4 muestras) · lote 3, prioridad B
+
+### 1. munidopsis-polymorpha
+- **Nombre**: Munidopsis polymorpha
+- **Grupo / orden**: Malacostraca / Decapoda (Munidopsidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - munidopsis-polymorpha-1.webp — Donald Davesne, CC BY, https://www.inaturalist.org/observations/253449314
+  - munidopsis-polymorpha-2.webp — Philipp, CC BY, https://www.inaturalist.org/observations/89948994
+- **Fuentes ficha**: fila `munidopsis-polymorpha` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: fotos de cueva, con poca luz y el animal pequeño en el encuadre.
+
+### 2. scyllarus-arctus
+- **Nombre**: Scyllarus arctus
+- **Grupo / orden**: Malacostraca / Decapoda (Scyllaridae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - scyllarus-arctus-1.webp — Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Santiaguito_(Scyllarus_arctus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-09,_DD_15.jpg
+  - scyllarus-arctus-2.webp — Liné1, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Scyllarus_arctus_1_by_Line1.jpg
+- **Fuentes ficha**: fila `scyllarus-arctus` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: la foto 2 tiene una pata de otro crustáceo en una esquina, fuera del sujeto; la foto 1 es la mejor toma de la especie hallada en fuente libre.
+
+### 3. pagurus-bernhardus
+- **Nombre**: Pagurus bernhardus
+- **Grupo / orden**: Malacostraca / Decapoda (Paguridae)
+- **Prioridad**: C · **Comunidades**: no ha caído (completa el grupo)
+- **Fotos** (2):
+  - pagurus-bernhardus-1.webp — Donald Davesne, CC BY, https://www.inaturalist.org/observations/164842609
+  - pagurus-bernhardus-2.webp — Donald Davesne, CC BY, https://www.inaturalist.org/observations/163950688
+- **Fuentes ficha**: fila `pagurus-bernhardus` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 4. perforatus-perforatus
+- **Nombre**: Perforatus perforatus
+- **Grupo / orden**: Crustacea / Balanidae (Cirripedia)
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - perforatus-perforatus-1.webp — Sara Navarro, CC BY, https://www.inaturalist.org/observations/128164270
+  - perforatus-perforatus-2.webp — Ryan Hodnett, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg
+- **Fuentes ficha**: fila `perforatus-perforatus` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: las dos fotos son primeros planos de grupos de conchas; se ven las placas y el opérculo, pero no hay una toma general del animal vivo con los cirros fuera.
+
+
+## Moluscos (6 muestras) · lote 3, prioridad B
+
+### 1. argonauta-argo
+- **Nombre**: Argonauta argo
+- **Grupo / orden**: Cephalopoda / Octopoda (Argonautidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - argonauta-argo-1.webp — Bryce Watts-Parker, CC BY, https://www.inaturalist.org/observations/261921453
+  - argonauta-argo-2.webp — Bryce Watts-Parker, CC BY, https://www.inaturalist.org/observations/334660788
+- **Fuentes ficha**: fila `argonauta-argo` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 2. anomia-ephippium
+- **Nombre**: Anomia ephippium
+- **Grupo / orden**: Bivalvia / Ostreida (Anomiidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - anomia-ephippium-1.webp — Liva Erkul, CC BY, https://www.inaturalist.org/observations/224697885
+  - anomia-ephippium-2.webp — Patrick Le Mao, CC0, https://www.inaturalist.org/observations/334239331
+- **Fuentes ficha**: fila `anomia-ephippium` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: la foto 2 es una concha vacía sobre arena; la 1 es el animal vivo.
+
+### 3. aporrhais-pes-pelicani
+- **Nombre**: Aporrhais pespelecani
+- **Grupo / orden**: Gastropoda / Littorinimorpha (Aporrhaidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - aporrhais-pes-pelicani-1.webp — Holger Krisp, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Pelikanfu%C3%9F_Aporrhais_pespelecani.jpg
+  - aporrhais-pes-pelicani-2.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aporrhais_pespelecani.001_-_MPM_San_Cibrao.jpg
+- **Fuentes ficha**: fila `aporrhais-pes-pelicani` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 4. cepaea-hortensis
+- **Nombre**: Cepaea hortensis
+- **Grupo / orden**: Gastropoda / Stylommatophora (Helicidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - cepaea-hortensis-1.webp — Patrick Meurin, CC BY, https://www.inaturalist.org/observations/83829384
+  - cepaea-hortensis-2.webp — kitbeard, CC BY, https://www.inaturalist.org/observations/82042714
+- **Fuentes ficha**: fila `cepaea-hortensis` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 5. stramonita-haemastoma
+- **Nombre**: Stramonita haemastoma
+- **Grupo / orden**: Gastropoda / Neogastropoda (Muricidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - stramonita-haemastoma-1.webp — Francesco Santoro, CC BY, https://www.inaturalist.org/observations/252877387
+  - stramonita-haemastoma-2.webp — Chris Taklis, CC BY, https://www.inaturalist.org/observations/27369598
+- **Fuentes ficha**: fila `stramonita-haemastoma` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 6. glaucus-atlanticus
+- **Nombre**: Glaucus atlanticus
+- **Grupo / orden**: Gastropoda / Nudibranchia (Glaucidae)
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - glaucus-atlanticus-1.webp — Liam Clayton Media, CC0, https://www.inaturalist.org/observations/74024211
+  - glaucus-atlanticus-2.webp — Thomas Mesaglio, CC BY, https://www.inaturalist.org/observations/104453938
+- **Fuentes ficha**: fila `glaucus-atlanticus` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+
+## Otros invertebrados (4 muestras) · lote 3, prioridad B
+
+### 1. velella-velella
+- **Nombre**: Velella velella
+- **Grupo / orden**: Hydrozoa / Anthoathecata (Porpitidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - velella-velella-1.webp — Niki Hubbard, CC BY, https://www.inaturalist.org/observations/59297766
+  - velella-velella-2.webp — liam1294, CC BY, https://www.inaturalist.org/observations/13891111
+- **Fuentes ficha**: fila `velella-velella` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: la foto 2 es del animal flotando, con el disco poco contrastado sobre el agua; se conservó por ser el aspecto natural en el mar.
+
+### 2. spongia-officinalis
+- **Nombre**: Spongia officinalis
+- **Grupo / orden**: Porifera / Dictyoceratida (Spongiidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - spongia-officinalis-1.webp — Diego Delso, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Esponja_(Spongia_officinalis),_Mauricio,_2025-09-24,_DD_67.jpg
+  - spongia-officinalis-2.webp — Dornicke, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg
+- **Fuentes ficha**: fila `spongia-officinalis` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: ninguna relevante; fotos revisadas una a una (especie correcta, fondo natural, sin texto, manos ni escalas).
+
+### 3. eunicella-verrucosa
+- **Nombre**: Eunicella verrucosa
+- **Grupo / orden**: Anthozoa / Alcyonacea (Gorgoniidae)
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - eunicella-verrucosa-1.webp — Rebekah Bajkó, CC BY, https://www.inaturalist.org/observations/381745115
+  - eunicella-verrucosa-2.webp — Julien Renoult, CC BY, https://www.inaturalist.org/observations/17506683
+- **Fuentes ficha**: fila `eunicella-verrucosa` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: las colonias salen pequeñas en el encuadre; se revisó que el abanico y las verrugas se distingan.
+
+### 4. ophioderma-longicaudum
+- **Nombre**: Ophioderma longicaudum
+- **Grupo / orden**: Ophiuroidea / Ophiurida (Ophiodermatidae)
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (2):
+  - ophioderma-longicaudum-1.webp — Demian Hiß, CC BY, https://www.inaturalist.org/observations/246168654
+  - ophioderma-longicaudum-2.webp — Ben Jobson, CC BY, https://www.inaturalist.org/observations/213215467
+- **Fuentes ficha**: fila `ophioderma-longicaudum` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
+- **Dudas**: la foto 1 incluye un erizo al fondo, ajeno al sujeto.
+
