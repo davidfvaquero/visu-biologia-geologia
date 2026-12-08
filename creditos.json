@@ -137,12 +137,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_20241115a.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_20241115a.jpg"
   },
-  "arca-noae-1": {
-    "autor": "kostaszontanos",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/356502703",
-    "url": "https://www.inaturalist.org/photos/356502703"
-  },
   "arca-noae-2": {
     "autor": "katya",
     "licencia": "CC BY",
@@ -245,12 +239,7 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg"
   },
-  "bubo-bubo-1": {
-    "autor": "Susan Marley",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/90584037",
-    "url": "https://www.inaturalist.org/observations/90584037"
-  },
+
   "bubo-bubo-2": {
     "autor": "Artemy Savko",
     "licencia": "CC0",
@@ -383,12 +372,7 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Chalcides_bedriagai08.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chalcides_bedriagai08.jpg"
   },
-  "chalcides-striatus-1": {
-    "autor": "Ane Hos",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/8008300",
-    "url": "https://www.inaturalist.org/observations/8008300"
-  },
+
   "chalcides-striatus-2": {
     "autor": "Wouter Beukema",
     "licencia": "CC BY",
@@ -899,12 +883,6 @@
     "enlace": "https://www.inaturalist.org/observations/63248037",
     "url": "https://www.inaturalist.org/observations/63248037"
   },
-  "gadus-morhua-2": {
-    "autor": "Nicola Faulks",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/238119124",
-    "url": "https://www.inaturalist.org/observations/238119124"
-  },
   "garrulus-glandarius-1": {
     "autor": "Helen Bovill",
     "licencia": "CC BY",
@@ -1241,12 +1219,7 @@
     "enlace": "https://www.inaturalist.org/photos/523184422",
     "url": "https://www.inaturalist.org/photos/523184422"
   },
-  "macroglossum-stellatarum-2": {
-    "autor": "nick88",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/88689282",
-    "url": "https://www.inaturalist.org/photos/88689282"
-  },
+
   "macroglossum-stellatarum-3": {
     "autor": "nearwildhelen",
     "licencia": "CC BY",
@@ -1289,12 +1262,7 @@
     "enlace": "https://www.inaturalist.org/observations/85968234",
     "url": "https://www.inaturalist.org/observations/85968234"
   },
-  "malpolon-monspessulanus-2": {
-    "autor": "Jordi Casanovas",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/342728715",
-    "url": "https://www.inaturalist.org/observations/342728715"
-  },
+
   "marcasita-1": {
     "autor": "Didier Descouens",
     "licencia": "CC BY-SA 4.0",
@@ -1361,12 +1329,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG"
   },
-  "mustela-nivalis-1": {
-    "autor": "Emad Tahaei",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/149710566",
-    "url": "https://www.inaturalist.org/observations/149710566"
-  },
   "mustela-nivalis-2": {
     "autor": "Istvan Sipos",
     "licencia": "CC0",
@@ -1421,12 +1383,7 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg"
   },
-  "neuropteris-3": {
-    "autor": "Bloopityboop",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_ovata.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_ovata.jpg"
-  },
+
   "oedipoda-caerulescens-1": {
     "autor": "kostaszontanos",
     "licencia": "CC BY",
@@ -1613,12 +1570,7 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG"
   },
-  "rhynchonella-2": {
-    "autor": "porshunta",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Leptaena_sp_%2B_Rhynchonella_sp.2_-_Silurico_medio.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Leptaena_sp_%2B_Rhynchonella_sp.2_-_Silurico_medio.JPG"
-  },
+
   "rosalia-alpina-1": {
     "autor": "IvanHabiprot",
     "licencia": "CC BY 4.0",
@@ -1996,12 +1948,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/262142217",
     "url": "https://www.inaturalist.org/observations/262142217"
-  },
-  "zeus-faber-2": {
-    "autor": "Bernard Picton",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/37069353",
-    "url": "https://www.inaturalist.org/observations/37069353"
   },
   "genetta-genetta": {
     "autor": "Pål A. Olsvik",

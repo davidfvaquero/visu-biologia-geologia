@@ -140,7 +140,6 @@
     "id": "bubo-bubo",
     "tipo": "animal",
     "imagenes": [
-      "img/bubo-bubo-1.webp",
       "img/bubo-bubo-2.webp"
     ],
     "nombre": "Bubo bubo",

@@ -64,7 +64,7 @@
       "Céspedes, bordes de caminos, jardines y suelos nitrogenados; común en toda España.",
       "Saprófito; madura por autodigestión (delicuescencia) que convierte el sombrero en tinta negra.",
       "Otros coprinos grises tienen el sombrero más delgado y acanalado desde el principio.",
-      "Buen comestible de joven, antes de que ennegrezca; no se debe mezclar con alcohol."
+      "Buen comestible de joven, antes de que ennegrezca; la reacción con alcohol está bien documentada en Coprinopsis atramentaria, pero en esta especie la evidencia es discrepante."
     ]
   },
   {
@@ -131,7 +131,7 @@
       "Carpóforo perenne, duro como la madera, en forma de casco o pezuña, gris con bandas concéntricas; poros en la cara inferior.",
       "Troncos y tocones de haya, abedul y otras frondosas; norte peninsular.",
       "Parásito y saprófito del leño: produce pudrición blanca en el interior del árbol.",
-      "Otras repisas leñosas son pardas o rojizas y su forma y huésped son distintos.",
+      "Frente a la repisa amarilla y carnosa de Laetiporus sulphureus, este conk es duro, gris y perenne.",
       "De su carne se hacía la yesca para encender fuego; no es comestible por su dureza."
     ]
   },
@@ -154,18 +154,18 @@
     ],
     "reino": "Fungi",
     "grupo": "Basidiomicetos",
-    "orden": "Fomitopsidaceae",
+    "orden": "Laetiporaceae",
     "cientifico": "Laetiporus sulphureus",
     "pistas": [
       "Repisas amarillas apiladas como tejas sobre troncos de roble o castaño.",
       "Su carne blanda recuerda a la de un ave; provoca pudrición parda en la madera."
     ],
     "info": [
-      "Basidiomiceto del orden Polyporales, familia Fomitopsidaceae.",
+      "Basidiomiceto del orden Polyporales, familia Laetiporaceae.",
       "Carpóforos en repisas imbricadas de color amarillo azufre a anaranjado; poros amarillos; carne blanca y blanda.",
       "Troncos vivos o muertos de quercíneas y castaño; oeste y norte peninsular.",
       "Parásito de la madera que causa pudrición parda; aparece en verano y otoño.",
-      "Otras setas de repisa son pardas o grises y leñosas, no amarillas y carnosas.",
+      "Frente al conk duro, gris y perenne de Fomes fomentarius, estas repisas son amarillas y carnosas.",
       "Comestible de joven, aunque puede provocar molestias digestivas en algunas personas."
     ]
   },
@@ -198,7 +198,7 @@
       "Talo areolado amarillo verdoso con un protalo negro entre las areolas; apotecios negros hundidos.",
       "Rocas silíceas desnudas, sobre todo en montaña y zonas frías; norte y sistemas montañosos.",
       "Crece muy lentamente (décimas de milímetro al año); se reproduce por esporas y por fragmentos.",
-      "Otras costras amarillas no tienen el dibujo negro que separa las areolas.",
+      "Otras costras amarillas, como R. lecanorinum, también muestran líneas negras; aquí las areolas son pequeñas y angulosas y los apotecios negros quedan hundidos entre ellas.",
       "Se usa en liquenometría para datar morrenas y superficies rocosas recientes."
     ]
   },

@@ -107,8 +107,7 @@
     "id": "zeus-faber",
     "tipo": "animal",
     "imagenes": [
-      "img/zeus-faber-1.webp",
-      "img/zeus-faber-2.webp"
+      "img/zeus-faber-1.webp"
     ],
     "nombre": "Zeus faber",
     "alternativas": [
@@ -141,8 +140,7 @@
     "id": "gadus-morhua",
     "tipo": "animal",
     "imagenes": [
-      "img/gadus-morhua-1.webp",
-      "img/gadus-morhua-2.webp"
+      "img/gadus-morhua-1.webp"
     ],
     "nombre": "Gadus morhua",
     "alternativas": [

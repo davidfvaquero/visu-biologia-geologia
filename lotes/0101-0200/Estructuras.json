@@ -8,13 +8,13 @@
     "prioridad": "B",
     "comunidades": ["Galicia"],
     "pistas": [
-      "Perfil transversal con fondo ancho y plano y paredes casi verticales.",
+      "Perfil transversal con fondo ancho y plano y paredes escarpadas.",
       "Lo excavó el hielo al deslizarse; su fondo no es estrecho como el de un río."
     ],
     "info": [
       "Forma de relieve glaciar: valle excavado por un glaciar.",
       "El hielo arranca y pule el fondo y las paredes al deslizarse cuesta abajo.",
-      "Perfil transversal en U: fondo plano y ancho, paredes verticales, hombreras en los flancos.",
+      "Perfil transversal en U: fondo plano y ancho, paredes escarpadas, hombreras en los flancos.",
       "Se distingue del valle fluvial, que es estrecho y en V.",
       "En España, Ordesa y los valles altos del Pirineo, Picos de Europa y Gredos.",
       "Indica glaciaciones antiguas y ayuda a leer el paisaje de montaña."
@@ -29,14 +29,14 @@
     "prioridad": "B",
     "comunidades": ["Galicia"],
     "pistas": [
-      "Bloques de seis caras encajados unos con otros en un acantilado de lava.",
+      "Bloques de tres a siete caras, casi siempre hexagonales, encajados en un acantilado de lava.",
       "Se forman al enfriarse y contraerse la lava de una colada."
     ],
     "info": [
       "Estructura volcánica propia de rocas como el basalto.",
       "Al enfriarse la lava, se contrae y se agrieta en prismas perpendiculares a la superficie.",
-      "Columnas prismáticas, casi siempre hexagonales, encajadas y alineadas.",
-      "Se distingue de la estratificación sedimentaria porque las columnas son verticales y cortan la roca.",
+      "Columnas prismáticas de 3 a 7 caras, casi siempre hexagonales, encajadas y alineadas.",
+      "Se distingue de la estratificación sedimentaria porque las columnas son perpendiculares a la superficie de enfriamiento y cortan la roca.",
       "Castellfollit de la Roca (Girona) y las islas Canarias muestran columnas de basalto.",
       "Explica la forma de acantilados y de los llamados órganos basálticos."
     ]

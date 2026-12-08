@@ -2,5 +2,37 @@
  {
   "foto": "celestina-2",
   "motivo": "Tiene aspecto de baritina o selenita, no de celestina. (Pendiente de decidir.)"
+ },
+ {
+  "foto": "macroglossum-stellatarum-2",
+  "motivo": "La polilla sale muy borrosa y pixelada; cuesta distinguir sus rasgos."
+ },
+ {
+  "foto": "chalcides-striatus-1",
+  "motivo": "El eslizón está desenfocado y sus marcas no se distinguen bien."
+ },
+ {
+  "foto": "malpolon-monspessulanus-2",
+  "motivo": "La serpiente está muy desenfocada y apenas se aprecian sus rasgos."
+ },
+ {
+  "foto": "bubo-bubo-1",
+  "motivo": "La pose rígida y la mirada parecen de taxidermia; hace falta confirmarlo."
+ },
+ {
+  "foto": "zeus-faber-2",
+  "motivo": "El pez no parece un San Pedro (cuerpo moteado y espinas, no dorado); no se ve claro que sea la especie."
+ },
+ {
+  "foto": "gadus-morhua-2",
+  "motivo": "Pez alargado y delgado sin rasgos claros de bacalao; no se ve claro que sea la especie."
+ },
+ {
+  "foto": "arca-noae-1",
+  "motivo": "La concha está sobre tela blanca, no sobre un fondo natural."
+ },
+ {
+  "foto": "mustela-nivalis-1",
+  "motivo": "Fondo de pared de hormigón y pose de animal posiblemente cautivo; la cola parece más de armiño que de comadreja."
  }
 ]

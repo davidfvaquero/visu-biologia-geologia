@@ -73,8 +73,7 @@
     "id": "malpolon-monspessulanus",
     "tipo": "animal",
     "imagenes": [
-      "img/malpolon-monspessulanus-1.webp",
-      "img/malpolon-monspessulanus-2.webp"
+      "img/malpolon-monspessulanus-1.webp"
     ],
     "nombre": "Malpolon monspessulanus",
     "alternativas": [
@@ -140,7 +139,6 @@
     "id": "chalcides-striatus",
     "tipo": "animal",
     "imagenes": [
-      "img/chalcides-striatus-1.webp",
       "img/chalcides-striatus-2.webp"
     ],
     "nombre": "Chalcides striatus",

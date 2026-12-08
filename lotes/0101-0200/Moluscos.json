@@ -3,7 +3,6 @@
     "id": "arca-noae",
     "tipo": "animal",
     "imagenes": [
-      "img/arca-noae-1.webp",
       "img/arca-noae-2.webp"
     ],
     "nombre": "Arca noae",
@@ -126,7 +125,7 @@
       "Es depredador de babosas y de otros moluscos; abunda en huertos y jardines del Mediterráneo."
     ],
     "info": [
-      "Gasterópodo terrestre de la familia Subulinidae.",
+      "Gasterópodo terrestre de la familia Achatinidae.",
       "Concha cónica alargada de 3-4 cm; al madurar pierde las vueltas apicales (decollación).",
       "Suelos calizos, huertos, jardines y matorral; común en el Mediterráneo y en expansión.",
       "Depredador: sigue el rastro de otros caracoles y los ataca con la rádula.",
