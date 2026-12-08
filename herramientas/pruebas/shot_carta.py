@@ -2,7 +2,7 @@
 
 Para que la tarjeta salga enseguida aunque haya cientos, la sesión se juega con un deck.js
 reducido a esa tarjeta y otra más (por eso, en la captura, el número de inventario no es el real)."""
-import sys
+import re, sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
 
@@ -38,7 +38,7 @@ with sync_playwright() as p:
     nombres = {t["id"]: t["nombre"] for t in page.evaluate("window.DECK").get("tarjetas")}
     page.tap("#tanda-20"); page.wait_for_timeout(300)
     for k in range(4):
-        cid = page.get_attribute("#pieza", "src").split("/")[-1].rsplit(".", 1)[0]
+        cid = re.sub(r"-\d+$", "", page.get_attribute("#pieza", "src").split("/")[-1].rsplit(".", 1)[0])
         if cid == objetivo:
             page.evaluate("document.getElementById('respuesta').blur()"); page.wait_for_timeout(300)
             page.screenshot(path=f"shots/{objetivo}-1-pregunta.png")

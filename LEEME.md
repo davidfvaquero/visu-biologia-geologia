@@ -1,12 +1,59 @@
 # VISU BIOLOGÍA Y GEOLOGÍA · Paquete (sitio estático)
 
-Adaptación estática para GitHub Pages de la app «VISU ROCAS Y MINERALES». La app se sirve desde la raíz del repositorio.
+Adaptación estática de «VISU ROCAS Y MINERALES» para GitHub Pages.
 
-- `index.html`: la app (una sola página, sin dependencias externas salvo Google Fonts).
-- `deck.js`: las muestras, cada una con su `id`, tipo, foto (`imagen`), nombre, alternativas, 2 pistas y la ficha de 6 líneas (`info`). De momento, las 67 de «VISU ROCAS Y MINERALES» tal cual (mismo `id`, misma foto, misma ficha y mismas pistas).
-- `img/<id>.webp`: las fotos depuradas, con fondo transparente.
-- `creditos.json`: créditos de las fotos, por `id`: `{ "autor": "…", "licencia": "…", "enlace": "…" }`. Si una muestra no aparece, su ficha no muestra crédito. Vacío por ahora (`{}`).
-- `.nojekyll`: para que GitHub Pages sirva los archivos tal cual.
+**Web publicada:** https://davidfvaquero.github.io/visu-biologia-geologia/
+**Repositorio:** https://github.com/davidfvaquero/visu-biologia-geologia (público)
+
+Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `img/` y `.nojekyll`.
+La rama `main` (este proyecto completo, con PDFs de exámenes y fuentes) **no se publica**.
+
+## Qué hay en el proyecto
+
+- `index.html`: la app (una sola página; carga Google Fonts).
+- `deck.js`: las muestras. Cada una tiene `id`, `tipo`, foto(s) (`imagen` o `imagenes`), `nombre`, `alternativas`, 2 pistas (`pistas`), la ficha de 6 líneas (`info`) y, opcionales, `prioridad`, `comunidades`, `reino`, `grupo`, `orden`, `cientifico`.
+- `img/<id>.webp`: las fotos depuradas, con fondo transparente. Varias fotos por muestra: `<id>-1.webp`, `<id>-2.webp`…
+- `creditos.json`: crédito de cada foto, por nombre de fichero sin `.webp`: `{ "<id>-1": { "autor": "…", "licencia": "…", "enlace": "…" } }`. Las fotos sin entrada no muestran crédito.
+- `revision/`: página para revisar las muestras (se publica también).
+- `herramientas/`: validación y montaje de lotes, y las pruebas automáticas (`herramientas/pruebas/`).
+- `claude/`: documentación del proyecto. No se publica.
+
+## Cómo añadir muestras
+
+1. Preparar el lote con el formato de `claude/visu-formato-lote.md`.
+2. Comprobar el lote: `python3 herramientas/validar_lote.py <lote>` (debe decir «RESULTADO: lote correcto»).
+3. Montar el lote en `deck.js` y `img/`: `python3 herramientas/montar_deck.py <lote>`.
+4. Pasar las pruebas: `claude/visu-pruebas.md` (`revisar_pistas.py`, `test_session.py`, `shot_carta.py <id>`).
+5. Mirar las fotos antes de publicar (no deben quedar restos del recorte ni nada que no sea la muestra).
+6. Publicar (ver abajo).
+
+No hace falta tocar `index.html` ni los scripts de prueba para añadir muestras: todo sale de `deck.js`.
+
+## Cómo publicar un cambio
+
+Los archivos de la app se copian a una copia de `gh-pages` y se suben a esa rama:
+
+```bash
+git clone --branch gh-pages https://github.com/davidfvaquero/visu-biologia-geologia.git /tmp/publicar-visu
+cp index.html deck.js creditos.json /tmp/publicar-visu/
+cp -r img/. /tmp/publicar-visu/img/
+cd /tmp/publicar-visu && git add -A && git commit -m "Lote: <descripción>" && git push origin gh-pages
+```
+
+Después, `gh run list` o `gh api repos/davidfvaquero/visu-biologia-geologia/pages` debe dar `built`. Luego comprobar la URL con el navegador en móvil. Borrar la copia temporal cuando termine.
+
+## Estadísticas
+
+Las estadísticas se guardan **solo en este navegador** (localStorage, clave `visu-machine:estadisticas:v1`). En «Mis estadísticas» están los botones **Exportar estadísticas** e **Importar estadísticas** para pasarlas entre el móvil y el ordenador. Al importar se unen muestra a muestra, quedándose con el dato más reciente.
+
+## Conectar un backend en el futuro
+
+Todo el guardado pasa por un único módulo de la app, `Almacen` (funciones `cargar()` y `guardar()`, en `index.html`). Para una cuenta o una base de datos basta con:
+
+1. Cambiar `Almacen.cargar()` y `Almacen.guardar()` para leer y escribir en el servidor.
+2. Al recibir datos remotos: `est = fusionar(est, sanear(remoto))` y `Almacen.guardar(est)`.
+
+No hay que tocar el resto de la app. Detalles en `claude/app-estadisticas-modulo.md`.
 
 ## Ver en local
 
@@ -14,14 +61,3 @@ Adaptación estática para GitHub Pages de la app «VISU ROCAS Y MINERALES». La
 python3 -m http.server 8000
 # abrir http://localhost:8000/index.html
 ```
-
-Las estadísticas se guardan **solo en este navegador** (localStorage, clave `visu-machine:estadisticas:v1`). En «Mis estadísticas» están los botones **Exportar estadísticas** e **Importar estadísticas** para pasarlas entre el móvil y el ordenador (fichero JSON o código copiable); al importar se unen muestra a muestra quedándose con el dato más reciente.
-
-Todo el guardado pasa por un único módulo de la app (`Almacen`, con `cargar()`/`guardar()`); para conectar una cuenta en el futuro basta con cambiar ese módulo (y llamar a `fusionar()` al recibir datos remotos), sin tocar el resto de la app. Detalles en `claude/app-estadisticas-modulo.md`.
-
-## Documentación del proyecto (`claude/`)
-
-- `encargo.md`: encargo completo.
-- `app-identifica-la-muestra.md`: cómo funciona la app original y el formato de `deck.js`.
-- `app-estadisticas-modulo.md`: el módulo de guardado y el crédito de las fotos.
-- `visu-pruebas.md`: pruebas automáticas (`revisar_pistas.py`, `test_session.py`, `shot_carta.py`).
