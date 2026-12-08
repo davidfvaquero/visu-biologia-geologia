@@ -24,16 +24,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Actinia_equina_(Boulogne-sur-Mer).jpg"
   },
   "adiantum-capillus-veneris-1": {
-    "autor": "Syrio",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_03.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_03.jpg"
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_kz08.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_kz08.jpg"
   },
   "adiantum-capillus-veneris-2": {
-    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "autor": "Syrio",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_kz05.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_kz05.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Adiantum_capillus-veneris_01.jpg"
   },
   "alnus-glutinosa-1": {
     "autor": "AEngelhardt",
@@ -149,11 +149,29 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Asterias_rubens_179028456.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Asterias_rubens_179028456.jpg"
   },
+  "belone-belone-1": {
+    "autor": "no rights reserved",
+    "licencia": "cc0",
+    "enlace": "https://www.inaturalist.org/observations/419108841",
+    "url": "https://www.inaturalist.org/observations/419108841"
+  },
+  "belone-belone-2": {
+    "autor": "no rights reserved",
+    "licencia": "cc0",
+    "enlace": "https://www.inaturalist.org/observations/419108827",
+    "url": "https://www.inaturalist.org/observations/419108827"
+  },
   "betula-pendula-1": {
     "autor": "Percita at Flickr",
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg"
+  },
+  "blepharisma-1": {
+    "autor": "Fritzmann2002",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Unknown_Blepharisma_species_under_a_light_microscope.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Unknown_Blepharisma_species_under_a_light_microscope.jpg"
   },
   "briza-minor-1": {
     "autor": "mjpapay",
@@ -166,6 +184,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg"
+  },
+  "bufo-bufo-1": {
+    "autor": "(c) Diego González Dopico, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "enlace": "https://www.inaturalist.org/observations/419267064",
+    "url": "https://www.inaturalist.org/observations/419267064"
   },
   "buthus-occitanus-1": {
     "autor": "Benjamin Carbuccia",
@@ -238,6 +262,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg"
+  },
+  "chondrus-crispus-1": {
+    "autor": "Ryan Hodnett",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Gooseberry_Cove_Provincial_Park,_Newfoundland_2019-08-10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Irish_Moss_(Chondrus_crispus)_-_Gooseberry_Cove_Provincial_Park,_Newfoundland_2019-08-10.jpg"
+  },
+  "chondrus-crispus-2": {
+    "autor": "Ansgar Gruber",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_2015-09-08_ag_M0010183.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chondrus_crispus_2015-09-08_ag_M0010183.jpg"
   },
   "chrysaora-hysoscella-1": {
     "autor": "jeremy_capelle",
@@ -449,6 +485,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png",
     "url": "https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png"
   },
+  "equisetum-telmateia-1": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_kz03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_kz03.jpg"
+  },
+  "equisetum-telmateia-2": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_subsp._telmateia_kz01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Equisetum_telmateia_subsp._telmateia_kz01.jpg"
+  },
   "escherichia-coli-1": {
     "autor": "Ajay Kumar Chaurasiya",
     "licencia": "CC0",
@@ -550,12 +598,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
-  },
-  "giardia-sp-1": {
-    "autor": "CDC / Mahmud Tari",
-    "licencia": "Dominio publico",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg"
   },
   "globicephala-melas": {
     "autor": "Aleuze",
@@ -905,6 +947,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG"
   },
+  "narcissus-pseudonarcissus-1": {
+    "autor": "Agadez",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_%E2%80%93_front.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_%E2%80%93_front.jpg"
+  },
   "nebulosa-orion": {
     "autor": "NASA/JPL (Hubble)",
     "licencia": "Dominio publico (NASA)",
@@ -940,6 +988,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/514072388",
     "url": "https://www.inaturalist.org/photos/514072388"
+  },
+  "ophrys-apifera-1": {
+    "autor": "JackyM59",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ophrys_abeille,Ophrys_apifera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ophrys_abeille,Ophrys_apifera.jpg"
+  },
+  "ophrys-apifera-2": {
+    "autor": "(Hans Hillewaert)",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_(autopollination).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ophrys_apifera_(autopollination).jpg"
   },
   "osmunda-regalis-1": {
     "autor": "Christian Fischer",
@@ -1114,6 +1174,12 @@
     "licencia": "CC BY 2.5",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg"
+  },
+  "sambucus-nigra-2": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_kz18.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_kz18.jpg"
   },
   "sardina-pilchardus": {
     "autor": "Etrusko25",

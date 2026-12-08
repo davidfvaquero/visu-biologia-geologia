@@ -50,7 +50,7 @@
   {
     "id": "hepatocito",
     "tipo": "histologia",
-    "imagenes": ["img/hepatocito-1.webp"],
+    "imagenes": ["img/hepatocito-1.webp", "img/hepatocito-2.webp"],
     "nombre": "Hepatocito",
     "alternativas": ["Célula hepática", "Célula del hígado"],
     "prioridad": "B",

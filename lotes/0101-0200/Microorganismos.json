@@ -1,0 +1,27 @@
+[
+  {
+    "id": "blepharisma-sp",
+    "tipo": "histologia",
+    "imagenes": ["img/blepharisma-1.webp"],
+    "nombre": "Blepharisma sp.",
+    "alternativas": ["Blepharisma", "Ciliado rosado", "Ciliado heterotríquido"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Protoctista",
+    "grupo": "Ciliados",
+    "orden": "Heterotrichida",
+    "cientifico": "Blepharisma sp.",
+    "pistas": [
+      "Protozoo alargado de tono rosa con un cinturón de cilios en un solo lado.",
+      "Su tono rosa lo distingue de otros protistas transparentes del agua."
+    ],
+    "info": [
+      "Protozoo ciliado del orden Heterotrichida, género Blepharisma, familia Blepharismidae.",
+      "Microscopio de luz o contraste de fase; aumento de 100 a 400x.",
+      "Cuerpo alargado con cinturón de membranelas ciliadas en un lado y pigmento rosado (blefarismina).",
+      "Paramecio tiene forma de zapato oval y no presenta el pigmento rosado característico.",
+      "Se alimenta de bacterias y partículas en suspensión que filtra con sus cilios.",
+      "Aguas estancadas, charcas y charcos con materia orgánica en descomposición."
+    ]
+  }
+]

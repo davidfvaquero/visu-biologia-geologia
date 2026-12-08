@@ -242,3 +242,55 @@
 - **Dudas**: ninguna relevante; fotos revisadas una a una (sujeto entero, fondo natural, sin texto ni manos).
 
 **Nota lote 2 (invertebrados)**: ninguno de los 8 pendientes de foto del lote 1 pertenece a estos grupos (son de Mamíferos, Peces, Reptiles, Fósiles e Histología); las 22 muestras de este fragmento son nuevas, de prioridad B. Fotos de iNaturalist (licencias CC0/CC BY) y una de Wikimedia Commons (Gryllotalpa gryllotalpa, CC BY-SA 4.0).
+
+## Histología (4 muestras) · lote 2, prioridad B
+
+### 1. tejido-pancreatico
+- **Nombre**: Tejido pancreático
+- **Grupo / orden**: Tejido epitelial / Glándula mixta
+- **Prioridad**: B · **Comunidades**: Castilla y León
+- **Fotos** (1):
+  - tejido-pancreatico-1.webp — Alaa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg
+- **Fuentes ficha**: fila `tejido-pancreatico` de visu-total-lista.md, bibliografía histológica estándar
+- **Dudas**: ninguna; micrografo H&E real de páncreas (acinos + islote), sin texto ni rótulos.
+
+### 2. epitelio-pseudoestratificado
+- **Nombre**: Epitelio pseudoestratificado ciliado traqueal
+- **Grupo / orden**: Tejido epitelial / Epitelio pseudoestratificado
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - epitelio-pseudoestratificado-1.webp — Eugeenia Wen, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Histology-_Pseudostratified_ciliated_columnar_epithelium_t.s._trachea.png
+  - epitelio-pseudoestratificado-2.webp — Magscope, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trachea_(mammal)_histology_cross-section.png
+- **Fuentes ficha**: fila `epitelio-pseudoestratificado` de visu-total-lista.md, bibliografía histológica estándar
+- **Dudas**: ninguna; micrografas H&E reales de tráquea con epitelio ciliado, sin texto ni rótulos.
+
+### 3. colenquima
+- **Nombre**: Colénquima
+- **Grupo / orden**: Tejido vegetal / Colenquima
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (1):
+  - colenquima-1.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Collenchyma_in_Older_Helianthus_(35479351160).jpg
+- **Fuentes ficha**: fila `colenquima` de visu-total-lista.md, bibliografía botánica estándar
+- **Dudas**: ninguna; micrografo real de tallo con colenquima, sin texto ni rótulos.
+
+### 4. placa-cribosa
+- **Nombre**: Placa cribosa de floema
+- **Grupo / orden**: Tejido vascular / Placa cribosa
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (1):
+  - placa-cribosa-1.webp — Berkshire Community College Bioscience Image Library, CC0, https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Secondary_Phloem_in_Two_Year_Tilia_(34319701184).jpg
+- **Fuentes ficha**: fila `placa-cribosa` de visu-total-lista.md, bibliografía botánica estándar
+- **Dudas**: ninguna; micrografo real de floema secundario, sin texto ni rótulos.
+
+## Microorganismos (1 muestra) · lote 2, prioridad B
+
+### 1. blepharisma-sp
+- **Nombre**: Blepharisma sp.
+- **Grupo / orden**: Ciliados / Heterotrichida
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - blepharisma-1.webp — Fritzmann2002, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Unknown_Blepharisma_species_under_a_light_microscope.jpg
+- **Fuentes ficha**: fila `blepharisma-sp` de visu-total-lista.md, bibliología de protistas estándar
+- **Dudas**: ninguna; micrografo al microscopio de luz, sin texto ni rótulos.
+
+**Nota lote 2 (Histología y Microorganismos)**: 5 muestras nuevas (4 Histología + 1 Microorganismos), prioridad B. epitelio-pseudoestratificado y tejido-pancreatico eran pendientes de foto del lote 1. hepatocito y clostridium-tetani del lote 1 conservan su(s) foto(s); se añadió segunda foto a hepatocito (hepatocito-2). No se consiguió segunda foto limpia para clostridium-tetani ni para tejido-pancreatico (descartadas por no cumplir mínimo de 700 px o por ser ilustración antigua); se dejaron con 1 foto cada una.
