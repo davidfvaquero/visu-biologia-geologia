@@ -135,8 +135,7 @@
     "id": "stomoxys-calcitrans",
     "tipo": "animal",
     "imagenes": [
-      "img/stomoxys-calcitrans-1.webp",
-      "img/stomoxys-calcitrans-2.webp"
+      "img/stomoxys-calcitrans-1.webp"
     ],
     "nombre": "Stomoxys calcitrans",
     "alternativas": [
