@@ -79,6 +79,8 @@ están en **`claude/visu-formato-lote.md`**.
 - **Colección:** los seres vivos se agrupan por reino › grupo › orden/familia; los filtros por prioridad, por
   grupo (filo/clase) y por comunidad dejan solo lo que toca; el buscador sigue igual.
 - Deja capturas de móvil 390x844: `shots/nuevo-04-pregunta.png`, `nuevo-05-ficha.png` y `nuevo-03-coleccion.png`.
+  En el proyecto quedan copias reducidas en `claude/capturas-s1/` (tipo-nuevo-pregunta.png, tipo-nuevo-ficha.png,
+  tipo-nuevo-coleccion.png).
 
 El lote `lotes/_prueba/` (3 tarjetas, con fotos de muestras que ya existen) **no se monta** en el deck final:
 `montar_deck.py` salta los lotes que empiezan por `_`. `test_nuevos.py` lo añade solo para probar.
