@@ -19,7 +19,7 @@
     "info": [
       "Ave del orden Charadriiformes, familia Scolopacidae.",
       "18-20 cm; dorso pardo grisáceo, vientre blanco y lados del pecho manchados; cola larga que mueve arriba y abajo.",
-      "Orillas de ríos, embalses, lagunas y costas; cría en Europa central y del norte e inverna en Iberia y África.",
+      "Orillas de ríos, embalses, lagunas y costas; cría de forma dispersa en la Península, sobre todo en el norte, e inverna aquí y en África.",
       "Se alimenta de insectos, larvas y pequeños invertebrados que picotea en el barro y entre las piedras.",
       "El andarríos grande es mayor, más oscuro y tiene una lista blanca en el ala.",
       "Es un migrador transahariano que recorre miles de kilómetros cada año."
@@ -44,7 +44,7 @@
     ],
     "info": [
       "Ave del orden Caprimulgiformes, familia Caprimulgidae.",
-      "26-28 cm; plumaje críptico pardo grisáceo con finas barras, pico muy corto y ancho, manchas blancas en alas y cola.",
+      "26-28 cm; plumaje críptico pardo grisáceo con finas barras, pico muy corto y ancho y, solo en el macho, manchas blancas en alas y cola.",
       "Pinares, brezales, dehesas y claros de bosque; cría en Europa y pasa el invierno al sur del Sahara.",
       "Insectívora aérea: caza polillas y escarabajos al vuelo al anochecer y al amanecer.",
       "El chotacabras cuellirrojo tiene un collar rojizo y alas más redondeadas.",
@@ -82,14 +82,14 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": ["img/accipiter-gentilis-1.webp", "img/accipiter-gentilis-2.webp"],
-    "nombre": "Accipiter gentilis",
-    "alternativas": ["Azor", "Azor común"],
+    "nombre": "Astur gentilis",
+    "alternativas": ["Azor", "Azor común", "Accipiter gentilis"],
     "prioridad": "B",
     "comunidades": ["Galicia"],
     "reino": "Animalia",
     "grupo": "Aves",
     "orden": "Accipitriformes",
-    "cientifico": "Accipiter gentilis",
+    "cientifico": "Astur gentilis",
     "pistas": [
       "Rapaz de alas cortas y redondeadas y cola larga, con ceja clara y ojos amarillos.",
       "Caza al acecho entre los árboles, lanzándose por sorpresa sobre aves y conejos."
@@ -97,7 +97,7 @@
     "info": [
       "Ave del orden Accipitriformes, familia Accipitridae.",
       "La hembra mide hasta 60 cm y el macho bastante menos; alas cortas y redondeadas, cola larga y ceja blanca marcada.",
-      "Bosques, campiñas arboladas y sierras de buena parte de Europa, Asia y Norteamérica.",
+      "Bosques, campiñas arboladas y sierras de Europa y Asia templadas; el azor de Norteamérica es hoy otra especie (Astur atricapillus).",
       "Caza por sorpresa entre la vegetación; come aves, conejos y ardillas y defiende un territorio amplio.",
       "El gavilán es menor, con patas más finas y vuelo más ligero.",
       "Presenta dimorfismo inverso: la hembra es bastante mayor que el macho."
@@ -148,7 +148,7 @@
     ],
     "info": [
       "Ave del orden Charadriiformes, familia Laridae.",
-      "35-40 cm; capucha marrón oscura en verano (blanca en invierno), pico y patas rojos, alas grises con borde blanco.",
+      "34-37 cm; capucha marrón oscura en verano (blanca en invierno), pico y patas rojos, alas grises con borde blanco.",
       "Humedales, ríos, puertos y ciudades de Europa y Asia; en Iberia es común en invierno.",
       "Omnívora y oportunista: come insectos, gusanos, peces muertos y restos; nidifica en colonias.",
       "La gaviota cabecinegra tiene capucha negra y el pico más fino y oscuro.",
@@ -227,7 +227,7 @@
     "info": [
       "Ave del orden Suliformes, familia Sulidae.",
       "90-100 cm y hasta 1,8 m de envergadura; blanca con puntas de alas negras, cabeza amarillenta y pico azulado.",
-      "Mar abierto del Atlántico norte; cría en acantilados de Escocia, Irlanda, Islandia y Galicia.",
+      "Mar abierto del Atlántico norte; cría en acantilados de Escocia, Irlanda, Islandia y Canadá, y en España solo se ve de paso o invernando.",
       "Pescadora: se zambulle en picado desde 20-30 m y persigue peces bajo el agua.",
       "El cormorán es negro y nada en superficie; la gaviota no se zambulle en picado desde tanta altura.",
       "Alcanza unos 100 km/h al entrar en el agua y puede bucear hasta decenas de metros."
@@ -247,12 +247,12 @@
     "orden": "Passeriformes",
     "cientifico": "Regulus ignicapilla",
     "pistas": [
-      "Pájaro minúsculo verde oliva con ceja blanca y una cresta anaranjada orlada de negro.",
+      "Pájaro minúsculo verde oliva con ceja blanca; el macho luce cresta naranja orlada de negro.",
       "Se mueve sin parar entre las ramas altas de los pinos, comiendo insectos y arañas."
     ],
     "info": [
       "Ave del orden Passeriformes, familia Regulidae.",
-      "Unos 9 cm; verde oliva por arriba, blanco por abajo, lista superciliar blanca y cresta anaranjada con borde negro.",
+      "Unos 9 cm; verde oliva por arriba, blanco por abajo, lista superciliar blanca y cresta naranja con borde negro en el macho (amarilla en la hembra).",
       "Pinares y bosques de coníferas y mixtos del sur de Europa y norte de África.",
       "Insectívoro muy activo: recorre las ramas y captura insectos y arañas, a menudo en vuelo corto.",
       "El reyezuelo sencillo tiene la cresta amarilla y la ceja menos marcada.",

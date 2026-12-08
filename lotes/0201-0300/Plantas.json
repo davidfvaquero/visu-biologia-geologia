@@ -66,7 +66,7 @@
       "Hojas ovadas con 3-5 pares de nervios curvos; flores blancas en corimbos; bayas negruzcas.",
       "Setos, bordes de bosque y riberas frescas de Europa; en España sobre todo en el norte y el centro.",
       "Caducifolio; floración primaveral polinizada por insectos; las aves dispersan las semillas.",
-      "El cornejo macho (C. mas) es perennifolio y da flores amarillas antes que la hoja.",
+      "El cornejo macho (C. mas) es caducifolio y da flores amarillas antes que las hojas.",
       "Forma setos vivos; su madera, dura y flexible, sirvió para mangos y husos."
     ]
   },
@@ -102,7 +102,7 @@
       "Araucariáceas (Araucariaceae), coníferas antiguas de hojas escuamiformes.",
       "Hojas triangulares, coriáceas y punzantes, imbricadas y persistentes muchos años; tronco recto y copa piramidal.",
       "Bosques de montaña de los Andes de Chile y Argentina; en España se planta en jardines y parques, sobre todo del norte.",
-      "Dioica y perennifolia; los conos femeninos tardan dos o tres años en madurar y las semillas son grandes y aladas.",
+      "Dioica y perennifolia; los conos femeninos tardan dos o tres años en madurar y las semillas, grandes y sin ala, las dispersan animales.",
       "La araucaria de Norfolk (A. heterophylla) tiene hojas blandas y copa más ancha.",
       "Especie protegida y amenazada por los incendios; su piñón fue alimento básico de los mapuches."
     ]
@@ -229,7 +229,9 @@
       "Rocío del sol de hojas redondas"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Angiospermas",
     "orden": "Droseraceae",
@@ -488,7 +490,7 @@
       "Himantaliáceas (Himanthaliaceae), feofíceas propias del Atlántico.",
       "Talo en dos fases: un botón o disco de fijación y unas cintas largas y dicótomas que llevan los órganos reproductores.",
       "Rocas del intermareal batido del Atlántico; costas de Galicia, Asturias, Cantabria, País Vasco y Portugal.",
-      "Alga parda anual; el botón vive dos años y las cintas se forman al final, en invierno y primavera.",
+      "Alga parda de ciclo típicamente bienal; el botón se forma el primer año y las cintas reproductoras, el segundo, en invierno y primavera.",
       "Otras feofíceas tienen talo acintado ramificado desde la base, sin el botón que forma las cintas.",
       "Se cosecha con licencia y se vende fresca o seca; es un recurso pesquero en Galicia."
     ]

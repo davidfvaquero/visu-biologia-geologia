@@ -11,13 +11,13 @@
     "grupo": "Tejido nervioso",
     "orden": "Retina",
     "pistas": [
-      "En la pared posterior del globo ocular: células alargadas en empalizada, con discos apilados en la punta.",
+      "En la pared posterior del globo ocular: células alargadas en empalizada y el extremo cargado de discos.",
       "Las más numerosas trabajan con poca luz y su extremo es cilíndrico; las otras, más cortas, distinguen colores."
     ],
     "info": [
       "Retina neurosensorial: capa de fotorreceptores del ojo.",
-      "Corte teñido con hematoxilina-eosina; aumento alto, unos 400x.",
-      "Segmentos externos alargados y apretados como una empalizada, con discos apilados; núcleos en varias capas por encima.",
+      "Corte teñido con hematoxilina-eosina; aumento alto, sin cifra exacta confirmada en la microfotografía.",
+      "Segmentos externos alargados y apretados como una empalizada, con discos de membrana: en los bastones están separados de la membrana celular y en los conos son pliegues unidos a ella; núcleos en varias capas por encima.",
       "Los conos son más cortos y de punta cónica, y responden al color con luz intensa; los bastones son más numerosos y alargan su segmento externo cilíndrico para ver con poca luz.",
       "Fotorrecepción: convierten la luz en una señal nerviosa que sale por el nervio óptico.",
       "En la retina, junto al epitelio pigmentario de la pared posterior del globo ocular."
@@ -40,7 +40,7 @@
     ],
     "info": [
       "Neurona de la corteza del cerebelo, con soma grande y árbol dendrítico plano y muy ramificado.",
-      "Tinción argéntica o de Nissl; aumento alto, unos 400x.",
+      "Una foto es una tinción argéntica, que revela el árbol dendrítico; la otra, un corte teñido con azul de luxol y violeta de cresilo, en el que destacan sobre todo los somas; 400x según la fuente.",
       "Soma voluminoso en pera en la hilera media de la corteza; dendritas que suben a la capa molecular y axón que baja a la granular.",
       "Las células granulares son pequeñas y muy numerosas; las neuronas de la corteza cerebral no tienen el árbol dendrítico tan plano y en abanico.",
       "Es la única salida de la corteza cerebelosa: integra las señales y las envía a los núcleos profundos para coordinar el movimiento.",
@@ -89,9 +89,9 @@
     "info": [
       "Tejido conectivo de sostén: cartílago hialino.",
       "Hematoxilina-eosina; aumento de 100 a 200x.",
-      "Matriz homogénea, rosada o basófila, con condrocitos en lagunas, a menudo en grupos isógenos; pericondrio en el borde.",
+      "Matriz homogénea, rosada o basófila, con condrocitos en lagunas, a menudo en grupos isógenos; hay pericondrio en el borde, salvo en el cartílago articular, que carece de él.",
       "El cartílago elástico tiene fibras elásticas en la matriz y el fibroso, haces de colágeno; el hueso muestra osteocitos y conductos.",
-      "Soporta peso y amortigua sin deformarse; su matriz permite el crecimiento del esqueleto.",
+      "Reparte las cargas y amortigua: se deforma de forma reversible bajo presión y recupera su forma; su matriz permite el crecimiento del esqueleto.",
       "Superficies articulares, tráquea, bronquios, nariz y cartílagos costales."
     ]
   },

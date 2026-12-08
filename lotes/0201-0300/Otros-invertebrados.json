@@ -84,14 +84,14 @@
     ],
     "reino": "Animalia",
     "grupo": "Anthozoa",
-    "orden": "Alcyonacea (Gorgoniidae)",
+    "orden": "Malacalcyonacea (Eunicellidae)",
     "cientifico": "Eunicella verrucosa",
     "pistas": [
       "Colonia ramificada en un solo plano, de tonos claros, con verrugas donde salen los pólipos.",
       "Filtra plancton; crece muy despacio y está amenazada por los arrastres y las anclas."
     ],
     "info": [
-      "Cnidario antozoo colonial de la familia Gorgoniidae; un coral blando.",
+      "Cnidario antozoo colonial de la familia Eunicellidae; un coral blando.",
       "Colonia ramificada en un plano, de rosa a blanca, con verrugas y pólipos; hasta 50 cm.",
       "Fondos rocosos de 10 a 100 m del Atlántico nororiental y del Mediterráneo occidental.",
       "Filtra plancton con los pólipos; crece muy despacio y puede vivir décadas.",
@@ -117,7 +117,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Ophiuroidea",
-    "orden": "Ophiurida (Ophiodermatidae)",
+    "orden": "Ophiacanthida (Ophiodermatidae)",
     "cientifico": "Ophioderma longicaudum",
     "pistas": [
       "Disco central pequeño con cinco brazos largos y delgados que mueve para desplazarse.",

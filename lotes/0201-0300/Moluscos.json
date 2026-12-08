@@ -28,7 +28,7 @@
       "Cefalópodo octópodo de la familia Argonautidae, emparentado con los pulpos.",
       "Hembra de 20 a 30 cm con una concha blanca y papirácea, de paredes finas y quilla tuberculada.",
       "Mar abierto templado y cálido: Mediterráneo, Atlántico y otros mares cálidos.",
-      "La hembra fabrica la concha con un brazo y la usa como cámara de cría; el macho es diminuto.",
+      "La hembra fabrica la concha con dos brazos dorsales especializados y la usa como cámara de cría; el macho es diminuto.",
       "No es un caracol: la concha no está unida al cuerpo, no tiene espira cerrada y el animal es un pulpo.",
       "La concha flota y a veces llega vacía a la playa; de ahí el nombre de pulpo de papel."
     ]
@@ -52,7 +52,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Ostreida (Anomiidae)",
+    "orden": "Pectinida (Anomiidae)",
     "cientifico": "Anomia ephippium",
     "pistas": [
       "Concha fina e irregular, casi redonda, blanca o anaranjada, con una muesca junto al umbo.",
@@ -195,7 +195,7 @@
       "Molusco nudibranquio pelágico de la familia Glaucidae.",
       "Hasta 3 o 4 cm; dorso azul plateado y vientre claro; ceratas azul oscuro con puntas.",
       "Mar abierto de aguas cálidas y templadas; flota en la superficie.",
-      "Nada boca abajo sobre la tensión superficial; come carabelas y veleros y guarda sus cnidocitos.",
+      "Flota boca abajo sobre la tensión superficial; come carabelas y veleros y guarda sus cnidocitos.",
       "Otros nudibranquios viven en el fondo y no flotan; este pasa la vida en superficie.",
       "Almacena las células urticantes de su presa y su contacto puede doler más que la carabela."
     ]

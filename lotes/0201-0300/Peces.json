@@ -14,7 +14,7 @@
     "cientifico": "Balistes capriscus",
     "pistas": [
       "Pez de cuerpo alto y comprimido, con una espina gruesa delante de la aleta dorsal que puede erizar.",
-      "Sopla agua sobre la arena para desenterrar erizos y moluscos; nada batiendo sus aletas traseras."
+      "Sopla agua sobre la arena para descubrir erizos y dólares de arena; nada batiendo la segunda dorsal y la anal."
     ],
     "info": [
       "Pez teleósteo del orden Tetraodontiformes, familia Balistidae (los peces ballesta).",
@@ -44,7 +44,7 @@
     ],
     "info": [
       "Pez teleósteo del orden Clupeiformes, familia Engraulidae.",
-      "Cuerpo alargado y fusiforme de unos 15-20 cm, plateado con banda dorsal azulada y boca grande.",
+      "Cuerpo alargado y fusiforme de unos 12-15 cm (hasta 20 cm), plateado con banda dorsal azulada y boca grande.",
       "Aguas costeras y de plataforma del Atlántico oriental y el Mediterráneo; forma grandes bancos.",
       "Planctófago: filtra copépodos y larvas; desova en primavera y verano y vive pocos años.",
       "La sardina tiene el hocico más corto, manchas en el flanco y no alcanza ese tamaño de boca.",
@@ -65,7 +65,7 @@
     "orden": "Scombriformes",
     "cientifico": "Thunnus alalunga",
     "pistas": [
-      "Gran nadador oceánico de cuerpo fusiforme, con aletas pectorales muy largas que llegan a la segunda dorsal.",
+      "Gran nadador oceánico de cuerpo fusiforme, con aletas pectorales larguísimas que rebasan la segunda dorsal.",
       "Su carne es clara; cruza el Atlántico y el Mediterráneo en largas migraciones y come peces y calamares."
     ],
     "info": [
@@ -74,7 +74,7 @@
       "Océano abierto templado y tropical, incluido el Mediterráneo; puede sumergirse varios cientos de metros.",
       "Gregario y migrador: recorre miles de kilómetros y se alimenta de peces, calamares y crustáceos.",
       "El atún rojo tiene las pectorales cortas y es mucho mayor; el listado muestra rayas en el vientre.",
-      "Longevo (más de diez años) y muy pescado con palangre y cebo vivo; es el «bonito del norte» de las conserveras."
+      "Longevo: FishBase registra hasta 9 años y hay estimaciones teóricas de 15; muy pescado con palangre y cebo vivo, es el «bonito del norte» de las conserveras."
     ]
   },
   {
@@ -95,7 +95,7 @@
       "Parásito de peces; remonta los ríos para desovar y muere después de la puesta."
     ],
     "info": [
-      "Agnato (vertebrado sin mandíbulas) del orden Petromyzontiformes, no un pez óseo ni un pez cartilaginoso.",
+      "Agnato (vertebrado sin mandíbulas) del orden Petromyzontiformes: no pertenece a los condrictios (Chondrichthyes, los tiburones y rayas) ni es un pez óseo, aunque su esqueleto es cartilaginoso.",
       "Cuerpo anguiforme de hasta 1 m, sin aletas pares, con siete aberturas branquiales a cada lado y boca en ventosa.",
       "Ríos y costas del Atlántico norte y del Mediterráneo occidental; pasa de 1 a 3 años en el mar y sube a los ríos.",
       "Se fija a peces con la ventosa, raspa tejidos y chupa sangre; al desovar remonta la corriente y muere tras la freza.",
@@ -118,7 +118,7 @@
     "cientifico": "Parablennius gattorugine",
     "pistas": [
       "Pez alargado de fondos rocosos, con dos penachos ramificados sobre los ojos y sin escamas.",
-      "Vive en grietas y charcos de la orilla; puede salir del agua y saltar de una poza a otra."
+      "Vive entre grietas y charcos de la orilla, en el piso intermareal batido por las olas."
     ],
     "info": [
       "Pez teleósteo del orden Blenniiformes, familia Blenniidae.",
@@ -149,7 +149,7 @@
     "info": [
       "Pez teleósteo del orden Scorpaeniformes, familia Triglidae; antes se llamaba Aspitrigla cuculus.",
       "Cabeza grande con placas óseas, cuerpo rosado y vientre rojizo, y tres radios pectorales libres y gruesos.",
-      "Fondos de arena y fango entre 20 y 300 m del Atlántico oriental y el Mediterráneo.",
+      "Fondos de arena, grava y roca entre 15 y 400 m (lo habitual, 30-250 m) del Atlántico oriental y el Mediterráneo.",
       "Recorre el fondo apoyado en esos radios, revuelve la arena y come crustáceos y peces pequeños.",
       "El rubio común (Chelidonichthys lucerna) es mayor y tiene pectorales muy grandes de color azul oscuro.",
       "Produce sonidos con la vejiga natatoria y es habitual en lonjas y mercados."
