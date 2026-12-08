@@ -1,0 +1,169 @@
+[
+  {
+    "id": "pholcus-phalangioides",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pholcus-phalangioides-1.webp",
+      "img/pholcus-phalangioides-2.webp"
+    ],
+    "nombre": "Pholcus phalangioides",
+    "alternativas": [
+      "Araña de patas largas",
+      "Araña de bodega"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Pholcus phalangioides",
+    "pistas": [
+      "Cuelga boca abajo en telas irregulares de techos y rincones; cuerpo mínimo y zancas finísimas.",
+      "Se come a otros arácnidos, incluso mayores que ella, y tiembla en la red cuando la molestan."
+    ],
+    "info": [
+      "Arácnido de la familia Pholcidae.",
+      "Cuerpo de 7-10 mm con zancas hasta cinco veces más largas; cefalotórax con dibujo oscuro.",
+      "Interior de casas, bodegas, garajes y cuevas; cosmopolita, en toda España.",
+      "Teje telas irregulares y cuelga cabeza abajo; captura presas envolviéndolas con seda.",
+      "Otras arañas de cueva tienen patas más cortas y cuerpo mayor; esta es la de zancas extremas.",
+      "Inofensiva para las personas; su presencia reduce otros insectos y arañas en casa."
+    ]
+  },
+  {
+    "id": "pachygrapsus-marmoratus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pachygrapsus-marmoratus-1.webp",
+      "img/pachygrapsus-marmoratus-2.webp"
+    ],
+    "nombre": "Pachygrapsus marmoratus",
+    "alternativas": [
+      "Cangrejo marmóreo",
+      "Cangrejo corredor"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Pachygrapsus marmoratus",
+    "pistas": [
+      "Caparazón cuadrado con líneas transversales y manchas; corre rápido entre las rocas de la orilla.",
+      "Vive en la franja que moja la marea y se esconde en grietas; común en costas atlánticas y mediterráneas."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Grapsidae.",
+      "Caparazón casi cuadrado, con estrías transversales y moteado; pinzas cortas y patas robustas.",
+      "Rocas de la zona intermareal, en charcas y grietas; toda la costa peninsular y Baleares.",
+      "Se mueve lateralmente muy rápido y se refugia al bajar la marea; come algas y restos.",
+      "Otros cangrejos de roca son más anchos que largos; este tiene el caparazón cuadrado y estriado.",
+      "Muy abundante y tolerante al oleaje; no tiene interés comercial."
+    ]
+  },
+  {
+    "id": "lithobius-forficatus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/lithobius-forficatus-1.webp",
+      "img/lithobius-forficatus-2.webp",
+      "img/lithobius-forficatus-3.webp"
+    ],
+    "nombre": "Lithobius forficatus",
+    "alternativas": [
+      "Ciempiés",
+      "Escolopendra pequeña"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Chilopoda",
+    "orden": "Lithobiomorpha",
+    "cientifico": "Lithobius forficatus",
+    "pistas": [
+      "Alargado y aplanado, castaño, con un par de patas por segmento y antenas largas.",
+      "Caza bajo piedras y cortezas en sitios húmedos; su picadura duele pero no es peligrosa."
+    ],
+    "info": [
+      "Miriápodo de la clase Chilopoda, familia Lithobiidae.",
+      "Hasta 3 cm, cuerpo aplanado con 15 pares de patas en el adulto y antenas largas.",
+      "Bajo piedras, troncos y hojarasca húmeda; en toda Europa y buena parte de España.",
+      "Depredador nocturno: paraliza presas con el par de patas venenosas de la cabeza.",
+      "Los milpiés (Julida) son cilíndricos y con muchas más patas; este es plano y rápido.",
+      "Inofensivo salvo molestia; su presencia indica suelo húmedo con materia orgánica."
+    ]
+  },
+  {
+    "id": "corystes-cassivelaunus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/corystes-cassivelaunus-1.webp",
+      "img/corystes-cassivelaunus-2.webp",
+      "img/corystes-cassivelaunus-3.webp"
+    ],
+    "nombre": "Corystes cassivelaunus",
+    "alternativas": [
+      "Cangrejo enmascarado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Corystes cassivelaunus",
+    "pistas": [
+      "Caparazón ovalado, más largo que ancho, y dos antenas largas pegadas que forman un tubo.",
+      "Se entierra en arena de fondos someros y solo asoma el tubo; sus pinzas son pequeñas."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Corystidae.",
+      "Caparazón ovalado y alargado con el borde espinoso; antenas muy largas fusionadas en tubo.",
+      "Arena y arena fangosa de fondos someros; Atlántico nororiental y Mediterráneo occidental, más escaso.",
+      "Se entierra hacia atrás dejando el tubo de antenas fuera para respirar; come pequeños invertebrados.",
+      "Otros cangrejos nadadores tienen el caparazón más ancho; este destaca por el tubo y la forma oval.",
+      "Su tubo respiratorio es un ejemplo típico de adaptación a la vida enterrada."
+    ]
+  },
+  {
+    "id": "necora-puber",
+    "tipo": "animal",
+    "imagenes": [
+      "img/necora-puber-1.webp",
+      "img/necora-puber-2.webp"
+    ],
+    "nombre": "Necora puber",
+    "alternativas": [
+      "Nécora",
+      "Cangrejo de mar",
+      "Andarica"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Necora puber",
+    "pistas": [
+      "Caparazón aterciopelado oscuro y ojos rojos; las últimas patas acaban en pala para nadar.",
+      "Vive entre rocas de la costa atlántica; es agresiva y muy apreciada en la cocina."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Portunidae.",
+      "Caparazón marrón-rojizo con fina pelusa, ojos rojos y último par de patas en pala natatoria.",
+      "Fondos rocosos y de algas del Atlántico y el Cantábrico, desde la orilla hasta unos 70 m.",
+      "Es nadadora y muy agresiva; se alimenta de algas, moluscos y restos.",
+      "El cangrejo verde (Carcinus) es más liso y verdoso; esta tiene pelusa y ojos rojos.",
+      "Especie de gran valor comercial; se captura con nasas y en marisqueo."
+    ]
+  }
+]

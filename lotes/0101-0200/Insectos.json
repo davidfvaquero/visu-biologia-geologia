@@ -1,0 +1,306 @@
+[
+  {
+    "id": "cicindela-campestris",
+    "tipo": "animal",
+    "imagenes": [
+      "img/cicindela-campestris-1.webp",
+      "img/cicindela-campestris-2.webp",
+      "img/cicindela-campestris-3.webp"
+    ],
+    "nombre": "Cicindela campestris",
+    "alternativas": [
+      "Escarabajo tigre"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Cicindela campestris",
+    "pistas": [
+      "Verde metálico con manchas blancas, patas largas y mandíbulas grandes; caza al sol en senderos de tierra.",
+      "Corre en tramos cortos y levanta el vuelo al acercarte; su larva espera escondida en un pozo de arena."
+    ],
+    "info": [
+      "Coleóptero carábido (Cicindelinae), familia Carabidae.",
+      "Unos 12-15 mm; élitros verde metálico con manchas blancas, patas largas y ojos grandes.",
+      "Suelos arenosos, brezales, caminos y claros secos; de primavera a verano en casi toda Europa.",
+      "Depredador: caza al acecho o corriendo; la larva vive en una galería vertical y atrapa lo que pasa.",
+      "Otros Cicindela tienen otro dibujo; los carábidos grandes no vuelan tan a menudo ni al sol.",
+      "Indicador de hábitats arenosos bien conservados; no está amenazada en España."
+    ]
+  },
+  {
+    "id": "colias-croceus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/colias-croceus-1.webp",
+      "img/colias-croceus-2.webp",
+      "img/colias-croceus-3.webp"
+    ],
+    "nombre": "Colias croceus",
+    "alternativas": [
+      "Colias crocea",
+      "Mariposa amarilla",
+      "Colias común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Colias croceus",
+    "pistas": [
+      "Anaranjada con borde negro y una mancha pálida en el centro; aparece en cualquier época del año.",
+      "Cruza el mar desde el norte de África; su oruga se cría en alfalfa, tréboles y otras leguminosas."
+    ],
+    "info": [
+      "Lepidóptero piérido (Pieridae); también citada como Colias crocea.",
+      "Alas anaranjadas con borde negro y mancha clara; las hembras pueden ser pálidas (forma helice).",
+      "Prados, cultivos y bordes de camino; común en toda la Península, Baleares y Canarias.",
+      "Es migradora: llega cada año desde el Mediterráneo y el norte de África y aquí hace varias generaciones.",
+      "La limonera (Gonepteryx) es amarilla y con alas en forma de hoja; esta tiene el borde negro ancho.",
+      "Una de las mariposas diurnas más comunes de España; no está amenazada."
+    ]
+  },
+  {
+    "id": "gonepteryx-cleopatra",
+    "tipo": "animal",
+    "imagenes": [
+      "img/gonepteryx-cleopatra-1.webp",
+      "img/gonepteryx-cleopatra-2.webp",
+      "img/gonepteryx-cleopatra-3.webp"
+    ],
+    "nombre": "Gonepteryx cleopatra",
+    "alternativas": [
+      "Cleopatra",
+      "Limonera cleopatra"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Gonepteryx cleopatra",
+    "pistas": [
+      "Alas con forma de hoja, verde-amarillentas; el macho luce un lavado anaranjado en la parte alta.",
+      "Pasa el invierno como adulto entre la hiedra; su oruga se cría en aladiernos y espinos."
+    ],
+    "info": [
+      "Lepidóptero piérido (Pieridae), pariente de la limonera común.",
+      "Alas en forma de hoja con venas marcadas y un pequeño pico; el macho tiene naranja en el ala anterior.",
+      "Matorral y bosque mediterráneo; Península, Baleares y algunas islas; falta en el norte húmedo.",
+      "Inverna como adulto y vuela casi todo el año; la oruga come hojas de Rhamnus.",
+      "La limonera común (G. rhamni) no tiene el naranja del macho; el color y la forma la delatan.",
+      "Especie mediterránea común; sin protección especial."
+    ]
+  },
+  {
+    "id": "macroglossum-stellatarum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/macroglossum-stellatarum-1.webp",
+      "img/macroglossum-stellatarum-2.webp",
+      "img/macroglossum-stellatarum-3.webp"
+    ],
+    "nombre": "Macroglossum stellatarum",
+    "alternativas": [
+      "Esfinge colibrí",
+      "Colibrí"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Macroglossum stellatarum",
+    "pistas": [
+      "Se queda quieto en el aire ante una flor y chupa el néctar con una trompa larguísima, a pleno día.",
+      "Alas delanteras pardas y traseras anaranjadas; entra y sale de los jardines a toda velocidad."
+    ],
+    "info": [
+      "Lepidóptero esfíngido (Sphingidae), de hábitos diurnos.",
+      "Cuerpo robusto y peludo; ala anterior parda con líneas, ala posterior naranja; probóscide muy larga.",
+      "Jardines, claros y ribazos con flores; en toda la Península y Baleares, más rara en el norte.",
+      "Vuela en ciernes (hovering) y liba sin posarse; la oruga vive en galios y otras rubiáceas.",
+      "Ninguna otra mariposa española se queda suspendida en el aire delante de la flor.",
+      "Es migradora y en invierno se refugia en cuevas y edificios; inconfundible en vuelo."
+    ]
+  },
+  {
+    "id": "gryllotalpa-gryllotalpa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/gryllotalpa-gryllotalpa-1.webp",
+      "img/gryllotalpa-gryllotalpa-2.webp"
+    ],
+    "nombre": "Gryllotalpa gryllotalpa",
+    "alternativas": [
+      "Alacrán cebollero",
+      "Grillo topo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Orthoptera",
+    "cientifico": "Gryllotalpa gryllotalpa",
+    "pistas": [
+      "Vive bajo tierra en suelos húmedos; las patas delanteras son anchas y dentadas, como palas.",
+      "De noche se oye su canto ronco desde las galerías; roe raíces en huertas y céspedes."
+    ],
+    "info": [
+      "Ortóptero de la familia Gryllotalpidae.",
+      "Cuerpo alargado y aterciopelado, 4-5 cm; patas anteriores fosoras muy anchas y antenas cortas.",
+      "Suelos blandos y húmedos, huertos, jardines y vegas; en toda la Península salvo lo más seco.",
+      "Excava galerías superficiales; el macho canta en primavera desde la boca del túnel.",
+      "Los grillos comunes tienen patas saltadoras grandes; este las tiene convertidas en palas.",
+      "Puede dañar cultivos y céspedes; no es una especie protegida."
+    ]
+  },
+  {
+    "id": "oedipoda-caerulescens",
+    "tipo": "animal",
+    "imagenes": [
+      "img/oedipoda-caerulescens-1.webp",
+      "img/oedipoda-caerulescens-2.webp"
+    ],
+    "nombre": "Oedipoda caerulescens",
+    "alternativas": [
+      "Langosta de alas azules",
+      "Oedipoda"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Orthoptera",
+    "cientifico": "Oedipoda caerulescens",
+    "pistas": [
+      "Salta desde el suelo pedregoso y, al volar, descubre un destello azul con una banda oscura.",
+      "Su color gris imita la piedra; el macho emite chirridos frotando las patas en terrenos secos."
+    ],
+    "info": [
+      "Ortóptero de la familia Acrididae, subfamilia Oedipodinae.",
+      "Gris o parda con bandas oscuras; ala posterior azul con banda negra, visible solo en vuelo.",
+      "Terrenos secos, pedregosos y con poca hierba; común en la España mediterránea.",
+      "Se mimetiza en el suelo; vuela pocos metros y vuelve a posarse; fitófaga.",
+      "Oedipoda germanica tiene la segunda ala roja; el resto de saltamontes no muestra ese azul.",
+      "El color de las alas es un carácter clásico de identificación en el campo."
+    ]
+  },
+  {
+    "id": "pyrrhocoris-apterus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pyrrhocoris-apterus-1.webp",
+      "img/pyrrhocoris-apterus-2.webp"
+    ],
+    "nombre": "Pyrrhocoris apterus",
+    "alternativas": [
+      "Zapatero",
+      "San Antón",
+      "Chinche rojinegra"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hemiptera",
+    "cientifico": "Pyrrhocoris apterus",
+    "pistas": [
+      "Rojo y negro, casi siempre en grupos apretados al pie de troncos y muros soleados.",
+      "Come semillas caídas de tilos y malvas; los jóvenes son rojos con manchas y sin alas."
+    ],
+    "info": [
+      "Hemíptero de la familia Pyrrhocoridae.",
+      "Unos 10 mm, rojo vivo con manchas negras; alas cortas, así que no vuela.",
+      "Bases de árboles, muros, bordillos y aceras; muy común en toda la Península.",
+      "Se alimenta de semillas y de restos; forma agregaciones y se reproduce en primavera.",
+      "Otras chinches rojinegras son más grandes o vuelan; esta agrupa y apenas se mueve.",
+      "Es un insecto urbano inofensivo, muy usado para estudiar el comportamiento gregario."
+    ]
+  },
+  {
+    "id": "vespa-velutina",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vespa-velutina-1.webp",
+      "img/vespa-velutina-2.webp"
+    ],
+    "nombre": "Vespa velutina",
+    "alternativas": [
+      "Avispón asiático",
+      "Avispa asiática"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Vespa velutina",
+    "pistas": [
+      "Cuerpo oscuro con una banda amarilla ancha; cuelga un nido de papel en árboles y aleros.",
+      "Llegó del sudeste de Asia; caza abejas a la entrada de las colmenas y es una especie invasora."
+    ],
+    "info": [
+      "Himenóptero de la familia Vespidae, subespecie nigrithorax.",
+      "Tórax casi negro, abdomen con una banda amarilla ancha y patas amarillas; reina de 3 cm.",
+      "Nidos en árboles, tejados y setos; ya establecida en el norte y oeste peninsular.",
+      "Depreda abejas melíferas ante las colmenas; funda la colonia una reina en primavera.",
+      "La avispa común (Vespula) tiene dibujo amarillo más roto; el avispón europeo es más rojizo.",
+      "Especie exótica invasora en España desde 2010; conviene avisar de sus nidos."
+    ]
+  },
+  {
+    "id": "graellsia-isabellae",
+    "tipo": "animal",
+    "imagenes": [
+      "img/graellsia-isabellae-1.webp",
+      "img/graellsia-isabellae-2.webp",
+      "img/graellsia-isabellae-3.webp"
+    ],
+    "nombre": "Graellsia isabellae",
+    "alternativas": [
+      "Actias isabellae",
+      "Mariposa luna española",
+      "Isabelina"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Graellsia isabellae",
+    "pistas": [
+      "Alas verdosas con ocelos y largas colas; vuela al anochecer en pinares de montaña.",
+      "Los adultos no comen y viven pocos días; sus orugas se crían en pinos de zonas altas."
+    ],
+    "info": [
+      "Lepidóptero satúrnido (Saturniidae); también citada como Actias isabellae.",
+      "Alas verde pálido con bandas y ocelos, colas largas en las posteriores; envergadura de 7-9 cm.",
+      "Pinares de montaña del centro y este de la Península (Sistema Central, Pirineo, Cuenca).",
+      "Vuela en abril-junio; el adulto no se alimenta y vive pocos días; la oruga come acículas de pino.",
+      "Ninguna otra mariposa europea tiene colas tan largas y ese color verdoso.",
+      "Es una de las mariposas más apreciadas de Europa y está protegida por ley."
+    ]
+  }
+]
