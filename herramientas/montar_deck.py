@@ -132,7 +132,8 @@ def fragmentos(lotes):
     if lotes:
         dirs = [os.path.join(LOTES, l) for l in lotes]
     elif os.path.isdir(LOTES):
-        dirs = [os.path.join(LOTES, d) for d in sorted(os.listdir(LOTES)) if not d.startswith("_")]
+        # solo lotes publicables (0001-0100, 0101-0200…): fuera «_prueba» y «pendientes-foto»
+        dirs = [os.path.join(LOTES, d) for d in sorted(os.listdir(LOTES)) if re.match(r"^\d{4}-\d{4}$", d)]
     else:
         dirs = []
     out = []
