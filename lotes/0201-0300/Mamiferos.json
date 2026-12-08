@@ -1,0 +1,80 @@
+[
+  {
+    "id": "vulpes-vulpes",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/vulpes-vulpes-1.webp", "img/vulpes-vulpes-2.webp"],
+    "nombre": "Vulpes vulpes",
+    "alternativas": ["Zorro rojo", "Zorro común", "Zorro"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Vulpes vulpes",
+    "pistas": [
+      "Cánido de pelaje rojizo, orejas grandes y puntiagudas y cola muy poblada con la punta blanca.",
+      "Nocturno y oportunista; come ratones, frutos y carroña y se acerca a pueblos y ciudades."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Canidae.",
+      "Unos 60-75 cm de cuerpo más 35-45 cm de cola; pelaje rojizo, hocico estrecho, orejas grandes y pupilas verticales.",
+      "Muy adaptable: bosques, matorrales, campiñas, dunas y también ciudades de casi todo el hemisferio norte.",
+      "Oportunista y crepuscular o nocturno; come roedores, conejos, aves, insectos, frutos y restos.",
+      "El lobo es mucho mayor, gris y con la cola menos poblada y sin punta blanca.",
+      "Vive en pareja o solo y puede tener hasta 4-6 crías por camada en una madriguera."
+    ]
+  },
+  {
+    "id": "rupicapra-rupicapra",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/rupicapra-rupicapra-1.webp", "img/rupicapra-rupicapra-2.webp"],
+    "nombre": "Rupicapra rupicapra",
+    "alternativas": ["Rebeco", "Sarrio", "Gamuza"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Artiodactyla",
+    "cientifico": "Rupicapra rupicapra",
+    "pistas": [
+      "Bóvido ágil de montaña, pardo, con cuernos cortos negros curvados hacia atrás en ambos sexos.",
+      "Trepa por roquedos y pastos de altura y en invierno baja a cotas más bajas buscando alimento."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Bovidae.",
+      "Unos 70-80 cm de alzada; pelaje pardo con línea dorsal oscura y cuernos cortos negros curvados en gancho.",
+      "Montañas altas de Europa: Alpes, Cárpatos y Balcanes, entre el límite del bosque y los pastos rocosos.",
+      "Excelente trepador; se alimenta de hierbas, brotes y líquenes y forma pequeños grupos separados por sexos.",
+      "La cabra montés (Capra pyrenaica) tiene cuernos largos y estriados y es más robusta.",
+      "En la Península el rebeco es Rupicapra pyrenaica (Pirineos y Cordillera Cantábrica); R. rupicapra vive en los Alpes y los Balcanes."
+    ]
+  },
+  {
+    "id": "orcinus-orca",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/orcinus-orca-1.webp", "img/orcinus-orca-2.webp"],
+    "nombre": "Orcinus orca",
+    "alternativas": ["Orca", "Ballena asesina"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cetacea",
+    "cientifico": "Orcinus orca",
+    "pistas": [
+      "Cetáceo grande, negro con una mancha blanca junto al ojo y el vientre blanco, y aleta dorsal muy alta.",
+      "Caza en grupo con estrategias complejas; en Gibraltar persigue grandes peces migratorios."
+    ],
+    "info": [
+      "Mamífero cetáceo odontoceto de la familia Delphinidae.",
+      "6-8 m; cuerpo negro con mancha blanca postocular, vientre blanco y aleta dorsal alta y triangular.",
+      "Océanos de todo el mundo, sobre todo en aguas frías y templadas; en el estrecho de Gibraltar hay una población residente.",
+      "Depredador social: vive en grupos matrilineales y caza peces, focas y otros cetáceos coordinadamente.",
+      "El calderón común es negro, con la cabeza redondeada y sin mancha blanca junto al ojo.",
+      "La población del estrecho se especializa en la captura de atunes y es objeto de seguimiento científico."
+    ]
+  }
+]

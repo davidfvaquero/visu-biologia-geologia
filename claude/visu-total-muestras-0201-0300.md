@@ -529,3 +529,246 @@
 - **Fuentes ficha**: fila `ophioderma-longicaudum` de visu-total-lista.md; distribución y datos cotejados con GBIF/iNaturalist, IUCN y guías de fauna ibérica
 - **Dudas**: la foto 1 incluye un erizo al fondo, ajeno al sujeto.
 
+
+
+## Vertebrados (23 muestras) · lote 3, prioridad B
+
+### Peces (6)
+
+#### 1. balistes-capriscus
+- **Nombre**: Balistes capriscus
+- **Grupo / orden**: Actinopterygii / Tetraodontiformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - balistes-capriscus-1.webp — Ben Jobson, CC BY, https://www.inaturalist.org/observations/237852784
+  - balistes-capriscus-2.webp — Vsevolod Rudyi, CC BY, https://www.inaturalist.org/observations/395451914
+- **Fuentes ficha**: fila `balistes-capriscus` de visu-total-lista.md; FishBase/iNaturalist y guías de peces del Atlántico
+- **Dudas**: se descartó una foto de un ejemplar muerto y descompuesto en la arena; las dos elegidas son de animal vivo en su fondo.
+
+#### 2. engraulis-encrasicolus
+- **Nombre**: Engraulis encrasicolus
+- **Grupo / orden**: Actinopterygii / Clupeiformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - engraulis-encrasicolus-1.webp — Michel Langeveld, CC BY, https://www.inaturalist.org/observations/66524309
+  - engraulis-encrasicolus-2.webp — serbianbiologist, CC0, https://www.inaturalist.org/observations/129405558
+- **Fuentes ficha**: fila `engraulis-encrasicolus`; FishBase y Atlas de peces de la Península
+- **Dudas**: las dos fotos son de ejemplares varados en la orilla, no de banco en el agua; se aceptan por ser fondo natural y el pez entero.
+
+#### 3. thunnus-alalunga
+- **Nombre**: Thunnus alalunga
+- **Grupo / orden**: Actinopterygii / Scombriformes
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - thunnus-alalunga-1.webp — giantcicada, CC BY, https://www.inaturalist.org/observations/287225891
+  - thunnus-alalunga-2.webp — Doug Miller, CC BY, https://www.inaturalist.org/observations/148081732
+- **Fuentes ficha**: fila `thunnus-alalunga`; FishBase, ICCAT y Atlas de peces
+- **Dudas**: la foto 1 tuvo que recortarse y recomprimirse para bajar de 90 KB (queda en 79 KB, calidad baja pero legible).
+
+#### 4. petromyzon-marinus
+- **Nombre**: Petromyzon marinus
+- **Grupo / orden**: Petromyzontida / Petromyzontiformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - petromyzon-marinus-1.webp — Ian Manning, CC BY, https://www.inaturalist.org/observations/68579512
+  - petromyzon-marinus-2.webp — Ian Manning, CC BY, https://www.inaturalist.org/observations/68579512
+- **Fuentes ficha**: fila `petromyzon-marinus`; FishBase y directiva europea de hábitats
+- **Dudas**: se descartaron todas las fotos de ejemplares en cubetas o sujetos con la mano.
+
+#### 5. parablennius-gattorugine
+- **Nombre**: Parablennius gattorugine
+- **Grupo / orden**: Actinopterygii / Blenniiformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - parablennius-gattorugine-1.webp — Rebekah Bajkó, CC BY, https://www.inaturalist.org/observations/412209158
+  - parablennius-gattorugine-2.webp — nbasargin, CC BY, https://www.inaturalist.org/observations/408749152
+- **Fuentes ficha**: fila `parablennius-gattorugine`; FishBase y guías de fauna litoral
+- **Dudas**: hay muchas fotos de solo la cabeza; se eligieron las dos únicas con el cuerpo completo.
+
+#### 6. aspitrigla-cuculus
+- **Nombre**: Chelidonichthys cuculus (antes Aspitrigla cuculus)
+- **Grupo / orden**: Actinopterygii / Scorpaeniformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (1):
+  - aspitrigla-cuculus-1.webp — jeremy_capelle, CC0, https://www.inaturalist.org/observations/379015998
+- **Fuentes ficha**: fila `aspitrigla-cuculus`; WoRMS (nombre vigente) y FishBase
+- **Dudas**: el resto de fotos buenas eran de la misma toma o de ejemplares en cubetas; se deja con una sola foto antes que repetir encuadre. Nombre actualizado en la ficha: el id conserva el antiguo y «Aspitrigla cuculus» figura como alternativa.
+
+### Anfibios y Reptiles (4)
+
+#### 7. lissotriton-helveticus
+- **Nombre**: Lissotriton helveticus
+- **Grupo / orden**: Amphibia / Caudata
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - lissotriton-helveticus-1.webp — Collège Berthelot, CC BY, https://www.inaturalist.org/observations/251686020
+  - lissotriton-helveticus-2.webp — Samuel GUIRAUDOU, CC BY, https://www.inaturalist.org/observations/306081223
+- **Fuentes ficha**: fila de la lista; Atlas de Anfibios y Reptiles de España e IUCN
+- **Dudas**: ninguna; se descartaron las fotos sobre superficies blancas y con manos.
+
+#### 8. pelophylax-ridibundus
+- **Nombre**: Pelophylax ridibundus
+- **Grupo / orden**: Amphibia / Anura
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - pelophylax-ridibundus-1.webp — Константин, CC BY, https://www.inaturalist.org/observations/274684194
+  - pelophylax-ridibundus-2.webp — Константин, CC BY, https://www.inaturalist.org/observations/274684194
+- **Fuentes ficha**: fila de la lista; Atlas de Anfibios y Reptiles de España
+- **Dudas**: en la ficha se aclara que la especie autóctona ibérica del grupo es P. perezi y que P. ridibundus se cita como introducida; no se afirma que sea nativa.
+
+#### 9. coronella-girondica
+- **Nombre**: Coronella girondica
+- **Grupo / orden**: Reptilia / Squamata
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - coronella-girondica-1.webp — Crap Fou, CC BY, https://www.inaturalist.org/observations/15805840
+  - coronella-girondica-2.webp — Karim Haddad, CC BY, https://www.inaturalist.org/observations/66436823
+- **Fuentes ficha**: fila de la lista; Atlas de Anfibios y Reptiles de España
+- **Dudas**: ninguna.
+
+#### 10. hemorrhois-hippocrepis
+- **Nombre**: Hemorrhois hippocrepis
+- **Grupo / orden**: Reptilia / Squamata
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - hemorrhois-hippocrepis-1.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/265637503
+  - hemorrhois-hippocrepis-2.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/265637503
+- **Fuentes ficha**: fila de la lista; Atlas de Anfibios y Reptiles de España
+- **Dudas**: la primera candidata medía 466 px de lado mayor y se sustituyó por otra de la misma observación con 800 px.
+
+### Aves (10)
+
+#### 11. actitis-hypoleucos
+- **Nombre**: Actitis hypoleucos
+- **Grupo / orden**: Aves / Charadriiformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - actitis-hypoleucos-1.webp — Liliana Ramírez-Freire, CC BY, https://www.inaturalist.org/observations/199380573
+  - actitis-hypoleucos-2.webp — Saryu Mae 前 朝琉, CC BY, https://www.inaturalist.org/observations/257745919
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife y Atlas de las aves de España
+- **Dudas**: ninguna.
+
+#### 12. caprimulgus-europaeus
+- **Nombre**: Caprimulgus europaeus
+- **Grupo / orden**: Aves / Caprimulgiformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - caprimulgus-europaeus-1.webp — Andrew Bazdyrev, CC BY, https://www.inaturalist.org/observations/97243486
+  - caprimulgus-europaeus-2.webp — Andrew Bazdyrev, CC BY, https://www.inaturalist.org/observations/97243486
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: las dos fotos son de la misma observación pero con posturas distintas (posado y alas abiertas).
+
+#### 13. scolopax-rusticola
+- **Nombre**: Scolopax rusticola
+- **Grupo / orden**: Aves / Charadriiformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - scolopax-rusticola-1.webp — Guy Babineau, CC BY, https://www.inaturalist.org/observations/223451195
+  - scolopax-rusticola-2.webp — tcager, CC0, https://www.inaturalist.org/observations/383847937
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: se descartaron las fotos de cámara de fototrampeo por llevar fecha y hora impresas.
+
+#### 14. accipiter-gentilis
+- **Nombre**: Accipiter gentilis
+- **Grupo / orden**: Aves / Accipitriformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - accipiter-gentilis-1.webp — Валерия Ковалева, CC BY, https://www.inaturalist.org/observations/107460492
+  - accipiter-gentilis-2.webp — Валерия Ковалева, CC BY, https://www.inaturalist.org/observations/107460492
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: las dos fotos son del mismo ejemplar en vuelo, con alas en posiciones distintas.
+
+#### 15. branta-leucopsis
+- **Nombre**: Branta leucopsis
+- **Grupo / orden**: Aves / Anseriformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - branta-leucopsis-1.webp — alanawheat, CC0, https://www.inaturalist.org/observations/417656824
+  - branta-leucopsis-2.webp — alanawheat, CC0, https://www.inaturalist.org/observations/417656824
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife y IUCN
+- **Dudas**: en la segunda foto las aves salen algo lejanas sobre la tundra; se mantiene porque se reconocen y el fondo es natural.
+
+#### 16. chroicocephalus-ridibundus
+- **Nombre**: Chroicocephalus ridibundus
+- **Grupo / orden**: Aves / Charadriiformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - chroicocephalus-ridibundus-1.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/369715830
+  - chroicocephalus-ridibundus-2.webp — Diego González Dopico, CC BY, https://www.inaturalist.org/observations/369715830
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: ninguna.
+
+#### 17. coccothraustes-coccothraustes
+- **Nombre**: Coccothraustes coccothraustes
+- **Grupo / orden**: Aves / Passeriformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - coccothraustes-coccothraustes-1.webp — Syd Cannings, CC BY, https://www.inaturalist.org/observations/70283108
+  - coccothraustes-coccothraustes-2.webp — Syd Cannings, CC BY, https://www.inaturalist.org/observations/70283108
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: ambas fotos muestran al ave de espaldas; se prefirieron a las de solo cabeza.
+
+#### 18. erithacus-rubecula
+- **Nombre**: Erithacus rubecula
+- **Grupo / orden**: Aves / Passeriformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - erithacus-rubecula-1.webp — Nigel Voaden, CC BY, https://www.inaturalist.org/observations/8640718
+  - erithacus-rubecula-2.webp — richyfourtytwo, CC BY, https://www.inaturalist.org/observations/352948289
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: ninguna.
+
+#### 19. morus-bassanus
+- **Nombre**: Morus bassanus
+- **Grupo / orden**: Aves / Suliformes
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - morus-bassanus-1.webp — Brooke J., CC BY, https://www.inaturalist.org/observations/237827741
+  - morus-bassanus-2.webp — Brooke J., CC BY, https://www.inaturalist.org/observations/237827741
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: ninguna.
+
+#### 20. regulus-ignicapilla
+- **Nombre**: Regulus ignicapilla
+- **Grupo / orden**: Aves / Passeriformes
+- **Prioridad**: B · **Comunidades**: Cantabria
+- **Fotos** (2):
+  - regulus-ignicapilla-1.webp — stevestevens, CC0, https://www.inaturalist.org/observations/209340989
+  - regulus-ignicapilla-2.webp — egorbirder, CC BY, https://www.inaturalist.org/observations/71050263
+- **Fuentes ficha**: fila de la lista; SEO/BirdLife
+- **Dudas**: ninguna.
+
+### Mamíferos (3)
+
+#### 21. vulpes-vulpes
+- **Nombre**: Vulpes vulpes
+- **Grupo / orden**: Mammalia / Carnivora
+- **Prioridad**: B · **Comunidades**: Galicia
+- **Fotos** (2):
+  - vulpes-vulpes-1.webp — Ross McCallum, CC BY, https://www.inaturalist.org/observations/419252306
+  - vulpes-vulpes-2.webp — Uoaei1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg
+- **Fuentes ficha**: fila de la lista; Atlas y Libro Rojo de los mamíferos terrestres de España
+- **Dudas**: se descartaron fotos de zorros plateados (otra fase de color), crías y una imagen con marca de agua.
+
+#### 22. rupicapra-rupicapra
+- **Nombre**: Rupicapra rupicapra
+- **Grupo / orden**: Mammalia / Artiodactyla
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - rupicapra-rupicapra-1.webp — Nils, CC BY, https://www.inaturalist.org/observations/57107642
+  - rupicapra-rupicapra-2.webp — Kristof Zyskowski, CC BY, https://www.inaturalist.org/observations/33215601
+- **Fuentes ficha**: fila de la lista; IUCN y guías de mamíferos europeos
+- **Dudas**: la ficha aclara que el rebeco ibérico es Rupicapra pyrenaica y que R. rupicapra vive en los Alpes y los Balcanes; no se mezclan ambas especies.
+
+#### 23. orcinus-orca
+- **Nombre**: Orcinus orca
+- **Grupo / orden**: Mammalia / Cetacea
+- **Prioridad**: B · **Comunidades**: Asturias
+- **Fotos** (2):
+  - orcinus-orca-1.webp — stevestevens, CC0, https://www.inaturalist.org/observations/163442610
+  - orcinus-orca-2.webp — stevestevens, CC0, https://www.inaturalist.org/observations/107777946
+- **Fuentes ficha**: fila de la lista; IUCN y CIRCE (población del estrecho de Gibraltar)
+- **Dudas**: ninguna.
+
+### Pendiente que sigue fuera del lote
+- **scyliorhinus-canicula** (Peces, prioridad A): tercer intento fallido. Revisadas de nuevo 10 observaciones de iNaturalist y búsquedas en Commons: solo aparecen cápsulas de huevos, ejemplares muertos en la arena o fotos con manos, cubos o fondos negros recortados. Sigue en `lotes/pendientes-foto/Peces.json` con su ficha y pistas.

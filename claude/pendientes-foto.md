@@ -51,7 +51,7 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
   - `capreolus-capreolus` → `Mamiferos.json`, 2 fotos (la que ya había, corzo saltando, y una nueva de iNaturalist CC0).
   - `genetta-genetta` → `Mamiferos.json`, **1 foto** válida (gineta trepando, CC BY). La otra candidata llevaba comida y una cesta al lado; se descartó. Se deja con una sola foto antes que meter una dudosa.
   - `natrix-astreptophora` → `Reptiles.json`, 2 fotos de iNaturalist (CC BY), especie confirmada por taxón de iNaturalist.
-- **Sigue pendiente**: `scyliorhinus-canicula` (Peces). Revisadas 12 fotos de iNaturalist y 7 de Commons: o son huevos, o el animal está cortado, o hay manos, anzuelos, cubetas o fondos negros. No se encontró ninguna limpia; no entra en el lote.
+- **Sigue pendiente**: `scyliorhinus-canicula` (Peces). Tercer intento en el lote 3 (8-12-2026): revisadas otras 10 observaciones de iNaturalist y varias búsquedas en Commons; solo hay cápsulas de huevos, ejemplares muertos en la arena o fotos con manos, cubetas o fondos negros recortados. No entra en el lote; queda con ficha y pistas en `lotes/pendientes-foto/Peces.json`.
 
 ## 4. Lote 2 (prioridad B, grupos de geología) — 8-12-2026
 

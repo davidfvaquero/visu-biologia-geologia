@@ -287,12 +287,6 @@
     "enlace": "https://www.inaturalist.org/observations/379015998",
     "url": "https://www.inaturalist.org/observations/379015998"
   },
-  "aspitrigla-cuculus-2": {
-    "autor": "jeremy_capelle",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/379015998",
-    "url": "https://www.inaturalist.org/observations/379015998"
-  },
   "asplenium-trichomanes-1": {
     "autor": "Ryan Hodnett",
     "licencia": "CC BY-SA 4.0",
@@ -354,10 +348,10 @@
     "url": "https://www.inaturalist.org/observations/237852784"
   },
   "balistes-capriscus-2": {
-    "autor": "Leo Lagos",
+    "autor": "Vsevolod Rudyi",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/232282139",
-    "url": "https://www.inaturalist.org/observations/232282139"
+    "enlace": "https://www.inaturalist.org/observations/395451914",
+    "url": "https://www.inaturalist.org/observations/395451914"
   },
   "belone-belone-1": {
     "autor": "Sarah Faulwetter",
@@ -1530,10 +1524,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Hematite_(Cavradi_Gorge,_Switzerland)_5.jpg"
   },
   "hemorrhois-hippocrepis-1": {
-    "autor": "Vítor Jorge",
+    "autor": "Diego González Dopico",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/172206675",
-    "url": "https://www.inaturalist.org/observations/172206675"
+    "enlace": "https://www.inaturalist.org/observations/265637503",
+    "url": "https://www.inaturalist.org/observations/265637503"
   },
   "hemorrhois-hippocrepis-2": {
     "autor": "Diego González Dopico",
@@ -1804,6 +1798,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Gibraltar_Barbary_Macaques_BW_2015-10-26_14-07-28.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Gibraltar_Barbary_Macaques_BW_2015-10-26_14-07-28.jpg"
+  },
+  "macla-cruz-1": {
+    "autor": "Aangelo",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_0028.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Staurolite_0028.jpg"
+  },
+  "macla-cruz-2": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_838).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_838).jpg"
   },
   "macroglossum-stellatarum-1": {
     "autor": "eyekosaeder",
@@ -2190,10 +2196,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg"
   },
   "petromyzon-marinus-1": {
-    "autor": "raffaele48",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/116319148",
-    "url": "https://www.inaturalist.org/observations/116319148"
+    "autor": "Ian Manning",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/68579512",
+    "url": "https://www.inaturalist.org/observations/68579512"
   },
   "petromyzon-marinus-2": {
     "autor": "Ian Manning",
@@ -2470,6 +2476,12 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Annual_Rings_in_Two_Year_Tilia_(35124896436).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Annual_Rings_in_Two_Year_Tilia_(35124896436).jpg"
+  },
+  "serpentina-1": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serpentine_(GeoDIL_number_-_1678).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serpentine_(GeoDIL_number_-_1678).jpg"
   },
   "serpentina-2": {
     "autor": "Nessa Eull",
@@ -2866,6 +2878,12 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png",
     "url": "https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png"
+  },
+  "vulpes-vulpes-1": {
+    "autor": "Ross McCallum",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419252306",
+    "url": "https://www.inaturalist.org/observations/419252306"
   },
   "vulpes-vulpes-2": {
     "autor": "Uoaei1",

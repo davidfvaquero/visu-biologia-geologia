@@ -1,0 +1,158 @@
+[
+  {
+    "id": "balistes-capriscus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/balistes-capriscus-1.webp", "img/balistes-capriscus-2.webp"],
+    "nombre": "Balistes capriscus",
+    "alternativas": ["Pez ballesta", "Gallo de mar", "Ballesta"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Tetraodontiformes",
+    "cientifico": "Balistes capriscus",
+    "pistas": [
+      "Pez de cuerpo alto y comprimido, con una espina gruesa delante de la aleta dorsal que puede erizar.",
+      "Sopla agua sobre la arena para desenterrar erizos y moluscos; nada batiendo sus aletas traseras."
+    ],
+    "info": [
+      "Pez teleósteo del orden Tetraodontiformes, familia Balistidae (los peces ballesta).",
+      "Cuerpo alto y comprimido, piel gruesa con escamas duras, dos dorsales y una espina eréctil delante de la primera.",
+      "Fondos rocosos, praderas marinas y pecios del Atlántico oriental y el Mediterráneo, hasta unos 100 m.",
+      "Suele nadar batiendo la segunda dorsal y la anal; come moluscos, crustáceos y erizos y sopla agua para descubrirlos.",
+      "El pez luna (Mola mola) tiene el cuerpo mucho más corto y redondeado y carece de espina dorsal libre.",
+      "Puede morder y emitir sonidos; es apreciado en pesca deportiva y su carne se consume en algunas zonas."
+    ]
+  },
+  {
+    "id": "engraulis-encrasicolus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/engraulis-encrasicolus-1.webp", "img/engraulis-encrasicolus-2.webp"],
+    "nombre": "Engraulis encrasicolus",
+    "alternativas": ["Boquerón", "Anchoa", "Bocarte"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Engraulis encrasicolus",
+    "pistas": [
+      "Pez pequeño y alargado, plateado con el lomo azul, que va en bancos enormes cerca de la costa.",
+      "Su boca llega más atrás que la de los peces con los que se confunde; es la base de la pesca de cerco."
+    ],
+    "info": [
+      "Pez teleósteo del orden Clupeiformes, familia Engraulidae.",
+      "Cuerpo alargado y fusiforme de unos 15-20 cm, plateado con banda dorsal azulada y boca grande.",
+      "Aguas costeras y de plataforma del Atlántico oriental y el Mediterráneo; forma grandes bancos.",
+      "Planctófago: filtra copépodos y larvas; desova en primavera y verano y vive pocos años.",
+      "La sardina tiene el hocico más corto, manchas en el flanco y no alcanza ese tamaño de boca.",
+      "Especie clave de la cadena trófica marina y muy pescada para consumo fresco y salazón."
+    ]
+  },
+  {
+    "id": "thunnus-alalunga",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/thunnus-alalunga-1.webp", "img/thunnus-alalunga-2.webp"],
+    "nombre": "Thunnus alalunga",
+    "alternativas": ["Atún blanco", "Albacora", "Bonito del norte"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scombriformes",
+    "cientifico": "Thunnus alalunga",
+    "pistas": [
+      "Gran nadador oceánico de cuerpo fusiforme, con aletas pectorales muy largas que llegan a la segunda dorsal.",
+      "Su carne es clara; cruza el Atlántico y el Mediterráneo en largas migraciones y come peces y calamares."
+    ],
+    "info": [
+      "Pez teleósteo del orden Scombriformes, familia Scombridae (los túnidos).",
+      "Cuerpo fusiforme y plateado, con pínulas tras la dorsal y la anal y pectorales larguísimas.",
+      "Océano abierto templado y tropical, incluido el Mediterráneo; puede sumergirse varios cientos de metros.",
+      "Gregario y migrador: recorre miles de kilómetros y se alimenta de peces, calamares y crustáceos.",
+      "El atún rojo tiene las pectorales cortas y es mucho mayor; el listado muestra rayas en el vientre.",
+      "Longevo (más de diez años) y muy pescado con palangre y cebo vivo; es el «bonito del norte» de las conserveras."
+    ]
+  },
+  {
+    "id": "petromyzon-marinus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/petromyzon-marinus-1.webp", "img/petromyzon-marinus-2.webp"],
+    "nombre": "Petromyzon marinus",
+    "alternativas": ["Lamprea marina", "Lamprea de mar"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Petromyzontida",
+    "orden": "Petromyzontiformes",
+    "cientifico": "Petromyzon marinus",
+    "pistas": [
+      "Animal anguiforme sin mandíbulas: su boca es una ventosa redonda con dientes córneos.",
+      "Parásito de peces; remonta los ríos para desovar y muere después de la puesta."
+    ],
+    "info": [
+      "Agnato (vertebrado sin mandíbulas) del orden Petromyzontiformes, no un pez óseo ni un pez cartilaginoso.",
+      "Cuerpo anguiforme de hasta 1 m, sin aletas pares, con siete aberturas branquiales a cada lado y boca en ventosa.",
+      "Ríos y costas del Atlántico norte y del Mediterráneo occidental; pasa de 1 a 3 años en el mar y sube a los ríos.",
+      "Se fija a peces con la ventosa, raspa tejidos y chupa sangre; al desovar remonta la corriente y muere tras la freza.",
+      "La anguila tiene mandíbulas, aletas pectorales y no posee ventosa bucal.",
+      "Está protegida en varios países europeos; en Galicia se cocina en empanada y es un plato tradicional."
+    ]
+  },
+  {
+    "id": "parablennius-gattorugine",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/parablennius-gattorugine-1.webp", "img/parablennius-gattorugine-2.webp"],
+    "nombre": "Parablennius gattorugine",
+    "alternativas": ["Babosa de mar", "Blanquita", "Cabruza"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Blenniiformes",
+    "cientifico": "Parablennius gattorugine",
+    "pistas": [
+      "Pez alargado de fondos rocosos, con dos penachos ramificados sobre los ojos y sin escamas.",
+      "Vive en grietas y charcos de la orilla; puede salir del agua y saltar de una poza a otra."
+    ],
+    "info": [
+      "Pez teleósteo del orden Blenniiformes, familia Blenniidae.",
+      "Hasta 30 cm, cuerpo alargado sin escamas, piel viscosa, color pardo rojizo con manchas y cirros ramificados sobre los ojos.",
+      "Fondos rocosos, grietas y praderas del litoral somero del Atlántico oriental y el Mediterráneo.",
+      "Omnívoro y territorial; se alimenta de algas y pequeños invertebrados y el macho cuida los huevos en una grieta.",
+      "Otras blenias tienen cirros simples o carecen de ellos; su patrón de manchas también es distinto.",
+      "Tolera bien las variaciones de salinidad y temperatura y aguanta fuera del agua si mantiene la piel húmeda."
+    ]
+  },
+  {
+    "id": "aspitrigla-cuculus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": ["img/aspitrigla-cuculus-1.webp"],
+    "nombre": "Chelidonichthys cuculus",
+    "alternativas": ["Aspitrigla cuculus", "Rubio", "Rubio menor"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Chelidonichthys cuculus",
+    "pistas": [
+      "Pez de cabeza grande y acorazada cuyos radios de las pectorales parecen patas para andar por el fondo.",
+      "Rosado por arriba y rojo vivo por abajo; gruñe con la vejiga natatoria al sacarlo del agua."
+    ],
+    "info": [
+      "Pez teleósteo del orden Scorpaeniformes, familia Triglidae; antes se llamaba Aspitrigla cuculus.",
+      "Cabeza grande con placas óseas, cuerpo rosado y vientre rojizo, y tres radios pectorales libres y gruesos.",
+      "Fondos de arena y fango entre 20 y 300 m del Atlántico oriental y el Mediterráneo.",
+      "Recorre el fondo apoyado en esos radios, revuelve la arena y come crustáceos y peces pequeños.",
+      "El rubio común (Chelidonichthys lucerna) es mayor y tiene pectorales muy grandes de color azul oscuro.",
+      "Produce sonidos con la vejiga natatoria y es habitual en lonjas y mercados."
+    ]
+  }
+]
