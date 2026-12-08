@@ -1,6 +1,6 @@
 """Prueba los tipos nuevos y lo añadido a la app (VISU BIOLOGIA Y GEOLOGIA).
 
-Comprueba, con las 67 muestras más las 3 de prueba de `lotes/_prueba/`:
+Comprueba, con las 332 muestras más las 3 de prueba de `lotes/_prueba/`:
 - el inicio deja elegir de qué se examina (todo mezclado, varios de los 18 grupos, o solo prioridad A);
 - los tipos nuevos pintan su colección y sus 6 rótulos exactos;
 - varias fotos por muestra (campo `imagenes`) y su crédito por foto;
@@ -172,7 +172,7 @@ def main():
         page.tap('#c-filtros .chip[data-filtro="filo"][data-valor=""]')
         page.tap('#c-filtros .chip[data-filtro="comunidad"][data-valor="La Rioja"]')
         page.wait_for_timeout(200)
-        check(visibles() == ["prueba-animal", "prueba-planta"], "el filtro de comunidad La Rioja no cuadra: %s" % visibles())
+        check(visibles() == ids_de("(t.comunidades||[]).includes('La Rioja')") and "prueba-animal" in visibles(), "el filtro de comunidad La Rioja no cuadra: %s" % visibles())
         # el buscador sigue intacto (antes, quitar los filtros de grupo y comunidad)
         page.tap('#c-filtros .chip[data-filtro="comunidad"][data-valor=""]')
         page.wait_for_timeout(150)

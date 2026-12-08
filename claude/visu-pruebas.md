@@ -38,7 +38,7 @@ volver a añadir `executable_path="/usr/bin/google-chrome"`.
 ```bash
 cd ~/visu-test/root && (python3 -m http.server 8765 --bind 127.0.0.1 &) && cd ..
 python3 revisar_pistas.py root/deck.js   # «RESULTADO: pistas bien»
-python3 test_session.py                  # «RESULTADO: todo bien» (unos minutos): las 67 muestras
+python3 test_session.py                  # «RESULTADO: todo bien» (unos minutos): las 332 muestras
 python3 test_nuevos.py                   # «RESULTADO: todo bien»: tipos nuevos y filtros
 python3 shot_carta.py <id>               # shots/hoja-<id>.png, para mirarla antes de publicar
 pkill -f "http.server 8765"
@@ -48,7 +48,7 @@ Antes de montar un lote: `python3 herramientas/validar_lote.py <lote>` (debe dec
 después de montarlo: `python3 herramientas/montar_deck.py <lote>`. El formato del fragmento y las herramientas
 están en **`claude/visu-formato-lote.md`**.
 
-## Qué comprueba `test_session.py` (las 67 muestras)
+## Qué comprueba `test_session.py` (las 332 muestras)
 
 - que todas las tarjetas tengan sus 2 pistas y que el inicio explique las reglas;
 - foco y teclado: sin autocorrector ni mayúsculas, vitrina y campo visibles con el teclado abierto;
@@ -58,7 +58,7 @@ están en **`claude/visu-formato-lote.md`**.
 - que en esa sesión no se repita ninguna muestra, el zoom, el resumen y «Repasar las falladas», «Mis
   estadísticas», que todo se conserve al recargar y el reinicio;
 - las rondas y la prioridad (con 6 muestras y 20 diapositivas, cada tanda las tiene todas sin repetir; las muy
-  falladas salen antes);
+  falladas salen antes: se prueba con un subconjunto de 24 muestras, porque con las 332 el sorteo diluye su peso);
 - el nombre (portada y título), la colección: cada muestra una vez, en su grupo (rocas ígneas, sedimentarias y
   metamórficas, minerales, fósiles; ninguna sin clasificar) y en orden alfabético; los filtros; la búsqueda sin
   tildes y por otros nombres; la ficha (foto, 6 líneas, posición, otros nombres), Anterior y Siguiente, la
