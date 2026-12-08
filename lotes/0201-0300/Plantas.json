@@ -1,0 +1,496 @@
+[
+  {
+    "id": "cercis-siliquastrum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/cercis-siliquastrum-1.webp",
+      "img/cercis-siliquastrum-2.webp"
+    ],
+    "nombre": "Cercis siliquastrum",
+    "alternativas": [
+      "Árbol del amor",
+      "Árbol de Judas",
+      "Cercis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Cercis siliquastrum",
+    "pistas": [
+      "Las flores rosadas brotan en racimos directamente del tronco y de las ramas viejas, antes que la hoja.",
+      "Hojas redondeadas con forma de corazón; en otoño cuelgan legumbres planas y rojizas."
+    ],
+    "info": [
+      "Fabáceas (Fabaceae), la familia de las leguminosas, con fruto en legumbre.",
+      "Hojas orbiculares, acorazonadas en la base y enteras; flores rosadas en racimos; legumbres planas y rojizas.",
+      "Sureste de Europa y Asia occidental; en España se cultiva y se asilvestra en jardines, paseos y ribazos.",
+      "Caducifolio; florece de marzo a mayo antes de sacar las hojas; lo polinizan las abejas.",
+      "Otros frutales de flor rosada (almendro, melocotonero) florecen en las ramillas, no en el tronco.",
+      "Ornamental muy plantado; sus flores se comen en ensalada y el nombre popular alude a Judas."
+    ]
+  },
+  {
+    "id": "cornus-sanguinea",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/cornus-sanguinea-1.webp",
+      "img/cornus-sanguinea-2.webp",
+      "img/cornus-sanguinea-3.webp"
+    ],
+    "nombre": "Cornus sanguinea",
+    "alternativas": [
+      "Cornejo",
+      "Cornejo sanguíneo",
+      "Sanguiño"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Cornaceae",
+    "cientifico": "Cornus sanguinea",
+    "pistas": [
+      "Arbusto de ramas rojizas en invierno y hojas opuestas con nervios que curvan hacia la punta.",
+      "Flores blancas pequeñas en ramillete y bolitas negras azuladas que maduran en otoño."
+    ],
+    "info": [
+      "Cornáceas (Cornaceae), familia de arbustos y arbolillos de hojas opuestas.",
+      "Hojas ovadas con 3-5 pares de nervios curvos; flores blancas en corimbos; bayas negruzcas.",
+      "Setos, bordes de bosque y riberas frescas de Europa; en España sobre todo en el norte y el centro.",
+      "Caducifolio; floración primaveral polinizada por insectos; las aves dispersan las semillas.",
+      "El cornejo macho (C. mas) es perennifolio y da flores amarillas antes que la hoja.",
+      "Forma setos vivos; su madera, dura y flexible, sirvió para mangos y husos."
+    ]
+  },
+  {
+    "id": "araucaria-araucana",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/araucaria-araucana-1.webp",
+      "img/araucaria-araucana-2.webp",
+      "img/araucaria-araucana-3.webp"
+    ],
+    "nombre": "Araucaria araucana",
+    "alternativas": [
+      "Araucaria",
+      "Pino araucano",
+      "Pehuén",
+      "Pino de Chile"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Araucariaceae",
+    "cientifico": "Araucaria araucana",
+    "pistas": [
+      "Conífera de tronco columnar cuyas ramas se cubren de escamas rígidas y punzantes.",
+      "Sus semillas grandes y comestibles se tuestan; es el emblema vegetal de un país andino."
+    ],
+    "info": [
+      "Araucariáceas (Araucariaceae), coníferas antiguas de hojas escuamiformes.",
+      "Hojas triangulares, coriáceas y punzantes, imbricadas y persistentes muchos años; tronco recto y copa piramidal.",
+      "Bosques de montaña de los Andes de Chile y Argentina; en España se planta en jardines y parques, sobre todo del norte.",
+      "Dioica y perennifolia; los conos femeninos tardan dos o tres años en madurar y las semillas son grandes y aladas.",
+      "La araucaria de Norfolk (A. heterophylla) tiene hojas blandas y copa más ancha.",
+      "Especie protegida y amenazada por los incendios; su piñón fue alimento básico de los mapuches."
+    ]
+  },
+  {
+    "id": "aquilegia-vulgaris",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/aquilegia-vulgaris-1.webp",
+      "img/aquilegia-vulgaris-2.webp",
+      "img/aquilegia-vulgaris-3.webp"
+    ],
+    "nombre": "Aquilegia vulgaris",
+    "alternativas": [
+      "Colombina",
+      "Aquilegia",
+      "Aguileña"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ranunculaceae",
+    "cientifico": "Aquilegia vulgaris",
+    "pistas": [
+      "Flor colgante de cinco pétalos, cada uno con un largo espolón curvado por detrás.",
+      "Hojas divididas en foliolos redondeados; vive en bosques frescos y prados de montaña."
+    ],
+    "info": [
+      "Ranunculáceas (Ranunculaceae), familia de plantas de flores vistosas y jugos acres.",
+      "Flores azul-violáceas, rosadas o blancas con cinco espolones nectaríferos; hojas biternadas de foliolos redondeados.",
+      "Bosques, claros y prados húmedos de Europa; en España en montañas del norte y del este.",
+      "Perenne; florece en primavera y la polinizan abejorros de lengua larga, que alcanzan el néctar del espolón.",
+      "Otras aguileñas tienen flores más pequeñas o espolones más cortos y hojas distintas.",
+      "Muy cultivada como ornamental; contiene alcaloides y se tomó en infusión, pero es tóxica."
+    ]
+  },
+  {
+    "id": "atropa-belladonna",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/atropa-belladonna-1.webp",
+      "img/atropa-belladonna-2.webp",
+      "img/atropa-belladonna-3.webp"
+    ],
+    "nombre": "Atropa belladonna",
+    "alternativas": [
+      "Belladona",
+      "Belladona común",
+      "Atropa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Solanaceae",
+    "cientifico": "Atropa belladonna",
+    "pistas": [
+      "Hierba de flores acampanadas pardas o moradas y bayas negras brillantes, muy venenosa entera.",
+      "Hojas ovales y enteras; medra en claros y bordes de bosque sobre suelos calizos."
+    ],
+    "info": [
+      "Solanáceas (Solanaceae), la familia de la patata y el tomate, con alcaloides.",
+      "Flores solitarias acampanadas, pardas por fuera y verdosas por dentro; bayas negras del tamaño de una cereza.",
+      "Claros, bordes de bosque y pastos de montaña de Europa y Asia occidental; en España en Pirineos y cordilleras del norte.",
+      "Perenne; floración estival; contiene atropina y escopolamina, que bloquean la acetilcolina.",
+      "Otras solanáceas tienen flores en ramillete o frutos rojos; aquí la flor es solitaria y acampanada.",
+      "Mortal si se ingiere; de ella se obtiene la atropina, usada en oftalmología y como antídoto."
+    ]
+  },
+  {
+    "id": "daucus-carota",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/daucus-carota-1.webp",
+      "img/daucus-carota-2.webp"
+    ],
+    "nombre": "Daucus carota",
+    "alternativas": [
+      "Zanahoria silvestre",
+      "Zanahoria brava",
+      "Daucus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Apiaceae",
+    "cientifico": "Daucus carota",
+    "pistas": [
+      "Umbelas blancas en forma de paraguas, a menudo con una sola florecilla púrpura en el centro.",
+      "Hojas muy divididas y finas; es la pariente directa de una hortaliza de raíz naranja."
+    ],
+    "info": [
+      "Apiáceas (Apiaceae), la familia del hinojo y el perejil, de flores en umbela.",
+      "Hojas tripinnadas de foliolos finos; umbelas blancas con brácteas divididas; fruto en dos mericarpos con púas.",
+      "Prados, cunetas y herbazales de Europa y Asia occidental; común en casi toda la Península y Baleares.",
+      "Bienal; florece el segundo año y la polinizan moscas y escarabajos atraídos por la flor oscura central.",
+      "La cicuta (Conium maculatum) tiene umbelas parecidas pero tallo manchado y olor desagradable.",
+      "Es el antecesor de la hortaliza cultivada; la raíz joven es comestible y las semillas aromatizan licores."
+    ]
+  },
+  {
+    "id": "drosera-rotundifolia",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/drosera-rotundifolia-1.webp",
+      "img/drosera-rotundifolia-2.webp"
+    ],
+    "nombre": "Drosera rotundifolia",
+    "alternativas": [
+      "Rocío del sol",
+      "Drosera",
+      "Rocío del sol de hojas redondas"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Droseraceae",
+    "cientifico": "Drosera rotundifolia",
+    "pistas": [
+      "Roseta pegada al suelo, con limbos casi circulares cubiertos de pelillos rojos y gotas brillantes.",
+      "Atrapa y digiere insectos; vive en turberas ácidas y encharcadas entre el esfagno."
+    ],
+    "info": [
+      "Droseráceas (Droseraceae), familia de plantas carnívoras de hojas glandulosas.",
+      "Hojas en roseta basal, redondeadas, con tentáculos rojos que segregan mucílago; flores blancas en un escapo.",
+      "Turberas y suelos ácidos encharcados de Europa y Norteamérica; en España, escasa, en montañas húmedas.",
+      "Perenne; las hojas atrapan insectos y los digieren con enzimas; forma yemas de invierno.",
+      "Otras especies del género tienen hojas alargadas o más estrechas; esta las tiene redondas.",
+      "Indicadora de turberas bien conservadas; en algunos países está protegida."
+    ]
+  },
+  {
+    "id": "eryngium-maritimum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/eryngium-maritimum-1.webp",
+      "img/eryngium-maritimum-2.webp",
+      "img/eryngium-maritimum-3.webp"
+    ],
+    "nombre": "Eryngium maritimum",
+    "alternativas": [
+      "Cardo marino",
+      "Cardo de mar",
+      "Eryngium"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Apiaceae",
+    "cientifico": "Eryngium maritimum",
+    "pistas": [
+      "Planta de hojas azuladas, duras y espinosas, dispuestas en abanico sobre la arena de playa.",
+      "Cabezuelas globosas de flores pálidas rodeadas de brácteas pinchudas; vive en dunas."
+    ],
+    "info": [
+      "Apiáceas (Apiaceae), aunque por su aspecto parezca un cardo, con flores en cabezuela.",
+      "Hojas coriáceas, glaucas, con dientes espinosos; capítulos azulados con brácteas y bractéolas rígidas.",
+      "Dunas y arenales costeros del Atlántico y del Mediterráneo; en España en casi todo el litoral.",
+      "Perenne y rizomatosa; florece en verano; su cutícula cerosa y sus espinas la protegen de la arena y el viento.",
+      "Otros cardos marinos tienen hojas verdes y flores en capítulo con lígulas; aquí el capítulo es globoso.",
+      "En dunas fija la arena y es especie protegida; antaño se confitaban sus raíces."
+    ]
+  },
+  {
+    "id": "helichrysum-stoechas",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/helichrysum-stoechas-1.webp",
+      "img/helichrysum-stoechas-2.webp",
+      "img/helichrysum-stoechas-3.webp"
+    ],
+    "nombre": "Helichrysum stoechas",
+    "alternativas": [
+      "Siempreviva",
+      "Perpetua",
+      "Helichrysum"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asteraceae",
+    "cientifico": "Helichrysum stoechas",
+    "pistas": [
+      "Matilla de hojas estrechas y blanquecinas, con cabezuelas amarillas que no se marchitan.",
+      "Aromática y de ramas grises; crece en matorrales secos y soleados, a menudo junto al litoral."
+    ],
+    "info": [
+      "Asteráceas (Asteraceae), familia de la margarita, con flores en capítulo.",
+      "Hojas lineales cubiertas de pelos blancos; capítulos amarillos agrupados en corimbo; brácteas secas y paperas.",
+      "Matorrales secos, tomillares y arenales del Mediterráneo occidental; centro, este y sur de la Península y Baleares.",
+      "Perenne; florece de primavera a verano; sus aceites esenciales atraen insectos y repelen herbívoros.",
+      "Otras asteráceas amarillas tienen hojas verdes y capítulos con lígulas visibles.",
+      "Aromática medicinal en infusiones; sus capítulos duran secos y se usan en ramos y popurríes."
+    ]
+  },
+  {
+    "id": "briza-media",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/briza-media-1.webp",
+      "img/briza-media-2.webp"
+    ],
+    "nombre": "Briza media",
+    "alternativas": [
+      "Grama temblona",
+      "Briza"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Briza media",
+    "pistas": [
+      "Hierba de espiguillas colgantes con forma de corazón que se mueven con el aire.",
+      "Forma matas sueltas en prados y pastos; sus espigas son verdes y luego pajizas."
+    ],
+    "info": [
+      "Poáceas (Poaceae), la familia de los cereales y las gramíneas.",
+      "Espiguillas ovoides y acorazonadas, colgantes de un raquis fino; hojas planas y glaucas; panícula abierta.",
+      "Prados, pastos y claros sobre suelos calizos de Europa; en España en el norte y las montañas del centro.",
+      "Perenne y cespitosa; polinización por el viento; las espiguillas oscilan con la brisa y sueltan las semillas.",
+      "La briza mayor tiene espiguillas mucho mayores y más triangulares.",
+      "Forraje pobre; sus espiguillas secas se usan en ramos de flores secas."
+    ]
+  },
+  {
+    "id": "davallia-canariensis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/davallia-canariensis-1.webp",
+      "img/davallia-canariensis-2.webp"
+    ],
+    "nombre": "Davallia canariensis",
+    "alternativas": [
+      "Helecho canario",
+      "Davallia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Davalliaceae",
+    "cientifico": "Davallia canariensis",
+    "pistas": [
+      "Frondes triangulares, finamente divididas y correosas, sobre un rizoma grueso cubierto de pelos.",
+      "Trepa por rocas sombrías y troncos de la Macaronesia y del suroeste peninsular."
+    ],
+    "info": [
+      "Davaliáceas (Davalliaceae), familia de pteridofitos de rizoma escamoso.",
+      "Frondes tripinnadas, triangulares y coriáceas; rizoma rastrero, grueso y lanoso; soros en el borde de los foliolos.",
+      "Roquedos y troncos sombríos y húmedos de Canarias, Madeira y el suroeste de la Península.",
+      "Perenne; se reproduce por esporas y se extiende por el rizoma, que trepa por la roca.",
+      "Otros pteridofitos de roca tienen frondes enteras o poco divididas y rizoma fino, sin la capa lanosa.",
+      "Ornamental de interior y de sombra; se conoce como pata de liebre por el rizoma peludo."
+    ]
+  },
+  {
+    "id": "cystopteris-fragilis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/cystopteris-fragilis-1.webp",
+      "img/cystopteris-fragilis-2.webp"
+    ],
+    "nombre": "Cystopteris fragilis",
+    "alternativas": [
+      "Helecho frágil",
+      "Cystopteris"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Cystopteridaceae",
+    "cientifico": "Cystopteris fragilis",
+    "pistas": [
+      "Frondes pequeñas, tiernas y muy divididas, de tallo quebradizo, en grietas sombrías.",
+      "Soros redondos cubiertos por una fina membrana; medra entre piedras, muros y rocas calizas."
+    ],
+    "info": [
+      "Cistopteridáceas (Cystopteridaceae), familia de pteridofitos de soros redondos con indusio.",
+      "Frondes lanceoladas, dos o tres veces divididas, de textura fina; pecíolo frágil; soros pequeños y redondos.",
+      "Grietas de roca, muros, taludes y bosques sombreados; cosmopolita y común en la Península y Baleares.",
+      "Perenne de vida corta; se reproduce por esporas; desaparece en verano en sitios secos y rebrota con la humedad.",
+      "Otros pteridofitos pequeños de roca tienen soros alargados o frondes menos divididas.",
+      "No tiene uso medicinal; delata humedad y sombra en muros y roquedos."
+    ]
+  },
+  {
+    "id": "grimmia-pulvinata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/grimmia-pulvinata-1.webp",
+      "img/grimmia-pulvinata-2.webp",
+      "img/grimmia-pulvinata-3.webp"
+    ],
+    "nombre": "Grimmia pulvinata",
+    "alternativas": [
+      "Grimmia",
+      "Musgo de cojín",
+      "Musgo pulvinado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Plantae",
+    "grupo": "Bryophyta",
+    "orden": "Grimmiaceae",
+    "cientifico": "Grimmia pulvinata",
+    "pistas": [
+      "Almohadillas semiesféricas verde-grisáceas sobre piedras y muros, con pelos blancos en las puntas.",
+      "Aguanta sequías largas; sus cápsulas salen sobre un pedicelo curvado y quedan ocultas entre las hojas."
+    ],
+    "info": [
+      "Grimmiáceas (Grimmiaceae), familia de briofitos de roca y ambientes secos.",
+      "Cojines hemisféricos, densos; hojas con un largo pelo hialino en el ápice; cápsulas ovoides sobre seta corta y curva.",
+      "Rocas, muros, tejados y hormigón de todo el mundo; abundantísima en la Península y Baleares.",
+      "Perenne y poiquilohídrica: se seca y revive con la humedad; se reproduce por esporas.",
+      "Otras especies del género forman cojines sin el pelo blanco tan marcado o con cápsulas erguidas.",
+      "Coloniza muros y rocas desnudas; tolera la contaminación y sirve para estudiar la humedad ambiental."
+    ]
+  },
+  {
+    "id": "himanthalia-elongata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/himanthalia-elongata-1.webp",
+      "img/himanthalia-elongata-2.webp",
+      "img/himanthalia-elongata-3.webp"
+    ],
+    "nombre": "Himanthalia elongata",
+    "alternativas": [
+      "Alga de cintas",
+      "Espagueti de mar",
+      "Himanthalia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Himanthaliaceae",
+    "cientifico": "Himanthalia elongata",
+    "pistas": [
+      "En la franja de marea, un botón pequeño del que salen tiras largas, estrechas, pardas y flexibles.",
+      "Se recoge en el noroeste para comer; sus tiras se cuecen como pasta."
+    ],
+    "info": [
+      "Himantaliáceas (Himanthaliaceae), feofíceas propias del Atlántico.",
+      "Talo en dos fases: un botón o disco de fijación y unas cintas largas y dicótomas que llevan los órganos reproductores.",
+      "Rocas del intermareal batido del Atlántico; costas de Galicia, Asturias, Cantabria, País Vasco y Portugal.",
+      "Alga parda anual; el botón vive dos años y las cintas se forman al final, en invierno y primavera.",
+      "Otras feofíceas tienen talo acintado ramificado desde la base, sin el botón que forma las cintas.",
+      "Se cosecha con licencia y se vende fresca o seca; es un recurso pesquero en Galicia."
+    ]
+  }
+]

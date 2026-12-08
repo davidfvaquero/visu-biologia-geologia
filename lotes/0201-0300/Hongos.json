@@ -1,0 +1,142 @@
+[
+  {
+    "id": "clathrus-ruber",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/clathrus-ruber-1.webp",
+      "img/clathrus-ruber-2.webp",
+      "img/clathrus-ruber-3.webp"
+    ],
+    "nombre": "Clathrus ruber",
+    "alternativas": [
+      "Clathrus",
+      "Hongo rejilla"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Phallaceae",
+    "cientifico": "Clathrus ruber",
+    "pistas": [
+      "Cuerpo fructífero rojo y esponjoso, con mallas anchas, que sale de un huevo blanco semienterrado.",
+      "Huele a carne podrida y atrae moscas, que se llevan las esporas; no se come."
+    ],
+    "info": [
+      "Faláceas (Phallaceae), hongos basidiomicetes de olores fuertes y esporas en una gleba.",
+      "Receptáculo rojo, esponjoso y reticulado, de hasta 15 cm; gleba verde oscura y maloliente en la cara interna.",
+      "Suelos ricos en materia orgánica, jardines, bosques y matorrales del Mediterráneo; en España sobre todo en el este y el sur.",
+      "Saprófito; nace de un huevo blanco; las moscas dispersan las esporas atraídas por el olor.",
+      "Otros faláceos tienen forma de falo o de estrella; aquí es una rejilla cerrada.",
+      "No comestible por su olor y textura; es llamativo y aparece de forma irregular."
+    ]
+  },
+  {
+    "id": "claviceps-purpurea",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/claviceps-purpurea-1.webp",
+      "img/claviceps-purpurea-2.webp"
+    ],
+    "nombre": "Claviceps purpurea",
+    "alternativas": [
+      "Cornezuelo",
+      "Cornezuelo del centeno",
+      "Claviceps"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Clavicipitaceae",
+    "cientifico": "Claviceps purpurea",
+    "pistas": [
+      "Sustituye los granos del cereal por cuerpos negros, duros y alargados, más largos que la espiga.",
+      "De ella salieron fármacos; intoxicó a pueblos enteros durante la Edad Media."
+    ],
+    "info": [
+      "Clavicipitáceas (Clavicipitaceae), hongos ascomicetes parásitos de gramíneas.",
+      "Esclerocio púrpura oscuro y alargado que reemplaza el grano; en primavera brota con cabezuelas y peritecios.",
+      "Espigas de centeno, trigo y gramíneas silvestres; frecuente en zonas cerealistas húmedas.",
+      "Parásito que infecta la flor y forma un esclerocio resistente, que germina tras el invierno.",
+      "Los carbones (Ustilago) dan polvo negro; aquí el daño es un cuerpo duro y saliente.",
+      "Produce alcaloides del cornezuelo, tóxicos (ergotismo) y base de fármacos como la ergometrina."
+    ]
+  },
+  {
+    "id": "sparassis-crispa",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/sparassis-crispa-1.webp",
+      "img/sparassis-crispa-2.webp",
+      "img/sparassis-crispa-3.webp"
+    ],
+    "nombre": "Sparassis crispa",
+    "alternativas": [
+      "Seta coliflor",
+      "Sparassis",
+      "Coliflor de los pinos"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Sparassidaceae",
+    "cientifico": "Sparassis crispa",
+    "pistas": [
+      "Masa redondeada, amarillenta y rizada, con lóbulos apretados como fideos, al pie de coníferas.",
+      "Puede pesar varios kilos; se come joven, aunque resulta dura y correosa."
+    ],
+    "info": [
+      "Esparasidáceas (Sparassidaceae), hongos basidiomicetes de cuerpo globoso y carníoso.",
+      "Carpóforo globular de lóbulos foliáceos y ondulados, crema-amarillento; himenio liso en las dos caras de los lóbulos.",
+      "Pinares y bosques de coníferas; en España en pinares del norte y de montaña.",
+      "Parásito de raíces y saprófito de la madera de coníferas, sobre todo de pinos; provoca pudrición parda.",
+      "La grifola (Grifola frondosa) es gris-parda y crece al pie de planifolios, sobre todo robles.",
+      "Comestible de joven, apreciada en algunos sitios; de adulta se endurece y pierde calidad."
+    ]
+  },
+  {
+    "id": "lasallia-pustulata",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/lasallia-pustulata-1.webp",
+      "img/lasallia-pustulata-2.webp"
+    ],
+    "nombre": "Lasallia pustulata",
+    "alternativas": [
+      "Lasallia",
+      "Liquen ampollado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Umbilicariaceae",
+    "cientifico": "Lasallia pustulata",
+    "pistas": [
+      "Talo pardo grisáceo, pegado a la roca por un punto central y cubierto de abultamientos redondeados.",
+      "Vive en roquedos silíceos al sol; sus abultamientos guardan agua y resisten la sequía."
+    ],
+    "info": [
+      "Umbilicariáceas (Umbilicariaceae), líquenes foliáceos fijos por un único punto.",
+      "Talo umbilicado, pardo o grisáceo, con pústulas en el haz y negras en el envés; apotecios negros.",
+      "Rocas silíceas expuestas al sol, del nivel del mar a la montaña; en España en el oeste y en cordilleras.",
+      "Liquen (hongo ascomicete y alga verde); se fija por un ombligo central y crece muy despacio.",
+      "Las especies de Umbilicaria tienen el talo liso o rugoso, sin los abultamientos redondeados.",
+      "Bioindicador de roca silícea y aire limpio; algunas especies del grupo se usaron para teñir."
+    ]
+  }
+]
