@@ -36,3 +36,10 @@ No se publican hasta que David las revise. Si se aceptan: devolver el fichero a 
 | vorticella-sp-2 | vorticella-sp | ciliado grande, no claro | Berkshire Community College Bioscience Image Library | CC0 | https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png |
 
 Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirolusita (pirolusita-3), porfido (porfido-1), hepatocito (hepatocito-1), clostridium-tetani (clostridium-tetani-1), vorticella-sp (vorticella-sp-1), felis-silvestris (felis-silvestris.webp), martes-foina (martes-foina-1).
+
+
+## 3. Decisiones de David sobre las fotos en duda (8-12-2026, desde la pagina de progreso)
+- VALE (restauradas en img/ y en sus muestras): felis-silvestris-1, vorticella-sp-2.
+- QUITAR (borradas): martes-foina, goethita-1, pirolusita-1, hepatocito-2, epitelio-pseudoestratificado-1, clostridium-tetani-2, porfido-2.
+- SIN RESPONDER: celestina-2 (sigue en img/dudosas/ y en la pagina de progreso).
+- **Reponer segunda foto** (quedan con 1 sola foto por estas decisiones; buscar otra limpia y segura en lotes posteriores): martes-foina, goethita, pirolusita, hepatocito, clostridium-tetani, porfido. Y epitelio-pseudoestratificado sigue SIN foto (esta en lotes/pendientes-foto/).

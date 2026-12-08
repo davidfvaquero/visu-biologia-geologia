@@ -2,11 +2,20 @@
   {
     "id": "apodemus-sylvaticus",
     "tipo": "animal",
-    "imagenes": ["img/apodemus-sylvaticus.webp", "img/apodemus-sylvaticus-1.webp"],
+    "imagenes": [
+      "img/apodemus-sylvaticus.webp",
+      "img/apodemus-sylvaticus-1.webp"
+    ],
     "nombre": "Apodemus sylvaticus",
-    "alternativas": ["Ratón de campo", "Ratón silvestre"],
+    "alternativas": [
+      "Ratón de campo",
+      "Ratón silvestre"
+    ],
     "prioridad": "A",
-    "comunidades": ["Asturias", "Galicia"],
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Rodentia",
@@ -27,11 +36,21 @@
   {
     "id": "canis-lupus",
     "tipo": "animal",
-    "imagenes": ["img/canis-lupus.webp", "img/canis-lupus-1.webp"],
+    "imagenes": [
+      "img/canis-lupus.webp",
+      "img/canis-lupus-1.webp"
+    ],
     "nombre": "Canis lupus",
-    "alternativas": ["Lobo", "Lobo ibérico", "Lobo gris"],
+    "alternativas": [
+      "Lobo",
+      "Lobo ibérico",
+      "Lobo gris"
+    ],
     "prioridad": "A",
-    "comunidades": ["Asturias", "Galicia"],
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Carnivora",
@@ -52,11 +71,20 @@
   {
     "id": "globicephala-melas",
     "tipo": "animal",
-    "imagenes": ["img/globicephala-melas.webp"],
+    "imagenes": [
+      "img/globicephala-melas.webp"
+    ],
     "nombre": "Globicephala melas",
-    "alternativas": ["Calderón común", "Ballena piloto", "Calderón de aleta larga"],
+    "alternativas": [
+      "Calderón común",
+      "Ballena piloto",
+      "Calderón de aleta larga"
+    ],
     "prioridad": "A",
-    "comunidades": ["Cantabria", "Galicia"],
+    "comunidades": [
+      "Cantabria",
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Cetacea",
@@ -77,11 +105,21 @@
   {
     "id": "macaca-sylvanus",
     "tipo": "animal",
-    "imagenes": ["img/macaca-sylvanus.webp", "img/macaca-sylvanus-1.webp"],
+    "imagenes": [
+      "img/macaca-sylvanus.webp",
+      "img/macaca-sylvanus-1.webp"
+    ],
     "nombre": "Macaca sylvanus",
-    "alternativas": ["Mono de Gibraltar", "Macaque de Berbería", "Mono magot"],
+    "alternativas": [
+      "Mono de Gibraltar",
+      "Macaque de Berbería",
+      "Mono magot"
+    ],
     "prioridad": "A",
-    "comunidades": ["Asturias", "Galicia"],
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Primates",
@@ -102,11 +140,20 @@
   {
     "id": "eliomys-quercinus",
     "tipo": "animal",
-    "imagenes": ["img/eliomys-quercinus-1.webp"],
+    "imagenes": [
+      "img/eliomys-quercinus-1.webp"
+    ],
     "nombre": "Eliomys quercinus",
-    "alternativas": ["Lirón careto", "Lirón de jardín", "Ratón de las avellanas"],
+    "alternativas": [
+      "Lirón careto",
+      "Lirón de jardín",
+      "Ratón de las avellanas"
+    ],
     "prioridad": "A",
-    "comunidades": ["Asturias", "Cantabria"],
+    "comunidades": [
+      "Asturias",
+      "Cantabria"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Rodentia",
@@ -127,11 +174,21 @@
   {
     "id": "felis-silvestris",
     "tipo": "animal",
-    "imagenes": ["img/felis-silvestris.webp"],
+    "imagenes": [
+      "img/felis-silvestris.webp",
+      "img/felis-silvestris-1.webp"
+    ],
     "nombre": "Felis silvestris",
-    "alternativas": ["Gato montés", "Gato silvestre", "Gato montés europeo"],
+    "alternativas": [
+      "Gato montés",
+      "Gato silvestre",
+      "Gato montés europeo"
+    ],
     "prioridad": "A",
-    "comunidades": ["Castilla y León", "Galicia"],
+    "comunidades": [
+      "Castilla y León",
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Carnivora",
@@ -152,11 +209,19 @@
   {
     "id": "martes-foina",
     "tipo": "animal",
-    "imagenes": ["img/martes-foina-1.webp"],
+    "imagenes": [
+      "img/martes-foina-1.webp"
+    ],
     "nombre": "Martes foina",
-    "alternativas": ["Marta de collar", "Comadreja de collar", "Fouina"],
+    "alternativas": [
+      "Marta de collar",
+      "Comadreja de collar",
+      "Fouina"
+    ],
     "prioridad": "A",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Carnivora",
@@ -177,11 +242,20 @@
   {
     "id": "megaptera-novaeangliae",
     "tipo": "animal",
-    "imagenes": ["img/megaptera-novaeangliae.webp", "img/megaptera-novaeangliae-1.webp"],
+    "imagenes": [
+      "img/megaptera-novaeangliae.webp",
+      "img/megaptera-novaeangliae-1.webp"
+    ],
     "nombre": "Megaptera novaeangliae",
-    "alternativas": ["Ballena jorobada", "Yubarta", "Ballena cantora"],
+    "alternativas": [
+      "Ballena jorobada",
+      "Yubarta",
+      "Ballena cantora"
+    ],
     "prioridad": "A",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Cetacea",

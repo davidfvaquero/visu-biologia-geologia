@@ -2,11 +2,19 @@
   {
     "id": "escherichia-coli",
     "tipo": "histologia",
-    "imagenes": ["img/escherichia-coli-1.webp", "img/escherichia-coli-2.webp"],
+    "imagenes": [
+      "img/escherichia-coli-1.webp",
+      "img/escherichia-coli-2.webp"
+    ],
     "nombre": "Escherichia coli",
-    "alternativas": ["E. coli", "Colibacilo"],
+    "alternativas": [
+      "E. coli",
+      "Colibacilo"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Bacteria",
     "grupo": "Bacterias",
     "orden": "Enterobacterales",
@@ -27,11 +35,20 @@
   {
     "id": "spirulina-sp",
     "tipo": "histologia",
-    "imagenes": ["img/spirulina-sp-1.webp", "img/spirulina-sp-2.webp"],
+    "imagenes": [
+      "img/spirulina-sp-1.webp",
+      "img/spirulina-sp-2.webp"
+    ],
     "nombre": "Spirulina sp.",
-    "alternativas": ["Arthrospira", "Espirulina", "Cianobacteria espiral"],
+    "alternativas": [
+      "Arthrospira",
+      "Espirulina",
+      "Cianobacteria espiral"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Bacteria",
     "grupo": "Cianobacterias",
     "orden": "Spirulinales",
@@ -52,11 +69,20 @@
   {
     "id": "vorticella-sp",
     "tipo": "histologia",
-    "imagenes": ["img/vorticella-sp-1.webp"],
+    "imagenes": [
+      "img/vorticella-sp-1.webp",
+      "img/vorticella-sp-2.webp"
+    ],
     "nombre": "Vorticella sp.",
-    "alternativas": ["Vorticela", "Ciliado pedunculado", "Campanilla"],
+    "alternativas": [
+      "Vorticela",
+      "Ciliado pedunculado",
+      "Campanilla"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Protoctista",
     "grupo": "Ciliados",
     "orden": "Sessilida",
@@ -77,11 +103,18 @@
   {
     "id": "clostridium-tetani",
     "tipo": "histologia",
-    "imagenes": ["img/clostridium-tetani-1.webp"],
+    "imagenes": [
+      "img/clostridium-tetani-1.webp"
+    ],
     "nombre": "Clostridium tetani",
-    "alternativas": ["Bacilo tetánico", "Clostridio tetánico"],
+    "alternativas": [
+      "Bacilo tetánico",
+      "Clostridio tetánico"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Bacteria",
     "grupo": "Bacterias",
     "orden": "Clostridiales",
@@ -102,11 +135,20 @@
   {
     "id": "virus-bacteriofago",
     "tipo": "histologia",
-    "imagenes": ["img/virus-bacteriofago-1.webp", "img/virus-bacteriofago-2.webp"],
+    "imagenes": [
+      "img/virus-bacteriofago-1.webp",
+      "img/virus-bacteriofago-2.webp"
+    ],
     "nombre": "Tequatrovirus T4",
-    "alternativas": ["Fago T4", "Virus de bacterias", "Bacteriófago colifago"],
+    "alternativas": [
+      "Fago T4",
+      "Virus de bacterias",
+      "Bacteriófago colifago"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Heunggongvirae",
     "grupo": "Caudoviricetes",
     "orden": "Pantevenvirales",

@@ -814,5 +814,17 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Woodwardia_radicans_kz01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woodwardia_radicans_kz01.jpg"
+  },
+  "felis-silvestris-1": {
+    "autor": "Michael Gäbler",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg"
+  },
+  "vorticella-sp-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png",
+    "url": "https://commons.wikimedia.org/wiki/File:Ciliated_Protozoa_Vorticella_(44716054772).png"
   }
 }
