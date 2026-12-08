@@ -1,7 +1,7 @@
 """Prueba los tipos nuevos y lo añadido a la app (VISU BIOLOGIA Y GEOLOGIA).
 
 Comprueba, con las 67 muestras más las 3 de prueba de `lotes/_prueba/`:
-- el inicio deja elegir de qué se examina (todo mezclado, un grupo, o solo prioridad A);
+- el inicio deja elegir de qué se examina (todo mezclado, varios de los 18 grupos, o solo prioridad A);
 - los tipos nuevos pintan su colección y sus 6 rótulos exactos;
 - varias fotos por muestra (campo `imagenes`) y su crédito por foto;
 - la colección por reino › grupo › orden y los filtros por grupo, prioridad y comunidad;
@@ -31,16 +31,16 @@ def limpiar(s):
     return re.sub(r"\s+", " ", s.replace("\u00a0", " ")).strip()
 
 
-def nuevo(browser, w=390, h=844):
+def nuevo(browser, w=390, h=844, quitar=None):
     ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=2,
                               is_mobile=True, has_touch=True, locale="es-ES")
     page = ctx.new_page()
     page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(status=200, content_type="text/css", body=FONTS_CSS))
     page.route("https://fonts.gstatic.com/**", lambda r: r.abort())
-    # los lepidópteros reales del lote se quitan para que el grupo «Animalia · Insecta · Lepidoptera»
-    # tenga solo la tarjeta de prueba y la sesión empiece siempre por ella
-    extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return !(c.reino===\"Animalia\"&&c.grupo===\"Insecta\"&&c.orden===\"Lepidoptera\");}).concat(%s);"
-             % json.dumps(PRUEBA, ensure_ascii=False))
+    # primero se quitan las tarjetas reales que estorben (si hace falta) y luego se añaden las 3 de
+    # prueba de `lotes/_prueba/`, para que un grupo tenga solo la tarjeta de prueba
+    extra = ";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return !(%s);});" % quitar if quitar else ""
+    extra += ";window.DECK.tarjetas=window.DECK.tarjetas.concat(%s);" % json.dumps(PRUEBA, ensure_ascii=False)
 
     def deck(route):
         route.fulfill(status=200, content_type="text/javascript", body=route.fetch().text() + extra)
@@ -70,27 +70,50 @@ def main():
 
         # ---------- 1) inicio: elegir de qué se examina + ficha de un tipo nuevo ----------
         ctx, page, errores = nuevo(browser)
-        opciones = page.eval_on_selector_all("#examen-grupo option", "os => os.map(o => o.value)")
-        print("opciones del inicio:", opciones)
-        check(opciones and opciones[0] == "", "el inicio no ofrece «todo mezclado»")
-        check("g:Animalia · Insecta · Lepidoptera" in opciones, "el inicio no ofrece el grupo del animal")
-        check("g:Plantae · Angiospermas · Lamiaceae" in opciones, "el inicio no ofrece el grupo de la planta")
-        check("p:A" in opciones, "el inicio no ofrece «solo prioridad A»")
+        chips = page.eval_on_selector_all(
+            "#examen-grupos .chip",
+            "els => els.map(e => [e.dataset.op, e.textContent, e.querySelector('span').textContent, e.getAttribute('aria-pressed')])")
+        print("menú del inicio:", chips)
+        ops = [c[0] for c in chips]
+        check(ops[:2] == ["todo", "prioridad"], "el inicio no abre con «todo mezclado» y «solo prioridad A»")
+        categorias = [o[len("categoria:"):] for o in ops if o.startswith("categoria:")]
+        ESPERADAS = ["Minerales", "Rocas", "Estructuras y relieve", "Espacio", "Fósiles", "Plantas", "Hongos y líquenes",
+                     "Insectos", "Otros artrópodos", "Moluscos", "Otros invertebrados", "Peces", "Anfibios", "Reptiles",
+                     "Aves", "Mamíferos", "Histología", "Microorganismos"]
+        check(categorias == ESPERADAS, "el menú no tiene los 18 grupos del encargo: %s" % categorias)
+        cuentas = page.evaluate("() => window.DECK.tarjetas.reduce((m, t) => { m[t.categoria] = (m[t.categoria] || 0) + 1; return m; }, {})")
+        for op, _texto, n, _p in chips[2:]:
+            cat = op[len("categoria:"):]
+            check(int(n) == cuentas.get(cat, 0), "el recuento de %s no cuadra (%s frente a %s)" % (cat, n, cuentas.get(cat, 0)))
+        check(chips[0][3] == "true", "«todo mezclado» no viene marcado al abrir")
         page.screenshot(path="shots/nuevo-01-inicio.png")
 
-        page.select_option("#examen-grupo", "g:Animalia · Insecta · Lepidoptera")
+        # varios grupos a la vez
+        page.tap('#examen-grupos .chip[data-op="categoria:Insectos"]')
+        page.tap('#examen-grupos .chip[data-op="categoria:Aves"]')
+        page.wait_for_timeout(200)
+        esperado = cuentas.get("Insectos", 0) + cuentas.get("Aves", 0)
+        check("Entran %d de" % esperado in page.inner_text("#examen-nota"), "no suma los grupos marcados: %s" % page.inner_text("#examen-nota"))
+        page.tap('#examen-grupos .chip[data-op="categoria:Aves"]')
+        page.wait_for_timeout(200)
+        check("Entran %d de" % cuentas.get("Insectos", 0) in page.inner_text("#examen-nota"), "no desmarca un grupo: %s" % page.inner_text("#examen-nota"))
+
         page.tap("#tanda-20")
         page.wait_for_timeout(400)
-        check(src_actual(page) == "img/papilio-machaon.webp", "el grupo elegido no limita la sesión al animal")
+        src = src_actual(page)
+        ficha = page.evaluate("(s) => { const t = window.DECK.tarjetas.find(t => [].concat(t.imagenes || t.imagen || []).includes(s)); return t ? { id: t.id, nombre: t.nombre, categoria: t.categoria } : null; }", src)
+        print("primera muestra:", ficha)
+        check(ficha and ficha["categoria"] == "Insectos", "el grupo elegido no limita la sesión a los insectos: %s" % src)
         page.evaluate("document.getElementById('respuesta').blur()")
         page.wait_for_timeout(300)
         page.screenshot(path="shots/nuevo-04-pregunta.png")
-        responder(page, "Papilio machaon")
+        responder(page, ficha["nombre"])
         check(page.inner_text("#f-coleccion") == "Colección de Zoología", "el animal no sale en la Colección de Zoología")
         datos = limpiar(page.inner_text("#f-datos"))
         for rotulo in ("Clasificación.", "Rasgos.", "Hábitat.", "Biología.", "Diferencias.", "Curiosidad o protección."):
             check(rotulo in datos, "falta el rótulo «%s» en la ficha del animal" % rotulo)
-        check("Fyodor Pudovikov" in page.inner_text("#f-credito"), "la ficha del animal no trae su crédito")
+        credito = page.inner_text("#f-credito")
+        check("Foto:" in credito and "·" in credito, "la ficha del animal no trae su crédito: %s" % credito)
         check(page.evaluate("document.querySelectorAll('#f-datos > div').length") == 6, "la ficha del animal no tiene 6 líneas")
         page.screenshot(path="shots/nuevo-05-ficha.png")
         page.evaluate("document.querySelector('.etiqueta').scrollIntoView({block: 'end'})")
@@ -100,8 +123,8 @@ def main():
         ctx.close()
 
         # ---------- 2) varias fotos por muestra y crédito por foto ----------
-        ctx, page, errores = nuevo(browser)
-        page.select_option("#examen-grupo", "g:Espacio")
+        ctx, page, errores = nuevo(browser, quitar='c.categoria==="Espacio"')
+        page.tap('#examen-grupos .chip[data-op="categoria:Espacio"]')
         page.tap("#tanda-20")
         page.wait_for_timeout(400)
         src = src_actual(page)
@@ -163,7 +186,7 @@ def main():
 
         # ---------- 4) «solo prioridad A» deja solo las A ----------
         ctx, page, errores = nuevo(browser)
-        page.select_option("#examen-grupo", "p:A")
+        page.tap('#examen-grupos .chip[data-op="prioridad"]')
         page.tap("#tanda-20")
         page.wait_for_timeout(400)
         src = src_actual(page)

@@ -589,15 +589,15 @@ def main():
 
         # ================= S2: modo examen, nombres científicos y simulacro =================
         PRUEBA = json.load(open("lotes/_prueba/prueba.json", encoding="utf-8"))
-        # el lote trae ya lepidópteros reales; se quitan para que el grupo «Insecta · Lepidoptera»
-        # tenga solo la tarjeta de prueba y la sesión empiece siempre por ella
-        prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return !(c.reino===\"Animalia\"&&c.grupo===\"Insecta\"&&c.orden===\"Lepidoptera\");}).concat(%s);"
+        # el lote trae ya insectos reales; se quitan para que el grupo «Insectos» tenga solo la
+        # tarjeta de prueba y la sesión empiece siempre por ella
+        prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return c.categoria!==\"Insectos\";}).concat(%s);"
                         % json.dumps(PRUEBA, ensure_ascii=False))
-        GRUPO_ANIMAL = "g:Animalia · Insecta · Lepidoptera"
+        GRUPO_ANIMAL = '#examen-grupos .chip[data-op="categoria:Insectos"]'
 
         def contexto_examen(examen):
             ctx, page, err = nuevo(browser, 390, 844, deck_extra=prueba_extra)
-            page.select_option("#examen-grupo", GRUPO_ANIMAL)
+            page.tap(GRUPO_ANIMAL)
             if examen:
                 page.check("#modo-examen")
             page.tap("#tanda-20")

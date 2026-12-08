@@ -83,8 +83,10 @@ Saca capturas de móvil 390x844; en el proyecto quedan copias reducidas en `clau
 
 ## Qué comprueba `test_nuevos.py` (tipos nuevos y lo añadido)
 
-- **Inicio:** el selector «¿De qué te examinas?» ofrece todo mezclado, un grupo por su nombre (reino › grupo ›
-  orden/familia) y «solo prioridad A»; al elegir un grupo, la sesión se limita a ese grupo.
+- **Inicio:** el menú «¿De qué te examinas?» es corto: «Todo mezclado», «Solo prioridad A» y los **18 grupos
+  del encargo** con su número de muestras; se pueden marcar varios y la nota dice cuántas entran. El detalle
+  reino › grupo › orden/familia ya no sale en el inicio, solo en La colección. Al elegir un grupo, la sesión
+  se limita a él.
 - **Tipos nuevos:** la ficha de un tipo nuevo sale con su nombre de colección (p. ej. «Colección de Zoología»)
   y sus **6 rótulos exactos** (Clasificación · Rasgos · Hábitat · Biología · Diferencias · Curiosidad o
   protección); el crédito de la foto, con autor y licencia.

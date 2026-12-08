@@ -11,7 +11,8 @@ Comprueba por muestra:
 - que la(s) foto(s) existan en img/, no pasen de ~90 KB ni de ~800 px de lado mayor;
 - crédito con autor, licencia y enlace (o url) en creditos.json;
 - prioridad en {A, B, C}; las rocas, con grupo ígnea/sedimentaria/metamórfica; los seres vivos,
-  con su grupo (filo o clase).
+  con su grupo (filo o clase);
+- que se pueda saber la `categoria` (los 18 grupos del encargo) a partir del tipo y del grupo.
 """
 import json
 import os
@@ -23,8 +24,10 @@ import unicodedata
 from PIL import Image
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pruebas"))
 import revisar_pistas  # noqa: E402
+from montar_deck import categoria_de  # noqa: E402
 
 TIPOS = {"fosil", "mineral", "roca", "ser-vivo", "estructura-geologica", "espacio", "planta", "hongo-liquen", "animal", "histologia"}
 ROCA_GRUPOS = {"ignea", "sedimentaria", "metamorfica"}
@@ -121,6 +124,10 @@ def main():
         elif tipo in BIO:
             if not str(t.get("grupo") or "").strip():
                 err(tid, "falta el grupo (filo o clase)")
+        try:
+            categoria_de(t)
+        except SystemExit as e:
+            err(tid, str(e))
 
     print("%d muestras del lote %s revisadas." % (len(tarjetas), lote))
     print("RESULTADO:", "lote correcto" if not problemas else "%d problemas" % problemas)
