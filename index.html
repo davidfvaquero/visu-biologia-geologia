@@ -85,6 +85,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 .tandas-botones button:hover:not(:disabled) { transform: translateY(-2px); }
 .tandas-botones button:active:not(:disabled) { transform: translateY(1px); }
 .reglas { margin-top: 12px; font-size: .9rem; line-height: 1.4; }
+.interruptor { display: flex; gap: 9px; align-items: flex-start; margin-top: 12px; font-size: .92rem; line-height: 1.35; color: var(--texto-suave); cursor: pointer; }
+.interruptor input { flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--laton); }
+.bloque-simulacro { display: grid; gap: 10px; }
+.bloque-simulacro .pregunta { margin-bottom: 2px; }
+.bloque-simulacro .boton-claro { justify-self: start; }
+.nota-simulacro { color: var(--laton); }
 
 /* ---------- sesión ---------- */
 .vista-sesion { gap: 10px; }
@@ -273,6 +279,13 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
         <button type="button" id="tanda-50" data-n="50">50</button>
       </div>
       <p class="nota reglas" id="reglas">Tienes 3 intentos por muestra y puedes pedir hasta 2 pistas, pero cada pista gasta un intento. En una sesión no se repite ninguna muestra hasta que han salido todas, y las que más fallas salen antes y más a menudo.</p>
+      <label class="interruptor" for="modo-examen"><input type="checkbox" id="modo-examen"> <span>Modo examen: solo se acepta el nombre científico, bien escrito (género con mayúscula inicial y especie en minúscula).</span></label>
+    </div>
+    <div class="bloque-simulacro" role="group" aria-labelledby="sim-titulo">
+      <h2 class="pregunta" id="sim-titulo">Simulacro de examen</h2>
+      <select class="selector" id="sim-comunidad" aria-label="Comunidad del simulacro"></select>
+      <p class="nota" id="sim-nota"></p>
+      <button type="button" class="boton-claro" id="sim-empezar">Empezar el simulacro</button>
     </div>
     <div><button type="button" class="enlace" id="ir-estadisticas">Mis estadísticas</button></div>
   </section>
@@ -336,6 +349,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       <div class="cifra"><strong id="r-luego">0</strong><span>con más intentos</span></div>
       <div class="cifra ko"><strong id="r-falladas">0</strong><span>no acertadas</span></div>
     </div>
+    <p class="nota nota-simulacro" id="r-nota" hidden></p>
     <div id="r-repasar-bloque">
       <h3 class="subtitulo">Para repasar</h3>
       <ul class="piezas" id="r-lista"></ul>
@@ -455,6 +469,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const DECK = window.DECK || { titulo: "Muestras de visu", tarjetas: [] };
   const MAX_INTENTOS = 3;
   const MAX_PISTAS = 2; // cada pista gasta un intento y siempre queda al menos uno para responder
+  let modoExamen = false; // interruptor del inicio: solo acepta el nombre científico bien escrito
 
   // ---------- colección ----------
   function norm(s) {
@@ -521,6 +536,42 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     return mejor;
   }
   const aceptados = (c) => [c.nombre].concat(c.alternativas).map(norm).filter(Boolean);
+  // Seres vivos: la respuesta buena es el nombre científico (género y especie).
+  const SERES_VIVOS = ["planta", "animal", "hongo-liquen", "ser-vivo"];
+  const esSerVivo = (c) => SERES_VIVOS.includes(c.tipo);
+  const limpiarMayus = (s) => String(s || "").replace(/[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+/g, " ").replace(/\s+/g, " ").trim();
+  const esTodoMayusculas = (s) => { const t = limpiarMayus(s).replace(/ /g, ""); return t.length > 1 && t === t.toUpperCase(); };
+  // Comprueba una respuesta. En modo normal se mantiene la comprobación tolerante (mayúsculas, tildes,
+  // artículos y alternativas). En modo examen solo vale el nombre científico (o el nombre, si no lo tiene)
+  // bien escrito: género con mayúscula inicial y especie en minúscula. Devuelve {ok} o {ok:false, aviso}.
+  function evaluar(c, valor, examen) {
+    const bruto = String(valor || "").trim().replace(/\s+/g, " ");
+    const dn = norm(bruto);
+    const vivo = esSerVivo(c) && !!c.cientifico;
+    if (!examen) {
+      if (aceptados(c).includes(dn)) {
+        const aviso = vivo && norm(c.cientifico) !== dn ? "En el examen hay que poner el nombre científico." : "";
+        return { ok: true, aviso };
+      }
+      return { ok: false };
+    }
+    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(/\s+/g, " ");
+    const en = norm(esperado);
+    if (dn === en) {
+      if (esTodoMayusculas(bruto)) return { ok: false, aviso: "En el examen, escribir todo en mayúsculas vale 0." };
+      if (vivo && limpiarMayus(bruto) !== limpiarMayus(esperado)) {
+        return { ok: false, aviso: "Ojo a la ortografía: el género con mayúscula inicial y la especie en minúscula." };
+      }
+      return { ok: true };
+    }
+    if (distancia(dn, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
+    if (aceptados(c).includes(dn)) return { ok: false, aviso: "En el examen hay que poner el nombre científico." };
+    if (vivo) {
+      const gp = en.split(" ")[0], gd = dn.split(" ")[0];
+      if (gp && gd === gp) return { ok: false, aviso: "Género correcto, pero la especie no." };
+    }
+    return { ok: false };
+  }
   // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
   function pistasDe(c) {
     const articulo = {
@@ -714,6 +765,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     $("coleccion-nota").textContent = t;
     document.querySelectorAll(".tandas-botones button").forEach((b) => { b.disabled = !n; });
     pintarExamen();
+    pintarSimulacro();
   }
   // Inicio: elegir de qué se examina (todo mezclado, un grupo concreto o solo la prioridad A).
   function pintarExamen() {
@@ -734,6 +786,110 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (v.slice(0, 2) === "p:") return tarjetas.filter((c) => c.prioridad === v.slice(2)).map((c) => c.id);
     if (v.slice(0, 2) === "g:") { const g = v.slice(2); return tarjetas.filter((c) => seccionDe(c) === g).map((c) => c.id); }
     return tarjetas.map((c) => c.id);
+  }
+
+  // ---------- simulacro de examen ----------
+  // Un objeto editable por comunidad: `n` es el número de muestras y `reparto`, el número por grupo.
+  // Cada entrada del reparto lleva un `tipo` (uno o varios de: mineral, roca, fosil, estructura-geologica,
+  // espacio, planta, hongo-liquen, animal, histologia, ser-vivo) y/o un `grupo` (filo, clase, orden o reino;
+  // una o varias formas). Una muestra entra si cumple lo que se pida. Si un grupo no tiene muestras
+  // suficientes todavía, se avisa en pantalla y se completa con lo disponible. Para añadir una comunidad, se
+  // copia una entrada con su nombre. Los datos salen de `claude/visu-total-frecuencias.md` (reparto por
+  // comunidad); no se inventan cifras.
+  const PERFILES_SIMULACRO = {
+    "Madrid": { n: 60, reparto: null },
+    "Castilla y León": { n: 50, reparto: null },
+    "Comunidad Valenciana": { n: 20, reparto: [
+      { etiqueta: "Minerales", tipo: "mineral", n: 3 },
+      { etiqueta: "Rocas", tipo: "roca", n: 3 },
+      { etiqueta: "Plantas", tipo: "planta", n: 6 },
+      { etiqueta: "Artrópodos", grupo: ["Arthropoda", "Insecta", "Arachnida", "Crustacea", "Malacostraca", "Myriapoda", "Chilopoda", "Diplopoda"], n: 3 },
+      { etiqueta: "Moluscos", grupo: ["Mollusca"], n: 1 },
+      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes", "Osteichthyes"], n: 1 },
+      { etiqueta: "Aves", grupo: ["Aves"], n: 1 },
+      { etiqueta: "Reptiles y anfibios", grupo: ["Reptilia", "Amphibia", "Reptiles", "Anfibios"], n: 2 }
+    ] },
+    "La Rioja 2021": { n: 60, reparto: [
+      { etiqueta: "Minerales", tipo: "mineral", n: 4 },
+      { etiqueta: "Rocas", tipo: "roca", n: 4 },
+      { etiqueta: "Fósiles", tipo: "fosil", n: 4 },
+      { etiqueta: "Geomorfología", tipo: "estructura-geologica", n: 4 },
+      { etiqueta: "Citología e histología", tipo: "histologia", n: 4 },
+      { etiqueta: "Flores", tipo: "planta", grupo: ["Herbáceas", "Angiospermas"], n: 4 },
+      { etiqueta: "Árboles y arbustos", tipo: "planta", grupo: ["Árboles/arbustos", "Árboles", "Arbustos", "Gimnospermas"], n: 4 },
+      { etiqueta: "Helechos", tipo: "planta", grupo: ["Helechos", "Pteridófitos", "Pteridophyta"], n: 4 },
+      { etiqueta: "Liquen", tipo: "hongo-liquen", grupo: ["Líquenes"], n: 4 },
+      { etiqueta: "Aves", grupo: ["Aves"], n: 4 },
+      { etiqueta: "Mamíferos", grupo: ["Mammalia", "Mamíferos"], n: 4 },
+      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes"], n: 4 },
+      { etiqueta: "Anfibios y reptiles", grupo: ["Amphibia", "Reptilia", "Anfibios", "Reptiles"], n: 4 },
+      { etiqueta: "Crustáceos", grupo: ["Crustacea", "Crustáceos", "Malacostraca"], n: 4 },
+      { etiqueta: "Organismos microscópicos", grupo: ["Protoctista", "Protista", "Microorganismos"], n: 4 }
+    ] },
+    "La Rioja 2025": { n: 50, reparto: [
+      { etiqueta: "Minerales y rocas", tipo: ["mineral", "roca"], n: 19 },
+      { etiqueta: "Plantas", tipo: "planta", n: 8 },
+      { etiqueta: "Animales", tipo: "animal", n: 7 },
+      { etiqueta: "Fósiles", tipo: "fosil", n: 6 },
+      { etiqueta: "Citología e histología", tipo: "histologia", n: 4 },
+      { etiqueta: "Geomorfología", tipo: "estructura-geologica", n: 4 },
+      { etiqueta: "Hongos", tipo: "hongo-liquen", n: 2 }
+    ] }
+  };
+  window.PERFILES_SIMULACRO = PERFILES_SIMULACRO;
+  function coincide(c, ent) {
+    if (ent.tipo) { const ts = [].concat(ent.tipo); if (!ts.includes(c.tipo)) return false; }
+    if (ent.grupo) {
+      const gs = [].concat(ent.grupo).map(norm);
+      const hay = [c.filo, c.grupo, c.orden, c.reino].map(norm).join(" ");
+      if (!gs.some((g) => g && hay.includes(g))) return false;
+    }
+    return true;
+  }
+  // Arma la lista del simulacro: coge n muestras por grupo (sin repetir); si a un grupo le faltan, lo apunta
+  // en `faltan` y luego completa hasta n con las que sobren.
+  function construirSimulacro(perfil) {
+    const usados = new Set();
+    const ids = [];
+    const faltan = [];
+    if (perfil.reparto) perfil.reparto.forEach((ent) => {
+      const disp = barajar(tarjetas.filter((c) => coincide(c, ent) && !usados.has(c.id)).map((c) => c.id));
+      disp.slice(0, ent.n).forEach((id) => { usados.add(id); ids.push(id); });
+      if (disp.length < ent.n) faltan.push(ent.etiqueta + " (" + disp.length + "/" + ent.n + ")");
+    });
+    const resto = barajar(tarjetas.map((c) => c.id).filter((id) => !usados.has(id)));
+    while (ids.length < perfil.n && resto.length) ids.push(resto.shift());
+    return { ids: barajar(ids), faltan };
+  }
+  function pintarSimulacro() {
+    const sel = $("sim-comunidad");
+    const previo = sel.value;
+    sel.textContent = "";
+    Object.keys(PERFILES_SIMULACRO).forEach((nombre) => {
+      const o = document.createElement("option");
+      o.value = nombre; o.textContent = nombre + " — " + PERFILES_SIMULACRO[nombre].n + " muestras";
+      sel.appendChild(o);
+    });
+    if (Array.from(sel.options).some((o) => o.value === previo)) sel.value = previo;
+    pintarSimNota();
+  }
+  function pintarSimNota() {
+    const nombre = $("sim-comunidad").value;
+    const perfil = PERFILES_SIMULACRO[nombre];
+    const nota = $("sim-nota"), boton = $("sim-empezar");
+    if (!perfil || !tarjetas.length) { nota.textContent = ""; boton.disabled = true; return; }
+    const { ids, faltan } = construirSimulacro(perfil);
+    boton.disabled = !ids.length;
+    let t = perfil.n + " muestras, sin pistas y con nota al final.";
+    if (faltan.length) t += " Todavía no hay muestras suficientes de: " + faltan.join(", ") + "; se completa con lo disponible (" + ids.length + " en total).";
+    nota.textContent = t;
+  }
+  function empezarSimulacro() {
+    const perfil = PERFILES_SIMULACRO[$("sim-comunidad").value];
+    if (!perfil) return;
+    const { ids } = construirSimulacro(perfil);
+    if (!ids.length) return;
+    empezar(ids.length, ids, "simulacro");
   }
 
   // ---------- sesión ----------
@@ -764,7 +920,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   function empezar(n, ids, modo) {
     if (!ids.length) return;
     ses = {
-      n, modo, pool: ids.slice(), orden: modo === "repaso" ? barajar(ids) : null, restantes: [],
+      n, modo, pool: ids.slice(), orden: (modo === "repaso" || modo === "simulacro") ? barajar(ids) : null, restantes: [],
       historial: [], resultados: [], actual: null, siguiente: null, img: null,
       intentos: 0, pistas: 0, usos: [], respuestas: [], fase: "preguntar", revelada: 0
     };
@@ -795,7 +951,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     });
     $("agujeros").setAttribute("aria-label", "Intentos usados: " + ses.intentos + " de " + MAX_INTENTOS + (ses.pistas ? " (" + ses.pistas + (ses.pistas === 1 ? " con pista)" : " con pistas)") : ""));
   }
-  const puedePista = () => !!ses && ses.fase === "preguntar" && ses.pistas < MAX_PISTAS && MAX_INTENTOS - ses.intentos > 1;
+  const puedePista = () => !!ses && ses.modo !== "simulacro" && ses.fase === "preguntar" && ses.pistas < MAX_PISTAS && MAX_INTENTOS - ses.intentos > 1;
   function pintarPistas() {
     const caja = $("pistas"), lista = pistasDe(porId.get(ses.actual));
     caja.textContent = "";
@@ -811,11 +967,13 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   }
   function pintarContador() {
     const pos = ses.historial.length;
-    $("contador").innerHTML = (ses.modo === "repaso" ? "Repaso " : "") + "<b>" + pos + "</b> / " + ses.n;
+    const pre = ses.modo === "repaso" ? "Repaso " : ses.modo === "simulacro" ? "Simulacro " : "";
+    $("contador").innerHTML = pre + "<b>" + pos + "</b> / " + ses.n;
   }
   function pintarPregunta() {
     const c = porId.get(ses.actual);
     pintarContador();
+    $("pedir-pista").hidden = ses.modo === "simulacro";
     $("progreso").style.width = ((ses.historial.length - 1) / ses.n) * 100 + "%";
     app.classList.remove("con-ficha");
     ses.img = imagenSlide(c);
@@ -836,16 +994,18 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     const dado = norm(valor);
     if (!dado) { decir("Escribe un nombre antes de comprobar.", "aviso"); enfocarRespuesta(); return; }
     const c = porId.get(ses.actual);
-    if (aceptados(c).includes(dado)) { resolver(ses.intentos === 0 ? "primera" : "luego"); return; }
+    const ev = evaluar(c, valor, modoExamen);
+    if (ev.ok) { resolver(ses.intentos === 0 ? "primera" : "luego", false, ev.aviso); return; }
     ses.intentos += 1;
     ses.usos.push("fallo");
     ses.respuestas.push(valor.trim());
     const et = $("etiqueta"); et.classList.remove("agitar"); void et.offsetWidth; et.classList.add("agitar");
     pintarAgujeros();
-    if (ses.intentos >= MAX_INTENTOS) { resolver("fallada"); return; }
+    if (ses.intentos >= MAX_INTENTOS) { resolver("fallada", false, ev.aviso); return; }
     $("pedir-pista").disabled = !puedePista();
     const quedan = MAX_INTENTOS - ses.intentos;
-    decir("No es correcto. Te " + (quedan === 1 ? "queda 1 intento." : "quedan " + quedan + " intentos."), "error");
+    const cola = quedan === 1 ? "Te queda 1 intento." : "Te quedan " + quedan + " intentos.";
+    decir((ev.aviso ? ev.aviso + " " : "No es correcto. ") + cola, ev.aviso ? "aviso" : "error");
     $("respuesta").select();
   }
   function pedirPista() {
@@ -870,9 +1030,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (v) ses.respuestas.push(v);
     resolver("fallada", true);
   }
-  function resolver(resultado, rendido) {
+  function resolver(resultado, rendido, aviso) {
     const id = ses.actual;
-    const r = { id, resultado, intentos: ses.intentos, pistas: ses.pistas, respuestas: ses.respuestas.slice(), rendido: !!rendido };
+    const r = { id, resultado, intentos: ses.intentos, pistas: ses.pistas, respuestas: ses.respuestas.slice(), rendido: !!rendido, aviso: aviso || "" };
     ses.resultados.push(r);
     registrar(id, resultado);
     ses.fase = "ficha";
@@ -900,6 +1060,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     const notas = [];
     if (resp.length) notas.push("Escribiste " + resp.map((x) => "«" + x + "»").join(", ") + ".");
     if (r.pistas) notas.push(r.pistas === 1 ? "Pediste 1 pista." : "Pediste " + r.pistas + " pistas.");
+    if (r.aviso) notas.push(r.aviso);
     $("f-respuestas").hidden = !notas.length;
     $("f-respuestas").textContent = notas.join(" ");
     pintarCredito($("f-credito"), c, ses.img);
@@ -944,11 +1105,18 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   function pintarResumen() {
     const res = ses.resultados;
     const cuenta = (k) => res.filter((r) => r.resultado === k).length;
-    $("r-titulo").textContent = ses.modo === "repaso" ? "Repaso terminado" : "Sesión terminada";
+    $("r-titulo").textContent = ses.modo === "repaso" ? "Repaso terminado" : ses.modo === "simulacro" ? "Simulacro terminado" : "Sesión terminada";
     $("r-sub").textContent = res.length === 1 ? "1 diapositiva respondida." : res.length + " diapositivas respondidas.";
     $("r-primera").textContent = cuenta("primera");
     $("r-luego").textContent = cuenta("luego");
     $("r-falladas").textContent = cuenta("fallada");
+    const notaEl = $("r-nota");
+    if (ses.modo === "simulacro" && res.length) {
+      const aciertos = cuenta("primera");
+      const nota = (aciertos / res.length) * 10;
+      notaEl.textContent = "Nota del simulacro: " + nota.toFixed(1).replace(".", ",") + " / 10 (" + aciertos + " de " + res.length + " a la primera).";
+      notaEl.hidden = false;
+    } else { notaEl.hidden = true; }
     const porRepasar = [], detalle = new Map();
     res.forEach((r) => {
       if (r.resultado === "primera") return;
@@ -1350,6 +1518,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   // ---------- eventos ----------
   document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, poolExamen(), "normal")));
   $("ir-estadisticas").addEventListener("click", abrirEstadisticas);
+  $("modo-examen").addEventListener("change", () => { modoExamen = $("modo-examen").checked; });
+  $("sim-comunidad").addEventListener("change", pintarSimNota);
+  $("sim-empezar").addEventListener("click", empezarSimulacro);
   $("preguntar").addEventListener("submit", comprobar);
   $("respuesta").addEventListener("input", () => { if ($("mensaje").classList.contains("aviso")) decir(""); });
   $("nolose").addEventListener("click", noLoSe);

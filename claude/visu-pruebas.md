@@ -66,7 +66,20 @@ están en **`claude/visu-formato-lote.md`**.
 - las pistas más largas con el teclado abierto (390x420 y 360x340) y con el teclado cerrado (360x640);
 - en el ordenador: la sesión con una pista, la colección en 5 columnas o más y la ficha en dos columnas;
 - el crédito de la foto en la ficha (con `creditos.json` simulado);
-- el módulo de guardado (`Almacen.cargar()`/`Almacen.guardar()`) y «Exportar/Importar estadísticas».
+- el módulo de guardado (`Almacen.cargar()`/`Almacen.guardar()`) y «Exportar/Importar estadísticas»;
+- **S2 — modo examen y nombres científicos** (con `lotes/_prueba/prueba.json`): en un ser vivo con nombre
+  científico, el modo examen avisa «Género correcto» si el género está bien y la especie no; «Ojo a la
+  ortografía» si solo falla una letra; no admite todo en mayúsculas ni el nombre común (y pide el científico);
+  el nombre científico bien escrito se acepta a la primera. En modo normal el nombre común se acepta y la ficha
+  recuerda que en el examen hay que poner el científico.
+- **S2 — simulacro de examen:** el inicio ofrece las comunidades de `PERFILES_SIMULACRO`, avisa de los grupos
+  de los que aún no hay muestras suficientes (y completa con lo disponible), arranca con el número de la
+  comunidad sin pistas (`#pedir-pista` oculto) y, al terminar, da la nota («Nota del simulacro: X,X / 10») y la
+  lista de errores. También comprueba el inicio a 390x844.
+
+Saca capturas de móvil 390x844; en el proyecto quedan copias reducidas en `claude/capturas-s2/`
+(`inicio-390x844.png`, `examen-genero.png`, `examen-mayusculas.png`, `normal-nombre-comun.png`,
+`simulacro-inicio.png`, `simulacro-nota.png`).
 
 ## Qué comprueba `test_nuevos.py` (tipos nuevos y lo añadido)
 

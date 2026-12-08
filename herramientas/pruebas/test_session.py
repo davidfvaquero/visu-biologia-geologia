@@ -578,6 +578,126 @@ def main():
         check(page.evaluate("localStorage.getItem('%s')" % CLAVE) == antes_rt, "un import inválido cambió el estado")
         check(not errores, "errores en la consola (exportar/importar): " + "; ".join(errores))
         ctx.close()
+
+        # ================= S2: modo examen, nombres científicos y simulacro =================
+        PRUEBA = json.load(open("lotes/_prueba/prueba.json", encoding="utf-8"))
+        prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.concat(%s);"
+                        % json.dumps(PRUEBA, ensure_ascii=False))
+        GRUPO_ANIMAL = "g:Animalia · Insecta · Lepidoptera"
+
+        def contexto_examen(examen):
+            ctx, page, err = nuevo(browser, 390, 844, deck_extra=prueba_extra)
+            page.select_option("#examen-grupo", GRUPO_ANIMAL)
+            if examen:
+                page.check("#modo-examen")
+            page.tap("#tanda-20")
+            page.wait_for_timeout(300)
+            return ctx, page, err
+
+        def escribe(page, texto):
+            page.fill("#respuesta", texto)
+            page.press("#respuesta", "Enter")
+            page.wait_for_timeout(140)
+
+        # modo examen: género correcto pero especie mal → aviso y cuenta como intento fallado
+        ctx, page, errores = contexto_examen(True)
+        check(actual(page) == "papilio-machaon", "el grupo elegido no limita la sesión del animal")
+        escribe(page, "Papilio xyz")
+        check("Género correcto" in page.inner_text("#mensaje"), "no avisa «Género correcto»")
+        check(usados(page) == 1, "«género correcto» no gasta intento")
+        page.screenshot(path="shots/s2-examen-genero.png")
+        # y el nombre científico bien escrito sí se acepta
+        escribe(page, "Papilio machaon")
+        page.wait_for_selector("#ficha:not([hidden])")
+        check(page.inner_text("#f-sello") != "A la primera", "tras fallar, el acierto no debería ser a la primera")
+        check(not errores, "errores en la consola (género correcto): " + "; ".join(errores))
+        ctx.close()
+
+        # modo examen: una sola letra mal → aviso de ortografía
+        ctx, page, errores = contexto_examen(True)
+        escribe(page, "Papilio machaom")
+        check("Ojo a la ortografía" in page.inner_text("#mensaje"), "no avisa de la ortografía con una letra mal")
+        check(usados(page) == 1, "una letra mal no gasta intento")
+        ctx.close()
+
+        # modo examen: todo en mayúsculas → no vale
+        ctx, page, errores = contexto_examen(True)
+        escribe(page, "PAPILIO MACHAON")
+        check("mayúsculas" in page.inner_text("#mensaje").lower(), "no avisa de las mayúsculas")
+        check(usados(page) == 1, "las mayúsculas mal no gastan intento")
+        page.screenshot(path="shots/s2-examen-mayusculas.png")
+        ctx.close()
+
+        # modo examen: el nombre común no vale y avisa de que hay que poner el científico
+        ctx, page, errores = contexto_examen(True)
+        escribe(page, "Macaón")
+        check("nombre científico" in page.inner_text("#mensaje"), "en modo examen no pide el nombre científico")
+        check(usados(page) == 1, "el nombre común en modo examen no gasta intento")
+        ctx.close()
+
+        # modo examen: el nombre científico bien escrito, a la primera
+        ctx, page, errores = contexto_examen(True)
+        escribe(page, "Papilio machaon")
+        page.wait_for_selector("#ficha:not([hidden])")
+        check(page.inner_text("#f-sello") == "A la primera", "el nombre científico bien escrito no se acepta en modo examen")
+        ctx.close()
+
+        # modo normal: el nombre común se acepta, pero la ficha recuerda el científico
+        ctx, page, errores = contexto_examen(False)
+        escribe(page, "Macaón")
+        page.wait_for_selector("#ficha:not([hidden])")
+        check(page.inner_text("#f-sello") == "A la primera", "en modo normal no se acepta el nombre común")
+        check("nombre científico" in page.inner_text("#f-respuestas"), "la ficha no recuerda poner el nombre científico")
+        page.screenshot(path="shots/s2-normal-comun.png")
+        check(not errores, "errores en la consola (nombre común): " + "; ".join(errores))
+        ctx.close()
+
+        # simulacro de examen: reparto por comunidad, sin pistas y con nota
+        ctx, page, errores = nuevo(browser, 390, 844)
+        comunidades = page.eval_on_selector_all("#sim-comunidad option", "os => os.map(o => o.value)")
+        check("Madrid" in comunidades and "La Rioja 2025" in comunidades,
+              "el simulacro no ofrece las comunidades: %s" % comunidades)
+        page.select_option("#sim-comunidad", "Comunidad Valenciana")
+        page.wait_for_timeout(150)
+        nota_ini = page.inner_text("#sim-nota")
+        check("20 muestras" in nota_ini, "la nota del simulacro no dice cuántas muestras: %s" % nota_ini)
+        check("se completa con lo disponible" in nota_ini, "no avisa de los grupos sin muestras: %s" % nota_ini)
+        page.screenshot(path="shots/s2-simulacro-inicio.png")
+        page.tap("#sim-empezar")
+        page.wait_for_timeout(400)
+        check(limpiar(page.inner_text("#contador")) == "Simulacro 1 / 20", "el simulacro no empieza con 20 muestras")
+        check(page.is_hidden("#pedir-pista"), "el simulacro deja pedir pistas")
+        # una a la primera, otra fallada; luego terminar
+        cid = actual(page)
+        page.fill("#respuesta", nombres[cid]); page.press("#respuesta", "Enter")
+        esperar_ficha(page); page.tap("#siguiente"); page.wait_for_timeout(150)
+        for _ in range(3):
+            page.fill("#respuesta", "respuesta equivocada"); page.press("#respuesta", "Enter")
+            page.wait_for_timeout(80)
+        esperar_ficha(page)
+        page.tap("#terminar"); page.wait_for_timeout(120); page.tap("#terminar")
+        page.wait_for_selector("#v-resumen:not([hidden])")
+        check(page.inner_text("#r-titulo") == "Simulacro terminado", "el resumen no es de simulacro")
+        check("Nota del simulacro" in page.inner_text("#r-nota"), "el simulacro no da nota")
+        check(page.inner_text("#r-nota").startswith("Nota del simulacro: 5,0"), "la nota no cuadra: %s" % page.inner_text("#r-nota"))
+        check("para repasar" in page.inner_text("#r-nota").lower() or page.evaluate("document.querySelectorAll('#r-lista li').length") >= 1,
+              "el simulacro no lista los errores")
+        page.screenshot(path="shots/s2-simulacro-nota.png", full_page=True)
+        check(not errores, "errores en la consola (simulacro): " + "; ".join(errores))
+        ctx.close()
+
+        # móvil 390x844: el inicio con el interruptor y el simulacro se ven enteros
+        ctx, page, errores = nuevo(browser, 390, 844)
+        check(page.is_visible("#modo-examen") and page.is_visible("#sim-comunidad") and page.is_visible("#sim-empezar"),
+              "en 390x844 no se ven el modo examen y el simulacro")
+        page.eval_on_selector("#sim-empezar", "e => e.scrollIntoView({block: 'center'})")
+        page.wait_for_timeout(150)
+        c = caja(page, "#sim-empezar")
+        check(c["width"] > 0 and c["bottom"] <= 844, "el botón del simulacro no cabe en 390x844")
+        page.screenshot(path="shots/s2-inicio-390x844.png", full_page=True)
+        check(not errores, "errores en la consola (390x844): " + "; ".join(errores))
+        ctx.close()
+
         browser.close()
 
     print("\nRESULTADO:", "todo bien" if not fallos else f"{len(fallos)} fallos")
