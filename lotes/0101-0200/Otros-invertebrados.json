@@ -1,0 +1,106 @@
+[
+  {
+    "id": "paracentrotus-lividus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/paracentrotus-lividus-1.webp",
+      "img/paracentrotus-lividus-2.webp",
+      "img/paracentrotus-lividus-3.webp"
+    ],
+    "nombre": "Paracentrotus lividus",
+    "alternativas": [
+      "Erizo de mar",
+      "Erizo común",
+      "Erizo de mar común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Camarodonta",
+    "cientifico": "Paracentrotus lividus",
+    "pistas": [
+      "Cuerpo redondeado cubierto de espinas oscuras, moradas o verdosas; raspa algas de las rocas.",
+      "Vive en fondos someros y charcas de marea; sus gónadas se comen y se pesca mucho."
+    ],
+    "info": [
+      "Equinodermo de la clase Echinoidea, familia Parechinidae.",
+      "Caparazón globoso de 5-7 cm con espinas robustas violáceas o verdosas y pies ambulacrales.",
+      "Fondos rocosos someros y praderas de posidonia; Atlántico y Mediterráneo.",
+      "Herbívoro: raspa algas con el aparato masticador (linterna de Aristóteles).",
+      "Otros erizos son menores o con espinas finas y largas; este es macizo y oscuro.",
+      "Sus gónadas son muy apreciadas; la sobreexplotación obliga a vedas en algunas zonas."
+    ]
+  },
+  {
+    "id": "echinaster-sepositus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/echinaster-sepositus-1.webp",
+      "img/echinaster-sepositus-2.webp",
+      "img/echinaster-sepositus-3.webp"
+    ],
+    "nombre": "Echinaster sepositus",
+    "alternativas": [
+      "Estrella roja",
+      "Estrella de mar roja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Asteroidea",
+    "orden": "Valvatida",
+    "cientifico": "Echinaster sepositus",
+    "pistas": [
+      "Cinco brazos gruesos de color rojo anaranjado y superficie lisa, sobre rocas y praderas marinas.",
+      "Regenera los brazos perdidos; come pequeños invertebrados y carroña del fondo."
+    ],
+    "info": [
+      "Equinodermo de la clase Asteroidea, familia Echinasteridae.",
+      "Estrella de 10-15 cm con cinco brazos cilíndricos y superficie rugosa, rojo-anaranjada.",
+      "Fondos rocosos y praderas de fanerógamas marinas; Mediterráneo y Atlántico oriental.",
+      "Depredador y carroñero; se reproduce sexualmente y regenera brazos perdidos.",
+      "Otras estrellas mediterráneas son moradas o con placas marcadas; esta es roja y lisa.",
+      "Su color rojo intenso se debe a pigmentos carotenoides de la dieta."
+    ]
+  },
+  {
+    "id": "chrysaora-hysoscella",
+    "tipo": "animal",
+    "imagenes": [
+      "img/chrysaora-hysoscella-1.webp",
+      "img/chrysaora-hysoscella-2.webp",
+      "img/chrysaora-hysoscella-3.webp"
+    ],
+    "nombre": "Chrysaora hysoscella",
+    "alternativas": [
+      "Aguamal",
+      "Aguamar",
+      "Medusa brújula"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Scyphozoa",
+    "orden": "Semaeostomeae",
+    "cientifico": "Chrysaora hysoscella",
+    "pistas": [
+      "Campana translúcida con dibujos oscuros en uve y tentáculos largos; flota en la columna de agua.",
+      "En verano aparece en aguas costeras y su picadura escuece; no es mortal."
+    ],
+    "info": [
+      "Cnidario de la clase Scyphozoa, familia Pelagiidae.",
+      "Umbrela de 15-30 cm con 16 bandas pardas en uve y tentáculos finos y largos.",
+      "Aguas costeras del Atlántico y el Mediterráneo, sobre todo en verano y otoño.",
+      "Depreda plancton y pequeños peces con los tentáculos; alterna pólipo y medusa.",
+      "La medusa común (Aurelia) no tiene las bandas en uve; la carabela es una colonia con vela.",
+      "Su picadura es dolorosa; se recomienda no tocarla y avisar a socorristas."
+    ]
+  }
+]

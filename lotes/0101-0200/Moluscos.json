@@ -1,0 +1,170 @@
+[
+  {
+    "id": "arca-noae",
+    "tipo": "animal",
+    "imagenes": [
+      "img/arca-noae-1.webp",
+      "img/arca-noae-2.webp"
+    ],
+    "nombre": "Arca noae",
+    "alternativas": [
+      "Arca de Noé",
+      "Arca"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Arcida",
+    "cientifico": "Arca noae",
+    "pistas": [
+      "Concha alargada y trapezoidal, con costillas radiales fuertes y un ligero surco central.",
+      "Se fija a las grietas de rocas someras con filamentos; su carne es comestible."
+    ],
+    "info": [
+      "Bivalvo de la familia Arcidae.",
+      "Concha gruesa, alargada, con 25-30 costillas radiales y perióstraco pardo; hasta 8 cm.",
+      "Rocas, cuevas y grietas del Mediterráneo y del Atlántico próximo.",
+      "Filtradora; se sujeta con el biso a las paredes de las grietas.",
+      "Otras arcas tienen la concha más triangular; esta es la de mayor tamaño y costillas marcadas.",
+      "Es comestible y aparece en yacimientos arqueológicos mediterráneos."
+    ]
+  },
+  {
+    "id": "tritia-reticulata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/tritia-reticulata-1.webp",
+      "img/tritia-reticulata-2.webp",
+      "img/tritia-reticulata-3.webp"
+    ],
+    "nombre": "Tritia reticulata",
+    "alternativas": [
+      "Nassarius reticulatus",
+      "Caracol reticulado",
+      "Buccino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Neogastropoda",
+    "cientifico": "Tritia reticulata",
+    "pistas": [
+      "Concha pequeña y cónica con relieve en cuadrícula; sale de la arena al olor de carroña.",
+      "Es carroñera de fondos blandos y pone cápsulas de huevos; común en el Atlántico y el Mediterráneo."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Nassariidae; antes Nassarius reticulatus.",
+      "Concha de 2-3 cm, cónica y alargada, con costillas y estrías que forman retícula.",
+      "Arena y fango de la orilla y fondos someros; costas atlánticas y mediterráneas.",
+      "Carroñera: detecta la carroña por el olfato y sale rápidamente de la arena.",
+      "Otros buccinos son mayores y con espiral más corta; la retícula lo distingue.",
+      "Sus cápsulas de huevos se acumulan en masas sobre el sustrato."
+    ]
+  },
+  {
+    "id": "solen-marginatus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/solen-marginatus-1.webp",
+      "img/solen-marginatus-2.webp"
+    ],
+    "nombre": "Solen marginatus",
+    "alternativas": [
+      "Navaja",
+      "Muergo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Adapedonta",
+    "cientifico": "Solen marginatus",
+    "pistas": [
+      "Concha recta y rectangular, con una ranura junto al borde; se entierra vertical en la arena.",
+      "Se hunde a gran velocidad al notar vibraciones; muy buscada por mariscadores."
+    ],
+    "info": [
+      "Bivalvo de la familia Solenidae.",
+      "Concha larga y estrecha, de hasta 15 cm, con un surco oblicuo junto al extremo anterior.",
+      "Arena y arena fangosa de la orilla y fondos someros; Atlántico y Mediterráneo.",
+      "Vive enterrada en vertical y sube a la superficie a filtrar; se entierra con el pie.",
+      "Otras navajas (Ensis) son más curvadas y estrechas; esta es recta y con surco marcado.",
+      "Muy apreciada gastronómicamente; se marisca con sal y con tubo."
+    ]
+  },
+  {
+    "id": "rumina-decollata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/rumina-decollata-1.webp",
+      "img/rumina-decollata-2.webp",
+      "img/rumina-decollata-3.webp"
+    ],
+    "nombre": "Rumina decollata",
+    "alternativas": [
+      "Caracol degollado",
+      "Caracol truncado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Stylommatophora",
+    "cientifico": "Rumina decollata",
+    "pistas": [
+      "Concha cónica cuya punta se rompe al crecer, así que queda sin punta y blanquecina.",
+      "Es depredador de babosas y de otros moluscos; abunda en huertos y jardines del Mediterráneo."
+    ],
+    "info": [
+      "Gasterópodo terrestre de la familia Subulinidae.",
+      "Concha cónica alargada de 3-4 cm; al madurar pierde las vueltas apicales (decollación).",
+      "Suelos calizos, huertos, jardines y matorral; común en el Mediterráneo y en expansión.",
+      "Depredador: sigue el rastro de otros caracoles y los ataca con la rádula.",
+      "Otros caracoles cónicos conservan la punta entera; este la pierde de adulto.",
+      "Se ha usado como control biológico de caracoles plaga en agricultura."
+    ]
+  },
+  {
+    "id": "acanthocardia-aculeata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/acanthocardia-aculeata-1.webp",
+      "img/acanthocardia-aculeata-2.webp"
+    ],
+    "nombre": "Acanthocardia aculeata",
+    "alternativas": [
+      "Berberecho espinoso",
+      "Corruco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Cardiida",
+    "cientifico": "Acanthocardia aculeata",
+    "pistas": [
+      "Concha redondeada, en forma de corazón, con costillas radiales erizadas de púas.",
+      "Vive enterrada en arena y fango; sus púas la separan de las demás almejas redondeadas."
+    ],
+    "info": [
+      "Bivalvo de la familia Cardiidae.",
+      "Concha globosa de hasta 8 cm con unas 20 costillas radiales armadas de espinas.",
+      "Arena y fango de fondos someros del Atlántico y el Mediterráneo.",
+      "Filtradora y enterrada; se alimenta de plancton y partículas del sedimento.",
+      "El berberecho común (Cerastoderma edule) es menor y de costillas lisas, sin púas.",
+      "Es comestible aunque menos apreciada que el berberecho común."
+    ]
+  }
+]
