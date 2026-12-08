@@ -170,7 +170,7 @@
 - **Fotos**:
   - briza-minor-1.webp — mjpapay, CC BY, https://www.inaturalist.org/observations/160771224
   - briza-minor-2.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg
-- **Fuentes ficha**: Flora Iberica / Wikipedia (Briza minor); GBIF
+- **Fuentes ficha**: Flora Iberica / Wikipedia (Briza minor); GBIF — distribución corregida (2026-12-08): «dispersa por gran parte de la Península Ibérica, aunque falta en amplias zonas del norte y el este, y en las islas mayores de las Baleares» (revisión de *Briza* para Flora Iberica, Collectanea Botanica; Herbari Virtual del Mediterrani Occidental: Alacant, Barcelona, Castelló, Girona, Tarragona, València e Illes Balears)
 - **Dudas**: Ninguna.
 
 ### 5. Ceterach officinarum
