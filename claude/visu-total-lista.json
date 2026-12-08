@@ -1060,9 +1060,10 @@
     "existente": false
   },
   {
-    "id": "natrix-natrix",
+    "id": "natrix-astreptophora",
     "grupo": "Reptiles",
-    "nombre": "natrix natrix",
+    "nombre": "natrix astreptophora",
+    "nota": "antes Natrix natrix",
     "prioridad": "A",
     "comunidades": "Asturias, Galicia",
     "veces": 4,
