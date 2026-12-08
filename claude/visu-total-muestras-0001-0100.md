@@ -128,6 +128,7 @@
   3. Imágenes CDC PHIL son low-res (lores), no alta resolución
   4. hepatocito-2 reducido a 780px para cumplir límite de 90 KB
 - **Notas**: No hay muestras de prioridad A en Histología ni Microorganismos (todas son B según visu-total-lista.md); se completó con las B más frecuentes de esos grupos (todas tienen Veces=1)
+
 ---
 
 ## Plantas (15 muestras)
@@ -281,7 +282,6 @@
   - pseudotsuga-menziesii-2.webp — rambryum, CC0, https://www.inaturalist.org/observations/22156714
 - **Fuentes ficha**: Wikipedia (Pseudotsuga menziesii); GBIF
 - **Dudas**: Ninguna.
-
 
 ## Hongos y líquenes (3 muestras)
 
@@ -662,3 +662,245 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
 - **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
 - **Dudas**: `araneus-diadematus` estaba mal clasificada como Insectos en la lista y se ha pasado a Arachnida; revisar la ortografía de los nombres científicos antes del modo examen.
 
+
+---
+
+## Vertebrados (Lote 1): Peces, Anfibios, Reptiles, Aves, Mamíferos (23 muestras)
+
+Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinco grupos (Peces 4, Anfibios 2, Reptiles 4, Aves 3, Mamíferos 10). No fue necesario completar con prioridad B. Todas son prioridad A.
+
+### 1. Sardina pilchardus
+- **ID**: sardina-pilchardus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Cantabria
+- **Fotos**:
+  - sardina-pilchardus.webp — Etrusko25, Public domain, https://commons.wikimedia.org/wiki/File:Sardina_pilchardus.jpg
+  - sardina-pilchardus-1.webp — Togabi, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG
+- **Fuentes ficha**: FishBase (Sardina pilchardus); Wikipedia (Sardina pilchardus); GBIF
+- **Dudas**: Ninguna.
+
+### 2. Scyliorhinus canicula
+- **ID**: scyliorhinus-canicula | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - scyliorhinus-canicula.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Scyliorhinus_canicula.jpg
+- **Fuentes ficha**: FishBase (Scyliorhinus canicula); Wikipedia (Scyliorhinus canicula); WoRMS
+- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429 o por contener mano/escala.
+
+### 3. Lophius piscatorius
+- **ID**: lophius-piscatorius | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Cantabria
+- **Fotos**:
+  - lophius-piscatorius.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lophius_piscatorius.1_-_Aquarium_Finisterrae.JPG
+  - lophius-piscatorius-1.webp — Randel Kreitsberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Anglerfish.jpg
+- **Fuentes ficha**: FishBase (Lophius piscatorius); Wikipedia (Lophius piscatorius); WoRMS
+- **Dudas**: Ninguna.
+
+### 4. Trachinus draco
+- **ID**: trachinus-draco | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria
+- **Fotos**:
+  - trachinus-draco.webp — Hans Hillewaert, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trachinus_draco.jpg
+- **Fuentes ficha**: FishBase (Trachinus draco); Wikipedia (Trachinus draco); WoRMS
+- **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429.
+
+### 5. Triturus marmoratus
+- **ID**: tritus-marmoratus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Castilla y León, Galicia
+- **Fotos**:
+  - tritus-marmoratus.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus.JPG
+  - tritus-marmoratus-1.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG
+- **Fuentes ficha**: Wikipedia (Triturus marmoratus); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 6. Chioglossa lusitanica
+- **ID**: chioglossa-lusitanica | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Cantabria
+- **Fotos**:
+  - chioglossa-lusitanica.webp — Sobreira, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Saramaganta_rabilonga_(Chioglossa_lusitanica)_P080613_19.02.jpg
+  - chioglossa-lusitanica-1.webp — Fernando Losada Rodríguez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg
+- **Fuentes ficha**: Wikipedia (Chioglossa lusitanica); IUCN (Vulnerable); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 7. Chalcides bedriagai
+- **ID**: chalcides-bedriagai | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - chalcides-bedriagai.webp — Eibhia, Public domain, https://commons.wikimedia.org/wiki/File:Bedriagas_Skink.jpg
+  - chalcides-bedriagai-1.webp — Nanosanchez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chalcides_bedriagai08.jpg
+- **Fuentes ficha**: Wikipedia (Chalcides bedriagai); IUCN (Near Threatened); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 8. Lacerta schreiberi
+- **ID**: lacerta-schreiberi | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Castilla y León
+- **Fotos**:
+  - lacerta-schreiberi.webp — Adrian198cm, Public domain, https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi.jpg
+  - lacerta-schreiberi-1.webp — David Perez, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg
+- **Fuentes ficha**: Wikipedia (Lacerta schreiberi); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 9. Natrix natrix
+- **ID**: natrix-natrix | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - natrix-natrix.webp — Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg
+  - natrix-natrix-1.webp — Nicolas Weghaupt, CC0, https://commons.wikimedia.org/wiki/File:Natrix_natrix_(11).JPG
+- **Fuentes ficha**: Wikipedia (Natrix natrix); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 10. Vipera seoanei
+- **ID**: vipera-seoanei | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - vipera-seoanei.webp — Keta, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Vipera_seoanei_05.jpg
+  - vipera-seoanei-1.webp — Keta, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Vipera_seoanei_06.jpg
+- **Fuentes ficha**: Wikipedia (Vipera seoanei); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: Ninguna.
+
+### 11. Vanellus vanellus
+- **ID**: vanellus-vanellus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Castilla y León
+- **Fotos**:
+  - vanellus-vanellus.webp — Eddy Van 3000, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Northern_Lapwing_(Vanellus_vanellus).jpg
+  - vanellus-vanellus-1.webp — Mynnah94, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Avefr%C3%ADa_(Vanellus_vanellus).jpg
+- **Fuentes ficha**: Wikipedia (Vanellus vanellus); BirdLife International; SEO/BirdLife
+- **Dudas**: Ninguna.
+
+### 12. Troglodytes troglodytes
+- **ID**: troglodytes-troglodytes | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - troglodytes-troglodytes.webp — Alexis Lours, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg
+  - troglodytes-troglodytes-1.webp — John Gerrard Keulemans, Public domain, https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_1869.jpg
+- **Fuentes ficha**: Wikipedia (Troglodytes troglodytes); BirdLife International; SEO/BirdLife
+- **Dudas**: Ninguna.
+
+### 13. Fratercula arctica
+- **ID**: fratercula-arctica | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Galicia
+- **Fotos**:
+  - fratercula-arctica.webp — Andreas Trepte, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_Fratercula_arctica.jpg
+  - fratercula-arctica-1.webp — Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg
+- **Fuentes ficha**: Wikipedia (Fratercula arctica); BirdLife International; SEO/BirdLife
+- **Dudas**: Ninguna.
+
+### 14. Capreolus capreolus
+- **ID**: capreolus-capreolus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Castilla y León, Galicia
+- **Fotos**:
+  - capreolus-capreolus.webp — Tiia Monto, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Capreolus_capreolus.jpg
+  - capreolus-capreolus-1.webp — Vera Buhl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2010-02-16_(108)_Reh,_Roe_deer,_Capreolus_capreolus.JPG
+- **Fuentes ficha**: Wikipedia (Capreolus capreolus); IUCN (Least Concern); Atlas de los Mamíferos de España
+- **Dudas**: Ninguna.
+
+### 15. Genetta genetta
+- **ID**: genetta-genetta | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - genetta-genetta.webp — Simon Tonge, CC0, https://commons.wikimedia.org/wiki/File:Genetta_genetta_167406787.jpg
+  - genetta-genetta-1.webp — Peter Archdale, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Genetta_genetta_174004906.jpg
+- **Fuentes ficha**: Wikipedia (Genetta genetta); IUCN (Least Concern); Atlas de los Mamíferos de España
+- **Dudas**: Ninguna.
+
+### 16. Apodemus sylvaticus
+- **ID**: apodemus-sylvaticus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - apodemus-sylvaticus.webp — Christian Fischer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ApodemusSylvaticus.jpg
+  - apodemus-sylvaticus-1.webp — Rasbak, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_bosmuis.jpg
+- **Fuentes ficha**: Wikipedia (Apodemus sylvaticus); IUCN (Least Concern); Atlas de los Mamíferos de España
+- **Dudas**: Ninguna.
+
+### 17. Canis lupus
+- **ID**: canis-lupus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - canis-lupus.webp — Bernard Landgraf, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Canis_lupus.jpg
+  - canis-lupus-1.webp — Hollingsworth John and Karen, U.S. Fish and Wildlife Service, Public domain, https://commons.wikimedia.org/wiki/File:The_endangered_gray_wolf_canis_lupus.jpg
+- **Fuentes ficha**: Wikipedia (Canis lupus); IUCN (Least Concern); Atlas de los Mamíferos de España; Plan de conservación del lobo en España
+- **Dudas**: Subespecie ibérica C. l. signatus; se ha usado nombre científico binomial como corresponde al examen.
+
+### 18. Globicephala melas
+- **ID**: globicephala-melas | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Cantabria, Galicia
+- **Fotos**:
+  - globicephala-melas.webp — Aleuze, Public domain, https://commons.wikimedia.org/wiki/File:Globicephala_melas.jpg
+  - globicephala-melas-1.webp — Bouke ten Cate, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Long-finned_pilot_whale_(Globicephala_melas)_02.jpg
+- **Fuentes ficha**: Wikipedia (Globicephala melas); IUCN (Data Deficient); WoRMS; CMS
+- **Dudas**: Ninguna.
+
+### 19. Macaca sylvanus
+- **ID**: macaca-sylvanus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Galicia
+- **Fotos**:
+  - macaca-sylvanus.webp — Vitold Muratov, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Macaca_sylvanus.Chef.jpg
+  - macaca-sylvanus-1.webp — Berthold Werner, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gibraltar_Barbary_Macaques_BW_2015-10-26_14-07-28.jpg
+- **Fuentes ficha**: Wikipedia (Macaca sylvanus); IUCN (Endangered); CITES
+- **Dudas**: En Gibraltar es población introducida pero naturalizada; poblaciones norteafricanas salvajes.
+
+### 20. Eliomys quercinus
+- **ID**: eliomys-quercinus | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Asturias, Cantabria
+- **Fotos**:
+  - eliomys-quercinus.webp — Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Eliomys_quercinus_02_MWNH_886.jpg
+  - eliomys-quercinus-1.webp — Jan Ebr, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Eliomys_quercinus_168698377.jpg
+- **Fuentes ficha**: Wikipedia (Eliomys quercinus); IUCN (Least Concern); Atlas de los Mamíferos de España
+- **Dudas**: Ninguna.
+
+### 21. Felis silvestris
+- **ID**: felis-silvestris | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Castilla y León, Galicia
+- **Fotos**:
+  - felis-silvestris.webp — Lviatour, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_Luc_Viatour.jpg
+  - felis-silvestris-1.webp — Michael Gäbler, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg
+- **Fuentes ficha**: Wikipedia (Felis silvestris); IUCN (Least Concern); Atlas de los Mamíferos de España; LESRPE
+- **Dudas**: Hibridación con gato doméstico es la principal amenaza; se ha usado subespecie europea F. s. silvestris.
+
+### 22. Martes foina
+- **ID**: martes-foina | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Galicia
+- **Fotos**:
+  - martes-foina.webp — Nikola Veljković, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuna_belica_(Martes_foina)_Beech_marten.jpg
+  - martes-foina-1.webp — M.zlinko, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kuna_domowa,_kamionka_(Martes_foina).JPG
+- **Fuentes ficha**: Wikipedia (Martes foina); IUCN (Least Concern); Atlas de los Mamíferos de España
+- **Dudas**: Ninguna.
+
+### 23. Megaptera novaeangliae
+- **ID**: megaptera-novaeangliae | **Tipo**: animal
+- **Prioridad**: A
+- **Comunidades**: Galicia
+- **Fotos**:
+  - megaptera-novaeangliae.webp — lwolfartist, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Megaptera_novaeangliae_(2019).jpg
+  - megaptera-novaeangliae-1.webp — Sylke Rohrlach from Sydney, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Humpback_Whale-Megaptera_novaeangliae_(16612807787).jpg
+- **Fuentes ficha**: Wikipedia (Megaptera novaeangliae); IUCN (Least Concern); NOAA; CMS
+- **Dudas**: Ninguna.
+
+## Resumen Vertebrados (lote 1)
+- **Total muestras**: 23 (Peces 4, Anfibios 2, Reptiles 4, Aves 3, Mamíferos 10).
+- **Todas prioridad A**: 23 (no fue necesario completar con prioridad B).
+- **Total fotos**: 43 (21 muestras con 2 fotos, 2 muestras con 1 sola foto: scyliorhinus-canicula y trachinus-draco).
+- **Descartes**: Varias fotos de peces descartadas por límite 429 de Commons o por contener mano/escala; se conservaron las mejores disponibles.
+- **Fuente de fotos**: Wikimedia Commons (todas, licencias CC0/CC BY/CC BY-SA/dominio público).
+- **Dudas**: Revisar la ortografía de los nombres científicos (género con mayúscula, especie con minúscula) antes del modo examen. Subespecie del lobo (C. l. signatus) usada como binomial por simplicidad del examen.

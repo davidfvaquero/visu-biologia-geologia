@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tritus-marmoratus",
+    "tipo": "animal",
+    "imagenes": ["img/tritus-marmoratus.webp", "img/tritus-marmoratus-1.webp"],
+    "nombre": "Triturus marmoratus",
+    "alternativas": ["Tritón jaspeado", "Tritón marmolado", "Tritón verdoso"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Caudata",
+    "cientifico": "Triturus marmoratus",
+    "pistas": [
+      "Anfibio urodelo de dorso verde con manchas negras irregulares: fíjate en la cola comprimida lateralmente.",
+      "En época de cría el macho desarrolla una cresta dorsal dentada continua desde la cabeza hasta la cola."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae, orden Caudata.",
+      "Dorso verde brillante con manchas negras irregulares (marmoleo); vientre oscuro con puntos blancos; cola comprimida lateralmente; en fase acuática, cresta dorsal dentada en el macho.",
+      "Charcas, lagunas y arroyos de montaña en el noroeste ibérico; bosque atlántico y zonas de transición mediterránea.",
+      "Fase terrestre y acuática anual; carnívoro (invertebrados, larvas); desova en primavera, huevos envueltos individualmente en hojas de plantas sumergidas.",
+      "El tritón pirenaico (Calotriton asper) carece de marmoleo y tiene piel granulosa; el tritón ibérico (Lissotriton boscai) es menor y tiene una banda lateral naranja.",
+      "Casi endémico del noroeste ibérico; sensible a la pérdida de humedales y a la introducción de peces; protegido por Directiva Hábitats."
+    ]
+  },
+  {
+    "id": "chioglossa-lusitanica",
+    "tipo": "animal",
+    "imagenes": ["img/chioglossa-lusitanica.webp", "img/chioglossa-lusitanica-1.webp"],
+    "nombre": "Chioglossa lusitanica",
+    "alternativas": ["Salamandra rabilarga", "Salamandra de cola larga", "Saramaganta"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Caudata",
+    "cientifico": "Chioglossa lusitanica",
+    "pistas": [
+      "Anfibio urodelo dorado con manchas negras y apéndice caudal muy largo; ojos prominentes.",
+      "Endémica del noroeste ibérico; riachuelos de montaña con ribera arbórea densa."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae, género monotípico Chioglossa.",
+      "Cuerpo delgado, dorso dorado o cobrizo con manchas negras redondeadas; cola muy larga (hasta 1,5 veces el cuerpo); ojos prominentes; piel lisa y brillante.",
+      "Riachuelos permanentes de montaña con ribera arbórea (alisedas, robleales) en Galicia, norte de Portugal y oeste de Asturias/León; hasta 1500 m.",
+      "Semacuática; larvas con branquias externas en agua; adultos nocturnos, se alimentan de invertebrados; desovan en verano, huevos aislados bajo piedras.",
+      "Único representante de su género; las salamandras (Salamandra) son mayores, macizas y tienen parotoides; los tritones (Triturus, Lissotriton) tienen cola comprimida y cresta en el macho.",
+      "Especie emblemática del noroeste ibérico; vulnerable por pérdida de riberas, contaminación y cambio climático; Annex II/IV Directiva Hábitats."
+    ]
+  }
+]

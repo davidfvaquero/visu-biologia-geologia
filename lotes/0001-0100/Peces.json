@@ -1,0 +1,102 @@
+[
+  {
+    "id": "sardina-pilchardus",
+    "tipo": "animal",
+    "imagenes": ["img/sardina-pilchardus.webp", "img/sardina-pilchardus-1.webp"],
+    "nombre": "Sardina pilchardus",
+    "alternativas": ["Sardina", "Sardina europea", "Sardina común"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sardina pilchardus",
+    "pistas": [
+      "Pez plateado y alargado de dorso verdoso: fíjate en la fila de manchas oscuras a lo largo del flanco.",
+      "Vive en bancos costeros y es clave en la pesca; su opérculo tiene estrías radiadas características."
+    ],
+    "info": [
+      "Pez teleósteo de la familia Clupeidae, orden Clupeiformes.",
+      "Cuerpo fusiforme y comprimido, plateado con dorso verdoso y una serie de manchas oscuras en el flanco.",
+      "Aguas costeras y pelágicas, forma bancos enormes; desde el Atlántico nororiental hasta el Mediterráneo y el Mar Negro.",
+      "Se alimenta de plancton (copépodos, krill); desova en primavera-verano; vida media corta (pocos años).",
+      "La anchoa (Engraulis) es más alargada y carece de manchas en el flanco; el arenque (Clupea) es mayor y tiene la boca más terminal.",
+      "Especie clave en la red trófica y en la pesca comercial; fluctuaciones poblacionales ligadas a regímenes climáticos."
+    ]
+  },
+  {
+    "id": "scyliorhinus-canicula",
+    "tipo": "animal",
+    "imagen": "img/scyliorhinus-canicula.webp",
+    "nombre": "Scyliorhinus canicula",
+    "alternativas": ["Pintarroja", "Alitán", "Gata", "Musola"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Chondrichthyes",
+    "orden": "Carcharhiniformes",
+    "cientifico": "Scyliorhinus canicula",
+    "pistas": [
+      "Pequeño tiburón de fondo con manchas oscuras y aletas dorsales situadas muy atrás: fíjate en la piel rugosa.",
+      "Pone cápsulas huevas con filamentos enredados ('mercedesas') que se agarran a algas y rocas."
+    ],
+    "info": [
+      "Elasmobranquio de la familia Scyliorhinidae, orden Carcharhiniformes.",
+      "Cuerpo alargado con manchas marrón oscuras sobre fondo claro; piel muy áspera (dentículos dérmicos); dos dorsales pequeñas y atrasadas.",
+      "Fondos arenosos o fangosos de la plataforma continental (20–400 m); Atlántico nororiental y Mediterráneo.",
+      "Depredador nocturno de crustáceos, moluscos y peces pequeños; ovíparo, cápsulas con filamentos enrollados.",
+      "El alitán (Scyliorhinus stellaris) es mayor, tiene manchas mayores y nasales que llegan a la boca; la musola (Mustelus) carece de manchas y tiene dorsales más grandes.",
+      "Común en capturas accesorias; se usa en investigación y como cebo; no amenazada globalmente."
+    ]
+  },
+  {
+    "id": "lophius-piscatorius",
+    "tipo": "animal",
+    "imagenes": ["img/lophius-piscatorius.webp", "img/lophius-piscatorius-1.webp"],
+    "nombre": "Lophius piscatorius",
+    "alternativas": ["Rape", "Rape blanco", "Peixe sapo", "Juliana"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Lophiiformes",
+    "cientifico": "Lophius piscatorius",
+    "pistas": [
+      "Pez de cabeza enorme y boca gigante con dientes hacia atrás: fíjate en el 'cebo' sobre el hocico.",
+      "Vive en el fondo marino camuflado; la primera espina dorsal modificada funciona como caña de pescar."
+    ],
+    "info": [
+      "Teleósteo de la familia Lophiidae, orden Lophiiformes.",
+      "Cabeza enorme, aplanada y ancha, con boca oblicua armada de dientes recurvados; primer radio dorsal transformado en illicium con esca bioluminiscente.",
+      "Fondos arenosos o fangosos de la plataforma y talud (20–1000 m); Atlántico nororiental, Mediterráneo y Mar Negro.",
+      "Depredador de emboscada: atrae presas con el illicium y las engulle de un golpe; desova en primavera en gelatinosas masas flotantes.",
+      "El rape negro (Lophius budegassa) tiene el peritoneo negro y el illicium más corto; otros lophiiformes tienen el cuerpo más alargado.",
+      "Muy valorado en gastronomía (cola de rape); gestionado por cuotas; vulnerable a la sobrepesca por su crecimiento lento y madurez tardía."
+    ]
+  },
+  {
+    "id": "trachinus-draco",
+    "tipo": "animal",
+    "imagen": "img/trachinus-draco.webp",
+    "nombre": "Trachinus draco",
+    "alternativas": ["Viveza", "Araña de mar", "Pez araña", "Petermännchen"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Trachiniformes",
+    "cientifico": "Trachinus draco",
+    "pistas": [
+      "Pez alargado de fondo arenoso con ojos en la parte superior: fíjate en la aleta dorsal negra y venenosa.",
+      "Se entierra en la arena dejando solo los ojos y la primera dorsal; su picadura es muy dolorosa."
+    ],
+    "info": [
+      "Teleósteo de la familia Trachinidae, orden Trachiniformes.",
+      "Cuerpo alargado y comprimido, color amarillento con manchas oblicuas marrones; primera dorsal corta y negra con radios venenosos; opérculo con espina venenosa.",
+      "Fondos arenosos someros (hasta 150 m) del Atlántico nororiental, Mediterráneo y Mar Negro; se entierra dejando solo ojos y dorsal.",
+      "Depredador de emboscada de peces y crustáceos; la picadura de sus espinas inyecta veneno termolábil que causa dolor intenso.",
+      "El pez araña menor (Echiichthys vipera) es menor, carece de manchas oblicuas y tiene la primera dorsal más baja; los escórpidos (Scorpaena) tienen cabeza más grande y espinas en el preopérculo.",
+      "Riesgo para bañistas y pescadores; el veneno se inactiva con calor (inmersión en agua a 45 °C); no amenazada."
+    ]
+  }
+]

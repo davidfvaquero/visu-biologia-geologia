@@ -1,0 +1,77 @@
+[
+  {
+    "id": "vanellus-vanellus",
+    "tipo": "animal",
+    "imagenes": ["img/vanellus-vanellus.webp", "img/vanellus-vanellus-1.webp"],
+    "nombre": "Vanellus vanellus",
+    "alternativas": ["Avefría", "Avefría europea", "Avetorillo"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Charadriiformes",
+    "cientifico": "Vanellus vanellus",
+    "pistas": [
+      "Ave zancuda de dorso verde metálico y copete largo y fino: fíjate en el contraste blanco-negro del vientre y la cara.",
+      "Vuela con aletas anchas y redondeadas, emitiendo un 'qui-qui' característico; anida en el suelo de prados y cultivos."
+    ],
+    "info": [
+      "Ave caradriforme de la familia Charadriidae, orden Charadriiformes.",
+      "Dorso verde metálico con reflejos violáceos; cara, garganta y pecho negro; vientre blanco; copete largo, fino y curvado hacia atrás; alas anchas y redondeadas en vuelo.",
+      "Prados húmedos, pastizales, cultivos de cereal, humedales y estuarios; invernante y reproductor en la Península; común en el norte y mesetas.",
+      "Insectívora (larvas, gusanos, coleópteros); anida en depresión del suelo; puesta de 4 huevos; pollos nidífugos; gregaria fuera de cría.",
+      "El chorlitejo grande (Charadrius hiaticula) es menor, carece de copete y tiene collar negro simple; la agachadiza (Gallinago) tiene pico larguísimo y vuelo en zigzag.",
+      "Ave de los campos agrícolas; declive por intensificación agraria y drenaje de humedales; especie cinegética en algunas comunidades; Annex II Directiva Aves."
+    ]
+  },
+  {
+    "id": "troglodytes-troglodytes",
+    "tipo": "animal",
+    "imagenes": ["img/troglodytes-troglodytes.webp", "img/troglodytes-troglodytes-1.webp"],
+    "nombre": "Troglodytes troglodytes",
+    "alternativas": ["Chochín", "Chochín común", "Reyezuelo"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Troglodytes troglodytes",
+    "pistas": [
+      "Passeriforme minúsculo pardo rojizo, cola muy corta y erecta; canto explosivo para su tamaño.",
+      "Se mueve como un ratón entre maleza; nido esférico en huecos, muros y raíces."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Troglodytidae, orden Passeriformes.",
+      "Cuerpo diminuto (9–10 cm), pardo rojizo con barrado fino en alas, cola y flancos; cola muy corta, mantenida erecta; pico fino y ligeramente curvado; lista superciliar pálida tenue.",
+      "Bosques caducifolios, riberas, setos, jardines, matorrales; desde el nivel del mar hasta alta montaña; toda la Península, Baleares y Canarias (subespecie endémica).",
+      "Insectívora activa (arañas, insectos, larvas); muy territorial; canto explosivo y complejo, audible a gran distancia; nido esférico de musgo y hojas en cavidades; 5-8 huevos; 2 puestas.",
+      "El reyezuelo (Regulus) es aún menor, tiene lista superciliar marcada y lista coronal amarilla/naranja; el acentor (Prunella) es mayor, grisáceo y pico más robusto.",
+      "Ave común y sedentaria; indicadora de estructura de sotobosque; muy vulnerable a inviernos crudos; protegida por Directiva Aves."
+    ]
+  },
+  {
+    "id": "fratercula-arctica",
+    "tipo": "animal",
+    "imagenes": ["img/fratercula-arctica.webp", "img/fratercula-arctica-1.webp"],
+    "nombre": "Fratercula arctica",
+    "alternativas": ["Frailecillo", "Frailecillo atlántico", "Papagayo de mar"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Charadriiformes",
+    "cientifico": "Fratercula arctica",
+    "pistas": [
+      "Ave marina de pico grande, triangular y multicolor; cara blanca y plumaje negro y blanco.",
+      "Vuela con aleteo rápido y zambulle para pescar lanzas que lleva en fila en el pico."
+    ],
+    "info": [
+      "Ave caradriforme de la familia Alcidae, orden Charadriiformes.",
+      "Pico grande, comprimido lateralmente, con estrías rojas, amarillas y azul grisáceo (en época nupcial); cara blanca; partes superiores negras y ventrales blancas; patas naranjas; alas cortas para zambullida.",
+      "Acantilados e islas costeras del Atlántico norte; en España, colonias en costas gallegas (Cíes, Sisargas, Ría de Arousa) y cantábricas; inverna en alta mar.",
+      "Piscívora (lanzas, sardinas, caballas); zambulle hasta 60 m; lleva múltiples presas en el pico gracias a la lengua espinosa y el paladar rugoso; nido en grietas y madrigueras; 1 huevo.",
+      "El arao común (Uria aalge) tiene pico fino y recto, carece de colorido facial; el alca (Alca torda) tiene pico robusto con línea blanca transversal; los pingüinos (Spheniscidae) son del hemisferio sur.",
+      "Especie emblemática de acantilados atlánticos; vulnerable a contaminación por hidrocarburos, captura accidental y cambio climático (desplazamiento de lanzas); Annex I Directiva Aves."
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "chalcides-bedriagai",
+    "tipo": "animal",
+    "imagenes": ["img/chalcides-bedriagai.webp", "img/chalcides-bedriagai-1.webp"],
+    "nombre": "Chalcides bedriagai",
+    "alternativas": ["Escíncido de Bedriaga", "Lución de Bedriaga", "Chalcides"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Chalcides bedriagai",
+    "pistas": [
+      "Reptil de cuerpo alargado, patas muy cortas y escamas lisas brillantes: fíjate en el dorso cobrizo con franjas oscuras.",
+      "Vive en zonas húmedas con cobertura vegetal densa; se mueve como una serpiente entre la hojarasca."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Scincidae, orden Squamata.",
+      "Cuerpo cilíndrico y alargado, extremidades muy reducidas (4-5 dedos); escamas lisas, brillantes, dorsales cobrizas con 2-4 franjas longitudinales oscuras; vientre claro.",
+      "Zonas húmedas de clima atlántico: prados, brezales, bordes de bosque, dunas fijadas; noroeste ibérico (Galicia, Asturias, Cantabria, País Vasco).",
+      "Fosorial y criptico; se desplaza serpentear entre la vegetación; se alimenta de pequeños invertebrados; ovovivíparo (2-8 crías).",
+      "El lución ibérico (Chalcides striatus) tiene franjas más finas y vive en zonas más secas y mediterráneas; la culebra lisa (Coronella) carece de patas y tiene escamas quilladas.",
+      "Endémica del noroeste ibérico; sensible a la fragmentación de hábitat y a la intensificación agrícola; Annex IV Directiva Hábitats."
+    ]
+  },
+  {
+    "id": "lacerta-schreiberi",
+    "tipo": "animal",
+    "imagenes": ["img/lacerta-schreiberi.webp", "img/lacerta-schreiberi-1.webp"],
+    "nombre": "Lacerta schreiberi",
+    "alternativas": ["Lagarto verdinegro", "Lagarto de Schreiber", "Lagarto serrano"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta schreiberi",
+    "pistas": [
+      "Reptil robusto, verde brillante con manchas negras; cabeza ancha y ojos claros; garganta azul en celo.",
+      "Vive en zonas de montaña con agua y vegetación densa; macho desarrolla coloración azul intensa en época reproductiva."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae, orden Squamata.",
+      "Cuerpo robusto, verde brillante con manchas o retículo negro; macho con garganta y laterales azul intenso en época reproductiva; cola larga; escamas dorsales quilladas.",
+      "Zonas de montaña húmeda (600–2000 m): prados, brezales, roquedos cerca de agua; Sistema Central, Montes de León, Cantábrica occidental, Galicia.",
+      "Diurno, termorregulador; se alimenta de invertebrados y pequeños vertebrados; ovíparo (4-22 huevos); hiberna en grietas rocosas.",
+      "El lagarto ocelado (Timon lepidus) es mayor, tiene ocelos azules en los flancos y vive en zonas más bajas y secas; el lagarto verde (Lacerta viridis) carece de garganta azul y vive al este de su área.",
+      "Endémico del noroeste y centro-oeste ibérico; vulnerable por pérdida de prados de montaña y cambio climático; Annex II/IV Directiva Hábitats."
+    ]
+  },
+  {
+    "id": "natrix-natrix",
+    "tipo": "animal",
+    "imagenes": ["img/natrix-natrix.webp", "img/natrix-natrix-1.webp"],
+    "nombre": "Natrix natrix",
+    "alternativas": ["Culebra de collar", "Culebra de agua", "Collar snake"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Natrix natrix",
+    "pistas": [
+      "Serpiente grisácea o parda con marca nucal amarilla o naranja característica; pupilas redondas.",
+      "Muy ligada al medio acuático; nada y bucea bien; finge la muerte y expulsa mal olor si amenazada."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Natricidae (antes Colubridae), orden Squamata.",
+      "Cuerpo gris, pardo u oliva con manchas laterales alternas; collar nucal amarillo/naranja/blanco (a veces ausente); pupilas redondas; escamas quilladas.",
+      "Orillas de ríos, lagunas, humedales, prados húmedos; gran parte de la Península salvo sureste árido; hasta 2500 m.",
+      "Semacuática, excelente nadadora; se alimenta de anfibios (ranas, renacuajos), peces y lombrices; ovípara (10-40 huevos en montones de vegetación); hiberna en grupo.",
+      "La culebra viperina (Natrix maura) tiene patrón en zigzag dorsal y vive en aguas más mediterráneas; la víbora (Vipera) tiene pupila vertical, cabeza triangular y escamas quilladas más marcadas.",
+      "Común y ampliamente distribuida; indicadora de calidad de humedales; protegida por Convenio de Berna y legislación nacional."
+    ]
+  },
+  {
+    "id": "vipera-seoanei",
+    "tipo": "animal",
+    "imagenes": ["img/vipera-seoanei.webp", "img/vipera-seoanei-1.webp"],
+    "nombre": "Vipera seoanei",
+    "alternativas": ["Víbora de Seoane", "Víbora cantábrica", "Víbora del norte"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Vipera seoanei",
+    "pistas": [
+      "Serpiente venenosa de montaña con zigzag dorsal oscuro y pupila vertical; cabeza triangular bien diferenciada.",
+      "Vive en prados y brezales de montaña atlántica; veneno hemotóxico pero rara vez mortal para humanos."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Viperidae, orden Squamata.",
+      "Cuerpo robusto, color variable (gris, pardo, rojizo) con zigzag dorsal oscuro continuo o fragmentado; cabeza triangular distinta del cuello; pupila vertical; escamas quilladas.",
+      "Prados, brezales, roquedos y bordes de bosque en montaña atlántica (500–2000 m); Cordillera Cantábrica, Galicia, oeste de Pirineos, norte de Portugal.",
+      "Depredadora de micromamíferos (topillos, ratones); vivípara (3-12 crías); hiberna en grupo en grietas; termorregula expuesta al sol.",
+      "La víbora áspid (Vipera aspis) tiene el hocico más levantado y vive en zonas más secas y mediterráneas; la culebra de collar (Natrix) tiene pupila redonda, collar nucal y carece de zigzag dorsal definido.",
+      "Especie cantábrica; sensible a la intensificación ganadera y a la persecución; Annex IV Directiva Hábitats; veneno de interés farmacológico."
+    ]
+  }
+]

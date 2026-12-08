@@ -1,0 +1,252 @@
+[
+  {
+    "id": "capreolus-capreolus",
+    "tipo": "animal",
+    "imagenes": ["img/capreolus-capreolus.webp", "img/capreolus-capreolus-1.webp"],
+    "nombre": "Capreolus capreolus",
+    "alternativas": ["Corzo", "Corzo europeo", "Ciervo corzo"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Artiodactyla",
+    "cientifico": "Capreolus capreolus",
+    "pistas": [
+      "Cérvido pequeño, pelaje rojizo en verano y grisáceo en invierno; espejo anal blanco en forma de corazón.",
+      "Macho con cuerna simple de tres puntas que renueva cada año; activo al amanecer y atardecer."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Cervidae, orden Artiodactyla.",
+      "Cuerpo elegante, pelaje rojizo-ocre en verano y gris-pardo en invierno; espejo anal blanco (corazón en hembras, riñón en machos); cuerna del macho pequeña, licorneada o con 2-3 puntas, se cae en otoño.",
+      "Bosques caducifolios y mixtos con claros, matorrales, bordes de cultivo; toda la Península salvo suroeste; desde nivel del mar hasta alta montaña.",
+      "Browser selectivo (brotas, hojas, frutos, hongos); territorial en primavera-verano; celo en julio-agosto (fecundación diferida); 1-2 crías en mayo-junio; solitario o en pequeños grupos familiares.",
+      "El ciervo (Cervus elaphus) es mucho mayor, tiene cuerna ramificada y espejo anal amarillento; el gamo (Dama dama) tiene manchas blancas en verano y cuerna palmeada.",
+      "Especie cinegética principal; poblaciones estables o en expansión; daños en agricultura y forestación; indicador de mosaico bosque-claro."
+    ]
+  },
+  {
+    "id": "genetta-genetta",
+    "tipo": "animal",
+    "imagenes": ["img/genetta-genetta.webp", "img/genetta-genetta-1.webp"],
+    "nombre": "Genetta genetta",
+    "alternativas": ["Gineta", "Gineta común", "Marta de collar"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Genetta genetta",
+    "pistas": [
+      "Carnívoro esbelto, pelaje grisáceo con manchas negras alineadas y cola anillada; máscara facial blanca y negra.",
+      "Trepador nato de bosques y matorrales; emite maullido agudo; introducida en época histórica."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Viverridae, orden Carnivora.",
+      "Cuerpo alargado y bajo, patas cortas; pelaje gris pálido con hileras de manchas negras; cola larga con 8-10 anillos negros; máscara facial blanca con manchas negras alrededor de ojos y hocico; garras semirretractiles.",
+      "Bosques mediterráneos y atlánticos, matorrales, dehesas, roquedos; mayormente en la mitad sur y oeste peninsular; introducida en época musulmana desde norte de África.",
+      "Nocturna y solitaria; trepa con agilidad; dieta oportunista (micromamíferos, aves, reptiles, invertebrados, frutos); 1-4 crías en primavera; longevidad 8-13 años.",
+      "La marta (Martes martes) es mayor, pelaje pardo uniforme, gola amarilla y no trepa tan bien; el tejón (Meles meles) es corpulento, cara blanca con franjas negras y cola corta.",
+      "Especie naturalizada (introducción antigua); no amenazada; controlada en algunas zonas por depredación sobre cinegéticas; Annex V Directiva Hábitats."
+    ]
+  },
+  {
+    "id": "apodemus-sylvaticus",
+    "tipo": "animal",
+    "imagenes": ["img/apodemus-sylvaticus.webp", "img/apodemus-sylvaticus-1.webp"],
+    "nombre": "Apodemus sylvaticus",
+    "alternativas": ["Ratón de campo", "Ratón silvestre", "Topillo de campo"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Rodentia",
+    "cientifico": "Apodemus sylvaticus",
+    "pistas": [
+      "Roedor pequeño, pelaje pardo amarillento, vientre blanco nítido y cola más larga que el cuerpo.",
+      "Salta y trepa con agilidad; almacena semillas; presa base de depredadores nocturnos."
+    ],
+    "info": [
+      "Mamífero roedor de la familia Muridae, orden Rodentia.",
+      "Cuerpo pequeño (8-10 cm), pelaje pardo amarillento dorsal, vientre blanco puro delimitado netamente; ojos y orejas grandes; cola más larga que cabeza+cuerpo, ligeramente bicolor.",
+      "Bosques, matorrales, cultivos, jardines, edificios rurales; toda la Península, Baleares y Canarias; desde el nivel del mar hasta alta montaña.",
+      "Nocturno, omnívoro (semillas, frutos, invertebrados, hongos); excava madrigueras simples; almacena alimentos; reproducción continua si hay alimento; 3-8 crías por camada; presa clave de lechuzas, mustélidos y zorros.",
+      "El ratón casero (Mus musculus) tiene vientre grisáceo, orejas menores y olor fuerte; el topillo (Microtus) tiene cola corta, orejas ocultas y hocico romo; Apodemus flavicollis tiene collar amarillo en el cuello.",
+      "Ubicuo y abundante; ingeniero de ecosistemas (dispersión de semillas, presa base); plaga puntual en cultivos y almacenes; no amenazado."
+    ]
+  },
+  {
+    "id": "canis-lupus",
+    "tipo": "animal",
+    "imagenes": ["img/canis-lupus.webp", "img/canis-lupus-1.webp"],
+    "nombre": "Canis lupus",
+    "alternativas": ["Lobo", "Lobo ibérico", "Lobo gris"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Canis lupus signatus",
+    "pistas": [
+      "Cánido grande, pelaje pardo ceniciento, cola tupida y mirada frontal; marcas faciales oscuras y orejas erguidas.",
+      "Vive en manada jerarquizada; aúlla para cohesionar grupo y marcar territorio; depredador tope."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Canidae, orden Carnivora; subespecie ibérica C. l. signatus.",
+      "Cuerpo robusto, pelaje denso gris pardo con tonos ocre; cabeza ancha, hocico alargado, orejas erguidas y triangulares; cola tupida caída; patas largas; huella simétrica con 4 dedos y uñas visibles.",
+      "Sierras, montañas y mesetas con cobertura forestal y ungulados; noroeste peninsular (Galicia, Asturias, Castilla y León, Cantabria) y Sierra Morena; en expansión hacia el sur y este.",
+      "Social, manada familiar (pareja alfa + crías); caza cooperativa de ciervos, corzos, jabalíes, corzos; territorio 100-500 km²; celo en febrero-marzo; 4-7 lobatos; dispersión juvenil a los 1-2 años.",
+      "El perro (Canis familiaris) es domesticado, gran variabilidad morfológica, no forma manadas funcionales; el zorro (Vulpes vulpes) es menor, cola muy tupida, pupilas verticales y huella asimétrica.",
+      "Especie emblemática de la fauna ibérica; conflicto ganadero histórico; protegida estrictamente (Annex II/IV Hábitats, LESRPE); planes de conservación y gestión de daños."
+    ]
+  },
+  {
+    "id": "globicephala-melas",
+    "tipo": "animal",
+    "imagenes": ["img/globicephala-melas.webp", "img/globicephala-melas-1.webp"],
+    "nombre": "Globicephala melas",
+    "alternativas": ["Calderón común", "Ballena piloto", "Calderón de aleta larga"],
+    "prioridad": "A",
+    "comunidades": ["Cantabria", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cetacea",
+    "cientifico": "Globicephala melas",
+    "pistas": [
+      "Cetáceo negro, cabeza bulbosa (melón) y dorsal baja y redondeada muy adelante; mancha gris en forma de ancla.",
+      "Muy social, grupos familiares estables; zambulle profundo tras calamares; varamientos frecuentes en costas gallegas."
+    ],
+    "info": [
+      "Mamífero cetáceo odontoceto de la familia Delphinidae, orden Cetacea.",
+      "Cuerpo robusto, negro brillante; cabeza globosa (melón prominente) sin pico diferenciado; aleta dorsal baja, ancha, falciforme, insertada en el tercio anterior; mancha gris ventral en forma de ancla; aletas pectorales largas (1/5 del cuerpo).",
+      "Aguas profundas de talud y cuenca oceánica del Atlántico norte; en España, frecuente en aguas gallegas, cantábricas y del golfo de Vizcaya; sigue masas de calamar.",
+      "Altamente social, grupos matrilineales de 10-50 individuos (a veces centenares); zambulle a 600-1000 m tras cefalópodos; comunicación acústica compleja; vivíparo, 1 cría cada 3-5 años.",
+      "El calderón tropical (Globicephala macrorhynchus) tiene aletas pectorales más cortas y melón menos abultado; la orca (Orcinus orca) tiene aleta dorsal alta y recta (machos) y patrón negro-blanco contrastado.",
+      "Especie de varamientos masivos enigmáticos; sensible a ruido submarino (sonares, sísmica) y captura accidental; Annex II/IV Hábitats; Annex I CITES."
+    ]
+  },
+  {
+    "id": "macaca-sylvanus",
+    "tipo": "animal",
+    "imagenes": ["img/macaca-sylvanus.webp", "img/macaca-sylvanus-1.webp"],
+    "nombre": "Macaca sylvanus",
+    "alternativas": ["Mono de Gibraltar", "Macaque de Berbería", "Mono magot"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Primates",
+    "cientifico": "Macaca sylvanus",
+    "pistas": [
+      "Primate terrestre sin cola, pelaje pardo amarillento y cara rosada desnuda; bolsas mejillares para guardar comida.",
+      "Único primate no humano libre en Europa (Peñón); grupos matrilineales; aseo mutuo para reforzar lazos."
+    ],
+    "info": [
+      "Mamífero primate de la familia Cercopithecidae, orden Primates.",
+      "Cuerpo robusto, pelaje denso pardo grisáceo a amarillento; cara rosada desnuda; ausencia total de cola (apenas tubérculo); bolsas mejillares; manos y pies prensiles con uñas planas.",
+      "Bosques de encina, alcornocal y pinar mediterráneo de Marruecos, Argelia y Gibraltar (población introducida pero naturalizada); roquedos y zonas abiertas adyacentes.",
+      "Diurno, terrestre y arborícola; omnívoro (frutos, semillas, raíces, invertebrados, pequeños vertebrados); grupos multimacho-multifembra (20-80) con jerarquía matrilineal; aseo social intenso; 1 cría tras 5-6 meses gestación.",
+      "Los macacos de Gibraltar son la única población europea; los babuinos (Papio) tienen hocico alargado, cola larga y callosidades isquiáticas; los langures (Semnopithecus) son asiáticos y tienen cola larga.",
+      "En Gibraltar, población gestionada (control de natalidad, alimentación suplementaria); en norte de África, en peligro por pérdida de hábitat y captura; Annex II/IV Hábitats; CITES II."
+    ]
+  },
+  {
+    "id": "eliomys-quercinus",
+    "tipo": "animal",
+    "imagenes": ["img/eliomys-quercinus.webp", "img/eliomys-quercinus-1.webp"],
+    "nombre": "Eliomys quercinus",
+    "alternativas": ["Lirón careto", "Lirón de jardín", "Ratón de las avellanas"],
+    "prioridad": "A",
+    "comunidades": ["Asturias", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Rodentia",
+    "cientifico": "Eliomys quercinus",
+    "pistas": [
+      "Roedor mediano, pelaje grisáceo con máscara negra alrededor de los ojos y cola con penacho terminal.",
+      "Hiberna varios meses; trepa y salta entre ramas; omnívoro oportunista; chirridos agudos si molestado."
+    ],
+    "info": [
+      "Mamífero roedor de la familia Gliridae, orden Rodentia.",
+      "Cuerpo 10-15 cm, pelaje gris pardo dorsal, flancos rojizos, vientre blanco; máscara negra conspicua alrededor de ojos; cola larga con penacho terminal bicolor (pelo negro y blanco); orejas grandes y redondeadas.",
+      "Bosques caducifolios, coniferas, matorrales, huertos, muros de piedra, edificios rurales; norte y centro peninsular, ausente en sureste árido y Baleares/Canarias; hasta 2000 m.",
+      "Nocturno, arborícola y terrófilo; hiberna (octubre-abril) en nidos esféricos o grietas; omnívoro (frutos, semillas, invertebrados, huevos, carroña); 2-8 crías en primavera; longevidad 3-5 años.",
+      "El lirón gris (Glis glis) es mayor, pelaje gris uniforme, carece de máscara facial y cola sin penacho; la musaraña (Crocidura) tiene hocico alargado, dientes rojizos y no es roedor.",
+      "Común pero discreto; indicador de madurez forestal; plaga menor en frutales; protegido por Convenio de Berna (Annex III); Annex IV Hábitats en algunas regiones."
+    ]
+  },
+  {
+    "id": "felis-silvestris",
+    "tipo": "animal",
+    "imagenes": ["img/felis-silvestris.webp", "img/felis-silvestris-1.webp"],
+    "nombre": "Felis silvestris",
+    "alternativas": ["Gato montés", "Gato silvestre", "Gato montés europeo"],
+    "prioridad": "A",
+    "comunidades": ["Castilla y León", "Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Felis silvestris silvestris",
+    "pistas": [
+      "Felino mediano, pelaje atigrado grisáceo con raya dorsal negra y cola anillada de punta negra; complexión robusta.",
+      "Cráneo más ancho y robusto; bosques maduros y matorrales; evita zonas humanizadas; hibridación con doméstico."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Felidae, orden Carnivora; subespecie europea F. s. silvestris.",
+      "Pelaje gris pardo con atigrado difuso, raya dorsal negra continua desde cuello a base de cola; cola gruesa con 3-5 anillos negros y punta negra; patas robustas; cráneo ancho, mandíbula potente; talla mayor que gato doméstico.",
+      "Bosques caducifolios y mediterráneos maduros con claros, matorrales densos, roquedos; norte y centro peninsular, Sierra Morena; evita áreas agrícolas intensivas y urbanas; hasta 2000 m.",
+      "Solitario, territorial, crepuscular/nocturno; especialista en micromamíferos (topillos, ratones); complementa con conejos, aves, reptiles; 2-5 crías en primavera; longevidad 10-12 años.",
+      "El gato doméstico (Felis catus) es menor, pelaje muy variable, cola fina y punta no necesariamente negra, cráneo más estrecho; hibridación frecuente amenaza la pureza genética; el lince (Lynx pardinus) es mucho mayor, penacho auricular, barbas laterales y cola muy corta.",
+      "Especie emblemática de bosque mediterráneo; amenazada por hibridación, atropellos, persecución y fragmentación; Annex II/IV Hábitats; LESRPE 'En peligro' en España."
+    ]
+  },
+  {
+    "id": "martes-foina",
+    "tipo": "animal",
+    "imagenes": ["img/martes-foina.webp", "img/martes-foina-1.webp"],
+    "nombre": "Martes foina",
+    "alternativas": ["Marta de collar", "Comadreja de collar", "Fouina"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Martes foina",
+    "pistas": [
+      "Mustélido esbelto, pelaje pardo grisáceo con gola blanca bifurcada en el pecho; orejas redondeadas y cola tupida.",
+      "Más antropófila que su congéner; entra en graneros y desvanes; omnívora oportunista; gritos agudos si acorralada."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae, orden Carnivora.",
+      "Cuerpo alargado, patas cortas; pelaje pardo grisáceo (más claro que la marta); gola blanca conspicua, a menudo bifurcada en dos brazos hacia los hombros; orejas redondeadas con borde blanco; cola tupida; planta de pies desnuda.",
+      "Mosaico de bosque, matorral, cultivos, zonas periurbanas, roquedos; toda la Península salvo suroeste extremo; desde el nivel del mar hasta 2000 m; más tolerante a hábitat abierto que la marta.",
+      "Nocturna, solitaria, trepa bien; omnívora oportunista (micromamíferos, frutos, invertebrados, aves, carroña, basura); 2-4 crías en primavera; longevidad 10-12 años; territorial, marca con glándulas anales.",
+      "La marta (Martes martes) tiene gola amarilla/naranja indistinguible, orejas puntiagudas, planta de pies peluda y prefiere bosque maduro; el tejón (Meles meles) es corpulento, cara blanca con franjas negras y cola corta.",
+      "Común y adaptable; conflicto puntual en granjas avícolas y colmenares; especie cinegética en algunas comunidades; Annex V Hábitats; indicadora de conectividad de hábitats."
+    ]
+  },
+  {
+    "id": "megaptera-novaeangliae",
+    "tipo": "animal",
+    "imagenes": ["img/megaptera-novaeangliae.webp", "img/megaptera-novaeangliae-1.webp"],
+    "nombre": "Megaptera novaeangliae",
+    "alternativas": ["Ballena jorobada", "Yubarta", "Ballena cantora"],
+    "prioridad": "A",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cetacea",
+    "cientifico": "Megaptera novaeangliae",
+    "pistas": [
+      "Gran misticeto, aletas pectorales enormes (1/3 del cuerpo) y cabeza con tubérculos; salto y canto complejo.",
+      "Migra miles de km entre áreas de alimentación y cría; alimentación por red de burbujas cooperativa."
+    ],
+    "info": [
+      "Mamífero cetáceo misticeto de la familia Balaenopteridae, orden Cetacea.",
+      "Cuerpo robusto, negro dorsalmente, blanco ventralmente variable; aletas pectorales extremadamente largas (hasta 1/3 del cuerpo) con bordes festoneados; cabeza ancha con tubérculos sensoriales; aleta dorsal baja y variable; surcos ventrales anchos (14-35).",
+      "Cosmopolita; en Atlántico norte, alimentación en aguas subpolares (Islandia, Noruega, Groenlandia) y cría en Caribe/Cabo Verde; en España, paso migratorio por aguas gallegas y cantábricas (invierno-primavera).",
+      "Filtrador de krill y peces pequeños (arenques, lanzas); técnica de red de burbujas cooperativa; canto complejo y aprendido de los machos en áreas de cría; migración de hasta 8000 km; 1 cría cada 2-3 años.",
+      "La ballena azul (Balaenoptera musculus) es mayor, gris azulado, aleta dorsal minúscula y soplo altísimo; la ballena de aleta (B. physalus) tiene asimetría de color en la cabeza y aleta dorsal más falciforme.",
+      "Recuperación notable tras moratoria ballenera; amenazas: enmalle en artes, colisiones, ruido submarino, cambio climático (krill); Annex I CITES, Annex II/IV Hábitats, CMS."
+    ]
+  }
+]
