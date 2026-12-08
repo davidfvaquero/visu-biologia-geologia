@@ -79,6 +79,11 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 .coleccion img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 9px 10px rgba(0, 0, 0, .55)); }
 .coleccion .vacia { grid-column: 1 / -1; text-align: center; color: var(--texto-suave); font-family: var(--serif); font-style: italic; }
 .pregunta { font-family: var(--serif); font-weight: 400; font-size: 1.4rem; line-height: 1.2; margin: 0 0 12px; }
+.bloque-examen { display: grid; gap: 8px; }
+.examen-grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: 8px; }
+.examen-grupos .chip { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; text-align: left; padding: 9px 10px 10px; border-radius: 6px; font-size: .86rem; white-space: nowrap; }
+.examen-grupos .chip:disabled { opacity: .45; }
+.bloque-examen .nota { font-size: .88rem; line-height: 1.35; }
 .tandas-botones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .tandas-botones button { height: 74px; background: var(--cartulina); color: var(--tinta); border: 0; border-radius: 3px; font-family: var(--serif); font-weight: 700; font-size: 2rem; font-variant-numeric: lining-nums;
   box-shadow: inset 0 0 0 4px var(--cartulina), inset 0 0 0 5px rgba(35, 30, 24, .5), 0 10px 22px -12px rgba(0, 0, 0, .9); transition: transform .12s ease; }
@@ -266,9 +271,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       <p class="nota" id="coleccion-nota"></p>
       <button type="button" class="boton-borde" id="ir-coleccion">Ver la colección</button>
     </div>
-    <div role="group" aria-labelledby="examen-titulo">
+    <div role="group" aria-labelledby="examen-titulo" class="bloque-examen">
       <h2 class="pregunta" id="examen-titulo">¿De qué te examinas?</h2>
-      <select class="selector" id="examen-grupo" aria-label="Grupo del que te examinas"></select>
+      <div class="examen-grupos" id="examen-grupos"></div>
+      <p class="nota" id="examen-nota" aria-live="polite"></p>
     </div>
     <div role="group" aria-labelledby="tandas-titulo">
       <h2 class="pregunta" id="tandas-titulo">¿Cuántas diapositivas quieres hacer?</h2>
@@ -489,6 +495,55 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"] },
     "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"] }
   };
+  // Los 18 grupos del encargo (claude/encargo.md): el menú del inicio y sus recuentos. El detalle
+  // reino › grupo › orden/familia se queda en La colección.
+  const CATEGORIAS = [
+    "Minerales", "Rocas", "Estructuras y relieve", "Espacio", "Fósiles", "Plantas",
+    "Hongos y líquenes", "Insectos", "Otros artrópodos", "Moluscos", "Otros invertebrados",
+    "Peces", "Anfibios", "Reptiles", "Aves", "Mamíferos", "Histología", "Microorganismos"
+  ];
+  const CAT_POR_TIPO = {
+    "mineral": "Minerales", "roca": "Rocas", "estructura-geologica": "Estructuras y relieve",
+    "espacio": "Espacio", "fosil": "Fósiles", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes"
+  };
+  const CAT_POR_GRUPO = [
+    [["insecta", "insectos", "hexapoda"], "Insectos"],
+    [["arthropoda", "arachnida", "aracnidos", "crustacea", "crustaceos", "malacostraca", "chilopoda",
+      "diplopoda", "myriapoda", "miriapodos", "merostomata", "pycnogonida"], "Otros artrópodos"],
+    [["mollusca", "bivalvia", "gastropoda", "cephalopoda", "scaphopoda", "polyplacophora",
+      "cefalopodos", "moluscos"], "Moluscos"],
+    [["porifera", "cnidaria", "anthozoa", "scyphozoa", "hydrozoa", "ctenophora", "annelida",
+      "polychaeta", "oligochaeta", "hirudinea", "echinodermata", "asteroidea", "echinoidea",
+      "holothuroidea", "ophiuroidea", "crinoidea", "bryozoa", "brachiopoda", "platyhelminthes",
+      "nematoda", "nematelmintos", "rotifera", "invertebrados"], "Otros invertebrados"],
+    [["actinopterygii", "chondrichthyes", "osteichthyes", "sarcopterygii", "elasmobranchii", "peces"], "Peces"],
+    [["amphibia", "anfibios", "anura", "caudata", "gymnophiona"], "Anfibios"],
+    [["reptilia", "reptiles", "squamata", "testudines", "crocodilia", "rhynchocephalia"], "Reptiles"],
+    [["aves"], "Aves"],
+    [["mammalia", "mamiferos"], "Mamíferos"]
+  ];
+  const CAT_MICRO = ["bacteria", "bacterias", "cianobacteria", "cianobacterias", "ciliado", "ciliados",
+    "protoctista", "protista", "protozoo", "protozoos", "arquea", "arqueas", "microorganismo",
+    "microorganismos", "virus", "viricete", "viricetes", "viridae", "heunggongvirae"];
+  // Categoría de una muestra: manda el campo `categoria` (lo rellenan montar_deck.py y el formato);
+  // si falta (p. ej. una tarjeta de prueba), se deriva del tipo y del grupo con la misma regla.
+  function categoriaDe(c) {
+    if (c.categoria) {
+      const dada = CATEGORIAS.filter((x) => norm(x) === norm(c.categoria))[0];
+      if (dada) return dada;
+    }
+    if (CAT_POR_TIPO[c.tipo]) return CAT_POR_TIPO[c.tipo];
+    if (c.tipo === "histologia" || c.tipo === "ser-vivo" || c.tipo === "animal") {
+      const texto = norm([c.reino, c.filo, c.orden].join(" "));
+      if (c.tipo !== "animal" && CAT_MICRO.some((p) => texto.includes(p))) return "Microorganismos";
+      if (c.tipo === "animal") {
+        for (const [claves, cat] of CAT_POR_GRUPO) if (claves.some((k) => texto.includes(k))) return cat;
+        return "Otros invertebrados";
+      }
+      return "Histología";
+    }
+    return "Otras muestras";
+  }
   const tarjetas = [];
   const porId = new Map();
   (DECK.tarjetas || []).forEach((t, i) => {
@@ -509,6 +564,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       // reino, grupo (filo o clase; en las rocas es ígnea/sedimentaria/metamórfica), orden o familia y nombre científico.
       prioridad: /^[ABC]$/.test(String(t.prioridad || "").trim().toUpperCase()) ? String(t.prioridad).trim().toUpperCase() : "",
       comunidades: Array.isArray(t.comunidades) ? t.comunidades.map(String).filter(Boolean) : [],
+      categoria: t.categoria ? String(t.categoria) : "",
       reino: t.reino ? String(t.reino) : "",
       filo: tipo === "roca" ? "" : (t.grupo ? String(t.grupo) : ""),
       orden: t.orden ? String(t.orden) : "",
@@ -767,25 +823,76 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     pintarExamen();
     pintarSimulacro();
   }
-  // Inicio: elegir de qué se examina (todo mezclado, un grupo concreto o solo la prioridad A).
-  function pintarExamen() {
-    const sel = $("examen-grupo");
-    const previo = sel.value;
-    sel.textContent = "";
-    const opt = (valor, texto) => { const o = document.createElement("option"); o.value = valor; o.textContent = texto; sel.appendChild(o); };
-    opt("", "Todo mezclado (" + tarjetas.length + ")");
-    const secciones = new Map();
-    tarjetas.forEach((c) => { const t = seccionDe(c); secciones.set(t, (secciones.get(t) || 0) + 1); });
-    Array.from(secciones.keys()).sort((a, b) => a.localeCompare(b, "es")).forEach((t) => opt("g:" + t, t + " (" + secciones.get(t) + ")"));
-    const na = tarjetas.filter((c) => c.prioridad === "A").length;
-    if (na) opt("p:A", "Solo prioridad A (" + na + ")");
-    if (Array.from(sel.options).some((o) => o.value === previo)) sel.value = previo;
+  // Inicio: elegir de qué se examina con los 18 grupos del encargo. Se pueden marcar varios; si no
+  // hay ninguno marcado, entra todo. «Solo prioridad A» se puede combinar con los grupos.
+  const examen = { categorias: new Set(), prioridad: false };
+  const CUENTA_CATEGORIA = () => {
+    const m = new Map(CATEGORIAS.map((c) => [c, 0]));
+    tarjetas.forEach((c) => { const cat = categoriaDe(c); if (m.has(cat)) m.set(cat, m.get(cat) + 1); });
+    return m;
+  };
+  function chipExamen(texto, n, op) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.dataset.op = op;
+    b.setAttribute("aria-pressed", "false");
+    b.appendChild(document.createTextNode(texto));
+    const s = document.createElement("span");
+    s.textContent = n;
+    b.appendChild(s);
+    if (!n && op.slice(0, 10) === "categoria:") b.disabled = true;
+    return b;
   }
+  function pintarExamen() {
+    const caja = $("examen-grupos");
+    caja.textContent = "";
+    const cuentas = CUENTA_CATEGORIA();
+    caja.appendChild(chipExamen("Todo mezclado", tarjetas.length, "todo"));
+    caja.appendChild(chipExamen("Solo prioridad A", tarjetas.filter((c) => c.prioridad === "A").length, "prioridad"));
+    CATEGORIAS.forEach((cat) => caja.appendChild(chipExamen(cat, cuentas.get(cat), "categoria:" + cat)));
+    actualizarExamen();
+  }
+  function actualizarExamen() {
+    const caja = $("examen-grupos");
+    const activos = Array.from(caja.querySelectorAll(".chip"));
+    activos.forEach((b) => {
+      const op = b.dataset.op;
+      const on = op === "todo" ? (!examen.categorias.size && !examen.prioridad)
+        : op === "prioridad" ? examen.prioridad
+          : examen.categorias.has(op.slice(10));
+      b.setAttribute("aria-pressed", String(on));
+    });
+    const ids = poolExamen();
+    const nota = $("examen-nota");
+    if (!tarjetas.length) nota.textContent = "Todavía no hay muestras en la colección.";
+    else if (!ids.length) nota.textContent = "No hay muestras con esa selección. Quita algún filtro.";
+    else if (!examen.categorias.size && !examen.prioridad) nota.textContent = "Entran las " + ids.length + " muestras.";
+    else {
+      const partes = Array.from(examen.categorias);
+      if (examen.prioridad) partes.push("solo prioridad A");
+      nota.textContent = "Entran " + ids.length + " de " + tarjetas.length + ": " + partes.join(" · ") + ".";
+    }
+    document.querySelectorAll(".tandas-botones button").forEach((b) => { b.disabled = !ids.length; });
+  }
+  $("examen-grupos").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b || b.disabled) return;
+    const op = b.dataset.op;
+    if (op === "todo") { examen.categorias.clear(); examen.prioridad = false; }
+    else if (op === "prioridad") examen.prioridad = !examen.prioridad;
+    else {
+      const cat = op.slice(10);
+      if (examen.categorias.has(cat)) examen.categorias.delete(cat); else examen.categorias.add(cat);
+    }
+    actualizarExamen();
+  });
+  // Ids del pool según los grupos marcados y «solo prioridad A».
   function poolExamen() {
-    const v = $("examen-grupo").value || "";
-    if (v.slice(0, 2) === "p:") return tarjetas.filter((c) => c.prioridad === v.slice(2)).map((c) => c.id);
-    if (v.slice(0, 2) === "g:") { const g = v.slice(2); return tarjetas.filter((c) => seccionDe(c) === g).map((c) => c.id); }
-    return tarjetas.map((c) => c.id);
+    let cs = tarjetas;
+    if (examen.categorias.size) cs = cs.filter((c) => examen.categorias.has(categoriaDe(c)));
+    if (examen.prioridad) cs = cs.filter((c) => c.prioridad === "A");
+    return cs.map((c) => c.id);
   }
 
   // ---------- simulacro de examen ----------
