@@ -1,0 +1,127 @@
+[
+  {
+    "id": "escherichia-coli",
+    "tipo": "histologia",
+    "imagenes": ["img/escherichia-coli-1.webp", "img/escherichia-coli-2.webp"],
+    "nombre": "Escherichia coli",
+    "alternativas": ["E. coli", "Colibacilo"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Protoctista",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Escherichia coli",
+    "pistas": [
+      "Bastoncillos diminutos, solos o en parejas, teñidos de rosa tras tinción diferencial.",
+      "Crece en placas rojas brillantes en medio MacConkey; fermenta lactosa y produce gas."
+    ],
+    "info": [
+      "Bacteria Gram negativa, bacilo facultativo anaerobio, familia Enterobacteriaceae.",
+      "Tinción de Gram; aumento de 1000x (inmersión en aceite).",
+      "Bastoncillos rectos de 1-2 µm, Gram negativos (rosa), no esporulados, flagelados (móviles).",
+      "Salmonella y Shigella no fermentan lactosa en MacConkey (colonias incoloras); este sí.",
+      "Comensal del intestino humano; cepas patógenas causan diarrea, infecciones urinarias, sepsis.",
+      "Intestino grueso de humanos y animales de sangre caliente; agua y alimentos contaminados."
+    ]
+  },
+  {
+    "id": "spirulina-sp",
+    "tipo": "histologia",
+    "imagenes": ["img/spirulina-sp-1.webp", "img/spirulina-sp-2.webp"],
+    "nombre": "Spirulina sp.",
+    "alternativas": ["Arthrospira", "Espirulina", "Cianobacteria espiral"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Protoctista",
+    "grupo": "Cianobacterias",
+    "orden": "Spirulinales",
+    "cientifico": "Spirulina sp.",
+    "pistas": [
+      "Filamentos helicoidales azul-verdosos, de anchura constante, que giran sobre sí mismos.",
+      "No tienen heterocistos; los filamentos se mueven por rotación y deslizamiento."
+    ],
+    "info": [
+      "Cianobacteria (alga verdeazul) filamentososa, helicoidal, no heterocística.",
+      "Microscopía de campo claro o contraste de fase; aumento de 400-1000x.",
+      "Filamentos (tricomas) en espiral regular, 3-12 µm de ancho; clorofila a y ficocianina.",
+      "Oscillatoria es recta, no helicoidal; Anabaena tiene heterocistos para fijar nitrógeno.",
+      "Fotosíntesis oxigénica; biomasa rica en proteínas, usada como suplemento alimenticio.",
+      "Aguas alcalinas, salobres y calientes de lagos tropicales y subtropicales (ej. lago Chad, Texcoco)."
+    ]
+  },
+  {
+    "id": "vorticella-sp",
+    "tipo": "histologia",
+    "imagenes": ["img/vorticella-sp-1.webp", "img/vorticella-sp-2.webp"],
+    "nombre": "Vorticella sp.",
+    "alternativas": ["Vorticela", "Ciliado pedunculado", "Campanilla"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Protoctista",
+    "grupo": "Ciliados",
+    "orden": "Sessilida",
+    "cientifico": "Vorticella sp.",
+    "pistas": [
+      "Elemento en forma de copa sobre un tallo contráctil que se enrosca como un resorte.",
+      "El borde de la copa tiene un doble anillo de cilios que crea corriente para atraer bacterias."
+    ],
+    "info": [
+      "Protozoo ciliado sésil, orden Sessilida, familia Vorticellidae.",
+      "Microscopía de campo claro o contraste de fase; aumento de 200-400x.",
+      "Zooide acampanado con peristoma ciliado; pedúnculo contráctil con espasmonema (se contrae en espiral).",
+      "Carchesium forma colonias ramificadas; este es solitario (uno por pedúnculo).",
+      "Filtra bacterias y partículas con la corriente ciliada; se contrae ante estímulos.",
+      "Aguas dulces estancadas o lentas, fijada a plantas, algas o sustratos sumergidos."
+    ]
+  },
+  {
+    "id": "clostridium-tetani",
+    "tipo": "histologia",
+    "imagenes": ["img/clostridium-tetani-1.webp", "img/clostridium-tetani-2.webp", "img/clostridium-tetani-3.webp"],
+    "nombre": "Clostridium tetani",
+    "alternativas": ["Bacilo tetánico", "Clostridio tetánico"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Protoctista",
+    "grupo": "Bacterias",
+    "orden": "Clostridiales",
+    "cientifico": "Clostridium tetani",
+    "pistas": [
+      "Bastoncillos Gram positivos con espora terminal que les da forma de raqueta.",
+      "Anaerobio estricto; la espora resiste calor y desinfectantes; produce neurotoxina."
+    ],
+    "info": [
+      "Bacteria Gram positiva, anaerobio estricto, esporulador, familia Clostridiaceae.",
+      "Tinción de Gram; aumento de 1000x (inmersión en aceite).",
+      "Bastoncillos delgados, Gram positivos (violeta), espora subterminal/terminal que abulta (forma raqueta).",
+      "Clostridium botulinum tiene espora subterminal y forma de raqueta más ancha; C. perfringens no esporula en cultivo rutinario.",
+      "Produce tetanospasmina (neurotoxina) que bloquea la inhibición GABA/glicina → espasmos y rigidez.",
+      "Suelo, intestino de herbívoros, heces; entra por heridas contaminadas (tétanos)."
+    ]
+  },
+  {
+    "id": "virus-bacteriofago",
+    "tipo": "histologia",
+    "imagenes": ["img/virus-bacteriofago-1.webp", "img/virus-bacteriofago-2.webp"],
+    "nombre": "Bacteriófago (fago T4)",
+    "alternativas": ["Fago T4", "Virus de bacterias", "Bacteriófago colifago"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Virus",
+    "grupo": "Caudovirales",
+    "orden": "Caudovirales",
+    "cientifico": "Escherichia virus T4",
+    "pistas": [
+      "Partícula compleja: cabeza icosaédrica, cola contráctil con placa basal y fibras largas.",
+      "Solo se ve al microscopio electrónico; la cola se contrae como una jeringa al infectar."
+    ],
+    "info": [
+      "Virus que infecta bacterias (Escherichia coli); orden Caudovirales, familia Straboviridae.",
+      "Microscopía electrónica de transmisión; aumento de 50000-100000x.",
+      "Cabeza icosaédrica (cápside) con ADN ds; cola contráctil, placa basal, 6 fibras de cola para adsorción.",
+      "Los fagos filamentosos (M13) son hilos flexibles; los fagos con cola corta (Podoviridae) no tienen cola contráctil.",
+      "Ciclo lítico: adsorbe, inyecta ADN, replica, lisa la bacteria y libera ~100-200 viriones nuevos.",
+      "Entornos con bacterias huésped: intestino, aguas residuales, suelo, alimentos."
+    ]
+  }
+]

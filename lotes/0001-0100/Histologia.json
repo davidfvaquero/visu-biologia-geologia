@@ -1,0 +1,146 @@
+[
+  {
+    "id": "sangre-extendido",
+    "tipo": "histologia",
+    "imagenes": ["img/sangre-extendido-1.webp", "img/sangre-extendido-2.webp"],
+    "nombre": "Extendido de sangre",
+    "alternativas": ["Frotis sanguíneo", "Sangre periférica"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Sangre",
+    "pistas": [
+      "Elementos sueltos y dispersos sobre fondo claro, con numerosas manchas rosadas sin núcleo.",
+      "Los más abundantes son discos anucleados; los menos, redondos y con núcleo azul oscuro."
+    ],
+    "info": [
+      "Tejido conectivo líquido: la sangre.",
+      "Tinción de Giemsa o Wright; aumento de unos 400x (40x del objetivo).",
+      "Hematíes rosados y sin núcleo; leucocitos con núcleo violeta; plaquetas pequeñas y sueltas.",
+      "El tejido epitelial forma capas juntas; aquí los elementos están sueltos en un líquido.",
+      "Transporta oxígeno, defiende y coagula.",
+      "En el interior de los vasos sanguíneos de todo el cuerpo."
+    ]
+  },
+  {
+    "id": "musculo-estriado",
+    "tipo": "histologia",
+    "imagenes": ["img/musculo-estriado-1.webp", "img/musculo-estriado-2.webp"],
+    "nombre": "Músculo estriado esquelético",
+    "alternativas": ["Músculo esquelético", "Fibra muscular estriada"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Tejido muscular",
+    "orden": "Músculo estriado",
+    "pistas": [
+      "Estructuras largas y cilíndricas con bandas transversales alternas claras y oscuras.",
+      "Los núcleos son múltiples y quedan en el borde, no en el centro."
+    ],
+    "info": [
+      "Tejido muscular estriado esquelético, voluntario.",
+      "Tinción de hematoxilina-eosina; aumento de unos 400x.",
+      "Elementos multinucleados con sarcómeros que dan bandas claras y oscuras.",
+      "El músculo cardíaco también es estriado, pero tiene un núcleo central y discos intercalares.",
+      "Contracción rápida y fuerte para el movimiento voluntario del esqueleto.",
+      "Unido a los huesos por tendones en todo el cuerpo."
+    ]
+  },
+  {
+    "id": "musculo-cardiaco",
+    "tipo": "histologia",
+    "imagenes": ["img/musculo-cardiaco-1.webp", "img/musculo-cardiaco-2.webp"],
+    "nombre": "Músculo cardíaco",
+    "alternativas": ["Miocardio", "Fibra muscular cardíaca"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Tejido muscular",
+    "orden": "Músculo cardíaco",
+    "pistas": [
+      "Estructuras ramificadas con bandas y un núcleo central; se unen extremo con extremo.",
+      "Entre ellas se ven líneas oscuras transversales: los discos intercalares."
+    ],
+    "info": [
+      "Tejido muscular estriado cardíaco, involuntario.",
+      "Tinción de hematoxilina-eosina; aumento de unos 400x.",
+      "Elementos uninucleados, ramificados, con bandas y discos intercalares que los unen.",
+      "El músculo esquelético tiene núcleos periféricos y no se ramifica ni tiene discos intercalares.",
+      "Contracción rítmica e involuntaria que bombea la sangre.",
+      "Pared del corazón (miocardio)."
+    ]
+  },
+  {
+    "id": "hepatocito",
+    "tipo": "histologia",
+    "imagenes": ["img/hepatocito-1.webp", "img/hepatocito-2.webp"],
+    "nombre": "Hepatocito",
+    "alternativas": ["Célula hepática", "Célula del hígado"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Glándulas digestivas",
+    "pistas": [
+      "Elementos poligonales grandes con núcleo redondo central y citoplasma granuloso eosinófilo.",
+      "Se disponen en cordones que rodean sinusoides; a veces se ven conductos biliares entre ellos."
+    ],
+    "info": [
+      "Elemento epitelial principal del hígado (parénquima hepático).",
+      "Tinción de hematoxilina-eosina; aumento de unos 400x.",
+      "Elementos grandes, poligonales, núcleo central, citoplasma abundante y eosinófilo; a veces binucleados.",
+      "Los del páncreas exocrino son piramidales y forman acinos con centro claro (zigomógenos).",
+      "Metabolismo, detoxificación, síntesis de proteínas plasmáticas, secreción de bilis.",
+      "Hígado, organizados en lobulillos alrededor de la vena central."
+    ]
+  },
+  {
+    "id": "epitelio-pseudoestratificado",
+    "tipo": "histologia",
+    "imagenes": ["img/epitelio-pseudoestratificado-1.webp"],
+    "nombre": "Epitelio pseudoestratificado ciliado traqueal",
+    "alternativas": ["Epitelio respiratorio", "Epitelio traqueal"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Epitelio pseudoestratificado",
+    "pistas": [
+      "Todos los elementos tocan la membrana basal pero no todos llegan a la superficie; hay cilios arriba.",
+      "Núcleos a distintas alturas dan aspecto de capas, pero es una sola capa."
+    ],
+    "info": [
+      "Epitelio pseudoestratificado columnar ciliado con elementos caliciformes.",
+      "Tinción de hematoxilina-eosina o PAS; aumento de unos 400x.",
+      "Elementos basales, columnares ciliados y caliciformes; núcleos escalonados; cilios en el borde libre.",
+      "El epitelio simple columnar tiene todos los núcleos a la misma altura y no todos ciliados.",
+      "Protege y limpia la vía aérea: los cilios mueven el moco con partículas hacia la faringe.",
+      "Tráquea y bronquios principales."
+    ]
+  },
+  {
+    "id": "seccion-vasos",
+    "tipo": "histologia",
+    "imagenes": ["img/seccion-vasos-1.webp", "img/seccion-vasos-2.webp"],
+    "nombre": "Sección de vasos conductores (xilema y floema)",
+    "alternativas": ["Haz vascular", "Xilema y floema en sección"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Plantae",
+    "grupo": "Tejido vascular",
+    "orden": "Haz vascular",
+    "pistas": [
+      "Dos grupos de elementos juntos: uno con lumen grande y paredes gruesas, otro con elementos pequeños vivos.",
+      "Uno queda hacia el centro del tallo; el otro, hacia la corteza."
+    ],
+    "info": [
+      "Haz vascular colateral en tallo de dicotiledónea.",
+      "Tinción de safranina-fast green; aumento de unos 100-200x.",
+      "Uno: vasos y traqueidas de lumen ancho y paredes rojas (lignina); otro: tubos cribosos y acompañantes.",
+      "En las monocotiledóneas los haces están dispersos, no en anillo; en la raíz, ambos alternan.",
+      "Transporte de agua y minerales y de fotosintetizados.",
+      "Tallos y raíces de plantas vasculares."
+    ]
+  }
+]
