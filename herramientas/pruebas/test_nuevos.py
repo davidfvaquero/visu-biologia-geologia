@@ -37,7 +37,10 @@ def nuevo(browser, w=390, h=844):
     page = ctx.new_page()
     page.route("https://fonts.googleapis.com/**", lambda r: r.fulfill(status=200, content_type="text/css", body=FONTS_CSS))
     page.route("https://fonts.gstatic.com/**", lambda r: r.abort())
-    extra = ";window.DECK.tarjetas=window.DECK.tarjetas.concat(%s);" % json.dumps(PRUEBA, ensure_ascii=False)
+    # los lepidópteros reales del lote se quitan para que el grupo «Animalia · Insecta · Lepidoptera»
+    # tenga solo la tarjeta de prueba y la sesión empiece siempre por ella
+    extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return !(c.reino===\"Animalia\"&&c.grupo===\"Insecta\"&&c.orden===\"Lepidoptera\");}).concat(%s);"
+             % json.dumps(PRUEBA, ensure_ascii=False))
 
     def deck(route):
         route.fulfill(status=200, content_type="text/javascript", body=route.fetch().text() + extra)
@@ -131,15 +134,17 @@ def main():
         page.screenshot(path="shots/nuevo-03b-coleccion-entera.png", full_page=True)
 
         visibles = lambda: sorted(page.eval_on_selector_all("#c-grupos .tarjeta", "els => els.map(e => e.dataset.id)"))
+        def ids_de(cond):
+            return sorted(page.evaluate("(c) => window.DECK.tarjetas.filter(t => eval(c)).map(t => t.id)", cond))
         # filtro por prioridad
         page.tap('#c-filtros .chip[data-filtro="prioridad"][data-valor="B"]')
         page.wait_for_timeout(200)
-        check(visibles() == ["prueba-animal"], "el filtro de prioridad B no deja solo las B: %s" % visibles())
+        check(visibles() == ids_de("t.prioridad === 'B'"), "el filtro de prioridad B no deja solo las B: %s" % visibles())
         # filtro por grupo (filo/clase)
         page.tap('#c-filtros .chip[data-filtro="prioridad"][data-valor=""]')
         page.tap('#c-filtros .chip[data-filtro="filo"][data-valor="Insecta"]')
         page.wait_for_timeout(200)
-        check(visibles() == ["prueba-animal"], "el filtro de grupo Insecta no deja solo los insectos: %s" % visibles())
+        check(visibles() == ids_de("t.grupo === 'Insecta'") and "prueba-animal" in visibles(), "el filtro de grupo Insecta no deja solo los insectos: %s" % visibles())
         # filtro por comunidad
         page.tap('#c-filtros .chip[data-filtro="filo"][data-valor=""]')
         page.tap('#c-filtros .chip[data-filtro="comunidad"][data-valor="La Rioja"]')
@@ -161,7 +166,9 @@ def main():
         page.select_option("#examen-grupo", "p:A")
         page.tap("#tanda-20")
         page.wait_for_timeout(400)
-        check(src_actual(page) in ("img/nebulosa-orion.webp", "img/fluorita.webp"), "«solo prioridad A» no deja solo la muestra A")
+        src = src_actual(page)
+        es_a = page.evaluate("(s) => window.DECK.tarjetas.some(t => t.prioridad === 'A' && [].concat(t.imagenes || t.imagen || []).includes(s))", src)
+        check(es_a, "«solo prioridad A» no deja solo la muestra A")
         check(not errores, "errores en la consola (prioridad A): " + "; ".join(errores))
         ctx.close()
 

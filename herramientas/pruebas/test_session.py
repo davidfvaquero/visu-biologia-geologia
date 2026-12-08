@@ -52,9 +52,12 @@ def nuevo(browser, w=390, h=760, mobile=True, init=None, deck_extra=None):
     return ctx, page, errores
 
 
+FOTO_ID = {}  # nombre de archivo de la foto -> id de la tarjeta (se rellena en main)
+
+
 def actual(page):
     src = page.get_attribute("#pieza", "src")
-    return src.split("/")[-1].rsplit(".", 1)[0]
+    return FOTO_ID.get(src.split("/")[-1].rsplit(".", 1)[0], src.split("/")[-1].rsplit(".", 1)[0])
 
 
 def esperar_ficha(page):
@@ -100,10 +103,15 @@ def teclado_con_pistas(page, alto, captura, min_vitrina):
 
 
 def main():
+    global FOTO_ID
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         ctx, page, errores = nuevo(browser)
         deck = page.evaluate("window.DECK")
+        for t in deck["tarjetas"]:
+            fotos = t.get("imagenes") or ([t["imagen"]] if t.get("imagen") else [])
+            for f in fotos:
+                FOTO_ID[f.split("/")[-1].rsplit(".", 1)[0]] = t["id"]
         nombres = {t["id"]: t["nombre"] for t in deck["tarjetas"]}
         ids = list(nombres)
         pistas_de = {t["id"]: t.get("pistas") or [] for t in deck["tarjetas"]}
@@ -393,7 +401,7 @@ def main():
             check(sorted(en_pantalla()) == sorted(i for i in ids if tipos[i] == tipo), f"el filtro {tipo} no deja solo esas muestras")
             check(page.get_attribute(f'#c-filtros .chip[data-tipo="{tipo}"]', "aria-pressed") == "true", f"el filtro {tipo} no se marca")
         page.tap('#c-filtros .chip[data-tipo=""]'); page.wait_for_timeout(200)
-        for buscado, esperado in (("marmol", ["marmol"]), ("PÓMEZ", ["pumita"]), ("zzzz", [])):
+        for buscado, esperado in (("marmol", ["triturus-marmoratus", "marmol"]), ("PÓMEZ", ["pumita"]), ("zzzz", [])):
             page.fill("#c-buscar", buscado); page.wait_for_timeout(150)
             check(en_pantalla() == esperado, f"buscar «{buscado}» da {en_pantalla()} en vez de {esperado}")
         check(page.is_visible("#c-vacio"), "sin resultados no avisa")
@@ -581,7 +589,9 @@ def main():
 
         # ================= S2: modo examen, nombres científicos y simulacro =================
         PRUEBA = json.load(open("lotes/_prueba/prueba.json", encoding="utf-8"))
-        prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.concat(%s);"
+        # el lote trae ya lepidópteros reales; se quitan para que el grupo «Insecta · Lepidoptera»
+        # tenga solo la tarjeta de prueba y la sesión empiece siempre por ella
+        prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return !(c.reino===\"Animalia\"&&c.grupo===\"Insecta\"&&c.orden===\"Lepidoptera\");}).concat(%s);"
                         % json.dumps(PRUEBA, ensure_ascii=False))
         GRUPO_ANIMAL = "g:Animalia · Insecta · Lepidoptera"
 
