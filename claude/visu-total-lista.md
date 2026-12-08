@@ -162,7 +162,7 @@
 | bufo-bufo | Anfibios | Bufo bufo | B | Asturias | 1 | frecuencia-verificada |
 | crocodylus-sp. | Anfibios | Crocodylus sp. | B | Asturias | 1 | frecuencia-verificada |
 | epidalea-calamita | Anfibios | Epidalea calamita | B | Cantabria | 1 | frecuencia-verificada |
-| hyla-arborea | Anfibios | Hyla molleri (antes Hyla arborea) | B | Asturias | 1 | frecuencia-verificada |
+| hyla-arborea | Anfibios | Hyla molleri (antes Hyla arborea) | B | Asturias, Galicia | 2 | frecuencia-verificada |
 | lacerta-monticola | Anfibios | Lacerta monticola | B | Asturias | 1 | frecuencia-verificada |
 | lissotriton-helveticus | Anfibios | Lissotriton helveticus | B | Cantabria | 1 | frecuencia-verificada |
 | pelophylax-ridibundus | Anfibios | Pelophylax ridibundus | B | Asturias | 1 | frecuencia-verificada |
@@ -171,7 +171,6 @@
 | vipera-berus | Anfibios | Vipera berus | B | Asturias | 1 | frecuencia-verificada |
 | alytes-obstetricans | Anfibios | alytes obstetricans | B | Cantabria | 1 | frecuencia-verificada |
 | bufo-spinosus | Anfibios | bufo spinosus | B | Galicia | 1 | frecuencia-verificada |
-| hyla-molleri | Anfibios | hyla molleri | B | Galicia | 1 | frecuencia-verificada |
 | lissotriton-boscai | Anfibios | lissotriton boscai | B | Cantabria | 1 | frecuencia-verificada |
 | triturus-vulgaris | Anfibios | triturus vulgaris | B | Galicia | 1 | frecuencia-verificada |
 | actitis-hypoleucos | Aves | Actitis hypoleucos | B | Cantabria | 1 | frecuencia-verificada |

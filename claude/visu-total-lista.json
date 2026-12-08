@@ -1295,8 +1295,8 @@
     "grupo": "Anfibios",
     "nombre": "Hyla molleri (antes Hyla arborea)",
     "prioridad": "B",
-    "comunidades": "Asturias",
-    "veces": 1,
+    "comunidades": "Asturias, Galicia",
+    "veces": 2,
     "fuente": "frecuencia-verificada",
     "existente": false
   },
@@ -1374,16 +1374,6 @@
     "id": "bufo-spinosus",
     "grupo": "Anfibios",
     "nombre": "bufo spinosus",
-    "prioridad": "B",
-    "comunidades": "Galicia",
-    "veces": 1,
-    "fuente": "frecuencia-verificada",
-    "existente": false
-  },
-  {
-    "id": "hyla-molleri",
-    "grupo": "Anfibios",
-    "nombre": "hyla molleri",
     "prioridad": "B",
     "comunidades": "Galicia",
     "veces": 1,
