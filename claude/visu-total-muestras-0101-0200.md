@@ -723,8 +723,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
   - *Tipo*: Roca metamórfica, de grado bajo a medio.
   - *Composición*: Cuarzo y micas finas (sericita, moscovita), con algo de clorita.
   - *Textura*: Foliación fina y brillo sedoso; grano tan fino que no se ven cristales a simple vista.
-  - *Origen*: Se distingue de la pizarra por el brillo sedoso y de los esquistos por el tamaño de grano, mucho menor.
-  - *Diferencias*: Procede de pizarras y arcillas transformadas por presión y temperatura.
+  - *Origen*: Procede de pizarras y arcillas transformadas por presión y temperatura.
+  - *Diferencias*: Se distingue de la pizarra por el brillo sedoso y de los esquistos por el tamaño de grano, mucho menor.
   - *Usos y afloramientos*: Piedra de construcción y tejados; abunda en el Macizo Ibérico.
 - **Fuentes ficha**: fila `filita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
 
@@ -739,8 +739,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
   - *Tipo*: Roca metamórfica de alta presión.
   - *Composición*: Granate (almandino) y piroxeno (omfacita), sin feldespato.
   - *Textura*: Textura granoblástica y masiva; granates rojizos sobre fondo verde.
-  - *Origen*: Se distingue de otras rocas verdes con granate por la ausencia de feldespato y su gran densidad.
-  - *Diferencias*: Se forma en la corteza profunda y en zonas de subducción.
+  - *Origen*: Se forma en la corteza profunda y en zonas de subducción.
+  - *Diferencias*: Se distingue de otras rocas verdes con granate por la ausencia de feldespato y su gran densidad.
   - *Usos y afloramientos*: Sin uso industrial; aparece en Noruega, los Alpes y macizos de alta presión.
 - **Fuentes ficha**: fila `eclogita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
 
@@ -755,8 +755,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
   - *Tipo*: Roca sedimentaria detrítica.
   - *Composición*: Alternancia de arenisca y lutita en secuencias repetidas.
   - *Textura*: Gradación: grano grueso abajo y fino arriba en cada capa, con base neta.
-  - *Origen*: Se distingue de una serie tranquila de capas por la gradación y la repetición rítmica.
-  - *Diferencias*: Se forma por corrientes de turbidez que bajan por el talud continental.
+  - *Origen*: Se forma por corrientes de turbidez que bajan por el talud continental.
+  - *Diferencias*: Se distingue de una serie tranquila de capas por la gradación y la repetición rítmica.
   - *Usos y afloramientos*: Sin uso; marca la evolución de cuencas marinas profundas.
 - **Fuentes ficha**: fila `turbidita` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
 
@@ -771,8 +771,8 @@ Además, en `lotes/0001-0100/` se añadió segunda foto a goethita (`goethita-4`
   - *Tipo*: Roca sedimentaria carbonatada.
   - *Composición*: Calcita (CaCO3), con restos fósiles y algo de arcilla.
   - *Textura*: Textura micrítica o bioclástica; grano fino o con fósiles y oolitos.
-  - *Origen*: Se distingue de la dolomía porque reacciona con el ácido en frío; la dolomía solo en polvo.
-  - *Diferencias*: Se forma por precipitación química y por acumulación de restos de organismos marinos.
+  - *Origen*: Se forma por precipitación química y por acumulación de restos de organismos marinos.
+  - *Diferencias*: Se distingue de la dolomía porque reacciona con el ácido en frío; la dolomía solo en polvo.
   - *Usos y afloramientos*: Cemento, construcción y fábrica de cal; forma el karst (Torcal, Picos de Europa).
 - **Fuentes ficha**: fila `caliza` de `visu-total-lista.md`; Commons para la foto; datos contrastados con bibliografía de mineralogía, petrología, paleontología y geomorfología.
 
