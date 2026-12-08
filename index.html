@@ -85,6 +85,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 .tandas-botones button:hover:not(:disabled) { transform: translateY(-2px); }
 .tandas-botones button:active:not(:disabled) { transform: translateY(1px); }
 .reglas { margin-top: 12px; font-size: .9rem; line-height: 1.4; }
+.interruptor { display: flex; gap: 9px; align-items: flex-start; margin-top: 12px; font-size: .92rem; line-height: 1.35; color: var(--texto-suave); cursor: pointer; }
+.interruptor input { flex: 0 0 auto; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--laton); }
+.bloque-simulacro { display: grid; gap: 10px; }
+.bloque-simulacro .pregunta { margin-bottom: 2px; }
+.bloque-simulacro .boton-claro { justify-self: start; }
+.nota-simulacro { color: var(--laton); }
 
 /* ---------- sesión ---------- */
 .vista-sesion { gap: 10px; }
@@ -194,7 +200,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 .importar input[type="file"] { font-size: .9rem; color: var(--texto-suave); }
 
 /* ---------- la colección ---------- */
-.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtros { display: grid; gap: 9px; }
+.filtro-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.filtro-etiqueta { flex: 0 0 auto; min-width: 82px; font-family: var(--serif); font-style: italic; color: var(--texto-suave); font-size: .9rem; }
+.selector { width: 100%; font: inherit; color: var(--texto); background: rgba(232, 227, 216, .06); border: 1px solid rgba(232, 227, 216, .25); border-radius: 6px; padding: 10px 12px; -webkit-appearance: none; appearance: none; }
+.selector:focus { outline: none; border-color: var(--laton); }
+.cientifico { margin: 0; font-family: var(--serif); font-style: italic; color: var(--tinta-suave); font-size: 1rem; }
 .chip { background: transparent; color: var(--texto); border: 1px solid rgba(232, 227, 216, .3); border-radius: 999px; padding: 6px 14px 7px; font-size: .95rem; line-height: 1.2; }
 .chip span { margin-left: .4em; color: var(--texto-suave); font-variant-numeric: tabular-nums lining-nums; }
 .chip[aria-pressed="true"] { background: var(--cartulina); border-color: var(--cartulina); color: var(--tinta); font-weight: 700; }
@@ -255,6 +266,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       <p class="nota" id="coleccion-nota"></p>
       <button type="button" class="boton-borde" id="ir-coleccion">Ver la colección</button>
     </div>
+    <div role="group" aria-labelledby="examen-titulo">
+      <h2 class="pregunta" id="examen-titulo">¿De qué te examinas?</h2>
+      <select class="selector" id="examen-grupo" aria-label="Grupo del que te examinas"></select>
+    </div>
     <div role="group" aria-labelledby="tandas-titulo">
       <h2 class="pregunta" id="tandas-titulo">¿Cuántas diapositivas quieres hacer?</h2>
       <div class="tandas-botones">
@@ -264,6 +279,13 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
         <button type="button" id="tanda-50" data-n="50">50</button>
       </div>
       <p class="nota reglas" id="reglas">Tienes 3 intentos por muestra y puedes pedir hasta 2 pistas, pero cada pista gasta un intento. En una sesión no se repite ninguna muestra hasta que han salido todas, y las que más fallas salen antes y más a menudo.</p>
+      <label class="interruptor" for="modo-examen"><input type="checkbox" id="modo-examen"> <span>Modo examen: solo se acepta el nombre científico, bien escrito (género con mayúscula inicial y especie en minúscula).</span></label>
+    </div>
+    <div class="bloque-simulacro" role="group" aria-labelledby="sim-titulo">
+      <h2 class="pregunta" id="sim-titulo">Simulacro de examen</h2>
+      <select class="selector" id="sim-comunidad" aria-label="Comunidad del simulacro"></select>
+      <p class="nota" id="sim-nota"></p>
+      <button type="button" class="boton-claro" id="sim-empezar">Empezar el simulacro</button>
     </div>
     <div><button type="button" class="enlace" id="ir-estadisticas">Mis estadísticas</button></div>
   </section>
@@ -327,6 +349,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       <div class="cifra"><strong id="r-luego">0</strong><span>con más intentos</span></div>
       <div class="cifra ko"><strong id="r-falladas">0</strong><span>no acertadas</span></div>
     </div>
+    <p class="nota nota-simulacro" id="r-nota" hidden></p>
     <div id="r-repasar-bloque">
       <h3 class="subtitulo">Para repasar</h3>
       <ul class="piezas" id="r-lista"></ul>
@@ -412,6 +435,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
         <section class="ficha">
           <div class="ficha-cabecera"><span id="m-coleccion"></span><span class="inv" id="m-inv"></span></div>
           <div class="ficha-titulo"><h2 id="m-nombre" tabindex="-1"></h2></div>
+          <p class="cientifico" id="m-cientifico" hidden></p>
           <p class="respuestas" id="m-alternativas" hidden></p>
           <p class="credito" id="m-credito" hidden></p>
           <dl class="datos" id="m-datos"></dl>
@@ -445,6 +469,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const DECK = window.DECK || { titulo: "Muestras de visu", tarjetas: [] };
   const MAX_INTENTOS = 3;
   const MAX_PISTAS = 2; // cada pista gasta un intento y siempre queda al menos uno para responder
+  let modoExamen = false; // interruptor del inicio: solo acepta el nombre científico bien escrito
 
   // ---------- colección ----------
   function norm(s) {
@@ -456,20 +481,38 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"] },
     "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"] },
     "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"] },
-    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] }
+    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] },
+    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"] },
+    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"] },
+    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"] },
+    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"] },
+    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"] },
+    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"] }
   };
   const tarjetas = [];
   const porId = new Map();
   (DECK.tarjetas || []).forEach((t, i) => {
-    if (!t || !t.imagen || !t.nombre) return;
-    let id = String(t.id || String(t.imagen).split("/").pop().replace(/\.[^.]+$/, "")).trim() || "muestra-" + (i + 1);
+    if (!t || !t.nombre) return;
+    const imagenes = Array.isArray(t.imagenes) && t.imagenes.length ? t.imagenes.map(String)
+      : (t.imagen ? [String(t.imagen)] : []);
+    if (!imagenes.length) return;
+    let id = String(t.id || imagenes[0].split("/").pop().replace(/\.[^.]+$/, "")).trim() || "muestra-" + (i + 1);
     if (porId.has(id)) id += "-" + (i + 1);
     const tipo = norm(t.tipo).replace(/\s+/g, "-");
     const c = {
-      id, inv: i + 1, tipo: TIPOS[tipo] ? tipo : null, imagen: String(t.imagen), nombre: String(t.nombre),
+      id, inv: i + 1, tipo: TIPOS[tipo] ? tipo : null, imagen: imagenes[0], imagenes,
+      nombre: String(t.nombre),
       alternativas: Array.isArray(t.alternativas) ? t.alternativas.map(String) : [],
       pistas: Array.isArray(t.pistas) ? t.pistas.map(String).filter((p) => p.trim()) : [],
-      info: Array.isArray(t.info) ? t.info.map(String) : []
+      info: Array.isArray(t.info) ? t.info.map(String) : [],
+      // campos nuevos (opcionales; los de las 67 no los traen): prioridad A/B/C, comunidades donde ha caído,
+      // reino, grupo (filo o clase; en las rocas es ígnea/sedimentaria/metamórfica), orden o familia y nombre científico.
+      prioridad: /^[ABC]$/.test(String(t.prioridad || "").trim().toUpperCase()) ? String(t.prioridad).trim().toUpperCase() : "",
+      comunidades: Array.isArray(t.comunidades) ? t.comunidades.map(String).filter(Boolean) : [],
+      reino: t.reino ? String(t.reino) : "",
+      filo: tipo === "roca" ? "" : (t.grupo ? String(t.grupo) : ""),
+      orden: t.orden ? String(t.orden) : "",
+      cientifico: t.cientifico ? String(t.cientifico) : ""
     };
     c.grupo = grupoDe(c, t.grupo);
     tarjetas.push(c);
@@ -493,9 +536,49 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     return mejor;
   }
   const aceptados = (c) => [c.nombre].concat(c.alternativas).map(norm).filter(Boolean);
+  // Seres vivos: la respuesta buena es el nombre científico (género y especie).
+  const SERES_VIVOS = ["planta", "animal", "hongo-liquen", "ser-vivo"];
+  const esSerVivo = (c) => SERES_VIVOS.includes(c.tipo);
+  const limpiarMayus = (s) => String(s || "").replace(/[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ ]+/g, " ").replace(/\s+/g, " ").trim();
+  const esTodoMayusculas = (s) => { const t = limpiarMayus(s).replace(/ /g, ""); return t.length > 1 && t === t.toUpperCase(); };
+  // Comprueba una respuesta. En modo normal se mantiene la comprobación tolerante (mayúsculas, tildes,
+  // artículos y alternativas). En modo examen solo vale el nombre científico (o el nombre, si no lo tiene)
+  // bien escrito: género con mayúscula inicial y especie en minúscula. Devuelve {ok} o {ok:false, aviso}.
+  function evaluar(c, valor, examen) {
+    const bruto = String(valor || "").trim().replace(/\s+/g, " ");
+    const dn = norm(bruto);
+    const vivo = esSerVivo(c) && !!c.cientifico;
+    if (!examen) {
+      if (aceptados(c).includes(dn)) {
+        const aviso = vivo && norm(c.cientifico) !== dn ? "En el examen hay que poner el nombre científico." : "";
+        return { ok: true, aviso };
+      }
+      return { ok: false };
+    }
+    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(/\s+/g, " ");
+    const en = norm(esperado);
+    if (dn === en) {
+      if (esTodoMayusculas(bruto)) return { ok: false, aviso: "En el examen, escribir todo en mayúsculas vale 0." };
+      if (vivo && limpiarMayus(bruto) !== limpiarMayus(esperado)) {
+        return { ok: false, aviso: "Ojo a la ortografía: el género con mayúscula inicial y la especie en minúscula." };
+      }
+      return { ok: true };
+    }
+    if (distancia(dn, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
+    if (aceptados(c).includes(dn)) return { ok: false, aviso: "En el examen hay que poner el nombre científico." };
+    if (vivo) {
+      const gp = en.split(" ")[0], gd = dn.split(" ")[0];
+      if (gp && gd === gp) return { ok: false, aviso: "Género correcto, pero la especie no." };
+    }
+    return { ok: false };
+  }
   // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
   function pistasDe(c) {
-    const articulo = { "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo" };
+    const articulo = {
+      "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo",
+      "estructura-geologica": "una estructura geológica", "espacio": "un objeto del espacio",
+      "planta": "una planta", "hongo-liquen": "un hongo o un liquen", "animal": "un animal", "histologia": "un corte histológico"
+    };
     const nombre = c.nombre.trim(), palabras = nombre.split(/\s+/);
     const inicial = "Su nombre empieza por «" + nombre.charAt(0).toUpperCase() + "»";
     const extra = [];
@@ -593,28 +676,33 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     el.className = "nota sync local";
   }
 
-  // ---------- créditos de las fotos (creditos.json: id -> {autor, licencia, enlace}) ----------
+  // ---------- créditos de las fotos (creditos.json) ----------
+  // Claves: el nombre del fichero de la foto sin extensión (p. ej. «fluorita» o «animal-x-2»); si no está,
+  // se usa el id de la muestra. Así una muestra con varias fotos puede acreditar cada una por separado.
   let CREDITOS = {};
-  function creditoDe(id) {
-    const c = CREDITOS[id];
-    if (!c) return "";
-    if (typeof c === "string") return c;
+  function claveCredito(src) {
+    return String(src || "").split("?")[0].split("/").pop().replace(/\.[^.]+$/, "");
+  }
+  function creditoDe(c, src) {
+    const c2 = CREDITOS[claveCredito(src || c.imagen)] || CREDITOS[c.id];
+    if (!c2) return "";
+    if (typeof c2 === "string") return c2;
     const partes = [];
-    if (c.enlace) {
+    if (c2.enlace) {
       const a = document.createElement("a");
-      a.href = c.enlace; a.target = "_blank"; a.rel = "noopener";
-      a.textContent = c.autor || "enlace";
+      a.href = c2.enlace; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = c2.autor || "enlace";
       partes.push(a);
-    } else if (c.autor) {
-      partes.push(document.createTextNode(c.autor));
+    } else if (c2.autor) {
+      partes.push(document.createTextNode(c2.autor));
     }
-    if (c.licencia) partes.push(document.createTextNode(" · " + c.licencia));
+    if (c2.licencia) partes.push(document.createTextNode(" · " + c2.licencia));
     return partes;
   }
-  function pintarCredito(el, c) {
+  function pintarCredito(el, c, src) {
     el.textContent = "";
     el.hidden = true;
-    const contenido = creditoDe(c.id);
+    const contenido = creditoDe(c, src);
     if (!contenido) return;
     el.appendChild(document.createTextNode("Foto: "));
     if (Array.isArray(contenido)) contenido.forEach((n) => el.appendChild(n));
@@ -640,7 +728,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (vista === "estadisticas") pintarEstadisticas();
     else if (vista === "inicio") pintarInicio();
     else if (vista === "coleccion") actualizarPips();
-    else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) { pintarEstadoMuestra(c); pintarCredito($("m-credito"), c); } }
+    else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) { pintarEstadoMuestra(c); pintarCredito($("m-credito"), c, c.imagen); } }
   }
   function pintarPips(n) {
     const s = document.createElement("span");
@@ -676,6 +764,132 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (n) t += dominadas ? "; " + dominadas + (dominadas === 1 ? " dominada." : " dominadas.") : ".";
     $("coleccion-nota").textContent = t;
     document.querySelectorAll(".tandas-botones button").forEach((b) => { b.disabled = !n; });
+    pintarExamen();
+    pintarSimulacro();
+  }
+  // Inicio: elegir de qué se examina (todo mezclado, un grupo concreto o solo la prioridad A).
+  function pintarExamen() {
+    const sel = $("examen-grupo");
+    const previo = sel.value;
+    sel.textContent = "";
+    const opt = (valor, texto) => { const o = document.createElement("option"); o.value = valor; o.textContent = texto; sel.appendChild(o); };
+    opt("", "Todo mezclado (" + tarjetas.length + ")");
+    const secciones = new Map();
+    tarjetas.forEach((c) => { const t = seccionDe(c); secciones.set(t, (secciones.get(t) || 0) + 1); });
+    Array.from(secciones.keys()).sort((a, b) => a.localeCompare(b, "es")).forEach((t) => opt("g:" + t, t + " (" + secciones.get(t) + ")"));
+    const na = tarjetas.filter((c) => c.prioridad === "A").length;
+    if (na) opt("p:A", "Solo prioridad A (" + na + ")");
+    if (Array.from(sel.options).some((o) => o.value === previo)) sel.value = previo;
+  }
+  function poolExamen() {
+    const v = $("examen-grupo").value || "";
+    if (v.slice(0, 2) === "p:") return tarjetas.filter((c) => c.prioridad === v.slice(2)).map((c) => c.id);
+    if (v.slice(0, 2) === "g:") { const g = v.slice(2); return tarjetas.filter((c) => seccionDe(c) === g).map((c) => c.id); }
+    return tarjetas.map((c) => c.id);
+  }
+
+  // ---------- simulacro de examen ----------
+  // Un objeto editable por comunidad: `n` es el número de muestras y `reparto`, el número por grupo.
+  // Cada entrada del reparto lleva un `tipo` (uno o varios de: mineral, roca, fosil, estructura-geologica,
+  // espacio, planta, hongo-liquen, animal, histologia, ser-vivo) y/o un `grupo` (filo, clase, orden o reino;
+  // una o varias formas). Una muestra entra si cumple lo que se pida. Si un grupo no tiene muestras
+  // suficientes todavía, se avisa en pantalla y se completa con lo disponible. Para añadir una comunidad, se
+  // copia una entrada con su nombre. Los datos salen de `claude/visu-total-frecuencias.md` (reparto por
+  // comunidad); no se inventan cifras.
+  const PERFILES_SIMULACRO = {
+    "Madrid": { n: 60, reparto: null },
+    "Castilla y León": { n: 50, reparto: null },
+    "Comunidad Valenciana": { n: 20, reparto: [
+      { etiqueta: "Minerales", tipo: "mineral", n: 3 },
+      { etiqueta: "Rocas", tipo: "roca", n: 3 },
+      { etiqueta: "Plantas", tipo: "planta", n: 6 },
+      { etiqueta: "Artrópodos", grupo: ["Arthropoda", "Insecta", "Arachnida", "Crustacea", "Malacostraca", "Myriapoda", "Chilopoda", "Diplopoda"], n: 3 },
+      { etiqueta: "Moluscos", grupo: ["Mollusca"], n: 1 },
+      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes", "Osteichthyes"], n: 1 },
+      { etiqueta: "Aves", grupo: ["Aves"], n: 1 },
+      { etiqueta: "Reptiles y anfibios", grupo: ["Reptilia", "Amphibia", "Reptiles", "Anfibios"], n: 2 }
+    ] },
+    "La Rioja 2021": { n: 60, reparto: [
+      { etiqueta: "Minerales", tipo: "mineral", n: 4 },
+      { etiqueta: "Rocas", tipo: "roca", n: 4 },
+      { etiqueta: "Fósiles", tipo: "fosil", n: 4 },
+      { etiqueta: "Geomorfología", tipo: "estructura-geologica", n: 4 },
+      { etiqueta: "Citología e histología", tipo: "histologia", n: 4 },
+      { etiqueta: "Flores", tipo: "planta", grupo: ["Herbáceas", "Angiospermas"], n: 4 },
+      { etiqueta: "Árboles y arbustos", tipo: "planta", grupo: ["Árboles/arbustos", "Árboles", "Arbustos", "Gimnospermas"], n: 4 },
+      { etiqueta: "Helechos", tipo: "planta", grupo: ["Helechos", "Pteridófitos", "Pteridophyta"], n: 4 },
+      { etiqueta: "Liquen", tipo: "hongo-liquen", grupo: ["Líquenes"], n: 4 },
+      { etiqueta: "Aves", grupo: ["Aves"], n: 4 },
+      { etiqueta: "Mamíferos", grupo: ["Mammalia", "Mamíferos"], n: 4 },
+      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes"], n: 4 },
+      { etiqueta: "Anfibios y reptiles", grupo: ["Amphibia", "Reptilia", "Anfibios", "Reptiles"], n: 4 },
+      { etiqueta: "Crustáceos", grupo: ["Crustacea", "Crustáceos", "Malacostraca"], n: 4 },
+      { etiqueta: "Organismos microscópicos", grupo: ["Protoctista", "Protista", "Microorganismos"], n: 4 }
+    ] },
+    "La Rioja 2025": { n: 50, reparto: [
+      { etiqueta: "Minerales y rocas", tipo: ["mineral", "roca"], n: 19 },
+      { etiqueta: "Plantas", tipo: "planta", n: 8 },
+      { etiqueta: "Animales", tipo: "animal", n: 7 },
+      { etiqueta: "Fósiles", tipo: "fosil", n: 6 },
+      { etiqueta: "Citología e histología", tipo: "histologia", n: 4 },
+      { etiqueta: "Geomorfología", tipo: "estructura-geologica", n: 4 },
+      { etiqueta: "Hongos", tipo: "hongo-liquen", n: 2 }
+    ] }
+  };
+  window.PERFILES_SIMULACRO = PERFILES_SIMULACRO;
+  function coincide(c, ent) {
+    if (ent.tipo) { const ts = [].concat(ent.tipo); if (!ts.includes(c.tipo)) return false; }
+    if (ent.grupo) {
+      const gs = [].concat(ent.grupo).map(norm);
+      const hay = [c.filo, c.grupo, c.orden, c.reino].map(norm).join(" ");
+      if (!gs.some((g) => g && hay.includes(g))) return false;
+    }
+    return true;
+  }
+  // Arma la lista del simulacro: coge n muestras por grupo (sin repetir); si a un grupo le faltan, lo apunta
+  // en `faltan` y luego completa hasta n con las que sobren.
+  function construirSimulacro(perfil) {
+    const usados = new Set();
+    const ids = [];
+    const faltan = [];
+    if (perfil.reparto) perfil.reparto.forEach((ent) => {
+      const disp = barajar(tarjetas.filter((c) => coincide(c, ent) && !usados.has(c.id)).map((c) => c.id));
+      disp.slice(0, ent.n).forEach((id) => { usados.add(id); ids.push(id); });
+      if (disp.length < ent.n) faltan.push(ent.etiqueta + " (" + disp.length + "/" + ent.n + ")");
+    });
+    const resto = barajar(tarjetas.map((c) => c.id).filter((id) => !usados.has(id)));
+    while (ids.length < perfil.n && resto.length) ids.push(resto.shift());
+    return { ids: barajar(ids), faltan };
+  }
+  function pintarSimulacro() {
+    const sel = $("sim-comunidad");
+    const previo = sel.value;
+    sel.textContent = "";
+    Object.keys(PERFILES_SIMULACRO).forEach((nombre) => {
+      const o = document.createElement("option");
+      o.value = nombre; o.textContent = nombre + " — " + PERFILES_SIMULACRO[nombre].n + " muestras";
+      sel.appendChild(o);
+    });
+    if (Array.from(sel.options).some((o) => o.value === previo)) sel.value = previo;
+    pintarSimNota();
+  }
+  function pintarSimNota() {
+    const nombre = $("sim-comunidad").value;
+    const perfil = PERFILES_SIMULACRO[nombre];
+    const nota = $("sim-nota"), boton = $("sim-empezar");
+    if (!perfil || !tarjetas.length) { nota.textContent = ""; boton.disabled = true; return; }
+    const { ids, faltan } = construirSimulacro(perfil);
+    boton.disabled = !ids.length;
+    let t = perfil.n + " muestras, sin pistas y con nota al final.";
+    if (faltan.length) t += " Todavía no hay muestras suficientes de: " + faltan.join(", ") + "; se completa con lo disponible (" + ids.length + " en total).";
+    nota.textContent = t;
+  }
+  function empezarSimulacro() {
+    const perfil = PERFILES_SIMULACRO[$("sim-comunidad").value];
+    if (!perfil) return;
+    const { ids } = construirSimulacro(perfil);
+    if (!ids.length) return;
+    empezar(ids.length, ids, "simulacro");
   }
 
   // ---------- sesión ----------
@@ -706,8 +920,8 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   function empezar(n, ids, modo) {
     if (!ids.length) return;
     ses = {
-      n, modo, pool: ids.slice(), orden: modo === "repaso" ? barajar(ids) : null, restantes: [],
-      historial: [], resultados: [], actual: null, siguiente: null,
+      n, modo, pool: ids.slice(), orden: (modo === "repaso" || modo === "simulacro") ? barajar(ids) : null, restantes: [],
+      historial: [], resultados: [], actual: null, siguiente: null, img: null,
       intentos: 0, pistas: 0, usos: [], respuestas: [], fase: "preguntar", revelada: 0
     };
     ses.actual = elegir();
@@ -716,14 +930,16 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     pintarPregunta();
     enfocarRespuesta();
   }
-  function precargar(id) { const c = porId.get(id); if (c) { const im = new Image(); im.src = c.imagen; } }
-  function ponerImagen(c, revelada) {
-    const img = $("pieza");
+  function precargar(id) { const c = porId.get(id); if (c) c.imagenes.forEach((s) => { const im = new Image(); im.src = s; }); }
+  // Varias fotos por muestra: en cada diapositiva sale una al azar (la primera es la de las miniaturas).
+  function imagenSlide(c) { return c.imagenes[Math.floor(Math.random() * c.imagenes.length)]; }
+  function ponerImagen(c, revelada, src) {
+    const img = $("pieza"), url = src || c.imagen;
     img.alt = revelada ? c.nombre : "Muestra que tienes que identificar";
     $("error-img").hidden = true;
-    if (img.getAttribute("src") !== c.imagen) {
+    if (img.getAttribute("src") !== url) {
       img.classList.remove("lista");
-      img.src = c.imagen;
+      img.src = url;
       if (img.complete && img.naturalWidth) requestAnimationFrame(() => img.classList.add("lista"));
     }
   }
@@ -735,7 +951,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     });
     $("agujeros").setAttribute("aria-label", "Intentos usados: " + ses.intentos + " de " + MAX_INTENTOS + (ses.pistas ? " (" + ses.pistas + (ses.pistas === 1 ? " con pista)" : " con pistas)") : ""));
   }
-  const puedePista = () => !!ses && ses.fase === "preguntar" && ses.pistas < MAX_PISTAS && MAX_INTENTOS - ses.intentos > 1;
+  const puedePista = () => !!ses && ses.modo !== "simulacro" && ses.fase === "preguntar" && ses.pistas < MAX_PISTAS && MAX_INTENTOS - ses.intentos > 1;
   function pintarPistas() {
     const caja = $("pistas"), lista = pistasDe(porId.get(ses.actual));
     caja.textContent = "";
@@ -751,14 +967,17 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   }
   function pintarContador() {
     const pos = ses.historial.length;
-    $("contador").innerHTML = (ses.modo === "repaso" ? "Repaso " : "") + "<b>" + pos + "</b> / " + ses.n;
+    const pre = ses.modo === "repaso" ? "Repaso " : ses.modo === "simulacro" ? "Simulacro " : "";
+    $("contador").innerHTML = pre + "<b>" + pos + "</b> / " + ses.n;
   }
   function pintarPregunta() {
     const c = porId.get(ses.actual);
     pintarContador();
+    $("pedir-pista").hidden = ses.modo === "simulacro";
     $("progreso").style.width = ((ses.historial.length - 1) / ses.n) * 100 + "%";
     app.classList.remove("con-ficha");
-    ponerImagen(c, false);
+    ses.img = imagenSlide(c);
+    ponerImagen(c, false, ses.img);
     $("ficha").hidden = true;
     $("preguntar").hidden = false;
     $("respuesta").value = "";
@@ -775,16 +994,18 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     const dado = norm(valor);
     if (!dado) { decir("Escribe un nombre antes de comprobar.", "aviso"); enfocarRespuesta(); return; }
     const c = porId.get(ses.actual);
-    if (aceptados(c).includes(dado)) { resolver(ses.intentos === 0 ? "primera" : "luego"); return; }
+    const ev = evaluar(c, valor, modoExamen);
+    if (ev.ok) { resolver(ses.intentos === 0 ? "primera" : "luego", false, ev.aviso); return; }
     ses.intentos += 1;
     ses.usos.push("fallo");
     ses.respuestas.push(valor.trim());
     const et = $("etiqueta"); et.classList.remove("agitar"); void et.offsetWidth; et.classList.add("agitar");
     pintarAgujeros();
-    if (ses.intentos >= MAX_INTENTOS) { resolver("fallada"); return; }
+    if (ses.intentos >= MAX_INTENTOS) { resolver("fallada", false, ev.aviso); return; }
     $("pedir-pista").disabled = !puedePista();
     const quedan = MAX_INTENTOS - ses.intentos;
-    decir("No es correcto. Te " + (quedan === 1 ? "queda 1 intento." : "quedan " + quedan + " intentos."), "error");
+    const cola = quedan === 1 ? "Te queda 1 intento." : "Te quedan " + quedan + " intentos.";
+    decir((ev.aviso ? ev.aviso + " " : "No es correcto. ") + cola, ev.aviso ? "aviso" : "error");
     $("respuesta").select();
   }
   function pedirPista() {
@@ -809,9 +1030,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (v) ses.respuestas.push(v);
     resolver("fallada", true);
   }
-  function resolver(resultado, rendido) {
+  function resolver(resultado, rendido, aviso) {
     const id = ses.actual;
-    const r = { id, resultado, intentos: ses.intentos, pistas: ses.pistas, respuestas: ses.respuestas.slice(), rendido: !!rendido };
+    const r = { id, resultado, intentos: ses.intentos, pistas: ses.pistas, respuestas: ses.respuestas.slice(), rendido: !!rendido, aviso: aviso || "" };
     ses.resultados.push(r);
     registrar(id, resultado);
     ses.fase = "ficha";
@@ -839,9 +1060,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     const notas = [];
     if (resp.length) notas.push("Escribiste " + resp.map((x) => "«" + x + "»").join(", ") + ".");
     if (r.pistas) notas.push(r.pistas === 1 ? "Pediste 1 pista." : "Pediste " + r.pistas + " pistas.");
+    if (r.aviso) notas.push(r.aviso);
     $("f-respuestas").hidden = !notas.length;
     $("f-respuestas").textContent = notas.join(" ");
-    pintarCredito($("f-credito"), c);
+    pintarCredito($("f-credito"), c, ses.img);
     pintarDatos($("f-datos"), c);
     const nv = $("f-nivel");
     nv.textContent = "";
@@ -851,7 +1073,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     $("preguntar").hidden = true;
     $("ficha").hidden = false;
     app.classList.add("con-ficha");
-    ponerImagen(c, true);
+    ponerImagen(c, true, ses.img);
     $("progreso").style.width = (ses.historial.length / ses.n) * 100 + "%";
     $("respuesta").blur();
     $("siguiente").focus({ preventScroll: true });
@@ -883,11 +1105,18 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   function pintarResumen() {
     const res = ses.resultados;
     const cuenta = (k) => res.filter((r) => r.resultado === k).length;
-    $("r-titulo").textContent = ses.modo === "repaso" ? "Repaso terminado" : "Sesión terminada";
+    $("r-titulo").textContent = ses.modo === "repaso" ? "Repaso terminado" : ses.modo === "simulacro" ? "Simulacro terminado" : "Sesión terminada";
     $("r-sub").textContent = res.length === 1 ? "1 diapositiva respondida." : res.length + " diapositivas respondidas.";
     $("r-primera").textContent = cuenta("primera");
     $("r-luego").textContent = cuenta("luego");
     $("r-falladas").textContent = cuenta("fallada");
+    const notaEl = $("r-nota");
+    if (ses.modo === "simulacro" && res.length) {
+      const aciertos = cuenta("primera");
+      const nota = (aciertos / res.length) * 10;
+      notaEl.textContent = "Nota del simulacro: " + nota.toFixed(1).replace(".", ",") + " / 10 (" + aciertos + " de " + res.length + " a la primera).";
+      notaEl.hidden = false;
+    } else { notaEl.hidden = true; }
     const porRepasar = [], detalle = new Map();
     res.forEach((r) => {
       if (r.resultado === "primera") return;
@@ -983,44 +1212,97 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const enumerar = (a) => (a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " y " + a[a.length - 1]);
 
   // ---------- la colección: todas las muestras, por grupos, con su ficha ----------
-  const GRUPOS = [
-    ["ignea", "Rocas ígneas"], ["sedimentaria", "Rocas sedimentarias"], ["metamorfica", "Rocas metamórficas"], ["roca", "Otras rocas"],
-    ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"], ["otra", "Otras muestras"]
+  // Sección de la colección: los tipos con reino/grupo/orden se agrupan por «reino · grupo · orden/familia»
+  // (en orden alfabético); los geológicos, por su tipo (las rocas, por su origen).
+  const GEO_TITULO = {
+    "mineral": "Minerales", "fosil": "Fósiles", "estructura-geologica": "Estructuras geológicas", "espacio": "Espacio",
+    "ser-vivo": "Seres vivos", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes", "animal": "Animales", "histologia": "Histología"
+  };
+  const ROCA_TITULO = { ignea: "Rocas ígneas", sedimentaria: "Rocas sedimentarias", metamorfica: "Rocas metamórficas", roca: "Otras rocas" };
+  function seccionDe(c) {
+    const niveles = [c.reino, c.filo, c.orden].filter(Boolean);
+    if (niveles.length) return niveles.join(" · ");
+    if (c.tipo === "roca") return ROCA_TITULO[c.grupo] || "Otras rocas";
+    return GEO_TITULO[c.tipo] || "Otras muestras";
+  }
+  const FILTROS = [
+    ["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"],
+    ["estructura-geologica", "Estructuras"], ["espacio", "Espacio"], ["planta", "Plantas"],
+    ["hongo-liquen", "Hongos y líquenes"], ["animal", "Animales"], ["histologia", "Histología"], ["ser-vivo", "Seres vivos"]
   ];
-  const FILTROS = [["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"], ["ser-vivo", "Seres vivos"]];
-  const NOMBRES_TIPO = [["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"], ["ser-vivo", "ser vivo", "seres vivos"]];
-  const col = { tipo: "", q: "", lista: [], pos: 0, scroll: 0 };
+  const NOMBRES_TIPO = [
+    ["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"],
+    ["estructura-geologica", "estructura geológica", "estructuras geológicas"], ["espacio", "objeto del espacio", "objetos del espacio"],
+    ["planta", "planta", "plantas"], ["hongo-liquen", "hongo o liquen", "hongos y líquenes"],
+    ["animal", "animal", "animales"], ["histologia", "corte histológico", "cortes histológicos"], ["ser-vivo", "ser vivo", "seres vivos"]
+  ];
+  const col = { tipo: "", prioridad: "", filo: "", comunidad: "", q: "", lista: [], pos: 0, scroll: 0 };
   const cuantas = (tipo) => tarjetas.filter((c) => c.tipo === tipo).length;
+  function nuevaFila(caja, etiqueta) {
+    const fila = document.createElement("div"); fila.className = "filtro-fila";
+    const et = document.createElement("span"); et.className = "filtro-etiqueta"; et.textContent = etiqueta;
+    fila.appendChild(et); caja.appendChild(fila); return fila;
+  }
+  function nuevoChip(fila, campo, valor, nombre, k, activo, tipo) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip";
+    b.dataset.filtro = campo; b.dataset.valor = valor;
+    if (tipo) b.dataset.tipo = valor;
+    b.setAttribute("aria-pressed", String(activo));
+    b.textContent = nombre;
+    const s = document.createElement("span"); s.textContent = k; b.appendChild(s);
+    fila.appendChild(b);
+  }
   function abrirColeccion() {
-    col.tipo = ""; col.q = ""; $("c-buscar").value = "";
+    col.tipo = ""; col.prioridad = ""; col.filo = ""; col.comunidad = ""; col.q = ""; $("c-buscar").value = "";
     const n = tarjetas.length;
     const partes = NOMBRES_TIPO.map(([t, uno, varios]) => { const k = cuantas(t); return k ? k + " " + (k === 1 ? uno : varios) : ""; }).filter(Boolean);
     $("c-nota").textContent = !n ? "Todavía no hay muestras en la colección."
       : n + (n === 1 ? " muestra" : " muestras") + (partes.length ? ": " + enumerar(partes) : "") + ". Toca una para ver su ficha.";
     const caja = $("c-filtros");
     caja.textContent = "";
+    const fTipo = nuevaFila(caja, "Colección");
     FILTROS.forEach(([tipo, nombre]) => {
       const k = tipo ? cuantas(tipo) : n;
       if (tipo && !k) return;
-      const b = document.createElement("button");
-      b.type = "button"; b.className = "chip"; b.dataset.tipo = tipo;
-      b.setAttribute("aria-pressed", String(tipo === col.tipo));
-      b.textContent = nombre;
-      const s = document.createElement("span"); s.textContent = k; b.appendChild(s);
-      caja.appendChild(b);
+      nuevoChip(fTipo, "tipo", tipo, nombre, k, tipo === col.tipo, true);
     });
+    const prios = ["A", "B", "C"].filter((p) => tarjetas.some((c) => c.prioridad === p));
+    if (prios.length) {
+      const f = nuevaFila(caja, "Prioridad");
+      nuevoChip(f, "prioridad", "", "Todas", n, col.prioridad === "", false);
+      prios.forEach((p) => nuevoChip(f, "prioridad", p, "Prioridad " + p, tarjetas.filter((c) => c.prioridad === p).length, p === col.prioridad, false));
+    }
+    const filos = Array.from(new Set(tarjetas.map((c) => c.filo).filter(Boolean))).sort((a, b) => a.localeCompare(b, "es"));
+    if (filos.length) {
+      const f = nuevaFila(caja, "Grupo");
+      nuevoChip(f, "filo", "", "Todos", n, col.filo === "", false);
+      filos.forEach((g) => nuevoChip(f, "filo", g, g, tarjetas.filter((c) => c.filo === g).length, g === col.filo, false));
+    }
+    const coms = Array.from(new Set(tarjetas.flatMap((c) => c.comunidades))).sort((a, b) => a.localeCompare(b, "es"));
+    if (coms.length) {
+      const f = nuevaFila(caja, "Comunidad");
+      nuevoChip(f, "comunidad", "", "Todas", n, col.comunidad === "", false);
+      coms.forEach((g) => nuevoChip(f, "comunidad", g, g, tarjetas.filter((c) => c.comunidades.includes(g)).length, g === col.comunidad, false));
+    }
     pintarGrupos();
     mostrar("coleccion", "c-titulo");
   }
   function pintarGrupos() {
     const q = norm(col.q);
-    const visibles = tarjetas.filter((c) => (!col.tipo || c.tipo === col.tipo) && (!q || [c.nombre].concat(c.alternativas).some((x) => norm(x).includes(q))));
+    const visibles = tarjetas.filter((c) =>
+      (!col.tipo || c.tipo === col.tipo) &&
+      (!col.prioridad || c.prioridad === col.prioridad) &&
+      (!col.filo || c.filo === col.filo) &&
+      (!col.comunidad || c.comunidades.includes(col.comunidad)) &&
+      (!q || [c.nombre].concat(c.alternativas).some((x) => norm(x).includes(q))));
     const cont = $("c-grupos");
     cont.textContent = "";
     col.lista = [];
-    GRUPOS.forEach(([clave, titulo]) => {
-      const items = visibles.filter((c) => c.grupo === clave).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
-      if (!items.length) return;
+    const porSeccion = new Map();
+    visibles.forEach((c) => { const t = seccionDe(c); if (!porSeccion.has(t)) porSeccion.set(t, []); porSeccion.get(t).push(c); });
+    Array.from(porSeccion.keys()).sort((a, b) => a.localeCompare(b, "es")).forEach((titulo) => {
+      const items = porSeccion.get(titulo).slice().sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
       const sec = document.createElement("section"); sec.className = "grupo";
       const h = document.createElement("h3"); h.className = "grupo-titulo"; h.textContent = titulo;
       const s = document.createElement("span"); s.textContent = items.length; h.appendChild(s);
@@ -1067,10 +1349,12 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     $("m-coleccion").textContent = c.tipo ? TIPOS[c.tipo].coleccion : (DECK.titulo || "Colección");
     $("m-inv").textContent = "Inv. " + String(c.inv).padStart(3, "0");
     $("m-nombre").textContent = c.nombre;
+    $("m-cientifico").hidden = !c.cientifico;
+    $("m-cientifico").textContent = c.cientifico ? "Nombre científico: " + c.cientifico + "." : "";
     const otros = otrosNombres(c);
     $("m-alternativas").hidden = !otros.length;
     $("m-alternativas").textContent = otros.length ? "Otros nombres: " + enumerar(otros) + "." : "";
-    pintarCredito($("m-credito"), c);
+    pintarCredito($("m-credito"), c, c.imagen);
     pintarDatos($("m-datos"), c);
     pintarEstadoMuestra(c);
     $("m-anterior").disabled = $("m-siguiente").disabled = col.lista.length < 2;
@@ -1232,8 +1516,11 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   }
 
   // ---------- eventos ----------
-  document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, tarjetas.map((c) => c.id), "normal")));
+  document.querySelectorAll(".tandas-botones button").forEach((b) => b.addEventListener("click", () => empezar(+b.dataset.n, poolExamen(), "normal")));
   $("ir-estadisticas").addEventListener("click", abrirEstadisticas);
+  $("modo-examen").addEventListener("change", () => { modoExamen = $("modo-examen").checked; });
+  $("sim-comunidad").addEventListener("change", pintarSimNota);
+  $("sim-empezar").addEventListener("click", empezarSimulacro);
   $("preguntar").addEventListener("submit", comprobar);
   $("respuesta").addEventListener("input", () => { if ($("mensaje").classList.contains("aviso")) decir(""); });
   $("nolose").addEventListener("click", noLoSe);
@@ -1246,8 +1533,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   $("c-filtros").addEventListener("click", (e) => {
     const b = e.target.closest(".chip");
     if (!b) return;
-    col.tipo = b.dataset.tipo;
-    document.querySelectorAll("#c-filtros .chip").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const campo = b.dataset.filtro || "tipo";
+    col[campo] = b.dataset.valor;
+    document.querySelectorAll("#c-filtros .chip[data-filtro=\"" + campo + "\"]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     pintarGrupos();
   });
   $("c-buscar").addEventListener("input", () => { col.q = $("c-buscar").value; pintarGrupos(); });
