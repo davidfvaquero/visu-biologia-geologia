@@ -4,7 +4,7 @@
     "tipo": "animal",
     "imagenes": ["img/vanellus-vanellus.webp", "img/vanellus-vanellus-1.webp"],
     "nombre": "Vanellus vanellus",
-    "alternativas": ["Avefría", "Avefría europea", "Avetorillo"],
+    "alternativas": ["Avefría", "Avefría europea"],
     "prioridad": "A",
     "comunidades": ["Cantabria", "Castilla y León"],
     "reino": "Animalia",
@@ -43,7 +43,7 @@
     "info": [
       "Ave paseriforme de la familia Troglodytidae, orden Passeriformes.",
       "Cuerpo diminuto (9–10 cm), pardo rojizo con barrado fino en alas, cola y flancos; cola muy corta, mantenida erecta; pico fino y ligeramente curvado; lista superciliar pálida tenue.",
-      "Bosques caducifolios, riberas, setos, jardines, matorrales; desde el nivel del mar hasta alta montaña; toda la Península, Baleares y Canarias (subespecie endémica).",
+      "Bosques caducifolios, riberas, setos, jardines, matorrales; desde el nivel del mar hasta alta montaña; toda la Península y Baleares; ausente de Canarias; en España, subespecies troglodytes y kabylorum.",
       "Insectívora activa (arañas, insectos, larvas); muy territorial; canto explosivo y complejo, audible a gran distancia; nido esférico de musgo y hojas en cavidades; 5-8 huevos; 2 puestas.",
       "El reyezuelo (Regulus) es aún menor, tiene lista superciliar marcada y lista coronal amarilla/naranja; el acentor (Prunella) es mayor, grisáceo y pico más robusto.",
       "Ave común y sedentaria; indicadora de estructura de sotobosque; muy vulnerable a inviernos crudos; protegida por Directiva Aves."
@@ -68,7 +68,7 @@
     "info": [
       "Ave caradriforme de la familia Alcidae, orden Charadriiformes.",
       "Pico grande, comprimido lateralmente, con estrías rojas, amarillas y azul grisáceo (en época nupcial); cara blanca; partes superiores negras y ventrales blancas; patas naranjas; alas cortas para zambullida.",
-      "Acantilados e islas costeras del Atlántico norte; en España, colonias en costas gallegas (Cíes, Sisargas, Ría de Arousa) y cantábricas; inverna en alta mar.",
+      "Acantilados e islas costeras del Atlántico norte; en España es visitante no reproductor, sobre todo invernante en alta mar y en paso.",
       "Piscívora (lanzas, sardinas, caballas); zambulle hasta 60 m; lleva múltiples presas en el pico gracias a la lengua espinosa y el paladar rugoso; nido en grietas y madrigueras; 1 huevo.",
       "El arao común (Uria aalge) tiene pico fino y recto, carece de colorido facial; el alca (Alca torda) tiene pico robusto con línea blanca transversal; los pingüinos (Spheniscidae) son del hemisferio sur.",
       "Especie emblemática de acantilados atlánticos; vulnerable a contaminación por hidrocarburos, captura accidental y cambio climático (desplazamiento de lanzas); Annex I Directiva Aves."

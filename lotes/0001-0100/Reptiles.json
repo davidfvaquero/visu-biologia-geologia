@@ -13,15 +13,15 @@
     "cientifico": "Chalcides bedriagai",
     "pistas": [
       "Reptil de cuerpo alargado, patas muy cortas y escamas lisas brillantes: fíjate en el dorso cobrizo con franjas oscuras.",
-      "Vive en zonas húmedas con cobertura vegetal densa; se mueve como una serpiente entre la hojarasca."
+      "Vive en biotopos variados con sustrato suelto, hojarasca o piedras; se mueve como una serpiente."
     ],
     "info": [
       "Reptil escamoso de la familia Scincidae, orden Squamata.",
       "Cuerpo cilíndrico y alargado, extremidades muy reducidas (4-5 dedos); escamas lisas, brillantes, dorsales cobrizas con 2-4 franjas longitudinales oscuras; vientre claro.",
-      "Zonas húmedas de clima atlántico: prados, brezales, bordes de bosque, dunas fijadas; noroeste ibérico (Galicia, Asturias, Cantabria, País Vasco).",
+      "Endemismo ibérico extendido por la Península salvo la franja septentrional; prados, matorrales, dunas y sustratos sueltos con hojarasca o piedras.",
       "Fosorial y criptico; se desplaza serpentear entre la vegetación; se alimenta de pequeños invertebrados; ovovivíparo (2-8 crías).",
       "El lución ibérico (Chalcides striatus) tiene franjas más finas y vive en zonas más secas y mediterráneas; la culebra lisa (Coronella) carece de patas y tiene escamas quilladas.",
-      "Endémica del noroeste ibérico; sensible a la fragmentación de hábitat y a la intensificación agrícola; Annex IV Directiva Hábitats."
+      "Endémica de la Península Ibérica; sensible a la fragmentación de hábitat y a la intensificación agrícola; Annex IV Directiva Hábitats."
     ]
   },
   {
@@ -37,12 +37,12 @@
     "orden": "Squamata",
     "cientifico": "Lacerta schreiberi",
     "pistas": [
-      "Reptil robusto, verde brillante con manchas negras; cabeza ancha y ojos claros; garganta azul en celo.",
+      "Reptil robusto, verde brillante con manchas negras; cabeza ancha y ojos claros; en celo luce azul intenso.",
       "Vive en zonas de montaña con agua y vegetación densa; macho desarrolla coloración azul intensa en época reproductiva."
     ],
     "info": [
       "Reptil escamoso de la familia Lacertidae, orden Squamata.",
-      "Cuerpo robusto, verde brillante con manchas o retículo negro; macho con garganta y laterales azul intenso en época reproductiva; cola larga; escamas dorsales quilladas.",
+      "Cuerpo robusto, verde brillante con manchas o retículo negro; en celo el macho presenta la cabeza de azul intenso (garganta y mejillas); cola larga; escamas dorsales quilladas.",
       "Zonas de montaña húmeda (600–2000 m): prados, brezales, roquedos cerca de agua; Sistema Central, Montes de León, Cantábrica occidental, Galicia.",
       "Diurno, termorregulador; se alimenta de invertebrados y pequeños vertebrados; ovíparo (4-22 huevos); hiberna en grietas rocosas.",
       "El lagarto ocelado (Timon lepidus) es mayor, tiene ocelos azules en los flancos y vive en zonas más bajas y secas; el lagarto verde (Lacerta viridis) carece de garganta azul y vive al este de su área.",
@@ -50,27 +50,27 @@
     ]
   },
   {
-    "id": "natrix-natrix",
+    "id": "natrix-astreptophora",
     "tipo": "animal",
-    "imagenes": ["img/natrix-natrix.webp", "img/natrix-natrix-1.webp"],
-    "nombre": "Natrix natrix",
-    "alternativas": ["Culebra de collar", "Culebra de agua", "Collar snake"],
+    "imagenes": ["img/natrix-astreptophora.webp", "img/natrix-astreptophora-1.webp"],
+    "nombre": "Natrix astreptophora",
+    "alternativas": ["Culebra de collar", "Natrix natrix", "Culebra de agua", "Collar snake"],
     "prioridad": "A",
     "comunidades": ["Asturias", "Galicia"],
     "reino": "Animalia",
     "grupo": "Reptilia",
     "orden": "Squamata",
-    "cientifico": "Natrix natrix",
+    "cientifico": "Natrix astreptophora",
     "pistas": [
-      "Serpiente grisácea o parda con marca nucal amarilla o naranja característica; pupilas redondas.",
+      "Serpiente grisácea o parda con marca nucal clara, a menudo ausente; pupilas redondas.",
       "Muy ligada al medio acuático; nada y bucea bien; finge la muerte y expulsa mal olor si amenazada."
     ],
     "info": [
       "Reptil escamoso de la familia Natricidae (antes Colubridae), orden Squamata.",
       "Cuerpo gris, pardo u oliva con manchas laterales alternas; collar nucal amarillo/naranja/blanco (a veces ausente); pupilas redondas; escamas quilladas.",
-      "Orillas de ríos, lagunas, humedales, prados húmedos; gran parte de la Península salvo sureste árido; hasta 2500 m.",
+      "Península Ibérica, sur de Francia y noroeste de África; orillas de ríos, lagunas, humedales y prados húmedos; hasta 2500 m.",
       "Semacuática, excelente nadadora; se alimenta de anfibios (ranas, renacuajos), peces y lombrices; ovípara (10-40 huevos en montones de vegetación); hiberna en grupo.",
-      "La culebra viperina (Natrix maura) tiene patrón en zigzag dorsal y vive en aguas más mediterráneas; la víbora (Vipera) tiene pupila vertical, cabeza triangular y escamas quilladas más marcadas.",
+      "La culebra viperina (Natrix maura) tiene patrón en zigzag dorsal y vive en aguas más mediterráneas; la víbora (Vipera) tiene pupila vertical, cabeza triangular y escamas quilladas más marcadas. Antes se citaba como Natrix natrix, hoy separada como especie ibérica.",
       "Común y ampliamente distribuida; indicadora de calidad de humedales; protegida por Convenio de Berna y legislación nacional."
     ]
   },

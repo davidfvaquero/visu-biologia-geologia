@@ -2,15 +2,15 @@
 
 ## Histología (6 muestras)
 
-### 1. sangre-extendido
-- **Nombre**: Extendido de sangre
+### 1. tejido-pancreatico
+- **Nombre**: Tejido pancreático
 - **Prioridad**: B
 - **Comunidades**: Castilla y León
 - **Fotos**:
-  - sangre-extendido-1.webp — Tina Carvalho, Public Domain, https://cellimagelibrary.org/images/221
-  - sangre-extendido-2.webp — CDC/Dr. Lillian V. Holdeman, Public Domain, https://wwwn.cdc.gov/phil/Details.aspx?pid=29045
-- **Fuentes ficha**: Encargo (apartado 5), conocimientos estándar de histología
-- **Dudas**: Las fotos son SEM (eritrocitos) y frotis sanguíneo CDC, no frotis Giemsa típico de examen
+  - tejido-pancreatico-1.webp — Organização Morfofuncional e Desenvolvimento Humano, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:L%C3%A2mina_de_p%C3%A2ncreas_40x.png
+  - tejido-pancreatico-2.webp — Alaa (علاء), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg
+- **Fuentes ficha**: Fila `tejido-pancreático` de visu-total-lista.md (Histología, B, Castilla y León), conocimientos estándar de histología
+- **Dudas**: Sustituye a `sangre-extendido`, que no tenía fila en visu-total-lista.md (solo aparecía como ejemplo en visu-formato-lote.md). Ambas fotos son microscopía óptica H&E real, no TEM/SEM.
 
 ### 2. musculo-estriado
 - **Nombre**: Músculo estriado esquelético
@@ -78,10 +78,10 @@
 - **Prioridad**: B
 - **Comunidades**: Galicia
 - **Fotos**:
-  - spirulina-sp-1.webp — Thomas Gyselinck, CC BY, https://www.inaturalist.org/photos/743792779
-  - spirulina-sp-2.webp — petitcrabe, CC BY, https://www.inaturalist.org/photos/730414019
-- **Fuentes ficha**: Encargo (apartado 5), iNaturalist observations, conocimientos estándar de microbiología
-- **Dudas**: Fotos muy pequeñas (origen iNaturalist con resolución limitada); spirulina-sp-2 solo 500x232 px
+  - spirulina-sp-1.webp — MaCameron, CC0 1.0, https://commons.wikimedia.org/wiki/File:Arthrospira_platensis.jpg
+  - spirulina-sp-2.webp — Kristian Peters, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Spirulina_subsalsa.jpeg
+- **Fuentes ficha**: Encargo (apartado 5), conocimientos estándar de microbiología
+- **Dudas**: Sustituidas las fotos de iNaturalist (238x296 y 500x232 px) por micrografías de Commons a 800 px de lado mayor; spirulina-sp-1 es Arthrospira platensis (ex Spirulina platensis), coherente con la alternativa «Arthrospira» de la ficha
 
 ### 9. vorticella-sp
 - **Nombre**: Vorticella sp.
@@ -91,18 +91,17 @@
   - vorticella-sp-1.webp — Ghostomelon, CC BY, https://www.inaturalist.org/photos/685776476
   - vorticella-sp-2.webp — Ghostomelon, CC BY, https://www.inaturalist.org/photos/685776498
 - **Fuentes ficha**: Encargo (apartado 5), iNaturalist observations, conocimientos estándar de protistología
-- **Dudas**: Imágenes son microscopia óptica de campo claro/contraste de fase, buena calidad
+- **Dudas**: Imágenes son microscopia óptica; re-depuradas a ~800 px desde los originales de iNaturalist (2048 px) el 2026-12-08. El fondo negro es el viñeteado del campo del microscopio, no un rótulo.
 
 ### 10. clostridium-tetani
 - **Nombre**: Clostridium tetani
 - **Prioridad**: B
 - **Comunidades**: Galicia
 - **Fotos**:
-  - clostridium-tetani-1.webp — CDC/Dr. Lillian V. Holdeman, Public Domain, https://wwwn.cdc.gov/phil/Details.aspx?pid=29045
-  - clostridium-tetani-2.webp — CDC/Dr. Holdeman, Public Domain, https://wwwn.cdc.gov/phil/Details.aspx?pid=12056
-  - clostridium-tetani-3.webp — CDC, Public Domain, https://wwwn.cdc.gov/phil/Details.aspx?pid=14348
+  - clostridium-tetani-1.webp — CDC/Dr. Lillian V. Holdeman, Public Domain, https://phil.cdc.gov/Details.aspx?pid=29045
+  - clostridium-tetani-2.webp — CDC/Dr. L. V. Holdeman, Public Domain, https://phil.cdc.gov/Details.aspx?pid=12056
 - **Fuentes ficha**: Encargo (apartado 5), CDC PHIL descriptions, conocimientos estándar de microbiología
-- **Dudas**: Fotos son PHIL low-res (lores), no alta resolución; clostridium-tetani-1 muy pequeña (221x182 px)
+- **Dudas**: Reemplazadas las tres fotos pequeñas (221x182, 471x511 y 538x529) por las versiones lores completas de PHIL a 700 px de lado mayor; el máximo disponible con licencia permitida es 700 px (PHIL solo publica lores de 700 px y no hay alternativas libres mayores), así que se documenta el límite en vez de descartar la muestra. Se descartó la tercera foto (ilustración litográfica PHIL 14348, no micrografía)
 
 ### 11. virus-bacteriofago
 - **Nombre**: Bacteriófago (fago T4)
@@ -110,21 +109,21 @@
 - **Comunidades**: Galicia
 - **Fotos**:
   - virus-bacteriofago-1.webp — Louisa Howard / Dartmouth EM Facility, Public Domain, https://cellimagelibrary.org/images/41124
-  - virus-bacteriofago-2.webp — Willy W. Wong / Dartmouth EM Facility, Public Domain, https://cellimagelibrary.org/images/41122
+  - virus-bacteriofago-2.webp — Terry J. McGenity, Amare Gessesse, John E. Hallsworth et al., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Escherichia_coli_with_phages.jpg
 - **Fuentes ficha**: Encargo (apartado 5), CIL descriptions, conocimientos estándar de virología
-- **Dudas**: Imágenes son TEM (ultraestructura), no microscopia óptica; virus-bacteriofago-2 es alargado (572x187 px)
+- **Dudas**: Sustituida la foto alargada de 572x187 por una SEM de fagos sobre Escherichia coli a 800 px de lado mayor; ahora ambas fotos son microscopía electrónica real
 
 ---
 
 ## Resumen general
 - **Total muestras**: 11 (6 Histología + 5 Microorganismos)
-- **Total fotos**: 25
+- **Total fotos**: 24
 - **Muestras con 1 sola foto**: 1 (epitelio-pseudoestratificado)
-- **Muestras con 3 fotos**: 1 (clostridium-tetani)
-- **Descartes**: Ninguno (todas las fotos procesadas pasaron validación)
+- **Muestras con 3 fotos**: 0
+- **Descartes**: sangre-extendido (sin fila en visu-total-lista.md) y la tercera foto de clostridium-tetani (ilustración, no micrografía)
 - **Dudas principales**:
   1. La mayoría de imágenes de histología son TEM/SEM (ultraestructura), no microscopia óptica H&E/Giemsa típica de examen
-  2. Imágenes de microorganismos: E. coli son macrofotos de cultivo, Spirulina son fotos iNaturalist de baja resolución
+  2. Imágenes de microorganismos: Spirulina y fago T4 se reemplazaron por micrografías de Commons a 800 px; C. tetani queda a 700 px (límite de PHIL)
   3. Imágenes CDC PHIL son low-res (lores), no alta resolución
   4. hepatocito-2 reducido a 780px para cumplir límite de 90 KB
 - **Notas**: No hay muestras de prioridad A en Histología ni Microorganismos (todas son B según visu-total-lista.md); se completó con las B más frecuentes de esos grupos (todas tienen Veces=1)
@@ -170,8 +169,8 @@
 - **Fotos**:
   - briza-minor-1.webp — mjpapay, CC BY, https://www.inaturalist.org/observations/160771224
   - briza-minor-2.webp — Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Briza_minor_kz01.jpg
-- **Fuentes ficha**: Flora Iberica / Wikipedia (Briza minor); GBIF — distribución corregida (2026-12-08): «dispersa por gran parte de la Península Ibérica, aunque falta en amplias zonas del norte y el este, y en las islas mayores de las Baleares» (revisión de *Briza* para Flora Iberica, Collectanea Botanica; Herbari Virtual del Mediterrani Occidental: Alacant, Barcelona, Castelló, Girona, Tarragona, València e Illes Balears)
-- **Dudas**: Ninguna.
+- **Fuentes ficha**: Flora Iberica / Wikipedia (Briza minor); GBIF. Distribución: solo lo aceptado por ambas fuentes («herbazales y pastizales secos; distribución dispersa en la Península Ibérica»). **Discrepancia Baleares (2026-12-08)**: Flora Iberica (revisión de *Briza* en Collectanea Botanica) la da ausente en las islas mayores, mientras Herbari Virtual del Mediterrani Occidental y GBIF la citan en Mallorca; por decisión del orquestador no se afirma presencia ni ausencia en Baleares.
+- **Dudas**: Discrepancia de fuentes sobre Baleares, resuelta omitiendo la mención (ver arriba).
 
 ### 5. Ceterach officinarum
 - **ID**: ceterach-officinarum | **Tipo**: planta
@@ -191,7 +190,7 @@
   - cymbalaria-muralis-1.webp — Luis Miguel Bugallo Sánchez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cymbalaria_muralis_2026._Santiago_de_Compostela._Galiza.jpg
   - cymbalaria-muralis-2.webp — Robert Flogaus-Faust, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cymbalaria_muralis_RF.jpg
 - **Fuentes ficha**: Wikipedia (Cymbalaria muralis); GBIF
-- **Dudas**: Ninguna.
+- **Dudas**: cymbalaria-muralis-1 re-depurada a 800 px desde el original de Commons (2026-12-08), con un suavizado mínimo para caber en ~80 KB; sin recortes que afecten a la planta.
 
 ### 7. Dictyota dichotoma
 - **ID**: dictyota-dichotoma | **Tipo**: planta
@@ -423,7 +422,7 @@
   - goethita-2.webp — Chris857, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Goethite_(A.E._Seaman_Mineral_Museum).jpg
   - goethita-3.webp — Didier Descouens, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Goethite_canada.jpg
 - **Fuentes ficha**: Wikipedia (Goethite); Mindat
-- **Dudas**: ninguna.
+- **Dudas**: goethita-1 re-depurada desde el original de Commons (2026-12-08; queda a 626 px porque el espécimen ocupa solo esa parte del encuadre). goethita-3 era de 482 px y se amplió a 800 px desde la miniatura de 1280 px de Commons (el original no se pudo bajar: 429 de Wikimedia); se acepta por su nitidez. Sin monedas, rótulos ni marcas.
 
 ### G10. pirolusita
 - **ID**: pirolusita | **Tipo**: mineral
@@ -467,7 +466,7 @@
   - cumulo-2.webp — ESA/Hubble & NASA, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg
   - cumulo-3.webp — NASA/Hubble Heritage Team, Public domain, https://commons.wikimedia.org/wiki/File:A_Swarm_of_Ancient_Stars_-_GPN-2000-000930.jpg
 - **Fuentes ficha**: Wikipedia (Cúmulo globular); ESA/Hubble
-- **Dudas**: **nombre genérico** «cúmulo» de la lista; se ha titulado «Cúmulo globular» (las fotos son de cúmulos globulares). Se bajaron a 500–620 px porque las imágenes de campo de estrellas no bajaban de 90 KB a 800 px.
+- **Dudas**: **nombre genérico** «cúmulo» de la lista; se ha titulado «Cúmulo globular» (las fotos son de cúmulos globulares). Re-depuradas el 2026-12-08 a ~720–740 px y ~75 KB desde los originales de Commons, con un suavizado leve (el ruido de campo de estrellas no cabía en 90 KB a 800 px) y recortando el crédito impreso del borde inferior.
 
 ### G14. spirograptus
 - **ID**: spirograptus | **Tipo**: fosil
@@ -563,7 +562,7 @@ Nota: la lista `visu-total-lista.md` da 9 muestras de prioridad A en estos cuatr
   - squilla-mantis-1.webp — desconocido, Public domain, https://commons.wikimedia.org/wiki/File:Squilla_mantis.jpg
   - squilla-mantis-2.webp — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Squilla_mantis_-_Naturmuseum_Senckenberg_-_DSC02132.JPG
 - **Fuentes ficha**: WoRMS; Wikipedia (Squilla mantis)
-- **Dudas**: squilla-mantis-1 es dominio público con autor desconocido en Commons; squilla-mantis-2 es un ejemplar de museo. Se descartó una foto de un montón de galeras de mercado.
+- **Dudas**: squilla-mantis-1 es dominio público con autor desconocido en Commons; squilla-mantis-2 es un ejemplar de museo. Se descartó una foto de un montón de galeras de mercado. squilla-mantis-1 (600×500) procede de un original pequeño y nítido: se acepta tal cual (2026-12-08).
 
 ### 8. buthus-occitanus
 - **ID**: buthus-occitanus | **Tipo**: animal
@@ -677,7 +676,7 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
   - sardina-pilchardus.webp — Etrusko25, Public domain, https://commons.wikimedia.org/wiki/File:Sardina_pilchardus.jpg
   - sardina-pilchardus-1.webp — Togabi, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG
 - **Fuentes ficha**: FishBase (Sardina pilchardus); Wikipedia (Sardina pilchardus); GBIF
-- **Dudas**: Ninguna.
+- **Dudas**: sardina-pilchardus-1 (640×480) procede de un original pequeño y nítido de Commons: se acepta tal cual (2026-12-08).
 
 ### 2. Scyliorhinus canicula
 - **ID**: scyliorhinus-canicula | **Tipo**: animal
@@ -708,14 +707,14 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Dudas**: **Solo 1 foto**: se descartaron otras fotos de Commons por límite 429.
 
 ### 5. Triturus marmoratus
-- **ID**: tritus-marmoratus | **Tipo**: animal
+- **ID**: triturus-marmoratus | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Castilla y León, Galicia
 - **Fotos**:
-  - tritus-marmoratus.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus.JPG
-  - tritus-marmoratus-1.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG
+  - triturus-marmoratus.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus.JPG
+  - triturus-marmoratus-1.webp — Eduard Solà, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG
 - **Fuentes ficha**: Wikipedia (Triturus marmoratus); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
-- **Dudas**: Ninguna.
+- **Dudas**: ID corregido de `tritus-marmoratus` al canónico `triturus-marmoratus` de visu-total-lista.md (se renombraron fotos y créditos). Distribución corregida: mitad norte peninsular y suroeste de Francia (no «casi endémico del noroeste ibérico»).
 
 ### 6. Chioglossa lusitanica
 - **ID**: chioglossa-lusitanica | **Tipo**: animal
@@ -747,15 +746,15 @@ Nota: la lista `visu-total-lista.md` da 23 muestras de prioridad A en estos cinc
 - **Fuentes ficha**: Wikipedia (Lacerta schreiberi); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
 - **Dudas**: Ninguna.
 
-### 9. Natrix natrix
-- **ID**: natrix-natrix | **Tipo**: animal
+### 9. Natrix astreptophora (antes citada como Natrix natrix)
+- **ID**: natrix-astreptophora | **Tipo**: animal
 - **Prioridad**: A
 - **Comunidades**: Asturias, Galicia
 - **Fotos**:
-  - natrix-natrix.webp — Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg
-  - natrix-natrix-1.webp — Nicolas Weghaupt, CC0, https://commons.wikimedia.org/wiki/File:Natrix_natrix_(11).JPG
-- **Fuentes ficha**: Wikipedia (Natrix natrix); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
-- **Dudas**: Ninguna.
+  - natrix-astreptophora.webp — Holger Krisp, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg
+  - natrix-astreptophora-1.webp — Nicolas Weghaupt, CC0, https://commons.wikimedia.org/wiki/File:Natrix_natrix_(11).JPG
+- **Fuentes ficha**: Wikipedia (Natrix astreptophora / Natrix natrix); IUCN (Least Concern); Atlas y Libro Rojo de los Anfibios y Reptiles de España
+- **Dudas**: La fuente de exámenes dice «Natrix natrix»; se mantiene la taxonomía actual ibérica (`natrix-astreptophora`) y se aceptan «Natrix natrix» y «culebra de collar» como alternativas. La ficha aclara que antes se citaba como Natrix natrix.
 
 ### 10. Vipera seoanei
 - **ID**: vipera-seoanei | **Tipo**: animal

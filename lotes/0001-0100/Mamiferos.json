@@ -19,7 +19,7 @@
       "Mamífero artiodáctilo de la familia Cervidae, orden Artiodactyla.",
       "Cuerpo elegante, pelaje rojizo-ocre en verano y gris-pardo en invierno; espejo anal blanco (corazón en hembras, riñón en machos); cuerna del macho pequeña, licorneada o con 2-3 puntas, se cae en otoño.",
       "Bosques caducifolios y mixtos con claros, matorrales, bordes de cultivo; toda la Península salvo suroeste; desde nivel del mar hasta alta montaña.",
-      "Browser selectivo (brotas, hojas, frutos, hongos); territorial en primavera-verano; celo en julio-agosto (fecundación diferida); 1-2 crías en mayo-junio; solitario o en pequeños grupos familiares.",
+      "Ramoneador selectivo: brotes, hojas, frutos, hongos; territorial en primavera-verano; celo en julio-agosto (fecundación diferida); 1-2 crías en mayo-junio; solitario o en pequeños grupos familiares.",
       "El ciervo (Cervus elaphus) es mucho mayor, tiene cuerna ramificada y espejo anal amarillento; el gamo (Dama dama) tiene manchas blancas en verano y cuerna palmeada.",
       "Especie cinegética principal; poblaciones estables o en expansión; daños en agricultura y forestación; indicador de mosaico bosque-claro."
     ]
@@ -29,7 +29,7 @@
     "tipo": "animal",
     "imagenes": ["img/genetta-genetta.webp", "img/genetta-genetta-1.webp"],
     "nombre": "Genetta genetta",
-    "alternativas": ["Gineta", "Gineta común", "Marta de collar"],
+    "alternativas": ["Gineta", "Gineta común"],
     "prioridad": "A",
     "comunidades": ["Asturias", "Galicia"],
     "reino": "Animalia",
@@ -54,7 +54,7 @@
     "tipo": "animal",
     "imagenes": ["img/apodemus-sylvaticus.webp", "img/apodemus-sylvaticus-1.webp"],
     "nombre": "Apodemus sylvaticus",
-    "alternativas": ["Ratón de campo", "Ratón silvestre", "Topillo de campo"],
+    "alternativas": ["Ratón de campo", "Ratón silvestre"],
     "prioridad": "A",
     "comunidades": ["Asturias", "Galicia"],
     "reino": "Animalia",
@@ -94,7 +94,7 @@
       "Mamífero carnívoro de la familia Canidae, orden Carnivora; subespecie ibérica C. l. signatus.",
       "Cuerpo robusto, pelaje denso gris pardo con tonos ocre; cabeza ancha, hocico alargado, orejas erguidas y triangulares; cola tupida caída; patas largas; huella simétrica con 4 dedos y uñas visibles.",
       "Sierras, montañas y mesetas con cobertura forestal y ungulados; noroeste peninsular (Galicia, Asturias, Castilla y León, Cantabria) y Sierra Morena; en expansión hacia el sur y este.",
-      "Social, manada familiar (pareja alfa + crías); caza cooperativa de ciervos, corzos, jabalíes, corzos; territorio 100-500 km²; celo en febrero-marzo; 4-7 lobatos; dispersión juvenil a los 1-2 años.",
+      "Social, manada familiar (pareja alfa + crías); caza cooperativa de ciervos, corzos y jabalíes; territorio 100-500 km²; celo en febrero-marzo; 4-7 lobatos; dispersión juvenil a los 1-2 años.",
       "El perro (Canis familiaris) es domesticado, gran variabilidad morfológica, no forma manadas funcionales; el zorro (Vulpes vulpes) es menor, cola muy tupida, pupilas verticales y huella asimétrica.",
       "Especie emblemática de la fauna ibérica; conflicto ganadero histórico; protegida estrictamente (Annex II/IV Hábitats, LESRPE); planes de conservación y gestión de daños."
     ]
@@ -196,7 +196,7 @@
       "Bosques caducifolios y mediterráneos maduros con claros, matorrales densos, roquedos; norte y centro peninsular, Sierra Morena; evita áreas agrícolas intensivas y urbanas; hasta 2000 m.",
       "Solitario, territorial, crepuscular/nocturno; especialista en micromamíferos (topillos, ratones); complementa con conejos, aves, reptiles; 2-5 crías en primavera; longevidad 10-12 años.",
       "El gato doméstico (Felis catus) es menor, pelaje muy variable, cola fina y punta no necesariamente negra, cráneo más estrecho; hibridación frecuente amenaza la pureza genética; el lince (Lynx pardinus) es mucho mayor, penacho auricular, barbas laterales y cola muy corta.",
-      "Especie emblemática de bosque mediterráneo; amenazada por hibridación, atropellos, persecución y fragmentación; Annex II/IV Hábitats; LESRPE 'En peligro' en España."
+      "Especie emblemática de bosque mediterráneo; amenazada por hibridación, atropellos, persecución y fragmentación; Annex II/IV Hábitats; incluida en el LESRPE (protección estatal)."
     ]
   },
   {

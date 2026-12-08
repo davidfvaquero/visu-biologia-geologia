@@ -1,8 +1,8 @@
 [
   {
-    "id": "tritus-marmoratus",
+    "id": "triturus-marmoratus",
     "tipo": "animal",
-    "imagenes": ["img/tritus-marmoratus.webp", "img/tritus-marmoratus-1.webp"],
+    "imagenes": ["img/triturus-marmoratus.webp", "img/triturus-marmoratus-1.webp"],
     "nombre": "Triturus marmoratus",
     "alternativas": ["Tritón jaspeado", "Tritón marmolado", "Tritón verdoso"],
     "prioridad": "A",
@@ -21,7 +21,7 @@
       "Charcas, lagunas y arroyos de montaña en el noroeste ibérico; bosque atlántico y zonas de transición mediterránea.",
       "Fase terrestre y acuática anual; carnívoro (invertebrados, larvas); desova en primavera, huevos envueltos individualmente en hojas de plantas sumergidas.",
       "El tritón pirenaico (Calotriton asper) carece de marmoleo y tiene piel granulosa; el tritón ibérico (Lissotriton boscai) es menor y tiene una banda lateral naranja.",
-      "Casi endémico del noroeste ibérico; sensible a la pérdida de humedales y a la introducción de peces; protegido por Directiva Hábitats."
+      "Endémico de la mitad norte peninsular (Galicia, Asturias, Castilla y León, norte de Portugal) y del suroeste de Francia; preocupación menor (LC) para la UICN, pero sensible a la pérdida de humedales y a la introducción de peces; incluido en el anexo IV de la Directiva Hábitats."
     ]
   },
   {

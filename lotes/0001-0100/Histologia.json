@@ -1,26 +1,26 @@
 [
   {
-    "id": "sangre-extendido",
+    "id": "tejido-pancreatico",
     "tipo": "histologia",
-    "imagenes": ["img/sangre-extendido-1.webp", "img/sangre-extendido-2.webp"],
-    "nombre": "Extendido de sangre",
-    "alternativas": ["Frotis sanguíneo", "Sangre periférica"],
+    "imagenes": ["img/tejido-pancreatico-1.webp", "img/tejido-pancreatico-2.webp"],
+    "nombre": "Tejido pancreático",
+    "alternativas": ["Páncreas exocrino y endocrino", "Islote de Langerhans", "Glándula pancreática"],
     "prioridad": "B",
     "comunidades": ["Castilla y León"],
     "reino": "Animalia",
-    "grupo": "Tejido conectivo",
-    "orden": "Sangre",
+    "grupo": "Tejido epitelial",
+    "orden": "Glándula mixta",
     "pistas": [
-      "Elementos sueltos y dispersos sobre fondo claro, con numerosas manchas rosadas sin núcleo.",
-      "Los más abundantes son discos anucleados; los menos, redondos y con núcleo azul oscuro."
+      "Corte con dos poblaciones: una basófila en grumos y otra de nódulos pálidos y redondeados entre ella.",
+      "Los gránulos apicales se tiñen con fuerza; los nódulos claros albergan células productoras de hormonas."
     ],
     "info": [
-      "Tejido conectivo líquido: la sangre.",
-      "Tinción de Giemsa o Wright; aumento de unos 400x (40x del objetivo).",
-      "Hematíes rosados y sin núcleo; leucocitos con núcleo violeta; plaquetas pequeñas y sueltas.",
-      "El tejido epitelial forma capas juntas; aquí los elementos están sueltos en un líquido.",
-      "Transporta oxígeno, defiende y coagula.",
-      "En el interior de los vasos sanguíneos de todo el cuerpo."
+      "Tejido glandular mixto: páncreas exocrino (acinos serosos) y endocrino (islotes de Langerhans).",
+      "Corte teñido con hematoxilina-eosina; objetivo de 40x.",
+      "Acinos serosos basófilos con gránulos apicales; islotes de Langerhans pálidos y redondeados entre los acinos; conductos con epitelio cúbico.",
+      "La parótida es una glándula totalmente exocrina y serosa; el tiroides forma folículos con coloide, no acinos.",
+      "El componente exocrino secreta enzimas digestivas (amilasa, lipasa, tripsinógeno); el endocrino, insulina y glucagón.",
+      "Glándula retroperitoneal, detrás del estómago; su conducto principal desemboca en el duodeno."
     ]
   },
   {

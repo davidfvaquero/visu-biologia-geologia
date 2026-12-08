@@ -224,29 +224,23 @@
   "clostridium-tetani-1": {
     "autor": "CDC/Dr. Lillian V. Holdeman",
     "licencia": "Public Domain",
-    "enlace": "https://wwwn.cdc.gov/phil/Details.aspx?pid=29045",
-    "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=29045"
+    "enlace": "https://phil.cdc.gov/Details.aspx?pid=29045",
+    "url": "https://phil.cdc.gov/Details.aspx?pid=29045"
   },
   "clostridium-tetani-2": {
-    "autor": "CDC/Dr. Holdeman",
+    "autor": "CDC/Dr. L. V. Holdeman",
     "licencia": "Public Domain",
-    "enlace": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12056",
-    "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12056"
-  },
-  "clostridium-tetani-3": {
-    "autor": "CDC",
-    "licencia": "Public Domain",
-    "enlace": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14348",
-    "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=14348"
+    "enlace": "https://phil.cdc.gov/Details.aspx?pid=12056",
+    "url": "https://phil.cdc.gov/Details.aspx?pid=12056"
   },
   "cumulo-1": {
-    "autor": "ESA/Hubble &amp; NASA",
+    "autor": "ESA/Hubble & NASA",
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:The_crammed_centre_of_Messier_22.jpg"
   },
   "cumulo-2": {
-    "autor": "ESA/Hubble &amp; NASA",
+    "autor": "ESA/Hubble & NASA",
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg"
@@ -737,13 +731,13 @@
     "enlace": "https://cellimagelibrary.org/images/346",
     "url": "https://cellimagelibrary.org/images/346"
   },
-  "natrix-natrix": {
+  "natrix-astreptophora": {
     "autor": "Holger Krisp",
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ringelnatter_Natrix_natrix.jpg"
   },
-  "natrix-natrix-1": {
+  "natrix-astreptophora-1": {
     "autor": "Nicolas Weghaupt",
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Natrix_natrix_(11).JPG",
@@ -851,18 +845,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rosalia_alpina_%E2%80%93_tesa%C5%99%C3%ADk_alpsk%C3%BD_%E2%80%93_Bezd%C4%9Bzsk%C3%A1_vrchovina.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Rosalia_alpina_%E2%80%93_tesa%C5%99%C3%ADk_alpsk%C3%BD_%E2%80%93_Bezd%C4%9Bzsk%C3%A1_vrchovina.jpg"
   },
-  "sangre-extendido-1": {
-    "autor": "Tina Carvalho",
-    "licencia": "Public Domain",
-    "enlace": "https://cellimagelibrary.org/images/221",
-    "url": "https://cellimagelibrary.org/images/221"
-  },
-  "sangre-extendido-2": {
-    "autor": "CDC/Dr. Lillian V. Holdeman",
-    "licencia": "Public Domain",
-    "enlace": "https://wwwn.cdc.gov/phil/Details.aspx?pid=29045",
-    "url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=29045"
-  },
   "sardina-pilchardus": {
     "autor": "Etrusko25",
     "licencia": "Public domain",
@@ -912,16 +894,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Spirograptus_spiralis_2.jpg"
   },
   "spirulina-sp-1": {
-    "autor": "Thomas Gyselinck",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/743792779",
-    "url": "https://www.inaturalist.org/photos/743792779"
+    "autor": "MaCameron",
+    "licencia": "CC0 1.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Arthrospira_platensis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Arthrospira_platensis.jpg"
   },
   "spirulina-sp-2": {
-    "autor": "petitcrabe",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/730414019",
-    "url": "https://www.inaturalist.org/photos/730414019"
+    "autor": "Kristian Peters",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Spirulina_subsalsa.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spirulina_subsalsa.jpeg"
   },
   "squilla-mantis-1": {
     "autor": "desconocido",
@@ -947,6 +929,18 @@
     "enlace": "https://www.inaturalist.org/observations/203606580",
     "url": "https://www.inaturalist.org/observations/203606580"
   },
+  "tejido-pancreatico-1": {
+    "autor": "Organização Morfofuncional e Desenvolvimento Humano",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:L%C3%A2mina_de_p%C3%A2ncreas_40x.png",
+    "url": "https://commons.wikimedia.org/wiki/File:L%C3%A2mina_de_p%C3%A2ncreas_40x.png"
+  },
+  "tejido-pancreatico-2": {
+    "autor": "Alaa (علاء)",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pancreas_slide.jpg"
+  },
   "thaumetopoea-pityocampa-1": {
     "autor": "Fernando Losada Rodríguez",
     "licencia": "CC BY-SA 4.0",
@@ -965,13 +959,13 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Trachinus_draco.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Trachinus_draco.jpg"
   },
-  "tritus-marmoratus": {
+  "triturus-marmoratus": {
     "autor": "Eduard Solà",
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Triturus_marmoratus.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Triturus_marmoratus.JPG"
   },
-  "tritus-marmoratus-1": {
+  "triturus-marmoratus-1": {
     "autor": "Eduard Solà",
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Triturus_marmoratus_2.JPG",
@@ -1020,10 +1014,10 @@
     "url": "https://cellimagelibrary.org/images/41124"
   },
   "virus-bacteriofago-2": {
-    "autor": "Willy W. Wong / Dartmouth EM Facility",
-    "licencia": "Public Domain",
-    "enlace": "https://cellimagelibrary.org/images/41122",
-    "url": "https://cellimagelibrary.org/images/41122"
+    "autor": "Terry J. McGenity, Amare Gessesse, John E. Hallsworth et al.",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Escherichia_coli_with_phages.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Escherichia_coli_with_phages.jpg"
   },
   "vorticella-sp-1": {
     "autor": "Ghostomelon",

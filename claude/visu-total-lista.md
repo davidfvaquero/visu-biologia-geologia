@@ -139,7 +139,7 @@
 | woodwardia-radicans | Plantas | woodwardia radicans | A | Cantabria, Galicia | 4 | frecuencia-verificada |
 | chalcides-bedriagai | Reptiles | chalcides bedriagai | A | Cantabria, Galicia | 4 | frecuencia-verificada |
 | lacerta-schreiberi | Reptiles | lacerta schreiberi | A | Cantabria, Castilla y León | 4 | frecuencia-verificada |
-| natrix-natrix | Reptiles | natrix natrix | A | Asturias, Galicia | 4 | frecuencia-verificada |
+| natrix-astreptophora | Reptiles | natrix astreptophora | A | Asturias, Galicia | 4 | frecuencia-verificada; antes `natrix-natrix` (fuente: «Natrix natrix»); alternativas aceptadas: «Natrix natrix», «culebra de collar» |
 | vipera-seoanei | Reptiles | vipera seoanei | A | Cantabria, Galicia | 4 | frecuencia-verificada |
 | porfido | Rocas | pórfido | A | Cantabria, Galicia | 4 | frecuencia-verificada |
 | spirograptus | Fósiles | spirograptus | A | Cantabria | 3 | frecuencia-verificada |

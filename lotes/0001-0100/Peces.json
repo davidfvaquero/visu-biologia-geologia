@@ -29,7 +29,7 @@
     "tipo": "animal",
     "imagen": "img/scyliorhinus-canicula.webp",
     "nombre": "Scyliorhinus canicula",
-    "alternativas": ["Pintarroja", "Alitán", "Gata", "Musola"],
+    "alternativas": ["Pintarroja", "Gata"],
     "prioridad": "A",
     "comunidades": ["Asturias", "Galicia"],
     "reino": "Animalia",
