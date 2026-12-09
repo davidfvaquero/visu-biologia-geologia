@@ -7,10 +7,8 @@
     ],
     "nombre": "Calcopirita",
     "alternativas": [],
-    "prioridad": "B",
-    "comunidades": [
-      "Huelva"
-    ],
+    "prioridad": "C",
+    "comunidades": [],
     "pistas": [
       "Mineral amarillo latón, blando, que se empaña con colores de arcoíris.",
       "Sulfuro de cobre y hierro; es la mena más importante de cobre."
@@ -47,7 +45,7 @@
       "Sulfuro de plomo (PbS), clase sulfuros.",
       "Cristales cúbicos, con aristas vivas y superficies brillantes.",
       "Dureza 2,5; densidad 7,5 (muy pesada); exfoliación perfecta en cubos; brillo metálico.",
-      "La esfalerita es más clara y no exfolia en cubos; la galena argentífera lleva plata en su red.",
+      "La esfalerita es más clara y no exfolia en cubos; la galena argentífera puede llevar plata en solución sólida o como inclusiones de sulfosales.",
       "Se forma en filones hidrotermales con esfalerita, pirita y cuarzo.",
       "Es la mena principal de plomo y de plata; yacimientos de Linares-La Carolina (Jaén) y Cartagena."
     ]
@@ -74,7 +72,7 @@
     "info": [
       "Sulfato cálcico hidratado (CaSO4·2H2O), clase sulfatos.",
       "Hábito fibroso en agregados paralelos de brillo sedoso; también masivo o en puntas.",
-      "Dureza 2 (se raya con la uña); densidad 2,3; exfoliación perfecta; soluble en agua.",
+      "Dureza 2 (se raya con la uña); densidad 2,3; exfoliación perfecta; ligeramente soluble en agua.",
       "La anhidrita (CaSO4) es más dura y no lleva agua; el alabastro es la variedad masiva.",
       "Se forma por evaporación de aguas ricas en sulfatos y por deshidratación de la anhidrita.",
       "Se usa en construcción (yeso, escayola) y como fertilizante; yesos de Sorbas (Almería) y de Galicia."
@@ -209,14 +207,14 @@
     ],
     "pistas": [
       "Roca porosa y ligera con huecos de tallos y hojas, formada en manantiales.",
-      "Carbonato precipitado por algas; se corta fácil y se usa en construcción."
+      "Carbonato precipitado al perder CO2 el agua; los biofilms de algas ayudan. Se corta fácil."
     ],
     "info": [
       "Roca sedimentaria bioquímica.",
       "Carbonato cálcico, con restos de plantas y algas.",
       "Textura porosa y cavernosa, con moldes de tallos y hojas.",
       "El travertino es más bandeado; la caliza es compacta y no tiene esos huecos.",
-      "Precipitación de carbonato por algas y por desgasificación de aguas ricas en calcio.",
+      "Precipitación de carbonato al desgasificarse el CO2 de aguas ricas en calcio; los biofilms de algas contribuyen.",
       "Construcción; afloramientos en Galicia, Cuenca y Baleares."
     ]
   },
@@ -270,7 +268,7 @@
       "Cretácico Superior (Maastrichtiense).",
       "Cráneo con dos cuernos sobre los ojos, uno nasal y un collar óseo; pico córneo.",
       "Torosaurus tenía un collar aún más largo; Styracosaurus, muchos cuernos.",
-      "Herbívoro de llanuras; vivía en manadas en lo que hoy es Norteamérica.",
+      "Herbívoro de llanuras de lo que hoy es Norteamérica; sus restos suelen hallarse aislados, no en manadas.",
       "Uno de los últimos dinosaurios no avianos; fósiles en Montana y Dakota del Sur."
     ]
   },
@@ -338,8 +336,7 @@
     ],
     "nombre": "Gelifracción",
     "alternativas": [
-      "Gelifracción (meteorización por hielo)",
-      "Crioturbación"
+      "Gelifracción (meteorización por hielo)"
     ],
     "prioridad": "B",
     "comunidades": [
@@ -347,13 +344,13 @@
     ],
     "pistas": [
       "El agua se cuela en las grietas, se hiela y parte la roca en bloques.",
-      "Propia de alta montaña; deja canchales y suelos poligonales."
+      "Propia de alta montaña; deja canchales de bloques angulosos y piedras partidas."
     ],
     "info": [
       "Meteorización física (mecánica).",
       "El agua de las grietas se congela, aumenta de volumen y ejerce presión hasta romper la roca.",
-      "Bloques angulosos, canchales de derrubios, suelos poligonales y piedras partidas.",
-      "La termoclastia es por cambios de temperatura; la haloclastia, por sales.",
+      "Bloques angulosos, canchales de derrubios y piedras partidas.",
+      "La termoclastia es por cambios de temperatura y la haloclastia por sales; los suelos poligonales se deben a crioturbación.",
       "Clima periglaciar y de alta montaña, con ciclos de hielo y deshielo.",
       "Pirineos, Picos de Europa y cumbres de Sierra Nevada."
     ]
@@ -375,7 +372,7 @@
       "Corrientes de turbidez del fondo marino; en Zumaia marca el límite Cretácico-Paleógeno."
     ],
     "info": [
-      "Estructura sedimentaria (serie turbidítica).",
+      "Facies sedimentaria marina (sucesión turbidítica), no una estructura tectónica.",
       "Alternancia rítmica de areniscas y margas depositadas por corrientes de turbidez.",
       "Capas alternas, inclinadas y a veces deformadas, en acantilados y playas.",
       "La molasa es posterior a la orogenia; una discordancia no es una alternancia rítmica.",
@@ -406,7 +403,7 @@
       "Bloque grande sobre otro menor, con superficies redondeadas y grietas de descamación.",
       "Los berrocales son campos de bolos; el tor es un apilamiento in situ.",
       "Meteorización en dos etapas: alteración en profundidad y posterior descalce.",
-      "La Pedriza (Madrid), Los Mallos de Riglos (Huesca) y berrocales de Galicia."
+      "La Pedriza (Madrid) y los berrocales graníticos de Galicia, entre otros relieves."
     ]
   },
   {
@@ -505,7 +502,7 @@
       "Satélite natural de la Tierra.",
       "384.400 km de distancia media; 3.474 km de diámetro.",
       "Superficie gris con mares oscuros, cráteres y regiones montañosas.",
-      "Mercurio tiene un aspecto parecido, pero es un planeta y no muestra fases.",
+      "Mercurio tiene un aspecto parecido, pero es un planeta y también muestra fases; la Luna es un satélite.",
       "Se formó tras el impacto de un cuerpo del tamaño de Marte con la Tierra primitiva.",
       "Su cara visible está siempre la misma; se aleja de la Tierra unos 3,8 cm al año."
     ]
@@ -542,9 +539,7 @@
       "img/cometa-1.webp"
     ],
     "nombre": "Cometa",
-    "alternativas": [
-      "Cometa Tsuchinshan-ATLAS"
-    ],
+    "alternativas": [],
     "prioridad": "C",
     "comunidades": [],
     "pistas": [
@@ -557,7 +552,7 @@
       "Núcleo, coma luminosa y una o dos colas de polvo y gas.",
       "Un asteroide es rocoso y no tiene coma ni cola.",
       "Restos helados de la formación del sistema solar que se subliman al acercarse al Sol.",
-      "La cola apunta siempre en dirección opuesta al Sol, no en la dirección del movimiento."
+      "La cola iónica apunta casi opuesta al Sol; la de polvo se curva siguiendo la órbita."
     ]
   },
   {
@@ -578,7 +573,7 @@
       "Planeta rocoso (terrestre).",
       "108 millones de km del Sol; 12.104 km de diámetro.",
       "Superficie oculta por nubes; las imágenes de radar muestran volcanes y llanuras.",
-      "La Tierra tiene agua líquida y campo magnético; Venus no tiene ninguno de los dos.",
+      "La Tierra tiene agua líquida y campo magnético propio; Venus carece de campo intrínseco, pero tiene uno inducido.",
       "Se formó por acreción en el sistema solar interno, como la Tierra.",
       "Gira en sentido retrógrado y su día (243 días) dura más que su año (225 días)."
     ]

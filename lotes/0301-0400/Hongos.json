@@ -15,8 +15,7 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Castilla y León",
-      "Cataluña"
+      "Castilla y León"
     ],
     "reino": "Fungi",
     "grupo": "Ascomicetos",
@@ -24,7 +23,7 @@
     "cientifico": "Helvella crispa",
     "pistas": [
       "Seta de color crema de sombrero lobulado y plegado, con el pie surcado.",
-      "Crece en bosques de hayas en primavera y otoño; hay que cocerla antes de comerla."
+      "Crece en bosques de hayas en primavera y otoño; su comestibilidad es dudosa."
     ],
     "info": [
       "Ascomiceto del orden Pezizales, familia Helvellaceae.",
@@ -32,7 +31,7 @@
       "Bosques de frondosas, especialmente hayedos, en suelo rico en materia orgánica; primavera y otoño.",
       "Saprófita de madera en descomposición; el sombrero es hueco y el pie está surcado longitudinalmente.",
       "El helvella de cuerno (H. lacunosa) es más oscuro y de pie más delgado; esta es blanca y robusta.",
-      "Comestible tras cocción; cruda es tóxica por giromitrina."
+      "Comestibilidad dudosa: se cita como comestible tras cocción, pero cruda es tóxica y contiene trazas de giromitrina."
     ]
   },
   {
@@ -51,23 +50,22 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Galicia",
-      "Asturias"
+      "Cantabria"
     ],
     "reino": "Fungi",
     "grupo": "Ascomicetos",
     "orden": "Parmeliaceae",
     "cientifico": "Usnea florida",
     "pistas": [
-      "Líquen colgante y filiforme, gris-verdoso, que cuelga de ramas de árboles.",
+      "Líquen fruticoso gris-verdoso, erguido y muy ramificado, sobre ramas de árboles.",
       "Bioindicador de aire limpio; crece muy lentamente y es sensible a la contaminación."
     ],
     "info": [
       "Líquen folioso-fruticuloso de hongo ascomicete y alga verde, familia Parmeliaceae.",
-      "Talo colgante y filiforme, gris-verdoso, con soros en los bordes de las ramas; sin corteza bien definida.",
+      "Talo fruticoso erecto y ramificado, de hasta 5 cm, gris-verdoso, con cuerda central; sin isidios ni soralios.",
       "Ramas y troncos de árboles en bosques húmedos y de aire limpio; común en el norte peninsular.",
       "Simbiosis de hongo y alga; crece muy lentamente y se reproduce por fragmentos y soredios.",
-      "Usnea barbata tiene el talo más rígido y con una cuerda central visible; esta es más flexible.",
+      "U. subfloridana y U. wasmuthii son parecidas cuando son fértiles, pero tienen isidios y soralios; esta no.",
       "Bioindicador de calidad del aire; usado tradicionalmente por sus propiedades antibióticas."
     ]
   },
@@ -79,31 +77,31 @@
       "img/morchella-conica-1.webp",
       "img/morchella-conica-2.webp"
     ],
-    "nombre": "Morchella conica",
+    "nombre": "Morchella sp.",
     "alternativas": [
       "Morilla cónica",
       "Morchella",
-      "Morilla de cono"
+      "Morchella conica",
+      "Colmenilla cónica"
     ],
     "prioridad": "B",
     "comunidades": [
-      "Castilla y León",
-      "Aragón"
+      "Galicia"
     ],
     "reino": "Fungi",
     "grupo": "Ascomicetos",
     "orden": "Morchellaceae",
-    "cientifico": "Morchella conica",
+    "cientifico": "Morchella sp.",
     "pistas": [
       "Seta de sombrero cónico y hueco, con hoyuelos, que aparece en primavera.",
       "Excelente comestible tras cocción; cruda es tóxica y no se debe comer."
     ],
     "info": [
-      "Ascomiceto del orden Pezizales, familia Morchellaceae.",
-      "Seta de sombrero cónico con hoyuelos y hoyuelos, hueca por dentro, y pie blanquecino; esporas en ascos.",
+      "Ascomiceto del orden Pezizales, familia Morchellaceae; el género Morchella agrupa las colmenillas.",
+      "Seta de sombrero cónico con hoyuelos, hueca por dentro, y pie blanquecino; esporas en ascos.",
       "Bosques, claros y lugares quemados, en primavera; aparece tras incendios o en suelos perturbados.",
       "Saprófita o simbionte; el sombrero es cónico y alargado, más que redondeado.",
-      "La morilla común (M. esculenta) tiene el sombrero más redondeado; esta es más cónica y alargada.",
+      "La colmenilla común (M. esculenta) tiene el sombrero más redondeado; las cónicas oscuras se agrupaban bajo «M. conica», hoy dividida en varias especies.",
       "Excelente comestible tras cocción; cruda es tóxica."
     ]
   },
@@ -123,12 +121,11 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Galicia",
-      "Castilla y León"
+      "Galicia"
     ],
     "reino": "Protoctista",
     "grupo": "Micozoos",
-    "orden": "Physaraceae",
+    "orden": "Physarales",
     "cientifico": "Fuligo septica",
     "pistas": [
       "Masas amarillentas y espumosas que se mueven sobre troncos y mantillo tras la lluvia.",

@@ -11,10 +11,12 @@
       "Lapa azul"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Animalia",
     "grupo": "Gastropoda",
-    "orden": "Patellogastropoda",
+    "orden": "Patellida",
     "cientifico": "Patella pellucida",
     "pistas": [
       "Molusco con concha cónica pequeña y líneas brillantes; vive sobre algas del litoral.",
@@ -23,7 +25,7 @@
     "info": [
       "Gasterópodo marino de la familia Patellidae, las lapas o lapas de concha cónica.",
       "Concha pequeña (2-3 cm), cónica, translúcida y brillante con líneas iridiscentes radiantes; pie grande y musculoso.",
-      "Zona intermareal de costas rocosas del Atlántico nororiental; vive exclusivamente sobre algas pardas como Laminaria.",
+      "Zona intermareal de costas rocosas del Atlántico nororiental; vive sobre algas pardas (Laminaria, Fucus) y en grietas.",
       "Herbívoro; raspa algas y microalgas de la superficie de las frondas con su rádula.",
       "Más pequeña y con líneas de color que otras lapas; la lapa común es mayor y gris, sin líneas de color.",
       "Su concha es frágil y se rompe fácilmente; es sensible a la contaminación y se usa como bioindicador."
@@ -35,25 +37,28 @@
     "imagenes": [
       "img/pinna-fragilis-1.webp"
     ],
-    "nombre": "Pinna fragilis",
+    "nombre": "Atrina fragilis",
     "alternativas": [
       "Nácara frágil",
-      "Pinna común"
+      "Pinna fragilis",
+      "Atrina"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Pteriida",
+    "orden": "Ostreida",
     "cientifico": "Atrina fragilis",
     "pistas": [
-          "Molusco bivalvo grande con concha alargada, puntiaguda y delicada; se entierra verticalmente en fondos blandos del mar.",
-          "Produce hilos de seda marina para anclarse; la concha es delicada y se rompe con facilidad."
-        ],
+      "Molusco bivalvo grande con concha alargada, puntiaguda y delicada; se entierra verticalmente en fondos blandos del mar.",
+      "Produce hilos de seda marina para anclarse; la concha es delicada y se rompe con facilidad."
+    ],
     "info": [
       "Bivalvo marino de la familia Pinnidae, las nácaras o pinnas; Atrina fragilis es el nombre actual.",
       "Concha grande (30-50 cm), alargada, triangular y muy frágil, de color pardo oscuro; se entierra verticalmente en el sedimento.",
-      "Fondos blandos (arena y fango) del Mediterráneo y el Atlántico occidental; desde el litoral hasta profundidades moderadas.",
+      "Fondos blandos (arena y fango) del Atlántico oriental, del mar del Norte a Mauritania, y todo el Mediterráneo; del litoral a profundidades moderadas.",
       "Filtroador; se alimenta de partículas orgánicas suspendidas en el agua que filtra con sus branquias.",
       "Más grande y frágil que otras pinnas; su nombre cambió de Pinna fragilis a Atrina fragilis por revisión taxonómica.",
       "Poblaciones en declive por pesca, anclaje y degradación de hábitats; protegida en algunas zonas del Mediterráneo."
@@ -71,10 +76,12 @@
       "Pteria"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Pteriida",
+    "orden": "Ostreida",
     "cientifico": "Pteria hirundo",
     "pistas": [
       "Molusco bivalvo con concha alargada y extensiones laterales; vive anclado en fondos marinos someros.",
@@ -83,7 +90,7 @@
     "info": [
       "Bivalvo marino de la familia Pteriidae, las ostras aladas; concha irregular con extensiones aladas laterales.",
       "Concha alargada con «alas» en ambos extremos y superficie escamosa; se ancla al sustrato con byssus (hilos proteicos).",
-      "Fondos rocosos y de arena del Mediterráneo y el Atlántico oriental; zona infralitoral hasta unos 100 m de profundidad.",
+      "Fondos rocosos y de arena del Atlántico oriental (islas Británicas a Angola) y el Mediterráneo; hasta unos 280 m.",
       "Filtroador; se alimenta de plancton y partículas orgánicas que filtra del agua con sus branquias.",
       "Se diferencia de las ostras verdaderas (Ostreidae) por su concha alada y su forma más alargada e irregular.",
       "No es de interés comercial importante; se encuentra ocasionalmente en redes de pesca de arrastre."
@@ -102,7 +109,9 @@
       "Escalopa"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Bivalvia",
     "orden": "Pectinida",
@@ -132,7 +141,9 @@
       "Cauri manchado"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Gastropoda",
     "orden": "Littorinimorpha",
@@ -143,7 +154,7 @@
     ],
     "info": [
       "Gasterópodo marino de la familia Triviidae, los cauris europeos; concha brillante y esmaltada.",
-      "Concha pequeña (1-2 cm), lisa y brillante, de color pardo o rosado con manchas oscuras; espiral no visible externamente.",
+      "Concha pequeña (hasta 12 mm), lisa y brillante, de color pardo rojizo con tres manchas oscuras; espiral no visible externamente.",
       "Costas rocosas del Atlántico nororiental, desde Noruega hasta Senegal, y el Mediterráneo; bajo piedras en el intermareal.",
       "Se alimenta de ascidias y otros invertebrados marinos sésiles; la manto cubre la concha manteniéndola brillante.",
       "Más pequeña que el cauri tigre y con manchas menos llamativas; su concha es esmaltada por el manto.",
@@ -162,10 +173,12 @@
       "Caracol rosca"
     ],
     "prioridad": "B",
-    "comunidades": [],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Gastropoda",
-    "orden": "Littorinimorpha",
+    "orden": "Turritellidae",
     "cientifico": "Turritella sp.",
     "pistas": [
       "Gasterópodo marino con concha alta y alargada en espiral, como una columna; vive enterrado en arenas marinas.",

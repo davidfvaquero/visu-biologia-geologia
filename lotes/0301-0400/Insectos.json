@@ -54,15 +54,15 @@
     "cientifico": "Carabus galicianus",
     "pistas": [
       "Insecto grande y metálico verde o azul, propio del noroeste de la Península.",
-      "Sin alas funcionales; corre por el suelo de bosques y matorrales del noroeste."
+      "Sin alas funcionales; vive junto a arroyos limpios y rápidos del noroeste."
     ],
     "info": [
       "Coleóptero carábido de la familia Carabidae, género Carabus, propio de Galicia.",
       "Escarabajo grande (20-30 mm), de color metálico verde-azulado, sin alas desarrolladas; patas fuertes para correr.",
-      "Bosques de robles, castaños y matorrales del noroeste de España; suelo con hojarasca.",
-      "Depredador nocturno de otros invertebrados (caracoles, gusanos, insectos); adulto y larva cazan en el suelo.",
+      "Cursos fluviales de aguas limpias del noroeste de España, del nivel del mar a la montaña.",
+      "Depredador de otros invertebrados (caracoles, gusanos, insectos); adulto y larva cazan entre las piedras del cauce.",
       "Otros Carabus son más grandes o de otros colores; este es endémico del noroeste peninsular.",
-      "Indicador de bosques bien conservados; su presencia señala hábitats de calidad."
+      "Indicador de la calidad del agua: ligado a cursos limpios; en España está catalogado como vulnerable."
     ]
   },
   {
@@ -75,25 +75,23 @@
     "nombre": "Graphosoma lineatum",
     "alternativas": [
       "Pepinillo",
-      "Chinche de rayas",
-      "Graphosoma italicum"
+      "Chinche de rayas"
     ],
     "prioridad": "B",
     "comunidades": [
-      "Madrid",
-      "La Rioja"
+      "Galicia"
     ],
     "reino": "Animalia",
     "grupo": "Insecta",
     "orden": "Hemiptera",
     "cientifico": "Graphosoma lineatum",
     "pistas": [
-      "Insecto escudo rojo con marcas negras al longo del cuerpo; forma de escudo amplio y plano.",
+      "Insecto escudo rojo con marcas negras a lo largo del cuerpo; forma de escudo amplio y plano.",
       "Vive sobre plantas de umbelíferas (hinojo, zanahoria, apio) en verano."
     ],
     "info": [
       "Hemíptero de la familia Pentatomidae, chinches escudo con forma de escudo y olor característico.",
-      "Cuerpo rojo brillante con marcas negras en tórax y élitros; forma de escudo amplio y plano.",
+      "Cuerpo rojo brillante con marcas negras en tórax y hemiélitros; forma de escudo amplio y plano.",
       "Matorrales, prados y bordes de camino con umbelíferas en el sur y centro de Europa.",
       "Se alimenta de savia de plantas; chupa con su pico los tallos y frutos de las umbelíferas.",
       "Sus colores avisan de mal sabor (aposematismo); otras chinches escudo son verdes o marrones.",
@@ -128,7 +126,7 @@
       "Cuerpo de 1-4 mm, marrón oscuro, comprimido lateralmente, sin alas; patas traseras muy largas para saltar.",
       "Cosmopolita; vive en el pelaje de mamíferos (perros, cerdos, humanos) y en sus nidos o lechos.",
       "Se alimenta de sangre; sus picaduras causan picazón y pueden transmitir patógenos.",
-      "Más grande que otras pulgas domésticas; sus saltos son proporcionalmente mayores que los de cualquier otro animal.",
+      "Más grande que otras pulgas domésticas; sus patas traseras le permiten saltar muchas veces la longitud de su cuerpo.",
       "Su saliva causa reacciones alérgicas en algunos huéspedes; controlada con antiparasitarios e higiene."
     ]
   },
@@ -161,7 +159,7 @@
       "Prados, pastizales y zonas abiertas con mamíferos herbívoros; Europa y Mediterráneo.",
       "Se alimenta de estiércol; forma bolas que entierra para alimentar a sus larvas, abonando y aireando el suelo.",
       "Se diferencia de otros escarabeidos por hacer bolas de estiércol y su cuerpo negro sin pubescencia.",
-      "En el antiguo Egipto era símbolo de resurrección y renacimiento (escarabajo sagrado)."
+      "En el antiguo Egipto, Scarabaeus sacer era símbolo de resurrección y renacimiento (escarabajo sagrado)."
     ]
   },
   {
@@ -191,7 +189,7 @@
       "Prados, jardines y campos de toda Europa; nidos bajo tierra en madrigueras de roedores o bajo losas.",
       "Se alimenta de néctar y polen; poliniza con «vibración» (sonicación) flores como tomate y arándano.",
       "Más grande y peludo que las abejas melíferas; la cola blanca lo distingue de otros abejorros de cola rojiza.",
-      "Importante polinizador comercial en invernaderos; sus poblaciones están en declive por pesticidas y pérdida de hábitat."
+      "Importante polinizador comercial en invernaderos; la evaluación europea de la UICN indica una tendencia creciente."
     ]
   },
   {
