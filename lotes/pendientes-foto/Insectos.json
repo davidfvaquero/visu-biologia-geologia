@@ -1,0 +1,32 @@
+[
+  {
+    "id": "periplaneta-americana",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Periplaneta americana",
+    "alternativas": [
+      "Cucaracha americana",
+      "Cucaracha roja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Blattodea",
+    "cientifico": "Periplaneta americana",
+    "pistas": [
+      "Insecto grande marrón rojizo con banda clara en el borde del pronoto; corre muy rápido.",
+      "Cosmopolita y sinántropa; vive en alcantarillas, cocinas y lugares cálidos y húmedos."
+    ],
+    "info": [
+      "Insecto de la familia Blattidae, una de las cucarachas más grandes y comunes del mundo.",
+      "Cuerpo marrón rojizo de 30-40 mm, con bandas claras en bordes del pronoto; alas largas que cubren el abdomen.",
+      "Originaria de África, hoy cosmopolita en zonas cálidas; edificios, alcantarillas, cocinas y basureros.",
+      "Omnívora y carroñera; come restos de comida, papel, pegatina y materia orgánica.",
+      "Más grande y más rojiza que la cucaracha alemana, que tiene dos bandas oscuras en el pronoto.",
+      "Puede transmitir bacterias y alérgenos; considerada plaga urbana y sanitaria."
+    ]
+  }
+]

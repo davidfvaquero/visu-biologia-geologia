@@ -2,25 +2,31 @@
   {
     "id": "traqueidas",
     "tipo": "histologia",
+    "categoria": "Histología",
     "imagenes": [],
     "nombre": "Traqueidas",
-    "alternativas": ["Elemento de la xilema", "Celula conductora de agua"],
+    "alternativas": [
+      "Elemento del xilema",
+      "Célula conductora"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Plantae",
     "grupo": "Tejido vascular",
     "orden": "Xilema",
     "pistas": [
-      "Celula vegetal muerta y hueca con paredes engrosadas que conduce savia bruta.",
-      "Paredes con hoyos o perforaciones; forma parte de la madera lenosa de tallos y raices."
+      "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
+      "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
     ],
     "info": [
-      "Celula muerta y alargada del xilema lenoso, conductora de agua y sales.",
-      "Tincion de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-      "Paredes secundarias engrosadas de lignina con hoyos (perforaciones) entre celulas; sin placas cribas.",
-      "Los vasos de la xilema son mas anchos y llevan placas perforadoras; el floema conduce azucares, no agua.",
-      "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén mecánico.",
-      "Tallos, raices y hojas de plantas vasculares lenosas (arboles y arbustos)."
+      "Célula muerta y alargada del xilema, conductora de agua y sales.",
+      "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
+      "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
+      "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
+      "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
+      "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
     ]
   },
   {
@@ -28,9 +34,14 @@
     "tipo": "histologia",
     "imagenes": [],
     "nombre": "Tricoma peltado",
-    "alternativas": ["Tricoma", "Pelo vegetal"],
+    "alternativas": [
+      "Tricoma",
+      "Pelo vegetal"
+    ],
     "prioridad": "B",
-    "comunidades": ["Castilla y Leon"],
+    "comunidades": [
+      "Castilla y Leon"
+    ],
     "reino": "Plantae",
     "grupo": "Tejido vegetal",
     "orden": "Epidermis",
@@ -52,9 +63,14 @@
     "tipo": "histologia",
     "imagenes": [],
     "nombre": "Desmosomas",
-    "alternativas": ["Juncion celular", "Desmosoma"],
+    "alternativas": [
+      "Juncion celular",
+      "Desmosoma"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Animalia",
     "grupo": "Tejido epitelial",
     "orden": "Junciones celulares",
@@ -76,9 +92,14 @@
     "tipo": "histologia",
     "imagenes": [],
     "nombre": "Tejido conectivo laxo",
-    "alternativas": ["Conectivo laxo", "Tejido areolar"],
+    "alternativas": [
+      "Conectivo laxo",
+      "Tejido areolar"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Tejido conectivo",
     "orden": "Conectivo laxo",

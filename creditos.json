@@ -77,12 +77,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg"
   },
-  "alosa-fallax-1": {
-    "autor": "Duarte Frade",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/308952997",
-    "url": "https://www.inaturalist.org/observations/308952997"
-  },
   "alosa-fallax-2": {
     "autor": "etrusko25",
     "licencia": "CC BY",
@@ -448,12 +442,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/319552350",
     "url": "https://www.inaturalist.org/observations/319552350"
-  },
-  "berberis-darwinii-1": {
-    "autor": "Daniel Kennedy",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/419178901",
-    "url": "https://www.inaturalist.org/observations/419178901"
   },
   "berberis-darwinii-2": {
     "autor": "Angus Campbell",
@@ -1114,18 +1102,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/70176580",
     "url": "https://www.inaturalist.org/photos/70176580"
-  },
-  "cottus-gobio-1": {
-    "autor": "Dr. Sven Gippner",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/404960742",
-    "url": "https://www.inaturalist.org/observations/404960742"
-  },
-  "cottus-gobio-2": {
-    "autor": "Dr. Sven Gippner",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/402741090",
-    "url": "https://www.inaturalist.org/observations/402741090"
   },
   "crataegus-monogyna-1": {
     "autor": "Zeynel Cebeci",
@@ -2135,18 +2111,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg"
   },
-  "lacerta-viridis-1": {
-    "autor": "Lorenzo De Luca",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/416894677",
-    "url": "https://www.inaturalist.org/observations/416894677"
-  },
-  "lacerta-viridis-2": {
-    "autor": "Filip Pozauć",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/413439389",
-    "url": "https://www.inaturalist.org/observations/413439389"
-  },
   "laetiporus-sulphureus-1": {
     "autor": "George Chernilevsky",
     "licencia": "Public domain",
@@ -2243,12 +2207,6 @@
     "enlace": "https://www.inaturalist.org/observations/7728045",
     "url": "https://www.inaturalist.org/observations/7728045"
   },
-  "lepidorhombus-whiffiagonis-2": {
-    "autor": "desconocido",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/389172605",
-    "url": "https://www.inaturalist.org/observations/389172605"
-  },
   "lepista-nuda-1": {
     "autor": "francescocecere",
     "licencia": "CC0",
@@ -2284,12 +2242,6 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Iberian_Newt_(Lissotriton_boscai)_(35816783243).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Iberian_Newt_(Lissotriton_boscai)_(35816783243).jpg"
-  },
-  "lissotriton-boscai-2": {
-    "autor": "Olacho",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Triturus_boscai.001.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Triturus_boscai.001.JPG"
   },
   "lissotriton-helveticus-1": {
     "autor": "Collège Berthelot",
@@ -2705,12 +2657,6 @@
     "enlace": "https://www.inaturalist.org/photos/98525446",
     "url": "https://www.inaturalist.org/photos/98525446"
   },
-  "neophron-percnopterus-1": {
-    "autor": "Viktor Strenada",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/417859573",
-    "url": "https://www.inaturalist.org/observations/417859573"
-  },
   "neophron-percnopterus-2": {
     "autor": "Duarte Frade",
     "licencia": "CC BY",
@@ -2908,12 +2854,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Perforated_Barnacle_(Dente_di_Cane)_(Perforatus_perforatus)_-_Cagliari,_Italy_2024-03-27_(02).jpg"
-  },
-  "periplaneta-americana-1": {
-    "autor": "desconocido",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Periplaneta_americana_-_American_cockroach_(25859665686).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Periplaneta_americana_-_American_cockroach_(25859665686).jpg"
   },
   "petromyzon-marinus-1": {
     "autor": "Ian Manning",
@@ -3670,18 +3610,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/237719717",
     "url": "https://www.inaturalist.org/observations/237719717"
-  },
-  "traqueidas-1": {
-    "autor": "John Alan Elson",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x1.jpg"
-  },
-  "traqueidas-2": {
-    "autor": "John Alan Elson",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg"
   },
   "travertino-1": {
     "autor": "Bobjgalindo",

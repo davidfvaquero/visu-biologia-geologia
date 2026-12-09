@@ -38,8 +38,7 @@
     "tipo": "animal",
     "categoria": "Anfibios",
     "imagenes": [
-      "img/lissotriton-boscai-1.webp",
-      "img/lissotriton-boscai-2.webp"
+      "img/lissotriton-boscai-1.webp"
     ],
     "nombre": "Lissotriton boscai",
     "alternativas": [

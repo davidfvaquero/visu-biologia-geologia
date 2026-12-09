@@ -33,39 +33,6 @@
     ]
   },
   {
-    "id": "traqueidas",
-    "tipo": "histologia",
-    "categoria": "Histología",
-    "imagenes": [
-      "img/traqueidas-1.webp",
-      "img/traqueidas-2.webp"
-    ],
-    "nombre": "Traqueidas",
-    "alternativas": [
-      "Elemento del xilema",
-      "Célula conductora"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "reino": "Plantae",
-    "grupo": "Tejido vascular",
-    "orden": "Xilema",
-    "pistas": [
-      "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
-      "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
-    ],
-    "info": [
-      "Célula muerta y alargada del xilema, conductora de agua y sales.",
-      "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-      "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
-      "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
-      "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
-      "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
-    ]
-  },
-  {
     "id": "tricoma-peltado",
     "tipo": "histologia",
     "categoria": "Histología",
