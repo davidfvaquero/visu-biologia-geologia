@@ -68,3 +68,25 @@
 | tricoma-peltado | Histología | Tricoma peltado | B | tricoma-peltado-1 | en deck.js |
 | ebolavirus-sp | Microorganismos | Virus del Ébola | B | ebolavirus-sp-1, ebolavirus-sp-2 | en deck.js |
 
+| calcopirita | Minerales | Calcopirita | B | calcopirita-1 | foto OK |
+| yeso-fibroso | Minerales | Yeso fibroso | B | yeso-fibroso-1 | foto OK |
+| galena-argentifera | Minerales | Galena argentífera | B | galena-argentifera-1, -2 | foto OK |
+| gneis-ollo | Rocas | Gneis ollo de sapo | B | gneis-ollo-1 | foto OK |
+| basalto-olivino | Rocas | Basalto con olivino | B | basalto-olivino-1, -2 | foto OK |
+| arcosa | Rocas | Arcosa | B | arcosa-1 | foto OK |
+| anfibolita | Rocas | Anfibolita | C | anfibolita-1, -2 | foto OK |
+| toba-caliza | Rocas | Toba caliza | B | toba-caliza-1 | foto OK |
+| dalmanites | Fósiles | Dalmanites myops | B | dalmanites-1 | foto OK |
+| triceratops-sp | Fósiles | Triceratops sp. | B | triceratops-sp-1 | foto OK |
+| turritella-fosil | Fósiles | Turritella | B | turritella-fosil-1 | foto OK |
+| psiloceras-planorbis | Fósiles | Psiloceras planorbis | B | psiloceras-planorbis-1 | foto OK |
+| gelifraccion | Estructuras y relieve | Gelifracción | B | gelifraccion-1, -2 | foto OK |
+| flysch | Estructuras y relieve | Flysch | B | flysch-1 | foto OK |
+| piedras-caballeras | Estructuras y relieve | Piedras caballeras | B | piedras-caballeras-1, -2 | foto OK |
+| glaciar | Estructuras y relieve | Glaciar | B | glaciar-1 | foto OK |
+| rasa-mareal | Estructuras y relieve | Rasa mareal | B | rasa-mareal-1 | foto OK |
+| condrita | Espacio | Condrita | C | condrita-1 | foto OK |
+| luna | Espacio | Luna | C | luna-1, -2 | foto OK |
+| sol | Espacio | Sol | C | sol-1 | foto OK |
+| cometa | Espacio | Cometa | C | cometa-1 | foto OK |
+| venus | Espacio | Venus | C | venus-1 | foto OK |

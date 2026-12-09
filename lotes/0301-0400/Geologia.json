@@ -1,0 +1,586 @@
+[
+  {
+    "id": "calcopirita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/calcopirita-1.webp"
+    ],
+    "nombre": "Calcopirita",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": [
+      "Huelva"
+    ],
+    "pistas": [
+      "Mineral amarillo latón, blando, que se empaña con colores de arcoíris.",
+      "Sulfuro de cobre y hierro; es la mena más importante de cobre."
+    ],
+    "info": [
+      "Sulfuro de cobre y hierro (CuFeS2), clase sulfuros.",
+      "Cristales tetragonales, con frecuencia masiva o en agregados granudos.",
+      "Dureza 3,5-4; densidad 4,2; brillo metálico; color amarillo latón; raya verde negruzca.",
+      "La pirita es más dura y más pálida; la bornita es más rojiza; el oro es más blando.",
+      "Hidrotermal, en filones y en pórfidos cupríferos.",
+      "Mena principal de cobre; Riotinto (Huelva) y los yacimientos de Chile."
+    ]
+  },
+  {
+    "id": "galena-argentifera",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/galena-argentifera-1.webp",
+      "img/galena-argentifera-2.webp"
+    ],
+    "nombre": "Galena argentífera",
+    "alternativas": [
+      "Galena"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Cubos metálicos muy pesados, de exfoliación perfecta, que se rayan con la uña.",
+      "Sulfuro de plomo; suele llevar plata y aparece en filones junto a la esfalerita."
+    ],
+    "info": [
+      "Sulfuro de plomo (PbS), clase sulfuros.",
+      "Cristales cúbicos, con aristas vivas y superficies brillantes.",
+      "Dureza 2,5; densidad 7,5 (muy pesada); exfoliación perfecta en cubos; brillo metálico.",
+      "La esfalerita es más clara y no exfolia en cubos; la galena argentífera lleva plata en su red.",
+      "Se forma en filones hidrotermales con esfalerita, pirita y cuarzo.",
+      "Es la mena principal de plomo y de plata; yacimientos de Linares-La Carolina (Jaén) y Cartagena."
+    ]
+  },
+  {
+    "id": "yeso-fibroso",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/yeso-fibroso-1.webp"
+    ],
+    "nombre": "Yeso fibroso",
+    "alternativas": [
+      "Yeso (satin spar)",
+      "Satin spar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Agregado de fibras paralelas, sedoso y tan blando que se raya con la uña.",
+      "Sulfato cálcico hidratado; forma evaporitas y sirve para fabricar escayola."
+    ],
+    "info": [
+      "Sulfato cálcico hidratado (CaSO4·2H2O), clase sulfatos.",
+      "Hábito fibroso en agregados paralelos de brillo sedoso; también masivo o en puntas.",
+      "Dureza 2 (se raya con la uña); densidad 2,3; exfoliación perfecta; soluble en agua.",
+      "La anhidrita (CaSO4) es más dura y no lleva agua; el alabastro es la variedad masiva.",
+      "Se forma por evaporación de aguas ricas en sulfatos y por deshidratación de la anhidrita.",
+      "Se usa en construcción (yeso, escayola) y como fertilizante; yesos de Sorbas (Almería) y de Galicia."
+    ]
+  },
+  {
+    "id": "gneis-ollo",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/gneis-ollo-1.webp"
+    ],
+    "nombre": "Gneis ollo de sapo",
+    "alternativas": [
+      "Ollo de sapo",
+      "Gneis ojo de sapo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca bandeada con grandes ojos de feldespato; muy típica de Galicia.",
+      "Metamorfismo de alto grado sobre granitos antiguos; su foliación gruesa la separa del esquisto."
+    ],
+    "info": [
+      "Roca metamórfica (ortogneis).",
+      "Cuarzo, feldespato potásico, plagioclasa y biotita, con megacristales de feldespato.",
+      "Textura bandeada (foliación gnéisica) con grandes ojos ovalados de feldespato.",
+      "El esquisto tiene foliación fina y menos feldespato; el granito no está bandeado.",
+      "Metamorfismo de alto grado de granitos y riolitas cámbricas.",
+      "Piedra de construcción; afloramientos en Galicia y Zamora (formación Ollo de Sapo)."
+    ]
+  },
+  {
+    "id": "basalto-olivino",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/basalto-olivino-1.webp",
+      "img/basalto-olivino-2.webp"
+    ],
+    "nombre": "Basalto con olivino",
+    "alternativas": [
+      "Basalto olivínico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca oscura y densa con granos verdes y pequeñas vacuolas.",
+      "Lava básica enfriada deprisa; el mismo magma, enfriado despacio, da gabro."
+    ],
+    "info": [
+      "Roca ígnea volcánica (básica).",
+      "Plagioclasa cálcica, piroxeno y olivino, a veces en nódulos verdes.",
+      "Textura afanítica o porfídica, con vacuolas y granos de olivino.",
+      "El gabro tiene la misma composición pero textura gruesa; la andesita es más ácida.",
+      "Enfriamiento rápido de lavas máficas en erupciones fisurales o centrales.",
+      "Áridos y roca ornamental; afloramientos en Canarias, Olot (Girona) y la isla de Pascua."
+    ]
+  },
+  {
+    "id": "arcosa",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/arcosa-1.webp"
+    ],
+    "nombre": "Arcosa",
+    "alternativas": [
+      "Arenisca arcósica"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Arena gruesa con mucho feldespato, que se deshace con los dedos.",
+      "Sedimento detrítico poco maduro, formado al erosionarse un granito cercano."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica.",
+      "Cuarzo y feldespato (más del 25 %), con mica y cemento.",
+      "Textura arenosa de grano grueso, con granos angulosos y mal clasificados.",
+      "La arenisca común tiene poco feldespato; el granito es ígneo y no está cementado.",
+      "Meteorización física de granitos y sedimentación rápida y cercana.",
+      "Áridos y construcción; afloramientos en el Sistema Central y en Galicia."
+    ]
+  },
+  {
+    "id": "anfibolita",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/anfibolita-1.webp",
+      "img/anfibolita-2.webp"
+    ],
+    "nombre": "Anfibolita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca verde oscura y masiva, de brillo vítreo, con prismas verdes y plagioclasa.",
+      "Metamorfismo de rocas básicas; se reconoce por su color y su brillo."
+    ],
+    "info": [
+      "Roca metamórfica.",
+      "Hornblenda (anfíbol) y plagioclasa, con algo de cuarzo y granate.",
+      "Textura granoblástica, masiva, verde oscura y con brillo vítreo.",
+      "El esquisto verde lleva clorita y es más foliado; el basalto no está recristalizado.",
+      "Metamorfismo regional de grado medio de basaltos y de sedimentos.",
+      "Áridos y piedra de construcción; afloramientos en Galicia y Sierra Morena."
+    ]
+  },
+  {
+    "id": "toba-caliza",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/toba-caliza-1.webp"
+    ],
+    "nombre": "Toba caliza",
+    "alternativas": [
+      "Toba calcárea",
+      "Tufa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca porosa y ligera con huecos de tallos y hojas, formada en manantiales.",
+      "Carbonato precipitado por algas; se corta fácil y se usa en construcción."
+    ],
+    "info": [
+      "Roca sedimentaria bioquímica.",
+      "Carbonato cálcico, con restos de plantas y algas.",
+      "Textura porosa y cavernosa, con moldes de tallos y hojas.",
+      "El travertino es más bandeado; la caliza es compacta y no tiene esos huecos.",
+      "Precipitación de carbonato por algas y por desgasificación de aguas ricas en calcio.",
+      "Construcción; afloramientos en Galicia, Cuenca y Baleares."
+    ]
+  },
+  {
+    "id": "dalmanites",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/dalmanites-1.webp"
+    ],
+    "nombre": "Dalmanites limulurus",
+    "alternativas": [
+      "Dalmanites"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Artrópodo marino del Paleozoico con ojos grandes y una espina en la cola.",
+      "Vivió en mares del Silúrico; sus ojos tenían lentes de calcita."
+    ],
+    "info": [
+      "Trilobites (artrópodos), género Dalmanites.",
+      "Silúrico.",
+      "Cefalón con espinas genales, ojos grandes y pigidio con espina caudal.",
+      "Otros trilobites como Calymene se enrollan y no tienen esa espina caudal larga.",
+      "Vida bentónica en mares someros; se encuentra en pizarras y calizas.",
+      "Fósil guía del Silúrico; sus ojos son un ejemplo clásico de lentes minerales."
+    ]
+  },
+  {
+    "id": "triceratops-sp",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/triceratops-sp-1.webp"
+    ],
+    "nombre": "Triceratops sp.",
+    "alternativas": [
+      "Triceratops"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "pistas": [
+      "Dinosaurio herbívoro con tres cuernos y un gran collar óseo.",
+      "Del final del Cretácico en Norteamérica; uno de los últimos dinosaurios."
+    ],
+    "info": [
+      "Dinosaurios ornitisquios (ceratopsios).",
+      "Cretácico Superior (Maastrichtiense).",
+      "Cráneo con dos cuernos sobre los ojos, uno nasal y un collar óseo; pico córneo.",
+      "Torosaurus tenía un collar aún más largo; Styracosaurus, muchos cuernos.",
+      "Herbívoro de llanuras; vivía en manadas en lo que hoy es Norteamérica.",
+      "Uno de los últimos dinosaurios no avianos; fósiles en Montana y Dakota del Sur."
+    ]
+  },
+  {
+    "id": "turritella-fosil",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/turritella-fosil-1.webp"
+    ],
+    "nombre": "Turritella",
+    "alternativas": [
+      "Turritella sp.",
+      "Torre de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Concha marina alargada en espiral, con muchas vueltas y costillas.",
+      "Molusco gasterópodo fósil frecuente en margas y calizas del Neógeno."
+    ],
+    "info": [
+      "Gasterópodos (moluscos).",
+      "Cretácico a la actualidad; muy frecuente en el Neógeno.",
+      "Concha turriculada, alargada, con muchas vueltas y costillas espirales.",
+      "Otros gasterópodos son más globosos; los ammonites se enrollan en plano.",
+      "Vida marina en fondos arenosos y fangosos poco profundos.",
+      "Fósil común en calizas y margas neógenas de Andalucía y Cataluña."
+    ]
+  },
+  {
+    "id": "psiloceras-planorbis",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/psiloceras-planorbis-1.webp"
+    ],
+    "nombre": "Psiloceras planorbis",
+    "alternativas": [
+      "Planorbis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Concha enrollada lisa y discoidal que marca el inicio del Jurásico.",
+      "Vueltas que apenas se tocan; fósil guía del Lías."
+    ],
+    "info": [
+      "Cefalópodos ammonoideos.",
+      "Hettangiense (Jurásico Inferior).",
+      "Concha discoidal evoluta, con vueltas lisas y costillas finas cerca del ombligo.",
+      "Las ammonites del Jurásico Medio llevan costillas fuertes; no confundir con el caracol del género Planorbis.",
+      "Nadador marino de plataforma; muy abundante en las calizas del Lías.",
+      "Fósil guía del inicio del Jurásico; su nombre de especie significa «en forma de planorbis»."
+    ]
+  },
+  {
+    "id": "gelifraccion",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/gelifraccion-1.webp",
+      "img/gelifraccion-2.webp"
+    ],
+    "nombre": "Gelifracción",
+    "alternativas": [
+      "Gelifracción (meteorización por hielo)",
+      "Crioturbación"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "El agua se cuela en las grietas, se hiela y parte la roca en bloques.",
+      "Propia de alta montaña; deja canchales y suelos poligonales."
+    ],
+    "info": [
+      "Meteorización física (mecánica).",
+      "El agua de las grietas se congela, aumenta de volumen y ejerce presión hasta romper la roca.",
+      "Bloques angulosos, canchales de derrubios, suelos poligonales y piedras partidas.",
+      "La termoclastia es por cambios de temperatura; la haloclastia, por sales.",
+      "Clima periglaciar y de alta montaña, con ciclos de hielo y deshielo.",
+      "Pirineos, Picos de Europa y cumbres de Sierra Nevada."
+    ]
+  },
+  {
+    "id": "flysch",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/flysch-1.webp"
+    ],
+    "nombre": "Flysch",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Alternancia rítmica de areniscas y margas en capas inclinadas junto al mar.",
+      "Corrientes de turbidez del fondo marino; en Zumaia marca el límite Cretácico-Paleógeno."
+    ],
+    "info": [
+      "Estructura sedimentaria (serie turbidítica).",
+      "Alternancia rítmica de areniscas y margas depositadas por corrientes de turbidez.",
+      "Capas alternas, inclinadas y a veces deformadas, en acantilados y playas.",
+      "La molasa es posterior a la orogenia; una discordancia no es una alternancia rítmica.",
+      "Relleno de cuencas marinas profundas durante la colisión alpina.",
+      "Costa de Zumaia-Deba (Guipúzcoa); el límite K-Pg es visible en sus capas."
+    ]
+  },
+  {
+    "id": "piedras-caballeras",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/piedras-caballeras-1.webp",
+      "img/piedras-caballeras-2.webp"
+    ],
+    "nombre": "Piedras caballeras",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Bloque redondeado que se sostiene en equilibrio sobre otro más pequeño.",
+      "Modelado de granito en bolos; abundan en La Pedriza."
+    ],
+    "info": [
+      "Forma de relieve granítica.",
+      "Bloques de granito redondeados por la meteorización y colocados en equilibrio.",
+      "Bloque grande sobre otro menor, con superficies redondeadas y grietas de descamación.",
+      "Los berrocales son campos de bolos; el tor es un apilamiento in situ.",
+      "Meteorización en dos etapas: alteración en profundidad y posterior descalce.",
+      "La Pedriza (Madrid), Los Mallos de Riglos (Huesca) y berrocales de Galicia."
+    ]
+  },
+  {
+    "id": "glaciar",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/glaciar-1.webp"
+    ],
+    "nombre": "Glaciar",
+    "alternativas": [
+      "Lengua glaciar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Río de hielo que baja por un valle en U y deja morrenas.",
+      "En España quedan en el Pirineo; su fusión alimenta lagos y ríos."
+    ],
+    "info": [
+      "Agente y forma de relieve glaciar (lengua glaciar).",
+      "Masa de hielo que fluye por gravedad y erosiona el valle.",
+      "Valle en U, morrenas laterales y frontales, estrías y lagos proglaciares.",
+      "El circo es la cubeta de cabecera; un río aluvial no excava un valle en U.",
+      "Se forma donde la acumulación de nieve supera la fusión durante años.",
+      "Glaciares pirenaicos (Aneto, Monte Perdido); en el mundo, Athabasca (Canadá)."
+    ]
+  },
+  {
+    "id": "rasa-mareal",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/rasa-mareal-1.webp"
+    ],
+    "nombre": "Rasa mareal",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Plataforma rocosa casi plana al pie de un acantilado, barrida por las olas.",
+      "Se forma al retroceder el acantilado; en Zumaia y en el cabo de Peñas."
+    ],
+    "info": [
+      "Forma de relieve costera (plataforma de abrasión).",
+      "Superficie rocosa aplanada por el oleaje al retroceder el acantilado.",
+      "Plataforma casi horizontal con charcas, bloques y surcos, al pie del acantilado.",
+      "La terraza marina es un nivel elevado; la playa es de sedimento suelto.",
+      "Erosión marina durante periodos de estabilidad del nivel del mar.",
+      "Costa de Zumaia-Deba y cabo de Peñas (Asturias)."
+    ]
+  },
+  {
+    "id": "condrita",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/condrita-1.webp"
+    ],
+    "nombre": "Condrita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito rocoso con bolitas redondas y una costra oscura de fusión.",
+      "Viene de asteroides no diferenciados; es el tipo más común de meteorito."
+    ],
+    "info": [
+      "Meteorito rocoso (condrita).",
+      "Del cinturón de asteroides; tamaños de centímetros a metros.",
+      "Cóndrulos esféricos, córtex de fusión oscuro y minerales como olivino y piroxeno.",
+      "La acondrita no tiene cóndrulos; los meteoritos metálicos son de hierro-níquel.",
+      "Fragmentos de asteroides que nunca se diferenciaron, de hace unos 4.560 millones de años.",
+      "Las condritas ordinarias son el tipo de meteorito más frecuente que cae en la Tierra."
+    ]
+  },
+  {
+    "id": "luna",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/luna-1.webp",
+      "img/luna-2.webp"
+    ],
+    "nombre": "Luna",
+    "alternativas": [
+      "La Luna"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Satélite gris con mares oscuros y cráteres; siempre muestra la misma cara.",
+      "Está a 384.000 km y se aleja 3,8 cm al año."
+    ],
+    "info": [
+      "Satélite natural de la Tierra.",
+      "384.400 km de distancia media; 3.474 km de diámetro.",
+      "Superficie gris con mares oscuros, cráteres y regiones montañosas.",
+      "Mercurio tiene un aspecto parecido, pero es un planeta y no muestra fases.",
+      "Se formó tras el impacto de un cuerpo del tamaño de Marte con la Tierra primitiva.",
+      "Su cara visible está siempre la misma; se aleja de la Tierra unos 3,8 cm al año."
+    ]
+  },
+  {
+    "id": "sol",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/sol-1.webp"
+    ],
+    "nombre": "Sol",
+    "alternativas": [
+      "El Sol"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Estrella amarilla con manchas y fulguraciones; nos da luz y calor.",
+      "Enana G2V de 4.600 millones de años que fusiona hidrógeno en helio."
+    ],
+    "info": [
+      "Estrella (enana amarilla, tipo espectral G2V).",
+      "150 millones de km de la Tierra (1 UA); 1,39 millones de km de diámetro.",
+      "Esfera amarilla con manchas, fulguraciones y protuberancias en la imagen ultravioleta.",
+      "Las gigantes rojas son mayores y más frías; las enanas blancas, mucho más pequeñas.",
+      "Se formó hace unos 4.600 millones de años y fusiona hidrógeno en helio.",
+      "Contiene el 99,8 % de la masa del sistema solar."
+    ]
+  },
+  {
+    "id": "cometa",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/cometa-1.webp"
+    ],
+    "nombre": "Cometa",
+    "alternativas": [
+      "Cometa Tsuchinshan-ATLAS"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpo helado con coma y una larga cola que apunta lejos del Sol.",
+      "Resto de la formación del sistema solar; su cola es de polvo y gas."
+    ],
+    "info": [
+      "Cuerpo menor helado.",
+      "Procede del cinturón de Kuiper o de la nube de Oort; núcleo de pocos km.",
+      "Núcleo, coma luminosa y una o dos colas de polvo y gas.",
+      "Un asteroide es rocoso y no tiene coma ni cola.",
+      "Restos helados de la formación del sistema solar que se subliman al acercarse al Sol.",
+      "La cola apunta siempre en dirección opuesta al Sol, no en la dirección del movimiento."
+    ]
+  },
+  {
+    "id": "venus",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/venus-1.webp"
+    ],
+    "nombre": "Venus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Planeta rocoso cubierto de nubes, el más caliente del sistema solar.",
+      "Gira al revés y su día dura más que su año; está a 108 millones de km."
+    ],
+    "info": [
+      "Planeta rocoso (terrestre).",
+      "108 millones de km del Sol; 12.104 km de diámetro.",
+      "Superficie oculta por nubes; las imágenes de radar muestran volcanes y llanuras.",
+      "La Tierra tiene agua líquida y campo magnético; Venus no tiene ninguno de los dos.",
+      "Se formó por acreción en el sistema solar interno, como la Tierra.",
+      "Gira en sentido retrógrado y su día (243 días) dura más que su año (225 días)."
+    ]
+  }
+]
