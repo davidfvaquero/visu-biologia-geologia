@@ -1,0 +1,291 @@
+[
+  {
+    "id": "dasypogon-diadema",
+    "tipo": "animal",
+    "imagenes": [
+      "img/dasypogon-diadema-1.webp",
+      "img/dasypogon-diadema-2.webp"
+    ],
+    "nombre": "Dasypogon diadema",
+    "alternativas": [
+      "Mosca lobo",
+      "Asilidae"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Diptera",
+    "cientifico": "Dasypogon diadema",
+    "pistas": [
+      "Vuela y captura otros insectos en pleno aire usando sus patas fuertes y cuerpo peludo.",
+      "Tiene una depresión entre los ojos grandes y un pico corto para perforar a sus presas."
+    ],
+    "info": [
+      "Díptero braquísero de la familia Asilidae, moscas lobo o asesinas.",
+      "Cuerpo grande y velludo, cabeza con depresión entre ojos y pico corto; patas fuertes con cerdas.",
+      "Prados abiertos, claros de bosque y zonas soleadas de Europa; espera presas sobre vegetación.",
+      "Depredador voraz de otros insectos (moscas, abejas, avispas) que captura en vuelo e inyecta enzimas digestivas.",
+      "Se distingue de otros dípteros por tamaño, vellosidad y pico corto entre ojos enormes.",
+      "No pica a humanos; ayuda a controlar poblaciones de insectos en el ecosistema."
+    ]
+  },
+  {
+    "id": "carabus-galicianus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/carabus-galicianus-1.webp",
+      "img/carabus-galicianus-2.webp"
+    ],
+    "nombre": "Carabus galicianus",
+    "alternativas": [
+      "Escarabajo terrestre gallego",
+      "Carábido de Galicia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Carabus galicianus",
+    "pistas": [
+      "Insecto grande y metálico verde o azul, propio del noroeste de la Península.",
+      "Sin alas funcionales; corre por el suelo de bosques y matorrales del noroeste."
+    ],
+    "info": [
+      "Coleóptero carábido de la familia Carabidae, género Carabus, propio de Galicia.",
+      "Escarabajo grande (20-30 mm), de color metálico verde-azulado, sin alas desarrolladas; patas fuertes para correr.",
+      "Bosques de robles, castaños y matorrales del noroeste de España; suelo con hojarasca.",
+      "Depredador nocturno de otros invertebrados (caracoles, gusanos, insectos); adulto y larva cazan en el suelo.",
+      "Otros Carabus son más grandes o de otros colores; este es endémico del noroeste peninsular.",
+      "Indicador de bosques bien conservados; su presencia señala hábitats de calidad."
+    ]
+  },
+  {
+    "id": "graphosoma-lineatum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/graphosoma-lineatum-1.webp",
+      "img/graphosoma-lineatum-2.webp"
+    ],
+    "nombre": "Graphosoma lineatum",
+    "alternativas": [
+      "Pepinillo",
+      "Chinche de rayas",
+      "Graphosoma italicum"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Madrid",
+      "La Rioja"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hemiptera",
+    "cientifico": "Graphosoma lineatum",
+    "pistas": [
+      "Insecto escudo rojo con marcas negras al longo del cuerpo; forma de escudo amplio y plano.",
+      "Vive sobre plantas de umbelíferas (hinojo, zanahoria, apio) en verano."
+    ],
+    "info": [
+      "Hemíptero de la familia Pentatomidae, chinches escudo con forma de escudo y olor característico.",
+      "Cuerpo rojo brillante con marcas negras en tórax y élitros; forma de escudo amplio y plano.",
+      "Matorrales, prados y bordes de camino con umbelíferas en el sur y centro de Europa.",
+      "Se alimenta de savia de plantas; chupa con su pico los tallos y frutos de las umbelíferas.",
+      "Sus colores avisan de mal sabor (aposematismo); otras chinches escudo son verdes o marrones.",
+      "No es peligroso para el ser humano; su olor defensivo es desagradable pero no tóxico."
+    ]
+  },
+  {
+    "id": "periplaneta-americana",
+    "tipo": "animal",
+    "imagenes": [
+      "img/periplaneta-americana-1.webp"
+    ],
+    "nombre": "Periplaneta americana",
+    "alternativas": [
+      "Cucaracha americana",
+      "Cucaracha roja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Blattodea",
+    "cientifico": "Periplaneta americana",
+    "pistas": [
+      "Insecto grande marrón rojizo con banda clara en el borde del pronoto; corre muy rápido.",
+      "Cosmopolita y sinántropa; vive en alcantarillas, cocinas y lugares cálidos y húmedos."
+    ],
+    "info": [
+      "Insecto de la familia Blattidae, una de las cucarachas más grandes y comunes del mundo.",
+      "Cuerpo marrón rojizo de 30-40 mm, con bandas claras en bordes del pronoto; alas largas que cubren el abdomen.",
+      "Originaria de África, hoy cosmopolita en zonas cálidas; edificios, alcantarillas, cocinas y basureros.",
+      "Omnívora y carroñera; come restos de comida, papel, pegatina y materia orgánica.",
+      "Más grande y más rojiza que la cucaracha alemana, que tiene dos bandas oscuras en el pronoto.",
+      "Puede transmitir bacterias y alérgenos; considerada plaga urbana y sanitaria."
+    ]
+  },
+  {
+    "id": "pulex-irritans",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pulex-irritans-1.webp"
+    ],
+    "nombre": "Pulex irritans",
+    "alternativas": [
+      "Pulga humana",
+      "Pulga"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Siphonaptera",
+    "cientifico": "Pulex irritans",
+    "pistas": [
+      "Insecto pequeño sin alas y de salto poderoso; parasita de mamíferos y aves.",
+      "Cuerpo marrón oscuro comprimido lateralmente; patas traseras enormes para saltar entre pelos."
+    ],
+    "info": [
+      "Insecto de la familia Pulicidae, ectoparásito hematófago de mamíferos y aves.",
+      "Cuerpo de 1-4 mm, marrón oscuro, comprimido lateralmente, sin alas; patas traseras muy largas para saltar.",
+      "Cosmopolita; vive en el pelaje de mamíferos (perros, cerdos, humanos) y en sus nidos o lechos.",
+      "Se alimenta de sangre; sus picaduras causan picazón y pueden transmitir patógenos.",
+      "Más grande que otras pulgas domésticas; sus saltos son proporcionalmente mayores que los de cualquier otro animal.",
+      "Su saliva causa reacciones alérgicas en algunos huéspedes; controlada con antiparasitarios e higiene."
+    ]
+  },
+  {
+    "id": "scarabaeus-sp",
+    "tipo": "animal",
+    "imagenes": [
+      "img/scarabaeus-sp-1.webp"
+    ],
+    "nombre": "Scarabaeus sp.",
+    "alternativas": [
+      "Escarabajo del estiércol",
+      "Escarabajo pelotero"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Scarabaeus sp.",
+    "pistas": [
+      "Insecto negro y brillante que forma bolas de excremento animal y las rueda con patas traseras.",
+      "Habita en prados y pastizales con ganado; entierra el excremento para abonar el suelo."
+    ],
+    "info": [
+      "Coleóptero de la familia Scarabaeidae, escarabajos peloteros que entierran estiércol.",
+      "Cuerpo negro y brillante, de 15-30 mm, patas delanteras con dientes para cavar; antenas en abanico.",
+      "Prados, pastizales y zonas abiertas con mamíferos herbívoros; Europa y Mediterráneo.",
+      "Se alimenta de estiércol; forma bolas que entierra para alimentar a sus larvas, abonando y aireando el suelo.",
+      "Se diferencia de otros escarabeidos por hacer bolas de estiércol y su cuerpo negro sin pubescencia.",
+      "En el antiguo Egipto era símbolo de resurrección y renacimiento (escarabajo sagrado)."
+    ]
+  },
+  {
+    "id": "bombus-terrestris",
+    "tipo": "animal",
+    "imagenes": [
+      "img/bombus-terrestris-1.webp"
+    ],
+    "nombre": "Bombus terrestris",
+    "alternativas": [
+      "Abejorro terrestre",
+      "Abejorro de cola amarilla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Bombus terrestris",
+    "pistas": [
+      "Insecto grande y peludo con bandas de colores claros; vive en colonias bajo tierra.",
+      "Polinizador clave de tomates, arándanos y flores silvestres; vibra las flores para soltar polen."
+    ],
+    "info": [
+      "Himénoptero de la familia Apidae, abejorro social de colonias anuales con reina, obreras y zánganos.",
+      "Cuerpo grande y peludo de 15-22 mm, negro con dos bandas amarillas y cola blanca; zumbido característico.",
+      "Prados, jardines y campos de toda Europa; nidos bajo tierra en madrigueras de roedores o bajo losas.",
+      "Se alimenta de néctar y polen; poliniza con «vibración» (sonicación) flores como tomate y arándano.",
+      "Más grande y peludo que las abejas melíferas; la cola blanca lo distingue de otros abejorros de cola rojiza.",
+      "Importante polinizador comercial en invernaderos; sus poblaciones están en declive por pesticidas y pérdida de hábitat."
+    ]
+  },
+  {
+    "id": "brintesia-circe",
+    "tipo": "animal",
+    "imagenes": [
+      "img/brintesia-circe-1.webp"
+    ],
+    "nombre": "Brintesia circe",
+    "alternativas": [
+      "Satyrido grande",
+      "Mariposa parda con banda blanca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Brintesia circe",
+    "pistas": [
+      "Insecto alado con manchas oscuras en alas anteriores y ocelos en posteriores.",
+      "Vuela en verano por matorrales y bordes de bosque del sur de Europa; vuelo rápido y errático."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Satyrinae, mariposas pardas o satíridas.",
+      "Mariposa de 50-60 mm de envergadura, alas pardas con banda blanca ancha en anteriores y ocelos en posteriores.",
+      "Matorrales, bordes de bosque y claros del sur de Europa y norte de África; vuela en verano.",
+      "La oruga se alimenta de gramíneas; el adulto chupa néctar de flores y a veces savia de árboles heridos.",
+      "Se distingue de otras satíridas por su tamaño grande y banda blanca en alas anteriores.",
+      "No está amenazada; es común en hábitats mediterráneos y de bosque abierto."
+    ]
+  },
+  {
+    "id": "calliteara-pudibunda",
+    "tipo": "animal",
+    "imagenes": [
+      "img/calliteara-pudibunda-1.webp"
+    ],
+    "nombre": "Calliteara pudibunda",
+    "alternativas": [
+      "Palomilla tusa pálida",
+      "Oruga peluda de haya"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Calliteara pudibunda",
+    "pistas": [
+      "Polilla de alas claras y cuerpo velludo; su larva tiene cuatro grupos de cerdas en el lomo.",
+      "La larva se alimenta de hojas de varios árboles caducifolios como el roble."
+    ],
+    "info": [
+      "Lepidóptero de la familia Erebidae, subfamilia Lymantriinae, polillas de tussocks u orugas peludas.",
+      "Polilla de alas pálidas (amarillento-beige) con cuerpo y patas muy peludos; antenas del macho plumosas.",
+      "Bosques de caducifolios (haya, roble, abedul), parques y jardines de Europa; vuelo nocturno en primavera y verano.",
+      "La oruga es muy peluda con cuatro mechones de cerdas negras en el dorso; se alimenta de hojas de muchos árboles.",
+      "Se reconoce por su color pálido y pelaje abundante; otras polillas de la familia son más oscuras.",
+      "Los pelos de la oruga pueden causar irritación en la piel humana; no es plaga grave excepto en masas."
+    ]
+  }
+]

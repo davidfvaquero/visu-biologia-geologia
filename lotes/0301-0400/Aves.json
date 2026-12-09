@@ -1,0 +1,342 @@
+[
+  {
+    "id": "phoenicurus-ochruros",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/phoenicurus-ochruros-1.webp",
+      "img/phoenicurus-ochruros-2.webp"
+    ],
+    "nombre": "Phoenicurus ochruros",
+    "alternativas": [
+      "Colirrojo tizón",
+      "Colirrojo real"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Phoenicurus ochruros",
+    "pistas": [
+      "Pájaro pequeño de cola rojiza que mueve constantemente; macho negro oscuro y cola rojiza.",
+      "Se posa en tejados, muros y rocas; se le oye cantar desde puntos altos en primavera."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Muscicapidae (los moscaperos y Verwandte).",
+      "Unos 14 cm; macho negro oscuro con cola rojiza y mancha blanca en las alas; hembra parda con cola roja.",
+      "Zonas rocosas, acantilados, pueblos y ciudades; nidifica en grietas de muros y edificios.",
+      "Insectívoro; caza insectos en vuelo y en el suelo; migración parcial en las poblaciones del norte.",
+      "El colirrojo real (Phoenicurus phoenicurus) tiene la cara y el pecho naranja rojizo; el tizón, negro.",
+      "Común y extendido; no amenazado; se ha adaptado bien a entornos urbanos."
+    ]
+  },
+  {
+    "id": "pyrrhula-pyrrhula",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/pyrrhula-pyrrhula-1.webp",
+      "img/pyrrhula-pyrrhula-2.webp"
+    ],
+    "nombre": "Pyrrhula pyrrhula",
+    "alternativas": [
+      "Pincho real",
+      "Camachuelo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Pyrrhula pyrrhula",
+    "pistas": [
+      "Pájaro regordete de pico corto y grueso; macho con pecho rojo y cara negra.",
+      "Vive en bosques y parques; su canto es un silbido suave y melancólico."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Fringillidae (los pinzones).",
+      "Unos 15-18 cm; macho con cabeza y nuca negras, mejillas y pecho rojizos, lomo gris y pico corto y grueso.",
+      "Bosques de coníferas y mixtos, parques y jardines con arbustos de Europa y Asia templada.",
+      "Se alimenta de semillas, brotes y bayas; su pico grueso rompe semillas duras; cría en arbustos o árboles.",
+      "El pinzón vulgar (Fringilla coelebs) es más esbelto, con barras blancas en las alas y sin cara negra.",
+      "Común y estable; no amenazado; frecuente en comederos de jardín en invierno."
+    ]
+  },
+  {
+    "id": "sterna-paradisaea",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/sterna-paradisaea-1.webp",
+      "img/sterna-paradisaea-2.webp"
+    ],
+    "nombre": "Sterna paradisaea",
+    "alternativas": [
+      "Charrán ártico",
+      "Gaviota ártica"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Charadriiformes",
+    "cientifico": "Sterna paradisaea",
+    "pistas": [
+      "Gaviota pequeña de pico rojo y cola muy larga y bifurcada; hace la migración más larga del mundo.",
+      "Nidifica en el Ártico e inverna en la Antártida; vuela sobre océanos en su desplazamiento."
+    ],
+    "info": [
+      "Ave caradriforme de la familia Laridae (las gaviotas y charranes).",
+      "Unos 33-39 cm; cuerpo blanco y gris claro, pico y patas rojos, cola muy larga y profundamente bifurcada.",
+      "Nidifica en el Ártico circumpolar e inverna en el mar alrededor de la Antártida; migración transoceánica.",
+      "Pesca pequeños peces y crustáceos en superficie; anida en colonias en costas y tundra.",
+      "El charrán común (Sterna hirundo) es más grande, con pico rojo pero cola menos bifurcada y alas más anchas.",
+      "Realiza la migración más larga de cualquier animal: hasta 70.000 km al año; no amenazado globalmente."
+    ]
+  },
+  {
+    "id": "aquila-chrysaetos",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aquila-chrysaetos-1.webp",
+      "img/aquila-chrysaetos-2.webp"
+    ],
+    "nombre": "Aquila chrysaetos",
+    "alternativas": [
+      "Águila real",
+      "Águila dorada"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aquila chrysaetos",
+    "pistas": [
+      "Gran ave rapaz de alas largas y anchas, con dorso marrón dorado en la nuca; caza presas medianas.",
+      "Vive en montañas y zonas abiertas; construye nidos enormes en riscos o árboles altos."
+    ],
+    "info": [
+      "Ave rapaz de la familia Accipitridae.",
+      "Hasta 90 cm de envergadura; plumaje marrón oscuro con reflejos dorados en la nuca y la nuca; cola larga y ancha.",
+      "Montañas, zonas rocosas y abiertas de Europa, Asia y América del Norte; en España, sierras y sistemas montañosos.",
+      "Depredador de conejos, liebres, marmotas y aves medianas; caza en vuelo planeado o posado en riscos.",
+      "El buitre leonado (Gyps fulvus) es más grande, con cabeza calva y cuello plumoso; el águila real tiene cabeza plumada.",
+      "Protegido y en recuperación; amenazado por envenenamiento, electrocución y molestias en la cría."
+    ]
+  },
+  {
+    "id": "falco-peregrinus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-peregrinus-1.webp",
+      "img/falco-peregrinus-2.webp"
+    ],
+    "nombre": "Falco peregrinus",
+    "alternativas": [
+      "Halcón peregrino",
+      "Halcon pilgrim"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco peregrinus",
+    "pistas": [
+      "Rapaz de espalda gris azulada y bigote negro; el ave más rápida en su picado en busca de presas.",
+      "Nidifica en acantilados y edificios altos; caza otras aves en vuelo."
+    ],
+    "info": [
+      "Ave rapaz de la familia Falconidae.",
+      "Unos 40-50 cm; espalda gris azulada, barriga blanco con barras negras, bigote negro característico y alas largas y puntiagudas.",
+      "Cosmopolita; acantilados, costas y ciudades con edificios altos; en España, norte y este de la Península.",
+      "Caza aves en vuelo con picados vertiginosos de más de 300 km/h; anida en salientes de roca o edificios.",
+      "El halcón comun (Falco tinnunculus) es más pequeño, con cola rojiza y castaña y sin bigote negro tan marcado.",
+      "Recuperado tras el descenso por pesticidas; protegido; sensible a molestias en la época de cría."
+    ]
+  },
+  {
+    "id": "milvus-milvus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/milvus-milvus-1.webp",
+      "img/milvus-milvus-2.webp"
+    ],
+    "nombre": "Milvus milvus",
+    "alternativas": [
+      "Milan real",
+      "Milano"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Milvus milvus",
+    "pistas": [
+      "Rapaz de cola profundamente bifurcada y plumaje rufo; vuela planeando con alas en forma de V.",
+      "Oroñero y depredador oportunista; frecuenta vertederos y campiña abierta."
+    ],
+    "info": [
+      "Ave rapaz de la familia Accipitridae.",
+      "Unos 60-70 cm; plumaje rufo pardo, cabeza grisácea y cola larga, profundamente bifurcada en vuelo.",
+      "Europa y norte de África; en España, norte y centro de la Península y Baleares; zonas abiertas con árboles.",
+      "Oroñero y cazador oportunista: carroña, pequeños vertebrados, insectos y desechos; anida en árboles.",
+      "El milano negro (Milvus migrans) es más oscuro, con cola menos bifurcada y cabeza más oscura; el real es más rufo.",
+      "Poblaciones en declive por envenenamiento y pérdida de hábitat; protegido en la UE."
+    ]
+  },
+  {
+    "id": "sylvia-atricapilla",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/sylvia-atricapilla-1.webp",
+      "img/sylvia-atricapilla-2.webp"
+    ],
+    "nombre": "Sylvia atricapilla",
+    "alternativas": [
+      "Curruca capirotada",
+      "Curruca de cabeza negra"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Sylvia atricapilla",
+    "pistas": [
+      "Pájaro pequeño de canto melodioso; macho con cabeza negra y cuerpo grisáceo.",
+      "Vive en bosques y matorrales con arbustos; se alimenta de insectos y bayas."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Sylviidae (las currucas).",
+      "Unos 13-15 cm; macho con cabeza negra, cara gris y cuerpo gris oliváceo; hembra con cabeza marrón.",
+      "Bosques, matorrales, parques y jardines de Europa, Asia occidental y África septentrional.",
+      "Insectívoro en verano y frugívoro en otoño e invierno; canta desde lo alto de arbustos; migra en el norte.",
+      "La curruca común (Sylvia communis) tiene la cabeza gris en el macho, no negra, y una zona blanca en las plumas exteriores de la cola.",
+      "Común y extendido; no amenazado; poblaciones estables en Europa."
+    ]
+  },
+  {
+    "id": "corvus-corone",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/corvus-corone-1.webp",
+      "img/corvus-corone-2.webp"
+    ],
+    "nombre": "Corvus corone",
+    "alternativas": [
+      "Corneja negra",
+      "Cuervo común"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Corvus corone",
+    "pistas": [
+      "Pájaro grande y totalmente negro, inteligente y gregario; grazna fuerte y áspero.",
+      "Omnívoro y oportunista; vive en campos, pueblos y ciudades de toda Europa."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae (los cuervos y urracas).",
+      "Unos 45-47 cm; plumaje íntegromente negro con brillo azulado o verdoso, pico fuerte y negro, cola cuadrada.",
+      "Campos abiertos, bosques, parques y zonas urbanas de Europa y Asia occidental; residente todo el año.",
+      "Omnívoro muy oportunista: carroña, insectos, pequeños vertebrados, huevos, semillas y desechos humanos.",
+      "El cuervo (Corvus corax) es mucho mayor, con pico más fuerte y cuneiforme y cola en cuña; la corneja es más pequeña.",
+      "Común y no amenazado; muy adaptable a entornos modificados por el ser humano."
+    ]
+  },
+  {
+    "id": "neophron-percnopterus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/neophron-percnopterus-1.webp",
+      "img/neophron-percnopterus-2.webp"
+    ],
+    "nombre": "Neophron percnopterus",
+    "alternativas": [
+      "Alimoche común",
+      "Buitre egipcio"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Neophron percnopterus",
+    "pistas": [
+      "Buitre pequeño de plumaje blanco y cara amarilla; cola en cuña y vuelo ágil sobre campiña abierta.",
+      "Se alimenta de carroña y huevos; usa piedras para romper avestruces u otros huevos grandes."
+    ],
+    "info": [
+      "Ave rapaz de la familia Accipitridae.",
+      "Unos 60 cm; plumaje blanco con alas negras en la punta, cara amarilla sin plumas y cola en cuña; pico ligeramente curvado.",
+      "Zonas abiertas con acantilados y roquedos de Europa, África y Asia; en España, peninsular y Baleares; migra a África.",
+      "Oroñero de carroña, huevos y pequeños animales; famoso por usar piedras para romper huevos de avestruz.",
+      "El buitre leonado (Gyps fulvus) es mucho mayor, sin cara amarilla desnuda y cola corta; el alimoche es más pequeño y blanco.",
+      "En peligro de extinción en España; amenazado por envenenamiento, electrocución y pérdida de hábitat."
+    ]
+  },
+  {
+    "id": "circaetus-gallicus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/circaetus-gallicus-1.webp",
+      "img/circaetus-gallicus-2.webp"
+    ],
+    "nombre": "Circaetus gallicus",
+    "alternativas": [
+      "Culebrera europea",
+      "Águila culebrera"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Circaetus gallicus",
+    "pistas": [
+      "Rapaz de cabeza grande y plumaje pardo claro por abajo con bandas oscuras; especialista en serpientes.",
+      "Vuela planeando sobre campiña abierta y matorral en busca de reptiles."
+    ],
+    "info": [
+      "Ave rapaz de la familia Accipitridae.",
+      "Unos 62-67 cm; cabeza grande y redondeada, plumaje pardo claro por abajo con barras oscuras, alas largas y anchas.",
+      "Zonas abiertas con matorral, encinares y zonas de transición de Europa, África y Asia; en España, peninsular.",
+      "Se alimenta casi exclusivamente de serpientes y otros reptiles; caza en vuelo planeado o posado en postes.",
+      "El aguilucho lagunero (Circus aeruginosus) es más esbelto, con cola larga y alas en diédro; la culebrera tiene cabeza grande y cuello corto.",
+      "Protegido; poblaciones estables o en leve recuperación; sensible a la molestia en la cría y al envenenamiento."
+    ]
+  }
+]

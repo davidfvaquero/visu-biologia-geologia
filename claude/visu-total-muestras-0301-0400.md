@@ -21,3 +21,25 @@
 | usnea-florida | Hongos y líquenes | Usnea florida | B | usnea-florida-1 | foto OK |
 | morchella-conica | Hongos y líquenes | Morchella conica | B | morchella-conica-1 | foto OK |
 | fuligo-septica | Hongos y líquenes | Fuligo septica | B | fuligo-septica-1 | foto OK |
+| dasypogon-diadema | Insectos | Dasypogon diadema | B | dasypogon-diadema-1, dasypogon-diadema-2 | foto OK |
+| carabus-galicianus | Insectos | Carabus galicianus | B | carabus-galicianus-1, carabus-galicianus-2 | foto OK |
+| graphosoma-lineatum | Insectos | Graphosoma lineatum | B | graphosoma-lineatum-1, graphosoma-lineatum-2 | foto OK |
+| periplaneta-americana | Insectos | Periplaneta americana | B | periplaneta-americana-1 | foto OK |
+| pulex-irritans | Insectos | Pulex irritans | B | pulex-irritans-1 | foto OK |
+| scarabaeus-sp | Insectos | Scarabaeus sp. | B | scarabaeus-sp-1 | foto OK |
+| bombus-terrestris | Insectos | Bombus terrestris | C | bombus-terrestris-1 | foto OK |
+| brintesia-circe | Insectos | Brintesia circe | C | brintesia-circe-1 | foto OK |
+| calliteara-pudibunda | Insectos | Calliteara pudibunda | B | calliteara-pudibunda-1 | foto OK |
+| galathea-squamifera | Otros artrópodos | Galathea squamifera | C | galathea-squamifera-1 | foto OK |
+| liocarcinus-depurator | Otros artrópodos | Liocarcinus depurator | C | liocarcinus-depurator-1 | foto OK |
+| macropodia-rostrata | Otros artrópodos | Macropodia rostrata | C | macropodia-rostrata-1 | foto OK |
+| patella-pellucida | Moluscos | Patella pellucida | B | patella-pellucida-1 | foto OK |
+| pinna-fragilis | Moluscos | Pinna fragilis | B | pinna-fragilis-1 | foto OK |
+| pteria-hirundo | Moluscos | Pteria hirundo | B | pteria-hirundo-1 | foto OK |
+| aequipecten-opercularis | Moluscos | Aequipecten opercularis | B | aequipecten-opercularis-1 | foto OK |
+| trivia-monacha | Moluscos | Trivia monacha | B | trivia-monacha-1 | foto OK |
+| turritella-sp | Moluscos | Turritella sp. | B | turritella-sp-1 | foto OK |
+| anemonia-viridis | Otros invertebrados | Anemonia viridis | B | anemonia-viridis-1 | foto OK |
+| clavelina-lepadiformis | Otros invertebrados | Clavelina lepadiformis | C | clavelina-lepadiformis-1 | foto OK |
+| echinocardium-cordatum | Otros invertebrados | Echinocardium cordatum | B | echinocardium-cordatum-1 | foto OK |
+| corallium-rubrum | Otros invertebrados | Corallium rubrum | B | corallium-rubrum-1 | foto OK |

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "lepidorhombus-whiffiagonis",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/lepidorhombus-whiffiagonis-1.webp",
+      "img/lepidorhombus-whiffiagonis-2.webp"
+    ],
+    "nombre": "Lepidorhombus whiffiagonis",
+    "alternativas": [
+      "Rabo de gallo",
+      "Cornábre",
+      "Rapante"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Pleuronectiformes",
+    "cientifico": "Lepidorhombus whiffiagonis",
+    "pistas": [
+      "Plano de fondo marino, con ambos ojos en el lado izquierdo y boca grande con dientes agudos.",
+      "Color pardo pardusco sobre arena y grava; vive en fondos blandos de la plataforma continental."
+    ],
+    "info": [
+      "Pez teleósteo del orden Pleuronectiformes, familia Scophthalmidae (los lenguados de mar).",
+      "Cuerpo aplanado, asimétrico, con ambos ojos situados en el lado izquierdo; boca grande y dientes afilados.",
+      "Fondos de arena, grava y fango entre 100 y 700 m del Atlántico noreste y el Mediterráneo occidental.",
+      "Depredador de peces pequeños, crustáceos y cefalópodos; caza emboscada sobre el fondo blando.",
+      "El rodaballo (Psetta maxima) tiene el cuerpo más romo y los ojos en el lado izquierdo también, pero con escamas óseas en la cabeza.",
+      "Especies muy apreciada en gastronomía y pesquería comercial; su stock está muy explotado en algunas zonas."
+    ]
+  },
+  {
+    "id": "alosa-fallax",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/alosa-fallax-1.webp",
+      "img/alosa-fallax-2.webp"
+    ],
+    "nombre": "Alosa fallax",
+    "alternativas": [
+      "Sábalo",
+      "Alosa",
+      "Sábalo del Atlántico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Alosa fallax",
+    "pistas": [
+      "Pez plateado y alargado con una mancha oscura tras la branquias; sube los ríos en primavera para desovar.",
+      "Forma bancos en aguas costeras y de estuario; es migrador entre el mar y los cursos dulces."
+    ],
+    "info": [
+      "Pez teleósteo del orden Clupeiformes, familia Clupeidae (las sardinas y anchoas).",
+      "Cuerpo fusiforme y plateado de hasta 50 cm, con una mancha oscura tras la cubierta branquial y quilla ventral.",
+      "Atlántico noreste, Mediterráneo y mares adyacentes; migra entre el mar y los ríos dulces para reproducirse.",
+      "Se alimenta de plancton, pequeños crustáceos y larvas de peces; desova en primavera en tramos bajos de ríos.",
+      "La sardina (Sardina pilchardus) es más pequeña, no remonta ríos y carece de quilla ventral tan marcada.",
+      "Pescado comercial tradicional; poblaciones declinadas por presas y contaminación de ríos; vulnerables."
+    ]
+  },
+  {
+    "id": "cottus-gobio",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/cottus-gobio-1.webp",
+      "img/cottus-gobio-2.webp"
+    ],
+    "nombre": "Cottus gobio",
+    "alternativas": [
+      "Cachuelo",
+      "Escorpión de río",
+      "Cottus bubalis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Cottus gobio",
+    "pistas": [
+      "Pequeño pez de ríos fríos y limpios, con cabeza grande, boca ancha y aletas pectorales en forma de abanico.",
+      "Vive oculto entre piedras del lecho rocoso; no tiene vejiga natatoria, por eso se mantiene en el fondo."
+    ],
+    "info": [
+      "Pez teleósteo del orden Scorpaeniformes, familia Cottidae (los escorpiónidos de agua dulce).",
+      "Hasta 15 cm; cabeza grande y aplastada, boca amplia, piel sin escamas y aletas pectorales grandes y separadas.",
+      "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; Europa y la Península.",
+      "Esquivo y nocturno; se alimenta de pequeños invertebrados bentónicos y huevos de otros peces.",
+      "El gobio (Gobius) tiene aleta pélvica modificada en ventosa y vive en mares, no en ríos fríos de montaña.",
+      "Bioindicador de buena calidad del agua; poblaciones fragmentadas por presas y canales; protegido en varios países."
+    ]
+  },
+  {
+    "id": "scyliorhinus-canicula",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/scyliorhinus-canicula-1.webp",
+      "img/scyliorhinus-canicula-2.webp"
+    ],
+    "nombre": "Scyliorhinus canicula",
+    "alternativas": [
+      "Pintarroja",
+      "Gata",
+      "Musola"
+    ],
+    "prioridad": "A",
+    "comunidades": [
+      "Asturias",
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Chondrichthyes",
+    "orden": "Carcharhiniformes",
+    "cientifico": "Scyliorhinus canicula",
+    "pistas": [
+      "Pequeño tiburón de fondo con manchas oscuras sobre piel clara y dos aletas dorsales situadas muy atrás.",
+      "Pone cápsulas huevas con filamentos ('merceditas') que se enredan en algas y rocas del fondo."
+    ],
+    "info": [
+      "Elasmobranquio de la familia Scyliorhinidae, orden Carcharhiniformes; no es un pez óseo.",
+      "Cuerpo esbelto con manchas marrón oscuras sobre fondo claro; piel áspera (dentículos dérmicos); dos dorsales pequeñas y atrasadas.",
+      "Fondos arenosos o fangosos de la plataforma continental (20-400 m); Atlántico nororiental y Mediterráneo.",
+      "Depredador nocturno de crustáceos, moluscos y peces pequeños; ovíparo, pone cápsulas con filamentos enrollados.",
+      "El alitán (Scyliorhinus stellaris) es mayor, con manchas mayores; la musola (Mustelus) carece de manchas y tiene dorsales más grandes.",
+      "Común en capturas accesorias; se usa en investigación y como cebo; no amenazada globalmente (UICN: menor preocupación)."
+    ]
+  }
+]

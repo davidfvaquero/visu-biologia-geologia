@@ -1,0 +1,70 @@
+[
+  {
+    "id": "bufo-bufo",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/bufo-bufo-1.webp",
+      "img/bufo-bufo-2.webp"
+    ],
+    "nombre": "Bufo bufo",
+    "alternativas": [
+      "Sapo común",
+      "Sapo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Bufo bufo",
+    "pistas": [
+      "Anfibio de piel verrugosa y pardo-grisáceo que camina más que salta; croa en charcas en primavera.",
+      "Glándulas venenosas en los hombros (parotoides); pasa el día escondido bajo piedras y troncos."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Bufonidae.",
+      "Hasta 15 cm; piel seca, verrugosa y pardo-grisácea; glándulas parotoides prominentes detrás de los ojos.",
+      "Bosques, prados, jardines y parques de casi toda Europa; necesita charcas o estanques para reproducirse.",
+      "Nocturno y terrestre fuera de la época de cría; se alimenta de insectos, gusanos y caracoles.",
+      "El sapo de espuelas (Pelobates cultripes) tiene pupila vertical y espolones en las patas traseras; el sapo común, no.",
+      "Protegido por normativa europea; frecuente atropello en migraciones de primavera hacia los puntos de agua."
+    ]
+  },
+  {
+    "id": "lissotriton-boscai",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/lissotriton-boscai-1.webp",
+      "img/lissotriton-boscai-2.webp"
+    ],
+    "nombre": "Lissotriton boscai",
+    "alternativas": [
+      "Tritón ibérico",
+      "Tritón de Bosca"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Caudata",
+    "cientifico": "Lissotriton boscai",
+    "pistas": [
+      "Pequeño tritón de cola aplanada; el macho en celo muestra membrana palmeada entre los dedos traseros.",
+      "Endemismo de la Península Ibérica; vive en charcas y fuentes frías del norte y oeste."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae.",
+      "Unos 8-9 cm; dorso pardo o verdoso con manchas oscuras, vientre naranja o amarillo sin manchas; macho en celo con cresta baja y membranas palmeadas.",
+      "Charcas, abrevaderos y cursos lentos con vegetación del norte y oeste de la Península Ibérica.",
+      "Acuático en primavera y terrestre el resto del año; come insectos, larvas y pequeños crustáceos.",
+      "El tritón jaspeado (Triturus marmoratus) es mayor, verde con manchas oscuras y cresta alta en el macho; el ibérico es más pequeño y pardo.",
+      "Endemismo ibérico protegido; vulnerable a la pérdida de puntos de agua y la introducción de peces en charcas."
+    ]
+  }
+]

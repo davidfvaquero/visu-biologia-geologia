@@ -1,0 +1,126 @@
+[
+  {
+    "id": "anemonia-viridis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/anemonia-viridis-1.webp"
+    ],
+    "nombre": "Anemonia viridis",
+    "alternativas": [
+      "Anémona de aguamarina",
+      "Anémona de aguamala",
+      "Actinia viridis"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Actiniaria",
+    "cientifico": "Anemonia viridis",
+    "pistas": [
+      "Cnidario marino con tentáculos verdes y puntiagudos; vive fijo en rocas del Mediterráneo y Atlántico.",
+      "Al extender los tentáculos parece una flor; al tocarlos los recoge y queda como una bola gelatinosa."
+    ],
+    "info": [
+      "Cnidario de la familia Actiniidae, anémona de mar con tentáculos verdes y puntiagudos.",
+      "Cuerpo cilíndrico fijado al sustrato con disco basal; tentáculos verdes y puntiagudos con cnidocitos urticantes.",
+      "Rocas y paredes de la zona intermareal y somera del Mediterráneo y el Atlántico europeo; aguanta la bajamar con tentáculos recogidos.",
+      "Carnívora; captura pequeños peces e invertebrados con los cnidocitos de sus tentáculos y los lleva a la boca central.",
+      "Sus tentáculos verdes y puntiagudos la distinguen de otras anémonas de tentáculos más cortos o de otros colores.",
+      "Su picadura es urticante pero no peligrosa para el ser humano; causa picazón y enrojecimiento leve."
+    ]
+  },
+  {
+    "id": "clavelina-lepadiformis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/clavelina-lepadiformis-1.webp"
+    ],
+    "nombre": "Clavelina lepadiformis",
+    "alternativas": [
+      "Ampolla de mar",
+      "Ascidia bombillo",
+      "Tunicado de bombilla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Enterogona",
+    "categoria": "Otros invertebrados",
+    "cientifico": "Clavelina lepadiformis",
+    "pistas": [
+      "Colonia marina transparente con forma de pequeña bolsa; vive en grupos sobre rocas y algas del litoral.",
+      "Cada individuo tiene dos sifones visibles y el cuerpo es translúcido, casi como vidrio de colores pálidos."
+    ],
+    "info": [
+      "Tunicado (cordado marino) de la familia Clavelinidae, forma colonias de individuos translúcidos tipo ampolla.",
+      "Colonia de zooides individuales de 2-4 cm, transparentes como vidrio, con forma de pequeña ampolla; dos sifones por individuo.",
+      "Rocas, algas y estructuras sumergidas del litoral del Atlántico nororiental y el Mediterráneo; desde la superficie hasta unos 20 m.",
+      "Filtroador; aspira agua por el sifón inhalante, filtra partículas orgánicas con su branquio y expulsa por el sifón exhalante.",
+      "Se distingue de otras ascidias por su cuerpo transparente y forma de ampolla; vive en colonias, no es solitaria.",
+      "Es una especie pionera que coloniza rápidamente superficies sumergidas; a veces es considerada biofouling en embarcaciones."
+    ]
+  },
+  {
+    "id": "echinocardium-cordatum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/echinocardium-cordatum-1.webp"
+    ],
+    "nombre": "Echinocardium cordatum",
+    "alternativas": [
+      "Erizo corazón",
+      "Papa de mar",
+      "Erizo de corazón"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Spatangoida",
+    "cientifico": "Echinocardium cordatum",
+    "pistas": [
+      "Equinodermo con cuerpo aplanado y espinas cortas y suaves; se entierra en la arena marina.",
+      "Vive enterrado en fondos arenosos; se alimenta de detritos y microorganismos del sedimento."
+    ],
+    "info": [
+      "Equinodermo de la familia Loveniidae, erizo de corazón o erizo spatangoide con cuerpo en forma de corazón.",
+      "Cuerpo aplanado en forma de corazón de 5-10 cm, con espinas cortas y suaves de color pardo; boca en la superficie inferior.",
+      "Fondos arenosos y fangosos del Atlántico nororiental, el Mar del Norte y el Mediterráneo; enterrado en la arena hasta 20 cm de profundidad.",
+      "Detritívoro; se alimenta de materia orgánica y microorganismos del sedimento mientras se mueve lentamente bajo la arena.",
+      "A diferencia de otros erizos, su cuerpo es aplanado y en forma de corazón, no globular; sus espinas son cortas y sedosas.",
+      "No es peligroso para el ser humano; sus espinas son suaves y no urticantes."
+    ]
+  },
+  {
+    "id": "corallium-rubrum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/corallium-rubrum-1.webp"
+    ],
+    "nombre": "Corallium rubrum",
+    "alternativas": [
+      "Coral rojo",
+      "Coral de joyería"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Alcyonacea",
+    "cientifico": "Corallium rubrum",
+    "pistas": [
+      "Cnidario colonial que forma ramas de color intenso; su esqueleto de calcita se usa para adornos desde la antigüedad.",
+      "Vive en fondos rocosos oscuros del Mediterráneo, en cuevas y sobrehangs lejos de la luz directa del sol."
+    ],
+    "info": [
+      "Cnidario anthozoo de la familia Coralliidae, el coral rojo precioso del Mediterráneo; colonia de pólipos con esqueleto de calcita.",
+      "Colonia de pólipos pequeños con tentáculos blancos; el esqueleto es de color rojo intenso a rojo rosado, duro y ramificado.",
+      "Fondos rocosos oscuros del Mediterráneo, en cuevas, oquedades y sobrehangs lejos de la luz directa; 10-300 m de profundidad.",
+      "Sus pólipos capturan plancton del agua con sus tentáculos; crece muy lentamente (unos pocos mm al año).",
+      "Se distingue de otros corales por su esqueleto rojo intenso usado en joyería; no tiene zooxantelas (no depende de la luz).",
+      "Muy explotada históricamente para joyería; poblaciones en declive y protegida en varias áreas marinas del Mediterráneo."
+    ]
+  }
+]

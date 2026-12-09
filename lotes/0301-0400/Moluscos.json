@@ -1,0 +1,183 @@
+[
+  {
+    "id": "patella-pellucida",
+    "tipo": "animal",
+    "imagenes": [
+      "img/patella-pellucida-1.webp"
+    ],
+    "nombre": "Patella pellucida",
+    "alternativas": [
+      "Lapa de rayos azules",
+      "Lapa azul"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Patellogastropoda",
+    "cientifico": "Patella pellucida",
+    "pistas": [
+      "Molusco con concha cónica pequeña y líneas brillantes; vive sobre algas del litoral.",
+      "Concha translúcida y brillante con marcas de color; se alimenta de algas en la zona intermareal."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Patellidae, las lapas o lapas de concha cónica.",
+      "Concha pequeña (2-3 cm), cónica, translúcida y brillante con líneas iridiscentes radiantes; pie grande y musculoso.",
+      "Zona intermareal de costas rocosas del Atlántico nororiental; vive exclusivamente sobre algas pardas como Laminaria.",
+      "Herbívoro; raspa algas y microalgas de la superficie de las frondas con su rádula.",
+      "Más pequeña y con líneas de color que otras lapas; la lapa común es mayor y gris, sin líneas de color.",
+      "Su concha es frágil y se rompe fácilmente; es sensible a la contaminación y se usa como bioindicador."
+    ]
+  },
+  {
+    "id": "pinna-fragilis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pinna-fragilis-1.webp"
+    ],
+    "nombre": "Pinna fragilis",
+    "alternativas": [
+      "Nácara frágil",
+      "Pinna común"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pteriida",
+    "cientifico": "Atrina fragilis",
+    "pistas": [
+          "Molusco bivalvo grande con concha alargada, puntiaguda y delicada; se entierra verticalmente en fondos blandos del mar.",
+          "Produce hilos de seda marina para anclarse; la concha es delicada y se rompe con facilidad."
+        ],
+    "info": [
+      "Bivalvo marino de la familia Pinnidae, las nácaras o pinnas; Atrina fragilis es el nombre actual.",
+      "Concha grande (30-50 cm), alargada, triangular y muy frágil, de color pardo oscuro; se entierra verticalmente en el sedimento.",
+      "Fondos blandos (arena y fango) del Mediterráneo y el Atlántico occidental; desde el litoral hasta profundidades moderadas.",
+      "Filtroador; se alimenta de partículas orgánicas suspendidas en el agua que filtra con sus branquias.",
+      "Más grande y frágil que otras pinnas; su nombre cambió de Pinna fragilis a Atrina fragilis por revisión taxonómica.",
+      "Poblaciones en declive por pesca, anclaje y degradación de hábitats; protegida en algunas zonas del Mediterráneo."
+    ]
+  },
+  {
+    "id": "pteria-hirundo",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pteria-hirundo-1.webp"
+    ],
+    "nombre": "Pteria hirundo",
+    "alternativas": [
+      "Ostra alada",
+      "Pteria"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pteriida",
+    "cientifico": "Pteria hirundo",
+    "pistas": [
+      "Molusco bivalvo con concha alargada y extensiones laterales; vive anclado en fondos marinos someros.",
+      "Concha con extensiones laterales que le dan forma de ave en vuelo; se fija con hilos de byssus."
+    ],
+    "info": [
+      "Bivalvo marino de la familia Pteriidae, las ostras aladas; concha irregular con extensiones aladas laterales.",
+      "Concha alargada con «alas» en ambos extremos y superficie escamosa; se ancla al sustrato con byssus (hilos proteicos).",
+      "Fondos rocosos y de arena del Mediterráneo y el Atlántico oriental; zona infralitoral hasta unos 100 m de profundidad.",
+      "Filtroador; se alimenta de plancton y partículas orgánicas que filtra del agua con sus branquias.",
+      "Se diferencia de las ostras verdaderas (Ostreidae) por su concha alada y su forma más alargada e irregular.",
+      "No es de interés comercial importante; se encuentra ocasionalmente en redes de pesca de arrastre."
+    ]
+  },
+  {
+    "id": "aequipecten-opercularis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/aequipecten-opercularis-1.webp"
+    ],
+    "nombre": "Aequipecten opercularis",
+    "alternativas": [
+      "Vieira pequeña",
+      "Volandeira",
+      "Escalopa"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Aequipecten opercularis",
+    "pistas": [
+      "Bivalvo con concha en forma de abanico y radios marcados; nada abriendo y cerrando las valvas.",
+      "De valor comercial; se pesca para consumo humano en Europa; su carne es blanca y apreciada."
+    ],
+    "info": [
+      "Bivalvo marino de la familia Pectinidae, las vieiras o estacas; concha en forma de abanico con radios.",
+      "Concha redondeada en forma de abanico de 5-8 cm, con radios marcados y oreletas desiguales en el umbo; colores variables.",
+      "Fondos arenosos y fangosos del Atlántico nororiental, el Canal de la Mancha y el Mar del Norte; hasta unos 200 m.",
+      "Filtroador de plancton; puede nadar a corto plazo abriendo y cerrando las valvas para escapar de depredadores.",
+      "Más pequeña que la vieira grande (Pecten maximus) y con radios más marcados; es una especie comercial importante.",
+      "Su población se gestiona con tallas mínimas y veda en zonas de reproducción para asegurar la sostenibilidad pesquera."
+    ]
+  },
+  {
+    "id": "trivia-monacha",
+    "tipo": "animal",
+    "imagenes": [
+      "img/trivia-monacha-1.webp"
+    ],
+    "nombre": "Trivia monacha",
+    "alternativas": [
+      "Cauri europeo",
+      "Cauri manchado"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Littorinimorpha",
+    "cientifico": "Trivia monacha",
+    "pistas": [
+      "Caracol marino pequeño con concha brillante y lisa, sin espirales visibles, de color pardo con puntos oscuros.",
+      "Vive en costas rocosas del Atlántico; se alimenta de ascidias y otros invertebrados sésiles."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Triviidae, los cauris europeos; concha brillante y esmaltada.",
+      "Concha pequeña (1-2 cm), lisa y brillante, de color pardo o rosado con manchas oscuras; espiral no visible externamente.",
+      "Costas rocosas del Atlántico nororiental, desde Noruega hasta Senegal, y el Mediterráneo; bajo piedras en el intermareal.",
+      "Se alimenta de ascidias y otros invertebrados marinos sésiles; la manto cubre la concha manteniéndola brillante.",
+      "Más pequeña que el cauri tigre y con manchas menos llamativas; su concha es esmaltada por el manto.",
+      "No es de interés comercial; es apreciada por coleccionistas de conchas por su brillo y forma."
+    ]
+  },
+  {
+    "id": "turritella-sp",
+    "tipo": "animal",
+    "imagenes": [
+      "img/turritella-sp-1.webp"
+    ],
+    "nombre": "Turritella sp.",
+    "alternativas": [
+      "Caracol torre",
+      "Caracol rosca"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Littorinimorpha",
+    "cientifico": "Turritella sp.",
+    "pistas": [
+      "Gasterópodo marino con concha alta y alargada en espiral, como una columna; vive enterrado en arenas marinas.",
+      "Concha con muchas vueltas y surcos; se entierra en fondos arenosos y se alimenta filtrando el agua."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Turritellidae, con concha alta, alargada y en espiral como una torre.",
+      "Concha alta y alargada de 2-5 cm con muchas vueltas y surcos espirales; abertura ovalada y sifón corto.",
+      "Fondos arenosos y fangosos marinos de todo el mundo; entrañada en la arena, solo la cabeza y el pie sobresalen.",
+      "Filtroador; se alimenta de partículas orgánicas y microrganismos que filtra del agua mientras está enterrada.",
+      "Se distingue de otros gasterópodos marinos por su concha alta en espiral con muchas vueltas y surcos marcados.",
+      "Sus conchas fósiles son comunes en depósitos marinos antiguos; algunas especies forman «turritelas» en rocas sedimentarias."
+    ]
+  }
+]
