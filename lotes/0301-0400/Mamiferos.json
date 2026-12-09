@@ -27,9 +27,9 @@
     ],
     "info": [
       "Mamífero artiodáctilo de la familia Bovidae, especie doméstica descendiente del uro (Bos primigenius).",
-      "Hasta 150 cm a la cruz y 600-1000 kg; cuerpo robusto, pezuñas hendidas, rumiante con cuatro estómagos; cuernos según raza.",
+      "Hasta 150 cm a la cruz y 600-1000 kg; cuerpo robusto, pezuñas hendidas, rumiante con un estómago de cuatro compartimentos; cuernos según raza.",
       "Domesticado en todo el mundo; vive en granjas, pastos y dehesas; origen en el suroeste de Asia hace unos 10.000 años.",
-      "Herbívoro rumiante: come hierba y forraje, lo regurgita y lo remastica; cría una cría por parto tras unos 9 meses de gestación.",
+      "Herbívoro rumiante: come hierba y forraje, lo regurgita y lo remastica; tiene una cría por parto tras unos 9 meses de gestación.",
       "El bisonte (Bison bonasus) es salvaje, más peludo y con joroba; el bovino doméstico es más manso y variado en razas.",
       "Especie doméstica no amenazada; razas tradicionales son objeto de conservación por su valor genético y cultural."
     ]
@@ -49,9 +49,7 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Andalucía",
-      "Castilla-La Mancha",
-      "Extremadura"
+      "Asturias"
     ],
     "reino": "Animalia",
     "grupo": "Mammalia",
@@ -67,7 +65,7 @@
       "Matorral mediterráneo con claros y pastizales de Sierra Morena, Doñana y zonas de Castilla-La Mancha y Extremadura.",
       "Especialista en conejo europeo (más del 80 % de su dieta); solitario y territorial; cría 1-4 crías en madrigueras ocultas.",
       "El lince boreal (Lynx lynx) es más grande, vive en bosques de Europa central y norte, y no tiene manchas tan marcadas.",
-      "En peligro crítico hasta hace poco; recuperación gracias a programas de cría en cautividad y reintroducción; aún vulnerable."
+      "En Peligro Crítico en 2002 y 2008, En Peligro desde 2015 y Vulnerable desde 2024; recuperación gracias a programas de cría en cautividad y reintroducción."
     ]
   },
   {
@@ -85,9 +83,7 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Galicia",
-      "Asturias",
-      "Cantabria"
+      "Galicia"
     ],
     "reino": "Animalia",
     "grupo": "Mammalia",
@@ -99,9 +95,9 @@
     ],
     "info": [
       "Mamífero carnívoro de la familia Phocidae (las focas verdaderas, sin oreja externa).",
-      "Hasta 230 cm y 300 kg el macho; cuerpo fusiforme sin aletas externas, cabeza alargada con perfil romano y nariz recta; pelaje gris con manchas.",
-      "Costas del Atlántico norte, desde Canadá hasta el noroeste de Europa; en España, costas gallegas, asturianas y cántabras (punto sur de su área).",
-      "Cría en playas y roquedos entre septiembre y enero; se alimenta de peces y cefalópodos; pasa tiempo en tierra para descansar y mudar.",
+      "Hasta 230 cm y 300 kg el macho; cuerpo fusiforme sin orejas externas, cabeza alargada con perfil romano y nariz recta; pelaje gris con manchas.",
+      "Costas del Atlántico norte, desde Canadá hasta el noroeste de Europa; en España solo hay registros de ejemplares dispersantes en Galicia, no colonias reproductoras.",
+      "Cría en playas y roquedos del Atlántico norte entre septiembre y enero; se alimenta de peces y cefalópodos; pasa tiempo en tierra para descansar y mudar.",
       "La foca común (Phoca vitulina) es más pequeña, con cabeza redondeada y frente pronunciada; la gris es mayor y de nariz recta.",
       "Recuperada tras la caza histórica; protegida; amenazada por contaminación, redes de pesca y molestias en playas de cría."
     ]

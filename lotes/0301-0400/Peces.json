@@ -30,8 +30,8 @@
       "Cuerpo aplanado, asimétrico, con ambos ojos situados en el lado izquierdo; boca grande y dientes afilados.",
       "Fondos de arena, grava y fango entre 100 y 700 m del Atlántico noreste y el Mediterráneo occidental.",
       "Depredador de peces pequeños, crustáceos y cefalópodos; caza emboscada sobre el fondo blando.",
-      "El rodaballo (Psetta maxima) tiene el cuerpo más romo y los ojos en el lado izquierdo también, pero con escamas óseas en la cabeza.",
-      "Especies muy apreciada en gastronomía y pesquería comercial; su stock está muy explotado en algunas zonas."
+      "El rodaballo (Scophthalmus maximus) tiene el cuerpo más romo y los ojos en el lado izquierdo también, pero con escamas óseas en la cabeza.",
+      "Especie muy apreciada en gastronomía y pesquería comercial; su stock está muy explotado en algunas zonas."
     ]
   },
   {
@@ -57,16 +57,16 @@
     "orden": "Clupeiformes",
     "cientifico": "Alosa fallax",
     "pistas": [
-      "Pez plateado y alargado con una mancha oscura tras la branquias; sube los ríos en primavera para desovar.",
+      "Pez plateado y alargado con una mancha oscura tras las branquias; sube los ríos en primavera para desovar.",
       "Forma bancos en aguas costeras y de estuario; es migrador entre el mar y los cursos dulces."
     ],
     "info": [
-      "Pez teleósteo del orden Clupeiformes, familia Clupeidae (las sardinas y anchoas).",
+      "Pez teleósteo del orden Clupeiformes, familia Alosidae (los sábalos y alosas).",
       "Cuerpo fusiforme y plateado de hasta 50 cm, con una mancha oscura tras la cubierta branquial y quilla ventral.",
       "Atlántico noreste, Mediterráneo y mares adyacentes; migra entre el mar y los ríos dulces para reproducirse.",
       "Se alimenta de plancton, pequeños crustáceos y larvas de peces; desova en primavera en tramos bajos de ríos.",
       "La sardina (Sardina pilchardus) es más pequeña, no remonta ríos y carece de quilla ventral tan marcada.",
-      "Pescado comercial tradicional; poblaciones declinadas por presas y contaminación de ríos; vulnerables."
+      "Pescado comercial tradicional; globalmente en Preocupación Menor (UICN LC), pero muchas poblaciones locales están en declive por presas, contaminación y sobrepesca."
     ]
   },
   {
@@ -80,12 +80,12 @@
     "nombre": "Cottus gobio",
     "alternativas": [
       "Cachuelo",
-      "Escorpión de río",
-      "Cottus bubalis"
+      "Escorpión de río"
     ],
     "prioridad": "B",
     "comunidades": [
-      "Galicia"
+      "Cataluña",
+      "Navarra"
     ],
     "reino": "Animalia",
     "grupo": "Actinopterygii",
@@ -98,7 +98,7 @@
     "info": [
       "Pez teleósteo del orden Scorpaeniformes, familia Cottidae (los escorpiónidos de agua dulce).",
       "Hasta 15 cm; cabeza grande y aplastada, boca amplia, piel sin escamas y aletas pectorales grandes y separadas.",
-      "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; Europa y la Península.",
+      "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; en España solo en los Pirineos (cuencas del Garona, Bidasoa y Nive), no en Galicia.",
       "Esquivo y nocturno; se alimenta de pequeños invertebrados bentónicos y huevos de otros peces.",
       "El gobio (Gobius) tiene aleta pélvica modificada en ventosa y vive en mares, no en ríos fríos de montaña.",
       "Bioindicador de buena calidad del agua; poblaciones fragmentadas por presas y canales; protegido en varios países."
@@ -115,8 +115,7 @@
     "nombre": "Scyliorhinus canicula",
     "alternativas": [
       "Pintarroja",
-      "Gata",
-      "Musola"
+      "Gata"
     ],
     "prioridad": "A",
     "comunidades": [

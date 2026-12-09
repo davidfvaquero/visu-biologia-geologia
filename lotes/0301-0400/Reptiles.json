@@ -1,40 +1,5 @@
 [
   {
-    "id": "timon-lepidus",
-    "tipo": "animal",
-    "categoria": "Reptiles",
-    "imagenes": [
-      "img/timon-lepidus-1.webp",
-      "img/timon-lepidus-2.webp"
-    ],
-    "nombre": "Timon lepidus",
-    "alternativas": [
-      "Lagarto ocelado",
-      "Lagarto joya",
-      "Lacerta lepida"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "reino": "Animalia",
-    "grupo": "Reptilia",
-    "orden": "Squamata",
-    "cientifico": "Timon lepidus",
-    "pistas": [
-      "Reptil grande y robusto con manchas con ojo en los flancos del macho.",
-      "Vive en matorral seco, roquedos y pastizales soleados del suroeste de Europa."
-    ],
-    "info": [
-      "Reptil escamoso de la familia Lacertidae; antiguamente se clasificaba como Lacerta lepida.",
-      "Hasta 30-40 cm con la cola; macho verde brillante con ocelos azules en los flancos y cabeza ancha; hembra más parda.",
-      "Matorral mediterráneo, roquedos, pastizales y zonas soleadas de la Península Ibérica y sur de Francia.",
-      "Diurno y terrestre; caza insectos, arañas, pequeños lagartos y frutos; hiberna en grietas o madrigueras.",
-      "El lagarto verde (Lacerta viridis) carece de ocelos azules y es más esbelto y verde uniforme.",
-      "Especie protegida; amenazada por la pérdida de hábitat y el cambio de usos del suelo."
-    ]
-  },
-  {
     "id": "lacerta-viridis",
     "tipo": "animal",
     "categoria": "Reptiles",
@@ -48,9 +13,7 @@
       "Lagarto verde europeo"
     ],
     "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
+    "comunidades": [],
     "reino": "Animalia",
     "grupo": "Reptilia",
     "orden": "Squamata",
@@ -61,8 +24,8 @@
     ],
     "info": [
       "Reptil escamoso de la familia Lacertidae.",
-      "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y mandíbula azul en el macho en celo.",
-      "Setos, bordes de bosque, matorrales y prados soleados de Europa central, oriental y sureste; en la Península Ibérica solo el noreste.",
+      "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y garganta azul en el macho en celo.",
+      "Setos, bordes de bosque, matorrales y prados soleados de Europa central y oriental; no vive en la Península Ibérica: allí el lagarto verde es Lacerta bilineata, que no llega a Galicia, donde el lacértido verde es Lacerta schreiberi.",
       "Diurno y activo; se alimenta de insectos, arañas, caracoles y pequeños vertebrados; pone huevos bajo piedras o troncos.",
       "El lagarto ocelado (Timon lepidus) es más robusto y tiene ocelos azules en los flancos del macho; el verde, no.",
       "Común y no amenazada a nivel global; protegida por normativa europea; sensible a la fragmentación del hábitat."

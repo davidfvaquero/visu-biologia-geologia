@@ -10273,7 +10273,7 @@ window.DECK = {
       ],
       "info": [
         "Anfibio urodelo de la familia Salamandridae.",
-        "Unos 8-9 cm; dorso pardo o verdoso con manchas oscuras, vientre naranja o amarillo sin manchas; macho en celo con cresta baja y membranas palmeadas.",
+        "Unos 8-9 cm; dorso pardo o verdoso con manchas oscuras; vientre naranja o amarillo con manchas oscuras o patrón variable; macho en celo con cresta baja y membranas palmeadas.",
         "Charcas, abrevaderos y cursos lentos con vegetación del norte y oeste de la Península Ibérica.",
         "Acuático en primavera y terrestre el resto del año; come insectos, larvas y pequeños crustáceos.",
         "El tritón jaspeado (Triturus marmoratus) es mayor, verde con manchas oscuras y cresta alta en el macho; el ibérico es más pequeño y pardo.",
@@ -10290,8 +10290,7 @@ window.DECK = {
       ],
       "nombre": "Phoenicurus ochruros",
       "alternativas": [
-        "Colirrojo tizón",
-        "Colirrojo real"
+        "Colirrojo tizón"
       ],
       "prioridad": "B",
       "comunidades": [
@@ -10306,7 +10305,7 @@ window.DECK = {
         "Se posa en tejados, muros y rocas; se le oye cantar desde puntos altos en primavera."
       ],
       "info": [
-        "Ave paseriforme de la familia Muscicapidae (los moscaperos y Verwandte).",
+        "Ave paseriforme de la familia Muscicapidae (los papamoscas y afines).",
         "Unos 14 cm; macho negro oscuro con cola rojiza y mancha blanca en las alas; hembra parda con cola roja.",
         "Zonas rocosas, acantilados, pueblos y ciudades; nidifica en grietas de muros y edificios.",
         "Insectívoro; caza insectos en vuelo y en el suelo; migración parcial en las poblaciones del norte.",
@@ -10395,10 +10394,8 @@ window.DECK = {
         "Águila real",
         "Águila dorada"
       ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
+      "prioridad": "C",
+      "comunidades": [],
       "reino": "Animalia",
       "grupo": "Aves",
       "orden": "Accipitriformes",
@@ -10409,7 +10406,7 @@ window.DECK = {
       ],
       "info": [
         "Ave rapaz de la familia Accipitridae.",
-        "Hasta 90 cm de envergadura; plumaje marrón oscuro con reflejos dorados en la nuca y la nuca; cola larga y ancha.",
+        "Hasta 90 cm de longitud y 1,9-2,3 m de envergadura; plumaje marrón oscuro con reflejos dorados en la nuca; cola larga y ancha.",
         "Montañas, zonas rocosas y abiertas de Europa, Asia y América del Norte; en España, sierras y sistemas montañosos.",
         "Depredador de conejos, liebres, marmotas y aves medianas; caza en vuelo planeado o posado en riscos.",
         "El buitre leonado (Gyps fulvus) es más grande, con cabeza calva y cuello plumoso; el águila real tiene cabeza plumada.",
@@ -10429,10 +10426,8 @@ window.DECK = {
         "Halcón peregrino",
         "Halcon pilgrim"
       ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
+      "prioridad": "C",
+      "comunidades": [],
       "reino": "Animalia",
       "grupo": "Aves",
       "orden": "Falconiformes",
@@ -10443,10 +10438,10 @@ window.DECK = {
       ],
       "info": [
         "Ave rapaz de la familia Falconidae.",
-        "Unos 40-50 cm; espalda gris azulada, barriga blanco con barras negras, bigote negro característico y alas largas y puntiagudas.",
+        "Unos 40-50 cm; espalda gris azulada, barriga blanca con barras negras, bigote negro característico y alas largas y puntiagudas.",
         "Cosmopolita; acantilados, costas y ciudades con edificios altos; en España, norte y este de la Península.",
         "Caza aves en vuelo con picados vertiginosos de más de 300 km/h; anida en salientes de roca o edificios.",
-        "El halcón comun (Falco tinnunculus) es más pequeño, con cola rojiza y castaña y sin bigote negro tan marcado.",
+        "El halcón común (Falco tinnunculus) es más pequeño, con cola rojiza y castaña y sin bigote negro tan marcado.",
         "Recuperado tras el descenso por pesticidas; protegido; sensible a molestias en la época de cría."
       ]
     },
@@ -10463,25 +10458,23 @@ window.DECK = {
         "Milan real",
         "Milano"
       ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
+      "prioridad": "C",
+      "comunidades": [],
       "reino": "Animalia",
       "grupo": "Aves",
       "orden": "Accipitriformes",
       "cientifico": "Milvus milvus",
       "pistas": [
         "Rapaz de cola profundamente bifurcada y plumaje rufo; vuela planeando con alas en forma de V.",
-        "Oroñero y depredador oportunista; frecuenta vertederos y campiña abierta."
+        "Carroñero y depredador oportunista; frecuenta vertederos y campiña abierta."
       ],
       "info": [
         "Ave rapaz de la familia Accipitridae.",
         "Unos 60-70 cm; plumaje rufo pardo, cabeza grisácea y cola larga, profundamente bifurcada en vuelo.",
         "Europa y norte de África; en España, norte y centro de la Península y Baleares; zonas abiertas con árboles.",
-        "Oroñero y cazador oportunista: carroña, pequeños vertebrados, insectos y desechos; anida en árboles.",
+        "Carroñero y cazador oportunista: carroña, pequeños vertebrados, insectos y desechos; anida en árboles.",
         "El milano negro (Milvus migrans) es más oscuro, con cola menos bifurcada y cabeza más oscura; el real es más rufo.",
-        "Poblaciones en declive por envenenamiento y pérdida de hábitat; protegido en la UE."
+        "Globalmente en Preocupación Menor (LC), pero en España está catalogado En Peligro de Extinción; en declive por envenenamiento y pérdida de hábitat."
       ]
     },
     {
@@ -10499,7 +10492,7 @@ window.DECK = {
       ],
       "prioridad": "B",
       "comunidades": [
-        "Galicia"
+        "Asturias"
       ],
       "reino": "Animalia",
       "grupo": "Aves",
@@ -10528,8 +10521,7 @@ window.DECK = {
       ],
       "nombre": "Corvus corone",
       "alternativas": [
-        "Corneja negra",
-        "Cuervo común"
+        "Corneja negra"
       ],
       "prioridad": "B",
       "comunidades": [
@@ -10545,7 +10537,7 @@ window.DECK = {
       ],
       "info": [
         "Ave paseriforme de la familia Corvidae (los cuervos y urracas).",
-        "Unos 45-47 cm; plumaje íntegromente negro con brillo azulado o verdoso, pico fuerte y negro, cola cuadrada.",
+        "Unos 45-47 cm; plumaje íntegramente negro con brillo azulado o verdoso, pico fuerte y negro, cola cuadrada.",
         "Campos abiertos, bosques, parques y zonas urbanas de Europa y Asia occidental; residente todo el año.",
         "Omnívoro muy oportunista: carroña, insectos, pequeños vertebrados, huevos, semillas y desechos humanos.",
         "El cuervo (Corvus corax) es mucho mayor, con pico más fuerte y cuneiforme y cola en cuña; la corneja es más pequeña.",
@@ -10583,7 +10575,7 @@ window.DECK = {
         "Zonas abiertas con acantilados y roquedos de Europa, África y Asia; en España, peninsular y Baleares; migra a África.",
         "Oroñero de carroña, huevos y pequeños animales; famoso por usar piedras para romper huevos de avestruz.",
         "El buitre leonado (Gyps fulvus) es mucho mayor, sin cara amarilla desnuda y cola corta; el alimoche es más pequeño y blanco.",
-        "En peligro de extinción en España; amenazado por envenenamiento, electrocución y pérdida de hábitat."
+        "Globalmente En Peligro (EN); en España es Vulnerable en el territorio peninsular y En Peligro la subespecie canaria; amenazado por envenenamiento, electrocución y pérdida de hábitat."
       ]
     },
     {
@@ -10599,10 +10591,8 @@ window.DECK = {
         "Culebrera europea",
         "Águila culebrera"
       ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
+      "prioridad": "C",
+      "comunidades": [],
       "reino": "Animalia",
       "grupo": "Aves",
       "orden": "Accipitriformes",
@@ -10616,14 +10606,14 @@ window.DECK = {
         "Unos 62-67 cm; cabeza grande y redondeada, plumaje pardo claro por abajo con barras oscuras, alas largas y anchas.",
         "Zonas abiertas con matorral, encinares y zonas de transición de Europa, África y Asia; en España, peninsular.",
         "Se alimenta casi exclusivamente de serpientes y otros reptiles; caza en vuelo planeado o posado en postes.",
-        "El aguilucho lagunero (Circus aeruginosus) es más esbelto, con cola larga y alas en diédro; la culebrera tiene cabeza grande y cuello corto.",
+        "El aguilucho lagunero (Circus aeruginosus) es más esbelto, con cola larga y alas en diedro; la culebrera tiene cabeza grande y cuello corto.",
         "Protegido; poblaciones estables o en leve recuperación; sensible a la molestia en la cría y al envenenamiento."
       ]
     },
     {
       "id": "seccion-axonema",
       "tipo": "histologia",
-      "categoria": "Microorganismos",
+      "categoria": "Histología",
       "imagenes": [
         "img/seccion-axonema-1.webp"
       ],
@@ -10637,20 +10627,20 @@ window.DECK = {
       "comunidades": [
         "Cantabria"
       ],
-      "reino": "Protoctista",
-      "grupo": "Ciliados",
+      "reino": "Eukaryota",
+      "grupo": "Cilio y flagelo",
       "orden": "Axonema",
       "pistas": [
         "Microtubos en anillo: nueve dobletes alrededor de un par central, en corte transversal.",
-        "Estructura del cilio y el flagelo; el par central y los dobletes periféricos se ven al microscopio electrónico."
+        "Organelo de movimiento celular con par central y dobletes periféricos en corte transversal."
       ],
       "info": [
-        "Corte transversal de axonema de cilio o flagelo, estructura 9+2 de microtúbulos.",
+        "Corte transversal de axonema 9+2: el 9+2 es la arquitectura típica de cilios y flagelos motiles de células eucariotas, no un orgánulo exclusivo de protoctistas.",
         "Microscopía electrónica de transmisión; aumento de varios miles de x.",
-        "Nueve dobletes de microtúbulos en anillo alrededor de dos microtúbulos centrales; nexinas y brazos de dineína.",
-        "Un microtubo simple o un anillo incompleto no es un axonema 9+2 completo.",
-        "Estructura ciltual que genera el movimiento de cilios y flagelos por deslizamiento de microtúbulos.",
-        "Base de cilios y flagelos de células eucariotas, epitelios respiratorios y espermatozoides."
+        "Nueve dobletes de microtubos en anillo alrededor de dos microtubos centrales; nexinas y brazos de dineína.",
+        "El cilio primario suele presentar axonema 9+0, sin par central; un anillo incompleto no es un axonema 9+2.",
+        "Estructura celular que genera el movimiento de cilios y flagelos por deslizamiento de microtubos.",
+        "Cilios y flagelos de células eucariotas de muchos grupos: epitelios respiratorios, espermatozoides y protistas."
       ]
     },
     {
@@ -10663,8 +10653,8 @@ window.DECK = {
       ],
       "nombre": "Traqueidas",
       "alternativas": [
-        "Elemento de la xilema",
-        "Célula conductora de agua"
+        "Elemento del xilema",
+        "Célula conductora"
       ],
       "prioridad": "B",
       "comunidades": [
@@ -10674,16 +10664,16 @@ window.DECK = {
       "grupo": "Tejido vascular",
       "orden": "Xilema",
       "pistas": [
-        "Celula vegetal muerta y hueca con paredes engrosadas que conduce savia bruta.",
-        "Paredes con hoyos o perforaciones; forma parte de la madera leñosa de tallos y raices."
+        "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
+        "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
       ],
       "info": [
-        "Celula muerta y alargada del xilema leñoso, conductora de agua y sales.",
-        "Tincion de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-        "Paredes secundarias engrosadas de lignina con hoyos (perforaciones) entre celulas; sin placas cribas.",
-        "Los vasos de la xilema son mas anchos y llevan placas perforadoras; el floema conduce azucares, no agua.",
-        "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén mecánico.",
-        "Tallos, raices y hojas de plantas vasculares leñosas (arboles y arbustos)."
+        "Célula muerta y alargada del xilema, conductora de agua y sales.",
+        "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
+        "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
+        "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
+        "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
+        "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
       ]
     },
     {
@@ -10700,22 +10690,22 @@ window.DECK = {
       ],
       "prioridad": "B",
       "comunidades": [
-        "Castilla y Leon"
+        "Castilla y León"
       ],
       "reino": "Plantae",
       "grupo": "Tejido vegetal",
       "orden": "Epidermis",
       "pistas": [
-        "Pelo de la epidermis con tallo y cabeza ancha en forma de disco.",
-        "Se encuentra en hojas de olivo y otras plantas; reduce la perdida de agua."
+        "Estructura epidérmica con tallo corto y cabeza ancha en forma de disco o paraguas.",
+        "Se encuentra en hojas de olivo y otras plantas; reduce la pérdida de agua."
       ],
       "info": [
         "Pelo vegetal pluricelular de la epidermis, con cabeza en forma de disco o escudo sobre un tallo.",
         "Microscopio de luz o contraste de fase; aumento de 100 a 400x.",
-        "Cabeza ancha y plana unida por un corto tallo a la epidermis; secreta aceites esenciales o resinas.",
+        "Cabeza ancha y plana unida por un corto tallo a la epidermis; el del olivo es no glandular, sin capacidad secretora.",
         "El tricoma simple es un solo pelo alargado; el glandular tiene una cabeza secretora distinta.",
-        "Protege contra herbivoros, reduce la transpiracion y secreta sustancias aromáticas o defensivas.",
-        "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterraneas."
+        "Protege contra herbívoros, reduce la transpiración y refleja la luz; los tricomas glandulares, distintos, secretan sustancias aromáticas.",
+        "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterráneas."
       ]
     },
     {
@@ -11633,8 +11623,8 @@ window.DECK = {
         "Cuerpo aplanado, asimétrico, con ambos ojos situados en el lado izquierdo; boca grande y dientes afilados.",
         "Fondos de arena, grava y fango entre 100 y 700 m del Atlántico noreste y el Mediterráneo occidental.",
         "Depredador de peces pequeños, crustáceos y cefalópodos; caza emboscada sobre el fondo blando.",
-        "El rodaballo (Psetta maxima) tiene el cuerpo más romo y los ojos en el lado izquierdo también, pero con escamas óseas en la cabeza.",
-        "Especies muy apreciada en gastronomía y pesquería comercial; su stock está muy explotado en algunas zonas."
+        "El rodaballo (Scophthalmus maximus) tiene el cuerpo más romo y los ojos en el lado izquierdo también, pero con escamas óseas en la cabeza.",
+        "Especie muy apreciada en gastronomía y pesquería comercial; su stock está muy explotado en algunas zonas."
       ]
     },
     {
@@ -11660,16 +11650,16 @@ window.DECK = {
       "orden": "Clupeiformes",
       "cientifico": "Alosa fallax",
       "pistas": [
-        "Pez plateado y alargado con una mancha oscura tras la branquias; sube los ríos en primavera para desovar.",
+        "Pez plateado y alargado con una mancha oscura tras las branquias; sube los ríos en primavera para desovar.",
         "Forma bancos en aguas costeras y de estuario; es migrador entre el mar y los cursos dulces."
       ],
       "info": [
-        "Pez teleósteo del orden Clupeiformes, familia Clupeidae (las sardinas y anchoas).",
+        "Pez teleósteo del orden Clupeiformes, familia Alosidae (los sábalos y alosas).",
         "Cuerpo fusiforme y plateado de hasta 50 cm, con una mancha oscura tras la cubierta branquial y quilla ventral.",
         "Atlántico noreste, Mediterráneo y mares adyacentes; migra entre el mar y los ríos dulces para reproducirse.",
         "Se alimenta de plancton, pequeños crustáceos y larvas de peces; desova en primavera en tramos bajos de ríos.",
         "La sardina (Sardina pilchardus) es más pequeña, no remonta ríos y carece de quilla ventral tan marcada.",
-        "Pescado comercial tradicional; poblaciones declinadas por presas y contaminación de ríos; vulnerables."
+        "Pescado comercial tradicional; globalmente en Preocupación Menor (UICN LC), pero muchas poblaciones locales están en declive por presas, contaminación y sobrepesca."
       ]
     },
     {
@@ -11683,12 +11673,12 @@ window.DECK = {
       "nombre": "Cottus gobio",
       "alternativas": [
         "Cachuelo",
-        "Escorpión de río",
-        "Cottus bubalis"
+        "Escorpión de río"
       ],
       "prioridad": "B",
       "comunidades": [
-        "Galicia"
+        "Cataluña",
+        "Navarra"
       ],
       "reino": "Animalia",
       "grupo": "Actinopterygii",
@@ -11701,7 +11691,7 @@ window.DECK = {
       "info": [
         "Pez teleósteo del orden Scorpaeniformes, familia Cottidae (los escorpiónidos de agua dulce).",
         "Hasta 15 cm; cabeza grande y aplastada, boca amplia, piel sin escamas y aletas pectorales grandes y separadas.",
-        "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; Europa y la Península.",
+        "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; en España solo en los Pirineos (cuencas del Garona, Bidasoa y Nive), no en Galicia.",
         "Esquivo y nocturno; se alimenta de pequeños invertebrados bentónicos y huevos de otros peces.",
         "El gobio (Gobius) tiene aleta pélvica modificada en ventosa y vive en mares, no en ríos fríos de montaña.",
         "Bioindicador de buena calidad del agua; poblaciones fragmentadas por presas y canales; protegido en varios países."
@@ -11718,8 +11708,7 @@ window.DECK = {
       "nombre": "Scyliorhinus canicula",
       "alternativas": [
         "Pintarroja",
-        "Gata",
-        "Musola"
+        "Gata"
       ],
       "prioridad": "A",
       "comunidades": [
@@ -12260,9 +12249,7 @@ window.DECK = {
         "Lagarto verde europeo"
       ],
       "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
+      "comunidades": [],
       "reino": "Animalia",
       "grupo": "Reptilia",
       "orden": "Squamata",
@@ -12273,8 +12260,8 @@ window.DECK = {
       ],
       "info": [
         "Reptil escamoso de la familia Lacertidae.",
-        "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y mandíbula azul en el macho en celo.",
-        "Setos, bordes de bosque, matorrales y prados soleados de Europa central, oriental y sureste; en la Península Ibérica solo el noreste.",
+        "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y garganta azul en el macho en celo.",
+        "Setos, bordes de bosque, matorrales y prados soleados de Europa central y oriental; no vive en la Península Ibérica: allí el lagarto verde es Lacerta bilineata, que no llega a Galicia, donde el lacértido verde es Lacerta schreiberi.",
         "Diurno y activo; se alimenta de insectos, arañas, caracoles y pequeños vertebrados; pone huevos bajo piedras o troncos.",
         "El lagarto ocelado (Timon lepidus) es más robusto y tiene ocelos azules en los flancos del macho; el verde, no.",
         "Común y no amenazada a nivel global; protegida por normativa europea; sensible a la fragmentación del hábitat."
@@ -12308,9 +12295,9 @@ window.DECK = {
       ],
       "info": [
         "Mamífero artiodáctilo de la familia Bovidae, especie doméstica descendiente del uro (Bos primigenius).",
-        "Hasta 150 cm a la cruz y 600-1000 kg; cuerpo robusto, pezuñas hendidas, rumiante con cuatro estómagos; cuernos según raza.",
+        "Hasta 150 cm a la cruz y 600-1000 kg; cuerpo robusto, pezuñas hendidas, rumiante con un estómago de cuatro compartimentos; cuernos según raza.",
         "Domesticado en todo el mundo; vive en granjas, pastos y dehesas; origen en el suroeste de Asia hace unos 10.000 años.",
-        "Herbívoro rumiante: come hierba y forraje, lo regurgita y lo remastica; cría una cría por parto tras unos 9 meses de gestación.",
+        "Herbívoro rumiante: come hierba y forraje, lo regurgita y lo remastica; tiene una cría por parto tras unos 9 meses de gestación.",
         "El bisonte (Bison bonasus) es salvaje, más peludo y con joroba; el bovino doméstico es más manso y variado en razas.",
         "Especie doméstica no amenazada; razas tradicionales son objeto de conservación por su valor genético y cultural."
       ]
@@ -12330,9 +12317,7 @@ window.DECK = {
       ],
       "prioridad": "B",
       "comunidades": [
-        "Andalucía",
-        "Castilla-La Mancha",
-        "Extremadura"
+        "Asturias"
       ],
       "reino": "Animalia",
       "grupo": "Mammalia",
@@ -12348,7 +12333,7 @@ window.DECK = {
         "Matorral mediterráneo con claros y pastizales de Sierra Morena, Doñana y zonas de Castilla-La Mancha y Extremadura.",
         "Especialista en conejo europeo (más del 80 % de su dieta); solitario y territorial; cría 1-4 crías en madrigueras ocultas.",
         "El lince boreal (Lynx lynx) es más grande, vive en bosques de Europa central y norte, y no tiene manchas tan marcadas.",
-        "En peligro crítico hasta hace poco; recuperación gracias a programas de cría en cautividad y reintroducción; aún vulnerable."
+        "En Peligro Crítico en 2002 y 2008, En Peligro desde 2015 y Vulnerable desde 2024; recuperación gracias a programas de cría en cautividad y reintroducción."
       ]
     },
     {
@@ -12366,9 +12351,7 @@ window.DECK = {
       ],
       "prioridad": "B",
       "comunidades": [
-        "Galicia",
-        "Asturias",
-        "Cantabria"
+        "Galicia"
       ],
       "reino": "Animalia",
       "grupo": "Mammalia",
@@ -12380,9 +12363,9 @@ window.DECK = {
       ],
       "info": [
         "Mamífero carnívoro de la familia Phocidae (las focas verdaderas, sin oreja externa).",
-        "Hasta 230 cm y 300 kg el macho; cuerpo fusiforme sin aletas externas, cabeza alargada con perfil romano y nariz recta; pelaje gris con manchas.",
-        "Costas del Atlántico norte, desde Canadá hasta el noroeste de Europa; en España, costas gallegas, asturianas y cántabras (punto sur de su área).",
-        "Cría en playas y roquedos entre septiembre y enero; se alimenta de peces y cefalópodos; pasa tiempo en tierra para descansar y mudar.",
+        "Hasta 230 cm y 300 kg el macho; cuerpo fusiforme sin orejas externas, cabeza alargada con perfil romano y nariz recta; pelaje gris con manchas.",
+        "Costas del Atlántico norte, desde Canadá hasta el noroeste de Europa; en España solo hay registros de ejemplares dispersantes en Galicia, no colonias reproductoras.",
+        "Cría en playas y roquedos del Atlántico norte entre septiembre y enero; se alimenta de peces y cefalópodos; pasa tiempo en tierra para descansar y mudar.",
         "La foca común (Phoca vitulina) es más pequeña, con cabeza redondeada y frente pronunciada; la gris es mayor y de nariz recta.",
         "Recuperada tras la caza histórica; protegida; amenazada por contaminación, redes de pesca y molestias en playas de cría."
       ]

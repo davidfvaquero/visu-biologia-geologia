@@ -2,73 +2,99 @@
   {
     "id": "seccion-axonema",
     "tipo": "histologia",
-    "imagenes": ["img/seccion-axonema-1.webp"],
+    "categoria": "Histología",
+    "imagenes": [
+      "img/seccion-axonema-1.webp"
+    ],
     "nombre": "Sección axonema de cilio o flagelo",
-    "alternativas": ["Axonema", "Cilio en sección", "Flagelo en sección"],
+    "alternativas": [
+      "Axonema",
+      "Cilio en sección",
+      "Flagelo en sección"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
-    "reino": "Protoctista",
-    "grupo": "Ciliados",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Eukaryota",
+    "grupo": "Cilio y flagelo",
     "orden": "Axonema",
     "pistas": [
       "Microtubos en anillo: nueve dobletes alrededor de un par central, en corte transversal.",
       "Organelo de movimiento celular con par central y dobletes periféricos en corte transversal."
     ],
     "info": [
-      "Corte transversal de axonema de cilio o flagelo, estructura 9+2 de microtubos.",
-      "Microscopía electron de transmision; aumento de varios miles de x.",
+      "Corte transversal de axonema 9+2: el 9+2 es la arquitectura típica de cilios y flagelos motiles de células eucariotas, no un orgánulo exclusivo de protoctistas.",
+      "Microscopía electrónica de transmisión; aumento de varios miles de x.",
       "Nueve dobletes de microtubos en anillo alrededor de dos microtubos centrales; nexinas y brazos de dineína.",
-      "Un microtubo simple o un anillo incompleto no es un axonema 9+2 completo.",
-      "Estructura ciltual que genera el movimiento de cilios y flagelos por deslizamiento de microtubos.",
-      "Base de cilios y flagelos de celulas eucariotas, epitelios respiratorios y espermatozoides."
+      "El cilio primario suele presentar axonema 9+0, sin par central; un anillo incompleto no es un axonema 9+2.",
+      "Estructura celular que genera el movimiento de cilios y flagelos por deslizamiento de microtubos.",
+      "Cilios y flagelos de células eucariotas de muchos grupos: epitelios respiratorios, espermatozoides y protistas."
     ]
   },
   {
     "id": "traqueidas",
     "tipo": "histologia",
-    "imagenes": ["img/traqueidas-1.webp", "img/traqueidas-2.webp"],
+    "categoria": "Histología",
+    "imagenes": [
+      "img/traqueidas-1.webp",
+      "img/traqueidas-2.webp"
+    ],
     "nombre": "Traqueidas",
-    "alternativas": ["Elemento de la xilema", "Celula conductora de agua"],
+    "alternativas": [
+      "Elemento del xilema",
+      "Célula conductora"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Plantae",
     "grupo": "Tejido vascular",
     "orden": "Xilema",
     "pistas": [
-      "Celula vegetal muerta y hueca con paredes engrosadas que conduce savia bruta.",
-      "Paredes con hoyos o perforaciones; forma parte de la madera lenosa de tallos y raices."
+      "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
+      "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
     ],
     "info": [
-      "Celula muerta y alargada del xilema lenoso, conductora de agua y sales.",
-      "Tincion de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-      "Paredes secundarias engrosadas de lignina con hoyos (perforaciones) entre celulas; sin placas cribas.",
-      "Los vasos de la xilema son mas anchos y llevan placas perforadoras; el floema conduce azucares, no agua.",
-      "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén meccanico.",
-      "Tallos, raices y hojas de plantas vasculares lenosas (arboles y arbustos)."
+      "Célula muerta y alargada del xilema, conductora de agua y sales.",
+      "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
+      "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
+      "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
+      "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
+      "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
     ]
   },
   {
     "id": "tricoma-peltado",
     "tipo": "histologia",
-    "imagenes": ["img/tricoma-peltado-1.webp"],
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tricoma-peltado-1.webp"
+    ],
     "nombre": "Tricoma peltado",
-    "alternativas": ["Tricoma", "Pelo vegetal"],
+    "alternativas": [
+      "Tricoma",
+      "Pelo vegetal"
+    ],
     "prioridad": "B",
-    "comunidades": ["Castilla y Leon"],
+    "comunidades": [
+      "Castilla y León"
+    ],
     "reino": "Plantae",
     "grupo": "Tejido vegetal",
     "orden": "Epidermis",
     "pistas": [
-      "Pelo de la epidermis con tallo y cabeza ancha en forma de disco.",
-      "Se encuentra en hojas de olivo y otras plantas; reduce la perdida de agua."
+      "Estructura epidérmica con tallo corto y cabeza ancha en forma de disco o paraguas.",
+      "Se encuentra en hojas de olivo y otras plantas; reduce la pérdida de agua."
     ],
     "info": [
       "Pelo vegetal pluricelular de la epidermis, con cabeza en forma de disco o escudo sobre un tallo.",
       "Microscopio de luz o contraste de fase; aumento de 100 a 400x.",
-      "Cabeza ancha y plana unida por un corto tallo a la epidermis; secreta aceites esenciales o resinas.",
+      "Cabeza ancha y plana unida por un corto tallo a la epidermis; el del olivo es no glandular, sin capacidad secretora.",
       "El tricoma simple es un solo pelo alargado; el glandular tiene una cabeza secretora distinta.",
-      "Protege contra herbivoros, reduce la transpiracion y secreta sustancias aromáticas o defensivas.",
-      "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterraneas."
+      "Protege contra herbívoros, reduce la transpiración y refleja la luz; los tricomas glandulares, distintos, secretan sustancias aromáticas.",
+      "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterráneas."
     ]
   }
 ]

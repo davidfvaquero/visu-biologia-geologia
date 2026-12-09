@@ -9,8 +9,7 @@
     ],
     "nombre": "Phoenicurus ochruros",
     "alternativas": [
-      "Colirrojo tizón",
-      "Colirrojo real"
+      "Colirrojo tizón"
     ],
     "prioridad": "B",
     "comunidades": [
@@ -25,7 +24,7 @@
       "Se posa en tejados, muros y rocas; se le oye cantar desde puntos altos en primavera."
     ],
     "info": [
-      "Ave paseriforme de la familia Muscicapidae (los moscaperos y Verwandte).",
+      "Ave paseriforme de la familia Muscicapidae (los papamoscas y afines).",
       "Unos 14 cm; macho negro oscuro con cola rojiza y mancha blanca en las alas; hembra parda con cola roja.",
       "Zonas rocosas, acantilados, pueblos y ciudades; nidifica en grietas de muros y edificios.",
       "Insectívoro; caza insectos en vuelo y en el suelo; migración parcial en las poblaciones del norte.",
@@ -114,10 +113,8 @@
       "Águila real",
       "Águila dorada"
     ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
+    "prioridad": "C",
+    "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
     "orden": "Accipitriformes",
@@ -128,7 +125,7 @@
     ],
     "info": [
       "Ave rapaz de la familia Accipitridae.",
-      "Hasta 90 cm de envergadura; plumaje marrón oscuro con reflejos dorados en la nuca y la nuca; cola larga y ancha.",
+      "Hasta 90 cm de longitud y 1,9-2,3 m de envergadura; plumaje marrón oscuro con reflejos dorados en la nuca; cola larga y ancha.",
       "Montañas, zonas rocosas y abiertas de Europa, Asia y América del Norte; en España, sierras y sistemas montañosos.",
       "Depredador de conejos, liebres, marmotas y aves medianas; caza en vuelo planeado o posado en riscos.",
       "El buitre leonado (Gyps fulvus) es más grande, con cabeza calva y cuello plumoso; el águila real tiene cabeza plumada.",
@@ -148,10 +145,8 @@
       "Halcón peregrino",
       "Halcon pilgrim"
     ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
+    "prioridad": "C",
+    "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
     "orden": "Falconiformes",
@@ -162,10 +157,10 @@
     ],
     "info": [
       "Ave rapaz de la familia Falconidae.",
-      "Unos 40-50 cm; espalda gris azulada, barriga blanco con barras negras, bigote negro característico y alas largas y puntiagudas.",
+      "Unos 40-50 cm; espalda gris azulada, barriga blanca con barras negras, bigote negro característico y alas largas y puntiagudas.",
       "Cosmopolita; acantilados, costas y ciudades con edificios altos; en España, norte y este de la Península.",
       "Caza aves en vuelo con picados vertiginosos de más de 300 km/h; anida en salientes de roca o edificios.",
-      "El halcón comun (Falco tinnunculus) es más pequeño, con cola rojiza y castaña y sin bigote negro tan marcado.",
+      "El halcón común (Falco tinnunculus) es más pequeño, con cola rojiza y castaña y sin bigote negro tan marcado.",
       "Recuperado tras el descenso por pesticidas; protegido; sensible a molestias en la época de cría."
     ]
   },
@@ -182,25 +177,23 @@
       "Milan real",
       "Milano"
     ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
+    "prioridad": "C",
+    "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
     "orden": "Accipitriformes",
     "cientifico": "Milvus milvus",
     "pistas": [
       "Rapaz de cola profundamente bifurcada y plumaje rufo; vuela planeando con alas en forma de V.",
-      "Oroñero y depredador oportunista; frecuenta vertederos y campiña abierta."
+      "Carroñero y depredador oportunista; frecuenta vertederos y campiña abierta."
     ],
     "info": [
       "Ave rapaz de la familia Accipitridae.",
       "Unos 60-70 cm; plumaje rufo pardo, cabeza grisácea y cola larga, profundamente bifurcada en vuelo.",
       "Europa y norte de África; en España, norte y centro de la Península y Baleares; zonas abiertas con árboles.",
-      "Oroñero y cazador oportunista: carroña, pequeños vertebrados, insectos y desechos; anida en árboles.",
+      "Carroñero y cazador oportunista: carroña, pequeños vertebrados, insectos y desechos; anida en árboles.",
       "El milano negro (Milvus migrans) es más oscuro, con cola menos bifurcada y cabeza más oscura; el real es más rufo.",
-      "Poblaciones en declive por envenenamiento y pérdida de hábitat; protegido en la UE."
+      "Globalmente en Preocupación Menor (LC), pero en España está catalogado En Peligro de Extinción; en declive por envenenamiento y pérdida de hábitat."
     ]
   },
   {
@@ -218,7 +211,7 @@
     ],
     "prioridad": "B",
     "comunidades": [
-      "Galicia"
+      "Asturias"
     ],
     "reino": "Animalia",
     "grupo": "Aves",
@@ -247,8 +240,7 @@
     ],
     "nombre": "Corvus corone",
     "alternativas": [
-      "Corneja negra",
-      "Cuervo común"
+      "Corneja negra"
     ],
     "prioridad": "B",
     "comunidades": [
@@ -264,7 +256,7 @@
     ],
     "info": [
       "Ave paseriforme de la familia Corvidae (los cuervos y urracas).",
-      "Unos 45-47 cm; plumaje íntegromente negro con brillo azulado o verdoso, pico fuerte y negro, cola cuadrada.",
+      "Unos 45-47 cm; plumaje íntegramente negro con brillo azulado o verdoso, pico fuerte y negro, cola cuadrada.",
       "Campos abiertos, bosques, parques y zonas urbanas de Europa y Asia occidental; residente todo el año.",
       "Omnívoro muy oportunista: carroña, insectos, pequeños vertebrados, huevos, semillas y desechos humanos.",
       "El cuervo (Corvus corax) es mucho mayor, con pico más fuerte y cuneiforme y cola en cuña; la corneja es más pequeña.",
@@ -302,7 +294,7 @@
       "Zonas abiertas con acantilados y roquedos de Europa, África y Asia; en España, peninsular y Baleares; migra a África.",
       "Oroñero de carroña, huevos y pequeños animales; famoso por usar piedras para romper huevos de avestruz.",
       "El buitre leonado (Gyps fulvus) es mucho mayor, sin cara amarilla desnuda y cola corta; el alimoche es más pequeño y blanco.",
-      "En peligro de extinción en España; amenazado por envenenamiento, electrocución y pérdida de hábitat."
+      "Globalmente En Peligro (EN); en España es Vulnerable en el territorio peninsular y En Peligro la subespecie canaria; amenazado por envenenamiento, electrocución y pérdida de hábitat."
     ]
   },
   {
@@ -318,10 +310,8 @@
       "Culebrera europea",
       "Águila culebrera"
     ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
+    "prioridad": "C",
+    "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
     "orden": "Accipitriformes",
@@ -335,7 +325,7 @@
       "Unos 62-67 cm; cabeza grande y redondeada, plumaje pardo claro por abajo con barras oscuras, alas largas y anchas.",
       "Zonas abiertas con matorral, encinares y zonas de transición de Europa, África y Asia; en España, peninsular.",
       "Se alimenta casi exclusivamente de serpientes y otros reptiles; caza en vuelo planeado o posado en postes.",
-      "El aguilucho lagunero (Circus aeruginosus) es más esbelto, con cola larga y alas en diédro; la culebrera tiene cabeza grande y cuello corto.",
+      "El aguilucho lagunero (Circus aeruginosus) es más esbelto, con cola larga y alas en diedro; la culebrera tiene cabeza grande y cuello corto.",
       "Protegido; poblaciones estables o en leve recuperación; sensible a la molestia en la cría y al envenenamiento."
     ]
   }
