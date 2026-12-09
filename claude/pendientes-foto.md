@@ -62,6 +62,8 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
 ## 7. Lote 5 (2026-12-09)
 
 - **desmosomas** (Histología, `lotes/pendientes-foto/Histologia.json`): no se publica en este lote. Motivo: no se consiguió ninguna foto limpia y segura del desmosoma con ≥700 px de lado mayor y sin rótulos, escalas con texto ni marca de agua en Commons (los TEM disponibles miden 640 px o llevan etiquetas TJ/AJ/DS y barra de escala). Se deja pendiente en `lotes/pendientes-foto/` hasta que aparezca una foto válida.
+- **aplita** (`lotes/pendientes-foto/Geologia.json`): la única foto tenía una veta clara visible, pero no separable de la roca encajante; queda pendiente hasta disponer de una toma diagnóstica.
+- **virus-mosaico-tabaco** (`lotes/pendientes-foto/Microorganismos.json`): la única imagen era una ilustración/render sobre fondo transparente, no una micrografía aceptable.
 
 ## 8. Lote 5, vertebrados parte A (2026-12-09)
 

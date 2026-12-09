@@ -48,7 +48,7 @@
       "Nesosilicato; grupo del granate, con especies como almandino (Fe3Al2(SiO4)3) y andradita (Ca3Fe2(SiO4)3).",
       "Cristales isométricos, en dodecaedros o icositetraedros, frecuentes y bien formados.",
       "Dureza 6,5-7,5; densidad 3,6-4,3; sin exfoliación; brillo vítreo a resinoso; raya blanca.",
-      "El rubí y la espinela son más duros y densos; el granate nunca muestra exfoliación y sus cristales son cúbicos.",
+      "El rubí y la espinela son más duros y densos; el granate nunca muestra exfoliación y, pese a cristalizar en el sistema cúbico, no forma hábito de cubos.",
       "Metamorfismo de rocas arcillosas y calizas impuras; también en pegmatitas y en algunas rocas ígneas.",
       "Abrasivo industrial y gema (piropo, tsavorita); en España, en esquistos y gneises del noroeste."
     ]
@@ -152,34 +152,6 @@
       "Su gran densidad la delata frente al cuarzo o la calcita; la anglesita es su pariente sulfatado.",
       "Zona de oxidación de yacimientos de galena, en climas secos.",
       "Mena secundaria de plomo y pieza de colección; Tsumeb (Namibia) y Mibladen (Marruecos)."
-    ]
-  },
-  {
-    "id": "aplita",
-    "tipo": "roca",
-    "imagenes": [
-      "img/aplita-1.webp"
-    ],
-    "nombre": "Aplita",
-    "alternativas": [
-      "Aplita granítica"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "grupo": "ignea",
-    "pistas": [
-      "Roca filoniana muy clara, de grano fino y aspecto sacaroideo, sin minerales oscuros visibles.",
-      "Dique blanco que corta granitos y pegmatitas en el mismo complejo intrusivo."
-    ],
-    "info": [
-      "Roca ígnea filoniana, de composición granítica (leucogranito).",
-      "Cuarzo y feldespato potásico, con plagioclasa y muy poca mica u hornblenda.",
-      "Textura granuda de grano muy fino y uniforme, sin fenocristales; color blanco o rosado.",
-      "La pegmatita tiene los mismos minerales pero grano enorme; el granito, grano medio y más mica.",
-      "Cristalización de un magma residual rico en sílice en fracturas del plutón ya casi frío.",
-      "Áridos y piedra de cantería; diques en granitos de Galicia, Sistema Central y Pirineo."
     ]
   },
   {

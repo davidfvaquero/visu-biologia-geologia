@@ -31,38 +31,5 @@
       "Entra en células, replica su ARN y causa fiebre hemorrágica viral grave.",
       "Se transmite por fluidos corporales; los murciélagos fruteros son su reserva probable."
     ]
-  },
-  {
-    "id": "virus-mosaico-tabaco",
-    "tipo": "histologia",
-    "categoria": "Microorganismos",
-    "imagenes": [
-      "img/virus-mosaico-tabaco-1.webp"
-    ],
-    "nombre": "Virus del mosaico del tabaco",
-    "alternativas": [
-      "TMV",
-      "Virus del tabaco"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Orthornavirae",
-    "grupo": "Alsuviricetes",
-    "orden": "Martellivirales",
-    "cientifico": "Tobacco mosaic virus",
-    "pistas": [
-      "Partícula en forma de bastoncillo rígido, solo visible al microscopio electrónico.",
-      "Infecta hojas de plantas y provoca manchas claras y oscuras sobre ellas."
-    ],
-    "info": [
-      "Partícula del virus del mosaico del tabaco (TMV): ARN dentro de una cápside de proteínas.",
-      "Microscopía electrónica de transmisión; aumento de decenas de miles de x.",
-      "Bastón rígido y hueco, de unos 300 nanómetros, con proteínas repetidas y ARN interno.",
-      "No tiene envoltura lipídica, a diferencia de muchos virus animales.",
-      "Se multiplica en células vegetales y desordena sus cloroplastos.",
-      "Hoja de tabaco, tomate y pimiento; se propaga por contacto y herramientas."
-    ]
   }
 ]

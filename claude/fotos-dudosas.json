@@ -122,5 +122,13 @@
  {
   "foto": "macronectes-giganteus-3",
   "motivo": "No se aprecia la punta del pico y no se puede confirmar la especie frente a Macronectes halli."
+ },
+ {
+   "foto": "aplita-1",
+   "motivo": "Veta clara visible, pero se confunde con la roca encajante y el recorte aislado no permite reconocer bien la aplita."
+ },
+ {
+   "foto": "virus-mosaico-tabaco-1",
+   "motivo": "Es una ilustración/render del virus sobre fondo transparente, no una micrografía; no cumple la regla contra dibujos."
  }
-]
+ ]
