@@ -204,3 +204,13 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **merluccius-merluccius** y **scophthalmus-rhombus** (Peces, C): entran con dos fotos cada una de iNaturalist; el resto de candidatas eran mercado, hielo, manos o acuarios.
 - **timon-lepidus**: no entra porque ya estaba en `deck.js`; se sustituye por `podarcis-muralis` (C) con dos fotos de iNaturalist.
 - En Peces solo había un B libre con foto utilizable (el escórpano); los otros cinco son C del grupo. `sprattus-sprattus`, `brosme-brosme` y varias especies abisales de la lista se revisaron y se descartaron por falta de fotos limpias.
+
+## Lote 7 — geología, espacio y fósiles (2026-12-09)
+
+- **Resueltas y publicadas** en `lotes/0601-0700/` (salen de `lotes/pendientes-foto/Geologia.json`): `bornita`, `terebratula`, `otolitos-argyrosomus`, `hojas`, `sinclinal-colgado`, `craters` y `mesosiderita`, con sus fichas y pistas de antes y fotos nuevas.
+- **Sigue pendiente**: `crinoides` en `lotes/pendientes-foto/Geologia.json` (no es de este bloque).
+- **Espacio se queda en 3 muestras** de las 5 pedidas: `craters`, `mesosiderita` y `hierro`. No hay foto limpia y segura de `eris`, `haumea`, `makemake`, `cinturon-asteroides`, `cinturon-kuiper` ni `nube-oort`: en Commons solo hay recreaciones artísticas (que no valen) y tomas del objeto como un punto sin detalle.
+- **Muestras que entran con una sola foto** por no haber una segunda toma limpia y distinta: `harzburgita`, `brecha-tectonica`, `terebratula`.
+- **Descartadas en este lote por falta de foto válida**: `acantita` (los recortes dejaban restos de fondo), `calcosina` (la segunda foto era casi toda cuarzo) y `covellina-1` (restos del fondo en una esquina). En rocas se revisaron y descartaron `piroxenita`, `nefelinita`, `lherzolita` de museo y `esquistos verdes`: solo había ejemplares con etiqueta, martillo, mano o fondo de madera.
+- **Descartadas como forma del relieve**: `falla normal` (las dos fotos de escarpe no se leían bien) y se sustituye por `deslizamiento`; `nube de Oort` y `sol-sistema`, por ser dibujos.
+- Ninguna foto ha quedado en `img/dudosas/`: las que no servían eran claramente malas y se han retirado sin publicar.

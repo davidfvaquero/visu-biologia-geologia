@@ -1,0 +1,167 @@
+[
+  {
+    "id": "sinclinal-colgado",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/sinclinal-colgado-1.webp",
+      "img/sinclinal-colgado-2.webp"
+    ],
+    "nombre": "Sinclinal colgado",
+    "alternativas": [
+      "Sinclinal suspendido",
+      "Relieve invertido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "pistas": [
+      "Pliegue cóncavo cuyo núcleo queda en lo alto tras erosionarse los flancos.",
+      "La compresión dobla los estratos y luego la erosión elimina parte de los lados."
+    ],
+    "info": [
+      "Estructura tectónica: pliegue cóncavo (sinclinal) con relieve invertido.",
+      "La compresión pliega los estratos y la erosión desgasta después los flancos.",
+      "Estratos que se hunden hacia el centro; en el núcleo quedan los materiales más modernos.",
+      "En el anticlinal los estratos se arquean y el núcleo es el más antiguo.",
+      "Se reconocen en el Pirineo y en la Cordillera Cantábrica.",
+      "Demuestra que el relieve no siempre coincide con el pliegue: aquí lo alto es lo hundido."
+    ]
+  },
+  {
+    "id": "pliegue-tumbado",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/pliegue-tumbado-1.webp",
+      "img/pliegue-tumbado-2.webp"
+    ],
+    "nombre": "Pliegue tumbado",
+    "alternativas": [
+      "Pliegue recumbente",
+      "Pliegue acostado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Estratos doblados y volcados, con el eje del doblez casi horizontal.",
+      "Delata una compresión muy fuerte; a veces los materiales viejos quedan encima de los jóvenes."
+    ],
+    "info": [
+      "Estructura tectónica: doblez con el plano axial casi horizontal.",
+      "La compresión lateral aprieta los estratos hasta volcarlos sobre un flanco.",
+      "Estratos verticales o invertidos y eje horizontal; el flanco inverso queda boca abajo.",
+      "El doblez de pie tiene el plano axial vertical; este lo tiene casi tumbado.",
+      "En España, en el Pirineo y en la Cordillera Cantábrica, donde hay mantos de corrimiento.",
+      "Indica acortamiento cortical grande y ayuda a reconstruir la historia de una cordillera."
+    ]
+  },
+  {
+    "id": "filon-de-cuarzo",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/filon-de-cuarzo-1.webp",
+      "img/filon-de-cuarzo-2.webp"
+    ],
+    "nombre": "Filón de cuarzo",
+    "alternativas": [
+      "Veta de cuarzo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Banda blanca y muy dura de un mineral que corta la roca de lado a lado.",
+      "Se formó al rellenarse una grieta con fluidos calientes; suele llevar metales."
+    ],
+    "info": [
+      "Estructura: fractura rellena de cuarzo, de origen hidrotermal.",
+      "Fluidos calientes ricos en sílice circulan por una grieta y precipitan cuarzo en ella.",
+      "Banda blanquecina y dura, con contactos netos, que corta estratos o la roca de caja.",
+      "Un estrato sigue la estratificación; esta banda la atraviesa y puede ramificarse.",
+      "Abunda en el Macizo Ibérico, donde se ha explotado por oro y wolframio.",
+      "Guía la búsqueda de metales: muchas minas antiguas siguen una de estas vetas."
+    ]
+  },
+  {
+    "id": "deslizamiento",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/deslizamiento-1.webp",
+      "img/deslizamiento-2.webp"
+    ],
+    "nombre": "Deslizamiento de ladera",
+    "alternativas": [
+      "Corrimiento de tierras"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cicatriz alargada en el talud de un monte, con una lengua de barro y rocas removida al pie.",
+      "El agua empapa el terreno y la masa se mueve despacio cuesta abajo."
+    ],
+    "info": [
+      "Proceso gravitacional y forma del relieve: movimiento en masa de una ladera.",
+      "El agua satura el terreno, el peso vence el rozamiento y la masa se desliza.",
+      "Cicatriz o escalón en la ladera, lengua de material al pie y grietas arriba.",
+      "En un desprendimiento el material cae por el aire; aquí se desliza pegado al sustrato.",
+      "Frecuentes en el Pirineo y en la Cordillera Cantábrica, sobre todo en laderas arcillosas.",
+      "Riesgo natural: corta carreteras y presas; su estudio evita catástrofes."
+    ]
+  },
+  {
+    "id": "abanico-aluvial",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/abanico-aluvial-1.webp",
+      "img/abanico-aluvial-2.webp"
+    ],
+    "nombre": "Abanico aluvial",
+    "alternativas": [
+      "Cono de deyección"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Depósito que se abre como un medio círculo al pie de una montaña, donde el torrente pierde fuerza.",
+      "Sus capas de grava se abren desde el barranco hacia el llano."
+    ],
+    "info": [
+      "Forma del relieve: depósito en abanico al pie de una vertiente.",
+      "El torrente pierde fuerza al salir al llano y suelta gravas, arenas y limos.",
+      "Superficie en abanico que se abre desde la boca del barranco, con capas gruesas.",
+      "El delta se forma dentro del agua; aquí el depósito queda en tierra firme.",
+      "Muy comunes en el Pirineo y en las Béticas, al pie de las sierras.",
+      "Dan suelos y agua para regar, pero son peligrosos en las avenidas de barro."
+    ]
+  },
+  {
+    "id": "estuario",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/estuario-1.webp",
+      "img/estuario-2.webp"
+    ],
+    "nombre": "Estuario",
+    "alternativas": [
+      "Ría"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Desembocadura en forma de embudo, con agua salobre, marismas y barcos.",
+      "El mar entró en el valle del río al subir el nivel del agua tras el deshielo glaciar."
+    ],
+    "info": [
+      "Forma del relieve costera: desembocadura fluvial invadida por el mar.",
+      "El mar inundó el valle del río al subir el nivel tras la última glaciación.",
+      "Valle en forma de embudo, aguas tranquilas, marismas y barras de arena.",
+      "La ría es un valle fluvial sumergido; el delta, un saliente de sedimentos hacia el mar.",
+      "En España, la ría del Eo, las rías gallegas y el estuario del Guadalquivir.",
+      "Zona de cría de peces y aves, y también de puertos y marisqueo."
+    ]
+  }
+]

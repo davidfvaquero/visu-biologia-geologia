@@ -1,0 +1,159 @@
+[
+  {
+    "id": "dunita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/dunita-1.webp",
+      "img/dunita-2.webp"
+    ],
+    "nombre": "Dunita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca verde oliva, muy pesada, formada casi por un solo mineral de grano grueso.",
+      "Viene del manto, casi sin cuarzo ni feldespato; al aire se recubre de una costra parda."
+    ],
+    "info": [
+      "Roca ígnea plutónica ultramáfica (peridotita).",
+      "Más del 90 % de olivino, con cromita y algo de piroxeno; sin cuarzo ni feldespato.",
+      "Granuda fanerítica de granos verdes; al alterarse toma tonos pardos y rojizos.",
+      "La lherzolita y la harzburgita tienen mucho piroxeno; aquí manda el olivino.",
+      "Cristaliza en el manto superior y aflora en ofiolitas y en macizos ultramáficos.",
+      "Fuente de cromo y magnesio; aflora en los macizos de Ronda (Málaga) y en Galicia."
+    ]
+  },
+  {
+    "id": "carbonatita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/carbonatita-1.webp",
+      "img/carbonatita-2.webp"
+    ],
+    "nombre": "Carbonatita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca volcánica hecha de sales de calcio y magnesio, no de silicatos, parecida a una caliza.",
+      "En ella se buscan tierras raras y fosfato; solo aparece en contados volcanes del mundo."
+    ],
+    "info": [
+      "Roca ígnea rara, formada sobre todo por minerales del grupo de los carbonatos.",
+      "Más del 50 % de calcita o dolomita, con apatito, mica, magnetita y minerales raros.",
+      "Granuda o brechoide, de tonos claros o grises; se parece mucho a una caliza.",
+      "La caliza es sedimentaria y tiene fósiles o estratos; esta procede de un magma.",
+      "Se origina de magmas muy ricos en CO₂, en rifts continentales y volcanes alcalinos.",
+      "Fuente de tierras raras, niobio y apatito; el complejo de Fen (Noruega) es el clásico."
+    ]
+  },
+  {
+    "id": "lherzolita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/lherzolita-1.webp",
+      "img/lherzolita-2.webp"
+    ],
+    "nombre": "Lherzolita",
+    "alternativas": [
+      "Peridotita lherzolítica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca verde oscura del manto, con granos de dos tonos y a veces granates rojos.",
+      "Sube dentro de lavas o formando macizos; es la roca más común del manto superior."
+    ],
+    "info": [
+      "Roca ígnea plutónica ultramáfica (peridotita).",
+      "Olivino, ortopiroxeno y clinopiroxeno; a veces con granate rojo.",
+      "Granuda, de granos verdes y pardos; los piroxenos brillan más que el olivino.",
+      "La dunita tiene casi solo olivino; la harzburgita no lleva clinopiroxeno.",
+      "Forma el manto superior y aparece en ofiolitas y como xenolitos en basaltos.",
+      "Debe su nombre al lago de Lers (Pirineos); aflora en las peridotitas de Ronda."
+    ]
+  },
+  {
+    "id": "harzburgita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/harzburgita-1.webp"
+    ],
+    "nombre": "Harzburgita",
+    "alternativas": [
+      "Peridotita harzburgítica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca del manto, verde oscura, con granos alargados y brillantes entre el olivino.",
+      "Queda como residuo cuando el manto pierde parte de su fundido."
+    ],
+    "info": [
+      "Roca ígnea plutónica ultramáfica (peridotita).",
+      "Olivino y ortopiroxeno, con cromita; sin clinopiroxeno ni feldespatos.",
+      "Granuda, verde oscura a parda; el piroxeno forma granos alargados entre el olivino.",
+      "La lherzolita lleva además clinopiroxeno; la dunita casi no tiene piroxeno.",
+      "Es el residuo que deja el manto al fundirse parcialmente en las dorsales.",
+      "Aparece en ofiolitas y en xenolitos; aflora en Ronda y en los macizos gallegos."
+    ]
+  },
+  {
+    "id": "esquisto-azul",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/esquisto-azul-1.webp",
+      "img/esquisto-azul-2.webp"
+    ],
+    "nombre": "Esquisto azul",
+    "alternativas": [
+      "Blueschist",
+      "Esquisto glaucofánico"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca metamórfica hojosa, de tono grisáceo con matiz añil, dura y de grano fino.",
+      "Se reconoce por un anfíbol de tono añil; delata antiguas zonas de subducción."
+    ],
+    "info": [
+      "Roca metamórfica de presión muy alta y temperatura baja (facies de esquistos azules).",
+      "Glaucofana (anfíbol azul), lawsonita, clorita, moscovita y cuarzo.",
+      "Esquistosidad marcada y color azul grisáceo, debido a la glaucofana.",
+      "El esquisto verde lleva clorita y actinolita y se forma con mucha menos presión.",
+      "Se genera al hundir rocas básicas en una zona de subducción, sin calentarse mucho.",
+      "Aparece en prismas de acreción; en España, en los mantos de las Béticas."
+    ]
+  },
+  {
+    "id": "brecha-tectonica",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [
+      "img/brecha-tectonica-2.webp"
+    ],
+    "nombre": "Brecha tectónica",
+    "alternativas": [
+      "Brecha de falla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca de fragmentos con puntas, pegados por su propio polvo, a lo largo de una fractura.",
+      "Se forma al rozar dos bloques de roca; no la ha transportado ningún río."
+    ],
+    "info": [
+      "Roca cataclástica: brecha originada por rotura junto a una fractura.",
+      "Fragmentos angulosos de la roca original cementados por material triturado fino.",
+      "Clastos angulosos de tamaños muy variados, sin orden ni estratificación.",
+      "El conglomerado tiene cantos redondeados y se depositó en agua; aquí están rotos y en su sitio.",
+      "Se forma por trituración mecánica en fallas y zonas de cabalgamiento.",
+      "Marca las fracturas en el campo y canaliza o sella fluidos; abunda en Pirineo y Béticas."
+    ]
+  }
+]

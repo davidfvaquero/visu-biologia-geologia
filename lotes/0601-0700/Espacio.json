@@ -1,0 +1,85 @@
+[
+  {
+    "id": "craters",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/craters-1.webp",
+      "img/craters-2.webp"
+    ],
+    "nombre": "Cráteres lunares",
+    "alternativas": [
+      "Cráter de impacto lunar",
+      "Cráteres de impacto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Hoyos de bordes elevados que salpican la superficie gris de nuestro satélite.",
+      "Se abrieron por choques de rocas del espacio; allí no hay volcanes que los expliquen."
+    ],
+    "info": [
+      "Tipo de objeto: formas de impacto de la superficie de la Luna.",
+      "La Luna está a unos 384.400 km; los hay de metros y los mayores miden cientos de kilómetros.",
+      "Cuencos con bordes elevados, sombras muy marcadas y fondos llanos en los mayores.",
+      "Un volcán tiene cono y lavas; un hoyo de impacto no, y suele estar rodeado de eyectos.",
+      "Se formaron por impactos de asteroides y cometas, sobre todo hace más de 3.800 millones de años.",
+      "Sin atmósfera ni agua, se conservan mucho mejor que los terrestres."
+    ]
+  },
+  {
+    "id": "mesosiderita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/mesosiderita-1.webp",
+      "img/mesosiderita-2.webp"
+    ],
+    "nombre": "Mesosiderita",
+    "alternativas": [
+      "Siderolito brechoide"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito de piedra y hierro con fragmentos angulosos y metal claro entre ellos.",
+      "Se formó al mezclarse corteza y metal cuando chocaron dos asteroides."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito de piedra y hierro (siderolito).",
+      "Del cinturón de asteroides; hay ejemplares de centímetros a decenas de centímetros.",
+      "Brecha de silicatos oscuros y metal claro, con fragmentos angulosos.",
+      "La pallasita tiene cristales de olivino; aquí los silicatos forman una brecha.",
+      "Se originó por mezcla de corteza y metal en asteroides que colisionaron.",
+      "Solo un 1 % de los meteoritos son siderolitos; son muy apreciados por los coleccionistas."
+    ]
+  },
+  {
+    "id": "hierro",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/hierro-1.webp",
+      "img/hierro-2.webp"
+    ],
+    "nombre": "Hierro meteorítico",
+    "alternativas": [
+      "Meteorito de hierro",
+      "Octaedrita",
+      "Siderito"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Bloque metálico muy pesado, con hoyos en la superficie y una costra de óxido por fuera.",
+      "Viene del núcleo de un asteroide roto; al pulirlo muestra dibujos geométricos."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito de hierro, casi todo aleación de hierro y níquel.",
+      "Del cinturón de asteroides; hay piezas de gramos a toneladas (la mayor pasa de 60 t).",
+      "Masa metálica gris, con hoyos (regmagliptos) y costra de óxido; dura y muy densa.",
+      "La condrita es rocosa y con cóndrulos; la mesosiderita mezcla metal y silicatos.",
+      "Se formó en el núcleo metálico de asteroides que se rompieron por impactos.",
+      "Sirvió para estudiar el núcleo de la Tierra; muchos acaban en museos y colecciones."
+    ]
+  }
+]

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "casiterita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/casiterita-1.webp",
+      "img/casiterita-2.webp"
+    ],
+    "nombre": "Casiterita",
+    "alternativas": [
+      "Cassiterita"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Mineral muy pesado y oscuro, de cristales brillantes que parecen prismas pequeños.",
+      "De él se saca el metal con que se estañan las latas y se sueldan circuitos."
+    ],
+    "info": [
+      "Óxido: SnO₂ (dióxido de estaño); clase de los óxidos.",
+      "Cristales prismáticos o bipiramidales, negros y brillantes; también masas granudas.",
+      "Dureza 6-7; densidad alta (unos 7); raya blanca o parda; brillo adamantino a metálico.",
+      "El cuarzo negro no es tan pesado; la wolframita es más blanda y aparece en hojas.",
+      "Se forma en filones hidrotermales y pegmatitas ligados a granitos.",
+      "Única mena importante de estaño; en España, en Galicia y en Logrosán (Cáceres)."
+    ]
+  },
+  {
+    "id": "bornita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/bornita-1.webp",
+      "img/bornita-2.webp"
+    ],
+    "nombre": "Bornita",
+    "alternativas": [
+      "Bornita iridiscente"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfuro de cobre de brillo metálico que se cubre de manchas moradas y azules al aire.",
+      "Se la conoce como el pavo real por los colores que saca al oxidarse."
+    ],
+    "info": [
+      "Sulfuro: Cu5FeS4, con cobre y hierro; clase de los sulfuros.",
+      "Masas granudas o cristales cúbicos poco visibles; recién partida es parda y luego se irisa.",
+      "Dureza 3; densidad 4,9; raya gris oscura; brillo metálico.",
+      "La calcopirita es más amarilla y no se irisa tanto; la pirita es más dura y clara.",
+      "Se forma en filones hidrotermales y en yacimientos de cobre de tipo pórfido.",
+      "Es mena de cobre; en España aparece en los yacimientos del suroeste peninsular."
+    ]
+  },
+  {
+    "id": "cromita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/cromita-1.webp",
+      "img/cromita-2.webp"
+    ],
+    "nombre": "Cromita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral negro y muy pesado que aparece en granos dentro de rocas verdes oscuras.",
+      "Da el metal que vuelve inoxidables los aceros; también se usa en refractarios."
+    ],
+    "info": [
+      "Óxido: FeCr₂O₄; clase de los óxidos, grupo de las espinelas.",
+      "Cristales octaédricos pequeños y raros; lo normal son masas granudas negras.",
+      "Dureza 5,5; densidad 4,5; brillo metálico a semimetálico; raya parda; magnetismo débil.",
+      "La magnetita atrae al imán y es más dura; la ilmenita tiene brillo más apagado.",
+      "Cristaliza pronto en magmas básicos y ultrabásicos, sobre todo en peridotitas.",
+      "Mena de cromo; en España, en las peridotitas de Málaga y en macizos ultramáficos gallegos."
+    ]
+  },
+  {
+    "id": "hemimorfita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/hemimorfita-1.webp",
+      "img/hemimorfita-2.webp"
+    ],
+    "nombre": "Hemimorfita",
+    "alternativas": [
+      "Calamina"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Costras de cristales finos como agujas, blancos o azulados, sobre roca oxidada.",
+      "Lleva zinc y aparece en la zona alterada de los yacimientos de ese metal."
+    ],
+    "info": [
+      "Silicato hidratado de zinc: Zn₄Si₂O₇(OH)₂·H₂O; clase de los sorosilicatos.",
+      "Cristales alargados y finos en drusas o costras; incoloros, blancos, azules o verdosos.",
+      "Dureza 4,5-5; densidad 3,4; brillo vítreo; exfoliación buena; transparente a traslúcida.",
+      "La calcita es más blanda y no tiene cristales tan finos; el yeso se raya con la uña.",
+      "Precipita desde aguas frías en la zona de oxidación de los sulfuros de zinc.",
+      "Mena secundaria de zinc y pieza de colección; en las minas de zinc de Cantabria y Murcia."
+    ]
+  },
+  {
+    "id": "molibdenita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/molibdenita-1.webp",
+      "img/molibdenita-2.webp"
+    ],
+    "nombre": "Molibdenita",
+    "alternativas": [
+      "Molybdenita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Escamas metálicas grises que se separan como hojas de un libro y manchan los dedos.",
+      "De ella se saca un metal que endurece los aceros y un lubricante sólido que aguanta el calor."
+    ],
+    "info": [
+      "Sulfuro: MoS₂; clase de los sulfuros.",
+      "Hojas y escamas flexibles, gris-plateadas, con exfoliación perfecta; sin cristales vistosos.",
+      "Dureza 1-1,5 (se raya con la uña); densidad 4,8; brillo metálico; raya gris verdosa.",
+      "El grafito es negro y deja raya gris; la galena es más dura y tiene exfoliación cúbica.",
+      "Se forma en filones de alta temperatura y en pegmatitas, con wolframita y casiterita.",
+      "Mena de molibdeno; apenas se explota en España y abunda en China y Estados Unidos."
+    ]
+  },
+  {
+    "id": "covellina",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/covellina-2.webp",
+      "img/covellina-3.webp"
+    ],
+    "nombre": "Covellina",
+    "alternativas": [
+      "Covelina",
+      "Covellita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Costras de color azul oscuro con brillo metálico, como untadas de tinta.",
+      "Lleva cobre y aparece en la zona alterada de las minas de ese metal."
+    ],
+    "info": [
+      "Sulfuro: CuS; clase de los sulfuros.",
+      "Cristales hexagonales tabulares, raros; lo normal son masas y costras de azul índigo.",
+      "Dureza 1,5-2; densidad 4,6-4,8; brillo submetálico; raya gris oscura; exfoliación basal perfecta.",
+      "La azurita es azul pero no metálica y efervesce con ácido; la calcosina es gris oscura.",
+      "Se forma al alterarse otros sulfuros de cobre en la zona de enriquecimiento.",
+      "Mena secundaria de cobre; aparece en yacimientos como Riotinto (Huelva)."
+    ]
+  }
+]

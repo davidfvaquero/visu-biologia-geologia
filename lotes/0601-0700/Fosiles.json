@@ -1,0 +1,113 @@
+[
+  {
+    "id": "terebratula",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/terebratula-1.webp"
+    ],
+    "nombre": "Terebratula",
+    "alternativas": [
+      "Terebrátula",
+      "Braquiópodo terebratúlido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Concha de dos valvas desiguales, lisa y redondeada, con un pequeño orificio en el extremo.",
+      "Invertebrado marino fijado al fondo por un pedúnculo; abunda en rocas mesozoicas y terciarias."
+    ],
+    "info": [
+      "Braquiópodo articulado del orden Terebratulida, familia Terebratulidae.",
+      "Mesozoico y Cenozoico; frecuente en calizas jurásicas y cretácicas.",
+      "Concha bivalva con valvas desiguales, contorno redondeado y a veces costillas finas.",
+      "En los bivalvos el plano de simetría separa las valvas; aquí las atraviesa y hay pedúnculo.",
+      "Vivía fijada al sustrato en mares someros y templados, filtrando alimento con el lofóforo.",
+      "Fósil útil para datar y reconstruir ambientes marinos del Jurásico al Neógeno."
+    ]
+  },
+  {
+    "id": "otolitos-argyrosomus",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/otolitos-argyrosomus-1.webp",
+      "img/otolitos-argyrosomus-2.webp"
+    ],
+    "nombre": "Otolitos de Argyrosomus regius",
+    "alternativas": [
+      "Otolito de corvina",
+      "Sagita de corvina"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Piezas calcáreas duras y brillantes, con surcos y un borde dentado, sacadas del oído de un pez.",
+      "Se usan para identificar especies y calcular la edad de peces actuales y fósiles."
+    ],
+    "info": [
+      "Estructuras de carbonato cálcico (aragonito) del oído interno de peces teleósteos.",
+      "Actuales; la especie vive en el Atlántico oriental y el Mediterráneo.",
+      "Pieza gruesa con un surco central, rostro y borde festoneado; las sagitas son las mayores.",
+      "No es un hueso ni una concha: no tiene células y crece por capas diarias y anuales.",
+      "Se forma por precipitación de carbonato en el laberinto del oído, junto al cerebro.",
+      "Permiten leer la edad del pez y reconocer especies en yacimientos y en arqueología."
+    ]
+  },
+  {
+    "id": "hojas",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [
+      "img/hojas-1.webp",
+      "img/hojas-2.webp"
+    ],
+    "nombre": "Hojas fósiles",
+    "alternativas": [
+      "Impronta foliar"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Película oscura con nervios ramificados que conserva la forma de un órgano vegetal.",
+      "Se formó al quedar los restos enterrados en barro fino, sin oxígeno."
+    ],
+    "info": [
+      "Improntas de órganos foliares de plantas vasculares.",
+      "Desde el Devónico hasta hoy; las más conocidas son del Carbonífero y del Pérmico.",
+      "Película carbonosa sobre la roca, con el contorno y los nervios marcados.",
+      "No es madera ni un molde de concha: aquí se ve una lámina plana con nervadura.",
+      "Se conservan en lagos y deltas, donde el barro fino las entierra sin aire.",
+      "Glossopteris, del Pérmico, aparece en continentes hoy separados y ayudó a probar la deriva continental."
+    ]
+  },
+  {
+    "id": "corales-escleractinios",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/corales-escleractinios-1.webp",
+      "img/corales-escleractinios-2.webp"
+    ],
+    "nombre": "Coral escleractinio",
+    "alternativas": [
+      "Coral pétreo",
+      "Escleractinio"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Colonia de esqueleto calcáreo con muchos huecos pequeños y paredes que los separan.",
+      "Animal marino fijo que construyó arrecifes en mares cálidos y hoy es roca."
+    ],
+    "info": [
+      "Cnidarios antozoos: corales pétreos del orden Scleractinia.",
+      "Del Triásico a hoy; los de las fotos son del Jurásico y del Cuaternario.",
+      "Colonias con coralitos separados por muros o tabiques; esqueleto de calcita.",
+      "Los tabulados tienen tubos con tabiques horizontales; los rugosos, septos de cuatro en cuatro.",
+      "Vivían en mares cálidos y someros, formando arrecifes, a menudo con algas simbiontes.",
+      "Sus arrecifes fósiles datan rocas y ayudan a reconstruir climas y latitudes antiguas."
+    ]
+  }
+]
