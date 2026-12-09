@@ -305,6 +305,18 @@
     "enlace": "https://www.inaturalist.org/observations/334239331",
     "url": "https://www.inaturalist.org/observations/334239331"
   },
+  "anthocharis-cardamines-1": {
+    "autor": "D. Rafael S. Fernandes",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418093187",
+    "url": "https://www.inaturalist.org/observations/418093187"
+  },
+  "anthocharis-cardamines-2": {
+    "autor": "D. Rafael S. Fernandes",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418093633",
+    "url": "https://www.inaturalist.org/observations/418093633"
+  },
   "apis-mellifera-1": {
     "autor": "Luc Viatour",
     "licencia": "CC BY-SA 3.0",
@@ -533,6 +545,18 @@
     "enlace": "https://www.inaturalist.org/observations/334660788",
     "url": "https://www.inaturalist.org/observations/334660788"
   },
+  "argynnis-paphia-1": {
+    "autor": "Timur Kalininsky",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417365553",
+    "url": "https://www.inaturalist.org/observations/417365553"
+  },
+  "argynnis-paphia-2": {
+    "autor": "Stephan Mende",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417470517",
+    "url": "https://www.inaturalist.org/observations/417470517"
+  },
   "armeria-maritima-1": {
     "autor": "fede_munoz",
     "licencia": "CC0",
@@ -676,6 +700,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/395451914",
     "url": "https://www.inaturalist.org/observations/395451914"
+  },
+  "barbatia-barbata-1": {
+    "autor": "Jordi de la presa",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/403852973",
+    "url": "https://www.inaturalist.org/observations/403852973"
+  },
+  "barbatia-barbata-2": {
+    "autor": "Jordi de la presa",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/403852973",
+    "url": "https://www.inaturalist.org/observations/403852973"
   },
   "barnea-candida": {
     "autor": "Japie87",
@@ -826,6 +862,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/204586216",
     "url": "https://www.inaturalist.org/photos/204586216"
+  },
+  "branchiostoma-lanceolatum-1": {
+    "autor": "Michal Maňas",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/408457762",
+    "url": "https://www.inaturalist.org/observations/408457762"
   },
   "branta-leucopsis-1": {
     "autor": "alanawheat",
@@ -1574,6 +1616,24 @@
     "enlace": "https://www.inaturalist.org/observations/70283108",
     "url": "https://www.inaturalist.org/observations/70283108"
   },
+  "coenonympha-pamphilus-1": {
+    "autor": "Mikael Nyman",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/294361954",
+    "url": "https://www.inaturalist.org/observations/294361954"
+  },
+  "coenonympha-pamphilus-2": {
+    "autor": "SteveM4560",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/163462277",
+    "url": "https://www.inaturalist.org/observations/163462277"
+  },
+  "coenonympha-pamphilus-3": {
+    "autor": "Joey Bom",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/216739765",
+    "url": "https://www.inaturalist.org/observations/216739765"
+  },
   "colenquima-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
     "licencia": "CC0",
@@ -1664,6 +1724,12 @@
     "enlace": "https://www.inaturalist.org/photos/196688665",
     "url": "https://www.inaturalist.org/photos/196688665"
   },
+  "convallaria-majalis-3": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_kz04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_kz04.jpg"
+  },
   "coprinus-comatus-1": {
     "autor": "Shonebrooks",
     "licencia": "CC0",
@@ -1711,6 +1777,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/413604237",
     "url": "https://www.inaturalist.org/observations/413604237"
+  },
+  "corema-album-3": {
+    "autor": "Júlio Reis (Tintazul)",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Corema_album_berries.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Corema_album_berries.jpg"
   },
   "cornus-sanguinea-1": {
     "autor": "Llydia",
@@ -2098,6 +2170,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Angular_Unconformity_in_Wyoming.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Angular_Unconformity_in_Wyoming.jpg"
   },
+  "distomus-variolosus-1": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/38776226",
+    "url": "https://www.inaturalist.org/observations/38776226"
+  },
+  "distomus-variolosus-2": {
+    "autor": "D. Rafael S. Fernandes",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418618165",
+    "url": "https://www.inaturalist.org/observations/418618165"
+  },
   "disyuncion-columnar-1": {
     "autor": "Nemracc",
     "licencia": "CC BY-SA 4.0",
@@ -2199,6 +2283,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_4.jpg"
+  },
+  "dytiscus-marginalis-1": {
+    "autor": "Liam Maguire",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/175105884",
+    "url": "https://www.inaturalist.org/observations/175105884"
+  },
+  "dytiscus-marginalis-2": {
+    "autor": "Liam Maguire",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/175105884",
+    "url": "https://www.inaturalist.org/observations/175105884"
   },
   "ebolavirus-sp-1": {
     "autor": "CDC/ Cynthia Goldsmith",
@@ -2326,6 +2422,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41006485014).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41006485014).jpg"
   },
+  "epitelio-escamoso-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(41994232802).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Stratified_Squamous_Epithelium_(41994232802).jpg"
+  },
   "epitelio-pseudoestratificado-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
     "licencia": "CC0",
@@ -2337,6 +2439,18 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Pseudostratified_Columnar_Epithelium_(26915091897).jpg"
+  },
+  "epitelio-transicional-1": {
+    "autor": "Nephron",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_high_mag.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_high_mag.jpg"
+  },
+  "epitelio-transicional-2": {
+    "autor": "Nephron",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
   },
   "equisetum-arvense-1": {
     "autor": "Stefan.lefnaer",
@@ -2554,6 +2668,18 @@
     "enlace": "https://www.inaturalist.org/observations/17506683",
     "url": "https://www.inaturalist.org/observations/17506683"
   },
+  "euphydryas-aurinia-1": {
+    "autor": "Christoph Moning",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/85091854",
+    "url": "https://www.inaturalist.org/observations/85091854"
+  },
+  "euphydryas-aurinia-2": {
+    "autor": "Joey Bom",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/122556653",
+    "url": "https://www.inaturalist.org/observations/122556653"
+  },
   "evernia-prunastri-1": {
     "autor": "Björn S...",
     "licencia": "CC BY-SA 2.0",
@@ -2698,6 +2824,18 @@
     "enlace": "https://www.inaturalist.org/observations/187997958",
     "url": "https://www.inaturalist.org/observations/187997958"
   },
+  "flexopecten-glaber-1": {
+    "autor": "Kostas Zontanos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/396852692",
+    "url": "https://www.inaturalist.org/observations/396852692"
+  },
+  "flexopecten-glaber-2": {
+    "autor": "Kostas Zontanos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/396852236",
+    "url": "https://www.inaturalist.org/observations/396852236"
+  },
   "fluorita": {
     "autor": "Robert M. Lavinsky",
     "licencia": "CC BY-SA 3.0",
@@ -2763,6 +2901,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/414949565",
     "url": "https://www.inaturalist.org/observations/414949565"
+  },
+  "formica-sanguinea-1": {
+    "autor": "Jonghyun Park",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/347926218",
+    "url": "https://www.inaturalist.org/observations/347926218"
+  },
+  "formica-sanguinea-2": {
+    "autor": "Jonghyun Park",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/396084475",
+    "url": "https://www.inaturalist.org/observations/396084475"
   },
   "fratercula-arctica": {
     "autor": "Andreas Trepte",
@@ -2982,6 +3132,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File%3AGlycymeris_glycymeris.001_-_MPM_San_Cibrao.jpg",
     "url": "https://commons.wikimedia.org/wiki/File%3AGlycymeris_glycymeris.001_-_MPM_San_Cibrao.jpg"
+  },
+  "glycymeris-pilosa-1": {
+    "autor": "Fotios Christodoulou",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/383894430",
+    "url": "https://www.inaturalist.org/observations/383894430"
+  },
+  "glycymeris-pilosa-2": {
+    "autor": "Fotios Christodoulou",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/383894430",
+    "url": "https://www.inaturalist.org/observations/383894430"
   },
   "gneis-ollo-1": {
     "autor": "No machine-readable author provided. Zimbres assumed (based on copyright claims).",
@@ -3343,6 +3505,18 @@
     "enlace": "https://www.inaturalist.org/photos/707130765",
     "url": "https://www.inaturalist.org/photos/707130765"
   },
+  "hipparchia-semele-1": {
+    "autor": "Kathrin Jäckel",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/410156128",
+    "url": "https://www.inaturalist.org/observations/410156128"
+  },
+  "hipparchia-semele-2": {
+    "autor": "Kathrin Jäckel",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/410119206",
+    "url": "https://www.inaturalist.org/observations/410119206"
+  },
   "hirundo-rustica-1": {
     "autor": "ehee47",
     "licencia": "CC BY",
@@ -3440,6 +3614,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Impact_breccia_(Middle_Ordovician;_Hummeln_Impact_Structure,_Sweden)_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Impact_breccia_(Middle_Ordovician;_Hummeln_Impact_Structure,_Sweden)_2.jpg"
+  },
+  "inachus-dorsettensis-1": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/174547322",
+    "url": "https://www.inaturalist.org/observations/174547322"
+  },
+  "inachus-dorsettensis-2": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/174547321",
+    "url": "https://www.inaturalist.org/observations/174547321"
   },
   "inachus-phalangium-1": {
     "autor": "D. Rafael S. Fernandes",
@@ -3573,6 +3759,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Orlek_limestone_pavement.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Orlek_limestone_pavement.jpg"
   },
+  "larva-de-anopheles-1": {
+    "autor": "Harry Weinburgh, CDC",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:AnophelesLarvaPhoto_CDCHarryWeinburgh_publicdomain.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:AnophelesLarvaPhoto_CDCHarryWeinburgh_publicdomain.jpg"
+  },
   "lasallia-pustulata-1": {
     "autor": "Vesa Oikonen",
     "licencia": "CC0",
@@ -3584,6 +3776,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/238838879",
     "url": "https://www.inaturalist.org/photos/238838879"
+  },
+  "lasiommata-megera-1": {
+    "autor": "D. Rafael S. Fernandes",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418973922",
+    "url": "https://www.inaturalist.org/observations/418973922"
+  },
+  "lasiommata-megera-2": {
+    "autor": "Tiago Carrapiço",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418322046",
+    "url": "https://www.inaturalist.org/observations/418322046"
   },
   "laterita-1": {
     "autor": "Timothy A. Gonsalves",
@@ -3698,6 +3902,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lherzolith.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lherzolith.jpg"
+  },
+  "limaria-hians-1": {
+    "autor": "Fotios Christodoulou",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/383923076",
+    "url": "https://www.inaturalist.org/observations/383923076"
+  },
+  "limaria-hians-2": {
+    "autor": "Rebekah Bajkó",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/359945759",
+    "url": "https://www.inaturalist.org/observations/359945759"
   },
   "linaria-triornithophora-1": {
     "autor": "zebedeugalinha",
@@ -4041,6 +4257,18 @@
     "enlace": "https://www.inaturalist.org/observations/85968234",
     "url": "https://www.inaturalist.org/observations/85968234"
   },
+  "mangora-acalypha-1": {
+    "autor": "Letizia Weichgrebe",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416907830",
+    "url": "https://www.inaturalist.org/observations/416907830"
+  },
+  "mangora-acalypha-2": {
+    "autor": "Letizia Weichgrebe",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416907830",
+    "url": "https://www.inaturalist.org/observations/416907830"
+  },
   "maniola-jurtina-1": {
     "autor": "Kostas Zontanos",
     "licencia": "CC BY",
@@ -4124,6 +4352,18 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Humpback_Whale-Megaptera_novaeangliae_(16612807787).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale-Megaptera_novaeangliae_(16612807787).jpg"
+  },
+  "melitaea-cinxia-1": {
+    "autor": "Wolfgang Thomas",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418976949",
+    "url": "https://www.inaturalist.org/observations/418976949"
+  },
+  "melitaea-cinxia-2": {
+    "autor": "Line Juul Nielsen",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/414045551",
+    "url": "https://www.inaturalist.org/observations/414045551"
   },
   "melitaea-phoebe-1": {
     "autor": "SteveM4560",
@@ -4306,6 +4546,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/237827741",
     "url": "https://www.inaturalist.org/observations/237827741"
+  },
+  "munida-rugosa-1": {
+    "autor": "Rebekah Bajkó",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/361772894",
+    "url": "https://www.inaturalist.org/observations/361772894"
+  },
+  "munida-rugosa-2": {
+    "autor": "Libby Keatley",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/311258155",
+    "url": "https://www.inaturalist.org/observations/311258155"
   },
   "munidopsis-polymorpha-1": {
     "autor": "Donald Davesne",
@@ -4499,6 +4751,12 @@
     "enlace": "https://www.inaturalist.org/observations/411323065",
     "url": "https://www.inaturalist.org/observations/411323065"
   },
+  "neptunea-contraria-1": {
+    "autor": "Naturalis Biodiversity Center",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.202694_1_-_Neptunea_contraria_%28Linnaeus%2C_1771%29_-_Buccinidae_-_Mollusc_shell.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.202694_1_-_Neptunea_contraria_%28Linnaeus%2C_1771%29_-_Buccinidae_-_Mollusc_shell.jpeg"
+  },
   "neptuno-1": {
     "autor": "NASA",
     "licencia": "Public domain",
@@ -4594,6 +4852,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/252173523",
     "url": "https://www.inaturalist.org/observations/252173523"
+  },
+  "ophiura-ophiura-1": {
+    "autor": "Sophie W",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/412330633",
+    "url": "https://www.inaturalist.org/observations/412330633"
+  },
+  "ophiura-ophiura-2": {
+    "autor": "Sophie W",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/412330633",
+    "url": "https://www.inaturalist.org/observations/412330633"
   },
   "ophrys-apifera-1": {
     "autor": "JackyM59",
@@ -4780,6 +5050,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/519688670",
     "url": "https://www.inaturalist.org/photos/519688670"
+  },
+  "pagurus-pubescens-1": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/340653528",
+    "url": "https://www.inaturalist.org/observations/340653528"
+  },
+  "pagurus-pubescens-2": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/328108598",
+    "url": "https://www.inaturalist.org/observations/328108598"
   },
   "pallasita-1": {
     "autor": "NathanScientific",
@@ -5201,6 +5483,18 @@
     "enlace": "https://www.inaturalist.org/photos/478187924",
     "url": "https://www.inaturalist.org/photos/478187924"
   },
+  "pododesmus-patelliformis-1": {
+    "autor": "Stephen James McWilliam",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/73375218",
+    "url": "https://www.inaturalist.org/observations/73375218"
+  },
+  "pododesmus-patelliformis-2": {
+    "autor": "Tim Johnson",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/251051887",
+    "url": "https://www.inaturalist.org/observations/251051887"
+  },
   "podzol-1": {
     "autor": "Nikanos",
     "licencia": "CC BY-SA 2.5",
@@ -5347,6 +5641,12 @@
     "enlace": "https://www.inaturalist.org/observations/367920873",
     "url": "https://www.inaturalist.org/observations/367920873"
   },
+  "proteus-mirabilis-1": {
+    "autor": "Dr. John J. Farmer",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Proteus_mirabilis_petri.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Proteus_mirabilis_petri.jpg"
+  },
   "psammodromus-algirus-1": {
     "autor": "Diego González Dopico",
     "licencia": "CC BY",
@@ -5382,6 +5682,24 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Pteria_hirundo_(Linnaeus,_1758).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pteria_hirundo_(Linnaeus,_1758).jpg"
+  },
+  "pteridium-aquilinum-1": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_kz09.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_kz09.jpg"
+  },
+  "pteridium-aquilinum-2": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_kz11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_kz11.jpg"
+  },
+  "pteridium-aquilinum-3": {
+    "autor": "Stefan.lefnaer",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_(subsp._aquilinum)_sl48.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pteridium_aquilinum_(subsp._aquilinum)_sl48.jpg"
   },
   "ptyonoprogne-rupestris-2": {
     "autor": "Andrea Battisti",
@@ -5431,6 +5749,18 @@
     "enlace": "https://www.inaturalist.org/observations/165098887",
     "url": "https://www.inaturalist.org/observations/165098887"
   },
+  "pyronia-tithonus-1": {
+    "autor": "uxbridgebirder",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/295997315",
+    "url": "https://www.inaturalist.org/observations/295997315"
+  },
+  "pyronia-tithonus-2": {
+    "autor": "uxbridgebirder",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/295997315",
+    "url": "https://www.inaturalist.org/observations/295997315"
+  },
   "pyrrhocoris-apterus-1": {
     "autor": "regexj",
     "licencia": "CC0",
@@ -5478,6 +5808,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/419170662",
     "url": "https://www.inaturalist.org/observations/419170662"
+  },
+  "quercus-suber-1": {
+    "autor": "Krzysztof Ziarnek, Kenraiz",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz26.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz26.jpg"
   },
   "raiz-secundaria-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
@@ -5817,6 +6153,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Antigorite-339279.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Antigorite-339279.jpg"
   },
+  "serratia-marcescens-2": {
+    "autor": "Autor desconocido",
+    "licencia": "Dominio público",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg"
+  },
   "sideritis-hyssopifolia-1": {
     "autor": "Kian Hayles-Cotton",
     "licencia": "CC BY",
@@ -5966,6 +6308,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/567929229",
     "url": "https://www.inaturalist.org/photos/567929229"
+  },
+  "spatangus-purpureus-1": {
+    "autor": "Fotios Christodoulou",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/389279274",
+    "url": "https://www.inaturalist.org/observations/389279274"
+  },
+  "spatangus-purpureus-2": {
+    "autor": "Fotios Christodoulou",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/389279274",
+    "url": "https://www.inaturalist.org/observations/389279274"
   },
   "spirograptus-1": {
     "autor": "Wlodzimierz",
@@ -6194,6 +6548,30 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649782).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649782).jpg"
+  },
+  "tejido-linfatico-1": {
+    "autor": "Ed Uthman, MD",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Normal_Lymph_Node.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_Lymph_Node.jpg"
+  },
+  "tejido-linfatico-2": {
+    "autor": "Yale Rosen",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Intrapulmonary_lymph_node_(7493541864).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Intrapulmonary_lymph_node_(7493541864).jpg"
+  },
+  "tejido-muscular-liso-1": {
+    "autor": "Andrea Mazza",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Musc_liso_400.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Musc_liso_400.JPG"
+  },
+  "tejido-muscular-liso-2": {
+    "autor": "Rollroboter",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Muskel_glatt_1.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Muskel_glatt_1.JPG"
   },
   "tejido-oseo-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
@@ -6453,6 +6831,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Turritella_communis_01.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Turritella_communis_01.JPG"
   },
+  "ulva-lactuca-1": {
+    "autor": "W.carter",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1.jpg"
+  },
+  "ulva-lactuca-2": {
+    "autor": "Tigerente",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ulva_lactuca_Ibiza.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ulva_lactuca_Ibiza.jpg"
+  },
   "umbilicus-rupestris-1": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
@@ -6506,6 +6896,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Common_Bilberry_(Bl%C3%A5b%C3%A6r)_(Vaccinium_myrtillus)_-_%C3%98ksnes,_Norway_2023-07-13.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Common_Bilberry_(Bl%C3%A5b%C3%A6r)_(Vaccinium_myrtillus)_-_%C3%98ksnes,_Norway_2023-07-13.jpg"
+  },
+  "vaccinium-myrtillus-3": {
+    "autor": "Zeynel Cebeci",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus_-_Bilberry_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus_-_Bilberry_03.jpg"
   },
   "valle-en-u-1": {
     "autor": "DanHobley",
@@ -6734,6 +7130,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Yersinia_enterocolitica_(BAP).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Yersinia_enterocolitica_(BAP).jpg"
+  },
+  "yersinia-pestis-1": {
+    "autor": "Autor desconocido",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Yersinia_pestis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Yersinia_pestis.jpg"
+  },
+  "yersinia-pestis-2": {
+    "autor": "CDC/ Larry Stauffer",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Yersinia_pestis_fluorescent.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Yersinia_pestis_fluorescent.jpeg"
   },
   "yeso-alabastrino-1": {
     "autor": "uploaded with permission from User Lanzi by Ra'ike on de.wikipedia",

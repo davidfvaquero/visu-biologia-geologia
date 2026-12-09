@@ -1,0 +1,127 @@
+[
+  {
+    "id": "epitelio-transicional",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/epitelio-transicional-1.webp", "img/epitelio-transicional-2.webp"],
+    "nombre": "Epitelio transicional (urotelio)",
+    "alternativas": ["Urotelio", "Epitelio de transición", "Epitelio transicional"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Epitelio estratificado",
+    "pistas": [
+      "Revestimiento en capas cuyo borde superior forma cúpulas grandes cuando el órgano está vacío.",
+      "Forra las vías urinarias; sus células de arriba se aplanan al llenarse el órgano."
+    ],
+    "info": [
+      "Tejido epitelial estratificado especializado: el urotelio.",
+      "Corte teñido con hematoxilina-eosina; aumento de 100-400x.",
+      "Varias capas de células; las superficiales son grandes, redondeadas y a veces binucleadas.",
+      "No es un epitelio plano simple: cambia de grosor y aplana sus células al distenderse.",
+      "Impermeable y distensible; forma la barrera de las vías urinarias.",
+      "Vejiga, uréteres, pelvis renal y uretra proximal."
+    ]
+  },
+  {
+    "id": "tejido-muscular-liso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/tejido-muscular-liso-1.webp", "img/tejido-muscular-liso-2.webp"],
+    "nombre": "Músculo liso",
+    "alternativas": ["Tejido muscular liso", "Músculo no estriado"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido muscular",
+    "orden": "Músculo liso",
+    "pistas": [
+      "Células alargadas y fusiformes, con un solo núcleo en el centro.",
+      "Se contrae despacio y de forma sostenida; tapiza paredes de órganos huecos."
+    ],
+    "info": [
+      "Tejido muscular liso (no estriado).",
+      "Hematoxilina-eosina (a veces tricrómico); aumento de 200-400x.",
+      "Células fusiformes muy apretadas, con núcleos alargados y centrales; sin bandas transversales.",
+      "El músculo estriado tiene fibras con bandas y núcleos periféricos; el cardíaco, discos intercalares.",
+      "Contracción involuntaria, lenta y sostenida: peristalsis y tono de los vasos.",
+      "Paredes de estómago, intestino, vasos, vejiga y útero."
+    ]
+  },
+  {
+    "id": "tejido-linfatico",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/tejido-linfatico-1.webp", "img/tejido-linfatico-2.webp"],
+    "nombre": "Tejido linfático (ganglio linfático)",
+    "alternativas": ["Ganglio linfático", "Tejido linfoide", "Tejido linfático"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Ganglio linfático",
+    "pistas": [
+      "Órgano redondeado con masas oscuras y redondas en la periferia.",
+      "Filtra la linfa y alberga centros donde se multiplican los linfocitos."
+    ],
+    "info": [
+      "Tejido linfático organizado: ganglio linfático.",
+      "Hematoxilina-eosina; vista panorámica y aumentos medios.",
+      "Corteza con folículos redondos (a veces con centro germinal claro) y médula más pálida.",
+      "El bazo mezcla pulpa roja y blanca; el timo carece de folículos con centro germinal y tiene corpúsculos de Hassall.",
+      "Filtra la linfa, presenta antígenos y produce linfocitos.",
+      "En cadenas y ganglios del cuello, axila, ingle, mediastino y abdomen."
+    ]
+  },
+  {
+    "id": "larva-de-anopheles",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/larva-de-anopheles-1.webp"],
+    "nombre": "Larva de Anopheles",
+    "alternativas": ["Larva de mosquito", "Anopheles sp."],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Diptera",
+    "pistas": [
+      "Cuerpo alargado y segmentado, sin patas, con cepillos bucales y un sifón corto.",
+      "Vive en agua estancada y se tumba paralela a la superficie para respirar."
+    ],
+    "info": [
+      "Larva acuática de mosquito del género Anopheles (díptero).",
+      "Microscopía óptica de la larva entera, sin tinción; poco aumento.",
+      "Cuerpo segmentado; cabeza con cepillos bucales, tórax ancho y abdomen con espiráculos.",
+      "Las larvas de Culex cuelgan en ángulo con un sifón largo; las de Anopheles flotan horizontales.",
+      "Filtra materia orgánica del agua y respira por un sifón corto en la superficie.",
+      "En charcas y acequias de agua quieta; es la fase larvaria del mosquito que transmite el paludismo."
+    ]
+  },
+  {
+    "id": "epitelio-escamoso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/epitelio-escamoso-1.webp"],
+    "nombre": "Epitelio escamoso estratificado",
+    "alternativas": ["Epitelio plano estratificado", "Epitelio estratificado escamoso"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Epitelio estratificado",
+    "pistas": [
+      "Muchas capas de células aplanadas; las de arriba se van desprendiendo.",
+      "Protege zonas de roce: boca, esófago, vagina y piel."
+    ],
+    "info": [
+      "Epitelio estratificado escamoso (plano).",
+      "Hematoxilina-eosina; aumento de 100-400x.",
+      "Varias capas: células basales cúbicas y superficiales aplanadas de núcleo alargado.",
+      "El queratinizado tiene una capa córnea sin núcleos (piel); el no queratinizado no la tiene (esófago, boca).",
+      "Protege del roce y de la desecación y se renueva de forma continua.",
+      "Epidermis, boca, faringe, esófago, vagina y córnea."
+    ]
+  }
+]

@@ -231,3 +231,12 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - Los cinco huecos de Histología se cubrieron con lo que sí tenía foto limpia: `mesofilo-con-cloroplastos` (B) y `profase` (B), y tres C (`tejido-adiposo`, `epitelio-cilindrico`, `tejido-oseo`). Se revisaron y descartaron por falta de foto válida: `aparato-de-golgi` (solo figuras rotuladas), `botón-gustativo` (campos con viñeta circular o macro de la lengua), `peridermis-lenticela` (solo macro de corteza, no micrografía) y `plasmodesmos`/`polirribosoma` (sin micrografía electrónica limpia).
 - En Microorganismos se descartaron por rótulos o manos: las placas de Klebsiella con fecha escrita, las de Serratia con rotulador, `Enterobacter cloacae` (rotulador en la placa) y `Citrobacter freundii` (rotulador); la tercera muestra es `yersinia-enterocolitica` (C) con dos fotos limpias.
 - Ninguna foto ha quedado en `img/dudosas/`.
+
+## Lote 8 — histología y microorganismos (2026-12-09)
+
+- **serratia-marcescens** (Microorganismos, C): resuelta; sale de `lotes/pendientes-foto/` y entra en `lotes/0701-0800/Microorganismos.json` con **una sola foto** limpia (placa con colonias rojas, dominio público). Las demás placas llevaban rotulador, cinta o el borde del banco.
+- **desmosomas** (Histología, B, Cantabria): sigue pendiente, cuarto lote seguido. Las micrografías TEM de Commons miden 640×480 (por debajo del mínimo de 700 px) o llevan rótulos (TJ, AJ, De, Mv), flechas y barra de escala dentro de la imagen. Ninguna queda limpia; permanece en `lotes/pendientes-foto/Histologia.json` con ficha y pistas.
+- Con los B de Histología ya publicados o sin foto válida, los huecos se cubrieron con C con foto limpia: `epitelio-transicional`, `tejido-muscular-liso`, `tejido-linfatico` y `epitelio-escamoso`, más el B `larva-de-anopheles` (una sola foto). Se revisaron y descartaron por rótulos, dibujos o viñeta: papila circunvalada (puntero negro), botón gustativo, células cúbicas y escamoso queratinizado (dibujos).
+- En Microorganismos se descartaron por rótulos o manos las placas de Proteus con guante y las de Serratia con rotulador; la segunda foto de Serratia era una placa sobre el banco con cinta dentro.
+- `virus-mosaico-tabaco` y `virus-de-marburgo` ya estaban publicados con otros ids (`tobamovirus-tabaci`, `virus-de-marburgo`), así que no se duplican.
+- Ninguna foto ha quedado en `img/dudosas/`.
