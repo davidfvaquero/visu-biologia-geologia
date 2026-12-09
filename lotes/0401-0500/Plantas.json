@@ -1,0 +1,473 @@
+[
+ {
+  "id": "cedrus-libani",
+  "tipo": "planta",
+  "imagenes": [
+   "img/cedrus-libani-1.webp",
+   "img/cedrus-libani-2.webp",
+   "img/cedrus-libani-3.webp"
+  ],
+  "nombre": "Cedrus libani",
+  "alternativas": [
+   "Cedro del Líbano",
+   "Cedro de Líbano"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "reino": "Plantae",
+  "grupo": "Gimnospermas",
+  "orden": "Pinaceae",
+  "cientifico": "Cedrus libani",
+  "pistas": [
+   "Árbol de copa ancha y tronco enorme; sus hojas finas y rígidas crecen en manojos sobre brotes cortos.",
+   "Sus piñas son de pie, en forma de tonel, y se deshacen al madurar; las ramas viejas son casi horizontales."
+  ],
+  "info": [
+   "Familia Pinaceae; conífera de gran porte, de 25 a 40 m, con tronco grueso y copa aparasolada.",
+   "Acículas cortas, rígidas y oscuras, en hacecillos sobre brotes cortos; piñas erectas, en tonel, que se deshacen.",
+   "Montañas del Líbano y Turquía; en España se planta en parques, jardines y algunas repoblaciones.",
+   "Especie monoica y perenne; polinización por viento y semillas aladas dispersadas por el viento.",
+   "El cedro del Atlas tiene agujas más cortas y azuladas; el deodara, la guía caída y ramas péndulas.",
+   "Símbolo nacional del Líbano; madera aromática y muy duradera, usada desde la Antigüedad."
+  ]
+ },
+ {
+  "id": "liriodendron-tulipifera",
+  "tipo": "planta",
+  "imagenes": [
+   "img/liriodendron-tulipifera-1.webp",
+   "img/liriodendron-tulipifera-2.webp",
+   "img/liriodendron-tulipifera-3.webp"
+  ],
+  "nombre": "Liriodendron tulipifera",
+  "alternativas": [
+   "Tulípero"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Magnoliaceae",
+  "cientifico": "Liriodendron tulipifera",
+  "pistas": [
+   "Árbol de tronco recto y hojas muy singulares: cuatro lóbulos y la punta cortada en línea recta.",
+   "Sus flores parecen tulipanes verdes y anaranjados; los frutos forman un racimo de sámaras aladas."
+  ],
+  "info": [
+   "Familia Magnoliaceae; árbol caducifolio de 20 a 35 m, a veces más, de tronco recto y copa amplia.",
+   "Hojas tetra lobuladas con el ápice truncado; flores acampanadas verde-amarillas con base anaranjada; sámaras en cono.",
+   "Este de Norteamérica; cultivado en Europa y en el norte de España, sobre todo en Galicia.",
+   "Florece en primavera; es melífero y sus semillas aladas se dispersan con el viento.",
+   "El plátano de sombra tiene hojas lobuladas, pero su punta es puntiaguda y el fruto es una bola de aquenios.",
+   "Madera ligera y recta, muy apreciada; ornamental por su porte y su floración."
+  ]
+ },
+ {
+  "id": "sorbus-aucuparia",
+  "tipo": "planta",
+  "imagenes": [
+   "img/sorbus-aucuparia-1.webp",
+   "img/sorbus-aucuparia-2.webp"
+  ],
+  "nombre": "Sorbus aucuparia",
+  "alternativas": [
+   "Serbal de los cazadores",
+   "Mostajo",
+   "Serbal silvestre"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Rosaceae",
+  "cientifico": "Sorbus aucuparia",
+  "pistas": [
+   "Arbolillo de hojas compuestas con muchos foliolos dentados y frutos rojos en racimos.",
+   "En otoño se cubre de pequeños pomos anaranjados; crece en montañas y zonas frescas."
+  ],
+  "info": [
+   "Familia Rosaceae; árbol pequeño, de 8 a 15 m, de copa redondeada y corteza gris lisa.",
+   "Hojas compuestas con 5 a 7 pares de foliolos aserrados; flores blancas en corimbos; pomos rojo-anaranjados.",
+   "Europa y Asia templada; en España en Pirineos, Cordillera Cantábrica y montes húmedos del noroeste.",
+   "Caducifolio; florece en mayo-junio y los frutos maduran en otoño, dispersados por las aves.",
+   "El serbal blanco tiene hojas simples y envés blanquecino; el serbal común, hojas compuestas y frutos mayores.",
+   "Ornamental y melífero; sus frutos son astringentes y se usan en mermeladas, nunca crudos en grandes cantidades."
+  ]
+ },
+ {
+  "id": "platycladus-orientalis",
+  "tipo": "planta",
+  "imagenes": [
+   "img/platycladus-orientalis-1.webp",
+   "img/platycladus-orientalis-2.webp",
+   "img/platycladus-orientalis-3.webp"
+  ],
+  "nombre": "Platycladus orientalis",
+  "alternativas": [
+   "Thuja orientalis",
+   "Tuya oriental"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "reino": "Plantae",
+  "grupo": "Gimnospermas",
+  "orden": "Cupressaceae",
+  "cientifico": "Platycladus orientalis",
+  "pistas": [
+   "Arbolillo de ramas aplastadas en abanico, cubiertas de hojas escamosas de color verde claro.",
+   "Sus conos son carnosos y azulados al principio, luego leñosos, con ganchos; se usa en setos."
+  ],
+  "info": [
+   "Familia Cupressaceae; arbusto o arbolillo de 5 a 10 m, con copa cónica y ramillas en un plano vertical.",
+   "Hojas escamosas, opuestas y muy pegadas, verde claro; conos masculinos amarillos y femeninos azulados, luego leñosos.",
+   "China y Corea; cultivado en toda España en jardines, setos y cementerios.",
+   "Perenne y monoico; polinización por viento a finales de invierno.",
+   "La tuya occidental tiene las ramillas en plano horizontal y conos lisos; los cipreses, hojas menos aplastadas.",
+   "Muy usado en jardinería y como seto; en la medicina tradicional china se emplean hojas y semillas."
+  ]
+ },
+ {
+  "id": "ophrys-bombyliflora",
+  "tipo": "planta",
+  "imagenes": [
+   "img/ophrys-bombyliflora-1.webp",
+   "img/ophrys-bombyliflora-2.webp",
+   "img/ophrys-bombyliflora-3.webp"
+  ],
+  "nombre": "Ophrys bombyliflora",
+  "alternativas": [
+   "Orquídea abeja",
+   "Abejera"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Orchidaceae",
+  "cientifico": "Ophrys bombyliflora",
+  "pistas": [
+   "Hierba pequeña de flores verdosas cuyo labelo imita un abejorro rechoncho, oscuro y peludo.",
+   "Florece en pastos y matorrales secos del Mediterráneo; sus flores no tienen espolón."
+  ],
+  "info": [
+   "Familia Orchidaceae; orquídea terrestre de 10 a 30 cm, con dos tubérculos subterráneos.",
+   "Hojas basales en roseta; flores de 2 a 6, sépalos verdes y labelo pardo-violáceo con reflejo azulado.",
+   "Región mediterránea; pastizales, matorrales y bordes de cultivo, sobre todo en el litoral y Baleares.",
+   "Florece de febrero a mayo; los machos de abejorro intentan copular con el labelo y transportan los polinios.",
+   "Otras abejas tienen el labelo con espolón o colores más vivos; esta destaca por su forma redondeada y oscura.",
+   "El género es célebre por el engaño sexual; no se recolecta por su escaso interés hortícola."
+  ]
+ },
+ {
+  "id": "sedum-album",
+  "tipo": "planta",
+  "imagenes": [
+   "img/sedum-album-1.webp",
+   "img/sedum-album-2.webp",
+   "img/sedum-album-3.webp"
+  ],
+  "nombre": "Sedum album",
+  "alternativas": [
+   "Uva de gato",
+   "Siempreviva menor"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Crassulaceae",
+  "cientifico": "Sedum album",
+  "pistas": [
+   "Planta crasa que forma alfombras de hojas cilíndricas, verdes y a menudo rojizas.",
+   "Sus flores son blancas y estrelladas, en ramilletes; vive en rocas, muros y tejados secos."
+  ],
+  "info": [
+   "Familia Crassulaceae; planta perenne de 5 a 20 cm, rastrera y muy ramificada.",
+   "Hojas carnosas, cilíndricas y pequeñas, verdes o rojizas; flores blancas de cinco pétalos en cimas.",
+   "Rocas, muros, tejados y suelos pedregosos; común en casi toda la Península y Baleares.",
+   "Hace fotosíntesis CAM, ahorra agua y se propaga por tallos rastreros y esquejes.",
+   "Sedum acre tiene hojas más cortas y flores amarillas; S. dasyphyllum, hojas grisáceas y pelosas.",
+   "Ornamental en rocallas y cubiertas verdes; resiste muy bien la sequía y el pleno sol."
+  ]
+ },
+ {
+  "id": "pinguicola-grandiflora",
+  "tipo": "planta",
+  "imagenes": [
+   "img/pinguicola-grandiflora-1.webp",
+   "img/pinguicola-grandiflora-2.webp",
+   "img/pinguicola-grandiflora-3.webp"
+  ],
+  "nombre": "Pinguicula grandiflora",
+  "alternativas": [
+   "Grasilla",
+   "Tiraña"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Lentibulariaceae",
+  "cientifico": "Pinguicula grandiflora",
+  "pistas": [
+   "Roseta de hojas carnosas, verde amarillento y brillantes, pegadas al sustrato húmedo.",
+   "Flores violetas grandes con la garganta blanca y un largo espolón; captura mosquitos en sus hojas."
+  ],
+  "info": [
+   "Familia Lentibulariaceae; planta carnívora perenne de 10 a 20 cm, con roseta de hojas crasas.",
+   "Hojas glandulares verde amarillento; flores violetas de 3 a 4 cm con garganta blanca y espolón largo.",
+   "Rocas rezumantes, turberas y prados húmedos; Pirineos, Cantabria, Galicia e Irlanda.",
+   "Atrapa insectos con las glándulas de sus hojas; pasa el invierno como yema subterránea (hibernáculo).",
+   "Pinguicula vulgaris tiene flores más pequeñas y hojas amarillentas; P. alpina, flores blancas.",
+   "Ornamental para turberas y jardines húmedos; sensible a la desecación y a la contaminación del agua."
+  ]
+ },
+ {
+  "id": "ophioglossum-vulgatum",
+  "tipo": "planta",
+  "imagenes": [
+   "img/ophioglossum-vulgatum-1.webp",
+   "img/ophioglossum-vulgatum-2.webp",
+   "img/ophioglossum-vulgatum-3.webp"
+  ],
+  "nombre": "Ophioglossum vulgatum",
+  "alternativas": [
+   "Ofiogloso"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Plantae",
+  "grupo": "Pteridofitas",
+  "orden": "Ophioglossaceae",
+  "cientifico": "Ophioglossum vulgatum",
+  "pistas": [
+   "Helecho diminuto con una sola hoja entera y ovalada y una espiga delgada que sale de su base.",
+   "La espiga lleva dos filas de esporangios y recuerda a la lengua de un reptil; vive en prados húmedos."
+  ],
+  "info": [
+   "Familia Ophioglossaceae; helecho pequeño de 10 a 30 cm, con un único fronde por año.",
+   "Limbo estéril ovalado y entero; segmento fértil en espiga con dos hileras de esporangios.",
+   "Prados húmedos, claros y dunas fijas; disperso por el norte y el centro de la Península.",
+   "Perenne y micorrízico; el gametofito vive bajo tierra y depende de hongos.",
+   "Botrychium tiene la parte estéril dividida; otros helechos pequeños presentan frondes divididas.",
+   "Indicador de prados viejos y húmedos; no tiene uso ornamental y pasa muy desapercibido."
+  ]
+ },
+ {
+  "id": "asplenium-scolopendrium",
+  "tipo": "planta",
+  "imagenes": [
+   "img/asplenium-scolopendrium-1.webp",
+   "img/asplenium-scolopendrium-2.webp",
+   "img/asplenium-scolopendrium-3.webp"
+  ],
+  "nombre": "Asplenium scolopendrium",
+  "alternativas": [
+   "Phyllitis scolopendrium",
+   "Lengua de ciervo"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Plantae",
+  "grupo": "Pteridofitas",
+  "orden": "Aspleniaceae",
+  "cientifico": "Asplenium scolopendrium",
+  "pistas": [
+   "Planta de frondes enteras, largas y acintadas, con la base en forma de corazón.",
+   "Los soros forman líneas diagonales en el envés; crece en rocas y muros sombreados y húmedos."
+  ],
+  "info": [
+   "Familia Aspleniaceae; helecho perenne con frondes de 20 a 60 cm, antes incluido en el género Phyllitis.",
+   "Frondes enteras, lampiñas y brillantes, con dos lóbulos en la base; soros alargados y oblicuos en el envés.",
+   "Rocas calizas, muros, pozos y bosques umbríos; norte y este de la Península y Baleares.",
+   "Perenne; se reproduce por esporas y forma matas densas en ambientes muy húmedos.",
+   "Los demás Asplenium ibéricos tienen la fronda dividida; este es el único con hoja entera y acintada.",
+   "Ornamental en jardines umbríos; el nombre antiguo Phyllitis sigue apareciendo en muchas guías."
+  ]
+ },
+ {
+  "id": "polytrichum-juniperinum",
+  "tipo": "planta",
+  "imagenes": [
+   "img/polytrichum-juniperinum-1.webp",
+   "img/polytrichum-juniperinum-2.webp",
+   "img/polytrichum-juniperinum-3.webp"
+  ],
+  "nombre": "Polytrichum juniperinum",
+  "alternativas": [
+   "Musgo de enebro"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Plantae",
+  "grupo": "Bryophyta",
+  "orden": "Polytrichaceae",
+  "cientifico": "Polytrichum juniperinum",
+  "pistas": [
+   "Planta de tallos erectos que forma céspedes densos, con hojas rematadas por una punta rojiza.",
+   "Sus cápsulas son prismáticas y van sobre un pedicelo; crece en suelos ácidos y taludes."
+  ],
+  "info": [
+   "Familia Polytrichaceae; musgo acrocárpico de 3 a 10 cm, con tallos simples y hojas rígidas.",
+   "Hojas lanceoladas con nervio que sobresale en una arista rojiza; cápsula prismática con caliptra peluda.",
+   "Suelos ácidos, brezales, taludes y claros de bosque; común en el norte y el oeste peninsular.",
+   "Dioico; los espermatozoides nadan hasta la arquegonio con agua de lluvia y las esporas se dispersan por el viento.",
+   "Polytrichum commune es mayor y tiene las hojas extendidas en seco; P. piliferum es grisáceo.",
+   "Fija el suelo y retiene humedad; se ha usado como sustituto de la turba y en jardinería."
+  ]
+ },
+ {
+  "id": "bifurcaria-bifurcata",
+  "tipo": "planta",
+  "imagenes": [
+   "img/bifurcaria-bifurcata-1.webp",
+   "img/bifurcaria-bifurcata-2.webp",
+   "img/bifurcaria-bifurcata-3.webp"
+  ],
+  "nombre": "Bifurcaria bifurcata",
+  "alternativas": [
+   "Bifurcaria"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Chromista",
+  "grupo": "Algas pardas",
+  "orden": "Sargassaceae",
+  "cientifico": "Bifurcaria bifurcata",
+  "pistas": [
+   "Alga parda de ejes cilíndricos que se dividen en dos por igual, como una horquilla repetida.",
+   "Vive en charcas y rocas del litoral atlántico; sus extremos se engrosan al madurar."
+  ],
+  "info": [
+   "Familia Sargassaceae; alga parda perenne de ejes cilíndricos y ramificación dicótoma, de 30 a 70 cm.",
+   "Talo oliváceo, sin vesículas, con receptáculos alargados en las puntas y mechones de pelos.",
+   "Charcas y rocas del intermareal bajo y submareal somero; litoral atlántico, de Galicia al País Vasco.",
+   "Se reproduce por gametos y esporas; resiste bien el oleaje y la desecación en las charcas.",
+   "Cystoseira tiene ejes aplanados y vesículas de flotación; esta carece de ellas y se bifurca limpiamente.",
+   "Indicadora de costa rocosa bien conservada; se han estudiado sus polisacáridos y antioxidantes."
+  ]
+ },
+ {
+  "id": "padina-pavonica",
+  "tipo": "planta",
+  "imagenes": [
+   "img/padina-pavonica-1.webp",
+   "img/padina-pavonica-2.webp",
+   "img/padina-pavonica-3.webp"
+  ],
+  "nombre": "Padina pavonica",
+  "alternativas": [
+   "Cola de pavo"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Chromista",
+  "grupo": "Algas pardas",
+  "orden": "Dictyotaceae",
+  "cientifico": "Padina pavonica",
+  "pistas": [
+   "Alga en forma de abanico abierto, con bandas concéntricas claras y oscuras y el borde rizado.",
+   "Es blanquecina porque se cubre de sales de calcio; vive en fondos someros y charcas mediterráneas."
+  ],
+  "info": [
+   "Familia Dictyotaceae; alga parda calcificada, de 5 a 10 cm, con talo en abanico y bandas concéntricas.",
+   "Talo laminar, flabelado, con el margen enrollado y una fina capa de carbonato cálcico en la cara superior.",
+   "Fondos someros y charcas del Mediterráneo y del Atlántico cálido; en España, litoral mediterráneo y Canarias.",
+   "Alterna generaciones y se reproduce por esporas; la calcificación varía con la luz y la estación.",
+   "Dictyota no está calcificada ni tiene forma de abanico; Zonaria es más oscura y menos calcificada.",
+   "Bioindicadora de aguas limpias y someras; su aspecto de cola de pavo real le da el nombre."
+  ]
+ },
+ {
+  "id": "saccharina-latissima",
+  "tipo": "planta",
+  "imagenes": [
+   "img/saccharina-latissima-1.webp",
+   "img/saccharina-latissima-2.webp",
+   "img/saccharina-latissima-3.webp"
+  ],
+  "nombre": "Saccharina latissima",
+  "alternativas": [
+   "Laminaria saccharina",
+   "Kelp azucarado"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Chromista",
+  "grupo": "Algas pardas",
+  "orden": "Laminariaceae",
+  "cientifico": "Saccharina latissima",
+  "pistas": [
+   "Alga parda grande, con una hoja entera, ancha y ondulada, de color miel y margen rizado.",
+   "Se fija a las rocas por un rizo y un corto pie; antes se llamaba de otra forma."
+  ],
+  "info": [
+   "Familia Laminariaceae; alga parda de gran tamaño, de 2 a 5 m, con lámina entera y ondulada.",
+   "Lámina parda amarillenta y arrugada, pie corto y disco de fijación; antes incluida en el género Laminaria.",
+   "Aguas frías del Atlántico y del norte del Pacífico; en España en el litoral cantábrico y Galicia.",
+   "Perenne; alterna una fase grande y otra microscópica y se reproduce por esporas.",
+   "Laminaria digitata tiene la lámina dividida en dedos; L. hyperborea, el pie rugoso y la lámina más oscura.",
+   "Se usa para obtener alginatos, como alimento (kombu) y en estudios de biocombustibles."
+  ]
+ },
+ {
+  "id": "paronychia-argentea",
+  "tipo": "planta",
+  "imagenes": [
+   "img/paronychia-argentea-1.webp",
+   "img/paronychia-argentea-2.webp",
+   "img/paronychia-argentea-3.webp"
+  ],
+  "nombre": "Paronychia argentea",
+  "alternativas": [
+   "Sanguinaria",
+   "Paroniquia plateada"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Castilla y León"
+  ],
+  "reino": "Plantae",
+  "grupo": "Angiospermas",
+  "orden": "Caryophyllaceae",
+  "cientifico": "Paronychia argentea",
+  "pistas": [
+   "Hierba rastrera con brácteas blanquecinas y escariosas que parecen escamas.",
+   "Sus flores son diminutas, blanquecinas y sin pétalos vistosos, agrupadas entre hojas grisáceas."
+  ],
+  "info": [
+   "Familia Caryophyllaceae; hierba perenne rastrera de 5 a 25 cm, de aspecto plateado.",
+   "Hojas opuestas con estípulas escariosas y brillantes; flores minúsculas en glomérulos.",
+   "Pastos secos, claros, matorrales y suelos pedregosos; centro, sur y este de la Península.",
+   "Florece de primavera a verano; sus brácteas reflejan la luz y reducen la pérdida de agua.",
+   "Paronychia capitata es más peluda y verde; otras especies del género viven en montaña.",
+   "Se ha usado como astringente en la medicina popular; no tiene uso ornamental destacado."
+  ]
+ }
+]
