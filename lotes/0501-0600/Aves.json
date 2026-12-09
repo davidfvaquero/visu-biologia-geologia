@@ -1,253 +1,308 @@
 [
- {
-  "id": "macronectes-giganteus",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/macronectes-giganteus-1.webp", "img/macronectes-giganteus-2.webp"],
-  "nombre": "Macronectes giganteus",
-  "alternativas": ["Petrel gigante antártico"],
-  "prioridad": "B",
-  "comunidades": ["Galicia"],
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Procellariiformes",
-  "cientifico": "Macronectes giganteus",
-  "pistas": [
-   "Ave marina enorme de pico robusto y ganchudo, con formas oscuras y blancas.",
-   "Vive en el océano Austral y acude a las colonias de pingüinos a buscar carroña."
-  ],
-  "info": [
-   "Ave marina del orden Procellariiformes y familia Procellariidae.",
-   "Ave grande de pico robusto; existen formas de plumaje oscuro y blanco.",
-   "Habita el océano Austral y cría en costas antárticas e islas subantárticas.",
-   "Se alimenta de peces, calamares, kril, otras aves y carroña.",
-   "La punta verdosa del pico ayuda a distinguirlo del petrel gigante norteño.",
-   "Los machos son mayores que las hembras y es una de las aves voladoras más pesadas."
-  ]
- },
- {
-  "id": "milvus-migrans",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/milvus-migrans-1.webp", "img/milvus-migrans-2.webp"],
-  "nombre": "Milvus migrans",
-  "alternativas": ["Milano negro", "Milano migrador"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Accipitriformes",
-  "cientifico": "Milvus migrans",
-  "pistas": [
-   "Rapaz parduzca de cola poco ahorquillada que planea sobre ríos y llanuras.",
-   "Migra al Sahel y forma dormideros comunales; come carroña y peces."
-  ],
-  "info": [
-   "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
-   "Rapaz mediana y parda, con cola poco ahorquillada y alas largas; en vuelo muestra manchas claras en las primarias.",
-   "Llanuras y riberas de Eurasia, África y Australia; en España cría cerca de ríos y humedales y migra al Sahel.",
-   "Oportunista: carroña, peces, insectos y pequeños vertebrados; nidifica en árboles; migradora transahariana.",
-   "El milano real tiene la cola más ahorquillada y tonos rojizos; el negro es más parduzco y con la cabeza clara.",
-   "Forma dormideros comunales; en España es común en Doñana y en las vegas de los grandes ríos."
-  ]
- },
- {
-  "id": "accipiter-nisus",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/accipiter-nisus-1.webp", "img/accipiter-nisus-2.webp"],
-  "nombre": "Accipiter nisus",
-  "alternativas": ["Gavilán común", "Gavilán"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Accipitriformes",
-  "cientifico": "Accipiter nisus",
-  "pistas": [
-   "Rapaz pequeña de alas cortas y redondeadas, ojos amarillos y cola larga barrada.",
-   "Caza aves pequeñas entre la vegetación con vuelos rápidos; la hembra es mayor."
-  ],
-  "info": [
-   "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
-   "Macho gris azulado y anaranjado por debajo; hembra parda y mayor; ojos amarillos y cola larga barrada.",
-   "Bosques, campiñas y ciudades de Europa y Asia templadas; en España ocupa casi toda la península.",
-   "Caza aves pequeñas al acecho y con vuelos rápidos entre la vegetación; nidifica en árboles.",
-   "El azor es mayor y más robusto, con alas más anchas; el gavilán es esbelto y de vuelo más ligero.",
-   "Las hembras, casi el doble de grandes que los machos, cazan presas mayores: un caso claro de dimorfismo inverso."
-  ]
- },
- {
-  "id": "columba-palumbus",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/columba-palumbus-1.webp", "img/columba-palumbus-2.webp"],
-  "nombre": "Columba palumbus",
-  "alternativas": ["Paloma torcaz", "Torcaz"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Columbiformes",
-  "cientifico": "Columba palumbus",
-  "pistas": [
-   "Ave gris de tamaño grande, con un collar blanco en el cuello y franjas blancas en el ala.",
-   "Come semillas y brotes; su vuelo nupcial incluye planeos con las alas en V."
-  ],
-  "info": [
-   "Ave columbiforme de la familia Columbidae.",
-   "La paloma más grande de Europa, de 40 a 45 cm; gris azulada, con collar blanco en el cuello y franjas blancas en las alas.",
-   "Bosques, parques y cultivos de Europa y Asia occidental; en España es común en la península y Baleares.",
-   "Come semillas, brotes y frutos; nidifica en árboles y hace varias puestas al año.",
-   "La paloma bravía no tiene collar blanco; la zurita es más pequeña y con dos bandas negras en el ala.",
-   "Su vuelo nupcial incluye ascensos y planeos con las alas en V; es especie cinegética en España."
-  ]
- },
- {
-  "id": "streptopelia-decaocto",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/streptopelia-decaocto-1.webp", "img/streptopelia-decaocto-2.webp"],
-  "nombre": "Streptopelia decaocto",
-  "alternativas": ["Tórtola turca", "Tortola turca"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Columbiformes",
-  "cientifico": "Streptopelia decaocto",
-  "pistas": [
-   "Ave pálida gris-beige con un collar negro ribeteado de blanco.",
-   "Arrullo trisílabo; vive en pueblos y jardines y anida cerca de edificios."
-  ],
-  "info": [
-   "Ave columbiforme de la familia Columbidae.",
-   "Tórtola pálida gris-beige, con un collar negro ribeteado de blanco y puntas blancas en la cola.",
-   "Pueblos, jardines y campiñas de Europa, Asia y el norte de África; en España se expandió desde mediados del siglo XX.",
-   "Granívora; nidifica cerca de edificios, hace varias puestas al año y es residente.",
-   "La tórtola común es más pequeña, parda y con dibujo escamoso en el ala; la turca es lisa y con collar negro.",
-   "Colonizó Europa desde los Balcanes en pocas décadas; su arrullo trisílabo es muy reconocible."
-  ]
- },
- {
-  "id": "coturnix-coturnix",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/coturnix-coturnix-1.webp", "img/coturnix-coturnix-2.webp"],
-  "nombre": "Coturnix coturnix",
-  "alternativas": ["Codorniz común", "Codorniz"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Galliformes",
-  "cientifico": "Coturnix coturnix",
-  "pistas": [
-   "Ave rechoncha y parda, rayada, de cola muy corta y vuelo explosivo.",
-   "Migra al África tropical y cría en campos de cereal; canta de noche."
-  ],
-  "info": [
-   "Ave galliforme de la familia Phasianidae; es la única galliforme migradora de Europa.",
-   "Pequeña, de 16 a 18 cm, rechoncha y parda con rayas claras; el macho tiene la garganta oscura.",
-   "Herbazales, cultivos y prados de Europa, Asia y África; en España cría en campos de cereal.",
-   "Migradora transahariana; come semillas e insectos; nidifica en el suelo y es muy discreta.",
-   "La perdiz es mayor y más robusta; la codorniz es pequeña, de cola corta y con estrías claras en el dorso.",
-   "Su canto trisílabo, repetido de noche en los sembrados, delata su presencia; es especie cinegética."
-  ]
- },
- {
-  "id": "phasianus-colchicus",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/phasianus-colchicus-1.webp", "img/phasianus-colchicus-2.webp"],
-  "nombre": "Phasianus colchicus",
-  "alternativas": ["Faisán común", "Faisán"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Galliformes",
-  "cientifico": "Phasianus colchicus",
-  "pistas": [
-   "Macho cobrizo con cabeza verde y carúncula roja, y cola larguísima.",
-   "La hembra es parda y críptica; nidifica en el suelo y come semillas e insectos."
-  ],
-  "info": [
-   "Ave galliforme de la familia Phasianidae, originaria de Asia.",
-   "Macho de plumaje cobrizo, cabeza verde oscura y carúncula roja, con cola muy larga; la hembra es parda y críptica.",
-   "Campos, sotos y bordes de bosque; introducido en Europa y en España para la caza.",
-   "Omnívoro: semillas, brotes e insectos; nidifica en el suelo y no migra.",
-   "El macho de perdiz es gris y rojizo y sin cola larga; el faisán macho es inconfundible por su cola y colores.",
-   "Especie exótica naturalizada; se suelta cada año para la caza, por lo que muchas poblaciones dependen de repoblaciones."
-  ]
- },
- {
-  "id": "delichon-urbicum",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/delichon-urbicum-1.webp", "img/delichon-urbicum-2.webp"],
-  "nombre": "Delichon urbicum",
-  "alternativas": ["Avión común", "Avion comun"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Passeriformes",
-  "cientifico": "Delichon urbicum",
-  "pistas": [
-   "Pájaro negro azulado con obispillo blanco y cola poco ahorquillada.",
-   "Construye nidos de barro bajo los aleros y caza insectos en vuelo."
-  ],
-  "info": [
-   "Ave paseriforme de la familia Hirundinidae.",
-   "Pequeño, de 13 a 15 cm, negro azulado por arriba y blanco por abajo, con obispillo blanco y cola poco ahorquillada.",
-   "Pueblos y ciudades de Europa, Asia y África; cría bajo aleros y puentes.",
-   "Insectívoro aéreo; migrador transahariano; construye nidos de barro en colonias.",
-   "La golondrina común tiene cola muy ahorquillada y garganta roja; el avión común tiene obispillo blanco y cola corta.",
-   "Sus nidos de barro bajo los tejados son un símbolo de las aldeas; ha disminuido por la pérdida de insectos y de lugares de nidificación."
-  ]
- },
- {
-  "id": "tachymarptis-melba",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/tachymarptis-melba-1.webp", "img/tachymarptis-melba-2.webp"],
-  "nombre": "Tachymarptis melba",
-  "alternativas": ["Vencejo real", "Apus melba"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Apodiformes",
-  "cientifico": "Tachymarptis melba",
-  "pistas": [
-   "Ave oscura de alas muy largas y vientre blanco que casi nunca se posa.",
-   "Duerme y se aparea en vuelo; nidifica en grietas de cortados y edificios."
-  ],
-  "info": [
-   "Ave apodiforme de la familia Apodidae; antes se llamaba Apus melba.",
-   "El vencejo mayor de Europa, de 20 a 23 cm; pardo oscuro por arriba y blanco en vientre y garganta.",
-   "Montañas y ciudades del sur de Europa, el norte de África y Asia; en España en cortados y edificios.",
-   "Insectívoro aéreo; pasa casi toda la vida en vuelo; migra al África tropical y nidifica en grietas.",
-   "El vencejo común es más pequeño y todo oscuro; el real tiene vientre blanco y alas más largas.",
-   "Puede dormir y aparearse en vuelo; es de los pocos animales que apenas se posan."
-  ]
- },
- {
-  "id": "perdix-perdix",
-  "tipo": "animal",
-  "categoria": "Aves",
-  "imagenes": ["img/perdix-perdix-1.webp", "img/perdix-perdix-2.webp"],
-  "nombre": "Perdix perdix",
-  "alternativas": ["Perdiz pardilla", "Perdiz parda"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Aves",
-  "orden": "Galliformes",
-  "cientifico": "Perdix perdix",
-  "pistas": [
-   "Galliforme grisáceo, más pequeño que su pariente rojo, con flancos rayados.",
-   "Vive en campos abiertos del norte; forma bandadas fuera de la cría."
-  ],
-  "info": [
-   "Ave galliforme de la familia Phasianidae.",
-   "Más pequeña que la perdiz roja; gris pardusca, con flancos rayados y una mancha oscura en el vientre.",
-   "Campos abiertos y linderos de Europa y Asia; en España en el norte, sobre todo en Pirineos y la meseta norte.",
-   "Granívora e insectívora; nidifica en el suelo; sedentaria y gregaria fuera de la época de cría.",
-   "La perdiz roja tiene pico y patas rojos y garganta blanca; la pardilla es más gris y con mancha ventral.",
-   "En España está en regresión por la intensificación agrícola; es especie cinegética en declive."
-  ]
- }
+  {
+    "id": "macronectes-giganteus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/macronectes-giganteus-1.webp"
+    ],
+    "nombre": "Macronectes giganteus",
+    "alternativas": [
+      "Petrel gigante antártico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Procellariiformes",
+    "cientifico": "Macronectes giganteus",
+    "pistas": [
+      "Ave marina enorme de pico robusto y ganchudo, con formas oscuras y blancas.",
+      "Vive en el océano Austral y acude a las colonias de pingüinos a buscar carroña."
+    ],
+    "info": [
+      "Ave marina del orden Procellariiformes y familia Procellariidae.",
+      "Ave grande de pico robusto; existen formas de plumaje oscuro y blanco.",
+      "Habita el océano Austral y cría en costas antárticas e islas subantárticas.",
+      "Se alimenta de peces, calamares, kril, otras aves y carroña.",
+      "La punta verdosa del pico ayuda a distinguirlo del petrel gigante norteño.",
+      "Los machos son mayores que las hembras y es una de las aves voladoras más pesadas."
+    ]
+  },
+  {
+    "id": "milvus-migrans",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/milvus-migrans-1.webp",
+      "img/milvus-migrans-2.webp"
+    ],
+    "nombre": "Milvus migrans",
+    "alternativas": [
+      "Milano negro",
+      "Milano migrador"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Milvus migrans",
+    "pistas": [
+      "Rapaz parduzca de cola poco ahorquillada que planea sobre ríos y llanuras.",
+      "Migra al Sahel y forma dormideros comunales; come carroña y peces."
+    ],
+    "info": [
+      "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
+      "Rapaz mediana y parda, con cola poco ahorquillada y alas largas; en vuelo muestra manchas claras en las primarias.",
+      "Llanuras y riberas de Eurasia, África y Australia; en España cría cerca de ríos y humedales y migra al Sahel.",
+      "Oportunista: carroña, peces, insectos y pequeños vertebrados; nidifica en árboles; migradora transahariana.",
+      "El milano real tiene la cola más ahorquillada y tonos rojizos; el negro es más parduzco y con la cabeza clara.",
+      "Forma dormideros comunales; en España es común en Doñana y en las vegas de los grandes ríos."
+    ]
+  },
+  {
+    "id": "accipiter-nisus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/accipiter-nisus-2.webp"
+    ],
+    "nombre": "Accipiter nisus",
+    "alternativas": [
+      "Gavilán común",
+      "Gavilán"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Accipiter nisus",
+    "pistas": [
+      "Rapaz pequeña de alas cortas y redondeadas, ojos amarillos y cola larga barrada.",
+      "Caza aves pequeñas entre la vegetación con vuelos rápidos; la hembra es mayor."
+    ],
+    "info": [
+      "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
+      "Macho gris azulado y anaranjado por debajo; hembra parda y mayor; ojos amarillos y cola larga barrada.",
+      "Bosques, campiñas y ciudades de Europa y Asia templadas; en España ocupa casi toda la península.",
+      "Caza aves pequeñas al acecho y con vuelos rápidos entre la vegetación; nidifica en árboles.",
+      "El azor es mayor y más robusto, con alas más anchas; el gavilán es esbelto y de vuelo más ligero.",
+      "Las hembras, casi el doble de grandes que los machos, cazan presas mayores: un caso claro de dimorfismo inverso."
+    ]
+  },
+  {
+    "id": "columba-palumbus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/columba-palumbus-2.webp"
+    ],
+    "nombre": "Columba palumbus",
+    "alternativas": [
+      "Paloma torcaz",
+      "Torcaz"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Columba palumbus",
+    "pistas": [
+      "Ave gris de tamaño grande, con un collar blanco en el cuello y franjas blancas en el ala.",
+      "Come semillas y brotes; su vuelo nupcial incluye planeos con las alas en V."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae.",
+      "La paloma más grande de Europa, de 40 a 45 cm; gris azulada, con collar blanco en el cuello y franjas blancas en las alas.",
+      "Bosques, parques y cultivos de Europa y Asia occidental; en España es común en la península y Baleares.",
+      "Come semillas, brotes y frutos; nidifica en árboles y hace varias puestas al año.",
+      "La paloma bravía no tiene collar blanco; la zurita es más pequeña y con dos bandas negras en el ala.",
+      "Su vuelo nupcial incluye ascensos y planeos con las alas en V; es especie cinegética en España."
+    ]
+  },
+  {
+    "id": "streptopelia-decaocto",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/streptopelia-decaocto-1.webp"
+    ],
+    "nombre": "Streptopelia decaocto",
+    "alternativas": [
+      "Tórtola turca",
+      "Tortola turca"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Streptopelia decaocto",
+    "pistas": [
+      "Ave pálida gris-beige con un collar negro ribeteado de blanco.",
+      "Arrullo trisílabo; vive en pueblos y jardines y anida cerca de edificios."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae.",
+      "Tórtola pálida gris-beige, con un collar negro ribeteado de blanco y puntas blancas en la cola.",
+      "Pueblos, jardines y campiñas de Europa, Asia y el norte de África; en España se expandió desde mediados del siglo XX.",
+      "Granívora; nidifica cerca de edificios, hace varias puestas al año y es residente.",
+      "La tórtola común es más pequeña, parda y con dibujo escamoso en el ala; la turca es lisa y con collar negro.",
+      "Colonizó Europa desde los Balcanes en pocas décadas; su arrullo trisílabo es muy reconocible."
+    ]
+  },
+  {
+    "id": "coturnix-coturnix",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/coturnix-coturnix-1.webp",
+      "img/coturnix-coturnix-2.webp"
+    ],
+    "nombre": "Coturnix coturnix",
+    "alternativas": [
+      "Codorniz común",
+      "Codorniz"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Coturnix coturnix",
+    "pistas": [
+      "Ave rechoncha y parda, rayada, de cola muy corta y vuelo explosivo.",
+      "Migra al África tropical y cría en campos de cereal; canta de noche."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae; es la única galliforme migradora de Europa.",
+      "Pequeña, de 16 a 18 cm, rechoncha y parda con rayas claras; el macho tiene la garganta oscura.",
+      "Herbazales, cultivos y prados de Europa, Asia y África; en España cría en campos de cereal.",
+      "Migradora transahariana; come semillas e insectos; nidifica en el suelo y es muy discreta.",
+      "La perdiz es mayor y más robusta; la codorniz es pequeña, de cola corta y con estrías claras en el dorso.",
+      "Su canto trisílabo, repetido de noche en los sembrados, delata su presencia; es especie cinegética."
+    ]
+  },
+  {
+    "id": "phasianus-colchicus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/phasianus-colchicus-1.webp",
+      "img/phasianus-colchicus-2.webp"
+    ],
+    "nombre": "Phasianus colchicus",
+    "alternativas": [
+      "Faisán común",
+      "Faisán"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Phasianus colchicus",
+    "pistas": [
+      "Macho cobrizo con cabeza verde y carúncula roja, y cola larguísima.",
+      "La hembra es parda y críptica; nidifica en el suelo y come semillas e insectos."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae, originaria de Asia.",
+      "Macho de plumaje cobrizo, cabeza verde oscura y carúncula roja, con cola muy larga; la hembra es parda y críptica.",
+      "Campos, sotos y bordes de bosque; introducido en Europa y en España para la caza.",
+      "Omnívoro: semillas, brotes e insectos; nidifica en el suelo y no migra.",
+      "El macho de perdiz es gris y rojizo y sin cola larga; el faisán macho es inconfundible por su cola y colores.",
+      "Especie exótica naturalizada; se suelta cada año para la caza, por lo que muchas poblaciones dependen de repoblaciones."
+    ]
+  },
+  {
+    "id": "delichon-urbicum",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/delichon-urbicum-1.webp"
+    ],
+    "nombre": "Delichon urbicum",
+    "alternativas": [
+      "Avión común",
+      "Avion comun"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Delichon urbicum",
+    "pistas": [
+      "Pájaro negro azulado con obispillo blanco y cola poco ahorquillada.",
+      "Construye nidos de barro bajo los aleros y caza insectos en vuelo."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae.",
+      "Pequeño, de 13 a 15 cm, negro azulado por arriba y blanco por abajo, con obispillo blanco y cola poco ahorquillada.",
+      "Pueblos y ciudades de Europa, Asia y África; cría bajo aleros y puentes.",
+      "Insectívoro aéreo; migrador transahariano; construye nidos de barro en colonias.",
+      "La golondrina común tiene cola muy ahorquillada y garganta roja; el avión común tiene obispillo blanco y cola corta.",
+      "Sus nidos de barro bajo los tejados son un símbolo de las aldeas; ha disminuido por la pérdida de insectos y de lugares de nidificación."
+    ]
+  },
+  {
+    "id": "tachymarptis-melba",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/tachymarptis-melba-1.webp",
+      "img/tachymarptis-melba-2.webp"
+    ],
+    "nombre": "Tachymarptis melba",
+    "alternativas": [
+      "Vencejo real",
+      "Apus melba"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Tachymarptis melba",
+    "pistas": [
+      "Ave oscura de alas muy largas y vientre blanco que casi nunca se posa.",
+      "Duerme y se aparea en vuelo; nidifica en grietas de cortados y edificios."
+    ],
+    "info": [
+      "Ave apodiforme de la familia Apodidae; antes se llamaba Apus melba.",
+      "El vencejo mayor de Europa, de 20 a 23 cm; pardo oscuro por arriba y blanco en vientre y garganta.",
+      "Montañas y ciudades del sur de Europa, el norte de África y Asia; en España en cortados y edificios.",
+      "Insectívoro aéreo; pasa casi toda la vida en vuelo; migra al África tropical y nidifica en grietas.",
+      "El vencejo común es más pequeño y todo oscuro; el real tiene vientre blanco y alas más largas.",
+      "Puede dormir y aparearse en vuelo; es de los pocos animales que apenas se posan."
+    ]
+  },
+  {
+    "id": "perdix-perdix",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/perdix-perdix-2.webp"
+    ],
+    "nombre": "Perdix perdix",
+    "alternativas": [
+      "Perdiz pardilla",
+      "Perdiz parda"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Perdix perdix",
+    "pistas": [
+      "Galliforme grisáceo, más pequeño que su pariente rojo, con flancos rayados.",
+      "Vive en campos abiertos del norte; forma bandadas fuera de la cría."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae.",
+      "Más pequeña que la perdiz roja; gris pardusca, con flancos rayados y una mancha oscura en el vientre.",
+      "Campos abiertos y linderos de Europa y Asia; en España en el norte, sobre todo en Pirineos y la meseta norte.",
+      "Granívora e insectívora; nidifica en el suelo; sedentaria y gregaria fuera de la época de cría.",
+      "La perdiz roja tiene pico y patas rojos y garganta blanca; la pardilla es más gris y con mancha ventral.",
+      "En España está en regresión por la intensificación agrícola; es especie cinegética en declive."
+    ]
+  }
 ]

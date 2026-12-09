@@ -4,8 +4,7 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/fumaria-officinalis-1.webp",
-      "img/fumaria-officinalis-2.webp"
+      "img/fumaria-officinalis-1.webp"
     ],
     "nombre": "Fumaria officinalis",
     "alternativas": [
@@ -414,7 +413,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/potamogeton-polygonifolius-1.webp",
       "img/potamogeton-polygonifolius-2.webp"
     ],
     "nombre": "Potamogeton polygonifolius",

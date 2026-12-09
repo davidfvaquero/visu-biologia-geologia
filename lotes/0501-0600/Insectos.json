@@ -1,325 +1,322 @@
 [
- {
-  "id": "periplaneta-americana",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/periplaneta-americana-1.webp",
-   "img/periplaneta-americana-2.webp",
-   "img/periplaneta-americana-3.webp"
-  ],
-  "nombre": "Periplaneta americana",
-  "alternativas": [
-   "Cucaracha americana",
-   "Cucaracha roja"
-  ],
-  "prioridad": "B",
-  "comunidades": [
-   "Galicia"
-  ],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Blattodea",
-  "cientifico": "Periplaneta americana",
-  "pistas": [
-   "Insecto rojizo de cuerpo ovalado y antenas muy largas que corre por rincones húmedos y oscuros.",
-   "De noche sale a buscar restos de comida; sus alas cubren casi todo el abdomen y tiene una mancha clara en el tórax."
-  ],
-  "info": [
-   "Blattodea de la familia Blattidae: una cucaracha doméstica, no un escarabajo.",
-   "Cuerpo ovalado y aplanado de 3 a 4 cm, pardo-rojizo; pronoto con una mancha amarillenta y alas que cubren el abdomen.",
-   "Cosmopolita en edificios, alcantarillas y sótanos húmedos y cálidos; en España sobre todo en zonas urbanas y costeras.",
-   "Nocturna y omnívora: come restos, papel y alimentos; la hembra lleva una ooteca con decenas de huevos.",
-   "La cucaracha oriental (Blatta orientalis) es más oscura y no vuela; esta es más clara y puede planear.",
-   "Plaga urbana que puede transportar bacterias; no pica ni transmite enfermedades por picadura."
-  ]
- },
- {
-  "id": "lucanus-cervus",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/lucanus-cervus-1.webp",
-   "img/lucanus-cervus-2.webp",
-   "img/lucanus-cervus-3.webp"
-  ],
-  "nombre": "Lucanus cervus",
-  "alternativas": [
-   "Ciervo volante",
-   "Escarabajo ciervo"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Coleoptera",
-  "cientifico": "Lucanus cervus",
-  "pistas": [
-   "Coleóptero forestal con mandíbulas enormes en forma de cuernos en el macho.",
-   "Sus larvas viven varios años en madera muerta de robles; los adultos vuelan al atardecer en verano."
-  ],
-  "info": [
-   "Coleoptera de la familia Lucanidae; los machos llevan mandíbulas hipertrofiadas.",
-   "Macho de 5 a 8 cm con mandíbulas ramificadas; hembra más pequeña y con mandíbulas cortas; cuerpo pardo-negruzco.",
-   "Bosques caducifolios con robles y madera muerta; en España sobre todo en el norte y noreste.",
-   "La larva se alimenta de madera en descomposición durante 3 a 5 años; el adulto vive pocas semanas y lame savia.",
-   "El macho parece un ciervo por sus mandíbulas, pero no muerde con fuerza; la hembra se confunde con otros escarabajos.",
-   "Está protegido por la Directiva Hábitats y suele incluirse en catálogos de especies vulnerables."
-  ]
- },
- {
-  "id": "dorcus-parallelipipedus",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/dorcus-parallelipipedus-1.webp",
-   "img/dorcus-parallelipipedus-2.webp"
-  ],
-  "nombre": "Dorcus parallelipipedus",
-  "alternativas": [
-   "Escarabajo ciervo pequeño",
-   "Dorcus"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Coleoptera",
-  "cientifico": "Dorcus parallelipipedus",
-  "pistas": [
-   "Coleóptero negro mate y rechoncho, de élitros estriados y mandíbulas cortas.",
-   "Vive en troncos y ramas muertas; es más oscuro y de menor talla que su pariente de cuernos grandes."
-  ],
-  "info": [
-   "Coleoptera Lucanidae, pariente pequeño del ciervo volante.",
-   "De 1,8 a 3,2 cm, negro mate; mandíbulas cortas y robustas, élitros con estrías finas y cabeza ancha.",
-   "Bosques y dehesas con madera muerta; común en casi toda la península y Baleares.",
-   "La larva se desarrolla en tocones y ramas caídas; los adultos salen de primavera a verano.",
-   "El ciervo volante es mayor, pardo y con mandíbulas enormes; este es negro, más pequeño y de mandíbulas cortas.",
-   "Ayuda a descomponer la madera muerta y es indicador de bosques con árboles viejos."
-  ]
- },
- {
-  "id": "polistes-dominula",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/polistes-dominula-1.webp",
-   "img/polistes-dominula-2.webp"
-  ],
-  "nombre": "Polistes dominula",
-  "alternativas": [
-   "Avispa papelera",
-   "Avispa dominula"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Hymenoptera",
-  "cientifico": "Polistes dominula",
-  "pistas": [
-   "Insecto esbelto de patas amarillas que construye un panal con celdas abiertas.",
-   "Cuelga su nido bajo aleros y tejados; las larvas se crían en celdas sin cubrir."
-  ],
-  "info": [
-   "Hymenoptera de la familia Vespidae; un himenóptero social, no una abeja.",
-   "De 1,3 a 1,7 cm, cuerpo esbelto; patas y antenas amarillas, abdomen con bandas negras y amarillas.",
-   "Zonas soleadas y humanizadas de Europa, Norte de África y Asia; común en toda España.",
-   "Construye nidos de papel masticado con celdas abiertas; captura orugas y otros insectos para las larvas.",
-   "La avispa común (Vespula) es más rechoncha, con abdomen más ancho y nidos cerrados.",
-   "Suelen convivir varias reinas fundadoras en un mismo nido, algo raro entre los himenópteros sociales."
-  ]
- },
- {
-  "id": "harmonia-axyridis",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/harmonia-axyridis-1.webp",
-   "img/harmonia-axyridis-2.webp"
-  ],
-  "nombre": "Harmonia axyridis",
-  "alternativas": [
-   "Mariquita asiática",
-   "Mariquita multicolor"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Coleoptera",
-  "cientifico": "Harmonia axyridis",
-  "pistas": [
-   "Coleóptero redondeado y brillante, con élitros de color variable y muchos puntos negros.",
-   "Originaria de Asia; invade cultivos y edificios y desplaza a los coccinélidos autóctonos."
-  ],
-  "info": [
-   "Coleoptera Coccinellidae; un escarabajo depredador, no un chinche.",
-   "De 5 a 8 mm, forma de cúpula; color variable, de amarillo a rojo o negro, con 0 a 21 puntos.",
-   "Originaria de Asia; introducida en Europa y América, hoy común en jardines y cultivos de España.",
-   "Tanto la larva como el adulto devoran pulgones; en otoño forma agregaciones para invernar en edificios.",
-   "Las mariquitas nativas suelen tener patrones más fijos y menor tamaño; esta es más grande y variable.",
-   "Es una especie invasora que puede desplazar a las mariquitas autóctonas."
-  ]
- },
- {
-  "id": "pieris-napi",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/pieris-napi-1.webp",
-   "img/pieris-napi-2.webp"
-  ],
-  "nombre": "Pieris napi",
-  "alternativas": [
-   "Blanca verdinervada"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Lepidoptera",
-  "cientifico": "Pieris napi",
-  "pistas": [
-   "Mariposa de tamaño medio cuyas alas muestran venas verdosas por el reverso.",
-   "Vuela en prados y claros; sus orugas comen crucíferas como mostazas y berros."
-  ],
-  "info": [
-   "Lepidoptera de la familia Pieridae; una mariposa diurna.",
-   "Envergadura de 4 a 5 cm; blanca por el anverso, con venas verdosas y escamas oscuras por el reverso.",
-   "Prados húmedos, claros y bordes de bosque de Europa y Asia; en España más frecuente en el norte y montañas.",
-   "Dos o tres generaciones al año; la oruga se alimenta de crucíferas y la pupa pasa el invierno.",
-   "La blanca de la col (Pieris rapae) tiene una mancha negra en el ala anterior y venas menos marcadas.",
-   "Sus alas cerradas parecen una hoja; es frecuente en zonas frescas y umbrías."
-  ]
- },
- {
-  "id": "polyommatus-icarus",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/polyommatus-icarus-1.webp",
-   "img/polyommatus-icarus-2.webp"
-  ],
-  "nombre": "Polyommatus icarus",
-  "alternativas": [
-   "Azul común",
-   "Mariposa azul"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Lepidoptera",
-  "cientifico": "Polyommatus icarus",
-  "pistas": [
-   "Lepidóptero pequeño; el macho tiene el anverso violáceo y la hembra pardo, con puntos anaranjados por debajo.",
-   "Sus orugas comen leguminosas como lotos y alfalfas en prados y cunetas."
-  ],
-  "info": [
-   "Lepidoptera Lycaenidae; una mariposa diurna de la familia de los licénidos.",
-   "Envergadura de 2,5 a 3,5 cm; macho azul violeta, hembra parda; reverso gris con puntos negros y naranjas.",
-   "Prados, cunetas y pastizales de Europa, Asia y Norte de África; abundante en toda España.",
-   "Dos o tres generaciones al año; la oruga se alimenta de leguminosas y la pupa inverna.",
-   "Otras azules tienen el reverso más claro o sin puntos naranjas; el macho de esta es el más común.",
-   "Es una de las mariposas diurnas más abundantes y fáciles de ver en primavera."
-  ]
- },
- {
-  "id": "pararge-aegeria",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/pararge-aegeria-1.webp",
-   "img/pararge-aegeria-2.webp"
-  ],
-  "nombre": "Pararge aegeria",
-  "alternativas": [
-   "Mariposa de los muros",
-   "Ninfa de los bosques"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Lepidoptera",
-  "cientifico": "Pararge aegeria",
-  "pistas": [
-   "Lepidóptero pardo con manchas crema y pequeños ocelos negros en las alas.",
-   "Le gusta la sombra: vuela en claros y senderos arbolados posándose en hojas y helechos."
-  ],
-  "info": [
-   "Lepidoptera Nymphalidae, subfamilia Satyrinae.",
-   "Envergadura de 4 a 4,5 cm; alas pardas con manchas crema y ocelos negros con pupilas.",
-   "Bosques, sombreados y setos de Europa y Norte de África; común en la España húmeda y en montañas.",
-   "Dos o tres generaciones; la oruga come gramíneas y la especie inverna como larva o pupa.",
-   "Otras mariposas pardas de bosque tienen menos manchas; esta luce ocelos bien marcados.",
-   "Es más activa en sombra que otras mariposas y se posa a menudo en el suelo."
-  ]
- },
- {
-  "id": "nymphalis-antiopa",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/nymphalis-antiopa-1.webp",
-   "img/nymphalis-antiopa-2.webp"
-  ],
-  "nombre": "Nymphalis antiopa",
-  "alternativas": [
-   "Mariposa del sauce",
-   "Antiopa"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Lepidoptera",
-  "cientifico": "Nymphalis antiopa",
-  "pistas": [
-   "Lepidóptero grande de alas granate con un borde crema y manchas azules.",
-   "Sus orugas viven en árboles de ribera; los adultos pueden pasar el invierno escondidos."
-  ],
-  "info": [
-   "Lepidoptera Nymphalidae; mariposa diurna de alas dentadas.",
-   "Envergadura de 6 a 7,5 cm; alas granate oscuro con borde crema y manchas azules.",
-   "Bosques y sotos de zonas templadas del hemisferio norte; en España en el norte y zonas húmedas.",
-   "Una generación al año; la oruga come hojas de sauce, álamo y abedul.",
-   "El borde claro y las manchas azules la distinguen de otras mariposas oscuras.",
-   "Los adultos pueden vivir casi un año e invernar en huecos de árboles."
-  ]
- },
- {
-  "id": "gonepteryx-rhamni",
-  "tipo": "animal",
-  "categoria": "Insectos",
-  "imagenes": [
-   "img/gonepteryx-rhamni-1.webp",
-   "img/gonepteryx-rhamni-2.webp"
-  ],
-  "nombre": "Gonepteryx rhamni",
-  "alternativas": [
-   "Limonera",
-   "Mariposa limonera"
-  ],
-  "prioridad": "C",
-  "comunidades": [],
-  "reino": "Animalia",
-  "grupo": "Insecta",
-  "orden": "Lepidoptera",
-  "cientifico": "Gonepteryx rhamni",
-  "pistas": [
-   "Lepidóptero amarillo verdoso que parece una hoja, con un punto naranja en cada ala.",
-   "Vuela pronto en primavera; su oruga vive en el espino cerval y el aliso."
-  ],
-  "info": [
-   "Lepidoptera Pieridae; una mariposa diurna.",
-   "Envergadura de 5 a 6 cm; macho amarillo limón y hembra verdosa; alas con nervios marcados y un punto naranja.",
-   "Claros de bosque y setos de Europa y Asia templada; en España sobre todo en el norte y zonas montañosas.",
-   "Una generación al año; la oruga come hojas de espino cerval y aliso; el adulto inverna.",
-   "La cleopatra (Gonepteryx cleopatra) tiene tonos anaranjados en el macho y un punto distinto.",
-   "Es una de las mariposas más longevas: los adultos pueden vivir casi un año."
-  ]
- }
+  {
+    "id": "periplaneta-americana",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/periplaneta-americana-1.webp"
+    ],
+    "nombre": "Periplaneta americana",
+    "alternativas": [
+      "Cucaracha americana",
+      "Cucaracha roja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Blattodea",
+    "cientifico": "Periplaneta americana",
+    "pistas": [
+      "Insecto rojizo de cuerpo ovalado y antenas muy largas que corre por rincones húmedos y oscuros.",
+      "De noche sale a buscar restos de comida; sus alas cubren casi todo el abdomen y tiene una mancha clara en el tórax."
+    ],
+    "info": [
+      "Blattodea de la familia Blattidae: una cucaracha doméstica, no un escarabajo.",
+      "Cuerpo ovalado y aplanado de 3 a 4 cm, pardo-rojizo; pronoto con una mancha amarillenta y alas que cubren el abdomen.",
+      "Cosmopolita en edificios, alcantarillas y sótanos húmedos y cálidos; en España sobre todo en zonas urbanas y costeras.",
+      "Nocturna y omnívora: come restos, papel y alimentos; la hembra lleva una ooteca con decenas de huevos.",
+      "La cucaracha oriental (Blatta orientalis) es más oscura y no vuela; esta es más clara y puede planear.",
+      "Plaga urbana que puede transportar bacterias; no pica ni transmite enfermedades por picadura."
+    ]
+  },
+  {
+    "id": "lucanus-cervus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/lucanus-cervus-1.webp",
+      "img/lucanus-cervus-2.webp",
+      "img/lucanus-cervus-3.webp"
+    ],
+    "nombre": "Lucanus cervus",
+    "alternativas": [
+      "Ciervo volante",
+      "Escarabajo ciervo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Lucanus cervus",
+    "pistas": [
+      "Coleóptero forestal con mandíbulas enormes en forma de cuernos en el macho.",
+      "Sus larvas viven varios años en madera muerta de robles; los adultos vuelan al atardecer en verano."
+    ],
+    "info": [
+      "Coleoptera de la familia Lucanidae; los machos llevan mandíbulas hipertrofiadas.",
+      "Macho de 5 a 8 cm con mandíbulas ramificadas; hembra más pequeña y con mandíbulas cortas; cuerpo pardo-negruzco.",
+      "Bosques caducifolios con robles y madera muerta; en España sobre todo en el norte y noreste.",
+      "La larva se alimenta de madera en descomposición durante 3 a 5 años; el adulto vive pocas semanas y lame savia.",
+      "El macho parece un ciervo por sus mandíbulas, pero no muerde con fuerza; la hembra se confunde con otros escarabajos.",
+      "Está protegido por la Directiva Hábitats y suele incluirse en catálogos de especies vulnerables."
+    ]
+  },
+  {
+    "id": "dorcus-parallelipipedus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/dorcus-parallelipipedus-1.webp",
+      "img/dorcus-parallelipipedus-2.webp"
+    ],
+    "nombre": "Dorcus parallelipipedus",
+    "alternativas": [
+      "Escarabajo ciervo pequeño",
+      "Dorcus"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Dorcus parallelipipedus",
+    "pistas": [
+      "Coleóptero negro mate y rechoncho, de élitros estriados y mandíbulas cortas.",
+      "Vive en troncos y ramas muertas; es más oscuro y de menor talla que su pariente de cuernos grandes."
+    ],
+    "info": [
+      "Coleoptera Lucanidae, pariente pequeño del ciervo volante.",
+      "De 1,8 a 3,2 cm, negro mate; mandíbulas cortas y robustas, élitros con estrías finas y cabeza ancha.",
+      "Bosques y dehesas con madera muerta; común en casi toda la península y Baleares.",
+      "La larva se desarrolla en tocones y ramas caídas; los adultos salen de primavera a verano.",
+      "El ciervo volante es mayor, pardo y con mandíbulas enormes; este es negro, más pequeño y de mandíbulas cortas.",
+      "Ayuda a descomponer la madera muerta y es indicador de bosques con árboles viejos."
+    ]
+  },
+  {
+    "id": "polistes-dominula",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/polistes-dominula-1.webp",
+      "img/polistes-dominula-2.webp"
+    ],
+    "nombre": "Polistes dominula",
+    "alternativas": [
+      "Avispa papelera",
+      "Avispa dominula"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Polistes dominula",
+    "pistas": [
+      "Insecto esbelto de patas amarillas que construye un panal con celdas abiertas.",
+      "Cuelga su nido bajo aleros y tejados; las larvas se crían en celdas sin cubrir."
+    ],
+    "info": [
+      "Hymenoptera de la familia Vespidae; un himenóptero social, no una abeja.",
+      "De 1,3 a 1,7 cm, cuerpo esbelto; patas y antenas amarillas, abdomen con bandas negras y amarillas.",
+      "Zonas soleadas y humanizadas de Europa, Norte de África y Asia; común en toda España.",
+      "Construye nidos de papel masticado con celdas abiertas; captura orugas y otros insectos para las larvas.",
+      "La avispa común (Vespula) es más rechoncha, con abdomen más ancho y nidos cerrados.",
+      "Suelen convivir varias reinas fundadoras en un mismo nido, algo raro entre los himenópteros sociales."
+    ]
+  },
+  {
+    "id": "harmonia-axyridis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/harmonia-axyridis-1.webp",
+      "img/harmonia-axyridis-2.webp"
+    ],
+    "nombre": "Harmonia axyridis",
+    "alternativas": [
+      "Mariquita asiática",
+      "Mariquita multicolor"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Harmonia axyridis",
+    "pistas": [
+      "Coleóptero redondeado y brillante, con élitros de color variable y muchos puntos negros.",
+      "Originaria de Asia; invade cultivos y edificios y desplaza a los coccinélidos autóctonos."
+    ],
+    "info": [
+      "Coleoptera Coccinellidae; un escarabajo depredador, no un chinche.",
+      "De 5 a 8 mm, forma de cúpula; color variable, de amarillo a rojo o negro, con 0 a 21 puntos.",
+      "Originaria de Asia; introducida en Europa y América, hoy común en jardines y cultivos de España.",
+      "Tanto la larva como el adulto devoran pulgones; en otoño forma agregaciones para invernar en edificios.",
+      "Las mariquitas nativas suelen tener patrones más fijos y menor tamaño; esta es más grande y variable.",
+      "Es una especie invasora que puede desplazar a las mariquitas autóctonas."
+    ]
+  },
+  {
+    "id": "pieris-napi",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/pieris-napi-1.webp",
+      "img/pieris-napi-2.webp"
+    ],
+    "nombre": "Pieris napi",
+    "alternativas": [
+      "Blanca verdinervada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pieris napi",
+    "pistas": [
+      "Mariposa de tamaño medio cuyas alas muestran venas verdosas por el reverso.",
+      "Vuela en prados y claros; sus orugas comen crucíferas como mostazas y berros."
+    ],
+    "info": [
+      "Lepidoptera de la familia Pieridae; una mariposa diurna.",
+      "Envergadura de 4 a 5 cm; blanca por el anverso, con venas verdosas y escamas oscuras por el reverso.",
+      "Prados húmedos, claros y bordes de bosque de Europa y Asia; en España más frecuente en el norte y montañas.",
+      "Dos o tres generaciones al año; la oruga se alimenta de crucíferas y la pupa pasa el invierno.",
+      "La blanca de la col (Pieris rapae) tiene una mancha negra en el ala anterior y venas menos marcadas.",
+      "Sus alas cerradas parecen una hoja; es frecuente en zonas frescas y umbrías."
+    ]
+  },
+  {
+    "id": "polyommatus-icarus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/polyommatus-icarus-1.webp",
+      "img/polyommatus-icarus-2.webp"
+    ],
+    "nombre": "Polyommatus icarus",
+    "alternativas": [
+      "Azul común",
+      "Mariposa azul"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Polyommatus icarus",
+    "pistas": [
+      "Lepidóptero pequeño; el macho tiene el anverso violáceo y la hembra pardo, con puntos anaranjados por debajo.",
+      "Sus orugas comen leguminosas como lotos y alfalfas en prados y cunetas."
+    ],
+    "info": [
+      "Lepidoptera Lycaenidae; una mariposa diurna de la familia de los licénidos.",
+      "Envergadura de 2,5 a 3,5 cm; macho azul violeta, hembra parda; reverso gris con puntos negros y naranjas.",
+      "Prados, cunetas y pastizales de Europa, Asia y Norte de África; abundante en toda España.",
+      "Dos o tres generaciones al año; la oruga se alimenta de leguminosas y la pupa inverna.",
+      "Otras azules tienen el reverso más claro o sin puntos naranjas; el macho de esta es el más común.",
+      "Es una de las mariposas diurnas más abundantes y fáciles de ver en primavera."
+    ]
+  },
+  {
+    "id": "pararge-aegeria",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/pararge-aegeria-2.webp"
+    ],
+    "nombre": "Pararge aegeria",
+    "alternativas": [
+      "Mariposa de los muros",
+      "Ninfa de los bosques"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pararge aegeria",
+    "pistas": [
+      "Lepidóptero pardo con manchas crema y pequeños ocelos negros en las alas.",
+      "Le gusta la sombra: vuela en claros y senderos arbolados posándose en hojas y helechos."
+    ],
+    "info": [
+      "Lepidoptera Nymphalidae, subfamilia Satyrinae.",
+      "Envergadura de 4 a 4,5 cm; alas pardas con manchas crema y ocelos negros con pupilas.",
+      "Bosques, sombreados y setos de Europa y Norte de África; común en la España húmeda y en montañas.",
+      "Dos o tres generaciones; la oruga come gramíneas y la especie inverna como larva o pupa.",
+      "Otras mariposas pardas de bosque tienen menos manchas; esta luce ocelos bien marcados.",
+      "Es más activa en sombra que otras mariposas y se posa a menudo en el suelo."
+    ]
+  },
+  {
+    "id": "nymphalis-antiopa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/nymphalis-antiopa-1.webp",
+      "img/nymphalis-antiopa-2.webp"
+    ],
+    "nombre": "Nymphalis antiopa",
+    "alternativas": [
+      "Mariposa del sauce",
+      "Antiopa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Nymphalis antiopa",
+    "pistas": [
+      "Lepidóptero grande de alas granate con un borde crema y manchas azules.",
+      "Sus orugas viven en árboles de ribera; los adultos pueden pasar el invierno escondidos."
+    ],
+    "info": [
+      "Lepidoptera Nymphalidae; mariposa diurna de alas dentadas.",
+      "Envergadura de 6 a 7,5 cm; alas granate oscuro con borde crema y manchas azules.",
+      "Bosques y sotos de zonas templadas del hemisferio norte; en España en el norte y zonas húmedas.",
+      "Una generación al año; la oruga come hojas de sauce, álamo y abedul.",
+      "El borde claro y las manchas azules la distinguen de otras mariposas oscuras.",
+      "Los adultos pueden vivir casi un año e invernar en huecos de árboles."
+    ]
+  },
+  {
+    "id": "gonepteryx-rhamni",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/gonepteryx-rhamni-1.webp",
+      "img/gonepteryx-rhamni-2.webp"
+    ],
+    "nombre": "Gonepteryx rhamni",
+    "alternativas": [
+      "Limonera",
+      "Mariposa limonera"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Gonepteryx rhamni",
+    "pistas": [
+      "Lepidóptero amarillo verdoso que parece una hoja, con un punto naranja en cada ala.",
+      "Vuela pronto en primavera; su oruga vive en el espino cerval y el aliso."
+    ],
+    "info": [
+      "Lepidoptera Pieridae; una mariposa diurna.",
+      "Envergadura de 5 a 6 cm; macho amarillo limón y hembra verdosa; alas con nervios marcados y un punto naranja.",
+      "Claros de bosque y setos de Europa y Asia templada; en España sobre todo en el norte y zonas montañosas.",
+      "Una generación al año; la oruga come hojas de espino cerval y aliso; el adulto inverna.",
+      "La cleopatra (Gonepteryx cleopatra) tiene tonos anaranjados en el macho y un punto distinto.",
+      "Es una de las mariposas más longevas: los adultos pueden vivir casi un año."
+    ]
+  }
 ]

@@ -50,5 +50,154 @@
       "Se forma por precipitación de carbonato en el laberinto del oído, junto al cerebro.",
       "Permiten leer la edad del pez y reconocer especies en yacimientos y en arqueología."
     ]
+  },
+  {
+    "id": "craters",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [],
+    "nombre": "Cráteres lunares",
+    "alternativas": [
+      "Cráter de impacto lunar",
+      "Cráteres de impacto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Hoyos de bordes elevados que salpican la superficie gris de nuestro satélite.",
+      "Se abrieron por choques de rocas del espacio; allí no hay volcanes que los expliquen."
+    ],
+    "info": [
+      "Tipo de objeto: formas de impacto de la superficie de la Luna.",
+      "La Luna está a unos 384.400 km; los hay de metros y los mayores miden cientos de kilómetros.",
+      "Cuencos con bordes elevados, sombras muy marcadas y fondos llanos en los mayores.",
+      "Un volcán tiene cono y lavas; un hoyo de impacto no, y suele estar rodeado de eyectos.",
+      "Se formaron por impactos de asteroides y cometas, sobre todo hace más de 3.800 millones de años.",
+      "Sin atmósfera ni agua, se conservan mucho mejor que los terrestres."
+    ]
+  },
+  {
+    "id": "mesosiderita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [],
+    "nombre": "Mesosiderita",
+    "alternativas": [
+      "Siderolito brechoide"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito de piedra y hierro con fragmentos angulosos y metal claro entre ellos.",
+      "Se formó al mezclarse corteza y metal cuando chocaron dos asteroides."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito de piedra y hierro (siderolito).",
+      "Del cinturón de asteroides; hay ejemplares de centímetros a decenas de centímetros.",
+      "Brecha de silicatos oscuros y metal claro, con fragmentos angulosos.",
+      "La pallasita tiene cristales de olivino; aquí los silicatos forman una brecha.",
+      "Se originó por mezcla de corteza y metal en asteroides que colisionaron.",
+      "Solo un 1 % de los meteoritos son siderolitos; son muy apreciados por los coleccionistas."
+    ]
+  },
+  {
+    "id": "sinclinal-colgado",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [],
+    "nombre": "Sinclinal colgado",
+    "alternativas": [
+      "Sinclinal suspendido",
+      "Relieve invertido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "pistas": [
+      "Pliegue cóncavo cuyo núcleo queda en lo alto tras erosionarse los flancos.",
+      "La compresión dobla los estratos y luego la erosión elimina parte de los lados."
+    ],
+    "info": [
+      "Estructura tectónica: pliegue cóncavo (sinclinal) con relieve invertido.",
+      "La compresión pliega los estratos y la erosión desgasta después los flancos.",
+      "Estratos que se hunden hacia el centro; en el núcleo quedan los materiales más modernos.",
+      "En el anticlinal los estratos se arquean y el núcleo es el más antiguo.",
+      "Se reconocen en el Pirineo y en la Cordillera Cantábrica.",
+      "Demuestra que el relieve no siempre coincide con el pliegue: aquí lo alto es lo hundido."
+    ]
+  },
+  {
+    "id": "crinoides",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [],
+    "nombre": "Crinoides",
+    "alternativas": [
+      "Crinoideos",
+      "Lirios de mar fósiles"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil con forma de flor o de cáliz con brazos finos, sobre una placa de caliza.",
+      "Equinodermo filtrador que parece una planta y vive fijo al fondo marino."
+    ],
+    "info": [
+      "Equinodermos de la clase Crinoidea (lirios de mar).",
+      "Paleozoico y Mesozoico; los ejemplares de las fotos son del Jurásico de Solnhofen y del Carbonífero.",
+      "Cáliz con brazos pinnados y, en las formas pedunculadas, un tallo de placas calcáreas.",
+      "Los briozoos y las algas no tienen placas ni simetría pentarradial; los crinoides sí.",
+      "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
+      "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
+    ]
+  },
+  {
+    "id": "hojas",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [],
+    "nombre": "Hojas fósiles",
+    "alternativas": [
+      "Impronta foliar"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Película oscura con nervios ramificados que conserva la forma de un órgano vegetal.",
+      "Se formó al quedar los restos enterrados en barro fino, sin oxígeno."
+    ],
+    "info": [
+      "Improntas de órganos foliares de plantas vasculares.",
+      "Desde el Devónico hasta hoy; las más conocidas son del Carbonífero y del Pérmico.",
+      "Película carbonosa sobre la roca, con el contorno y los nervios marcados.",
+      "No es madera ni un molde de concha: aquí se ve una lámina plana con nervadura.",
+      "Se conservan en lagos y deltas, donde el barro fino las entierra sin aire.",
+      "Glossopteris, del Pérmico, aparece en continentes hoy separados y ayudó a probar la deriva continental."
+    ]
+  },
+  {
+    "id": "bornita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [],
+    "nombre": "Bornita",
+    "alternativas": [
+      "Bornita iridiscente"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfuro de cobre de brillo metálico que se cubre de manchas moradas y azules al aire.",
+      "Se la conoce como el pavo real por los colores que saca al oxidarse."
+    ],
+    "info": [
+      "Sulfuro: Cu5FeS4, con cobre y hierro; clase de los sulfuros.",
+      "Masas granudas o cristales cúbicos poco visibles; recién partida es parda y luego se irisa.",
+      "Dureza 3; densidad 4,9; raya gris oscura; brillo metálico.",
+      "La calcopirita es más amarilla y no se irisa tanto; la pirita es más dura y clara.",
+      "Se forma en filones hidrotermales y en yacimientos de cobre de tipo pórfido.",
+      "Es mena de cobre; en España aparece en los yacimientos del suroeste peninsular."
+    ]
   }
 ]

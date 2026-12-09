@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Abadejo",
+      "Carbonero",
+      "Saithe"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "Pez alargado de dorso verde oliva y vientre claro, con tres aletas dorsales.",
+      "Nada en cardúmenes en aguas frías del norte; su mandíbula inferior sobresale."
+    ],
+    "info": [
+      "Pez gadiforme de la familia Gadidae, emparentado con el bacalao y la merluza.",
+      "Cuerpo alargado, dorso verde oliva y vientre claro, mandíbula inferior prominente; tres aletas dorsales y dos anales.",
+      "Atlántico norte, desde el Cantábrico hasta el Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+      "De joven come plancton y después peces; realiza migraciones y desova en aguas profundas.",
+      "El bacalao tiene una barbilla en la mandíbula y este pez no; su pariente del sur tiene la mandíbula inferior corta.",
+      "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como abadejo o carbonero."
+    ]
+  },
+  {
+    "id": "taurulus-bubalis",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Taurulus bubalis",
+    "alternativas": [
+      "Escórpano",
+      "Cavilat",
+      "Cottus bubalis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Taurulus bubalis",
+    "pistas": [
+      "Pez rechoncho de cabeza grande y espinosa, con cirros y aletas pectorales muy amplias.",
+      "Aguanta fuera del agua en charcos de marea si mantiene húmedas las branquias."
+    ],
+    "info": [
+      "Pez escorpeniforme de la familia Cottidae; antes se llamaba Cottus bubalis.",
+      "Cabeza grande con espinas y cirros, cuerpo rechoncho y color variable; aletas pectorales muy amplias.",
+      "Charcos de marea y fondos someros rocosos del Atlántico nordeste y el Mediterráneo, hasta unos 30 m.",
+      "Depredador de pequeños crustáceos y peces; permanece quieto y camuflado entre algas; desova en invierno y primavera.",
+      "Los escórpanos del género Scorpaena tienen espinas venenosas y el cuerpo más alto; esta especie no es venenosa.",
+      "Soporta bien la bajamar y puede respirar fuera del agua mientras las branquias sigan húmedas."
+    ]
+  },
+  {
+    "id": "sardinella-aurita",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Sardinella aurita",
+    "alternativas": [
+      "Alacha",
+      "Sardinela",
+      "Sardinella"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sardinella aurita",
+    "pistas": [
+      "Pez plateado y esbelto que forma cardúmenes en aguas costeras cálidas.",
+      "Tiene una mancha dorada detrás de la cabeza y una línea lateral marcada."
+    ],
+    "info": [
+      "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
+      "Cuerpo esbelto y plateado, con una mancha dorada detrás del opérculo y línea lateral visible; aleta dorsal corta.",
+      "Aguas costeras cálidas del Atlántico oriental y el Mediterráneo; forma cardúmenes cerca de la superficie.",
+      "Planctófaga; desova en verano; vive pocos años y crece rápido.",
+      "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
+      "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
+    ]
+  }
+]

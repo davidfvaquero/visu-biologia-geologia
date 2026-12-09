@@ -1,38 +1,9 @@
 [
   {
-    "id": "crinoides",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": [
-      "img/crinoides-1.webp",
-      "img/crinoides-2.webp"
-    ],
-    "nombre": "Crinoides",
-    "alternativas": [
-      "Crinoideos",
-      "Lirios de mar fósiles"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Fósil con forma de flor o de cáliz con brazos finos, sobre una placa de caliza.",
-      "Equinodermo filtrador que parece una planta y vive fijo al fondo marino."
-    ],
-    "info": [
-      "Equinodermos de la clase Crinoidea (lirios de mar).",
-      "Paleozoico y Mesozoico; los ejemplares de las fotos son del Jurásico de Solnhofen y del Carbonífero.",
-      "Cáliz con brazos pinnados y, en las formas pedunculadas, un tallo de placas calcáreas.",
-      "Los briozoos y las algas no tienen placas ni simetría pentarradial; los crinoides sí.",
-      "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
-      "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
-    ]
-  },
-  {
     "id": "madera-fosil",
     "tipo": "fosil",
     "categoria": "Fósiles",
     "imagenes": [
-      "img/madera-fosil-1.webp",
       "img/madera-fosil-2.webp"
     ],
     "nombre": "Madera petrificada",
@@ -52,32 +23,6 @@
       "No es una roca sedimentaria normal ni un mineral: es un resto vegetal fosilizado.",
       "El tronco queda enterrado en cenizas o arenas ricas en sílice, y el agua lo sustituye poco a poco.",
       "Se pule como piedra semipreciosa; el Bosque Petrificado de Arizona es el ejemplo más conocido."
-    ]
-  },
-  {
-    "id": "hojas",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": [
-      "img/hojas-1.webp"
-    ],
-    "nombre": "Hojas fósiles",
-    "alternativas": [
-      "Impronta foliar"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Película oscura con nervios ramificados que conserva la forma de un órgano vegetal.",
-      "Se formó al quedar los restos enterrados en barro fino, sin oxígeno."
-    ],
-    "info": [
-      "Improntas de órganos foliares de plantas vasculares.",
-      "Desde el Devónico hasta hoy; las más conocidas son del Carbonífero y del Pérmico.",
-      "Película carbonosa sobre la roca, con el contorno y los nervios marcados.",
-      "No es madera ni un molde de concha: aquí se ve una lámina plana con nervadura.",
-      "Se conservan en lagos y deltas, donde el barro fino las entierra sin aire.",
-      "Glossopteris, del Pérmico, aparece en continentes hoy separados y ayudó a probar la deriva continental."
     ]
   }
 ]

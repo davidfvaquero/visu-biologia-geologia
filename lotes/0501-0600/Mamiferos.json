@@ -1,79 +1,101 @@
 [
- {
-  "id": "talpa-europaea",
-  "tipo": "animal",
-  "categoria": "Mamíferos",
-  "imagenes": ["img/talpa-europaea-1.webp", "img/talpa-europaea-2.webp"],
-  "nombre": "Talpa europaea",
-  "alternativas": ["Topo común", "Topo europeo", "Talpa talpa"],
-  "prioridad": "C",
-  "reino": "Animalia",
-  "grupo": "Mammalia",
-  "orden": "Eulipotyphla",
-  "cientifico": "Talpa europaea",
-  "pistas": [
-   "Mamífero subterráneo de pelo aterciopelado y patas delanteras anchas para excavar.",
-   "Ojos diminutos y hocico rosado; sus montones de tierra delatan las galerías."
-  ],
-  "info": [
-   "Mamífero eulipotiflo (Eulipotyphla) de la familia Talpidae.",
-   "De 12 a 16 cm; pelaje negro aterciopelado, hocico rosado, ojos diminutos cubiertos y patas delanteras anchas con uñas fuertes.",
-   "Suelos sueltos de prados, huertos y bosques de Europa; en la Península los topos son Talpa occidentalis y T. aquitania.",
-   "Vive en galerías que excava con las patas delanteras; come lombrices e insectos; activo de día y de noche y no hiberna.",
-   "El desmán nada y tiene trompa; los topos ibéricos son especies distintas, casi idénticas a simple vista.",
-   "Los montones de tierra (topineras) delatan sus galerías; no es un roedor, sino un insectívoro."
-  ]
- },
- {
-  "id": "mustela-putorius",
-  "tipo": "animal",
-  "categoria": "Mamíferos",
-  "imagenes": ["img/mustela-putorius-1.webp", "img/mustela-putorius-2.webp"],
-  "nombre": "Mustela putorius",
-  "alternativas": ["Turón", "Turon europeo"],
-  "prioridad": "B",
-  "comunidades": ["Galicia"],
-  "reino": "Animalia",
-  "grupo": "Mammalia",
-  "orden": "Carnivora",
-  "cientifico": "Mustela putorius",
-  "pistas": [
-   "Carnívoro alargado y oscuro con máscara facial clara y orejas pequeñas.",
-   "Nocturno y solitario; segrega un líquido maloliente como defensa."
-  ],
-  "info": [
-   "Mamífero carnívoro de la familia Mustelidae.",
-   "De 40 a 60 cm con la cola; cuerpo alargado, pelo pardo oscuro, máscara facial clara y orejas pequeñas.",
-   "Bosques, riberas y campiñas de Europa occidental; en España es escaso y vive sobre todo en el norte y el centro.",
-   "Nocturno y solitario; come roedores, anfibios y aves; no hiberna y se reproduce en primavera.",
-   "La garduña tiene una mancha blanca en la garganta y cola más larga; el turón es más oscuro, con máscara y sin babero.",
-   "Es el antepasado del hurón doméstico; segrega un líquido maloliente de sus glándulas anales como defensa."
-  ]
- },
- {
-  "id": "crocidura-russula",
-  "tipo": "animal",
-  "categoria": "Mamíferos",
-  "imagenes": ["img/crocidura-russula-1.webp", "img/crocidura-russula-2.webp"],
-  "nombre": "Crocidura russula",
-  "alternativas": ["Musaraña gris", "Musarana gris"],
-  "prioridad": "B",
-  "comunidades": ["Cantabria"],
-  "reino": "Animalia",
-  "grupo": "Mammalia",
-  "orden": "Eulipotyphla",
-  "cientifico": "Crocidura russula",
-  "pistas": [
-   "Pequeño insectívoro de hocico largo y puntiagudo, orejas diminutas y dientes agudos.",
-   "Necesita comer muy a menudo; su saliva paraliza pequeños invertebrados."
-  ],
-  "info": [
-   "Mamífero eulipotiflo (Eulipotyphla) de la familia Soricidae; no es un ratón.",
-   "De 6 a 9 cm más la cola; pelo gris parduzco, hocico largo y puntiagudo, orejas pequeñas y dientes puntiagudos.",
-   "Matorral, jardines y cultivos del oeste de Europa y del norte de África; común en la península ibérica.",
-   "Insectívora; come insectos, arañas y caracoles; activa de día y de noche y necesita comer con frecuencia.",
-   "Los ratones tienen incisivos y cola larga; la musaraña tiene dientes puntiagudos, hocico largo y orejas diminutas.",
-   "Su saliva es venenosa para pequeños invertebrados; es uno de los pocos mamíferos venenosos de Europa."
-  ]
- }
+  {
+    "id": "talpa-europaea",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/talpa-europaea-1.webp"
+    ],
+    "nombre": "Talpa europaea",
+    "alternativas": [
+      "Topo común",
+      "Topo europeo",
+      "Talpa talpa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Talpa europaea",
+    "pistas": [
+      "Mamífero subterráneo de pelo aterciopelado y patas delanteras anchas para excavar.",
+      "Ojos diminutos y hocico rosado; sus montones de tierra delatan las galerías."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla) de la familia Talpidae.",
+      "De 12 a 16 cm; pelaje negro aterciopelado, hocico rosado, ojos diminutos cubiertos y patas delanteras anchas con uñas fuertes.",
+      "Suelos sueltos de prados, huertos y bosques de Europa; en la Península los topos son Talpa occidentalis y T. aquitania.",
+      "Vive en galerías que excava con las patas delanteras; come lombrices e insectos; activo de día y de noche y no hiberna.",
+      "El desmán nada y tiene trompa; los topos ibéricos son especies distintas, casi idénticas a simple vista.",
+      "Los montones de tierra (topineras) delatan sus galerías; no es un roedor, sino un insectívoro."
+    ]
+  },
+  {
+    "id": "mustela-putorius",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/mustela-putorius-1.webp",
+      "img/mustela-putorius-2.webp"
+    ],
+    "nombre": "Mustela putorius",
+    "alternativas": [
+      "Turón",
+      "Turon europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Mustela putorius",
+    "pistas": [
+      "Carnívoro alargado y oscuro con máscara facial clara y orejas pequeñas.",
+      "Nocturno y solitario; segrega un líquido maloliente como defensa."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae.",
+      "De 40 a 60 cm con la cola; cuerpo alargado, pelo pardo oscuro, máscara facial clara y orejas pequeñas.",
+      "Bosques, riberas y campiñas de Europa occidental; en España es escaso y vive sobre todo en el norte y el centro.",
+      "Nocturno y solitario; come roedores, anfibios y aves; no hiberna y se reproduce en primavera.",
+      "La garduña tiene una mancha blanca en la garganta y cola más larga; el turón es más oscuro, con máscara y sin babero.",
+      "Es el antepasado del hurón doméstico; segrega un líquido maloliente de sus glándulas anales como defensa."
+    ]
+  },
+  {
+    "id": "crocidura-russula",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/crocidura-russula-1.webp",
+      "img/crocidura-russula-2.webp"
+    ],
+    "nombre": "Crocidura russula",
+    "alternativas": [
+      "Musaraña gris",
+      "Musarana gris"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Crocidura russula",
+    "pistas": [
+      "Pequeño insectívoro de hocico largo y puntiagudo, orejas diminutas y dientes agudos.",
+      "Necesita comer muy a menudo; su saliva paraliza pequeños invertebrados."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla) de la familia Soricidae; no es un ratón.",
+      "De 6 a 9 cm más la cola; pelo gris parduzco, hocico largo y puntiagudo, orejas pequeñas y dientes puntiagudos.",
+      "Matorral, jardines y cultivos del oeste de Europa y del norte de África; común en la península ibérica.",
+      "Insectívora; come insectos, arañas y caracoles; activa de día y de noche y necesita comer con frecuencia.",
+      "Los ratones tienen incisivos y cola larga; la musaraña tiene dientes puntiagudos, hocico largo y orejas diminutas.",
+      "Su saliva es venenosa para pequeños invertebrados; es uno de los pocos mamíferos venenosos de Europa."
+    ]
+  }
 ]

@@ -4,8 +4,7 @@
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
     "imagenes": [
-      "img/acantilado-2.webp",
-      "img/acantilado-1.webp"
+      "img/acantilado-2.webp"
     ],
     "nombre": "Acantilado",
     "alternativas": [
@@ -135,35 +134,6 @@
       "En una falla normal el bloque superior baja; aquí sube y se superpone.",
       "El manto de Glencoul (Escocia) es un ejemplo clásico; en España, los mantos del Pirineo.",
       "Engrosa la corteza y levanta cordilleras; explica los mantos de corrimiento."
-    ]
-  },
-  {
-    "id": "sinclinal-colgado",
-    "tipo": "estructura-geologica",
-    "categoria": "Estructuras y relieve",
-    "imagenes": [
-      "img/sinclinal-colgado-1.webp"
-    ],
-    "nombre": "Sinclinal colgado",
-    "alternativas": [
-      "Sinclinal suspendido",
-      "Relieve invertido"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Castilla y León"
-    ],
-    "pistas": [
-      "Pliegue cóncavo cuyo núcleo queda en lo alto tras erosionarse los flancos.",
-      "La compresión dobla los estratos y luego la erosión elimina parte de los lados."
-    ],
-    "info": [
-      "Estructura tectónica: pliegue cóncavo (sinclinal) con relieve invertido.",
-      "La compresión pliega los estratos y la erosión desgasta después los flancos.",
-      "Estratos que se hunden hacia el centro; en el núcleo quedan los materiales más modernos.",
-      "En el anticlinal los estratos se arquean y el núcleo es el más antiguo.",
-      "Se reconocen en el Pirineo y en la Cordillera Cantábrica.",
-      "Demuestra que el relieve no siempre coincide con el pliegue: aquí lo alto es lo hundido."
     ]
   }
 ]
