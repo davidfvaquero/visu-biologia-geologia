@@ -1,0 +1,63 @@
+[
+  {
+    "id": "tejido-conectivo-laxo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tejido-conectivo-laxo-1.webp"
+    ],
+    "nombre": "Tejido conectivo laxo",
+    "alternativas": [
+      "Conectivo laxo",
+      "Tejido areolar"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Conectivo laxo",
+    "pistas": [
+      "Fibras finas, células dispersas y mucho espacio entre ellas bajo la piel.",
+      "Colágeno y elastina sueltas entre fibroblastos y otras células bajo la epidermis."
+    ],
+    "info": [
+      "Tejido conjuntivo laxo o areolar.",
+      "Extensión de tejido observada a 400×; tinción no indicada por la fuente.",
+      "Fibras dispuestas de manera laxa e irregular, con células dispersas.",
+      "El tejido conjuntivo denso tiene fibras más compactas.",
+      "Sostiene estructuras y permite el intercambio de sustancias.",
+      "Bajo epitelios y alrededor de vasos sanguíneos."
+    ]
+  },
+  {
+    "id": "foliculo-piloso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/foliculo-piloso-3.webp"
+    ],
+    "nombre": "Folículo piloso",
+    "alternativas": [
+      "Pelo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Piel",
+    "pistas": [
+      "Estructura en la piel de la que nace un cabello, con su raíz bajo la superficie.",
+      "Tiene una glándula sebácea anexa y un músculo que eriza el cabello cuando hay frío o miedo."
+    ],
+    "info": [
+      "Invaginación epidérmica que rodea la raíz de un pelo.",
+      "Corte de piel de félido, microscopía óptica a 40×; tinción no indicada.",
+      "Raíz rodeada por vainas; el bulbo contiene la matriz pilosa.",
+      "A diferencia del tallo aislado, incluye las vainas y la matriz.",
+      "La matriz produce las células queratinizadas del pelo.",
+      "En la piel con pelo de los mamíferos."
+    ]
+  }
+]

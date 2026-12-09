@@ -5116,5 +5116,23 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/419299850",
     "url": "https://www.inaturalist.org/observations/419299850"
+  },
+  "tejido-conectivo-laxo-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649782).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649782).jpg"
+  },
+  "foliculo-piloso-3": {
+    "autor": "Juan Carlos Fonseca Mata",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Histology_of_Felidae_hair_follicles_-_40X_view.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_Felidae_hair_follicles_-_40X_view.jpg"
+  },
+  "virus-mosaico-tabaco-1": {
+    "autor": "Autor desconocido, USDA",
+    "licencia": "Dominio público",
+    "enlace": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg"
   }
 }

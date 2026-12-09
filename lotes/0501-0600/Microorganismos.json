@@ -1,0 +1,36 @@
+[
+  {
+    "id": "tobamovirus-tabaci",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/virus-mosaico-tabaco-1.webp"
+    ],
+    "nombre": "Tobamovirus tabaci",
+    "alternativas": [
+      "Virus del mosaico del tabaco",
+      "Tobacco mosaic virus",
+      "TMV"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Orthornavirae",
+    "grupo": "Alsuviricetes",
+    "orden": "Martellivirales",
+    "cientifico": "Tobamovirus tabaci",
+    "pistas": [
+      "Partícula en forma de bastoncillo rígido, solo visible al microscopio electrónico.",
+      "Infecta hojas de plantas y provoca manchas claras y oscuras sobre ellas."
+    ],
+    "info": [
+      "Virus vegetal de la especie Tobamovirus tabaci, antes llamada Tobacco mosaic virus.",
+      "Microscopía electrónica de transmisión con tinción negativa; 160 000×.",
+      "Partículas rígidas en forma de bastón, de unos 300 nm, con ARN y cápside proteica.",
+      "No presenta envoltura lipídica, a diferencia de muchos virus animales.",
+      "Se multiplica dentro de células vegetales.",
+      "Infecta plantas como el tabaco; se transmite por contacto mecánico."
+    ]
+  }
+]
