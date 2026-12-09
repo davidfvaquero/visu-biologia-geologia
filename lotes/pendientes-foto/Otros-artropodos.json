@@ -1,33 +1,5 @@
 [
   {
-    "id": "galathea-squamifera",
-    "tipo": "animal",
-    "imagenes": [],
-    "nombre": "Galathea squamifera",
-    "alternativas": [
-      "Nécora de roca",
-      "Cigala de roca"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Decapoda",
-    "cientifico": "Galathea squamifera",
-    "pistas": [
-      "Crustáceo de cuerpo achatado y cola abanico, parecido a langosta pequeña pero sin pinzas enormes.",
-      "Vive escondido bajo piedras y en grietas de la zona intermareal; sale rápido si se siente amenazado."
-    ],
-    "info": [
-      "Crustáceo decápodo de la familia Galatheidae, squat lobsters o cigalas de roca, no son verdaderas langostas.",
-      "Cuerpo achatado de 5-9 mm, con pinzas pequeñas y cola abanico; color marrón rojizo con escamas en el caparazón.",
-      "Zona intermareal y somera de costas rocosas del Atlántico nororiental y el Mediterráneo; bajo piedras y en grietas.",
-      "Omnívoro; se alimenta de detritos, pequeños invertebrados y algas que encuentra entre las rocas.",
-      "Se diferencia de langostas y cangrejos por su cuerpo achatado y su cola abanico plegada bajo el cuerpo.",
-      "Es comestible y de interés pesquero menor en algunas zonas costeras."
-    ]
-  },
-  {
     "id": "liocarcinus-depurator",
     "tipo": "animal",
     "imagenes": [],

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "galathea-squamifera",
+    "tipo": "animal",
+    "imagenes": [
+      "img/galathea-squamifera-3.webp"
+    ],
+    "nombre": "Galathea squamifera",
+    "alternativas": [
+      "Sastre negro"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Galathea squamifera",
+    "pistas": [
+      "Crustáceo marino pardo con el cuerpo aplanado y el primer par de patas terminado en pinzas largas.",
+      "Se refugia bajo piedras; su rostro es triangular y tiene cuatro espinas a cada lado."
+    ],
+    "info": [
+      "Crustáceo decápodo anomuro de la familia Galatheidae.",
+      "Cuerpo aplanado, pardo verdoso; rostro triangular y pinzas largas y bien desarrolladas.",
+      "Costas rocosas del Atlántico nororiental y Mediterráneo; se esconde bajo piedras y en grietas.",
+      "Se alimenta de detritos y carroña; las hembras transportan los huevos.",
+      "A diferencia de Galathea strigosa, carece de las llamativas bandas azules de esa especie.",
+      "Puede desplazarse hacia atrás impulsándose con el abdomen."
+    ],
+    "categoria": "Otros artrópodos"
+  }
+]
