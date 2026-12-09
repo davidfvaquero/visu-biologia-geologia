@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bornita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/bornita-1.webp"
+    ],
+    "nombre": "Bornita",
+    "alternativas": [
+      "Bornita iridiscente"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfuro de cobre de brillo metálico que se cubre de manchas moradas y azules al aire.",
+      "Se la conoce como el pavo real por los colores que saca al oxidarse."
+    ],
+    "info": [
+      "Sulfuro: Cu5FeS4, con cobre y hierro; clase de los sulfuros.",
+      "Masas granudas o cristales cúbicos poco visibles; recién partida es parda y luego se irisa.",
+      "Dureza 3; densidad 4,9; raya gris oscura; brillo metálico.",
+      "La calcopirita es más amarilla y no se irisa tanto; la pirita es más dura y clara.",
+      "Se forma en filones hidrotermales y en yacimientos de cobre de tipo pórfido.",
+      "Es mena de cobre; en España aparece en los yacimientos del suroeste peninsular."
+    ]
+  },
+  {
+    "id": "anglesita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/anglesita-1.webp",
+      "img/anglesita-2.webp"
+    ],
+    "nombre": "Anglesita",
+    "alternativas": [
+      "Anglesita mineral"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales incoloros o amarillentos, muy pesados y con brillo de diamante.",
+      "Se forma al oxidarse un sulfuro de plomo en la zona alta de los filones."
+    ],
+    "info": [
+      "Sulfato: PbSO4, sulfato de plomo; clase de los sulfatos.",
+      "Cristales tabulares o prismáticos, incoloros, blancos, grises o amarillentos.",
+      "Dureza 2,5-3; densidad 6,3, muy pesada; brillo adamantino.",
+      "La cerusita también es de plomo, pero es un carbonato y efervesce con ácido.",
+      "Se forma en la zona de oxidación de los filones de galena, junto a cerusita.",
+      "Mena menor de plomo y mineral de colección; abunda en Cartagena y Sierra Morena."
+    ]
+  },
+  {
+    "id": "epidota",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/epidota-1.webp",
+      "img/epidota-2.webp"
+    ],
+    "nombre": "Epidota",
+    "alternativas": [
+      "Epidoto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales prismáticos de color verde pistacho, solos o en costras sobre otras rocas.",
+      "Aparece donde el calor y el agua alteran rocas ígneas y esquistos."
+    ],
+    "info": [
+      "Sorosilicato: Ca2(Al,Fe)3(SiO4)3(OH); clase de los silicatos.",
+      "Cristales prismáticos alargados o masas granudas; verde pistacho a verde oscuro.",
+      "Dureza 6-7; densidad 3,4; brillo vítreo; raya gris.",
+      "La clorita es mucho más blanda y hojosa; el olivino es más amarillo y no forma prismas.",
+      "Se forma por metamorfismo de baja temperatura y por alteración hidrotermal.",
+      "Aparece en esquistos y skarns; es común en las rocas metamórficas del Macizo Ibérico."
+    ]
+  },
+  {
+    "id": "smithsonita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/smithsonita-1.webp",
+      "img/smithsonita-2.webp"
+    ],
+    "nombre": "Smithsonita",
+    "alternativas": [
+      "Cincita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Costras y bolitas verdes, azules o rosadas, con brillo nacarado, en minas de zinc.",
+      "Se forma al oxidarse la blenda y lleva el apellido de un científico británico."
+    ],
+    "info": [
+      "Carbonato: ZnCO3, carbonato de zinc; clase de los carbonatos.",
+      "Masas botroidales o reniformes y cristales romboédricos; verde, azul, rosa o blanca.",
+      "Dureza 4,5-5; densidad 4,3; efervesce con ácido caliente.",
+      "La hemimorfita también es de zinc, pero forma cristales en punta y es más blanda.",
+      "Se forma en la zona de oxidación de los yacimientos de zinc, junto a hemimorfita.",
+      "Mena de zinc y mineral de colección; aparece en Reocín (Cantabria)."
+    ]
+  },
+  {
+    "id": "anhidrita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/anhidrita-1.webp"
+    ],
+    "nombre": "Anhidrita",
+    "alternativas": [
+      "Sulfato cálcico anhidro"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral blanquecino, sin agua en su fórmula, que al mojarse se hincha y se transforma.",
+      "Aparece en capas de sal y yeso, donde el agua se evaporó por completo."
+    ],
+    "info": [
+      "Sulfato: CaSO4, sulfato cálcico anhidro; clase de los sulfatos.",
+      "Cristales rómbicos o masas nodulares y fibrosas; blanco, gris o azulado.",
+      "Dureza 3,5; densidad 2,9; brillo vítreo a perlado.",
+      "El yeso lleva agua en su fórmula, es más blando y se raya con la uña.",
+      "Precipita en cuencas evaporíticas, antes que el yeso, cuando la salmuera se concentra.",
+      "Se usa en cementos y como desecante; hay grandes masas en las cuencas terciarias españolas."
+    ]
+  },
+  {
+    "id": "wolframita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/wolframita-1.webp"
+    ],
+    "nombre": "Wolframita",
+    "alternativas": [
+      "Wolframita (tungstato)",
+      "Mena de wolframio"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales negros, muy pesados y de brillo graso, en filones de cuarzo junto a granitos.",
+      "De él se saca el metal con que se hacen filamentos de bombilla y aceros muy duros."
+    ],
+    "info": [
+      "Tungstato: (Fe,Mn)WO4, solución sólida de hierro y manganeso; clase de los tungstatos.",
+      "Cristales tabulares o prismáticos, negros o pardos oscuros; a veces en masas.",
+      "Dureza 4,5-5,5; densidad 7,1-7,5, muy pesada; brillo submetálico a graso.",
+      "La casiterita es de estaño, más clara y menos densa; la magnetita es magnética.",
+      "Se forma en filones hidrotermales de alta temperatura ligados a granitos.",
+      "Mena de wolframio (tungsteno); hubo minas en Galicia y en Barruecopardo (Salamanca)."
+    ]
+  }
+]

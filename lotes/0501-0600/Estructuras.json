@@ -1,0 +1,169 @@
+[
+  {
+    "id": "acantilado",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/acantilado-2.webp",
+      "img/acantilado-1.webp"
+    ],
+    "nombre": "Acantilado",
+    "alternativas": [
+      "Acantilado costero"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Pared rocosa vertical que cae directamente sobre el mar o un lago.",
+      "Las olas socavan su base, abren una cueva y la pared acaba desplomándose."
+    ],
+    "info": [
+      "Forma costera de erosión marina.",
+      "Las olas golpean la base, excavan una muesca y el bloque superior cae por su propio peso.",
+      "Pared vertical, plataforma de abrasión al pie y bloques caídos junto a ella.",
+      "El acantilado vivo sigue retrocediendo; el muerto queda ya separado del oleaje.",
+      "Abundan en Asturias, Cantabria, Galicia y Baleares, sobre rocas duras.",
+      "Su retroceso destruye suelo y viviendas; se estudia para ordenar el litoral."
+    ]
+  },
+  {
+    "id": "duna",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/duna-1.webp",
+      "img/duna-2.webp"
+    ],
+    "nombre": "Duna",
+    "alternativas": [
+      "Duna eólica",
+      "Médano"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Montículo de granos sueltos modelado por el viento, con ondulaciones en su superficie.",
+      "El viento arrastra los granos, que se frenan en un obstáculo y se acumulan."
+    ],
+    "info": [
+      "Forma de relieve eólica (de acumulación).",
+      "El viento transporta granos por saltación y los deposita al perder velocidad.",
+      "Ladera suave de barlovento y cara de sotavento más inclinada; ripples en la superficie.",
+      "Las dunas migran lentamente; una duna fósil está cementada y ya no se mueve.",
+      "Doñana, Maspalomas (Gran Canaria) y Corralejo (Fuerteventura) tienen grandes campos.",
+      "Protegen la costa del oleaje; sus arenas se explotaron y hoy están protegidas."
+    ]
+  },
+  {
+    "id": "meandro",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/meandro-1.webp",
+      "img/meandro-2.webp"
+    ],
+    "nombre": "Meandro",
+    "alternativas": [
+      "Meandro fluvial",
+      "Lazo del río"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Curva muy cerrada de un río en su tramo bajo, a veces con forma de herradura.",
+      "El agua roe la orilla exterior y deposita arenas en la interior, y la curva se acentúa."
+    ],
+    "info": [
+      "Forma fluvial de erosión y sedimentación.",
+      "La corriente erosiona la orilla cóncava y deposita sedimentos en la convexa.",
+      "Orilla exterior escarpada y orilla interior con barra de arena; a veces isla alargada.",
+      "Al cortarse el cuello de la curva queda un lago en herradura (brazo muerto).",
+      "El Ebro y el Guadalquivir forman curvas así en sus llanuras aluviales.",
+      "Los cambios de trazado afectan a riberas, cultivos y límites de fincas."
+    ]
+  },
+  {
+    "id": "delta",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/delta-1.webp",
+      "img/delta-2.webp"
+    ],
+    "nombre": "Delta",
+    "alternativas": [
+      "Delta fluvial",
+      "Desembocadura en delta"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Tierra nueva en forma de abanico donde un río llega al mar o a un lago.",
+      "El río pierde velocidad al entrar en el agua y suelta la carga de sedimentos."
+    ],
+    "info": [
+      "Forma fluvio-marina de acumulación.",
+      "Al remansarse el agua, el río deposita arenas y limos y se abre en brazos.",
+      "Abanico de brazos y marismas, con aguas turbias por el sedimento.",
+      "El estuario es lo contrario: el mar invade la desembocadura y arrastra los sedimentos.",
+      "El delta del Ebro es el mejor ejemplo español; el del Nilo, el más famoso.",
+      "Son tierras fértiles y frágiles, amenazadas por el hundimiento del terreno y la subida del mar."
+    ]
+  },
+  {
+    "id": "cabalgamiento",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/cabalgamiento-1.webp",
+      "img/cabalgamiento-2.webp"
+    ],
+    "nombre": "Cabalgamiento",
+    "alternativas": [
+      "Manto de corrimiento"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Falla inversa de gran recorrido: rocas antiguas montan por encima de otras más modernas.",
+      "La compresión empuja los materiales, que se rompen y se apilan unos sobre otros."
+    ],
+    "info": [
+      "Estructura tectónica: falla inversa de bajo ángulo y gran desplazamiento.",
+      "La compresión acorta la corteza y empuja un bloque sobre el otro.",
+      "Superficie de falla inclinada, con rocas antiguas encima de rocas jóvenes.",
+      "En una falla normal el bloque superior baja; aquí sube y se superpone.",
+      "El manto de Glencoul (Escocia) es un ejemplo clásico; en España, los mantos del Pirineo.",
+      "Engrosa la corteza y levanta cordilleras; explica los mantos de corrimiento."
+    ]
+  },
+  {
+    "id": "sinclinal-colgado",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/sinclinal-colgado-1.webp"
+    ],
+    "nombre": "Sinclinal colgado",
+    "alternativas": [
+      "Sinclinal suspendido",
+      "Relieve invertido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "pistas": [
+      "Pliegue cóncavo cuyo núcleo queda en lo alto tras erosionarse los flancos.",
+      "La compresión dobla los estratos y luego la erosión elimina parte de los lados."
+    ],
+    "info": [
+      "Estructura tectónica: pliegue cóncavo (sinclinal) con relieve invertido.",
+      "La compresión pliega los estratos y la erosión desgasta después los flancos.",
+      "Estratos que se hunden hacia el centro; en el núcleo quedan los materiales más modernos.",
+      "En el anticlinal los estratos se arquean y el núcleo es el más antiguo.",
+      "Se reconocen en el Pirineo y en la Cordillera Cantábrica.",
+      "Demuestra que el relieve no siempre coincide con el pliegue: aquí lo alto es lo hundido."
+    ]
+  }
+]

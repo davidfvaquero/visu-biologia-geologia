@@ -181,3 +181,10 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **botón-gustativo**: las micrografías ópticas halladas llevan marca de agua y muestran sobre todo músculo de la lengua, y la única microscopía electrónica disponible es de una papila circunvalada con barra de escala de 100 µm, que no muestra los botones gustativos. No entra.
 - **polirribosoma**: no se localizó una micrografía electrónica limpia de al menos 700 px; las candidatas son esquemas o figuras rotuladas.
 - **desmosomas**: sigue pendiente; las únicas micrografías individuales localizadas en Commons son de 640×480, por debajo del mínimo de 700 px.
+
+## Lote 6 — geología, espacio y fósiles (2026-12-09)
+
+- **crinoides**: resuelta; sale de `lotes/pendientes-foto/` y entra en `lotes/0501-0600/Fosiles.json` con dos fotos de James St. John (CC BY 2.0): un crinoideo del Jurásico de Solnhofen y una caliza con tallos del Carbonífero.
+- **terebratula** (Fósiles, B): sigue pendiente. En Commons la categoría *Terebratula* solo tiene grabados antiguos y láminas de museo con texto; las dos fotos candidatas revisadas antes por terra llevaban monedas junto a la concha o muchos ejemplares. Concha fósil de braquiópodo, no vale dibujo ni lámina.
+- **otolitos-argyrosomus** (Fósiles, B): sigue pendiente. Las fotos disponibles son de otolitos sueltos sobre fondo de laboratorio, con regla o etiqueta, o de ejemplares diminutos donde no se reconocen los surcos. No hay toma limpia de la sagita de *Argyrosomus regius*.
+- Se descartaron por la misma regla: **bivalvos** (la única foto limpia mostraba moldes poco reconocibles), **turba** y **tonalita** (solo había paisajes o bloques sobre el suelo, con fondo). **Laterita** y **grauvaca** se recortaron hasta dejar solo la roca, sin cielo ni hierba, y sí entran.

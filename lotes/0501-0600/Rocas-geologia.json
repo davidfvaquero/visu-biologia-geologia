@@ -2,11 +2,17 @@
   {
     "id": "aplita",
     "tipo": "roca",
-    "imagenes": ["img/aplita-1.webp"],
+    "imagenes": [
+      "img/aplita-1.webp"
+    ],
     "nombre": "Aplita",
-    "alternativas": ["Aplita granítica"],
+    "alternativas": [
+      "Aplita granítica"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "grupo": "ignea",
     "pistas": [
       "Roca ígnea clara de grano fino y textura granular, formada a menudo en diques.",
@@ -19,6 +25,89 @@
       "Se forma al cristalizar un magma, con frecuencia en diques que cortan rocas graníticas.",
       "La pegmatita tiene cristales muy gruesos; esta roca presenta grano fino.",
       "Sus diques afloran en áreas graníticas, como la región de Ramona, California."
+    ]
+  },
+  {
+    "id": "laterita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/laterita-1.webp"
+    ],
+    "nombre": "Laterita",
+    "alternativas": [
+      "Suelo laterítico"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Costra roja y dura, llena de huecos, que se forma en climas tropicales muy lluviosos.",
+      "La lluvia arrastra la sílice y deja atrás óxidos de hierro y aluminio."
+    ],
+    "info": [
+      "Roca residual (sedimentaria de alteración), formada por meteorización intensa.",
+      "Óxidos e hidróxidos de hierro y aluminio, con caolinita; muy pobre en sílice.",
+      "Textura porosa, vacuolar o pisólitica; color rojo, pardo o amarillento.",
+      "Se forma en climas tropicales alternos, al lavarse la sílice y los cationes del suelo.",
+      "La bauxita es su pariente rico en aluminio; la terra rossa es solo un suelo rojo.",
+      "Se corta en ladrillos; abunda en India, Brasil y África, y no se forma en la España actual."
+    ]
+  },
+  {
+    "id": "grauvaca",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/grauvaca-1.webp"
+    ],
+    "nombre": "Grauvaca",
+    "alternativas": [
+      "Greywacke"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Arenisca oscura y mal clasificada, con granos de muchas rocas metidos en barro.",
+      "Se depositó de golpe, en corrientes turbias que bajaban por un talud marino."
+    ],
+    "info": [
+      "Roca sedimentaria clástica, arenisca con abundante matriz.",
+      "Granos de cuarzo, feldespato y fragmentos de roca, con más de un 15 % de matriz arcillosa.",
+      "Textura mal clasificada, granos angulosos y color gris verdoso oscuro.",
+      "Se deposita por corrientes de turbidez en taludes y fosas marinas.",
+      "La arenisca común es más limpia y clara; el conglomerado tiene cantos gruesos.",
+      "Forma los flysch del Pirineo y de la Cordillera Bética; se usa poco como piedra de obra."
+    ]
+  },
+  {
+    "id": "escoria",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/escoria-1.webp",
+      "img/escoria-2.webp"
+    ],
+    "nombre": "Escoria volcánica",
+    "alternativas": [
+      "Escoria",
+      "Escoria basáltica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca negra y ligera, llena de agujeros como una esponja, que flota en el agua.",
+      "El gas del magma se escapó al enfriarse y dejó huecos redondos por todas partes."
+    ],
+    "info": [
+      "Roca ígnea volcánica, variedad muy vesicular del basalto.",
+      "Vidrio y microlitos de plagioclasa y piroxeno, con grandes huecos.",
+      "Textura vesicular: poros redondos y paredes finas; color negro o rojizo.",
+      "Se forma al salir el magma con gases y enfriarse rápido en el aire.",
+      "La pumita es mucho más ácida, clara y fibrosa; la obsidiana es vidrio macizo.",
+      "Se usa como árido ligero, drenaje y filtro; abunda en Canarias y en La Garrotxa."
     ]
   }
 ]

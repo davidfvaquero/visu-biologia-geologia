@@ -3,8 +3,12 @@
     "id": "tierra",
     "tipo": "espacio",
     "nombre": "Tierra",
-    "alternativas": ["Planeta Tierra"],
-    "imagenes": ["img/tierra-1.webp"],
+    "alternativas": [
+      "Planeta Tierra"
+    ],
+    "imagenes": [
+      "img/tierra-1.webp"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "pistas": [
@@ -18,6 +22,140 @@
       "A diferencia de Venus, posee grandes océanos de agua líquida en su superficie.",
       "Se formó hace unos 4.500 millones de años a partir de material del sistema solar joven.",
       "Su atmósfera está compuesta sobre todo por nitrógeno y oxígeno; tiene un satélite natural."
+    ]
+  },
+  {
+    "id": "craters",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/craters-1.webp",
+      "img/craters-2.webp"
+    ],
+    "nombre": "Cráteres lunares",
+    "alternativas": [
+      "Cráter de impacto lunar",
+      "Cráteres de impacto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Hoyos de bordes elevados que salpican la superficie gris de nuestro satélite.",
+      "Se abrieron por choques de rocas del espacio; allí no hay volcanes que los expliquen."
+    ],
+    "info": [
+      "Tipo de objeto: formas de impacto de la superficie de la Luna.",
+      "La Luna está a unos 384.400 km; los hay de metros y los mayores miden cientos de kilómetros.",
+      "Cuencos con bordes elevados, sombras muy marcadas y fondos llanos en los mayores.",
+      "Un volcán tiene cono y lavas; un hoyo de impacto no, y suele estar rodeado de eyectos.",
+      "Se formaron por impactos de asteroides y cometas, sobre todo hace más de 3.800 millones de años.",
+      "Sin atmósfera ni agua, se conservan mucho mejor que los terrestres."
+    ]
+  },
+  {
+    "id": "impactita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/impactita-1.webp"
+    ],
+    "nombre": "Impactita",
+    "alternativas": [
+      "Roca de impacto",
+      "Brecha de impacto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Piedra terrestre fundida y rota por el choque de un meteorito.",
+      "Mezcla vidrio y fragmentos rotos; no vino del espacio, se formó en el suelo."
+    ],
+    "info": [
+      "Tipo de objeto: roca terrestre originada por un impacto.",
+      "No tiene tamaño fijo: aparece en capas y bloques de metros dentro y alrededor del hoyo.",
+      "Fragmentos rotos y vidrio fundido mezclados, con aspecto de brecha.",
+      "No es un meteorito: no llega del espacio, se hace con roca local fundida.",
+      "Se origina cuando el choque funde y fractura la roca del terreno.",
+      "Aparece en estructuras como Monturaqui (Chile) o Ries (Alemania)."
+    ]
+  },
+  {
+    "id": "pallasita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/pallasita-1.webp"
+    ],
+    "nombre": "Pallasita",
+    "alternativas": [
+      "Siderolito con olivino"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito con cristales verdes o ambarinos engastados en una red metálica brillante.",
+      "Se formó en el límite entre el metal y la roca de un asteroide que se rompió."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito de hierro y piedra (siderolito).",
+      "Llegan del cinturón de asteroides; los ejemplares suelen medir centímetros.",
+      "Cristales de olivino verdes o ámbar dentro de una malla de metal claro.",
+      "La mesosiderita también mezcla metal y piedra, pero con silicatos en brecha.",
+      "Se formaron en la frontera entre el núcleo y el manto de asteroides diferenciados.",
+      "Su olivino es casi tan antiguo como el sistema solar: unos 4.500 millones de años."
+    ]
+  },
+  {
+    "id": "mesosiderita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/mesosiderita-2.webp"
+    ],
+    "nombre": "Mesosiderita",
+    "alternativas": [
+      "Siderolito brechoide"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito de piedra y hierro con fragmentos angulosos y metal claro entre ellos.",
+      "Se formó al mezclarse corteza y metal cuando chocaron dos asteroides."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito de piedra y hierro (siderolito).",
+      "Del cinturón de asteroides; hay ejemplares de centímetros a decenas de centímetros.",
+      "Brecha de silicatos oscuros y metal claro, con fragmentos angulosos.",
+      "La pallasita tiene cristales de olivino; aquí los silicatos forman una brecha.",
+      "Se originó por mezcla de corteza y metal en asteroides que colisionaron.",
+      "Solo un 1 % de los meteoritos son siderolitos; son muy apreciados por los coleccionistas."
+    ]
+  },
+  {
+    "id": "acondrita",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/acondrita-1.webp",
+      "img/acondrita-2.webp"
+    ],
+    "nombre": "Acondrita",
+    "alternativas": [
+      "Acondrita pétrea"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Meteorito pétreo sin las bolitas fundidas típicas de los más primitivos.",
+      "Procede de cuerpos que se fundieron y se separaron en capas, o de la superficie de un planeta."
+    ],
+    "info": [
+      "Tipo de objeto: meteorito pétreo sin cóndrulos.",
+      "Del cinturón de asteroides y también de Marte o de la Luna; de gramos a kilos.",
+      "Textura granular o brechoide, sin las bolitas (cóndrulos) de las condritas.",
+      "La condrita conserva cóndrulos; esta se fundió y perdió esa textura.",
+      "Proviene de cuerpos que se fundieron y diferenciaron, o de la superficie de planetas.",
+      "Algunas son rocas marcianas o lunares que llegaron a la Tierra como meteoritos."
     ]
   }
 ]

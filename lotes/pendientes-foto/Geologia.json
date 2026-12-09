@@ -50,29 +50,5 @@
       "Se forma por precipitación de carbonato en el laberinto del oído, junto al cerebro.",
       "Permiten leer la edad del pez y reconocer especies en yacimientos y en arqueología."
     ]
-  },
-  {
-    "id": "crinoides",
-    "tipo": "fosil",
-    "imagenes": [],
-    "nombre": "Crinoides",
-    "alternativas": [
-      "Crinoideos",
-      "Lirios de mar fósiles"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Fósil con forma de flor o de cáliz con brazos finos, sobre una placa de caliza.",
-      "Equinodermo filtrador que parece una planta y vive fijo al fondo marino."
-    ],
-    "info": [
-      "Equinodermos de la clase Crinoidea (lirios de mar).",
-      "Paleozoico y Mesozoico; el ejemplar de la foto es del Jurásico superior de Solnhofen.",
-      "Cáliz con brazos pinnados y, en las formas pedunculadas, un tallo de placas calcáreas.",
-      "Los briozoos y las algas no tienen placas ni simetría pentarradial; los crinoides sí.",
-      "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
-      "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
-    ]
   }
 ]
