@@ -43,3 +43,25 @@
 | clavelina-lepadiformis | Otros invertebrados | Clavelina lepadiformis | C | clavelina-lepadiformis-1 | foto OK |
 | echinocardium-cordatum | Otros invertebrados | Echinocardium cordatum | B | echinocardium-cordatum-1 | foto OK |
 | corallium-rubrum | Otros invertebrados | Corallium rubrum | B | corallium-rubrum-1 | foto OK |
+| lepidorhombus-whiffiagonis | Peces | Lepidorhombus whiffiagonis | B | lepidorhombus-whiffiagonis-1, -2 | foto OK |
+| alosa-fallax | Peces | Alosa fallax | B | alosa-fallax-1, -2 | foto OK |
+| cottus-gobio | Peces | Cottus gobio | B | cottus-gobio-1, -2 | foto OK |
+| scyliorhinus-canicula | Peces | Scyliorhinus canicula | A | scyliorhinus-canicula-1, -2 | foto OK |
+| bufo-bufo | Anfibios | Bufo bufo | B | bufo-bufo-1, -2 | foto OK |
+| lissotriton-boscai | Anfibios | Lissotriton boscai | B | lissotriton-boscai-1, -2 | foto OK |
+| timon-lepidus | Reptiles | Timon lepidus | B | timon-lepidus-1, -2 | foto OK |
+| lacerta-viridis | Reptiles | Lacerta viridis | B | lacerta-viridis-1, -2 | foto OK |
+| phoenicurus-ochruros | Aves | Phoenicurus ochruros | B | phoenicurus-ochruros-1, -2 | foto OK |
+| pyrrhula-pyrrhula | Aves | Pyrrhula pyrrhula | B | pyrrhula-pyrrhula-1, -2 | foto OK |
+| sterna-paradisaea | Aves | Sterna paradisaea | B | sterna-paradisaea-1, -2 | foto OK |
+| aquila-chrysaetos | Aves | Aquila chrysaetos | B | aquila-chrysaetos-1, -2 | foto OK |
+| falco-peregrinus | Aves | Falco peregrinus | B | falco-peregrinus-1, -2 | foto OK |
+| milvus-milvus | Aves | Milvus milvus | B | milvus-milvus-1, -2 | foto OK |
+| sylvia-atricapilla | Aves | Sylvia atricapilla | B | sylvia-atricapilla-1, -2 | foto OK |
+| corvus-corone | Aves | Corvus corone | B | corvus-corone-1, -2 | foto OK |
+| neophron-percnopterus | Aves | Neophron percnopterus | B | neophron-percnopterus-1, -2 | foto OK |
+| circaetus-gallicus | Aves | Circaetus gallicus | B | circaetus-gallicus-1, -2 | foto OK |
+| bos-taurus | Mamíferos | Bos taurus | B | bos-taurus-1, -2 | foto OK |
+| lynx-pardinus | Mamíferos | Lynx pardinus | B | lynx-pardinus-1, -2 | foto OK |
+| halichoerus-grypus | Mamíferos | Halichoerus grypus | B | halichoerus-grypus-1, -2 | foto OK |
+

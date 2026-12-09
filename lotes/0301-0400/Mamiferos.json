@@ -23,7 +23,7 @@
     "cientifico": "Bos taurus",
     "pistas": [
       "Mamífero grande de pezuñas hendidas, criado por el hombre para carne, leche y trabajo; rumiante.",
-      "Macho (toro) y hembra (vaca) pueden tener cuernos, según la raza; vive en manadas en pastos y establos."
+      "El macho y la hembra pueden tener cuernos, según la raza; vive en manadas en pastos y establos."
     ],
     "info": [
       "Mamífero artiodáctilo de la familia Bovidae, especie doméstica descendiente del uro (Bos primigenius).",
@@ -59,7 +59,7 @@
     "cientifico": "Lynx pardinus",
     "pistas": [
       "Felino mediano de orejas con mechones negros, cara ensanchada por patillas y cola corta con punta negra.",
-      "Endemismo de la Península Ibérica; se alimenta casi exclusivamente de conejos en matorral mediterráneo."
+      "Vive solo en la Península; se alimenta casi exclusivamente de conejos en matorral mediterráneo."
     ],
     "info": [
       "Mamífero carnívoro de la familia Felidae, endemismo de la Península Ibérica.",
@@ -94,7 +94,7 @@
     "orden": "Carnivora",
     "cientifico": "Halichoerus grypus",
     "pistas": [
-      "Foca grande de cabeza alargada y perfil romano (nariz recta); macho mucho mayor que la hembra.",
+      "Pinnipedia grande de cabeza alargada y perfil recto; el macho es mucho mayor que la hembra.",
       "Vive en costas del Atlántico norte; cría en playas y roquedos en otoño e invierno."
     ],
     "info": [

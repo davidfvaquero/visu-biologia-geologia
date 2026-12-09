@@ -10268,8 +10268,8 @@ window.DECK = {
       "orden": "Caudata",
       "cientifico": "Lissotriton boscai",
       "pistas": [
-        "Pequeño tritón de cola aplanada; el macho en celo muestra membrana palmeada entre los dedos traseros.",
-        "Endemismo de la Península Ibérica; vive en charcas y fuentes frías del norte y oeste."
+        "Pequeño anfibio de cola aplanada y piel lisa; el macho en celo muestra membranas entre los dedos traseros.",
+        "Vive solo en la mitad oeste de la Península; charcas y fuentes frías del norte y oeste."
       ],
       "info": [
         "Anfibio urodelo de la familia Salamandridae.",
@@ -10370,8 +10370,8 @@ window.DECK = {
       "orden": "Charadriiformes",
       "cientifico": "Sterna paradisaea",
       "pistas": [
-        "Gaviota pequeña de pico rojo y cola muy larga y bifurcada; hace la migración más larga del mundo.",
-        "Nidifica en el Ártico e inverna en la Antártida; vuela sobre océanos en su desplazamiento."
+        "Ave marina pequeña de pico rojo y cola larga y bifurcada; recorre enormes distancias en sus migraciones.",
+        "Cría en el extremo norte y pasa el invierno en el extremo sur del planeta."
       ],
       "info": [
         "Ave caradriforme de la familia Laridae (las gaviotas y charranes).",
@@ -10506,7 +10506,7 @@ window.DECK = {
       "orden": "Passeriformes",
       "cientifico": "Sylvia atricapilla",
       "pistas": [
-        "Pájaro pequeño de canto melodioso; macho con cabeza negra y cuerpo grisáceo.",
+        "Pájaro pequeño de canto melodioso; el macho lleva la coronilla oscura y el cuerpo gris.",
         "Vive en bosques y matorrales con arbustos; se alimenta de insectos y bayas."
       ],
       "info": [
@@ -10574,7 +10574,7 @@ window.DECK = {
       "orden": "Accipitriformes",
       "cientifico": "Neophron percnopterus",
       "pistas": [
-        "Buitre pequeño de plumaje blanco y cara amarilla; cola en cuña y vuelo ágil sobre campiña abierta.",
+        "Ave carroñera pequeña de plumaje blanco y cara amarilla; cola en cuña y vuelo ágil sobre campiña abierta.",
         "Se alimenta de carroña y huevos; usa piedras para romper avestruces u otros huevos grandes."
       ],
       "info": [
@@ -12268,7 +12268,7 @@ window.DECK = {
       "orden": "Squamata",
       "cientifico": "Lacerta viridis",
       "pistas": [
-        "Lagarto verde brillante, más esbelto que el ocelado y sin manchas con ojo en los flancos.",
+        "Reptil de color brillante, más esbelto que el ocelado y sin manchas con ojo en los flancos.",
         "Vive en setos, bordes de bosque y zonas soleadas con vegetación densa de Europa central y oriental."
       ],
       "info": [
@@ -12278,6 +12278,113 @@ window.DECK = {
         "Diurno y activo; se alimenta de insectos, arañas, caracoles y pequeños vertebrados; pone huevos bajo piedras o troncos.",
         "El lagarto ocelado (Timon lepidus) es más robusto y tiene ocelos azules en los flancos del macho; el verde, no.",
         "Común y no amenazada a nivel global; protegida por normativa europea; sensible a la fragmentación del hábitat."
+      ]
+    },
+    {
+      "id": "bos-taurus",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/bos-taurus-1.webp",
+        "img/bos-taurus-2.webp"
+      ],
+      "nombre": "Bos taurus",
+      "alternativas": [
+        "Vaca",
+        "Ganado vacuno",
+        "Buey"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Asturias"
+      ],
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Artiodactyla",
+      "cientifico": "Bos taurus",
+      "pistas": [
+        "Mamífero grande de pezuñas hendidas, criado por el hombre para carne, leche y trabajo; rumiante.",
+        "El macho y la hembra pueden tener cuernos, según la raza; vive en manadas en pastos y establos."
+      ],
+      "info": [
+        "Mamífero artiodáctilo de la familia Bovidae, especie doméstica descendiente del uro (Bos primigenius).",
+        "Hasta 150 cm a la cruz y 600-1000 kg; cuerpo robusto, pezuñas hendidas, rumiante con cuatro estómagos; cuernos según raza.",
+        "Domesticado en todo el mundo; vive en granjas, pastos y dehesas; origen en el suroeste de Asia hace unos 10.000 años.",
+        "Herbívoro rumiante: come hierba y forraje, lo regurgita y lo remastica; cría una cría por parto tras unos 9 meses de gestación.",
+        "El bisonte (Bison bonasus) es salvaje, más peludo y con joroba; el bovino doméstico es más manso y variado en razas.",
+        "Especie doméstica no amenazada; razas tradicionales son objeto de conservación por su valor genético y cultural."
+      ]
+    },
+    {
+      "id": "lynx-pardinus",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/lynx-pardinus-1.webp",
+        "img/lynx-pardinus-2.webp"
+      ],
+      "nombre": "Lynx pardinus",
+      "alternativas": [
+        "Lince ibérico",
+        "Lince español"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Andalucía",
+        "Castilla-La Mancha",
+        "Extremadura"
+      ],
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Carnivora",
+      "cientifico": "Lynx pardinus",
+      "pistas": [
+        "Felino mediano de orejas con mechones negros, cara ensanchada por patillas y cola corta con punta negra.",
+        "Vive solo en la Península; se alimenta casi exclusivamente de conejos en matorral mediterráneo."
+      ],
+      "info": [
+        "Mamífero carnívoro de la familia Felidae, endemismo de la Península Ibérica.",
+        "Hasta 100 cm de cuerpo y 15 kg; pelaje leonado o grisáceo con manchas oscuras, orejas con mechones negros, patillas faciales y cola corta con punta negra.",
+        "Matorral mediterráneo con claros y pastizales de Sierra Morena, Doñana y zonas de Castilla-La Mancha y Extremadura.",
+        "Especialista en conejo europeo (más del 80 % de su dieta); solitario y territorial; cría 1-4 crías en madrigueras ocultas.",
+        "El lince boreal (Lynx lynx) es más grande, vive en bosques de Europa central y norte, y no tiene manchas tan marcadas.",
+        "En peligro crítico hasta hace poco; recuperación gracias a programas de cría en cautividad y reintroducción; aún vulnerable."
+      ]
+    },
+    {
+      "id": "halichoerus-grypus",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/halichoerus-grypus-1.webp",
+        "img/halichoerus-grypus-2.webp"
+      ],
+      "nombre": "Halichoerus grypus",
+      "alternativas": [
+        "Foca gris",
+        "Foca común gris"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia",
+        "Asturias",
+        "Cantabria"
+      ],
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Carnivora",
+      "cientifico": "Halichoerus grypus",
+      "pistas": [
+        "Pinnipedia grande de cabeza alargada y perfil recto; el macho es mucho mayor que la hembra.",
+        "Vive en costas del Atlántico norte; cría en playas y roquedos en otoño e invierno."
+      ],
+      "info": [
+        "Mamífero carnívoro de la familia Phocidae (las focas verdaderas, sin oreja externa).",
+        "Hasta 230 cm y 300 kg el macho; cuerpo fusiforme sin aletas externas, cabeza alargada con perfil romano y nariz recta; pelaje gris con manchas.",
+        "Costas del Atlántico norte, desde Canadá hasta el noroeste de Europa; en España, costas gallegas, asturianas y cántabras (punto sur de su área).",
+        "Cría en playas y roquedos entre septiembre y enero; se alimenta de peces y cefalópodos; pasa tiempo en tierra para descansar y mudar.",
+        "La foca común (Phoca vitulina) es más pequeña, con cabeza redondeada y frente pronunciada; la gris es mayor y de nariz recta.",
+        "Recuperada tras la caza histórica; protegida; amenazada por contaminación, redes de pesca y molestias en playas de cría."
       ]
     }
   ]
