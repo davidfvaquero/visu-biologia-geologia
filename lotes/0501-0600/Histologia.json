@@ -123,5 +123,39 @@
       "Confieren elasticidad: devuelven la forma al tejido después de estirarlo.",
       "En pleura y pulmón, paredes de arterias, piel y ligamentos."
     ]
+  },
+  {
+    "id": "globulos-vermellos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/globulos-vermellos-1.webp",
+      "img/globulos-vermellos-2.webp"
+    ],
+    "nombre": "Hematíes falciformes",
+    "alternativas": [
+      "Glóbulos rojos en hoz",
+      "Hematíes en hoz",
+      "Drepanocitos"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Sangre",
+    "pistas": [
+      "Células rosadas sin núcleo sobre fondo claro; muchas tienen forma de media luna.",
+      "Frotis de un trastorno hereditario: las células deformadas se atascan en los vasos."
+    ],
+    "info": [
+      "Extendido de sangre periférica (tejido conectivo líquido) de una anemia falciforme.",
+      "Tinción de Giemsa; aumento no indicado en el original.",
+      "Muchos hematíes alargados en forma de hoz o media luna, con extremos puntiagudos; también hay células diana.",
+      "Los hematíes sanos son discos bicóncavos; aquí la hemoglobina anómala deforma la célula.",
+      "La hemoglobina S cristaliza al perder oxígeno y deforma el hematíe, que se destruye antes de lo normal.",
+      "En sangre periférica de personas con anemia falciforme (drepanocitosis), enfermedad hereditaria."
+    ]
   }
 ]

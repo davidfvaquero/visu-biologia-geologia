@@ -153,3 +153,7 @@ Fuentes de ficha: GBIF (taxonomía y distribución), FishBase (peces), Atlas de 
 
 Nota: en Peces solo había un B libre con foto utilizable (`cottus-bubalis`, publicado como *Taurulus bubalis*); el resto son C del grupo. `Timon lepidus` ya estaba en `deck.js`, por lo que se sustituye por `Podarcis muralis`. `talpa-europaea` se publica con la salvedad de distribución que figura en su ficha.
 
+## Lote 6 · Histología — cierre (deepseek)
+
+- **globulos-vermellos** · Histología · B · Galicia · Dos frotis de anemia falciforme con hematíes en hoz: uno teñido con Giemsa (Keith Chambers, Commons, CC BY-SA 3.0) y otro con células diana (SpicyMilkBoy, Commons, CC BY-SA 4.0). Ficha: [CDC: sickle cell disease](https://www.cdc.gov/sickle-cell/about/index.html), [MedlinePlus: anemia falciforme](https://medlineplus.gov/spanish/sicklecelldisease.html). Con esta muestra el bloque queda en Histología 5 y Microorganismos 3.
+
