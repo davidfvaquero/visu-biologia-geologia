@@ -104,3 +104,64 @@ Fotos: 53 WebP de 700-800 px y ≤85 KB, revisadas a ojo una a una y en hojas de
 muestra, fondo natural conservado, sin rótulos, escalas, manos ni dibujos). Créditos de autor y
 licencia en `creditos.json` (Commons: CC0, CC BY, CC BY-SA y dominio público).
 
+## Lote 5 — Minerales, rocas, fósiles, estructuras y espacio (27), 2026-12-09
+
+Implementado por `deepseek` (tarjeta t_3cb2edac) en `lotes/0401-0500/Geologia.json`.
+Minerales 6, Rocas 6, Fósiles 4, Estructuras y relieve 6, Espacio 5. No había muestras de estos
+grupos en `lotes/pendientes-foto/`.
+
+| id | Grupo | Nombre | Prioridad | Fotos | Origen |
+|----|-------|--------|-----------|-------|--------|
+| cuarzo-con-turmalina | Minerales | Cuarzo con turmalina | B | 1 | lista B (Galicia) |
+| granate | Minerales | Granate | C | 1 | lista C, sin B libre disponible |
+| berilo | Minerales | Berilo | C | 1 | lista C |
+| cianita | Minerales | Cianita | C | 1 | lista C |
+| arsenopirita | Minerales | Arsenopirita | C | 1 | lista C |
+| cerusita | Minerales | Cerusita | C | 2 | lista C |
+| aplita | Rocas | Aplita | B | 1 | lista B (Cantabria) |
+| conglomerado | Rocas | Conglomerado | C | 1 | lista C |
+| lutita | Rocas | Lutita | C | 1 | lista C |
+| ignimbrita | Rocas | Ignimbrita | C | 1 | lista C |
+| dacita | Rocas | Dacita | C | 1 | lista C |
+| traquita | Rocas | Traquita | C | 1 | lista C |
+| terebratula | Fósiles | Terebratula | B | 1 | lista B (Andalucía) |
+| otolitos-argyrosomus | Fósiles | Otolitos de Argyrosomus regius | B | 1 | lista B (Galicia) |
+| crinoides | Fósiles | Crinoides | C | 1 | lista C |
+| corales-rugosos | Fósiles | Corales rugosos | C | 1 | lista C |
+| sinclinal | Estructuras y relieve | Sinclinal | C | 2 | lista C (`pliegue-sinclinal`); ver nota |
+| falla-inversa | Estructuras y relieve | Falla inversa | B | 2 | lista B (Galicia) |
+| cerro-testigo | Estructuras y relieve | Cerro testigo | B | 2 | lista B (Galicia) |
+| permafrost | Estructuras y relieve | Permafrost | B | 1 | lista B (Galicia) |
+| nubes-kelvin-helmholtz | Estructuras y relieve | Nubes de Kelvin-Helmholtz | B | 1 | lista B (Galicia) |
+| podzol | Estructuras y relieve | Podzol | B | 1 | lista B (Galicia) |
+| mercurio | Espacio | Mercurio | C | 1 | lista C |
+| urano | Espacio | Urano | C | 1 | lista C |
+| neptuno | Espacio | Neptuno | C | 1 | lista C |
+| pluton | Espacio | Plutón | C | 1 | lista C |
+| ceres | Espacio | Ceres | C | 1 | lista C |
+
+Notas de selección:
+
+- Las filas B de minerales y rocas de la lista ya estaban casi todas publicadas o eran sinónimos de
+  fichas existentes (esfalerita = blenda, amianto = asbesto, andalucita = quiastolita, pirolusita
+  dendrítica, rosas de yeso). Solo quedaban libres `cuarzo con turmalina`, `aplita` y `ofita`; se
+  descartó `ofita` por ser el mismo material que `diabasa`, ya publicado, y por no haber foto limpia.
+  El resto se completó con prioridad C del mismo grupo.
+- Fósiles: `diplodocus-sp` y `gomphotherium-sp` (B) no entraron; sus únicas fotos limpias eran montajes
+  de museo con carteles, personas o pedestales que no se pudieron recortar sin restos. Se completó con
+  `crinoides` y `corales-rugosos` (C).
+- `sinclinal`: la fila B de la lista es «sinclinal colgado»; las fotos disponibles muestran pliegues
+  sinclinales normales, no un sinclinal colgado, así que la ficha se titula «Sinclinal» y se marca C
+  (equivalente a `pliegue-sinclinal` de la lista). No se afirma lo que la foto no muestra.
+- Sinónimos comprobados en `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ninguno de los 27
+  ids está publicado. `Terebratula` no existía; `corales-rugosos` tampoco (sí `hexagonaria`).
+
+Fotos: 32 WebP de 696-800 px y ≤90 KB (una por muestra salvo cerusita, sinclinal, falla inversa y
+cerro testigo, con 2), revisadas a ojo en hojas de contactos y a tamaño completo. Rocas y minerales
+recortados con fondo transparente (o textura a sangre cuando la foto es un primer plano sin fondo);
+estructuras y espacio conservan el encuadre natural. Se retiraron por rótulos, reglas o herramientas:
+`Beryl09` (tres gemas con peana), las dos fotos oscuras de cuarzo con turmalina de James St. John,
+`Terebratula` con barra de escala (recortada), otolitos con papel milimetrado (recortado), perfil de
+podzol con paleta y regla (recortado), y el montaje de *Diplodocus* "Misty" con pedestal.
+
+
