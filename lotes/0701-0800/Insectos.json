@@ -1,0 +1,313 @@
+[
+  {
+    "id": "coenonympha-pamphilus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/coenonympha-pamphilus-1.webp",
+      "img/coenonympha-pamphilus-2.webp",
+      "img/coenonympha-pamphilus-3.webp"
+    ],
+    "nombre": "Coenonympha pamphilus",
+    "alternativas": [
+      "Ninfa de los prados",
+      "Mariposa de los prados"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Coenonympha pamphilus",
+    "pistas": [
+      "Lepidóptero pequeño de color leonado que vuela bajo entre la hierba seca.",
+      "Al posarse casi nunca abre del todo las alas y muestra un solo ojo pequeño en las anteriores."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Satyrinae.",
+      "Alas de 26-30 mm; anverso leonado con borde grisáceo y un ocelo pequeño; reverso gris con banda clara.",
+      "Herbazales secos, taludes y claros de Europa, norte de África y oeste de Asia; común en casi toda la Península.",
+      "Dos o tres generaciones al año; la oruga come gramíneas y los adultos vuelan bajo, entre la vegetación.",
+      "Otros satirinos pequeños tienen varios ocelos o bandas más marcadas; esta especie muestra uno solo.",
+      "Es una de las mariposas más abundantes de los prados ibéricos y pasa inadvertida por su vuelo escaso."
+    ]
+  },
+  {
+    "id": "anthocharis-cardamines",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/anthocharis-cardamines-1.webp",
+      "img/anthocharis-cardamines-2.webp"
+    ],
+    "nombre": "Anthocharis cardamines",
+    "alternativas": [
+      "Mariposa aurora",
+      "Puntas naranjas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Anthocharis cardamines",
+    "pistas": [
+      "Blanca pequeña que vuela en primavera y en la que el macho luce el extremo de las alas de color vivo.",
+      "La hembra no tiene ese color y lleva una mancha oscura en la punta; la oruga come crucíferas."
+    ],
+    "info": [
+      "Lepidóptero de la familia Pieridae, las mariposas blancas.",
+      "Alas de 40-48 mm; macho blanco con el ápice anaranjado; hembra blanca con mancha negra en la punta.",
+      "Prados húmedos, riberas y bordes de camino de Europa y Asia templada; en España es más frecuente en el norte.",
+      "Una generación anual, de marzo a junio; la oruga come cardaminas y otras crucíferas y crisalida hasta el año siguiente.",
+      "Las demás blancas no muestran el ápice anaranjado ni la mancha negra apical tan neta.",
+      "Es de las primeras mariposas del año y pasa el invierno como crisálida entre tallos secos."
+    ]
+  },
+  {
+    "id": "lasiommata-megera",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/lasiommata-megera-1.webp",
+      "img/lasiommata-megera-2.webp"
+    ],
+    "nombre": "Lasiommata megera",
+    "alternativas": [
+      "Mariposa de los muros",
+      "Saltacercas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Lasiommata megera",
+    "pistas": [
+      "Lepidóptero leonado que toma el sol en piedras y caminos de tierra.",
+      "Lleva varios ojos negros con pupila blanca y un dibujo en zigzag en el reverso de las alas."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Satyrinae.",
+      "Alas de 36-44 mm, leonadas con líneas oscuras onduladas y ocelos negros con pupila blanca.",
+      "Taludes, muros, caminos y claros secos de Europa, norte de África y oeste de Asia; común en la Península y Baleares.",
+      "Dos o tres generaciones al año; la oruga come gramíneas y la especie inverna como oruga o crisálida.",
+      "La ninfa de los prados tiene menos ocelos y el dibujo del reverso más difuso.",
+      "Le gusta posarse en superficies despejadas y huye con un vuelo rápido y bajo si se la molesta."
+    ]
+  },
+  {
+    "id": "pyronia-tithonus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/pyronia-tithonus-1.webp",
+      "img/pyronia-tithonus-2.webp"
+    ],
+    "nombre": "Pyronia tithonus",
+    "alternativas": [
+      "Lobito",
+      "Sátiro de los setos"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pyronia tithonus",
+    "pistas": [
+      "Lepidóptero anaranjado que vuela en verano entre zarzas y matorral soleado.",
+      "En la punta del ala delantera lleva un parche oscuro con dos ojos pequeños juntos."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Satyrinae.",
+      "Alas de 34-40 mm; anverso anaranjado con ancho borde oscuro y doble ocelo en el ápice.",
+      "Setos, claros y bordes de bosque de Europa occidental; en España sobre todo en el tercio norte.",
+      "Una generación al año, de junio a septiembre; la oruga come gramíneas y la especie inverna como oruga.",
+      "El sátiro común tiene un solo ocelo patente y el anverso más pálido; esta especie muestra dos juntos.",
+      "Su nombre inglés alude a que patrulla los setos que bordean los caminos."
+    ]
+  },
+  {
+    "id": "dytiscus-marginalis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/dytiscus-marginalis-1.webp",
+      "img/dytiscus-marginalis-2.webp"
+    ],
+    "nombre": "Dytiscus marginalis",
+    "alternativas": [
+      "Escarabajo buceador",
+      "Ditisco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Dytiscus marginalis",
+    "pistas": [
+      "Coleóptero grande y ovalado que nada en charcas y sube a la superficie a respirar.",
+      "Cuerpo verde oscuro con un ribete amarillo en el borde; la hembra tiene los élitros acanalados."
+    ],
+    "info": [
+      "Coleóptero de la familia Dytiscidae, los escarabajos acuáticos depredadores.",
+      "De 27-35 mm, cuerpo ovalado verde oscuro con borde amarillo; hembra con élitros estriados.",
+      "Charcas, lagunas y acequias con vegetación de Europa y Asia templada.",
+      "Caza insectos, renacuajos y peces pequeños; la larva también es depredadora y respira por un sifón.",
+      "Otros escarabajos acuáticos son más pequeños y sin el ribete claro tan marcado.",
+      "Vuela de noche para colonizar charcas nuevas y es sensible a la contaminación del agua."
+    ]
+  },
+  {
+    "id": "formica-sanguinea",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/formica-sanguinea-1.webp",
+      "img/formica-sanguinea-2.webp"
+    ],
+    "nombre": "Formica sanguinea",
+    "alternativas": [
+      "Hormiga sanguínea",
+      "Hormiga esclavista"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Formica sanguinea",
+    "pistas": [
+      "Insecto bicolor: cabeza y tórax rojizos y abdomen oscuro, con mandíbulas anchas.",
+      "Asalta nidos de otras especies y se lleva sus crías para que trabajen en la colonia."
+    ],
+    "info": [
+      "Himenóptero de la familia Formicidae.",
+      "Obrera de 6-9 mm, con cabeza y tórax rojizos, abdomen oscuro y mandíbulas grandes.",
+      "Bosques y matorrales templados de Europa y Asia; anida bajo piedras, en tocones o en el suelo.",
+      "Es parásita social: roba pupas de otras hormigas, que luego trabajan en su colonia.",
+      "Otras hormigas rojizas construyen montículos de acículas; esta anida en troncos y secuestra obreras.",
+      "Sus colonias pueden reunir obreras de su especie y de la especie parasitada."
+    ]
+  },
+  {
+    "id": "euphydryas-aurinia",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/euphydryas-aurinia-1.webp",
+      "img/euphydryas-aurinia-2.webp"
+    ],
+    "nombre": "Euphydryas aurinia",
+    "alternativas": [
+      "Doncella de ondas rojas",
+      "Doncella de las turberas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Euphydryas aurinia",
+    "pistas": [
+      "Mariposa anaranjada con una malla tupida de líneas y manchas negras.",
+      "Sus orugas viven en grupo dentro de una telaraña sobre escabiosas, en prados húmedos."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Nymphalinae.",
+      "Alas de 30-45 mm, anaranjadas con malla de líneas y manchas negras y bandas claras en el reverso.",
+      "Prados húmedos y claros con escabiosas; poblaciones fragmentadas en el norte y el este de España.",
+      "Una generación al año; la oruga vive en grupo en una telaraña y come escabiosas y otras herbáceas.",
+      "La doncella de ondas es menor y con dibujo más fino; la del llantén muestra ocelos en el reverso.",
+      "Está protegida por la directiva europea de hábitats y sufre por la pérdida de prados."
+    ]
+  },
+  {
+    "id": "hipparchia-semele",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/hipparchia-semele-1.webp",
+      "img/hipparchia-semele-2.webp"
+    ],
+    "nombre": "Hipparchia semele",
+    "alternativas": [
+      "Sátiro de las rocas",
+      "Pardo de las piedras"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Hipparchia semele",
+    "pistas": [
+      "Lepidóptero de tonos terrosos que se posa en el suelo despejado y casi desaparece por su color.",
+      "Al posarse inclina las alas hacia el sol; el reverso imita la roca y el anverso lleva una banda anaranjada."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Satyrinae.",
+      "Alas de 45-55 mm; anverso pardo con banda anaranjada y ocelos; reverso gris mimético.",
+      "Laderas pedregosas, dunas y brezales de la costa y del interior de Europa occidental.",
+      "Una generación al año, de junio a septiembre; la oruga come gramíneas y la especie inverna como oruga.",
+      "Otros sátiros pardos no tienen la banda anaranjada tan amplia en el anverso.",
+      "Orienta las alas al sol para calentarse y así pasa inadvertida entre las piedras."
+    ]
+  },
+  {
+    "id": "melitaea-cinxia",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/melitaea-cinxia-1.webp",
+      "img/melitaea-cinxia-2.webp"
+    ],
+    "nombre": "Melitaea cinxia",
+    "alternativas": [
+      "Doncella del llantén",
+      "Doncella punteada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Melitaea cinxia",
+    "pistas": [
+      "Lepidóptero anaranjado con una red negra fina y puntos oscuros en el reverso.",
+      "Sus orugas negras con puntos viven en grupo sobre plantas rastreras de prados secos."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Nymphalinae.",
+      "Alas de 30-40 mm, anaranjadas con malla negra y puntos negros en el reverso.",
+      "Prados secos, taludes y claros con llantén; presente en casi toda Europa y en buena parte de España.",
+      "Una o dos generaciones al año; la oruga come llantén y verónica y vive en grupo al principio.",
+      "La doncella de ondas tiene el dibujo más fino; la de las turberas es mayor y más oscura.",
+      "Sus poblaciones son un caso clásico de estudio de extinción y recolonización de hábitats."
+    ]
+  },
+  {
+    "id": "argynnis-paphia",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/argynnis-paphia-1.webp",
+      "img/argynnis-paphia-2.webp"
+    ],
+    "nombre": "Argynnis paphia",
+    "alternativas": [
+      "Nacarada",
+      "Mariposa nacarada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Argynnis paphia",
+    "pistas": [
+      "Lepidóptero grande y anaranjado; el macho tiene las venas oscuras muy marcadas.",
+      "La hembra es más grisácea; las orugas comen violetas en claros de bosque."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, subfamilia Heliconiinae.",
+      "Alas de 55-65 mm; macho anaranjado con venas negras y hembra más grisácea y verdosa.",
+      "Claros, bordes de bosque y zarzales de Europa y Asia templada; sobre todo en el norte y centro peninsular.",
+      "Una generación al año, de junio a septiembre; la oruga come violetas y la especie inverna como oruga.",
+      "Otras nacaradas muestran manchas plateadas netas en el reverso; esta las tiene tenues.",
+      "El macho recorre los claros en vuelo planeado y la hembra pone los huevos cerca de las violetas."
+    ]
+  }
+]

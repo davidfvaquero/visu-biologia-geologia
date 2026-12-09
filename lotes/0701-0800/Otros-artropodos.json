@@ -1,0 +1,125 @@
+[
+  {
+    "id": "munida-rugosa",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/munida-rugosa-1.webp",
+      "img/munida-rugosa-2.webp"
+    ],
+    "nombre": "Munida rugosa",
+    "alternativas": [
+      "Galatea",
+      "Cigala de roca"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Decapoda",
+    "cientifico": "Munida rugosa",
+    "pistas": [
+      "Crustáceo anaranjado de caparazón áspero y pinzas largas y espinosas, con el abdomen recogido.",
+      "Vive en grietas y bajo piedras del fondo, entre 20 y 800 metros de profundidad."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Munididae, emparentado con las cigalas.",
+      "Hasta 10-12 cm; caparazón rugoso anaranjado, pinzas espinosas y cola recogida bajo el cuerpo.",
+      "Fondos de roca y grava del Atlántico nordeste y del Mediterráneo, entre 20 y 800 m.",
+      "Carroñero y depredador oportunista; se esconde en grietas y bajo piedras.",
+      "Galathea tiene el cuerpo más plano y colores más vivos; otras Munida son menores y más profundas.",
+      "Se pesca con arrastre y aparece en lonjas del Cantábrico y de Galicia."
+    ]
+  },
+  {
+    "id": "inachus-dorsettensis",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/inachus-dorsettensis-1.webp",
+      "img/inachus-dorsettensis-2.webp"
+    ],
+    "nombre": "Inachus dorsettensis",
+    "alternativas": [
+      "Cangrejo decorador",
+      "Cangrejo araña"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Decapoda",
+    "cientifico": "Inachus dorsettensis",
+    "pistas": [
+      "Crustáceo de caparazón triangular y patas largas que lleva encima algas y esponjas.",
+      "Se camufla en fondos con algas y se mueve despacio, con las pinzas recogidas."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Inachidae, los cangrejos araña.",
+      "Caparazón triangular de hasta 4 cm, con espinas y patas largas; suele llevar restos adheridos.",
+      "Fondos de arena, fango y algas de 5 a 100 m del Atlántico nordeste y del Mediterráneo.",
+      "Camuflado; come pequeños invertebrados y restos orgánicos.",
+      "Inachus phalangium vive sobre anémonas y es más pálido; Macropodia tiene patas mucho más largas.",
+      "Su caparazón sirve de soporte a algas, hidrozoos y pequeños briozoos que lo ocultan."
+    ]
+  },
+  {
+    "id": "pagurus-pubescens",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/pagurus-pubescens-1.webp",
+      "img/pagurus-pubescens-2.webp"
+    ],
+    "nombre": "Pagurus pubescens",
+    "alternativas": [
+      "Ermitaño peludo",
+      "Cangrejo ermitaño peludo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Decapoda",
+    "cientifico": "Pagurus pubescens",
+    "pistas": [
+      "Crustáceo rojizo y velloso que vive dentro de una concha y saca patas y pinzas.",
+      "Tiene las pinzas desiguales y el abdomen blando y retorcido, adaptado al interior de la concha."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Paguridae, los ermitaños.",
+      "Hasta 3 cm; cuerpo rojizo y peludo, pinzas desiguales y abdomen blando enrollado en espiral.",
+      "Fondos fríos del Atlántico norte, desde el Ártico hasta el golfo de Vizcaya; entre 10 y 300 m.",
+      "Ocupa conchas vacías de gasterópodos y las cambia al crecer; es carroñero y filtrador.",
+      "Pagurus bernhardus es mayor y menos peludo; otros ermitaños viven en aguas más cálidas.",
+      "Puede compartir la concha con anémonas o hidrozoos que lo protegen y aprovechan sus restos."
+    ]
+  },
+  {
+    "id": "mangora-acalypha",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/mangora-acalypha-1.webp",
+      "img/mangora-acalypha-2.webp"
+    ],
+    "nombre": "Mangora acalypha",
+    "alternativas": [
+      "Araña tejedora de las plantas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Mangora acalypha",
+    "pistas": [
+      "Arácnido pequeño con el abdomen amarillento rayado y las patas claras y espinosas.",
+      "Teje telas circulares diminutas entre tallos y hojas de herbazales y jardines."
+    ],
+    "info": [
+      "Arácnido del orden Araneae, familia Araneidae, las arañas tejedoras de tela orbicular.",
+      "De 4-6 mm; abdomen amarillento con manchas y líneas oscuras, cefalotórax claro y patas espinosas.",
+      "Herbazales, setos y jardines del Mediterráneo y de Europa central.",
+      "Teje telas orbiculares pequeñas entre tallos; captura insectos voladores pequeños.",
+      "Otras arañas de jardín son mayores y sin el dibujo rayado del abdomen.",
+      "Es una de las arañas más comunes en plantas bajas y pasa fácilmente inadvertida."
+    ]
+  }
+]

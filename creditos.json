@@ -1079,6 +1079,18 @@
     "enlace": "https://www.inaturalist.org/observations/97243486",
     "url": "https://www.inaturalist.org/observations/97243486"
   },
+  "caprimulgus-ruficollis-1": {
+    "autor": "Slim Alileche",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Engoulevent_%C3%A0_collier_roux.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Engoulevent_%C3%A0_collier_roux.jpg"
+  },
+  "caprimulgus-ruficollis-2": {
+    "autor": "Olivença",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Caprimulgus_ruficollis_-Portugal-8.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Caprimulgus_ruficollis_-Portugal-8.jpg"
+  },
   "capros-aper-1": {
     "autor": "tunicatedreamz",
     "licencia": "CC-BY",
@@ -3735,6 +3747,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg"
   },
+  "lagopus-muta-2": {
+    "autor": "Chme82",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lagopus_muta_(Bernese_Oberland).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lagopus_muta_(Bernese_Oberland).jpg"
+  },
   "lagurus-ovatus-1": {
     "autor": "Fernando Losada Rodríguez",
     "licencia": "CC BY-SA 4.0",
@@ -6025,6 +6043,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG"
   },
+  "sardinella-maderensis-1": {
+    "autor": "Ben Jobson",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/227371325",
+    "url": "https://www.inaturalist.org/observations/227371325"
+  },
+  "sardinella-maderensis-2": {
+    "autor": "tunicatedreamz",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/293536524",
+    "url": "https://www.inaturalist.org/observations/293536524"
+  },
   "saturno-1": {
     "autor": "NASA/JPL-Caltech",
     "licencia": "Dominio público (NASA)",
@@ -6603,6 +6633,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_6.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_6.jpg"
   },
+  "testudo-graeca-1": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Spur-thighed_tortoise_(Testudo_graeca_ibera)_Babadag.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Spur-thighed_tortoise_(Testudo_graeca_ibera)_Babadag.jpg"
+  },
+  "tetrao-urogallus-1": {
+    "autor": "Tero Laakso from Hyvinkää, Finland",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_(mating_display)_(26738644457).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_(mating_display)_(26738644457).jpg"
+  },
+  "tetrao-urogallus-2": {
+    "autor": "Ron Knight from Seaford, East Sussex, United Kingdom",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Western_Capercaillie_(Tetrao_urogallus)_(13667946813).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Western_Capercaillie_(Tetrao_urogallus)_(13667946813).jpg"
+  },
   "tetrax-tetrax-1": {
     "autor": "TRinaud",
     "licencia": "CC BY 4.0",
@@ -6664,16 +6712,16 @@
     "url": "https://science.nasa.gov/resource/the-blue-marble/"
   },
   "timon-lepidus-1": {
-    "autor": "franciscodocampo",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/404806780",
-    "url": "https://www.inaturalist.org/observations/404806780"
+    "autor": "Bernard DUPONT from FRANCE",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jewelled_Lizard_(Timon_lepidus)_female_(found_by_Jean_NICOLAS)_-_Flickr_-_berniedup_(1).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jewelled_Lizard_(Timon_lepidus)_female_(found_by_Jean_NICOLAS)_-_Flickr_-_berniedup_(1).jpg"
   },
   "timon-lepidus-2": {
-    "autor": "euqirneto",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/406002244",
-    "url": "https://www.inaturalist.org/observations/406002244"
+    "autor": "Benny Trapp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Timon_lepidus_Jugendzeichnung_Spanien.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Timon_lepidus_Jugendzeichnung_Spanien.jpg"
   },
   "toba-caliza-1": {
     "autor": "José Saíz Valero",

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ophiura-ophiura",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/ophiura-ophiura-1.webp",
+      "img/ophiura-ophiura-2.webp"
+    ],
+    "nombre": "Ophiura ophiura",
+    "alternativas": [
+      "Ofiura"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Ophiuroidea",
+    "orden": "Ophiurida",
+    "cientifico": "Ophiura ophiura",
+    "pistas": [
+      "Estrella de mar de disco pequeño y cinco brazos delgados y quebradizos, sin ventosas.",
+      "Se entierra en la arena y se desplaza arrastrando los brazos con movimientos serpenteantes."
+    ],
+    "info": [
+      "Equinodermo de la clase Ophiuroidea, familia Ophiuridae.",
+      "Disco central de 2-3 cm y brazos delgados que alcanzan 10-15 cm de envergadura, con placas.",
+      "Arenas y fangos desde la orilla hasta unos 200 m, en el Atlántico nordeste y el Mediterráneo.",
+      "Detritívora y carroñera; se entierra y avanza arrastrando los brazos.",
+      "Ophiothrix tiene los brazos espinosos; esta los tiene lisos y con placas visibles.",
+      "Sus brazos se rompen con facilidad y vuelven a crecer si la atrapa un depredador."
+    ]
+  },
+  {
+    "id": "spatangus-purpureus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/spatangus-purpureus-1.webp",
+      "img/spatangus-purpureus-2.webp"
+    ],
+    "nombre": "Spatangus purpureus",
+    "alternativas": [
+      "Erizo acorazonado",
+      "Erizo de corazón"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Spatangoida",
+    "cientifico": "Spatangus purpureus",
+    "pistas": [
+      "Equinodermo violeta, redondeado y con un surco profundo en un extremo.",
+      "Vive enterrado en arena y grava y deja el esqueleto blanco en las playas al morir."
+    ],
+    "info": [
+      "Equinodermo de la clase Echinoidea, familia Spatangidae; erizo irregular.",
+      "De 5-8 cm, púrpura, con el cuerpo acorazonado, surco anterior marcado y espinas cortas.",
+      "Arenas y gravas de 20 a 400 m del Atlántico y del Mediterráneo.",
+      "Vive enterrado y filtra el sedimento; los podios del surco anterior recogen las partículas.",
+      "Echinocardium cordatum es más ovalado y amarillento; este es más redondeado y violeta.",
+      "Su esqueleto vacío aparece en playas y es muy buscado por los coleccionistas."
+    ]
+  },
+  {
+    "id": "distomus-variolosus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/distomus-variolosus-1.webp",
+      "img/distomus-variolosus-2.webp"
+    ],
+    "nombre": "Distomus variolosus",
+    "alternativas": [
+      "Ascidia variolosa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Stolidobranchia",
+    "cientifico": "Distomus variolosus",
+    "pistas": [
+      "Masa rojiza y translúcida de saquitos blandos pegados a rocas y algas.",
+      "Cada individuo tiene dos aberturas y el conjunto forma una costra globosa de pocos centímetros."
+    ],
+    "info": [
+      "Urocordado de la clase Ascidiacea, familia Styelidae.",
+      "Colonia de 1-2 cm de alto, rojiza y translúcida, formada por zooides globosos con puntos claros.",
+      "Fondos rocosos someros del Atlántico nordeste; bajo piedras y entre algas.",
+      "Cada zooide filtra agua por dos sifones; comparten una túnica común.",
+      "Botryllus forma láminas planas con anillos; esta especie forma masas globosas.",
+      "Los puntos rojizos de la superficie son los sifones de cada individuo de la colonia."
+    ]
+  },
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/branchiostoma-lanceolatum-1.webp"
+    ],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": [
+      "Anfioxo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Amphioxiformes",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido que vive enterrado en la arena y deja ver sus segmentos en V.",
+      "Tiene un cordón flexible en lugar de columna y carece de cráneo, mandíbulas y aletas pares."
+    ],
+    "info": [
+      "Cordado de la clase Cephalochordata, familia Branchiostomidae; no es un pez.",
+      "De 4-6 cm, alargado y translúcido, con notocorda y miómeros en forma de V a lo largo del cuerpo.",
+      "Arenas limpias y someras del Atlántico oriental y del Mediterráneo.",
+      "Filtrador; pasa el día enterrado con la boca fuera y nada rara vez.",
+      "Los peces tienen vértebras, cráneo y aletas pares; este animal carece de todo ello.",
+      "Se considera un modelo de cómo pudo ser el antecesor de los vertebrados."
+    ]
+  }
+]

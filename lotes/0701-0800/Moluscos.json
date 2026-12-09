@@ -1,0 +1,187 @@
+[
+  {
+    "id": "barbatia-barbata",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/barbatia-barbata-1.webp",
+      "img/barbatia-barbata-2.webp"
+    ],
+    "nombre": "Barbatia barbata",
+    "alternativas": [
+      "Arca peluda",
+      "Almeja arca"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Arcida",
+    "cientifico": "Barbatia barbata",
+    "pistas": [
+      "Concha alargada de color pardo cubierta de pelos finos y largos.",
+      "Vive fija con filamentos en grietas y bajo piedras, en fondos rocosos someros."
+    ],
+    "info": [
+      "Bivalvo de la familia Arcidae, las arcas.",
+      "Concha alargada de hasta 8 cm, parda y cubierta de finos pelos; umbo en el centro del borde superior.",
+      "Fondos rocosos y grietas del Mediterráneo y del Atlántico oriental.",
+      "Se fija con el biso en huecos y bajo piedras; filtra el agua para alimentarse.",
+      "Arca noae es mayor y sin pelos; esta es más pequeña y de forma más alargada.",
+      "Los pelos de la concha retienen sedimento y la ayudan a pasar inadvertida."
+    ]
+  },
+  {
+    "id": "flexopecten-glaber",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/flexopecten-glaber-1.webp",
+      "img/flexopecten-glaber-2.webp"
+    ],
+    "nombre": "Flexopecten glaber",
+    "alternativas": [
+      "Vieira lisa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Flexopecten glaber",
+    "pistas": [
+      "Concha ovalada de pocas costillas finas y color variable, casi tan larga como alta.",
+      "Bivalvo libre que nada abriendo y cerrando las valvas y aparece en la arena tras los temporales."
+    ],
+    "info": [
+      "Bivalvo de la familia Pectinidae, las vieiras y volandeiras.",
+      "Concha de 4-6 cm, ovalada, con 20-25 costillas finas y color variable; valvas casi iguales.",
+      "Fondos de arena y fango del Mediterráneo y del Atlántico oriental, hasta unos 200 m.",
+      "Bivalvo libre que nada abriendo y cerrando las valvas; se alimenta filtrando agua.",
+      "Pecten maximus es mayor y con orejuelas desiguales; esta es más pequeña y de costillas finas.",
+      "Sus conchas vacías aparecen con frecuencia en playas y fondos someros."
+    ]
+  },
+  {
+    "id": "glycymeris-pilosa",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/glycymeris-pilosa-1.webp",
+      "img/glycymeris-pilosa-2.webp"
+    ],
+    "nombre": "Glycymeris pilosa",
+    "alternativas": [
+      "Almeja peluda"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Arcida",
+    "cientifico": "Glycymeris pilosa",
+    "pistas": [
+      "Concha redondeada con costillas finas y un tapiz de pelos cortos y apretados.",
+      "Bivalvo enterrado en arena y fango costero; sus valvas salen a veces en la orilla."
+    ],
+    "info": [
+      "Bivalvo de la familia Glycymerididae.",
+      "Concha redondeada de 4-6 cm, con costillas finas y densos pelos cortos; interior blanco con borde dentado.",
+      "Arenas y fangos costeros del Mediterráneo y del Atlántico oriental.",
+      "Filtradora, enterrada a poca profundidad; puede vivir muchos años.",
+      "Glycymeris glycymeris no tiene pelos y es más lisa; esta es menor y peluda.",
+      "Sus valvas aparecen con frecuencia en playas y fondos someros."
+    ]
+  },
+  {
+    "id": "limaria-hians",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/limaria-hians-1.webp",
+      "img/limaria-hians-2.webp"
+    ],
+    "nombre": "Limaria hians",
+    "alternativas": [
+      "Almeja lima"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Limida",
+    "cientifico": "Limaria hians",
+    "pistas": [
+      "Concha blanca y frágil con costillas radiales y una escotadura junto al extremo puntiagudo.",
+      "Construye nidos de filamentos entre piedras y nada batiendo las valvas; su manto es anaranjado."
+    ],
+    "info": [
+      "Bivalvo de la familia Limidae, las almejas lima.",
+      "Concha de 2-3 cm, blanca y frágil, con costillas radiales; el manto tiene tentáculos naranjas.",
+      "Fondos de grava y cascajo del Atlántico y del Mediterráneo, en aguas someras.",
+      "Nada batiendo las valvas y vive en nidos de filamentos de biso entre piedras.",
+      "Lima lima es mayor y con costillas escamosas; esta es más pequeña y de superficie lisa.",
+      "Sus nidos de filamentos forman masas que sirven de refugio a otros invertebrados."
+    ]
+  },
+  {
+    "id": "pododesmus-patelliformis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/pododesmus-patelliformis-1.webp",
+      "img/pododesmus-patelliformis-2.webp"
+    ],
+    "nombre": "Pododesmus patelliformis",
+    "alternativas": [
+      "Monia patelliformis",
+      "Ostra falsa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Pododesmus patelliformis",
+    "pistas": [
+      "Concha fina y translúcida de forma irregular, pegada a conchas viejas y piedras.",
+      "Se fija por un pie calcificado que deja una marca en forma de ojal en la valva."
+    ],
+    "info": [
+      "Bivalvo de la familia Anomiidae, las ostras falsas.",
+      "Concha de 2-4 cm, fina, redondeada e irregular, de color variable; vive cementada al sustrato.",
+      "Fondos someros del Atlántico nordeste y del Mediterráneo, a menudo sobre otras valvas.",
+      "Filtradora; se fija con un pie calcificado y vive adherida a conchas o rocas.",
+      "Anomia ephippium es mayor y de colores más vivos; esta es más pequeña y redondeada.",
+      "La marca de fijación tiene forma de ojal y delata su presencia en conchas vacías."
+    ]
+  },
+  {
+    "id": "neptunea-contraria",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/neptunea-contraria-1.webp"
+    ],
+    "nombre": "Neptunea contraria",
+    "alternativas": [
+      "Caracol zurdo",
+      "Buccino zurdo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Neogastropoda",
+    "cientifico": "Neptunea contraria",
+    "pistas": [
+      "Gasterópodo marino de concha crema y gruesa que gira al revés que casi todos los demás.",
+      "Vive en fondos de fango profundos y se alimenta de bivalvos y de restos."
+    ],
+    "info": [
+      "Gasterópodo de la familia Buccinidae.",
+      "Concha de 6-10 cm, gruesa y de color crema, con la espira enrollada hacia la izquierda.",
+      "Fondos de fango del Atlántico nordeste y del Mediterráneo occidental, entre 50 y 1000 m.",
+      "Depredador y carroñero; abre o perfora bivalvos y consume restos.",
+      "Casi todos los caracoles giran a la derecha; esta especie es de las pocas con la concha sinistra.",
+      "Su nombre alude precisamente a ese giro contrario al habitual."
+    ]
+  }
+]
