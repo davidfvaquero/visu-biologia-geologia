@@ -1,0 +1,138 @@
+[
+  {
+    "id": "lissotriton-vulgaris",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/lissotriton-vulgaris-1.webp",
+      "img/lissotriton-vulgaris-2.webp",
+      "img/lissotriton-vulgaris-3.webp"
+    ],
+    "nombre": "Lissotriton vulgaris",
+    "alternativas": [
+      "Tritón puntuado",
+      "Triturus vulgaris"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Salamandridae",
+    "cientifico": "Lissotriton vulgaris",
+    "pistas": [
+      "Anfibio pequeño de piel lisa; en celo el macho luce cresta ondulada en el dorso.",
+      "Vive en charcas y acequias y sale de noche a cazar insectos."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae.",
+      "Pequeño (7-11 cm), de piel lisa y parda; en celo el macho muestra cresta ondulada y manchas.",
+      "Charcas, acequias y estanques de Europa; en España, en el norte (País Vasco, Navarra, Aragón y Cataluña).",
+      "Se reproduce en primavera; la hembra enrolla los huevos en hojas; los adultos cazan de noche.",
+      "El tritón ibérico y el alpino se distinguen por tamaño y dibujo; el gallipato no tiene cresta.",
+      "Es el urodelo más abundante de Europa y tolera aguas algo contaminadas."
+    ]
+  },
+  {
+    "id": "rhinechis-scalaris",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/rhinechis-scalaris-1.webp",
+      "img/rhinechis-scalaris-2.webp",
+      "img/rhinechis-scalaris-3.webp"
+    ],
+    "nombre": "Rhinechis scalaris",
+    "alternativas": [
+      "Culebra de escalera",
+      "Elaphe scalaris"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Colubridae",
+    "cientifico": "Rhinechis scalaris",
+    "pistas": [
+      "Serpiente robusta con dos líneas oscuras paralelas y travesaños claros en el dorso.",
+      "Los jóvenes tienen un dibujo geométrico muy marcado; es inofensiva."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Colubridae.",
+      "Cuerpo robusto de hasta 1,5 m; dos líneas oscuras paralelas con travesaños claros; juveniles más rayados.",
+      "Matorrales y bosques secos de la Península Ibérica y el sur de Francia.",
+      "Come roedores, aves y lagartos; no es venenosa.",
+      "La culebra bastarda es mayor y verdosa; la de herradura lleva un dibujo en forma de herradura.",
+      "Es endémica de la Península Ibérica y el sur de Francia."
+    ]
+  },
+  {
+    "id": "vipera-berus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/vipera-berus-1.webp",
+      "img/vipera-berus-2.webp",
+      "img/vipera-berus-3.webp"
+    ],
+    "nombre": "Vipera berus",
+    "alternativas": [
+      "Víbora común",
+      "Víbora europea"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Viperidae",
+    "cientifico": "Vipera berus",
+    "pistas": [
+      "Serpiente de cuerpo grueso con una banda oscura en zigzag a lo largo del dorso.",
+      "Pupila vertical y cabeza más ancha que el cuello; vive en zonas frescas de montaña."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Viperidae.",
+      "Cuerpo grueso de 50-70 cm con banda oscura en zigzag; cabeza más ancha que el cuello y pupila vertical.",
+      "Zonas frescas y húmedas de Eurasia; en España, en la Cordillera Cantábrica y los Pirineos.",
+      "Vivípara; come roedores, lagartijas y anfibios; muerde si se la molesta.",
+      "La víbora de Seoane y la hocicuda tienen otros dibujos; las culebras tienen pupila redonda.",
+      "Su veneno es peligroso pero rara vez mortal; está protegida en España."
+    ]
+  },
+  {
+    "id": "psammodromus-algirus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/psammodromus-algirus-1.webp",
+      "img/psammodromus-algirus-2.webp"
+    ],
+    "nombre": "Psammodromus algirus",
+    "alternativas": [
+      "Lagartija colilarga"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Lacertidae",
+    "cientifico": "Psammodromus algirus",
+    "pistas": [
+      "Reptil esbelto con una cola que mide casi el doble que el tronco.",
+      "Dorso pardo con dos líneas claras y ocelos azulados en los costados."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae.",
+      "Esbelto, 20-30 cm con la cola; pardo con dos líneas claras y ocelos azulados en los costados.",
+      "Matorral mediterráneo de la Península Ibérica, el sur de Francia y el norte de África.",
+      "Come insectos y arañas; activo de día; pone de 2 a 6 huevos.",
+      "La lagartija colirroja tiene la cola rojiza; el lagarto verdinegro es mayor y verde.",
+      "Su cola larga le ayuda a equilibrarse entre ramas; es muy común en encinares y jarales."
+    ]
+  }
+]

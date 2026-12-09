@@ -1,0 +1,105 @@
+[
+  {
+    "id": "mustela-erminea",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/mustela-erminea-1.webp",
+      "img/mustela-erminea-2.webp",
+      "img/mustela-erminea-3.webp"
+    ],
+    "nombre": "Mustela erminea",
+    "alternativas": [
+      "Armiño"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Mustelidae",
+    "cientifico": "Mustela erminea",
+    "pistas": [
+      "Carnívoro pequeño y alargado, pardo arriba y blanco abajo, con la punta de la cola negra.",
+      "Caza ratones y topillos entre rocas y matorrales; en invierno puede blanquear."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae.",
+      "Cuerpo alargado y delgado de 17-32 cm; pelo pardo arriba y blanco abajo, cola corta con punta negra.",
+      "Bosques, prados y roquedos de Eurasia y Norteamérica; en España, en la Cordillera Cantábrica y los Pirineos.",
+      "Caza ratones, topillos y aves; activo de día y de noche; una camada al año.",
+      "La comadreja es menor y no tiene la punta de la cola negra; en el norte el pelaje invernal es blanco.",
+      "Su piel blanca de invierno se usó en la indumentaria real; no está amenazado."
+    ]
+  },
+  {
+    "id": "otaria-flavescens",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/otaria-flavescens-1.webp",
+      "img/otaria-flavescens-2.webp",
+      "img/otaria-flavescens-3.webp"
+    ],
+    "nombre": "Otaria flavescens",
+    "alternativas": [
+      "Otaria byronia",
+      "Lobo marino sudamericano"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Otariidae",
+    "cientifico": "Otaria flavescens",
+    "pistas": [
+      "Macho enorme con melena y cuello grueso; las hembras son bastante menores.",
+      "Se reproduce en colonias sobre playas y rocas del extremo austral del continente americano."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Otariidae, los fócidos con orejas.",
+      "Macho de hasta 2,7 m y 350 kg, con melena y frente abultada; hembra menor y más clara.",
+      "Costas de Sudamérica, del Perú a Brasil y las Malvinas; forma colonias en playas y rocas.",
+      "Come peces, calamares y crustáceos; el macho defiende un grupo de hembras.",
+      "El león marino de California es más pequeño y de hocico puntiagudo; el elefante marino no tiene orejas.",
+      "Fue muy explotado por su piel y su grasa; hoy está protegido en la mayoría de países."
+    ]
+  },
+  {
+    "id": "lemur-catta",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/lemur-catta-1.webp",
+      "img/lemur-catta-2.webp",
+      "img/lemur-catta-3.webp"
+    ],
+    "nombre": "Lemur catta",
+    "alternativas": [
+      "Lémur de cola anillada"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Lemuridae",
+    "cientifico": "Lemur catta",
+    "pistas": [
+      "Primate gris con antifaz oscuro y una larga extremidad trasera a rayas blancas y negras.",
+      "Vive en grupos en el sur de Madagascar y se asolea sentado con las patas abiertas."
+    ],
+    "info": [
+      "Mamífero primate de la familia Lemuridae.",
+      "Cuerpo de 39-46 cm y cola de 56-63 cm con 13 a 15 anillos blancos y negros; cara blanca con antifaz.",
+      "Matorrales secos y bosques de galería del sur de Madagascar.",
+      "Come frutos, hojas y flores; vive en grupos de hasta 25 individuos dominados por hembras.",
+      "Los demás lémures no tienen la cola anillada; el lémur rufo es rojizo.",
+      "Está en peligro por la pérdida de hábitat y la caza; es el lémur más conocido."
+    ]
+  }
+]

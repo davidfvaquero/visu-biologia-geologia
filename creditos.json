@@ -383,6 +383,24 @@
     "enlace": "https://www.inaturalist.org/photos/382277341",
     "url": "https://www.inaturalist.org/photos/382277341"
   },
+  "apus-pallidus-1": {
+    "autor": "Mourad Harzallah",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/291724360",
+    "url": "https://www.inaturalist.org/photos/291724360"
+  },
+  "apus-pallidus-2": {
+    "autor": "Hobbyfotowiki",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pallid_swift_(Apus_pallidus).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pallid_swift_(Apus_pallidus).jpg"
+  },
+  "apus-pallidus-3": {
+    "autor": "TRinaud",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pallid_swift_(Apus_pallidus)_2022.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pallid_swift_(Apus_pallidus)_2022.jpg"
+  },
   "aquila-adalberti-3": {
     "autor": "antoterryn",
     "licencia": "CC BY",
@@ -1466,6 +1484,24 @@
     "enlace": "https://www.inaturalist.org/photos/488754083",
     "url": "https://www.inaturalist.org/photos/488754083"
   },
+  "circus-pygargus-1": {
+    "autor": "Jac. Janssen",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Circus_pygargus_(33541975444).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Circus_pygargus_(33541975444).jpg"
+  },
+  "circus-pygargus-2": {
+    "autor": "Rohitjahnavi",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Montagu%27s_Harrier_Male_(Circus_pygargus)_at_Velavadar_National_Park,_Gujarat,_India_DSCN7503_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Montagu%27s_Harrier_Male_(Circus_pygargus)_at_Velavadar_National_Park,_Gujarat,_India_DSCN7503_01.jpg"
+  },
+  "circus-pygargus-3": {
+    "autor": "Francesco Veronesi",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Montagu%27s_harrier_(Circus_pygargus).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Montagu%27s_harrier_(Circus_pygargus).jpg"
+  },
   "cistus-ladanifer-1": {
     "autor": "Alvesgaspar",
     "licencia": "CC BY-SA 4.0",
@@ -1603,6 +1639,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/396417471",
     "url": "https://www.inaturalist.org/photos/396417471"
+  },
+  "columba-oenas-1": {
+    "autor": "MPF",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2019-03-17_Columba_oenas,_Jesmond_Dene_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2019-03-17_Columba_oenas,_Jesmond_Dene_1.jpg"
+  },
+  "columba-oenas-2": {
+    "autor": "MPF",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2019-03-17_Columba_oenas,_Jesmond_Dene_4.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2019-03-17_Columba_oenas,_Jesmond_Dene_4.jpg"
+  },
+  "columba-oenas-3": {
+    "autor": "MPF",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2025-03-24_Columba_oenas,_Jesmond_Dene_5.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2025-03-24_Columba_oenas,_Jesmond_Dene_5.jpg"
   },
   "columba-palumbus-2": {
     "autor": "tragelaph",
@@ -2578,6 +2632,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_with_autumn_leaf_color_in_Biosph%C3%A4renreservat_Rh%C3%B6n_-_Still.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_with_autumn_leaf_color_in_Biosph%C3%A4renreservat_Rh%C3%B6n_-_Still.jpg"
   },
+  "falco-naumanni-1": {
+    "autor": "Griha Hasanov",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Falco_naumanni_137877081.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Falco_naumanni_137877081.jpg"
+  },
+  "falco-naumanni-2": {
+    "autor": "fabca121",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Falco_naumanni_154137489.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Falco_naumanni_154137489.jpg"
+  },
+  "falco-naumanni-3": {
+    "autor": "Bernard DUPONT",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lesser_Kestrel_(Falco_naumanni)_couple_(12819743614).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lesser_Kestrel_(Falco_naumanni)_couple_(12819743614).jpg"
+  },
   "falco-peregrinus-1": {
     "autor": "Brooke J.",
     "licencia": "CC BY",
@@ -2589,6 +2661,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/418960662",
     "url": "https://www.inaturalist.org/observations/418960662"
+  },
+  "falco-subbuteo-1": {
+    "autor": "Pierre-Marie Epiney",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Faucon_hobereau_Falco_subbuteo_-_Eurasian_Hobby_DSC_3391_(53215089673).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Faucon_hobereau_Falco_subbuteo_-_Eurasian_Hobby_DSC_3391_(53215089673).jpg"
+  },
+  "falco-subbuteo-2": {
+    "autor": "no rights reserved",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/photos/91148903",
+    "url": "https://www.inaturalist.org/photos/91148903"
+  },
+  "falco-subbuteo-3": {
+    "autor": "Bernard DUPONT",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Eurasian_Hobby_(Falco_subbuteo)_-_Flickr_-_berniedup.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Hobby_(Falco_subbuteo)_-_Flickr_-_berniedup.jpg"
   },
   "falco-tinnunculus-1": {
     "autor": "Andreas Trepte",
@@ -2801,6 +2891,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_mediterraneus_160062018.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_mediterraneus_160062018.jpg",
     "titulo_origen": "File:Gaidropsarus mediterraneus 160062018.jpg"
+  },
+  "gaidropsarus-vulgaris-1": {
+    "autor": "Julien Renoult",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/46646448",
+    "url": "https://www.inaturalist.org/photos/46646448"
+  },
+  "gaidropsarus-vulgaris-2": {
+    "autor": "jujurenoult",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_vulgaris_photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_vulgaris_photo.jpg"
   },
   "galathea-squamifera-1": {
     "autor": "desconocido",
@@ -3277,6 +3379,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Hexagonaria_percarinata_(fossil_coral)_(Traverse_Group,_Middle_Devonian;_Michigan,_USA)_1_(41494451384).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hexagonaria_percarinata_(fossil_coral)_(Traverse_Group,_Middle_Devonian;_Michigan,_USA)_1_(41494451384).jpg"
   },
+  "hieraaetus-pennatus-1": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/249356222",
+    "url": "https://www.inaturalist.org/photos/249356222"
+  },
+  "hieraaetus-pennatus-2": {
+    "autor": "Dr. Raju Kasambe",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Booted_Eagle_Hieraaetus_pennatus_by_Dr._Raju_Kasambe_DSCN2245_(1).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Booted_Eagle_Hieraaetus_pennatus_by_Dr._Raju_Kasambe_DSCN2245_(1).jpg"
+  },
+  "hieraaetus-pennatus-3": {
+    "autor": "Derek Keats",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Booted_eagle,_Hieraaetus_pennatus,_at_Kgalagadi_001_(32334023978).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Booted_eagle,_Hieraaetus_pennatus,_at_Kgalagadi_001_(32334023978).jpg"
+  },
   "hierro-1": {
     "autor": "Darla Sondrol",
     "licencia": "CC0",
@@ -3573,6 +3693,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg"
   },
+  "lemur-catta-1": {
+    "autor": "William Stephens",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lemur_catta_64427709.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lemur_catta_64427709.jpg"
+  },
+  "lemur-catta-2": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta)_Vakona.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ring-tailed_lemur_(Lemur_catta)_Vakona.jpg"
+  },
+  "lemur-catta-3": {
+    "autor": "Francesco Veronesi",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lemur_Catta_-_Anja_Reserve_-_Madagascar_MG_1611_(15286231925).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lemur_Catta_-_Anja_Reserve_-_Madagascar_MG_1611_(15286231925).jpg"
+  },
   "lepidolita-1": {
     "autor": "Zbynek Burival",
     "licencia": "CC BY-SA 4.0",
@@ -3700,18 +3838,22 @@
     "url": "https://www.inaturalist.org/observations/306081223"
   },
   "lissotriton-vulgaris-1": {
-    "autor": "Bernhard Kletzenbauer",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Bingenheimer_Ried_Teichmolch-04_2018-10-07.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Bingenheimer_Ried_Teichmolch-04_2018-10-07.jpg",
-    "titulo_origen": "File:Bingenheimer Ried Teichmolch-04 2018-10-07.jpg"
+    "autor": "Donald Hobern",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lissotriton_vulgaris_(28278968974).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lissotriton_vulgaris_(28278968974).jpg"
   },
   "lissotriton-vulgaris-2": {
-    "autor": "Ian Kirk from Broadstone, Dorset, UK",
+    "autor": "gailhampshire",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Common_Newt_-_Triturus_vulgaris_(8475532697).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Common_Newt_-_Triturus_vulgaris_(8475532697).jpg",
-    "titulo_origen": "File:Common Newt - Triturus vulgaris (8475532697).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Male_Smooth_newt._Lissotriton_vulgaris_(32465317284).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Male_Smooth_newt._Lissotriton_vulgaris_(32465317284).jpg"
+  },
+  "lissotriton-vulgaris-3": {
+    "autor": "Pieter Delicaat",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lissotriton_vulgaris_in_Kalkar_PM170629_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lissotriton_vulgaris_in_Kalkar_PM170629_01.jpg"
   },
   "lithobius-forficatus-1": {
     "autor": "alexis_orion",
@@ -4285,6 +4427,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Musc_est_long_400.JPG"
   },
+  "mustela-erminea-1": {
+    "autor": "Donsky",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/548864147",
+    "url": "https://www.inaturalist.org/photos/548864147"
+  },
+  "mustela-erminea-2": {
+    "autor": "Donsky",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/548864232",
+    "url": "https://www.inaturalist.org/photos/548864232"
+  },
+  "mustela-erminea-3": {
+    "autor": "Donsky",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/548864312",
+    "url": "https://www.inaturalist.org/photos/548864312"
+  },
   "mustela-nivalis-1": {
     "autor": "Emad Tahaei",
     "licencia": "CC BY",
@@ -4626,6 +4786,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/416507920",
     "url": "https://www.inaturalist.org/observations/416507920"
+  },
+  "otaria-flavescens-1": {
+    "autor": "Killy Ridols",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8_(1).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8_(1).jpg"
+  },
+  "otaria-flavescens-2": {
+    "autor": "Killy Ridols",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8_(2).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8_(2).jpg"
+  },
+  "otaria-flavescens-3": {
+    "autor": "Killy Ridols",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Otaria_flavescens_-Patagonia-8.jpg"
   },
   "otolitos-1": {
     "autor": "Gunther Tschuch",
@@ -5169,6 +5347,12 @@
     "url": "https://commons.wikimedia.org/wiki/File:Lieu_jaune_(Pollachius_pollachius)_(Ifremer_00575-68677).jpg",
     "titulo_origen": "File:Lieu jaune (Pollachius pollachius) (Ifremer 00575-68677).jpg"
   },
+  "pollachius-virens-1": {
+    "autor": "Dag Endresen",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pollachius_virens_301554418_(cropped).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pollachius_virens_301554418_(cropped).jpg"
+  },
   "polybius-depurator-1": {
     "autor": "Bernard Picton",
     "licencia": "CC BY",
@@ -5265,6 +5449,18 @@
     "enlace": "https://www.inaturalist.org/observations/367920873",
     "url": "https://www.inaturalist.org/observations/367920873"
   },
+  "psammodromus-algirus-1": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/502698929",
+    "url": "https://www.inaturalist.org/photos/502698929"
+  },
+  "psammodromus-algirus-2": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/502251770",
+    "url": "https://www.inaturalist.org/photos/502251770"
+  },
   "pseudotsuga-menziesii-1": {
     "autor": "nolepi",
     "licencia": "CC BY",
@@ -5288,6 +5484,24 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Pteria_hirundo_(Linnaeus,_1758).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pteria_hirundo_(Linnaeus,_1758).jpg"
+  },
+  "ptyonoprogne-rupestris-1": {
+    "autor": "Pierre-Marie Epiney",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:DSC_1560_Hirondelle_de_rochers_Ptyonoprogne_rupestris_(50009184073).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC_1560_Hirondelle_de_rochers_Ptyonoprogne_rupestris_(50009184073).jpg"
+  },
+  "ptyonoprogne-rupestris-2": {
+    "autor": "Andrea Battisti",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/347459028",
+    "url": "https://www.inaturalist.org/photos/347459028"
+  },
+  "ptyonoprogne-rupestris-3": {
+    "autor": "Martien Brand",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ptyonoprogne_rupestris_-Europe-8.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ptyonoprogne_rupestris_-Europe-8.jpg"
   },
   "pudinga-1": {
     "autor": "James St. John",
@@ -5385,6 +5599,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Root_Quercus_(36248754875).jpg"
   },
+  "raniceps-raninus-1": {
+    "autor": "Viktor V. Grøtan",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/10138648",
+    "url": "https://www.inaturalist.org/photos/10138648"
+  },
   "rasa-mareal-1": {
     "autor": "Karen8543 at en.wikipedia",
     "licencia": "CC BY-SA 3.0",
@@ -5421,6 +5641,24 @@
     "enlace": "https://www.inaturalist.org/observations/418961434",
     "url": "https://www.inaturalist.org/observations/418961434"
   },
+  "rhinechis-scalaris-1": {
+    "autor": "Benny Trapp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Rhinechis_scalaris_Jugendzeichnung_Portugal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Rhinechis_scalaris_Jugendzeichnung_Portugal.jpg"
+  },
+  "rhinechis-scalaris-2": {
+    "autor": "Benny Trapp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Rhinechis_scalaris_Portugal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Rhinechis_scalaris_Portugal.jpg"
+  },
+  "rhinechis-scalaris-3": {
+    "autor": "Bernard DUPONT",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ladder_Snake_(Rhinechis_scalaris)_(35986056770).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ladder_Snake_(Rhinechis_scalaris)_(35986056770).jpg"
+  },
   "rhizocarpon-geographicum-1": {
     "autor": "Christopher Stephens",
     "licencia": "CC BY-SA 4.0",
@@ -5438,6 +5676,24 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Rhynchonella_sp.4_-_Jurasico.JPG"
+  },
+  "riparia-riparia-1": {
+    "autor": "Rolf Tuinstra",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:20170531_-_06.03_Oeverzwaluw_(Riparia_riparia)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:20170531_-_06.03_Oeverzwaluw_(Riparia_riparia)_1.jpg"
+  },
+  "riparia-riparia-2": {
+    "autor": "Mykola Swarnyk",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Riparia_riparia_Tommy_Thompson_Park_Toronto.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Riparia_riparia_Tommy_Thompson_Park_Toronto.jpg"
+  },
+  "riparia-riparia-3": {
+    "autor": "Rolf Tuinstra",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:20170531_-_06.06_Oeverzwaluw_(Riparia_riparia)_3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:20170531_-_06.06_Oeverzwaluw_(Riparia_riparia)_3.jpg"
   },
   "rosalia-alpina-1": {
     "autor": "IvanHabiprot",
@@ -5546,6 +5802,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG"
+  },
+  "sardinella-aurita-1": {
+    "autor": "Mário de Pinto Balsemão",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/644387117",
+    "url": "https://www.inaturalist.org/photos/644387117"
+  },
+  "sardinella-aurita-2": {
+    "autor": "Karim Haddad",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/59299767",
+    "url": "https://www.inaturalist.org/photos/59299767"
   },
   "saturno-1": {
     "autor": "NASA/JPL-Caltech",
@@ -5874,16 +6142,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg"
   },
   "sprattus-sprattus-1": {
-    "autor": "chrise",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/413461652",
-    "url": "https://www.inaturalist.org/observations/413461652"
+    "autor": "no rights reserved",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/photos/2730150",
+    "url": "https://www.inaturalist.org/photos/2730150"
   },
   "sprattus-sprattus-2": {
-    "autor": "geoffmorgan",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/386012732",
-    "url": "https://www.inaturalist.org/observations/386012732"
+    "autor": "Ecomare/Oscar Bos",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ecomare_-_sprot_(sprot-4461-ogb).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ecomare_-_sprot_(sprot-4461-ogb).jpg"
   },
   "squilla-mantis-1": {
     "autor": "desconocido",
@@ -5944,6 +6212,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/614430450",
     "url": "https://www.inaturalist.org/photos/614430450"
+  },
+  "streptopelia-turtur-1": {
+    "autor": "MPF",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2015-05-21_Streptopelia_turtur,_Sutton_Bank,_Yorkshire_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2015-05-21_Streptopelia_turtur,_Sutton_Bank,_Yorkshire_01.jpg"
+  },
+  "streptopelia-turtur-2": {
+    "autor": "Andrej Chudy",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hrdlička_polná_(Streptopelia_turtur).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hrdlička_polná_(Streptopelia_turtur).jpg"
+  },
+  "streptopelia-turtur-3": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Turtle_Dove_(Streptopelia_turtur)_Otmoor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Turtle_Dove_(Streptopelia_turtur)_Otmoor.jpg"
   },
   "sycon-ciliatum-1": {
     "autor": "Rebekah Bajkó",
@@ -6017,6 +6303,18 @@
     "enlace": "https://www.inaturalist.org/observations/418949300",
     "url": "https://www.inaturalist.org/observations/418949300"
   },
+  "taurulus-bubalis-1": {
+    "autor": "Tylwyth Eldar",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Grand_Aquarium_Saint-Malo_-_Taurulus_bubalis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Aquarium_Saint-Malo_-_Taurulus_bubalis.jpg"
+  },
+  "taurulus-bubalis-2": {
+    "autor": "Yashca",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Long_Spined_Scorpion_Fish.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Long_Spined_Scorpion_Fish.jpg"
+  },
   "taxus-baccata-1": {
     "autor": "sylvainm_53",
     "licencia": "CC BY",
@@ -6076,6 +6374,24 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Terebratula_maugerii_Boni,_1933.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Terebratula_maugerii_Boni,_1933.JPG"
+  },
+  "tetrax-tetrax-1": {
+    "autor": "TRinaud",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Little_bustard_(Tetrax_tetrax)_2016.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Little_bustard_(Tetrax_tetrax)_2016.jpg"
+  },
+  "tetrax-tetrax-2": {
+    "autor": "Francesco Veronesi",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tetrax_tetrax,_Castuera,_Estremadura,_Spain_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tetrax_tetrax,_Castuera,_Estremadura,_Spain_1.jpg"
+  },
+  "tetrax-tetrax-3": {
+    "autor": "Francesco Veronesi",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tetrax_tetrax,_Castuera,_Estremadura,_Spain_3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tetrax_tetrax,_Castuera,_Estremadura,_Spain_3.jpg"
   },
   "thaumetopoea-pityocampa-1": {
     "autor": "Fernando Losada Rodríguez",
@@ -6454,6 +6770,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/386535076",
     "url": "https://www.inaturalist.org/photos/386535076"
+  },
+  "vipera-berus-1": {
+    "autor": "Benny Trapp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Vipera_berus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Vipera_berus.jpg"
+  },
+  "vipera-berus-2": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Common_European_viper_(Vipera_berus)_female_Pieniny_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Common_European_viper_(Vipera_berus)_female_Pieniny_2.jpg"
+  },
+  "vipera-berus-3": {
+    "autor": "Guntram Deichsel",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Kreuzotter_Vipera_berus_weibl_Dornacher_Ried_Bad-Wuertt_2011.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kreuzotter_Vipera_berus_weibl_Dornacher_Ried_Bad-Wuertt_2011.jpg"
   },
   "vipera-latastei-1": {
     "autor": "Marco Sommer",

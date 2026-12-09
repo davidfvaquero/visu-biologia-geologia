@@ -1,0 +1,196 @@
+[
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/pollachius-virens-1.webp"
+    ],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Abadejo",
+      "Carbonero",
+      "Saithe"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "Pez alargado de dorso verde oliva y vientre claro, con tres aletas dorsales.",
+      "Nada en cardúmenes en aguas frías del norte; su mandíbula inferior sobresale."
+    ],
+    "info": [
+      "Pez gadiforme de la familia Gadidae, emparentado con el bacalao y la merluza.",
+      "Cuerpo alargado, dorso verde oliva y vientre claro, mandíbula inferior prominente; tres aletas dorsales y dos anales.",
+      "Atlántico norte, desde el Cantábrico hasta el Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+      "De joven come plancton y después peces; realiza migraciones y desova en aguas profundas.",
+      "El bacalao tiene una barbilla en la mandíbula y este pez no; su pariente del sur tiene la mandíbula inferior corta.",
+      "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como abadejo o carbonero."
+    ]
+  },
+  {
+    "id": "taurulus-bubalis",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/taurulus-bubalis-1.webp",
+      "img/taurulus-bubalis-2.webp"
+    ],
+    "nombre": "Taurulus bubalis",
+    "alternativas": [
+      "Escórpano",
+      "Cavilat",
+      "Cottus bubalis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Taurulus bubalis",
+    "pistas": [
+      "Pez rechoncho de cabeza grande y espinosa, con cirros y aletas pectorales muy amplias.",
+      "Aguanta fuera del agua en charcos de marea si mantiene húmedas las branquias."
+    ],
+    "info": [
+      "Pez escorpeniforme de la familia Cottidae; antes se llamaba Cottus bubalis.",
+      "Cabeza grande con espinas y cirros, cuerpo rechoncho y color variable; aletas pectorales muy amplias.",
+      "Charcos de marea y fondos someros rocosos del Atlántico nordeste y el Mediterráneo, hasta unos 30 m.",
+      "Depredador de pequeños crustáceos y peces; permanece quieto y camuflado entre algas; desova en invierno y primavera.",
+      "Los escórpanos del género Scorpaena tienen espinas venenosas y el cuerpo más alto; esta especie no es venenosa.",
+      "Soporta bien la bajamar y puede respirar fuera del agua mientras las branquias sigan húmedas."
+    ]
+  },
+  {
+    "id": "sardinella-aurita",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/sardinella-aurita-1.webp",
+      "img/sardinella-aurita-2.webp"
+    ],
+    "nombre": "Sardinella aurita",
+    "alternativas": [
+      "Alacha",
+      "Sardinela",
+      "Sardinella"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sardinella aurita",
+    "pistas": [
+      "Pez plateado y esbelto que forma cardúmenes en aguas costeras cálidas.",
+      "Tiene una mancha dorada detrás de la cabeza y una línea lateral marcada."
+    ],
+    "info": [
+      "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
+      "Cuerpo esbelto y plateado, con una mancha dorada detrás del opérculo y línea lateral visible; aleta dorsal corta.",
+      "Aguas costeras cálidas del Atlántico oriental y el Mediterráneo; forma cardúmenes cerca de la superficie.",
+      "Planctófaga; desova en verano; vive pocos años y crece rápido.",
+      "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
+      "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
+    ]
+  },
+  {
+    "id": "sprattus-sprattus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/sprattus-sprattus-1.webp",
+      "img/sprattus-sprattus-2.webp"
+    ],
+    "nombre": "Sprattus sprattus",
+    "alternativas": [
+      "Espadín",
+      "Llapó",
+      "Esprot"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeidae",
+    "cientifico": "Sprattus sprattus",
+    "pistas": [
+      "Pez plateado y pequeño, fusiforme, con una quilla de escamas en el vientre.",
+      "Forma cardúmenes enormes cerca de la costa y alimenta a aves y peces."
+    ],
+    "info": [
+      "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina y el arenque.",
+      "Cuerpo fusiforme y plateado de 10-15 cm, boca pequeña y quilla de escudos en el vientre.",
+      "Atlántico nordeste, del mar del Norte y el Báltico al Mediterráneo occidental; costero, hasta unos 100 m.",
+      "Planctófago; desova en primavera y verano; vive unos 3 a 5 años.",
+      "La sardina es mayor y lleva una fila de manchas oscuras en el flanco; el arenque es más alto.",
+      "Sostiene pesquerías del norte de Europa y es presa clave de aves marinas."
+    ]
+  },
+  {
+    "id": "raniceps-raninus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/raniceps-raninus-1.webp"
+    ],
+    "nombre": "Raniceps raninus",
+    "alternativas": [
+      "Raniceps",
+      "Pez rana"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadidae",
+    "cientifico": "Raniceps raninus",
+    "pistas": [
+      "Pez de cabeza ancha y redondeada, pardo oscuro y de piel lisa.",
+      "Solitario y poco activo, vive entre piedras y algas de fondos someros."
+    ],
+    "info": [
+      "Pez gadiforme de la familia Gadidae; es la única especie de su género.",
+      "Cabeza ancha y redondeada, cuerpo alargado y pardo oscuro, piel lisa; dos dorsales y una anal larga.",
+      "Atlántico nordeste, de Noruega a Portugal, y Mediterráneo occidental; fondos rocosos y de algas de 5 a 100 m.",
+      "De hábitos solitarios y crepusculares; come crustáceos, gusanos y peces pequeños.",
+      "Los demás gádidos tienen la cabeza puntiaguda y barbillón; esta especie no tiene barbillas.",
+      "Se pesca de forma accidental y no tiene interés comercial."
+    ]
+  },
+  {
+    "id": "gaidropsarus-vulgaris",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/gaidropsarus-vulgaris-1.webp",
+      "img/gaidropsarus-vulgaris-2.webp"
+    ],
+    "nombre": "Gaidropsarus vulgaris",
+    "alternativas": [
+      "Bertorella",
+      "Barbada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Lotidae",
+    "cientifico": "Gaidropsarus vulgaris",
+    "pistas": [
+      "Pez alargado y pardo rojizo con tres barbillas bajo la mandíbula.",
+      "Vive entre rocas y algas del fondo, en aguas frías del Atlántico."
+    ],
+    "info": [
+      "Pez gadiforme de la familia Lotidae, con tres barbillas táctiles.",
+      "Cuerpo alargado y comprimido, pardo rojizo con manchas; dorsales y anal largas y bajas.",
+      "Atlántico nordeste y Mediterráneo occidental; entre rocas y algas, en charcas y fondos someros.",
+      "Depredador de crustáceos y peces pequeños; desova en invierno.",
+      "Su pariente de cinco barbillas es mayor y tiene dos más bajo la mandíbula.",
+      "Se vende fresco en mercados del norte; se pesca con nasas y redes."
+    ]
+  }
+]

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "columba-oenas",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/columba-oenas-1.webp",
+      "img/columba-oenas-2.webp",
+      "img/columba-oenas-3.webp"
+    ],
+    "nombre": "Columba oenas",
+    "alternativas": [
+      "Paloma zurita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbidae",
+    "cientifico": "Columba oenas",
+    "pistas": [
+      "Ave gris azulada de bosque, con dos barras oscuras cortas en el ala.",
+      "Anida en huecos de árboles viejos y baja al raso a comer semillas."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae, pariente de la bravía y la torcaz.",
+      "Gris azulada de 30-32 cm, con dos barras oscuras en el ala y cuello verde tornasolado.",
+      "Bosques maduros y dehesas de Europa y Asia occidental; en España, más común en el norte y en sierras.",
+      "Anida en huecos de árboles viejos; come semillas y brotes; dos o tres puestas de dos huevos.",
+      "La torcaz es mayor y tiene una mancha blanca en el cuello; la bravía es más clara y vive en ciudades.",
+      "Sus poblaciones europeas retroceden por la pérdida de árboles viejos."
+    ]
+  },
+  {
+    "id": "apus-pallidus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/apus-pallidus-1.webp",
+      "img/apus-pallidus-2.webp",
+      "img/apus-pallidus-3.webp"
+    ],
+    "nombre": "Apus pallidus",
+    "alternativas": [
+      "Vencejo pálido"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodidae",
+    "cientifico": "Apus pallidus",
+    "pistas": [
+      "Ave oscura de alas muy largas en guadaña y cola ahorquillada.",
+      "Duerme y se aparea en pleno vuelo; cría en grietas de edificios y cortados."
+    ],
+    "info": [
+      "Ave apodiforme de la familia Apodidae.",
+      "Pardo oscuro con la garganta algo más clara; 16-17 cm de cuerpo y 42-46 cm de envergadura.",
+      "Cría en el Mediterráneo, Norte de África y Oriente Próximo; en España, en cortados y edificios del sur y el este.",
+      "Insectívora, caza y duerme en vuelo; pone dos huevos en una grieta.",
+      "El vencejo común es más oscuro y de alas más largas; el pálido tiene el dorso más claro y escamado.",
+      "Llega a la Península en marzo y se marcha en septiembre; es migrador transahariano."
+    ]
+  },
+  {
+    "id": "falco-naumanni",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-naumanni-1.webp",
+      "img/falco-naumanni-2.webp",
+      "img/falco-naumanni-3.webp"
+    ],
+    "nombre": "Falco naumanni",
+    "alternativas": [
+      "Cernícalo primilla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconidae",
+    "cientifico": "Falco naumanni",
+    "pistas": [
+      "Rapaz pequeña de alas puntiagudas; el macho tiene cabeza gris azulada y dorso rojizo liso.",
+      "Cría en colonias en tejados y cortados, en medios abiertos de cereal."
+    ],
+    "info": [
+      "Ave falconiforme de la familia Falconidae.",
+      "Rapaz de 29-32 cm, alas puntiagudas; macho con cabeza gris azulada, dorso rojizo sin manchas y uñas claras.",
+      "Estepas y cultivos cerealistas del Mediterráneo; en España, sobre todo en Andalucía, Extremadura y la meseta sur.",
+      "Caza saltamontes y pequeños roedores al vuelo o a pie; cría en colonias en huecos de edificios y cortados.",
+      "El cernícalo vulgar es mayor, tiene uñas negras y el macho muestra manchas en el dorso.",
+      "Está amenazado por la pérdida de tejados viejos y de hábitat estepario; se colocan cajas-nido."
+    ]
+  },
+  {
+    "id": "falco-subbuteo",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-subbuteo-1.webp",
+      "img/falco-subbuteo-2.webp",
+      "img/falco-subbuteo-3.webp"
+    ],
+    "nombre": "Falco subbuteo",
+    "alternativas": [
+      "Alcotán",
+      "Alcotán europeo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconidae",
+    "cientifico": "Falco subbuteo",
+    "pistas": [
+      "Rapaz esbelta de alas en flecha, dorso gris pizarra y muslos rojizos.",
+      "Caza libélulas y pájaros al vuelo; pasa el invierno en África."
+    ],
+    "info": [
+      "Ave falconiforme de la familia Falconidae.",
+      "Halcón de 30-36 cm, alas estrechas y puntiagudas, cola mediana; partes inferiores listadas y calzones rojizos.",
+      "Bosques abiertos y campiñas de Eurasia; en España cría de forma dispersa en el norte y el este.",
+      "Caza insectos al vuelo y pequeños pájaros; usa nidos viejos de córvidos; migrador transahariano.",
+      "Es menor que el halcón peregrino y tiene alas más estrechas y cola más larga.",
+      "Cazador aéreo muy veloz; en verano se le ve cazar libélulas sobre charcas."
+    ]
+  },
+  {
+    "id": "circus-pygargus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/circus-pygargus-1.webp",
+      "img/circus-pygargus-2.webp",
+      "img/circus-pygargus-3.webp"
+    ],
+    "nombre": "Circus pygargus",
+    "alternativas": [
+      "Aguilucho cenizo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitridae",
+    "cientifico": "Circus pygargus",
+    "pistas": [
+      "Rapaz planeadora de alas largas y estrechas; el macho es gris con banda negra en el ala.",
+      "Anida en el suelo, entre la mies, y caza al vuelo bajo."
+    ],
+    "info": [
+      "Ave accipitriforme de la familia Accipitridae.",
+      "Rapaz de 41-47 cm, alas largas y estrechas; macho gris con banda negra alar, hembra parda.",
+      "Estepas y cultivos de Europa y Asia; en España cría en campos de cereal de la meseta y el valle del Ebro.",
+      "Caza insectos, reptiles y roedores a baja altura; anida en el suelo entre el cereal.",
+      "El aguilucho pálido es más claro y de alas más largas; el cenizo es el único con banda negra alar.",
+      "Las cosechadoras destruyen nidos; cada año se salvan pollos con voluntarios."
+    ]
+  },
+  {
+    "id": "hieraaetus-pennatus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/hieraaetus-pennatus-1.webp",
+      "img/hieraaetus-pennatus-2.webp",
+      "img/hieraaetus-pennatus-3.webp"
+    ],
+    "nombre": "Hieraaetus pennatus",
+    "alternativas": [
+      "Águila calzada",
+      "Aquila pennata"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitridae",
+    "cientifico": "Hieraaetus pennatus",
+    "pistas": [
+      "Rapaz mediana con dos plumajes, claro y oscuro, y 'luces' en las primarias.",
+      "Se lanza en picado sobre aves y lagartos; pasa el invierno en el Sahel."
+    ],
+    "info": [
+      "Ave accipitriforme de la familia Accipitridae.",
+      "Rapaz de 45-53 cm, con plumaje claro u oscuro; en vuelo muestra manchas claras en las primarias.",
+      "Bosques y sierras del sur de Europa, Norte de África y Asia; en España cría en casi todas las regiones.",
+      "Caza aves y lagartos lanzándose en picado; migra al Sahel en invierno.",
+      "El águila real es mayor y más oscura; la calzada tiene alas más estrechas y cola más larga.",
+      "Debe su nombre común al plumaje que cubre sus patas hasta los dedos."
+    ]
+  },
+  {
+    "id": "ptyonoprogne-rupestris",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/ptyonoprogne-rupestris-1.webp",
+      "img/ptyonoprogne-rupestris-2.webp",
+      "img/ptyonoprogne-rupestris-3.webp"
+    ],
+    "nombre": "Ptyonoprogne rupestris",
+    "alternativas": [
+      "Avión roquero",
+      "Hirundo rupestris"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Hirundinidae",
+    "cientifico": "Ptyonoprogne rupestris",
+    "pistas": [
+      "Pájaro pardo de alas largas que vuela pegado a los cortados.",
+      "Su nido es un cuenco de barro pegado bajo un saliente de roca."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae.",
+      "Parda grisácea de 13-15 cm, con garganta clara y manchas blancas en la cola.",
+      "Cortados, cañones y puentes de Europa meridional, Norte de África y Asia; común en la España caliza.",
+      "Caza insectos en vuelo junto a la pared; construye un nido de barro en forma de cuenco.",
+      "El avión común es más oscuro y de cola ahorquillada; la golondrina común tiene filamentos en la cola.",
+      "Resiste mejor el frío que otras golondrinas y hay poblaciones residentes en el sur."
+    ]
+  },
+  {
+    "id": "streptopelia-turtur",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/streptopelia-turtur-1.webp",
+      "img/streptopelia-turtur-2.webp",
+      "img/streptopelia-turtur-3.webp"
+    ],
+    "nombre": "Streptopelia turtur",
+    "alternativas": [
+      "Tórtola europea",
+      "Tórtola común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbidae",
+    "cientifico": "Streptopelia turtur",
+    "pistas": [
+      "Ave de alas rojizas con escamas negras y cuello rayado en blanco y negro.",
+      "Come semillas en rastrojos y setos; cría en bosques y dehesas."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae.",
+      "Alas rojizas con escamas negras, pecho rosado y cuello con listas blancas y negras; 26-28 cm.",
+      "Bosques, setos y dehesas de Europa y Asia occidental; en España cría en casi toda la Península.",
+      "Come semillas de hierbas y cultivos; hace dos puestas de dos huevos al año.",
+      "La tórtola turca es más clara, sin escamas y con collar negro; la bravía tiene manchas en el ala.",
+      "Especie cinegética en regresión; se discuten cupos y moratorias por su declive."
+    ]
+  },
+  {
+    "id": "tetrax-tetrax",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/tetrax-tetrax-1.webp",
+      "img/tetrax-tetrax-2.webp",
+      "img/tetrax-tetrax-3.webp"
+    ],
+    "nombre": "Tetrax tetrax",
+    "alternativas": [
+      "Sisón",
+      "Sisón común",
+      "Otis tetrax"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Otididae",
+    "cientifico": "Tetrax tetrax",
+    "pistas": [
+      "Ave esteparia rechoncha; el macho luce cuello negro y collar blanco en celo.",
+      "Vive en cultivos y estepas abiertas; el macho lanza silbidos nasales."
+    ],
+    "info": [
+      "Ave otidiforme de la familia Otididae.",
+      "Esteparia de 40-45 cm; macho con cuello negro y collar blanco, hembra parda y críptica.",
+      "Estepas y cultivos de la Península Ibérica, Francia, Italia y Asia; en España, meseta y valle del Ebro.",
+      "Come plantas, semillas e insectos; el macho hace paradas nupciales con silbidos.",
+      "La avutarda es mucho mayor; el macho pierde el cuello negro fuera del celo.",
+      "Está catalogada en peligro de extinción en España por la intensificación agrícola."
+    ]
+  },
+  {
+    "id": "riparia-riparia",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/riparia-riparia-1.webp",
+      "img/riparia-riparia-2.webp",
+      "img/riparia-riparia-3.webp"
+    ],
+    "nombre": "Riparia riparia",
+    "alternativas": [
+      "Avión zapador"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Hirundinidae",
+    "cientifico": "Riparia riparia",
+    "pistas": [
+      "Pájaro pardo y blanco que cría en colonias dentro de taludes de arena.",
+      "Excava túneles de hasta un metro junto a ríos y graveras."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae.",
+      "Parda por arriba y blanca por abajo, con una banda parda en el pecho; 12-13 cm.",
+      "Ríos y taludes arenosos de casi todo el mundo; en España cría en colonias junto al agua.",
+      "Excava túneles de hasta un metro en taludes; caza insectos al vuelo.",
+      "El avión común tiene el obispillo blanco y cola ahorquillada; el zapador no tiene cola ahorquillada.",
+      "Es la golondrina más migradora: cría en Europa y pasa el invierno en África."
+    ]
+  }
+]

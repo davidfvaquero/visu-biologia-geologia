@@ -110,3 +110,38 @@ Aviso de duplicados y de prioridades: las prioridad B libres de estos cuatro gru
 - **marthasterias-glacialis** · Otros invertebrados · C · Galicia, Cantabria · Dos fotos de Diego Delso (CC BY-SA 4.0). Ficha: [GBIF: Marthasterias glacialis](https://www.gbif.org/species/search?q=Marthasterias%20glacialis).
 
 Nota: se quedan fuera de este lote `conchoderma-virgatum` y `neptunea-contraria`, que eran B de estos grupos, porque solo había dibujos, ejemplares con etiqueta de museo o percebes sin especie segura. Los motivos están en `claude/pendientes-foto.md`.
+
+## Lote 7 · Vertebrados: peces, anfibios, reptiles, aves y mamíferos (deepseek, 23 muestras)
+
+Fichas contrastadas con [GBIF](https://www.gbif.org/), la [Lista Patron de Aves de España (SEO/BirdLife)](https://www.seo.org/), el [Atlas de Anfibios y Reptiles de España (AHE)](https://www.herpetologica.es/) y [FishBase](https://www.fishbase.se/). Fotos de Wikimedia Commons e iNaturalist con licencia CC0, CC BY o CC BY-SA; autor y licencia en `creditos.json`. Las tres primeras muestras de peces venían de `lotes/pendientes-foto/` con su ficha ya redactada.
+
+### Peces (6)
+- **pollachius-virens** · Peces · C · Sin comunidad · Dag Endresen (CC0). Ficha: [GBIF: Pollachius virens](https://www.gbif.org/species/search?q=Pollachius%20virens).
+- **taurulus-bubalis** · Peces · B · Galicia · Tylwyth Eldar (CC BY-SA 4.0) y Yashca (CC BY-SA 3.0). Ficha: [GBIF: Taurulus bubalis](https://www.gbif.org/species/search?q=Taurulus%20bubalis).
+- **sardinella-aurita** · Peces · C · Sin comunidad · Mário de Pinto Balsemão (CC BY) y Karim Haddad (CC BY). Ficha: [GBIF: Sardinella aurita](https://www.gbif.org/species/search?q=Sardinella%20aurita).
+- **sprattus-sprattus** · Peces · C · Sin comunidad · no rights reserved (CC0) y Ecomare/Oscar Bos (CC BY-SA 4.0). Ficha: [GBIF: Sprattus sprattus](https://www.gbif.org/species/search?q=Sprattus%20sprattus).
+- **raniceps-raninus** · Peces · C · Sin comunidad · Viktor V. Grøtan (CC BY). Ficha: [GBIF: Raniceps raninus](https://www.gbif.org/species/search?q=Raniceps%20raninus).
+- **gaidropsarus-vulgaris** · Peces · C · Sin comunidad · Julien Renoult (CC BY) y jujurenoult (CC BY 4.0). Ficha: [GBIF: Gaidropsarus vulgaris](https://www.gbif.org/species/search?q=Gaidropsarus%20vulgaris).
+
+### Anfibios y Reptiles (4)
+- **lissotriton-vulgaris** · Anfibios · B · Galicia · Donald Hobern (CC BY 2.0) y gailhampshire (CC BY 2.0) y Pieter Delicaat (CC BY-SA 4.0). Ficha: [GBIF: Lissotriton vulgaris](https://www.gbif.org/species/search?q=Lissotriton%20vulgaris).
+- **rhinechis-scalaris** · Reptiles · B · Asturias · Benny Trapp (CC BY 3.0) y Benny Trapp (CC BY 3.0) y Bernard DUPONT (CC BY-SA 2.0). Ficha: [GBIF: Rhinechis scalaris](https://www.gbif.org/species/search?q=Rhinechis%20scalaris).
+- **vipera-berus** · Reptiles · B · Asturias · Benny Trapp (CC BY 3.0) y Charles J. Sharp (CC BY-SA 4.0) y Guntram Deichsel (CC BY-SA 3.0). Ficha: [GBIF: Vipera berus](https://www.gbif.org/species/search?q=Vipera%20berus).
+- **psammodromus-algirus** · Reptiles · C · Sin comunidad · Dos fotos de Diego González Dopico (CC BY). Ficha: [GBIF: Psammodromus algirus](https://www.gbif.org/species/search?q=Psammodromus%20algirus).
+
+### Aves (10)
+- **columba-oenas** · Aves · C · Sin comunidad · Tres fotos de MPF (CC BY-SA 4.0). Ficha: [GBIF: Columba oenas](https://www.gbif.org/species/search?q=Columba%20oenas).
+- **apus-pallidus** · Aves · C · Sin comunidad · Mourad Harzallah (CC BY) y Hobbyfotowiki (CC0) y TRinaud (CC BY 4.0). Ficha: [GBIF: Apus pallidus](https://www.gbif.org/species/search?q=Apus%20pallidus).
+- **falco-naumanni** · Aves · C · Sin comunidad · Griha Hasanov (CC BY 4.0) y fabca121 (CC BY 4.0) y Bernard DUPONT (CC BY-SA 2.0). Ficha: [GBIF: Falco naumanni](https://www.gbif.org/species/search?q=Falco%20naumanni).
+- **falco-subbuteo** · Aves · C · Sin comunidad · Pierre-Marie Epiney (CC BY-SA 2.0) y no rights reserved (CC0) y Bernard DUPONT (CC BY-SA 2.0). Ficha: [GBIF: Falco subbuteo](https://www.gbif.org/species/search?q=Falco%20subbuteo).
+- **circus-pygargus** · Aves · C · Sin comunidad · Jac. Janssen (CC BY 2.0) y Rohitjahnavi (CC BY 4.0) y Francesco Veronesi (CC BY-SA 2.0). Ficha: [GBIF: Circus pygargus](https://www.gbif.org/species/search?q=Circus%20pygargus).
+- **hieraaetus-pennatus** · Aves · C · Sin comunidad · Vsevolod Rudyi (CC BY) y Dr. Raju Kasambe (CC BY-SA 4.0) y Derek Keats (CC BY 2.0). Ficha: [GBIF: Hieraaetus pennatus](https://www.gbif.org/species/search?q=Hieraaetus%20pennatus).
+- **ptyonoprogne-rupestris** · Aves · C · Sin comunidad · Pierre-Marie Epiney (CC BY-SA 2.0) y Andrea Battisti (CC BY) y Martien Brand (CC BY 2.0). Ficha: [GBIF: Ptyonoprogne rupestris](https://www.gbif.org/species/search?q=Ptyonoprogne%20rupestris).
+- **streptopelia-turtur** · Aves · C · Sin comunidad · MPF (CC BY-SA 4.0) y Andrej Chudy (CC BY 2.0) y Charles J. Sharp (CC BY-SA 4.0). Ficha: [GBIF: Streptopelia turtur](https://www.gbif.org/species/search?q=Streptopelia%20turtur).
+- **tetrax-tetrax** · Aves · C · Sin comunidad · TRinaud (CC BY 4.0) y Francesco Veronesi (CC BY-SA 2.0) y Francesco Veronesi (CC BY-SA 2.0). Ficha: [GBIF: Tetrax tetrax](https://www.gbif.org/species/search?q=Tetrax%20tetrax).
+- **riparia-riparia** · Aves · C · Sin comunidad · Rolf Tuinstra (CC BY-SA 4.0) y Mykola Swarnyk (CC BY-SA 4.0) y Rolf Tuinstra (CC BY-SA 4.0). Ficha: [GBIF: Riparia riparia](https://www.gbif.org/species/search?q=Riparia%20riparia).
+
+### Mamíferos (3)
+- **mustela-erminea** · Mamíferos · B · Cantabria · Tres fotos de Donsky (CC BY). Ficha: [GBIF: Mustela erminea](https://www.gbif.org/species/search?q=Mustela%20erminea).
+- **otaria-flavescens** · Mamíferos · B · Asturias · Tres fotos de Killy Ridols (CC BY-SA 2.0). Ficha: [GBIF: Otaria flavescens](https://www.gbif.org/species/search?q=Otaria%20flavescens).
+- **lemur-catta** · Mamíferos · B · Asturias · William Stephens (CC BY 4.0) y Charles J. Sharp (CC BY-SA 4.0) y Francesco Veronesi (CC BY-SA 2.0). Ficha: [GBIF: Lemur catta](https://www.gbif.org/species/search?q=Lemur%20catta).
