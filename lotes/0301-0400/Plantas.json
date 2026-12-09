@@ -256,7 +256,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/solanum-tuberosum-1.webp",
       "img/solanum-tuberosum-2.webp"
     ],
     "nombre": "Solanum tuberosum",
@@ -434,8 +433,7 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/datura-stramonium-1.webp",
-      "img/datura-stramonium-2.webp"
+      "img/datura-stramonium-1.webp"
     ],
     "nombre": "Datura stramonium",
     "alternativas": [

@@ -10251,8 +10251,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Anfibios",
       "imagenes": [
-        "img/lissotriton-boscai-1.webp",
-        "img/lissotriton-boscai-2.webp"
+        "img/lissotriton-boscai-1.webp"
       ],
       "nombre": "Lissotriton boscai",
       "alternativas": [
@@ -10549,7 +10548,6 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Aves",
       "imagenes": [
-        "img/neophron-percnopterus-1.webp",
         "img/neophron-percnopterus-2.webp"
       ],
       "nombre": "Neophron percnopterus",
@@ -10641,39 +10639,6 @@ window.DECK = {
         "El cilio primario suele presentar axonema 9+0, sin par central; un anillo incompleto no es un axonema 9+2.",
         "Estructura celular que genera el movimiento de cilios y flagelos por deslizamiento de microtubos.",
         "Cilios y flagelos de células eucariotas de muchos grupos: epitelios respiratorios, espermatozoides y protistas."
-      ]
-    },
-    {
-      "id": "traqueidas",
-      "tipo": "histologia",
-      "categoria": "Histología",
-      "imagenes": [
-        "img/traqueidas-1.webp",
-        "img/traqueidas-2.webp"
-      ],
-      "nombre": "Traqueidas",
-      "alternativas": [
-        "Elemento del xilema",
-        "Célula conductora"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Cantabria"
-      ],
-      "reino": "Plantae",
-      "grupo": "Tejido vascular",
-      "orden": "Xilema",
-      "pistas": [
-        "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
-        "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
-      ],
-      "info": [
-        "Célula muerta y alargada del xilema, conductora de agua y sales.",
-        "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-        "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
-        "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
-        "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
-        "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
       ]
     },
     {
@@ -10957,39 +10922,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "periplaneta-americana",
-      "tipo": "animal",
-      "categoria": "Insectos",
-      "imagenes": [
-        "img/periplaneta-americana-1.webp"
-      ],
-      "nombre": "Periplaneta americana",
-      "alternativas": [
-        "Cucaracha americana",
-        "Cucaracha roja"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "reino": "Animalia",
-      "grupo": "Insecta",
-      "orden": "Blattodea",
-      "cientifico": "Periplaneta americana",
-      "pistas": [
-        "Insecto grande marrón rojizo con banda clara en el borde del pronoto; corre muy rápido.",
-        "Cosmopolita y sinántropa; vive en alcantarillas, cocinas y lugares cálidos y húmedos."
-      ],
-      "info": [
-        "Insecto de la familia Blattidae, una de las cucarachas más grandes y comunes del mundo.",
-        "Cuerpo marrón rojizo de 30-40 mm, con bandas claras en bordes del pronoto; alas largas que cubren el abdomen.",
-        "Originaria de África, hoy cosmopolita en zonas cálidas; edificios, alcantarillas, cocinas y basureros.",
-        "Omnívora y carroñera; come restos de comida, papel, pegatina y materia orgánica.",
-        "Más grande y más rojiza que la cucaracha alemana, que tiene dos bandas oscuras en el pronoto.",
-        "Puede transmitir bacterias y alérgenos; considerada plaga urbana y sanitaria."
-      ]
-    },
-    {
       "id": "pulex-irritans",
       "tipo": "animal",
       "categoria": "Insectos",
@@ -11155,8 +11087,7 @@ window.DECK = {
       "tipo": "histologia",
       "categoria": "Microorganismos",
       "imagenes": [
-        "img/ebolavirus-sp-1.webp",
-        "img/ebolavirus-sp-2.webp"
+        "img/ebolavirus-sp-1.webp"
       ],
       "nombre": "Virus del Ébola",
       "alternativas": [
@@ -11372,100 +11303,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "galathea-squamifera",
-      "tipo": "animal",
-      "categoria": "Otros artrópodos",
-      "imagenes": [
-        "img/galathea-squamifera-1.webp"
-      ],
-      "nombre": "Galathea squamifera",
-      "alternativas": [
-        "Nécora de roca",
-        "Cigala de roca"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Malacostraca",
-      "orden": "Decapoda",
-      "cientifico": "Galathea squamifera",
-      "pistas": [
-        "Crustáceo de cuerpo achatado y cola abanico, parecido a langosta pequeña pero sin pinzas enormes.",
-        "Vive escondido bajo piedras y en grietas de la zona intermareal; sale rápido si se siente amenazado."
-      ],
-      "info": [
-        "Crustáceo decápodo de la familia Galatheidae, squat lobsters o cigalas de roca, no son verdaderas langostas.",
-        "Cuerpo achatado de 5-9 mm, con pinzas pequeñas y cola abanico; color marrón rojizo con escamas en el caparazón.",
-        "Zona intermareal y somera de costas rocosas del Atlántico nororiental y el Mediterráneo; bajo piedras y en grietas.",
-        "Omnívoro; se alimenta de detritos, pequeños invertebrados y algas que encuentra entre las rocas.",
-        "Se diferencia de langostas y cangrejos por su cuerpo achatado y su cola abanico plegada bajo el cuerpo.",
-        "Es comestible y de interés pesquero menor en algunas zonas costeras."
-      ]
-    },
-    {
-      "id": "liocarcinus-depurator",
-      "tipo": "animal",
-      "categoria": "Otros artrópodos",
-      "imagenes": [
-        "img/liocarcinus-depurator-1.webp"
-      ],
-      "nombre": "Liocarcinus depurator",
-      "alternativas": [
-        "Nécora azul",
-        "Cangrejo nadador azul",
-        "Polybius depurator"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Malacostraca",
-      "orden": "Decapoda",
-      "cientifico": "Polybius depurator",
-      "pistas": [
-        "Crustáceo con caparazón y patas traseras aplanadas que usa para nadar; habita en fondos arenosos del mar somero.",
-        "Patas traseras como remos; nada bien y se entierra rápidamente en la arena cuando se le molesta."
-      ],
-      "info": [
-        "Crustáceo decápodo de la familia Polybiidae, cangrejos nadadores; antiguamente llamado Liocarcinus depurator.",
-        "Caparazón ancho y azulado con patas traseras aplanadas en forma de remo para nadar; pinzas fuertes y asimétricas.",
-        "Fondos arenosos y fangosos del mar somero del Atlántico nororiental y el Mediterráneo; hasta unos 100 m de profundidad.",
-        "Depredador y carroñero; se alimenta de moluscos, pequeños crustáceos y detritos que encuentra en el fondo.",
-        "Su nombre cambió taxonómicamente de Liocarcinus depurator a Polybius depurator; ambos nombres se usan.",
-        "Es una especie comercial en algunas pesquerías costeras de Europa."
-      ]
-    },
-    {
-      "id": "macropodia-rostrata",
-      "tipo": "animal",
-      "categoria": "Otros artrópodos",
-      "imagenes": [
-        "img/macropodia-rostrata-1.webp"
-      ],
-      "nombre": "Macropodia rostrata",
-      "alternativas": [
-        "Cangrejo araña de patas largas",
-        "Araña de mar europea"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Malacostraca",
-      "orden": "Decapoda",
-      "cientifico": "Macropodia rostrata",
-      "pistas": [
-        "Crustáceo con apéndices delgados, parecido a un arácnido marino; se camufla con algas y esponjas.",
-        "Vive en fondos rocosos y de algas del litoral; su caparazón es triangular y puntiagudo en el rostro."
-      ],
-      "info": [
-        "Crustáceo decápodo de la familia Inachidae, cangrejos araña con patas largas y cuerpo pequeño.",
-        "Caparazón triangular y puntiagudo de 5-8 cm; patas muy largas y delgadas, a menudo cubiertas de algas y esponjas para camuflaje.",
-        "Fondos rocosos, praderas de algas y praderas de posidonia del Atlántico nororiental y el Mediterráneo; hasta unos 200 m.",
-        "Omnívoro; se alimenta de pequeños invertebrados, algas y detritos que recoge con sus pequeñas pinzas.",
-        "Se distingue de otros cangrejos araña por su tamaño menor y sus patas extremadamente largas y finas.",
-        "No es peligroso para el ser humano; su camuflaje lo hace difícil de ver entre las algas."
-      ]
-    },
-    {
       "id": "anemonia-viridis",
       "tipo": "animal",
       "categoria": "Otros invertebrados",
@@ -11530,38 +11367,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "echinocardium-cordatum",
-      "tipo": "animal",
-      "categoria": "Otros invertebrados",
-      "imagenes": [
-        "img/echinocardium-cordatum-1.webp"
-      ],
-      "nombre": "Echinocardium cordatum",
-      "alternativas": [
-        "Erizo corazón",
-        "Papa de mar",
-        "Erizo de corazón"
-      ],
-      "prioridad": "B",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Echinoidea",
-      "orden": "Spatangoida",
-      "cientifico": "Echinocardium cordatum",
-      "pistas": [
-        "Equinodermo con cuerpo aplanado y espinas cortas y suaves; se entierra en la arena marina.",
-        "Vive enterrado en fondos arenosos; se alimenta de detritos y microorganismos del sedimento."
-      ],
-      "info": [
-        "Equinodermo de la familia Loveniidae, erizo de corazón o erizo spatangoide con cuerpo en forma de corazón.",
-        "Cuerpo aplanado en forma de corazón de 5-10 cm, con espinas cortas y suaves de color pardo; boca en la superficie inferior.",
-        "Fondos arenosos y fangosos del Atlántico nororiental, el Mar del Norte y el Mediterráneo; enterrado en la arena hasta 20 cm de profundidad.",
-        "Detritívoro; se alimenta de materia orgánica y microorganismos del sedimento mientras se mueve lentamente bajo la arena.",
-        "A diferencia de otros erizos, su cuerpo es aplanado y en forma de corazón, no globular; sus espinas son cortas y sedosas.",
-        "No es peligroso para el ser humano; sus espinas son suaves y no urticantes."
-      ]
-    },
-    {
       "id": "corallium-rubrum",
       "tipo": "animal",
       "categoria": "Otros invertebrados",
@@ -11597,8 +11402,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Peces",
       "imagenes": [
-        "img/lepidorhombus-whiffiagonis-1.webp",
-        "img/lepidorhombus-whiffiagonis-2.webp"
+        "img/lepidorhombus-whiffiagonis-1.webp"
       ],
       "nombre": "Lepidorhombus whiffiagonis",
       "alternativas": [
@@ -11632,7 +11436,6 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Peces",
       "imagenes": [
-        "img/alosa-fallax-1.webp",
         "img/alosa-fallax-2.webp"
       ],
       "nombre": "Alosa fallax",
@@ -11660,41 +11463,6 @@ window.DECK = {
         "Se alimenta de plancton, pequeños crustáceos y larvas de peces; desova en primavera en tramos bajos de ríos.",
         "La sardina (Sardina pilchardus) es más pequeña, no remonta ríos y carece de quilla ventral tan marcada.",
         "Pescado comercial tradicional; globalmente en Preocupación Menor (UICN LC), pero muchas poblaciones locales están en declive por presas, contaminación y sobrepesca."
-      ]
-    },
-    {
-      "id": "cottus-gobio",
-      "tipo": "animal",
-      "categoria": "Peces",
-      "imagenes": [
-        "img/cottus-gobio-1.webp",
-        "img/cottus-gobio-2.webp"
-      ],
-      "nombre": "Cottus gobio",
-      "alternativas": [
-        "Cachuelo",
-        "Escorpión de río"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Cataluña",
-        "Navarra"
-      ],
-      "reino": "Animalia",
-      "grupo": "Actinopterygii",
-      "orden": "Scorpaeniformes",
-      "cientifico": "Cottus gobio",
-      "pistas": [
-        "Pequeño pez de ríos fríos y limpios, con cabeza grande, boca ancha y aletas pectorales en forma de abanico.",
-        "Vive oculto entre piedras del lecho rocoso; no tiene vejiga natatoria, por eso se mantiene en el fondo."
-      ],
-      "info": [
-        "Pez teleósteo del orden Scorpaeniformes, familia Cottidae (los escorpiónidos de agua dulce).",
-        "Hasta 15 cm; cabeza grande y aplastada, boca amplia, piel sin escamas y aletas pectorales grandes y separadas.",
-        "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; en España solo en los Pirineos (cuencas del Garona, Bidasoa y Nive), no en Galicia.",
-        "Esquivo y nocturno; se alimenta de pequeños invertebrados bentónicos y huevos de otros peces.",
-        "El gobio (Gobius) tiene aleta pélvica modificada en ventosa y vive en mares, no en ríos fríos de montaña.",
-        "Bioindicador de buena calidad del agua; poblaciones fragmentadas por presas y canales; protegido en varios países."
       ]
     },
     {
@@ -11989,7 +11757,6 @@ window.DECK = {
       "tipo": "planta",
       "categoria": "Plantas",
       "imagenes": [
-        "img/solanum-tuberosum-1.webp",
         "img/solanum-tuberosum-2.webp"
       ],
       "nombre": "Solanum tuberosum",
@@ -12097,7 +11864,6 @@ window.DECK = {
       "tipo": "planta",
       "categoria": "Plantas",
       "imagenes": [
-        "img/berberis-darwinii-1.webp",
         "img/berberis-darwinii-2.webp"
       ],
       "nombre": "Berberis darwinii",
@@ -12168,8 +11934,7 @@ window.DECK = {
       "tipo": "planta",
       "categoria": "Plantas",
       "imagenes": [
-        "img/datura-stramonium-1.webp",
-        "img/datura-stramonium-2.webp"
+        "img/datura-stramonium-1.webp"
       ],
       "nombre": "Datura stramonium",
       "alternativas": [
@@ -12233,38 +11998,6 @@ window.DECK = {
         "Bienal; florece en primavera; los frutos secos quedan translúcidos y se usan en ramos secos.",
         "Otras crucíferas tienen frutos en silicios normales; aquí los frutos son planos y translúcidos.",
         "Ornamental por sus frutos translúcidos; se usa en ramos de flores secas."
-      ]
-    },
-    {
-      "id": "lacerta-viridis",
-      "tipo": "animal",
-      "categoria": "Reptiles",
-      "imagenes": [
-        "img/lacerta-viridis-1.webp",
-        "img/lacerta-viridis-2.webp"
-      ],
-      "nombre": "Lacerta viridis",
-      "alternativas": [
-        "Lagarto verde",
-        "Lagarto verde europeo"
-      ],
-      "prioridad": "B",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Reptilia",
-      "orden": "Squamata",
-      "cientifico": "Lacerta viridis",
-      "pistas": [
-        "Reptil de color brillante, más esbelto que el ocelado y sin manchas con ojo en los flancos.",
-        "Vive en setos, bordes de bosque y zonas soleadas con vegetación densa de Europa central y oriental."
-      ],
-      "info": [
-        "Reptil escamoso de la familia Lacertidae.",
-        "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y garganta azul en el macho en celo.",
-        "Setos, bordes de bosque, matorrales y prados soleados de Europa central y oriental; no vive en la Península Ibérica: allí el lagarto verde es Lacerta bilineata, que no llega a Galicia, donde el lacértido verde es Lacerta schreiberi.",
-        "Diurno y activo; se alimenta de insectos, arañas, caracoles y pequeños vertebrados; pone huevos bajo piedras o troncos.",
-        "El lagarto ocelado (Timon lepidus) es más robusto y tiene ocelos azules en los flancos del macho; el verde, no.",
-        "Común y no amenazada a nivel global; protegida por normativa europea; sensible a la fragmentación del hábitat."
       ]
     },
     {

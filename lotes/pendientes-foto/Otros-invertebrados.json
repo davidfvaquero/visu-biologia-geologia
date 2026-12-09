@@ -1,0 +1,31 @@
+[
+  {
+    "id": "echinocardium-cordatum",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Echinocardium cordatum",
+    "alternativas": [
+      "Erizo corazón",
+      "Papa de mar",
+      "Erizo de corazón"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Spatangoida",
+    "cientifico": "Echinocardium cordatum",
+    "pistas": [
+      "Equinodermo con cuerpo aplanado y espinas cortas y suaves; se entierra en la arena marina.",
+      "Vive enterrado en fondos arenosos; se alimenta de detritos y microorganismos del sedimento."
+    ],
+    "info": [
+      "Equinodermo de la familia Loveniidae, erizo de corazón o erizo spatangoide con cuerpo en forma de corazón.",
+      "Cuerpo aplanado en forma de corazón de 5-10 cm, con espinas cortas y suaves de color pardo; boca en la superficie inferior.",
+      "Fondos arenosos y fangosos del Atlántico nororiental, el Mar del Norte y el Mediterráneo; enterrado en la arena hasta 20 cm de profundidad.",
+      "Detritívoro; se alimenta de materia orgánica y microorganismos del sedimento mientras se mueve lentamente bajo la arena.",
+      "A diferencia de otros erizos, su cuerpo es aplanado y en forma de corazón, no globular; sus espinas son cortas y sedosas.",
+      "No es peligroso para el ser humano; sus espinas son suaves y no urticantes."
+    ]
+  }
+]
