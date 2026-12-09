@@ -15367,6 +15367,2721 @@ window.DECK = {
         "Las obreras tienen en las patas posteriores cestas para transportar polen.",
         "Una danza de las obreras comunica a sus compañeras la localización del alimento."
       ]
+    },
+    {
+      "id": "pelodytes-ibericus",
+      "tipo": "animal",
+      "categoria": "Anfibios",
+      "imagenes": [
+        "img/pelodytes-ibericus-1.webp",
+        "img/pelodytes-ibericus-2.webp"
+      ],
+      "nombre": "Pelodytes ibericus",
+      "alternativas": [
+        "Sapillo moteado ibérico",
+        "Sapillo moteado"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Amphibia",
+      "orden": "Anura",
+      "cientifico": "Pelodytes ibericus",
+      "pistas": [
+        "Anfibio pequeño de piel rugosa y ojos saltones, con pupila vertical.",
+        "Canta de noche tras las lluvias en charcas temporales del suroeste."
+      ],
+      "info": [
+        "Anfibio anuro de la familia Pelodytidae, endémico de la península ibérica.",
+        "Pequeño, de 3 a 4 cm, con piel verrugosa parda o verdosa y manchas; ojos saltones y patas traseras largas.",
+        "Zonas húmedas del sur y oeste ibérico: charcas, arroyos y acequias en matorral mediterráneo.",
+        "Nocturno; se reproduce tras las lluvias de invierno y primavera, con renacuajos en charcas temporales.",
+        "Los sapos comunes son mayores y tienen glándulas parótidas; este es pequeño, de piel rugosa y pupila vertical.",
+        "Es una especie endémica del suroeste peninsular, descrita como especie distinta en el año 2000."
+      ]
+    },
+    {
+      "id": "macronectes-giganteus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/macronectes-giganteus-1.webp"
+      ],
+      "nombre": "Macronectes giganteus",
+      "alternativas": [
+        "Petrel gigante antártico"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Procellariiformes",
+      "cientifico": "Macronectes giganteus",
+      "pistas": [
+        "Ave marina enorme de pico robusto y ganchudo, con formas oscuras y blancas.",
+        "Vive en el océano Austral y acude a las colonias de pingüinos a buscar carroña."
+      ],
+      "info": [
+        "Ave marina del orden Procellariiformes y familia Procellariidae.",
+        "Ave grande de pico robusto; existen formas de plumaje oscuro y blanco.",
+        "Habita el océano Austral y cría en costas antárticas e islas subantárticas.",
+        "Se alimenta de peces, calamares, kril, otras aves y carroña.",
+        "La punta verdosa del pico ayuda a distinguirlo del petrel gigante norteño.",
+        "Los machos son mayores que las hembras y es una de las aves voladoras más pesadas."
+      ]
+    },
+    {
+      "id": "milvus-migrans",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/milvus-migrans-1.webp",
+        "img/milvus-migrans-2.webp"
+      ],
+      "nombre": "Milvus migrans",
+      "alternativas": [
+        "Milano negro",
+        "Milano migrador"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Accipitriformes",
+      "cientifico": "Milvus migrans",
+      "pistas": [
+        "Rapaz parduzca de cola poco ahorquillada que planea sobre ríos y llanuras.",
+        "Migra al Sahel y forma dormideros comunales; come carroña y peces."
+      ],
+      "info": [
+        "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
+        "Rapaz mediana y parda, con cola poco ahorquillada y alas largas; en vuelo muestra manchas claras en las primarias.",
+        "Llanuras y riberas de Eurasia, África y Australia; en España cría cerca de ríos y humedales y migra al Sahel.",
+        "Oportunista: carroña, peces, insectos y pequeños vertebrados; nidifica en árboles; migradora transahariana.",
+        "El milano real tiene la cola más ahorquillada y tonos rojizos; el negro es más parduzco y con la cabeza clara.",
+        "Forma dormideros comunales; en España es común en Doñana y en las vegas de los grandes ríos."
+      ]
+    },
+    {
+      "id": "accipiter-nisus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/accipiter-nisus-2.webp"
+      ],
+      "nombre": "Accipiter nisus",
+      "alternativas": [
+        "Gavilán común",
+        "Gavilán"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Accipitriformes",
+      "cientifico": "Accipiter nisus",
+      "pistas": [
+        "Rapaz pequeña de alas cortas y redondeadas, ojos amarillos y cola larga barrada.",
+        "Caza aves pequeñas entre la vegetación con vuelos rápidos; la hembra es mayor."
+      ],
+      "info": [
+        "Ave rapaz diurna del orden Accipitriformes, familia Accipitridae.",
+        "Macho gris azulado y anaranjado por debajo; hembra parda y mayor; ojos amarillos y cola larga barrada.",
+        "Bosques, campiñas y ciudades de Europa y Asia templadas; en España ocupa casi toda la península.",
+        "Caza aves pequeñas al acecho y con vuelos rápidos entre la vegetación; nidifica en árboles.",
+        "El azor es mayor y más robusto, con alas más anchas; el gavilán es esbelto y de vuelo más ligero.",
+        "Las hembras, casi el doble de grandes que los machos, cazan presas mayores: un caso claro de dimorfismo inverso."
+      ]
+    },
+    {
+      "id": "columba-palumbus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/columba-palumbus-2.webp"
+      ],
+      "nombre": "Columba palumbus",
+      "alternativas": [
+        "Paloma torcaz",
+        "Torcaz"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Columbiformes",
+      "cientifico": "Columba palumbus",
+      "pistas": [
+        "Ave gris de tamaño grande, con un collar blanco en el cuello y franjas blancas en el ala.",
+        "Come semillas y brotes; su vuelo nupcial incluye planeos con las alas en V."
+      ],
+      "info": [
+        "Ave columbiforme de la familia Columbidae.",
+        "La paloma más grande de Europa, de 40 a 45 cm; gris azulada, con collar blanco en el cuello y franjas blancas en las alas.",
+        "Bosques, parques y cultivos de Europa y Asia occidental; en España es común en la península y Baleares.",
+        "Come semillas, brotes y frutos; nidifica en árboles y hace varias puestas al año.",
+        "La paloma bravía no tiene collar blanco; la zurita es más pequeña y con dos bandas negras en el ala.",
+        "Su vuelo nupcial incluye ascensos y planeos con las alas en V; es especie cinegética en España."
+      ]
+    },
+    {
+      "id": "streptopelia-decaocto",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/streptopelia-decaocto-1.webp"
+      ],
+      "nombre": "Streptopelia decaocto",
+      "alternativas": [
+        "Tórtola turca",
+        "Tortola turca"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Columbiformes",
+      "cientifico": "Streptopelia decaocto",
+      "pistas": [
+        "Ave pálida gris-beige con un collar negro ribeteado de blanco.",
+        "Arrullo trisílabo; vive en pueblos y jardines y anida cerca de edificios."
+      ],
+      "info": [
+        "Ave columbiforme de la familia Columbidae.",
+        "Tórtola pálida gris-beige, con un collar negro ribeteado de blanco y puntas blancas en la cola.",
+        "Pueblos, jardines y campiñas de Europa, Asia y el norte de África; en España se expandió desde mediados del siglo XX.",
+        "Granívora; nidifica cerca de edificios, hace varias puestas al año y es residente.",
+        "La tórtola común es más pequeña, parda y con dibujo escamoso en el ala; la turca es lisa y con collar negro.",
+        "Colonizó Europa desde los Balcanes en pocas décadas; su arrullo trisílabo es muy reconocible."
+      ]
+    },
+    {
+      "id": "coturnix-coturnix",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/coturnix-coturnix-1.webp",
+        "img/coturnix-coturnix-2.webp"
+      ],
+      "nombre": "Coturnix coturnix",
+      "alternativas": [
+        "Codorniz común",
+        "Codorniz"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Coturnix coturnix",
+      "pistas": [
+        "Ave rechoncha y parda, rayada, de cola muy corta y vuelo explosivo.",
+        "Migra al África tropical y cría en campos de cereal; canta de noche."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae; es la única galliforme migradora de Europa.",
+        "Pequeña, de 16 a 18 cm, rechoncha y parda con rayas claras; el macho tiene la garganta oscura.",
+        "Herbazales, cultivos y prados de Europa, Asia y África; en España cría en campos de cereal.",
+        "Migradora transahariana; come semillas e insectos; nidifica en el suelo y es muy discreta.",
+        "La perdiz es mayor y más robusta; la codorniz es pequeña, de cola corta y con estrías claras en el dorso.",
+        "Su canto trisílabo, repetido de noche en los sembrados, delata su presencia; es especie cinegética."
+      ]
+    },
+    {
+      "id": "phasianus-colchicus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/phasianus-colchicus-1.webp",
+        "img/phasianus-colchicus-2.webp"
+      ],
+      "nombre": "Phasianus colchicus",
+      "alternativas": [
+        "Faisán común",
+        "Faisán"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Phasianus colchicus",
+      "pistas": [
+        "Macho cobrizo con cabeza verde y carúncula roja, y cola larguísima.",
+        "La hembra es parda y críptica; nidifica en el suelo y come semillas e insectos."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae, originaria de Asia.",
+        "Macho de plumaje cobrizo, cabeza verde oscura y carúncula roja, con cola muy larga; la hembra es parda y críptica.",
+        "Campos, sotos y bordes de bosque; introducido en Europa y en España para la caza.",
+        "Omnívoro: semillas, brotes e insectos; nidifica en el suelo y no migra.",
+        "El macho de perdiz es gris y rojizo y sin cola larga; el faisán macho es inconfundible por su cola y colores.",
+        "Especie exótica naturalizada; se suelta cada año para la caza, por lo que muchas poblaciones dependen de repoblaciones."
+      ]
+    },
+    {
+      "id": "delichon-urbicum",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/delichon-urbicum-1.webp"
+      ],
+      "nombre": "Delichon urbicum",
+      "alternativas": [
+        "Avión común",
+        "Avion comun"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Passeriformes",
+      "cientifico": "Delichon urbicum",
+      "pistas": [
+        "Pájaro negro azulado con obispillo blanco y cola poco ahorquillada.",
+        "Construye nidos de barro bajo los aleros y caza insectos en vuelo."
+      ],
+      "info": [
+        "Ave paseriforme de la familia Hirundinidae.",
+        "Pequeño, de 13 a 15 cm, negro azulado por arriba y blanco por abajo, con obispillo blanco y cola poco ahorquillada.",
+        "Pueblos y ciudades de Europa, Asia y África; cría bajo aleros y puentes.",
+        "Insectívoro aéreo; migrador transahariano; construye nidos de barro en colonias.",
+        "La golondrina común tiene cola muy ahorquillada y garganta roja; el avión común tiene obispillo blanco y cola corta.",
+        "Sus nidos de barro bajo los tejados son un símbolo de las aldeas; ha disminuido por la pérdida de insectos y de lugares de nidificación."
+      ]
+    },
+    {
+      "id": "tachymarptis-melba",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/tachymarptis-melba-1.webp",
+        "img/tachymarptis-melba-2.webp"
+      ],
+      "nombre": "Tachymarptis melba",
+      "alternativas": [
+        "Vencejo real",
+        "Apus melba"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Apodiformes",
+      "cientifico": "Tachymarptis melba",
+      "pistas": [
+        "Ave oscura de alas muy largas y vientre blanco que casi nunca se posa.",
+        "Duerme y se aparea en vuelo; nidifica en grietas de cortados y edificios."
+      ],
+      "info": [
+        "Ave apodiforme de la familia Apodidae; antes se llamaba Apus melba.",
+        "El vencejo mayor de Europa, de 20 a 23 cm; pardo oscuro por arriba y blanco en vientre y garganta.",
+        "Montañas y ciudades del sur de Europa, el norte de África y Asia; en España en cortados y edificios.",
+        "Insectívoro aéreo; pasa casi toda la vida en vuelo; migra al África tropical y nidifica en grietas.",
+        "El vencejo común es más pequeño y todo oscuro; el real tiene vientre blanco y alas más largas.",
+        "Puede dormir y aparearse en vuelo; es de los pocos animales que apenas se posan."
+      ]
+    },
+    {
+      "id": "perdix-perdix",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/perdix-perdix-2.webp"
+      ],
+      "nombre": "Perdix perdix",
+      "alternativas": [
+        "Perdiz pardilla",
+        "Perdiz parda"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Perdix perdix",
+      "pistas": [
+        "Galliforme grisáceo, más pequeño que su pariente rojo, con flancos rayados.",
+        "Vive en campos abiertos del norte; forma bandadas fuera de la cría."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae.",
+        "Más pequeña que la perdiz roja; gris pardusca, con flancos rayados y una mancha oscura en el vientre.",
+        "Campos abiertos y linderos de Europa y Asia; en España en el norte, sobre todo en Pirineos y la meseta norte.",
+        "Granívora e insectívora; nidifica en el suelo; sedentaria y gregaria fuera de la época de cría.",
+        "La perdiz roja tiene pico y patas rojos y garganta blanca; la pardilla es más gris y con mancha ventral.",
+        "En España está en regresión por la intensificación agrícola; es especie cinegética en declive."
+      ]
+    },
+    {
+      "id": "tierra",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "nombre": "Tierra",
+      "alternativas": [
+        "Planeta Tierra"
+      ],
+      "imagenes": [
+        "img/tierra-1.webp"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Cuerpo rocoso con grandes océanos azules, continentes y nubes blancas.",
+        "Es el tercero desde el Sol y tiene un gran satélite natural."
+      ],
+      "info": [
+        "Planeta rocoso, tercero del sistema solar a partir del Sol.",
+        "Diámetro ecuatorial de unos 12.756 km; a unos 150 millones de km del Sol por término medio.",
+        "En esta fotografía del Apolo 17 se ven África, océanos y nubes blancas.",
+        "A diferencia de Venus, posee grandes océanos de agua líquida en su superficie.",
+        "Se formó hace unos 4.500 millones de años a partir de material del sistema solar joven.",
+        "Su atmósfera está compuesta sobre todo por nitrógeno y oxígeno; tiene un satélite natural."
+      ]
+    },
+    {
+      "id": "impactita",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/impactita-1.webp"
+      ],
+      "nombre": "Impactita",
+      "alternativas": [
+        "Roca de impacto",
+        "Brecha de impacto"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Piedra terrestre fundida y rota por el choque de un meteorito.",
+        "Mezcla vidrio y fragmentos rotos; no vino del espacio, se formó en el suelo."
+      ],
+      "info": [
+        "Tipo de objeto: roca terrestre originada por un impacto.",
+        "No tiene tamaño fijo: aparece en capas y bloques de metros dentro y alrededor del hoyo.",
+        "Fragmentos rotos y vidrio fundido mezclados, con aspecto de brecha.",
+        "No es un meteorito: no llega del espacio, se hace con roca local fundida.",
+        "Se origina cuando el choque funde y fractura la roca del terreno.",
+        "Aparece en estructuras como Monturaqui (Chile) o Ries (Alemania)."
+      ]
+    },
+    {
+      "id": "pallasita",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/pallasita-1.webp"
+      ],
+      "nombre": "Pallasita",
+      "alternativas": [
+        "Siderolito con olivino"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Meteorito con cristales verdes o ambarinos engastados en una red metálica brillante.",
+        "El metal forma una red continua alrededor de cristales redondeados, no una roca fragmentada y cementada."
+      ],
+      "info": [
+        "Tipo de objeto: meteorito de hierro y piedra (siderolito).",
+        "Llegan del cinturón de asteroides; los ejemplares suelen medir centímetros.",
+        "Cristales de olivino verdes o ámbar dentro de una malla de metal claro.",
+        "La mesosiderita también mezcla metal y piedra, pero con silicatos en brecha.",
+        "Origen debatido: podría estar en el límite núcleo-manto o venir de un impacto que mezcló olivino y metal.",
+        "Su olivino es casi tan antiguo como el sistema solar: unos 4.500 millones de años."
+      ]
+    },
+    {
+      "id": "acondrita",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/acondrita-1.webp",
+        "img/acondrita-2.webp"
+      ],
+      "nombre": "Acondrita",
+      "alternativas": [
+        "Acondrita pétrea"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Meteorito pétreo sin las bolitas fundidas típicas de los más primitivos.",
+        "Procede de cuerpos que se fundieron y se separaron en capas, o de la superficie de un planeta."
+      ],
+      "info": [
+        "Tipo de objeto: meteorito pétreo sin cóndrulos.",
+        "Del cinturón de asteroides y también de Marte o de la Luna; de gramos a kilos.",
+        "Textura granular o brechoide, sin las bolitas (cóndrulos) de las condritas.",
+        "La condrita conserva cóndrulos; esta se fundió y perdió esa textura.",
+        "Proviene de cuerpos que se fundieron y diferenciaron, o de la superficie de planetas.",
+        "Algunas son rocas marcianas o lunares que llegaron a la Tierra como meteoritos."
+      ]
+    },
+    {
+      "id": "acantilado",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/acantilado-2.webp"
+      ],
+      "nombre": "Acantilado",
+      "alternativas": [
+        "Acantilado costero"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Pared rocosa vertical que cae directamente sobre el mar o un lago.",
+        "Las olas socavan su base, abren una cueva y la pared acaba desplomándose."
+      ],
+      "info": [
+        "Forma costera de erosión marina.",
+        "Las olas golpean la base, excavan una muesca y el bloque superior cae por su propio peso.",
+        "Pared vertical, plataforma de abrasión al pie y bloques caídos junto a ella.",
+        "El acantilado vivo sigue retrocediendo; el muerto queda ya separado del oleaje.",
+        "Abundan en Asturias, Cantabria, Galicia y Baleares, sobre rocas duras.",
+        "Su retroceso destruye suelo y viviendas; se estudia para ordenar el litoral."
+      ]
+    },
+    {
+      "id": "duna",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/duna-1.webp",
+        "img/duna-2.webp"
+      ],
+      "nombre": "Duna",
+      "alternativas": [
+        "Duna eólica",
+        "Médano"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Montículo de granos sueltos modelado por el viento, con ondulaciones en su superficie.",
+        "El viento arrastra los granos, que se frenan en un obstáculo y se acumulan."
+      ],
+      "info": [
+        "Forma de relieve eólica (de acumulación).",
+        "El viento transporta granos por saltación y los deposita al perder velocidad.",
+        "Ladera suave de barlovento y cara de sotavento más inclinada; ripples en la superficie.",
+        "Las dunas migran lentamente; una duna fósil está cementada y ya no se mueve.",
+        "Doñana, Maspalomas (Gran Canaria) y Corralejo (Fuerteventura) tienen grandes campos.",
+        "Protegen la costa del oleaje; sus arenas se explotaron y hoy están protegidas."
+      ]
+    },
+    {
+      "id": "meandro",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/meandro-1.webp",
+        "img/meandro-2.webp"
+      ],
+      "nombre": "Meandro",
+      "alternativas": [
+        "Meandro fluvial",
+        "Lazo del río"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Curva muy cerrada de un río en su tramo bajo, a veces con forma de herradura.",
+        "El agua roe la orilla exterior y deposita arenas en la interior, y la curva se acentúa."
+      ],
+      "info": [
+        "Forma fluvial de erosión y sedimentación.",
+        "La corriente erosiona la orilla cóncava y deposita sedimentos en la convexa.",
+        "Orilla exterior escarpada y orilla interior con barra de arena; a veces isla alargada.",
+        "Al cortarse el cuello de la curva queda un lago en herradura (brazo muerto).",
+        "El Ebro y el Guadalquivir forman curvas así en sus llanuras aluviales.",
+        "Los cambios de trazado afectan a riberas, cultivos y límites de fincas."
+      ]
+    },
+    {
+      "id": "delta",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/delta-1.webp",
+        "img/delta-2.webp"
+      ],
+      "nombre": "Delta",
+      "alternativas": [
+        "Delta fluvial",
+        "Desembocadura en delta"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Tierra nueva en forma de abanico donde un río llega al mar o a un lago.",
+        "El río pierde velocidad al entrar en el agua y suelta la carga de sedimentos."
+      ],
+      "info": [
+        "Forma fluvio-marina de acumulación.",
+        "Al remansarse el agua, el río deposita arenas y limos y se abre en brazos.",
+        "Abanico de brazos y marismas, con aguas turbias por el sedimento.",
+        "El estuario es lo contrario: el mar invade la desembocadura y arrastra los sedimentos.",
+        "El delta del Ebro es el mejor ejemplo español; el del Nilo, el más famoso.",
+        "Son tierras fértiles y frágiles, amenazadas por el hundimiento del terreno y la subida del mar."
+      ]
+    },
+    {
+      "id": "cabalgamiento",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/cabalgamiento-1.webp",
+        "img/cabalgamiento-2.webp"
+      ],
+      "nombre": "Cabalgamiento",
+      "alternativas": [
+        "Manto de corrimiento"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Falla inversa de gran recorrido: rocas antiguas montan por encima de otras más modernas.",
+        "La compresión empuja los materiales, que se rompen y se apilan unos sobre otros."
+      ],
+      "info": [
+        "Estructura tectónica: falla inversa de bajo ángulo y gran desplazamiento.",
+        "La compresión acorta la corteza y empuja un bloque sobre el otro.",
+        "Superficie de falla inclinada, con rocas antiguas encima de rocas jóvenes.",
+        "En una falla normal el bloque superior baja; aquí sube y se superpone.",
+        "El manto de Glencoul (Escocia) es un ejemplo clásico; en España, los mantos del Pirineo.",
+        "Engrosa la corteza y levanta cordilleras; explica los mantos de corrimiento."
+      ]
+    },
+    {
+      "id": "madera-fosil",
+      "tipo": "fosil",
+      "categoria": "Fósiles",
+      "imagenes": [
+        "img/madera-fosil-2.webp"
+      ],
+      "nombre": "Madera petrificada",
+      "alternativas": [
+        "Xilópalo"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Tronco convertido en piedra que aún muestra los anillos de crecimiento.",
+        "La sílice entró en las células y las copió una a una; a veces quedan colores de ágata."
+      ],
+      "info": [
+        "Fósil de tallo leñoso (plantas vasculares), conservado por permineralización.",
+        "Desde el Carbonífero hasta tiempos recientes; los yacimientos más famosos son del Triásico.",
+        "Conserva la estructura del leño (anillos, vasos y fibras), sustituida por sílice.",
+        "No es una roca sedimentaria normal ni un mineral: es un resto vegetal fosilizado.",
+        "El tronco queda enterrado en cenizas o arenas ricas en sílice, y el agua lo sustituye poco a poco.",
+        "Se pule como piedra semipreciosa; el Bosque Petrificado de Arizona es el ejemplo más conocido."
+      ]
+    },
+    {
+      "id": "tejido-conectivo-laxo",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/tejido-conectivo-laxo-1.webp"
+      ],
+      "nombre": "Tejido conectivo laxo",
+      "alternativas": [
+        "Conectivo laxo",
+        "Tejido areolar"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Tejido conectivo",
+      "orden": "Conectivo laxo",
+      "pistas": [
+        "Fibras finas, células dispersas y mucho espacio entre ellas bajo la piel.",
+        "Colágeno y elastina sueltas entre fibroblastos y otras células bajo la epidermis."
+      ],
+      "info": [
+        "Tejido conjuntivo laxo o areolar.",
+        "Extensión de tejido observada a 400×; tinción no indicada por la fuente.",
+        "Fibras dispuestas de manera laxa e irregular, con células dispersas.",
+        "El tejido conjuntivo denso tiene fibras más compactas.",
+        "Sostiene estructuras y permite el intercambio de sustancias.",
+        "Bajo epitelios y alrededor de vasos sanguíneos."
+      ]
+    },
+    {
+      "id": "foliculo-piloso",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/foliculo-piloso-3.webp"
+      ],
+      "nombre": "Folículo piloso",
+      "alternativas": [
+        "Pelo"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Tejido epitelial",
+      "orden": "Piel",
+      "pistas": [
+        "Estructura en la piel de la que nace un cabello, con su raíz bajo la superficie.",
+        "Tiene una glándula sebácea anexa y un músculo que eriza el cabello cuando hay frío o miedo."
+      ],
+      "info": [
+        "Invaginación epidérmica que rodea la raíz de un pelo.",
+        "Corte de piel de félido, microscopía óptica a 40×; tinción no indicada.",
+        "Raíz rodeada por vainas; el bulbo contiene la matriz pilosa.",
+        "A diferencia del tallo aislado, incluye las vainas y la matriz.",
+        "La matriz produce las células queratinizadas del pelo.",
+        "En la piel con pelo de los mamíferos."
+      ]
+    },
+    {
+      "id": "reticulo-endoplasmatico-rugoso",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/reticulo-endoplasmatico-rugoso-1.webp"
+      ],
+      "nombre": "Retículo endoplasmático rugoso",
+      "alternativas": [
+        "RER",
+        "Retículo rugoso",
+        "Retículo endoplásmico rugoso"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Célula",
+      "orden": "Orgánulos",
+      "pistas": [
+        "Orgánulo de membranas apiladas con gránulos; solo se ve al microscopio electrónico.",
+        "Fabrica proteínas que viajan en vesículas hacia el aparato de Golgi."
+      ],
+      "info": [
+        "Orgánulo membranoso de la célula eucariota: retículo endoplasmático rugoso.",
+        "Microscopía electrónica de transmisión de una sección fina de páncreas; aumento no indicado en el original.",
+        "Cisternas apiladas y paralelas con ribosomas adheridos a la cara externa.",
+        "El retículo liso carece de ribosomas y se ocupa de lípidos y detoxificación.",
+        "Sintetiza y pliega proteínas destinadas al Golgi, a la membrana o al exterior celular.",
+        "Muy abundante en células acinares del páncreas, hepatocitos y neuronas."
+      ]
+    },
+    {
+      "id": "elastina",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/elastina.webp"
+      ],
+      "nombre": "Elastina",
+      "alternativas": [
+        "Fibras elásticas"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Tejido conectivo",
+      "orden": "Fibras elásticas",
+      "pistas": [
+        "Proteína fibrosa que se estira y recupera su forma; abunda en pleura y paredes de arterias.",
+        "Forma una red ondulada y ramificada entre el colágeno, con aspecto de muelle."
+      ],
+      "info": [
+        "Proteína fibrilar del tejido conectivo: componente principal de las fibras elásticas.",
+        "Microscopía multifotón de fluorescencia (láser de 770 nm); fibras marcadas en verde.",
+        "Fibras gruesas, onduladas y ramificadas que se entrecruzan formando una red laxa.",
+        "El colágeno forma haces rectos y estriados; estas fibras son más finas y deformables.",
+        "Confieren elasticidad: devuelven la forma al tejido después de estirarlo.",
+        "En pleura y pulmón, paredes de arterias, piel y ligamentos."
+      ]
+    },
+    {
+      "id": "globulos-vermellos",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/globulos-vermellos-1.webp",
+        "img/globulos-vermellos-2.webp"
+      ],
+      "nombre": "Hematíes falciformes",
+      "alternativas": [
+        "Glóbulos rojos en hoz",
+        "Hematíes en hoz",
+        "Drepanocitos"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Tejido conectivo",
+      "orden": "Sangre",
+      "pistas": [
+        "Células rosadas sin núcleo sobre fondo claro; muchas tienen forma de media luna.",
+        "Frotis de un trastorno hereditario: las células deformadas se atascan en los vasos."
+      ],
+      "info": [
+        "Extendido de sangre periférica (tejido conectivo líquido) de una anemia falciforme.",
+        "Tinción de Giemsa; aumento no indicado en el original.",
+        "Muchos hematíes alargados en forma de hoz o media luna, con extremos puntiagudos; también hay células diana.",
+        "Los hematíes sanos son discos bicóncavos; aquí la hemoglobina anómala deforma la célula.",
+        "La hemoglobina S cristaliza al perder oxígeno y deforma el hematíe, que se destruye antes de lo normal.",
+        "En sangre periférica de personas con anemia falciforme (drepanocitosis), enfermedad hereditaria."
+      ]
+    },
+    {
+      "id": "diploschistes-muscorum",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/diploschistes-muscorum-1.webp",
+        "img/diploschistes-muscorum-2.webp"
+      ],
+      "nombre": "Diploschistes muscorum",
+      "alternativas": [
+        "Diploschistes"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Castilla y León"
+      ],
+      "reino": "Fungi",
+      "grupo": "Ascomicetos",
+      "orden": "Graphidaceae",
+      "cientifico": "Diploschistes muscorum",
+      "pistas": [
+        "Liquen costroso de color blanquecino con puntos negros hundidos, como pequeños cráteres.",
+        "Empieza viviendo sobre musgos y liquenes de suelo pobre, y luego los va cubriendo."
+      ],
+      "info": [
+        "Liquen ascomicete de la familia Graphidaceae; antes se situaba en Thelotremataceae.",
+        "Talo costroso blanquecino o grisáceo; apotecios negros hundidos, urceolados, dispersos por la costra.",
+        "Sobre musgos y líquenes del suelo en brezales, pastos pobres y montañas.",
+        "El hongo se asocia con un alga; al principio parasita líquenes del género Cladonia y después forma su propia costra.",
+        "Otros líquenes costrosos tienen apotecios en forma de disco; aquí están hundidos como cráteres.",
+        "Bioindicador de suelos pobres y poco alterados."
+      ]
+    },
+    {
+      "id": "amanita-muscaria",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/amanita-muscaria-1.webp",
+        "img/amanita-muscaria-2.webp"
+      ],
+      "nombre": "Amanita muscaria",
+      "alternativas": [
+        "Matamoscas",
+        "Amanita roja",
+        "Falsa oronja"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Fungi",
+      "grupo": "Basidiomicetos",
+      "orden": "Amanitaceae",
+      "cientifico": "Amanita muscaria",
+      "pistas": [
+        "Seta de sombrero rojo con verrugas blancas, láminas blancas y pie con anillo y volva.",
+        "Crece en bosques de coníferas y caducifolios; es tóxica y provoca trastornos nerviosos."
+      ],
+      "info": [
+        "Amanitáceas (Amanitaceae), hongos basidiomicetes.",
+        "Sombrero rojo con verrugas blancas; láminas blancas; pie blanco con anillo y volva.",
+        "Bosques de coníferas y caducifolios, sobre suelos ácidos; común en el norte de España.",
+        "Micorrízica; fructifica en otoño y se asocia con raíces de árboles.",
+        "La oronja tiene sombrero anaranjado, láminas amarillas y no lleva verrugas blancas.",
+        "Tóxica y alucinógena; no debe consumirse."
+      ]
+    },
+    {
+      "id": "boletus-edulis",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/boletus-edulis-1.webp",
+        "img/boletus-edulis-2.webp"
+      ],
+      "nombre": "Boletus edulis",
+      "alternativas": [
+        "Boleto comestible",
+        "Ceps",
+        "Hongo blanco"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Fungi",
+      "grupo": "Basidiomicetos",
+      "orden": "Boletaceae",
+      "cientifico": "Boletus edulis",
+      "pistas": [
+        "Seta de sombrero marrón y pie grueso y claro, con una red de líneas en la parte alta.",
+        "Debajo del sombrero lleva poros, no láminas; crece en pinares y robledales en otoño."
+      ],
+      "info": [
+        "Boletáceas (Boletaceae), hongos basidiomicetes.",
+        "Sombrero marrón, convexo; poros blancos que amarillean; pie robusto y reticulado; carne blanca.",
+        "Bosques de pinos, robles y hayas; otoño; común en el norte de España.",
+        "Micorrízico; forma simbiosis con las raíces de los árboles.",
+        "Otros boletos tienen el sombrero más oscuro o rojizo; aquí el pie reticulado y los poros son característicos.",
+        "Comestible muy apreciado, de los hongos más buscados."
+      ]
+    },
+    {
+      "id": "lactarius-deliciosus",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/lactarius-deliciosus-1.webp",
+        "img/lactarius-deliciosus-2.webp"
+      ],
+      "nombre": "Lactarius deliciosus",
+      "alternativas": [
+        "Níscalo",
+        "Rovellón",
+        "Lactarius"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Fungi",
+      "grupo": "Basidiomicetos",
+      "orden": "Russulaceae",
+      "cientifico": "Lactarius deliciosus",
+      "pistas": [
+        "Seta anaranjada con círculos concéntricos en el sombrero y láminas del mismo color.",
+        "Al cortarla suelta un líquido naranja que se vuelve verde; crece en pinares en otoño."
+      ],
+      "info": [
+        "Russuláceas (Russulaceae), hongos basidiomicetes.",
+        "Sombrero anaranjado con bandas concéntricas; láminas anaranjadas; látex naranja que vira a verde.",
+        "Pinares, sobre todo de pino; otoño; frecuente en el norte y el este de España.",
+        "Micorrízico; la carne y el látex se manchan de verde al aire.",
+        "Otros lactarios tienen látex rojo o violáceo; este lo tiene naranja.",
+        "Comestible apreciado, conocido como níscalo o rovellón."
+      ]
+    },
+    {
+      "id": "periplaneta-americana",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/periplaneta-americana-1.webp"
+      ],
+      "nombre": "Periplaneta americana",
+      "alternativas": [
+        "Cucaracha americana",
+        "Cucaracha roja"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Blattodea",
+      "cientifico": "Periplaneta americana",
+      "pistas": [
+        "Insecto rojizo de cuerpo ovalado y antenas muy largas que corre por rincones húmedos y oscuros.",
+        "De noche sale a buscar restos de comida; sus alas cubren casi todo el abdomen y tiene una mancha clara en el tórax."
+      ],
+      "info": [
+        "Blattodea de la familia Blattidae: una cucaracha doméstica, no un escarabajo.",
+        "Cuerpo ovalado y aplanado de 3 a 4 cm, pardo-rojizo; pronoto con una mancha amarillenta y alas que cubren el abdomen.",
+        "Cosmopolita en edificios, alcantarillas y sótanos húmedos y cálidos; en España sobre todo en zonas urbanas y costeras.",
+        "Nocturna y omnívora: come restos, papel y alimentos; la hembra lleva una ooteca con decenas de huevos.",
+        "La cucaracha oriental (Blatta orientalis) es más oscura y no vuela; esta es más clara y puede planear.",
+        "Plaga urbana que puede transportar bacterias; no pica ni transmite enfermedades por picadura."
+      ]
+    },
+    {
+      "id": "lucanus-cervus",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/lucanus-cervus-1.webp",
+        "img/lucanus-cervus-2.webp",
+        "img/lucanus-cervus-3.webp"
+      ],
+      "nombre": "Lucanus cervus",
+      "alternativas": [
+        "Ciervo volante",
+        "Escarabajo ciervo"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Coleoptera",
+      "cientifico": "Lucanus cervus",
+      "pistas": [
+        "Coleóptero forestal con mandíbulas enormes en forma de cuernos en el macho.",
+        "Sus larvas viven varios años en madera muerta de robles; los adultos vuelan al atardecer en verano."
+      ],
+      "info": [
+        "Coleoptera de la familia Lucanidae; los machos llevan mandíbulas hipertrofiadas.",
+        "Macho de 5 a 8 cm con mandíbulas ramificadas; hembra más pequeña y con mandíbulas cortas; cuerpo pardo-negruzco.",
+        "Bosques caducifolios con robles y madera muerta; en España sobre todo en el norte y noreste.",
+        "La larva se alimenta de madera en descomposición durante 3 a 5 años; el adulto vive pocas semanas y lame savia.",
+        "El macho parece un ciervo por sus mandíbulas, pero no muerde con fuerza; la hembra se confunde con otros escarabajos.",
+        "Está protegido por la Directiva Hábitats y suele incluirse en catálogos de especies vulnerables."
+      ]
+    },
+    {
+      "id": "dorcus-parallelipipedus",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/dorcus-parallelipipedus-1.webp",
+        "img/dorcus-parallelipipedus-2.webp"
+      ],
+      "nombre": "Dorcus parallelipipedus",
+      "alternativas": [
+        "Escarabajo ciervo pequeño",
+        "Dorcus"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Coleoptera",
+      "cientifico": "Dorcus parallelipipedus",
+      "pistas": [
+        "Coleóptero negro mate y rechoncho, de élitros estriados y mandíbulas cortas.",
+        "Vive en troncos y ramas muertas; es más oscuro y de menor talla que su pariente de cuernos grandes."
+      ],
+      "info": [
+        "Coleoptera Lucanidae, pariente pequeño del ciervo volante.",
+        "De 1,8 a 3,2 cm, negro mate; mandíbulas cortas y robustas, élitros con estrías finas y cabeza ancha.",
+        "Bosques y dehesas con madera muerta; común en casi toda la península y Baleares.",
+        "La larva se desarrolla en tocones y ramas caídas; los adultos salen de primavera a verano.",
+        "El ciervo volante es mayor, pardo y con mandíbulas enormes; este es negro, más pequeño y de mandíbulas cortas.",
+        "Ayuda a descomponer la madera muerta y es indicador de bosques con árboles viejos."
+      ]
+    },
+    {
+      "id": "polistes-dominula",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/polistes-dominula-1.webp",
+        "img/polistes-dominula-2.webp"
+      ],
+      "nombre": "Polistes dominula",
+      "alternativas": [
+        "Avispa papelera",
+        "Avispa dominula"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Hymenoptera",
+      "cientifico": "Polistes dominula",
+      "pistas": [
+        "Insecto esbelto de patas amarillas que construye un panal con celdas abiertas.",
+        "Cuelga su nido bajo aleros y tejados; las larvas se crían en celdas sin cubrir."
+      ],
+      "info": [
+        "Hymenoptera de la familia Vespidae; un himenóptero social, no una abeja.",
+        "De 1,3 a 1,7 cm, cuerpo esbelto; patas y antenas amarillas, abdomen con bandas negras y amarillas.",
+        "Zonas soleadas y humanizadas de Europa, Norte de África y Asia; común en toda España.",
+        "Construye nidos de papel masticado con celdas abiertas; captura orugas y otros insectos para las larvas.",
+        "La avispa común (Vespula) es más rechoncha, con abdomen más ancho y nidos cerrados.",
+        "Suelen convivir varias reinas fundadoras en un mismo nido, algo raro entre los himenópteros sociales."
+      ]
+    },
+    {
+      "id": "harmonia-axyridis",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/harmonia-axyridis-1.webp",
+        "img/harmonia-axyridis-2.webp"
+      ],
+      "nombre": "Harmonia axyridis",
+      "alternativas": [
+        "Mariquita asiática",
+        "Mariquita multicolor"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Coleoptera",
+      "cientifico": "Harmonia axyridis",
+      "pistas": [
+        "Coleóptero redondeado y brillante, con élitros de color variable y muchos puntos negros.",
+        "Originaria de Asia; invade cultivos y edificios y desplaza a los coccinélidos autóctonos."
+      ],
+      "info": [
+        "Coleoptera Coccinellidae; un escarabajo depredador, no un chinche.",
+        "De 5 a 8 mm, forma de cúpula; color variable, de amarillo a rojo o negro, con 0 a 21 puntos.",
+        "Originaria de Asia; introducida en Europa y América, hoy común en jardines y cultivos de España.",
+        "Tanto la larva como el adulto devoran pulgones; en otoño forma agregaciones para invernar en edificios.",
+        "Las mariquitas nativas suelen tener patrones más fijos y menor tamaño; esta es más grande y variable.",
+        "Es una especie invasora que puede desplazar a las mariquitas autóctonas."
+      ]
+    },
+    {
+      "id": "pieris-napi",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/pieris-napi-1.webp",
+        "img/pieris-napi-2.webp"
+      ],
+      "nombre": "Pieris napi",
+      "alternativas": [
+        "Blanca verdinervada"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Lepidoptera",
+      "cientifico": "Pieris napi",
+      "pistas": [
+        "Mariposa de tamaño medio cuyas alas muestran venas verdosas por el reverso.",
+        "Vuela en prados y claros; sus orugas comen crucíferas como mostazas y berros."
+      ],
+      "info": [
+        "Lepidoptera de la familia Pieridae; una mariposa diurna.",
+        "Envergadura de 4 a 5 cm; blanca por el anverso, con venas verdosas y escamas oscuras por el reverso.",
+        "Prados húmedos, claros y bordes de bosque de Europa y Asia; en España más frecuente en el norte y montañas.",
+        "Dos o tres generaciones al año; la oruga se alimenta de crucíferas y la pupa pasa el invierno.",
+        "La blanca de la col (Pieris rapae) tiene una mancha negra en el ala anterior y venas menos marcadas.",
+        "Sus alas cerradas parecen una hoja; es frecuente en zonas frescas y umbrías."
+      ]
+    },
+    {
+      "id": "polyommatus-icarus",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/polyommatus-icarus-1.webp",
+        "img/polyommatus-icarus-2.webp"
+      ],
+      "nombre": "Polyommatus icarus",
+      "alternativas": [
+        "Azul común",
+        "Mariposa azul"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Lepidoptera",
+      "cientifico": "Polyommatus icarus",
+      "pistas": [
+        "Lepidóptero pequeño; el macho tiene el anverso violáceo y la hembra pardo, con puntos anaranjados por debajo.",
+        "Sus orugas comen leguminosas como lotos y alfalfas en prados y cunetas."
+      ],
+      "info": [
+        "Lepidoptera Lycaenidae; una mariposa diurna de la familia de los licénidos.",
+        "Envergadura de 2,5 a 3,5 cm; macho azul violeta, hembra parda; reverso gris con puntos negros y naranjas.",
+        "Prados, cunetas y pastizales de Europa, Asia y Norte de África; abundante en toda España.",
+        "Dos o tres generaciones al año; la oruga se alimenta de leguminosas y la pupa inverna.",
+        "Otras azules tienen el reverso más claro o sin puntos naranjas; el macho de esta es el más común.",
+        "Es una de las mariposas diurnas más abundantes y fáciles de ver en primavera."
+      ]
+    },
+    {
+      "id": "pararge-aegeria",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/pararge-aegeria-2.webp"
+      ],
+      "nombre": "Pararge aegeria",
+      "alternativas": [
+        "Mariposa de los muros",
+        "Ninfa de los bosques"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Lepidoptera",
+      "cientifico": "Pararge aegeria",
+      "pistas": [
+        "Lepidóptero pardo con manchas crema y pequeños ocelos negros en las alas.",
+        "Le gusta la sombra: vuela en claros y senderos arbolados posándose en hojas y helechos."
+      ],
+      "info": [
+        "Lepidoptera Nymphalidae, subfamilia Satyrinae.",
+        "Envergadura de 4 a 4,5 cm; alas pardas con manchas crema y ocelos negros con pupilas.",
+        "Bosques, sombreados y setos de Europa y Norte de África; común en la España húmeda y en montañas.",
+        "Dos o tres generaciones; la oruga come gramíneas y la especie inverna como larva o pupa.",
+        "Otras mariposas pardas de bosque tienen menos manchas; esta luce ocelos bien marcados.",
+        "Es más activa en sombra que otras mariposas y se posa a menudo en el suelo."
+      ]
+    },
+    {
+      "id": "nymphalis-antiopa",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/nymphalis-antiopa-1.webp",
+        "img/nymphalis-antiopa-2.webp"
+      ],
+      "nombre": "Nymphalis antiopa",
+      "alternativas": [
+        "Mariposa del sauce",
+        "Antiopa"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Lepidoptera",
+      "cientifico": "Nymphalis antiopa",
+      "pistas": [
+        "Lepidóptero grande de alas granate con un borde crema y manchas azules.",
+        "Sus orugas viven en árboles de ribera; los adultos pueden pasar el invierno escondidos."
+      ],
+      "info": [
+        "Lepidoptera Nymphalidae; mariposa diurna de alas dentadas.",
+        "Envergadura de 6 a 7,5 cm; alas granate oscuro con borde crema y manchas azules.",
+        "Bosques y sotos de zonas templadas del hemisferio norte; en España en el norte y zonas húmedas.",
+        "Una generación al año; la oruga come hojas de sauce, álamo y abedul.",
+        "El borde claro y las manchas azules la distinguen de otras mariposas oscuras.",
+        "Los adultos pueden vivir casi un año e invernar en huecos de árboles."
+      ]
+    },
+    {
+      "id": "gonepteryx-rhamni",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/gonepteryx-rhamni-1.webp",
+        "img/gonepteryx-rhamni-2.webp"
+      ],
+      "nombre": "Gonepteryx rhamni",
+      "alternativas": [
+        "Limonera",
+        "Mariposa limonera"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Lepidoptera",
+      "cientifico": "Gonepteryx rhamni",
+      "pistas": [
+        "Lepidóptero amarillo verdoso que parece una hoja, con un punto naranja en cada ala.",
+        "Vuela pronto en primavera; su oruga vive en el espino cerval y el aliso."
+      ],
+      "info": [
+        "Lepidoptera Pieridae; una mariposa diurna.",
+        "Envergadura de 5 a 6 cm; macho amarillo limón y hembra verdosa; alas con nervios marcados y un punto naranja.",
+        "Claros de bosque y setos de Europa y Asia templada; en España sobre todo en el norte y zonas montañosas.",
+        "Una generación al año; la oruga come hojas de espino cerval y aliso; el adulto inverna.",
+        "La cleopatra (Gonepteryx cleopatra) tiene tonos anaranjados en el macho y un punto distinto.",
+        "Es una de las mariposas más longevas: los adultos pueden vivir casi un año."
+      ]
+    },
+    {
+      "id": "talpa-europaea",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/talpa-europaea-1.webp"
+      ],
+      "nombre": "Talpa europaea",
+      "alternativas": [
+        "Topo común",
+        "Topo europeo",
+        "Talpa talpa"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Eulipotyphla",
+      "cientifico": "Talpa europaea",
+      "pistas": [
+        "Mamífero subterráneo de pelo aterciopelado y patas delanteras anchas para excavar.",
+        "Ojos diminutos y hocico rosado; sus montones de tierra delatan las galerías."
+      ],
+      "info": [
+        "Mamífero eulipotiflo (Eulipotyphla) de la familia Talpidae.",
+        "De 12 a 16 cm; pelaje negro aterciopelado, hocico rosado, ojos diminutos cubiertos y patas delanteras anchas con uñas fuertes.",
+        "Suelos sueltos de prados, huertos y bosques de Europa; en la Península los topos son Talpa occidentalis y T. aquitania.",
+        "Vive en galerías que excava con las patas delanteras; come lombrices e insectos; activo de día y de noche y no hiberna.",
+        "El desmán nada y tiene trompa; los topos ibéricos son especies distintas, casi idénticas a simple vista.",
+        "Los montones de tierra (topineras) delatan sus galerías; no es un roedor, sino un insectívoro."
+      ]
+    },
+    {
+      "id": "mustela-putorius",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/mustela-putorius-1.webp",
+        "img/mustela-putorius-2.webp"
+      ],
+      "nombre": "Mustela putorius",
+      "alternativas": [
+        "Turón",
+        "Turon europeo"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Carnivora",
+      "cientifico": "Mustela putorius",
+      "pistas": [
+        "Carnívoro alargado y oscuro con máscara facial clara y orejas pequeñas.",
+        "Nocturno y solitario; segrega un líquido maloliente como defensa."
+      ],
+      "info": [
+        "Mamífero carnívoro de la familia Mustelidae.",
+        "De 40 a 60 cm con la cola; cuerpo alargado, pelo pardo oscuro, máscara facial clara y orejas pequeñas.",
+        "Bosques, riberas y campiñas de Europa occidental; en España es escaso y vive sobre todo en el norte y el centro.",
+        "Nocturno y solitario; come roedores, anfibios y aves; no hiberna y se reproduce en primavera.",
+        "La garduña tiene una mancha blanca en la garganta y cola más larga; el turón es más oscuro, con máscara y sin babero.",
+        "Es el antepasado del hurón doméstico; segrega un líquido maloliente de sus glándulas anales como defensa."
+      ]
+    },
+    {
+      "id": "crocidura-russula",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/crocidura-russula-1.webp",
+        "img/crocidura-russula-2.webp"
+      ],
+      "nombre": "Crocidura russula",
+      "alternativas": [
+        "Musaraña gris",
+        "Musarana gris"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Cantabria"
+      ],
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Eulipotyphla",
+      "cientifico": "Crocidura russula",
+      "pistas": [
+        "Pequeño insectívoro de hocico largo y puntiagudo, orejas diminutas y dientes agudos.",
+        "Necesita comer muy a menudo; su saliva paraliza pequeños invertebrados."
+      ],
+      "info": [
+        "Mamífero eulipotiflo (Eulipotyphla) de la familia Soricidae; no es un ratón.",
+        "De 6 a 9 cm más la cola; pelo gris parduzco, hocico largo y puntiagudo, orejas pequeñas y dientes puntiagudos.",
+        "Matorral, jardines y cultivos del oeste de Europa y del norte de África; común en la península ibérica.",
+        "Insectívora; come insectos, arañas y caracoles; activa de día y de noche y necesita comer con frecuencia.",
+        "Los ratones tienen incisivos y cola larga; la musaraña tiene dientes puntiagudos, hocico largo y orejas diminutas.",
+        "Su saliva es venenosa para pequeños invertebrados; es uno de los pocos mamíferos venenosos de Europa."
+      ]
+    },
+    {
+      "id": "tobamovirus-tabaci",
+      "tipo": "histologia",
+      "categoria": "Microorganismos",
+      "imagenes": [
+        "img/virus-mosaico-tabaco-1.webp"
+      ],
+      "nombre": "Tobamovirus tabaci",
+      "alternativas": [
+        "Virus del mosaico del tabaco",
+        "Tobacco mosaic virus",
+        "TMV"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Orthornavirae",
+      "grupo": "Alsuviricetes",
+      "orden": "Martellivirales",
+      "cientifico": "Tobamovirus tabaci",
+      "pistas": [
+        "Partícula en forma de bastoncillo rígido, solo visible al microscopio electrónico.",
+        "Infecta hojas de plantas y provoca manchas claras y oscuras sobre ellas."
+      ],
+      "info": [
+        "Virus vegetal de la especie Tobamovirus tabaci, antes llamada Tobacco mosaic virus.",
+        "Microscopía electrónica de transmisión con tinción negativa; 160 000×.",
+        "Partículas rígidas en forma de bastón, de unos 300 nm, con ARN y cápside proteica.",
+        "No presenta envoltura lipídica, a diferencia de muchos virus animales.",
+        "Se multiplica dentro de células vegetales.",
+        "Infecta plantas como el tabaco; se transmite por contacto mecánico."
+      ]
+    },
+    {
+      "id": "anglesita",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/anglesita-1.webp"
+      ],
+      "nombre": "Anglesita",
+      "alternativas": [
+        "Anglesita mineral"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Cristales incoloros o amarillentos, muy pesados y con brillo de diamante.",
+        "Se forma al oxidarse un sulfuro de plomo en la zona alta de los filones."
+      ],
+      "info": [
+        "Sulfato: PbSO4, sulfato de plomo; clase de los sulfatos.",
+        "Cristales tabulares o prismáticos, incoloros, blancos, grises o amarillentos.",
+        "Dureza 2,5-3; densidad 6,3, muy pesada; brillo adamantino.",
+        "La cerusita también es de plomo, pero es un carbonato y efervesce con ácido.",
+        "Se forma en la zona de oxidación de los filones de galena, junto a cerusita.",
+        "Mena menor de plomo y mineral de colección; abunda en Cartagena y Sierra Morena."
+      ]
+    },
+    {
+      "id": "epidota",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/epidota-1.webp",
+        "img/epidota-2.webp"
+      ],
+      "nombre": "Epidota",
+      "alternativas": [
+        "Epidoto"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Cristales prismáticos de color verde pistacho, solos o en costras sobre otras rocas.",
+        "Aparece donde el calor y el agua alteran rocas ígneas y esquistos."
+      ],
+      "info": [
+        "Sorosilicato: Ca2(Al,Fe)3(SiO4)3(OH); clase de los silicatos.",
+        "Cristales prismáticos alargados o masas granudas; verde pistacho a verde oscuro.",
+        "Dureza 6-7; densidad 3,4; brillo vítreo; raya gris.",
+        "La clorita es mucho más blanda y hojosa; el olivino es más amarillo y no forma prismas.",
+        "Se forma por metamorfismo de baja temperatura y por alteración hidrotermal.",
+        "Aparece en esquistos y skarns; es común en las rocas metamórficas del Macizo Ibérico."
+      ]
+    },
+    {
+      "id": "smithsonita",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/smithsonita-1.webp",
+        "img/smithsonita-2.webp"
+      ],
+      "nombre": "Smithsonita",
+      "alternativas": [
+        "Cincita"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Costras y bolitas verdes, azules o rosadas, con brillo nacarado, en minas de zinc.",
+        "Se forma al oxidarse la blenda y lleva el apellido de un científico británico."
+      ],
+      "info": [
+        "Carbonato: ZnCO3, carbonato de zinc; clase de los carbonatos.",
+        "Masas botroidales o reniformes y cristales romboédricos; verde, azul, rosa o blanca.",
+        "Dureza 4,5-5; densidad 4,3; efervesce con ácido caliente.",
+        "La hemimorfita también es de zinc, pero forma cristales en punta y es más blanda.",
+        "Se forma en la zona de oxidación de los yacimientos de zinc, junto a hemimorfita.",
+        "Mena de zinc y mineral de colección; aparece en Reocín (Cantabria)."
+      ]
+    },
+    {
+      "id": "anhidrita",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/anhidrita-1.webp"
+      ],
+      "nombre": "Anhidrita",
+      "alternativas": [
+        "Sulfato cálcico anhidro"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Mineral blanquecino, sin agua en su fórmula, que al mojarse se hincha y se transforma.",
+        "Aparece en capas de sal y yeso, donde el agua se evaporó por completo."
+      ],
+      "info": [
+        "Sulfato: CaSO4, sulfato cálcico anhidro; clase de los sulfatos.",
+        "Cristales rómbicos o masas nodulares y fibrosas; blanco, gris o azulado.",
+        "Dureza 3,5; densidad 2,9; brillo vítreo a perlado.",
+        "El yeso lleva agua en su fórmula, es más blando y se raya con la uña.",
+        "Precipita en cuencas evaporíticas, antes que el yeso, cuando la salmuera se concentra.",
+        "Se usa en cementos y como desecante; hay grandes masas en las cuencas terciarias españolas."
+      ]
+    },
+    {
+      "id": "wolframita",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/wolframita-1.webp"
+      ],
+      "nombre": "Wolframita",
+      "alternativas": [
+        "Wolframita (tungstato)",
+        "Mena de wolframio"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Cristales negros, muy pesados y de brillo graso, en filones de cuarzo junto a granitos.",
+        "De él se saca el metal con que se hacen filamentos de bombilla y aceros muy duros."
+      ],
+      "info": [
+        "Tungstato: (Fe,Mn)WO4, solución sólida de hierro y manganeso; clase de los tungstatos.",
+        "Cristales tabulares o prismáticos, negros o pardos oscuros; a veces en masas.",
+        "Dureza 4,5-5,5; densidad 7,1-7,5, muy pesada; brillo submetálico a graso.",
+        "La casiterita es de estaño, más clara y menos densa; la magnetita es magnética.",
+        "Se forma en filones hidrotermales de alta temperatura ligados a granitos.",
+        "Mena de wolframio (tungsteno); hubo minas en Galicia y en Barruecopardo (Salamanca)."
+      ]
+    },
+    {
+      "id": "lutraria-lutraria",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/lutraria-lutraria-1.webp",
+        "img/lutraria-lutraria-2.webp"
+      ],
+      "nombre": "Lutraria lutraria",
+      "alternativas": [
+        "Almejón",
+        "Almeja de mar"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Mactridae",
+      "cientifico": "Lutraria lutraria",
+      "pistas": [
+        "Bivalvo grande y frágil con dos sifones largos pegados que sobresalen de la arena.",
+        "Vive enterrado en fondos de arena y fango; sus valvas son finas y se rompen con facilidad."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Mactridae; un bivalvo marino.",
+        "Valvas de 10 a 15 cm, finas y ovaladas, de color blanco o crema; sifones largos y unidos.",
+        "Fondos arenosos y fangosos del Atlántico y el Mediterráneo, desde la orilla hasta aguas profundas.",
+        "Se entierra hasta 30 cm y filtra agua con los sifones; se alimenta de plancton y materia orgánica.",
+        "La almeja común es menor y más redondeada; el almejón es grande, frágil y con sifones muy largos.",
+        "Se pesca con draga; su carne es apreciada aunque la concha se rompe fácilmente."
+      ]
+    },
+    {
+      "id": "donax-vittatus",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/donax-vittatus-1.webp",
+        "img/donax-vittatus-2.webp"
+      ],
+      "nombre": "Donax vittatus",
+      "alternativas": [
+        "Coquina",
+        "Coquina rayada"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Donacidae",
+      "cientifico": "Donax vittatus",
+      "pistas": [
+        "Bivalvo pequeño y alargado de playas arenosas, con bandas de colores.",
+        "Se entierra muy rápido cuando la ola lo deja al descubierto."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Donacidae; un bivalvo marino.",
+        "Valvas de 2,5 a 3,5 cm, alargadas y en cuña, con bandas moradas, amarillas o blancas.",
+        "Playas de arena fina con oleaje del Atlántico nororiental; en España en la costa atlántica.",
+        "Filtrador; se entierra deprisa con el pie y soporta la resaca; vive en la zona de batiente.",
+        "Donax trunculus es más corto y redondeado; este es más alargado y con bandas.",
+        "Las conchas vacías aparecen en grandes cantidades en la orilla tras el temporal."
+      ]
+    },
+    {
+      "id": "modiolus-modiolus",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/modiolus-modiolus-1.webp",
+        "img/modiolus-modiolus-2.webp"
+      ],
+      "nombre": "Modiolus modiolus",
+      "alternativas": [
+        "Mejillón grande",
+        "Modiolo"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Mytilidae",
+      "cientifico": "Modiolus modiolus",
+      "pistas": [
+        "Bivalvo robusto, de concha hinchada y color pardo.",
+        "Forma agrupaciones en fondos rocosos fríos del Atlántico norte."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Mytilidae; un bivalvo marino.",
+        "Valvas de 10 a 15 cm, gruesas y convexas, pardas o violáceas; umbo por debajo del extremo anterior.",
+        "Fondos rocosos y de grava del Atlántico norte, desde el Ártico hasta el golfo de Vizcaya.",
+        "Se fija con filamentos a rocas y conchas y forma bancos; filtra plancton.",
+        "El mejillón común (Mytilus) es menor, más alargado y con el umbo terminal.",
+        "Sus bancos dan refugio a peces y otros invertebrados; crece muy despacio."
+      ]
+    },
+    {
+      "id": "glycymeris-glycymeris",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/glycymeris-glycymeris.webp"
+      ],
+      "nombre": "Glycymeris glycymeris",
+      "alternativas": [
+        "Almeja redonda"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Glycymerididae",
+      "cientifico": "Glycymeris glycymeris",
+      "pistas": [
+        "Valva gruesa y casi circular con costillas finas y color variable.",
+        "Vive en fondos de arena y grava; sus conchas vacías abundan en las playas."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Glycymerididae; un bivalvo marino.",
+        "Valvas de 4 a 6 cm, casi circulares, con costillas finas y dibujo de bandas pardas o rojizas.",
+        "Fondos de arena y grava del Atlántico nororiental y el Mediterráneo, cerca de la costa.",
+        "Filtrador; vive semienterrado y puede desplazarse lentamente con el pie.",
+        "Otras almejas redondas tienen costillas más gruesas o carecen de ellas.",
+        "Sus valvas fósiles y actuales son muy comunes en las playas."
+      ]
+    },
+    {
+      "id": "fabulina-fabula",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/fabulina-fabula-1.webp"
+      ],
+      "nombre": "Fabulina fabula",
+      "alternativas": [
+        "Tellina fabula",
+        "Almeja pequeña"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Tellinidae",
+      "cientifico": "Fabulina fabula",
+      "pistas": [
+        "Bivalvo fino y aplanado, de color rosado o blanco, típico de arena fina.",
+        "Tiene sifones largos y vive enterrado en la arena, donde filtra el agua."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Tellinidae; un bivalvo marino.",
+        "Valvas de 1,5 a 2 cm, finas, ovaladas y algo aplanadas, blancas o rosadas.",
+        "Arena fina de fondos someros del Atlántico nororiental y el Mediterráneo.",
+        "Filtrador; se entierra con sifones largos y ocupa las capas superficiales del sedimento.",
+        "Antes se llamaba Tellina fabula; hoy se incluye en el género Fabulina.",
+        "Es abundante y sirve de alimento a peces y aves limícolas."
+      ]
+    },
+    {
+      "id": "barnea-candida",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/barnea-candida.webp"
+      ],
+      "nombre": "Barnea candida",
+      "alternativas": [
+        "Folas",
+        "Barrena blanca"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Pholadidae",
+      "cientifico": "Barnea candida",
+      "pistas": [
+        "Bivalvo alargado y blanco que perfora rocas y maderas con el extremo de la concha.",
+        "Vive dentro de un agujero que él mismo excava en roca blanda o turba."
+      ],
+      "info": [
+        "Mollusca Bivalvia de la familia Pholadidae; un bivalvo perforador.",
+        "Valvas de 5 a 8 cm, alargadas y blancas, con la parte anterior cubierta de finas rugosidades.",
+        "Rocas blandas, margas y maderas sumergidas del Atlántico nororiental y el Mediterráneo.",
+        "Perfora la roca con movimientos de la concha; filtra agua y vive dentro del agujero.",
+        "El dátil de mar (Lithophaga) es más pequeño, pardo y vive en roca caliza; este es blanco y mayor.",
+        "Sus agujeros erosionan rocas costeras y maderas sumergidas."
+      ]
+    },
+    {
+      "id": "galathea-squamifera",
+      "tipo": "animal",
+      "categoria": "Otros artrópodos",
+      "imagenes": [
+        "img/galathea-squamifera-3.webp"
+      ],
+      "nombre": "Galathea squamifera",
+      "alternativas": [
+        "Sastre negro"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Malacostraca",
+      "orden": "Decapoda",
+      "cientifico": "Galathea squamifera",
+      "pistas": [
+        "Crustáceo marino pardo con el cuerpo aplanado y el primer par de patas terminado en pinzas largas.",
+        "Se refugia bajo piedras; su rostro es triangular y tiene cuatro espinas a cada lado."
+      ],
+      "info": [
+        "Crustáceo decápodo anomuro de la familia Galatheidae.",
+        "Cuerpo aplanado, pardo verdoso; rostro triangular y pinzas largas y bien desarrolladas.",
+        "Costas rocosas del Atlántico nororiental y Mediterráneo; se esconde bajo piedras y en grietas.",
+        "Se alimenta de detritos y carroña; las hembras transportan los huevos.",
+        "A diferencia de Galathea strigosa, carece de las llamativas bandas azules de esa especie.",
+        "Puede desplazarse hacia atrás impulsándose con el abdomen."
+      ]
+    },
+    {
+      "id": "pagurus-prideaux",
+      "tipo": "animal",
+      "categoria": "Otros artrópodos",
+      "imagenes": [
+        "img/pagurus-prideaux-1.webp",
+        "img/pagurus-prideaux-2.webp"
+      ],
+      "nombre": "Pagurus prideaux",
+      "alternativas": [
+        "Ermitaño de Prideaux",
+        "Cangrejo ermitaño de fondo"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Malacostraca",
+      "orden": "Decapoda",
+      "cientifico": "Pagurus prideaux",
+      "pistas": [
+        "Crustáceo de abdomen blando que se refugia en una concha de caracol vacía.",
+        "Suele llevar encima un animal de tentáculos urticantes que lo protege."
+      ],
+      "info": [
+        "Crustacea Decapoda de la familia Paguridae; un cangrejo ermitaño.",
+        "Escudo cefalotorácico de hasta 14 mm y cuerpo total de unos 6 cm; pinzas desiguales y abdomen retorcido.",
+        "Fondos de arena, grava y fango con conchas, desde la orilla hasta unos 400 m; Atlántico y Mediterráneo.",
+        "Carroñero y detritívoro; ocupa conchas de gasterópodos que cambia al crecer.",
+        "El ermitaño común (Pagurus bernhardus) es mayor y no suele llevar anémona sobre la concha.",
+        "Vive asociado a la anémona manto (Anemonia viridis), que se instala sobre su concha."
+      ]
+    },
+    {
+      "id": "polybius-depurator",
+      "tipo": "animal",
+      "categoria": "Otros artrópodos",
+      "imagenes": [
+        "img/polybius-depurator-1.webp",
+        "img/polybius-depurator-2.webp"
+      ],
+      "nombre": "Polybius depurator",
+      "alternativas": [
+        "Nécora azul",
+        "Cangrejo nadador azul",
+        "Liocarcinus depurator"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Malacostraca",
+      "orden": "Decapoda",
+      "cientifico": "Polybius depurator",
+      "pistas": [
+        "Crustáceo de caparazón ancho, con el último par de patas aplanado como remo.",
+        "Nada con soltura y se entierra en la arena al sentirse amenazado."
+      ],
+      "info": [
+        "Crustacea Decapoda de la familia Polybiidae; un cangrejo nadador.",
+        "Caparazón de 3 a 4 cm, más ancho que largo y algo azulado; último par de patas aplanado en forma de remo.",
+        "Fondos arenosos y fangosos del Atlántico nororiental y el Mediterráneo, hasta unos 100 m.",
+        "Depredador y carroñero de moluscos y pequeños crustáceos; se entierra con rapidez.",
+        "Antes se llamaba Liocarcinus depurator; hoy se sitúa en el género Polybius.",
+        "Es una captura habitual en pesquerías costeras y en la pesca de arrastre."
+      ]
+    },
+    {
+      "id": "ixodes-ricinus",
+      "tipo": "animal",
+      "categoria": "Otros artrópodos",
+      "imagenes": [
+        "img/ixodes-ricinus-1.webp",
+        "img/ixodes-ricinus-2.webp"
+      ],
+      "nombre": "Ixodes ricinus",
+      "alternativas": [
+        "Garrapata común",
+        "Garrapata de los bosques"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Arachnida",
+      "orden": "Ixodida",
+      "cientifico": "Ixodes ricinus",
+      "pistas": [
+        "Arácnido parásito de cuerpo ovalado que se hincha al chupar sangre.",
+        "Se sube a la vegetación y espera a que pase un animal o una persona para engancharse."
+      ],
+      "info": [
+        "Arachnida Ixodida de la familia Ixodidae; una garrapata dura.",
+        "Hembra de 3 a 4 mm sin alimentar y hasta 11 mm hinchada; cuerpo oval, sin segmentos, con cuatro pares de patas.",
+        "Bosques y pastos húmedos de Europa; en España sobre todo en el norte y zonas de montaña.",
+        "Parásito hematófago con tres hospedadores en su ciclo; puede transmitir la bacteria de la enfermedad de Lyme.",
+        "El cuerpo blando y el escudo dorsal la distinguen de otros ácaros; la garrapata del perro es otra especie.",
+        "Sus picaduras pueden transmitir borreliosis y otras enfermedades; conviene revisarse tras el campo."
+      ]
+    },
+    {
+      "id": "echinocardium-cordatum",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/echinocardium-cordatum-1.webp",
+        "img/echinocardium-cordatum-2.webp"
+      ],
+      "nombre": "Echinocardium cordatum",
+      "alternativas": [
+        "Erizo corazón",
+        "Erizo de arena"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Cantabria"
+      ],
+      "reino": "Animalia",
+      "grupo": "Echinoidea",
+      "orden": "Spatangoida",
+      "cientifico": "Echinocardium cordatum",
+      "pistas": [
+        "Animal marino de contorno oval y espinas finas que vive enterrado en el sedimento.",
+        "Su caparazón blanco aparece varado en la orilla con un surco profundo."
+      ],
+      "info": [
+        "Echinodermata Echinoidea; un erizo irregular, no un erizo de mar redondo.",
+        "Caparazón de 5 a 8 cm, acorazonado y cubierto de espinas finas; surco anterior con podios.",
+        "Arena y fango de fondos someros del Atlántico y el Mediterráneo; vive enterrado a 10-20 cm.",
+        "Detritívoro: recoge materia orgánica del sedimento con los podios y las espinas.",
+        "Los erizos regulares son redondos y viven sobre rocas; este es acorazonado y vive enterrado.",
+        "Su caparazón blanco es muy común entre los restos que llegan a la orilla."
+      ]
+    },
+    {
+      "id": "cerianthus-membranaceus",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/cerianthus-membranaceus-1.webp"
+      ],
+      "nombre": "Cerianthus membranaceus",
+      "alternativas": [
+        "Anémona de tubo",
+        "Cerianto"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Anthozoa",
+      "orden": "Ceriantharia",
+      "cientifico": "Cerianthus membranaceus",
+      "pistas": [
+        "Animal marino de tentáculos largos y finos que vive dentro de una funda de mucus y sedimento.",
+        "Tiene dos coronas de tentáculos y se esconde al menor contacto."
+      ],
+      "info": [
+        "Cnidaria Anthozoa, orden Ceriantharia; un antozoo de tubo, no una actinia.",
+        "Hasta 40 cm con los tentáculos extendidos; dos coronas: una de tentáculos largos y otra de cortos.",
+        "Fondos de arena y fango del Mediterráneo y del Atlántico oriental, entre 5 y 100 m.",
+        "Vive en un tubo blando que fabrica con mucus y sedimento; de noche extiende los tentáculos para capturar plancton.",
+        "Las actinias no forman tubo y suelen tener una sola corona de tentáculos.",
+        "Sus tubos se ven en fondos arenosos y albergan a otros pequeños animales."
+      ]
+    },
+    {
+      "id": "grantia-compressa",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/grantia-compressa-1.webp",
+        "img/grantia-compressa-2.webp"
+      ],
+      "nombre": "Grantia compressa",
+      "alternativas": [
+        "Esponja calcárea",
+        "Grantia"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Calcarea",
+      "orden": "Leucosolenida",
+      "cientifico": "Grantia compressa",
+      "pistas": [
+        "Animal filtrador blanco en forma de bolsa aplanada que vive en rocas de la orilla.",
+        "Tiene un orificio grande por el que sale el agua; su esqueleto es de espículas minerales."
+      ],
+      "info": [
+        "Porifera de la clase Calcarea; una esponja calcárea.",
+        "Cuerpo de 2 a 5 cm, blanco y aplanado en forma de bolsa, con un ósculo y poros finos.",
+        "Charcas y rocas de la zona intermareal del Atlántico nororiental; común en el norte de España.",
+        "Filtradora: aspira agua por los poros y retiene partículas; su esqueleto son espículas de carbonato cálcico.",
+        "Otras esponjas son más grandes, de colores y con espículas silíceas.",
+        "Es una de las esponjas más fáciles de ver en las charcas de marea."
+      ]
+    },
+    {
+      "id": "botryllus-schlosseri",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/botryllus-schlosseri-1.webp",
+        "img/botryllus-schlosseri-2.webp"
+      ],
+      "nombre": "Botryllus schlosseri",
+      "alternativas": [
+        "Ascidia colonial",
+        "Botrillo"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Ascidiacea",
+      "orden": "Stolidobranchia",
+      "cientifico": "Botryllus schlosseri",
+      "pistas": [
+        "Animal marino que forma manchas con pequeñas rosetas de pétalos.",
+        "Cada grupo de zooides comparte un sifón común; vive sobre algas y rocas."
+      ],
+      "info": [
+        "Chordata Tunicata, clase Ascidiacea; una ascidia colonial.",
+        "Colonias de 10 a 20 cm; zooides diminutos agrupados en rosetas alrededor de un sifón común.",
+        "Costas rocosas y algas del Atlántico y el Mediterráneo; común en puertos y zonas someras.",
+        "Filtradora; cada zooide aspira agua y la colonia expulsa el agua por sifones comunes.",
+        "Las ascidias solitarias tienen un cuerpo individual; esta forma colonias en roseta.",
+        "Es una especie invasora cosmopolita y un modelo de estudio del desarrollo y la inmunidad."
+      ]
+    },
+    {
+      "id": "merluccius-merluccius",
+      "tipo": "animal",
+      "categoria": "Peces",
+      "imagenes": [
+        "img/merluccius-merluccius-1.webp"
+      ],
+      "nombre": "Merluccius merluccius",
+      "alternativas": [
+        "Merluza",
+        "Merluza europea",
+        "Pescada"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Actinopterygii",
+      "orden": "Gadiformes",
+      "cientifico": "Merluccius merluccius",
+      "pistas": [
+        "Pez plateado de cabeza grande y boca amplia, con dos aletas dorsales y una anal.",
+        "Vive en fondos profundos y sube de noche a cazar; es muy apreciado en la cocina."
+      ],
+      "info": [
+        "Pez teleósteo del orden Gadiformes, familia Merlucciidae; no es un bacalao.",
+        "Cuerpo alargado y plateado, cabeza grande, dos aletas dorsales y una anal; boca amplia con dientes fuertes.",
+        "Atlántico oriental y Mediterráneo; fondos de 100 a 1.000 m, más somera de noche cuando sube a cazar.",
+        "Depredador de peces y calamares; desova en invierno; crece despacio y puede vivir varias décadas.",
+        "El abadejo tiene tres aletas dorsales y una barbilla; la merluza tiene dos dorsales y carece de barbilla.",
+        "Es una de las especies más consumidas en España; su pesca se regula con cuotas y tallas mínimas."
+      ]
+    },
+    {
+      "id": "scophthalmus-rhombus",
+      "tipo": "animal",
+      "categoria": "Peces",
+      "imagenes": [
+        "img/scophthalmus-rhombus-1.webp"
+      ],
+      "nombre": "Scophthalmus rhombus",
+      "alternativas": [
+        "Rombo",
+        "Rombo liso",
+        "Rémol"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Actinopterygii",
+      "orden": "Pleuronectiformes",
+      "cientifico": "Scophthalmus rhombus",
+      "pistas": [
+        "Pez plano casi circular, de piel lisa y ojos en el lado izquierdo, camuflado en la arena.",
+        "A menudo solo se le ven los ojos y el contorno; su aleta dorsal tiene radios espinosos."
+      ],
+      "info": [
+        "Pez plano del orden Pleuronectiformes, familia Scophthalmidae; los dos ojos quedan en el lado izquierdo.",
+        "Cuerpo rómbico, casi circular y de piel lisa, con manchas claras; aleta dorsal con radios espinosos.",
+        "Fondos arenosos y fangosos de la plataforma, entre 5 y 70 m; Atlántico oriental, Mediterráneo y mar Negro.",
+        "Se entierra en la arena para camuflarse; come peces, crustáceos y cefalópodos; desova en primavera y verano.",
+        "El rodaballo tiene bultos óseos y es más grueso; el lenguado es alargado y con los ojos en el lado derecho.",
+        "Su camuflaje es tan bueno que a menudo solo se distinguen los ojos que sobresalen de la arena."
+      ]
+    },
+    {
+      "id": "molva-molva",
+      "tipo": "animal",
+      "categoria": "Peces",
+      "imagenes": [
+        "img/molva-molva-2.webp"
+      ],
+      "nombre": "Molva molva",
+      "alternativas": [
+        "Maruca",
+        "Lengua de perro",
+        "Ling"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Actinopterygii",
+      "orden": "Gadiformes",
+      "cientifico": "Molva molva",
+      "pistas": [
+        "Pez muy alargado, pardo con moteado claro, que vive entre rocas profundas.",
+        "Tiene una barbilla corta y aletas dorsales largas; se pesca con palangre."
+      ],
+      "info": [
+        "Pez gadiforme de la familia Lotidae, pariente del bacalao; cuerpo de aspecto anguiliforme.",
+        "Cuerpo muy alargado y pardo con moteado claro; cabeza alargada, barbilla corta y aletas dorsales largas.",
+        "Atlántico norte y Mediterráneo occidental; fondos rocosos de 100 a 1.000 m, también en cuevas y grietas.",
+        "Depredador de peces, crustáceos y cefalópodos; desova en primavera y puede vivir más de 20 años.",
+        "El congrio es más oscuro y sin escamas visibles; esta especie tiene escamas pequeñas y una barbilla corta.",
+        "Se pesca con palangre y es apreciada por su carne firme; aparece en mercados del norte de España."
+      ]
+    },
+    {
+      "id": "fumaria-officinalis",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/fumaria-officinalis-1.webp"
+      ],
+      "nombre": "Fumaria officinalis",
+      "alternativas": [
+        "Fumaria",
+        "Palomilla"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Cantabria"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Papaveraceae",
+      "cientifico": "Fumaria officinalis",
+      "pistas": [
+        "Hierba anual de hojas muy divididas y flores rosadas con la punta púrpura, en racimos.",
+        "Sus florecillas llevan un pequeño espolón; crece como mala hierba en cultivos y terrenos removidos."
+      ],
+      "info": [
+        "Papaveráceas (Papaveraceae), subfamilia Fumarioideae; a veces se ha tratado como familia Fumariaceae.",
+        "Hojas muy divididas, de segmentos estrechos; flores rosadas con el ápice púrpura en racimos; fruto pequeño y globoso.",
+        "Cultivos, baldíos y terrenos removidos; presente en casi toda la península ibérica.",
+        "Planta anual; florece de marzo a junio y se reproduce por semilla.",
+        "Frente a F. capreolata, tiene flores menores y segmentos de hoja más estrechos.",
+        "Maleza frecuente de cultivos; se ha usado en herbolaria tradicional como depurativa."
+      ]
+    },
+    {
+      "id": "arctotheca-calendula",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/arctotheca-calendula-1.webp",
+        "img/arctotheca-calendula-2.webp"
+      ],
+      "nombre": "Arctotheca calendula",
+      "alternativas": [
+        "Arctotheca",
+        "Calendula silvestre"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Asteraceae",
+      "cientifico": "Arctotheca calendula",
+      "pistas": [
+        "Hierba baja de hojas lobuladas con flores amarillas parecidas a margaritas de centro oscuro.",
+        "Procede del sur de África y se ha naturalizado en arenales y bordes de caminos del litoral."
+      ],
+      "info": [
+        "Asteráceas (Asteraceae), la familia de las margaritas y los girasoles.",
+        "Hierba anual o perenne de tallos postrados; hojas lobuladas; capítulos amarillos con disco central oscuro.",
+        "Arenales, dunas y lugares alterados; originaria de Sudáfrica y naturalizada en las costas mediterráneas.",
+        "Florece en primavera; se extiende por semillas y por tallos que enraízan.",
+        "Sus capítulos recuerdan a una margarita, pero el centro oscuro y las hojas lobuladas la caracterizan.",
+        "Se cultiva como ornamental y se comporta como colonizadora en zonas alteradas."
+      ]
+    },
+    {
+      "id": "convallaria-majalis",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/convallaria-majalis-1.webp",
+        "img/convallaria-majalis-2.webp"
+      ],
+      "nombre": "Convallaria majalis",
+      "alternativas": [
+        "Lirio de los valles",
+        "Muguete",
+        "Convallaria"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Castilla y León"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Asparagaceae",
+      "cientifico": "Convallaria majalis",
+      "pistas": [
+        "Pequeñas flores blancas acampanadas que cuelgan en un racimo bajo dos o tres hojas anchas.",
+        "Después maduran bayas rojas; toda la planta es tóxica y vive en bosques frescos y sombreados."
+      ],
+      "info": [
+        "Asparagáceas (Asparagaceae); antes se incluía en las liliáceas.",
+        "Dos o tres hojas anchas y pecioladas; flores blancas acampanadas colgantes en racimo; bayas rojas.",
+        "Bosques frescos y sombreados de Europa; en España, sobre todo en el Pirineo y la cordillera Cantábrica.",
+        "Perenne y rizomatosa; florece en primavera y se propaga por rizomas.",
+        "El sello de Salomón tiene las flores a lo largo del tallo y en las axilas; aquí cuelgan de un solo escapo.",
+        "Muy tóxica por glucósidos cardíacos; se cultiva como ornamental y tuvo uso medicinal."
+      ]
+    },
+    {
+      "id": "geranium-pusillum",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/geranium-pusillum-1.webp",
+        "img/geranium-pusillum-2.webp"
+      ],
+      "nombre": "Geranium pusillum",
+      "alternativas": [
+        "Geranio pequeñito"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Geraniaceae",
+      "cientifico": "Geranium pusillum",
+      "pistas": [
+        "Hierba anual menuda, postrada, con hojas palmeadas lobuladas y flores lilas de cinco pétalos.",
+        "Su fruto alargado recuerda al pico de una grulla; crece en jardines, cultivos y bordes de camino."
+      ],
+      "info": [
+        "Geraniáceas (Geraniaceae), la familia de los geranios y las agujas de pastor.",
+        "Hierba anual de tallos tendidos; hojas palmeadas con lóbulos; flores lilas pequeñas de cinco pétalos; fruto en pico.",
+        "Terrenos ruderales, cultivos, jardines y caminos; extendida por Europa y común en España.",
+        "Anual; florece de primavera a verano y dispersa las semillas al abrirse el fruto.",
+        "Otras especies del género tienen flores mayores o hojas más redondeadas; esta destaca por su tamaño menudo.",
+        "Es una mala hierba frecuente en jardines y huertos, sin uso destacado."
+      ]
+    },
+    {
+      "id": "lolium-multiflorum",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/lolium-multiflorum-1.webp",
+        "img/lolium-multiflorum-2.webp"
+      ],
+      "nombre": "Lolium multiflorum",
+      "alternativas": [
+        "Raygrás italiano",
+        "Raigrás italiano",
+        "Lolium"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Poaceae",
+      "cientifico": "Lolium multiflorum",
+      "pistas": [
+        "Gramínea de espiga alargada con espiguillas alternas y aristas cortas; hojas verdes y planas.",
+        "Se siembra en praderas de forraje y crece también en bordes de cultivos y caminos."
+      ],
+      "info": [
+        "Poáceas (Poaceae), la familia de los cereales y las gramíneas.",
+        "Espiga con espiguillas alternas pegadas al raquis y aristas cortas; hojas planas y verdes.",
+        "Praderas, bordes de cultivos y caminos; originaria de Europa y el Mediterráneo, cultivada y naturalizada.",
+        "Anual o bienal; florece en primavera y verano; es de crecimiento rápido.",
+        "El raigrás perenne tiene espiguillas sin aristas y más pequeñas; este las lleva.",
+        "Forraje muy apreciado para el ganado y para resembrar céspedes."
+      ]
+    },
+    {
+      "id": "musa-acuminata",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/musa-acuminata-1.webp",
+        "img/musa-acuminata-2.webp"
+      ],
+      "nombre": "Musa acuminata",
+      "alternativas": [
+        "Banano",
+        "Platanero",
+        "Musa"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Musaceae",
+      "cientifico": "Musa acuminata",
+      "pistas": [
+        "Planta gigante de hojas enormes y pseudotallo, con un racimo colgante de frutos alargados.",
+        "No es un árbol: su tronco es un conjunto de vainas foliares; se cultiva en regiones tropicales."
+      ],
+      "info": [
+        "Musáceas (Musaceae), familia de las plataneras.",
+        "Hierba gigante con pseudotallo y hojas grandes; inflorescencia colgante; frutos agrupados en manos.",
+        "Cultivos tropicales y subtropicales; en España se cultiva en Canarias.",
+        "Perenne rizomatosa; los frutos comerciales son partenocárpicos y sin semillas.",
+        "Las especies silvestres tienen semillas; los cultivares comestibles apenas las forman.",
+        "Su fruto es el plátano o banana, uno de los alimentos más cultivados del mundo."
+      ]
+    },
+    {
+      "id": "passiflora-caerulea",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/passiflora-caerulea-1.webp",
+        "img/passiflora-caerulea-2.webp"
+      ],
+      "nombre": "Passiflora caerulea",
+      "alternativas": [
+        "Pasionaria",
+        "Passiflora"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Passifloraceae",
+      "cientifico": "Passiflora caerulea",
+      "pistas": [
+        "Trepadora con zarcillos y flores llamativas de corona azulada y cinco pétalos pálidos.",
+        "Sus frutos son anaranjados y ovalados; se cultiva en jardines y se asilvestra en la costa."
+      ],
+      "info": [
+        "Pasifloráceas (Passifloraceae), familia de la fruta de la pasión.",
+        "Liana con zarcillos; hojas palmeadas; flores con corona de filamentos azules; fruto anaranjado.",
+        "Originaria de Sudamérica; cultivada y naturalizada en jardines y setos de la España mediterránea.",
+        "Trepadora perenne; florece de primavera a verano y trepa por zarcillos.",
+        "Otras pasionarias tienen flores rojas o frutos comestibles más grandes, como la fruta de la pasión.",
+        "Muy usada como ornamental por su flor; sus frutos no son apreciados."
+      ]
+    },
+    {
+      "id": "viola-canina",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/viola-canina-1.webp",
+        "img/viola-canina-2.webp"
+      ],
+      "nombre": "Viola canina",
+      "alternativas": [
+        "Violeta de perro",
+        "Violeta silvestre"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Violaceae",
+      "cientifico": "Viola canina",
+      "pistas": [
+        "Hierba perenne baja de hojas acorazonadas y flores azuladas sin perfume.",
+        "Su flor lleva un espolón corto; crece en pastos, brezales y claros de bosque."
+      ],
+      "info": [
+        "Violáceas (Violaceae), la familia de las violetas y los pensamientos.",
+        "Hierba perenne con hojas acorazonadas; flores azul-violeta de cinco pétalos y espolón corto.",
+        "Pastos, brezales y claros de bosque de Europa; en España, sobre todo en el norte y montañas.",
+        "Perenne; florece en primavera; además de flores vistosas produce otras pequeñas que se autopolinizan.",
+        "La violeta común es aromática; esta no huele y sus pétalos son de color azul-violeta.",
+        "Sin uso agrícola; forma parte de pastos y matorrales silvestres."
+      ]
+    },
+    {
+      "id": "umbilicus-rupestris",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/umbilicus-rupestris-1.webp",
+        "img/umbilicus-rupestris-2.webp"
+      ],
+      "nombre": "Umbilicus rupestris",
+      "alternativas": [
+        "Sombrerillo de agua",
+        "Hierba callera",
+        "Ombligo de Venus"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Crassulaceae",
+      "cientifico": "Umbilicus rupestris",
+      "pistas": [
+        "Planta suculenta con hojas redondas y carnosas, con el rabillo en el centro de la hoja.",
+        "Vive en muros, tejados y rocas húmedas, y echa una espiga de flores verdosas."
+      ],
+      "info": [
+        "Crasuláceas (Crassulaceae), la familia de los sedos y las siemprevivas.",
+        "Hojas redondas, carnosas y peltadas; inflorescencia en espiga con flores verdosas; tallos tiernos.",
+        "Muros, rocas, tejados y taludes húmedos; oeste de Europa y región mediterránea.",
+        "Perenne suculenta; florece en primavera y verano; almacena agua en las hojas.",
+        "Otras crasuláceas forman rosetas apretadas; aquí las hojas son redondas y colgantes.",
+        "Se cultiva en rocallas y muros; sus hojas carnosas resisten la sequía."
+      ]
+    },
+    {
+      "id": "tradescantia-fluminensis",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/tradescantia-fluminensis-1.webp",
+        "img/tradescantia-fluminensis-2.webp"
+      ],
+      "nombre": "Tradescantia fluminensis",
+      "alternativas": [
+        "Amor de hombre",
+        "Tradescantia"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Commelinaceae",
+      "cientifico": "Tradescantia fluminensis",
+      "pistas": [
+        "Hierba rastrera de hojas lanceoladas y brillantes que forma alfombras densas en la sombra.",
+        "Sus flores tienen tres pétalos blancos; procede de Sudamérica y se asilvestra en jardines y riberas."
+      ],
+      "info": [
+        "Commelináceas (Commelinaceae), familia de las tradescantias.",
+        "Hierba perenne rastrera; hojas lanceoladas y brillantes; flores blancas de tres pétalos.",
+        "Sombra húmeda, jardines y riberas; originaria de Sudamérica y naturalizada en España.",
+        "Se propaga sobre todo de forma vegetativa, por fragmentos de tallo que enraízan.",
+        "La tradescantia zebrina tiene hojas rayadas de púrpura; esta las tiene verdes.",
+        "Ornamental y resistente, pero invasora en muchos ambientes húmedos."
+      ]
+    },
+    {
+      "id": "thujopsis-dolabrata",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/thujopsis-dolabrata-1.webp",
+        "img/thujopsis-dolabrata-2.webp"
+      ],
+      "nombre": "Thujopsis dolabrata",
+      "alternativas": [
+        "Hiba",
+        "Ciprés del Japón"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Gimnospermas",
+      "orden": "Cupressaceae",
+      "cientifico": "Thujopsis dolabrata",
+      "pistas": [
+        "Conífera de ramillas aplanadas con hojas escamosas anchas y bandas blanquecinas en el envés.",
+        "Sus conos son globosos y verdes; procede de Asia oriental y se planta en jardines."
+      ],
+      "info": [
+        "Cupresáceas (Cupressaceae), la familia de los cipreses y las tuyas.",
+        "Árbol perenne con ramillas aplanadas; hojas escamosas anchas con bandas blancas por debajo; conos globosos.",
+        "Originaria de Japón; cultivada en jardines de Europa y sin asilvestrarse en España.",
+        "Monoica y siempreverde, de crecimiento lento; produce conos leñosos.",
+        "Las tuyas tienen hojas escamosas más pequeñas y menos anchas; aquí destacan las bandas blancas del envés.",
+        "Apreciada como ornamental y por su madera en Japón."
+      ]
+    },
+    {
+      "id": "simethis-mattiazzi",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/simethis-mattiazzi-1.webp",
+        "img/simethis-mattiazzi-2.webp"
+      ],
+      "nombre": "Simethis mattiazzi",
+      "alternativas": [
+        "Simethis"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Asphodelaceae",
+      "cientifico": "Simethis mattiazzi",
+      "pistas": [
+        "Hierba de hojas lineales y flores blancas estrelladas de seis pétalos en un racimo laxo.",
+        "Crece en brezales y pinares arenosos del occidente europeo, sobre todo en la costa atlántica."
+      ],
+      "info": [
+        "Asfodeláceas (Asphodelaceae); antes se incluía en las liliáceas.",
+        "Hojas lineales en roseta; flores blancas estrelladas de seis pétalos en racimo; fruto en cápsula.",
+        "Brezales, pinares y suelos arenosos y ácidos del oeste europeo; en España, sobre todo en Galicia.",
+        "Perenne con rizoma; florece en primavera.",
+        "Los asfodelos tienen flores amarillas o blancas mayores y hojas distintas; aquí la flor es blanca y estrellada.",
+        "Sin uso agrícola; indica suelos ácidos y arenosos."
+      ]
+    },
+    {
+      "id": "potamogeton-polygonifolius",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/potamogeton-polygonifolius-2.webp"
+      ],
+      "nombre": "Potamogeton polygonifolius",
+      "alternativas": [
+        "Potamogeton"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Potamogetonaceae",
+      "cientifico": "Potamogeton polygonifolius",
+      "pistas": [
+        "Planta acuática enraizada con hojas oblongas que flotan y una espiga de flores sobre el agua.",
+        "Vive en arroyos, turberas y aguas ácidas y tranquilas del occidente europeo."
+      ],
+      "info": [
+        "Potamogetonáceas (Potamogetonaceae), familia de las espigas de agua.",
+        "Hojas flotantes oblongas y pecioladas, además de sumergidas; inflorescencia en espiga sobre un pedúnculo.",
+        "Arroyos, turberas y aguas ácidas y remansadas; oeste de Europa.",
+        "Perenne acuática; florece en verano; polinización por el viento y el agua.",
+        "Otras espigas de agua tienen hojas más estrechas o no flotan; esta combina hojas flotantes anchas y espiga.",
+        "Indicadora de aguas limpias y ácidas; forma parte de la vegetación de turberas."
+      ]
+    },
+    {
+      "id": "zostera-noltii",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/zostera-noltii-1.webp",
+        "img/zostera-noltii-2.webp"
+      ],
+      "nombre": "Zostera noltii",
+      "alternativas": [
+        "Zostera enana",
+        "Seba enana",
+        "Zostera"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Zosteraceae",
+      "cientifico": "Zostera noltii",
+      "pistas": [
+        "Hierba marina de hojas estrechas y largas que forma praderas sobre fangos y arenas.",
+        "Florece bajo el agua con flores diminutas; sus praderas estabilizan el sedimento del litoral."
+      ],
+      "info": [
+        "Zosteráceas (Zosteraceae), fanerógamas marinas.",
+        "Hojas estrechas y largas; rizoma rastrero; flores diminutas en una espata.",
+        "Fangos y arenas intermareales de las costas atlánticas europeas.",
+        "Angiosperma marina perenne; se poliniza bajo el agua y forma praderas densas.",
+        "La zostera marina tiene hojas más largas y anchas; esta es más pequeña y de aguas someras.",
+        "Sus praderas estabilizan el sedimento y sirven de refugio; es un hábitat protegido."
+      ]
+    },
+    {
+      "id": "podarcis-muralis",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/podarcis-muralis-1.webp",
+        "img/podarcis-muralis-2.webp"
+      ],
+      "nombre": "Podarcis muralis",
+      "alternativas": [
+        "Lagartija roquera",
+        "Lagartija de los muros"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Podarcis muralis",
+      "pistas": [
+        "Saurio pequeño y esbelto que trepa por paredes y rocas y toma el sol.",
+        "Su garganta puede ser rojiza y el dorso muestra un reticulado oscuro."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae.",
+        "Pequeña y esbelta, hasta 20 cm con la cola; parda o grisácea con dibujo reticulado oscuro y garganta a menudo rojiza.",
+        "Muros, roquedos y edificios de Europa occidental; en España es común en el norte y el centro.",
+        "Insectívora; activa de día; trepa con facilidad por paredes y pone de 2 a 10 huevos.",
+        "La lagartija colilarga es mayor y de cola muy larga; la roquera es más pequeña y de escamas marcadas.",
+        "Es una de las lagartijas más comunes en muros y ruinas; puede perder la cola para escapar."
+      ]
+    },
+    {
+      "id": "macroprotodon-brevis",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/macroprotodon-brevis-1.webp"
+      ],
+      "nombre": "Macroprotodon brevis",
+      "alternativas": [
+        "Culebra de cogulla",
+        "Culebra de cogulla occidental"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Castilla y León"
+      ],
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Macroprotodon brevis",
+      "pistas": [
+        "Serpiente corta y robusta, parda con manchas, de hábitos subterráneos.",
+        "Tiene dientes posteriores y saliva tóxica para sus presas, inofensiva para las personas."
+      ],
+      "info": [
+        "Serpiente de la familia Colubridae, del grupo de las culebras de cogulla.",
+        "Pequeña, de 40 a 60 cm, cuerpo robusto, cabeza poco diferenciada y color pardo grisáceo con manchas oscuras.",
+        "Matorral y zonas pedregosas del sur de la península ibérica y del norte de África; hábitos subterráneos.",
+        "Nocturna y fosorial; se alimenta sobre todo de pequeños reptiles y anfisbénidos; pone huevos.",
+        "La culebra viperina tiene dibujo en zigzag y es más acuática; esta es parda, corta y de cabeza pequeña.",
+        "Su saliva es tóxica para sus presas, pero no es peligrosa para las personas."
+      ]
+    },
+    {
+      "id": "gallotia-galloti",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/gallotia-galloti-1.webp"
+      ],
+      "nombre": "Gallotia galloti",
+      "alternativas": [
+        "Lagarto tizón",
+        "Lagarto de Tenerife"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Gallotia galloti",
+      "pistas": [
+        "Saurio canario con la cabeza negra y la garganta azul en los machos.",
+        "Toma el sol en muros y malpaíses; come insectos y frutos."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae, endémico de Tenerife y La Palma, en Canarias.",
+        "Hasta 30 cm con la cola; macho con cabeza negra y garganta azul, cuerpo pardo con manchas.",
+        "Matorrales, malpaíses y bordes de pistas de Tenerife y La Palma, desde el nivel del mar hasta el Teide.",
+        "Omnívoro: insectos, frutos y restos vegetales; activo de día; pone de 3 a 8 huevos.",
+        "El lagarto gigante de El Hierro es mucho mayor; los saurios del género Podarcis son más pequeños y sin garganta azul.",
+        "Es muy abundante y confiado; se le ve tomar el sol en muros y senderos de las islas."
+      ]
+    },
+    {
+      "id": "aplita",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/aplita-1.webp"
+      ],
+      "nombre": "Aplita",
+      "alternativas": [
+        "Aplita granítica"
+      ],
+      "prioridad": "B",
+      "comunidades": [
+        "Cantabria"
+      ],
+      "grupo": "ignea",
+      "pistas": [
+        "Roca ígnea clara de grano fino y textura granular, formada a menudo en diques.",
+        "Contiene cuarzo y feldespato, como el granito, pero tiene el grano más fino."
+      ],
+      "info": [
+        "Roca ígnea intrusiva de composición habitualmente granítica.",
+        "Predominan el cuarzo y los feldespatos; suele tener poca mica.",
+        "Textura granular de grano fino, generalmente clara o rosada.",
+        "Se forma al cristalizar un magma, con frecuencia en diques que cortan rocas graníticas.",
+        "La pegmatita tiene cristales muy gruesos; esta roca presenta grano fino.",
+        "Sus diques afloran en áreas graníticas, como la región de Ramona, California."
+      ]
+    },
+    {
+      "id": "laterita",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/laterita-1.webp"
+      ],
+      "nombre": "Laterita",
+      "alternativas": [
+        "Suelo laterítico"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "sedimentaria",
+      "pistas": [
+        "Costra roja y dura, llena de huecos, que se forma en climas tropicales muy lluviosos.",
+        "La lluvia arrastra la sílice y deja atrás óxidos de hierro y aluminio."
+      ],
+      "info": [
+        "Roca residual (sedimentaria de alteración), formada por meteorización intensa.",
+        "Óxidos e hidróxidos de hierro y aluminio, con caolinita; muy pobre en sílice.",
+        "Textura porosa, vacuolar o pisólitica; color rojo, pardo o amarillento.",
+        "Se forma en climas tropicales alternos, al lavarse la sílice y los cationes del suelo.",
+        "La bauxita es su pariente rico en aluminio; la terra rossa es solo un suelo rojo.",
+        "Se corta en ladrillos; abunda en India, Brasil y África, y no se forma en la España actual."
+      ]
+    },
+    {
+      "id": "grauvaca",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/grauvaca-1.webp"
+      ],
+      "nombre": "Grauvaca",
+      "alternativas": [
+        "Greywacke"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "sedimentaria",
+      "pistas": [
+        "Arenisca oscura y mal clasificada, con granos de muchas rocas metidos en barro.",
+        "Se depositó de golpe, en corrientes turbias que bajaban por un talud marino."
+      ],
+      "info": [
+        "Roca sedimentaria clástica, arenisca con abundante matriz.",
+        "Granos de cuarzo, feldespato y fragmentos de roca, con más de un 15 % de matriz arcillosa.",
+        "Textura mal clasificada, granos angulosos y color gris verdoso oscuro.",
+        "Se deposita por corrientes de turbidez en taludes y fosas marinas.",
+        "La arenisca común es más limpia y clara; el conglomerado tiene cantos gruesos.",
+        "Forma los flysch del Pirineo y de la Cordillera Bética; se usa poco como piedra de obra."
+      ]
+    },
+    {
+      "id": "escoria",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/escoria-1.webp",
+        "img/escoria-2.webp"
+      ],
+      "nombre": "Escoria volcánica",
+      "alternativas": [
+        "Escoria",
+        "Escoria basáltica"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "ignea",
+      "pistas": [
+        "Roca negra y ligera, llena de agujeros como una esponja, que flota en el agua.",
+        "El gas del magma se escapó al enfriarse y dejó huecos redondos por todas partes."
+      ],
+      "info": [
+        "Roca ígnea volcánica, variedad muy vesicular del basalto.",
+        "Vidrio y microlitos de plagioclasa y piroxeno, con grandes huecos.",
+        "Textura vesicular: poros redondos y paredes finas; color negro o rojizo.",
+        "Se forma al salir el magma con gases y enfriarse rápido en el aire.",
+        "La pumita es mucho más ácida, clara y fibrosa; la obsidiana es vidrio macizo.",
+        "Se usa como árido ligero, drenaje y filtro; abunda en Canarias y en La Garrotxa."
+      ]
     }
   ]
 };
