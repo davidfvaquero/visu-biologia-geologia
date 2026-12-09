@@ -23,5 +23,55 @@
       "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
       "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
     ]
+  },
+  {
+    "id": "terebratula",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Terebratula",
+    "alternativas": [
+      "Terebrátula",
+      "Braquiópodo terebratúlido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Concha de dos valvas desiguales, lisa y redondeada, con un pequeño orificio en el extremo.",
+      "Invertebrado marino fijado al fondo por un pedúnculo; abunda en rocas mesozoicas y terciarias."
+    ],
+    "info": [
+      "Braquiópodo articulado del orden Terebratulida, familia Terebratulidae.",
+      "Mesozoico y Cenozoico; frecuente en calizas jurásicas y cretácicas.",
+      "Concha bivalva con valvas desiguales, contorno redondeado y a veces costillas finas.",
+      "En los bivalvos el plano de simetría separa las valvas; aquí las atraviesa y hay pedúnculo.",
+      "Vivía fijada al sustrato en mares someros y templados, filtrando alimento con el lofóforo.",
+      "Fósil útil para datar y reconstruir ambientes marinos del Jurásico al Neógeno."
+    ]
+  },
+  {
+    "id": "brecha-tectonica",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "imagenes": [],
+    "nombre": "Brecha tectónica",
+    "alternativas": [
+      "Brecha de falla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca de fragmentos con puntas, pegados por su propio polvo, a lo largo de una fractura.",
+      "Se forma al rozar dos bloques de roca; no la ha transportado ningún río."
+    ],
+    "info": [
+      "Roca cataclástica: brecha originada por rotura junto a una fractura.",
+      "Fragmentos angulosos de la roca original cementados por material triturado fino.",
+      "Clastos angulosos de tamaños muy variados, sin orden ni estratificación.",
+      "El conglomerado tiene cantos redondeados y se depositó en agua; aquí están rotos y en su sitio.",
+      "Se forma por trituración mecánica en fallas y zonas de cabalgamiento.",
+      "Marca las fracturas en el campo y canaliza o sella fluidos; abunda en Pirineo y Béticas."
+    ]
   }
 ]

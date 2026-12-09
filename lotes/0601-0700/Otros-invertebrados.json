@@ -29,7 +29,9 @@
     "id": "ophiothrix-fragilis",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
-    "imagenes": ["img/ophiothrix-fragilis-1.webp", "img/ophiothrix-fragilis-2.webp"],
+    "imagenes": [
+      "img/ophiothrix-fragilis-2.webp"
+    ],
     "nombre": "Ophiothrix fragilis",
     "alternativas": ["Ofura", "Estrella quebradiza"],
     "prioridad": "B",

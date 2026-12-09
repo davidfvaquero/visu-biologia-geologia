@@ -4,8 +4,7 @@
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
     "imagenes": [
-      "img/sinclinal-colgado-1.webp",
-      "img/sinclinal-colgado-2.webp"
+      "img/sinclinal-colgado-1.webp"
     ],
     "nombre": "Sinclinal colgado",
     "alternativas": [
@@ -33,8 +32,7 @@
     "id": "pliegue-tumbado",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/pliegue-tumbado-1.webp",
-      "img/pliegue-tumbado-2.webp"
+      "img/pliegue-tumbado-1.webp"
     ],
     "nombre": "Pliegue tumbado",
     "alternativas": [
@@ -62,8 +60,7 @@
     "id": "filon-de-cuarzo",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/filon-de-cuarzo-1.webp",
-      "img/filon-de-cuarzo-2.webp"
+      "img/filon-de-cuarzo-1.webp"
     ],
     "nombre": "Filón de cuarzo",
     "alternativas": [
@@ -90,8 +87,7 @@
     "id": "deslizamiento",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/deslizamiento-1.webp",
-      "img/deslizamiento-2.webp"
+      "img/deslizamiento-1.webp"
     ],
     "nombre": "Deslizamiento de ladera",
     "alternativas": [
@@ -142,8 +138,7 @@
     "id": "estuario",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/estuario-1.webp",
-      "img/estuario-2.webp"
+      "img/estuario-1.webp"
     ],
     "nombre": "Estuario",
     "alternativas": [

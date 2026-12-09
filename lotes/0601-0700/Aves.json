@@ -5,7 +5,6 @@
     "categoria": "Aves",
     "imagenes": [
       "img/columba-oenas-1.webp",
-      "img/columba-oenas-2.webp",
       "img/columba-oenas-3.webp"
     ],
     "nombre": "Columba oenas",
@@ -37,8 +36,7 @@
     "categoria": "Aves",
     "imagenes": [
       "img/apus-pallidus-1.webp",
-      "img/apus-pallidus-2.webp",
-      "img/apus-pallidus-3.webp"
+      "img/apus-pallidus-2.webp"
     ],
     "nombre": "Apus pallidus",
     "alternativas": [
@@ -100,8 +98,6 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": [
-      "img/falco-subbuteo-1.webp",
-      "img/falco-subbuteo-2.webp",
       "img/falco-subbuteo-3.webp"
     ],
     "nombre": "Falco subbuteo",
@@ -134,7 +130,6 @@
     "categoria": "Aves",
     "imagenes": [
       "img/circus-pygargus-1.webp",
-      "img/circus-pygargus-2.webp",
       "img/circus-pygargus-3.webp"
     ],
     "nombre": "Circus pygargus",
@@ -198,7 +193,6 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": [
-      "img/ptyonoprogne-rupestris-1.webp",
       "img/ptyonoprogne-rupestris-2.webp",
       "img/ptyonoprogne-rupestris-3.webp"
     ],
@@ -299,8 +293,7 @@
     "categoria": "Aves",
     "imagenes": [
       "img/riparia-riparia-1.webp",
-      "img/riparia-riparia-2.webp",
-      "img/riparia-riparia-3.webp"
+      "img/riparia-riparia-2.webp"
     ],
     "nombre": "Riparia riparia",
     "alternativas": [

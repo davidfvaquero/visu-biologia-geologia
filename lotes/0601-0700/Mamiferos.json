@@ -5,8 +5,7 @@
     "categoria": "Mamíferos",
     "imagenes": [
       "img/mustela-erminea-1.webp",
-      "img/mustela-erminea-2.webp",
-      "img/mustela-erminea-3.webp"
+      "img/mustela-erminea-2.webp"
     ],
     "nombre": "Mustela erminea",
     "alternativas": [
@@ -39,7 +38,6 @@
     "categoria": "Mamíferos",
     "imagenes": [
       "img/otaria-flavescens-1.webp",
-      "img/otaria-flavescens-2.webp",
       "img/otaria-flavescens-3.webp"
     ],
     "nombre": "Otaria flavescens",

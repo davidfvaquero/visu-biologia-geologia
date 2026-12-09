@@ -3,7 +3,9 @@
     "id": "klebsiella-pneumoniae",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/klebsiella-pneumoniae-1.webp", "img/klebsiella-pneumoniae-2.webp"],
+    "imagenes": [
+      "img/klebsiella-pneumoniae-2.webp"
+    ],
     "nombre": "Klebsiella pneumoniae",
     "alternativas": ["K. pneumoniae", "Bacilo de Friedländer"],
     "prioridad": "C",
@@ -26,36 +28,12 @@
     ]
   },
   {
-    "id": "serratia-marcescens",
-    "tipo": "histologia",
-    "categoria": "Microorganismos",
-    "imagenes": ["img/serratia-marcescens-1.webp"],
-    "nombre": "Serratia marcescens",
-    "alternativas": ["S. marcescens"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Bacteria",
-    "grupo": "Bacterias",
-    "orden": "Enterobacterales",
-    "cientifico": "Serratia marcescens",
-    "pistas": [
-      "Bastón; algunas cepas forman colonias rojizas en placa por un pigmento.",
-      "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
-    ],
-    "info": [
-      "Bacteria Gram negativa con forma de bacilo, familia Enterobacteriaceae (orden Enterobacterales).",
-      "Cultivo en agar nutritivo; vista macroscópica de la placa, sin aumento.",
-      "Algunas cepas forman colonias rojizas por el pigmento prodigiosina; muchas cepas clínicas no lo producen.",
-      "Klebsiella y E. coli fermentan la lactosa y no producen ese pigmento rojo.",
-      "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
-      "En agua, suelo y superficies húmedas; también en el intestino humano."
-    ]
-  },
-  {
     "id": "yersinia-enterocolitica",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/yersinia-enterocolitica-1.webp", "img/yersinia-enterocolitica-2.webp"],
+    "imagenes": [
+      "img/yersinia-enterocolitica-1.webp"
+    ],
     "nombre": "Yersinia enterocolitica",
     "alternativas": ["Y. enterocolitica"],
     "prioridad": "C",

@@ -78,7 +78,9 @@
     "id": "polygonia-c-album",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/polygonia-c-album-1.webp", "img/polygonia-c-album-2.webp"],
+    "imagenes": [
+      "img/polygonia-c-album-2.webp"
+    ],
     "nombre": "Polygonia c-album",
     "alternativas": ["C-blanca", "Mariposa de la c blanca"],
     "prioridad": "C",
@@ -178,7 +180,9 @@
     "id": "carabus-violaceus",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/carabus-violaceus-1.webp", "img/carabus-violaceus-2.webp"],
+    "imagenes": [
+      "img/carabus-violaceus-1.webp"
+    ],
     "nombre": "Carabus violaceus",
     "alternativas": ["Carábido violáceo", "Escarabajo violáceo"],
     "prioridad": "C",

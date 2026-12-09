@@ -29,7 +29,9 @@
     "id": "galathea-strigosa",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/galathea-strigosa-1.webp", "img/galathea-strigosa-2.webp"],
+    "imagenes": [
+      "img/galathea-strigosa-1.webp"
+    ],
     "nombre": "Galathea strigosa",
     "alternativas": ["Galatea", "Langostino de roca"],
     "prioridad": "C",
@@ -81,7 +83,9 @@
     "id": "zygiella-x-notata",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/zygiella-x-notata-1.webp", "img/zygiella-x-notata-2.webp"],
+    "imagenes": [
+      "img/zygiella-x-notata-2.webp"
+    ],
     "nombre": "Zygiella x-notata",
     "alternativas": ["Araña de sector faltante", "Araña tejedora"],
     "prioridad": "C",

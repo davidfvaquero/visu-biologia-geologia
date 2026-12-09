@@ -32,8 +32,7 @@
     "tipo": "mineral",
     "categoria": "Minerales",
     "imagenes": [
-      "img/bornita-1.webp",
-      "img/bornita-2.webp"
+      "img/bornita-1.webp"
     ],
     "nombre": "Bornita",
     "alternativas": [

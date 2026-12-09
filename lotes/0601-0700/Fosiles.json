@@ -1,33 +1,5 @@
 [
   {
-    "id": "terebratula",
-    "tipo": "fosil",
-    "imagenes": [
-      "img/terebratula-1.webp"
-    ],
-    "nombre": "Terebratula",
-    "alternativas": [
-      "Terebrátula",
-      "Braquiópodo terebratúlido"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Andalucía"
-    ],
-    "pistas": [
-      "Concha de dos valvas desiguales, lisa y redondeada, con un pequeño orificio en el extremo.",
-      "Invertebrado marino fijado al fondo por un pedúnculo; abunda en rocas mesozoicas y terciarias."
-    ],
-    "info": [
-      "Braquiópodo articulado del orden Terebratulida, familia Terebratulidae.",
-      "Mesozoico y Cenozoico; frecuente en calizas jurásicas y cretácicas.",
-      "Concha bivalva con valvas desiguales, contorno redondeado y a veces costillas finas.",
-      "En los bivalvos el plano de simetría separa las valvas; aquí las atraviesa y hay pedúnculo.",
-      "Vivía fijada al sustrato en mares someros y templados, filtrando alimento con el lofóforo.",
-      "Fósil útil para datar y reconstruir ambientes marinos del Jurásico al Neógeno."
-    ]
-  },
-  {
     "id": "otolitos-argyrosomus",
     "tipo": "fosil",
     "imagenes": [

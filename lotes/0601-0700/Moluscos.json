@@ -3,7 +3,9 @@
     "id": "mytilus-galloprovincialis",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/mytilus-galloprovincialis-1.webp", "img/mytilus-galloprovincialis-2.webp"],
+    "imagenes": [
+      "img/mytilus-galloprovincialis-1.webp"
+    ],
     "nombre": "Mytilus galloprovincialis",
     "alternativas": ["Mejillón mediterráneo", "Mejillón"],
     "prioridad": "C",
@@ -54,7 +56,9 @@
     "id": "spondylus-gaederopus",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/spondylus-gaederopus-1.webp", "img/spondylus-gaederopus-2.webp"],
+    "imagenes": [
+      "img/spondylus-gaederopus-1.webp"
+    ],
     "nombre": "Spondylus gaederopus",
     "alternativas": ["Ostra espinosa", "Ostra brava"],
     "prioridad": "C",
@@ -104,7 +108,9 @@
     "id": "macomangulus-tenuis",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/macomangulus-tenuis-1.webp", "img/macomangulus-tenuis-2.webp"],
+    "imagenes": [
+      "img/macomangulus-tenuis-2.webp"
+    ],
     "nombre": "Macomangulus tenuis",
     "alternativas": ["Tellina tenuis", "Tellina fina"],
     "prioridad": "C",

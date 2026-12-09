@@ -53,7 +53,9 @@
     "id": "tejido-adiposo",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/tejido-adiposo-1.webp", "img/tejido-adiposo-2.webp"],
+    "imagenes": [
+      "img/tejido-adiposo-1.webp"
+    ],
     "nombre": "Tejido adiposo",
     "alternativas": ["Tejido graso", "Grasa", "Adipocitos"],
     "prioridad": "C",
@@ -103,7 +105,9 @@
     "id": "tejido-oseo",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/tejido-oseo-1.webp", "img/tejido-oseo-2.webp"],
+    "imagenes": [
+      "img/tejido-oseo-1.webp"
+    ],
     "nombre": "Tejido óseo compacto",
     "alternativas": ["Hueso compacto", "Tejido óseo"],
     "prioridad": "C",
