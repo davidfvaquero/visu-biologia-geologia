@@ -15,7 +15,7 @@
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Amphibia",
-    "orden": "Alytidae",
+    "orden": "Anura",
     "cientifico": "Discoglossus galganoi",
     "pistas": [
       "Anfibio rechoncho de hocico puntiagudo que vive en prados y charcas del oeste peninsular.",
@@ -46,7 +46,7 @@
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Amphibia",
-    "orden": "Pelobatidae",
+    "orden": "Anura",
     "cientifico": "Pelobates cultripes",
     "pistas": [
       "Anfibio rechoncho que pasa el día enterrado en suelos arenosos y sale de noche.",
