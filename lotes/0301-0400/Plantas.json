@@ -1,0 +1,505 @@
+[
+  {
+    "id": "fraxinus-excelsior",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/fraxinus-excelsior-1.webp",
+      "img/fraxinus-excelsior-2.webp"
+    ],
+    "nombre": "Fraxinus excelsior",
+    "alternativas": [
+      "Fresno",
+      "Fresno común",
+      "Fresno de hoja ancha"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León",
+      "Aragón"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Oleaceae",
+    "cientifico": "Fraxinus excelsior",
+    "pistas": [
+      "Árbol de ribera con follaje compuesto y frutos alados que cuelgan en racimos.",
+      "Florece antes de sacar el follaje; su madera blanca y elástica sirve para herramientas y muebles."
+    ],
+    "info": [
+      "Oleáceas (Oleaceae), la familia del olivo y el jazmín.",
+      "Hojas compuestas imparipinnadas de 7-13 folíolos aserrados; samaras aladas que cuelgan en racimos.",
+      "Riberas, bosques húmedos y claros de Europa; en España en el norte y el centro, hasta 2000 m.",
+      "Caducifolio; florece antes de las hojas en primavera; polinización por el viento y semillas aladas.",
+      "El arce (Acer) tiene hojas opuestas pero palmeadas y frutos en sámara doble; el fresno tiene folíolos aserrados.",
+      "Madera blanca, elástica y resistente, usada en herramientas y muebles; muy apreciada en ebanistería."
+    ]
+  },
+  {
+    "id": "quercus-rubra",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/quercus-rubra-1.webp",
+      "img/quercus-rubra-2.webp"
+    ],
+    "nombre": "Quercus rubra",
+    "alternativas": [
+      "Roble americano",
+      "Roble rojo",
+      "Quercus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Asturias"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus rubra",
+    "pistas": [
+      "Árbol de hojas lobuladas con puntas afiladas y bellotas de copa poco profunda.",
+      "Sus hojas se vuelven rojas en otoño; es un árbol del este muy plantado aquí."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia de los robles, castaños y encinas.",
+      "Hojas lobuladas con puntas afiladas y sin pelos; bellotas con copa poco profunda y escamas apretadas.",
+      "Bosques mixtos del este de Norteamérica; en España se planta en jardines y repoblaciones del norte.",
+      "Caducifolio; hojas rojas en otoño; bellotas maduran en dos años; polinización por el viento.",
+      "El roble común (Q. robur) tiene lóbulos redondeados y copa de la bellota más larga; el roble americano es más puntiagudo.",
+      "Madera apreciada en carpintería y tonelería; se planta como ornamental por su color otoñal."
+    ]
+  },
+  {
+    "id": "centaurea-aspera",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/centaurea-aspera-1.webp",
+      "img/centaurea-aspera-2.webp"
+    ],
+    "nombre": "Centaurea aspera",
+    "alternativas": [
+      "Cardina",
+      "Aza",
+      "Centaurea"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla-La Mancha",
+      "Andalucía"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asteraceae",
+    "cientifico": "Centaurea aspera",
+    "pistas": [
+      "Planta de tallos ásperos con capítulos púrpura y brácteas espinosas en matorrales secos.",
+      "Florece en primavera y verano; sus flores atraen a abejas y mariposas."
+    ],
+    "info": [
+      "Asteráceas (Asteraceae), la familia de las margaritas y los cardos.",
+      "Planta de tallos y hojas ásperos; capítulos con flores púrpura y brácteas con punta espinosa.",
+      "Matorrales secos, pastizales y bordes de camino del Mediterráneo; centro, este y sur de la Península.",
+      "Anual o bienal; florece en primavera y verano; polinizada por insectos.",
+      "Otros cardos tienen capítulos con lígulas o flores amarillas; aquí las flores son púrpura y los tallos ásperos.",
+      "Planta silvestre sin uso culinario habitual; sus cabezas florales atraen a abejas y mariposas."
+    ]
+  },
+  {
+    "id": "lathraea-clandestina",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/lathraea-clandestina-1.webp",
+      "img/lathraea-clandestina-2.webp"
+    ],
+    "nombre": "Lathraea clandestina",
+    "alternativas": [
+      "Tozalea",
+      "Lathraea",
+      "Orobanche"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Asturias"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Orobanchaceae",
+    "cientifico": "Lathraea clandestina",
+    "pistas": [
+      "Planta sin clorofila de flores purpúreas, oculta bajo tierra en riberas húmedas.",
+      "Parásita de raíces de álamos y sauces; florece en primavera sin brotes verdes visibles."
+    ],
+    "info": [
+      "Orobancháceas (Orobanchaceae), plantas parásitas de raíces de otros vegetales.",
+      "Planta sin clorofila, de flores purpúreas ocultas bajo tierra o entre la hojarasca.",
+      "Bosques y riberas húmedas de Europa occidental; norte y oeste de la Península.",
+      "Parásita de raíces de álamos y sauces; florece en primavera antes que aparezcan los brotes aéreos.",
+      "La dentaria (Lathraea squamaria) es más clara y parásita de avellano; esta es más oscura y de ribera.",
+      "Planta micológica curiosidad; no tiene uso alimentario ni medicinal conocido."
+    ]
+  },
+  {
+    "id": "phlomis-lychnitis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/phlomis-lychnitis-1.webp",
+      "img/phlomis-lychnitis-2.webp"
+    ],
+    "nombre": "Phlomis lychnitis",
+    "alternativas": [
+      "Cándamo",
+      "Phlomis",
+      "Lámpara"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía",
+      "Murcia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Phlomis lychnitis",
+    "pistas": [
+      "Planta aromática de flores amarillas en verticilos y tallos cuadrados en matorrales.",
+      "Florece en verano; sus hojas se usaban en infusiones digestivas tradicionales."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia de la menta y el romero.",
+      "Planta de tallos cuadrados y hojas opuestas; flores amarillas en verticilanos densos.",
+      "Matorrales y claros del Mediterráneo; sur y este de la Península y Baleares.",
+      "Perenne; florece en verano; polinizada por abejas; aromática.",
+      "El cándamo común (P. tuberosa) tiene flores en el tallo inferior y tubérculos; aquí son en la parte superior.",
+      "Planta medicinal tradicional; sus hojas se usaban en infusiones digestivas."
+    ]
+  },
+  {
+    "id": "rhamnus-alaternus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/rhamnus-alaternus-1.webp",
+      "img/rhamnus-alaternus-2.webp"
+    ],
+    "nombre": "Rhamnus alaternus",
+    "alternativas": [
+      "Aladierno",
+      "Aladierno macho",
+      "Rhamnus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cataluña",
+      "Comunidad Valenciana"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rhamnaceae",
+    "cientifico": "Rhamnus alaternus",
+    "pistas": [
+      "Arbusto de hojas brillantes y bayas negras en matorrales mediterráneos.",
+      "Sus bayas son tóxicas para el hombre; la madera servía para hacer carbón de fusil."
+    ],
+    "info": [
+      "Rhamnáceas (Rhamnaceae), la familia de las espinacas y los espinos cervales.",
+      "Arbusto de hojas opuestas, coriáceas y brillantes; bayas negras que maduran en otoño.",
+      "Matorrales y bosques mediterráneos; sur, este y sur de la Península y Baleares.",
+      "Perennifolio; florece en primavera; las aves dispersan las semillas de las bayas.",
+      "El aladierno macho (R. alaternus) y hembra se distinguen por flores; el espino cerval (R. cathartica) tiene espinas y bayas en grupos.",
+      "Sus bayas son tóxicas para el hombre; la madera se usó para hacer carbón de fusil."
+    ]
+  },
+  {
+    "id": "sideritis-hyssopifolia",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/sideritis-hyssopifolia-1.webp",
+      "img/sideritis-hyssopifolia-2.webp"
+    ],
+    "nombre": "Sideritis hyssopifolia",
+    "alternativas": [
+      "Té de montaña",
+      "Sideritis",
+      "Manto de la Virgen"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía",
+      "Castilla-La Mancha"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Sideritis hyssopifolia",
+    "pistas": [
+      "Planta de cumbres de hojas pequeñas y flores blancas en cabezuelas densas.",
+      "Aromática y resistente a la sequía; se usa para hacer infusiones y tés."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia de la menta y la salvia.",
+      "Planta de hojas pequeñas y flores blancas o amarillas en cabezuelas densas.",
+      "Rocalledas y matorrales secos de montaña del sur de España.",
+      "Perenne; florece en primavera y verano; aromática y resistente a la sequía.",
+      "Otras sideritis tienen flores más grandes o hojas más anchas; esta es de hojas pequeñas y montana.",
+      "Se usa para hacer infusiones y tés de montaña; planta aromática tradicional."
+    ]
+  },
+  {
+    "id": "solanum-tuberosum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/solanum-tuberosum-1.webp",
+      "img/solanum-tuberosum-2.webp"
+    ],
+    "nombre": "Solanum tuberosum",
+    "alternativas": [
+      "Patata",
+      "Papa",
+      "Solanum"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Castilla y León"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Solanaceae",
+    "cientifico": "Solanum tuberosum",
+    "pistas": [
+      "Planta de flores blancas o violetas que produce tubérculos comestibles bajo tierra.",
+      "Alimento básico cultivado en todo el mundo; sus partes verdes son tóxicas."
+    ],
+    "info": [
+      "Solanáceas (Solanaceae), la familia del tomate y el pimiento.",
+      "Planta de hojas compuestas y flores blancas o violetas; tubérculos comestibles bajo tierra.",
+      "Originaria de los Andes; cultivada en todo el mundo, incluida España.",
+      "Anual cultivada; florece en verano; los tubérculos son tallos subterráneos que almacenan reservas.",
+      "El tomate (S. lycopersicum) da frutos rojos comestibles; aquí el órgano útil es el tubérculo bajo tierra.",
+      "Alimento básico en todo el mundo; sus hojas y frutos verdes son tóxicos por la solanina."
+    ]
+  },
+  {
+    "id": "vicia-sativa",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/vicia-sativa-1.webp",
+      "img/vicia-sativa-2.webp"
+    ],
+    "nombre": "Vicia sativa",
+    "alternativas": [
+      "Veza",
+      "Arveja",
+      "Vicia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León",
+      "Aragón"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Vicia sativa",
+    "pistas": [
+      "Planta trepadora de flores rosadas y vainas con semillas en prados y bordes.",
+      "Fija nitrógeno en el suelo; se usa como forraje y abono verde tradicional."
+    ],
+    "info": [
+      "Fabáceas (Fabaceae), la familia de las legumbres.",
+      "Planta trepadora con zarcillos y flores rosadas o púrpura; vainas con semillas.",
+      "Prados, cultivos y bordes de camino de Europa; común en casi toda la Península.",
+      "Anual; florece en primavera; fija nitrógeno en el suelo gracias a bacterias.",
+      "La veza común (V. sativa) tiene flores solitarias o en pares; otras vécias tienen flores en racimos más largos.",
+      "Forraje para el ganado y abono verde; sus semillas se usaban en tiempos de escasez."
+    ]
+  },
+  {
+    "id": "armeria-maritima",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/armeria-maritima-1.webp",
+      "img/armeria-maritima-2.webp"
+    ],
+    "nombre": "Armeria maritima",
+    "alternativas": [
+      "Clavelina de mar",
+      "Armeria",
+      "Clavel de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "País Vasco"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Plumbaginaceae",
+    "cientifico": "Armeria maritima",
+    "pistas": [
+      "Planta de roseta con flores rosadas en cabezuelas sobre dunas y acantilados salinos.",
+      "Tolerancia a la salinidad y el viento marino; se usa en jardines rocosos."
+    ],
+    "info": [
+      "Plumbagináceas (Plumbaginaceae), familia de plantas de suelos salinos.",
+      "Planta de roseta de hojas estrechas y flores rosadas en cabezuelas sobre tallos altos.",
+      "Dunas, acantilados y suelos salinos del litoral; costa de toda España.",
+      "Perenne; florece en primavera y verano; tolera la salinidad y el viento marino.",
+      "Otras armerias son de montaña o interior; esta es la del litoral salino.",
+      "Planta ornamental de jardines rocosos; fija dunas y suelos salinos."
+    ]
+  },
+  {
+    "id": "berberis-darwinii",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/berberis-darwinii-1.webp",
+      "img/berberis-darwinii-2.webp"
+    ],
+    "nombre": "Berberis darwinii",
+    "alternativas": [
+      "Espino de Darwin",
+      "Berberis",
+      "Agracejo de Darwin"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Asturias"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Berberidaceae",
+    "cientifico": "Berberis darwinii",
+    "pistas": [
+      "Arbusto de flores naranjas y bayas azules, naturalizado en el norte.",
+      "Sus bayas son comestibles y se usan en mermeladas; forma setos impenetrables."
+    ],
+    "info": [
+      "Berberidáceas (Berberidaceae), familia de los espinos y la agracejo.",
+      "Arbusto espinoso de hojas pequeñas y brillantes; flores naranjas en racimos y bayas azules.",
+      "Originario de Chile y Argentina; naturalizado en bosques y setos del norte de España.",
+      "Perennifolio; florece en primavera; las bayas son comestibles y las dispersan las aves.",
+      "El agracejo común (B. vulgaris) tiene flores amarillas y bayas rojas; esta tiene flores naranjas y bayas azules.",
+      "Ornamental de setos espinosos; sus bayas son comestibles y se hacen mermeladas."
+    ]
+  },
+  {
+    "id": "corema-album",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/corema-album-1.webp",
+      "img/corema-album-2.webp"
+    ],
+    "nombre": "Corema album",
+    "alternativas": [
+      "Camarina",
+      "Corema",
+      "Uva de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Corema album",
+    "pistas": [
+      "Arbusto de dunas costeras con bayas blancas y hojas pequeñas y perennes.",
+      "Sus bayas blancas son comestibles y de sabor dulce; crece en la costa atlántica."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae), la familia del brezo y el madroño.",
+      "Arbusto de hojas pequeñas y bayas blancas que maduran en verano; de hoja perenne.",
+      "Dunas y pinares de la costa atlántica de Portugal y Galicia.",
+      "Perennifolio; florece en primavera; las bayas blancas son comestibles y las dispersan las aves.",
+      "El madroño (Arbutus unedo) es más grande y da bayas rojas; esta es un arbusto bajo de dunas.",
+      "Bayas blancas comestibles con sabor dulce; planta protegida en algunas zonas."
+    ]
+  },
+  {
+    "id": "datura-stramonium",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/datura-stramonium-1.webp",
+      "img/datura-stramonium-2.webp"
+    ],
+    "nombre": "Datura stramonium",
+    "alternativas": [
+      "Estramonio",
+      "Datura",
+      "Manzana de espinas"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla-La Mancha",
+      "Andalucía"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Solanaceae",
+    "cientifico": "Datura stramonium",
+    "pistas": [
+      "Planta de flores blancas en trompeta y frutos espinosos, muy tóxica.",
+      "Crece en baldíos y bordes de camino; contiene alcaloides peligrosos como la atropina."
+    ],
+    "info": [
+      "Solanáceas (Solanaceae), la familia de la belladona y el tabaco.",
+      "Planta de hojas grandes y flores blancas en trompeta; frutos espinosos con semillas.",
+      "Tierras de cultivo, baldíos y bordes de camino; común en toda la Península.",
+      "Anual; florece en verano; muy tóxica por alcaloides como la atropina.",
+      "El bebedero (D. ferox) tiene frutos más erizados y flores más pequeñas; esta es la más común.",
+      "Muy tóxica; se usó en medicina tradicional y como alucinógeno, con peligro de muerte."
+    ]
+  },
+  {
+    "id": "lunaria-annua",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/lunaria-annua-1.webp",
+      "img/lunaria-annua-2.webp"
+    ],
+    "nombre": "Lunaria annua",
+    "alternativas": [
+      "Moneda de la luna",
+      "Lunaria",
+      "Judas penitente"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León",
+      "País Vasco"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Brassicaceae",
+    "cientifico": "Lunaria annua",
+    "pistas": [
+      "Planta de flores violetas y frutos planos y translúcidos como dinero en bosques.",
+      "Bienal de primavera; sus frutos secos se usan en ramos de flores secas."
+    ],
+    "info": [
+      "Brassicáceas (Brassicaceae), la familia de las crucíferas.",
+      "Planta de flores violetas o blancas y frutos planos y translúcidos como monedas.",
+      "Bosques y setos de Europa; en España en el norte y el centro.",
+      "Bienal; florece en primavera; los frutos secos quedan translúcidos y se usan en ramos secos.",
+      "Otras crucíferas tienen frutos en silicios normales; aquí los frutos son planos y translúcidos.",
+      "Ornamental por sus frutos translúcidos; se usa en ramos de flores secas."
+    ]
+  }
+]

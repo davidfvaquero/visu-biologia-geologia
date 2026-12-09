@@ -1,0 +1,146 @@
+[
+  {
+    "id": "helvella-crispa",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/helvella-crispa-1.webp",
+      "img/helvella-crispa-2.webp"
+    ],
+    "nombre": "Helvella crispa",
+    "alternativas": [
+      "Lorchel blanca",
+      "Helvella",
+      "Silla de montar blanca"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León",
+      "Cataluña"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Helvellaceae",
+    "cientifico": "Helvella crispa",
+    "pistas": [
+      "Seta de color crema de sombrero lobulado y plegado, con el pie surcado.",
+      "Crece en bosques de hayas en primavera y otoño; hay que cocerla antes de comerla."
+    ],
+    "info": [
+      "Ascomiceto del orden Pezizales, familia Helvellaceae.",
+      "Seta de color blanco crema, con sombrero lobulado y plegado, y pie surcado; carne fina y quebradiza.",
+      "Bosques de frondosas, especialmente hayedos, en suelo rico en materia orgánica; primavera y otoño.",
+      "Saprófita de madera en descomposición; el sombrero es hueco y el pie está surcado longitudinalmente.",
+      "El helvella de cuerno (H. lacunosa) es más oscuro y de pie más delgado; esta es blanca y robusta.",
+      "Comestible tras cocción; cruda es tóxica por giromitrina."
+    ]
+  },
+  {
+    "id": "usnea-florida",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/usnea-florida-1.webp",
+      "img/usnea-florida-2.webp"
+    ],
+    "nombre": "Usnea florida",
+    "alternativas": [
+      "Barba de viejo",
+      "Usnea",
+      "Lentejuela"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Asturias"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Parmeliaceae",
+    "cientifico": "Usnea florida",
+    "pistas": [
+      "Líquen colgante y filiforme, gris-verdoso, que cuelga de ramas de árboles.",
+      "Bioindicador de aire limpio; crece muy lentamente y es sensible a la contaminación."
+    ],
+    "info": [
+      "Líquen folioso-fruticuloso de hongo ascomicete y alga verde, familia Parmeliaceae.",
+      "Talo colgante y filiforme, gris-verdoso, con soros en los bordes de las ramas; sin corteza bien definida.",
+      "Ramas y troncos de árboles en bosques húmedos y de aire limpio; común en el norte peninsular.",
+      "Simbiosis de hongo y alga; crece muy lentamente y se reproduce por fragmentos y soredios.",
+      "Usnea barbata tiene el talo más rígido y con una cuerda central visible; esta es más flexible.",
+      "Bioindicador de calidad del aire; usado tradicionalmente por sus propiedades antibióticas."
+    ]
+  },
+  {
+    "id": "morchella-conica",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/morchella-conica-1.webp",
+      "img/morchella-conica-2.webp"
+    ],
+    "nombre": "Morchella conica",
+    "alternativas": [
+      "Morilla cónica",
+      "Morchella",
+      "Morilla de cono"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León",
+      "Aragón"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Morchellaceae",
+    "cientifico": "Morchella conica",
+    "pistas": [
+      "Seta de sombrero cónico y hueco, con hoyuelos, que aparece en primavera.",
+      "Excelente comestible tras cocción; cruda es tóxica y no se debe comer."
+    ],
+    "info": [
+      "Ascomiceto del orden Pezizales, familia Morchellaceae.",
+      "Seta de sombrero cónico con hoyuelos y hoyuelos, hueca por dentro, y pie blanquecino; esporas en ascos.",
+      "Bosques, claros y lugares quemados, en primavera; aparece tras incendios o en suelos perturbados.",
+      "Saprófita o simbionte; el sombrero es cónico y alargado, más que redondeado.",
+      "La morilla común (M. esculenta) tiene el sombrero más redondeado; esta es más cónica y alargada.",
+      "Excelente comestible tras cocción; cruda es tóxica."
+    ]
+  },
+  {
+    "id": "fuligo-septica",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/fuligo-septica-1.webp",
+      "img/fuligo-septica-2.webp"
+    ],
+    "nombre": "Fuligo septica",
+    "alternativas": [
+      "Leche de luna",
+      "Escama de bruja",
+      "Fuligo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Castilla y León"
+    ],
+    "reino": "Protoctista",
+    "grupo": "Micozoos",
+    "orden": "Physaraceae",
+    "cientifico": "Fuligo septica",
+    "pistas": [
+      "Masas amarillentas y espumosas que se mueven sobre troncos y mantillo tras la lluvia.",
+      "No es un hongo sino un moho limoso; aparece y desaparece en pocos días."
+    ],
+    "info": [
+      "Moho limoso (Myxomycetes), orden Physarales; no es un hongo verdadero.",
+      "Masas amarillentas o blancas, espumosas y gelatinosas, que se mueven lentamente sobre materia orgánica.",
+      "Troncos podridos, mantillo y césped, especialmente tras lluvias; común en toda España.",
+      "Amoebozoo que se alimenta de bacterias y esporas; forma esporangios para reproducirse por esporas.",
+      "No es un hongo: es un micozoo sin paredes de quitina en su fase móvil y se desplaza como ameba.",
+      "Curiosidad natural; aparece tras la lluvia y desaparece en pocos días; no tiene uso alimentario."
+    ]
+  }
+]
