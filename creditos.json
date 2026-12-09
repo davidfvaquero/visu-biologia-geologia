@@ -4912,12 +4912,6 @@
     "enlace": "https://www.inaturalist.org/observations/149710566",
     "url": "https://www.inaturalist.org/observations/149710566"
   },
-  "galathea-squamifera-1": {
-    "autor": "desconocido",
-    "licencia": "CC BY-SA 2.5",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg"
-  },
   "liocarcinus-depurator-1": {
     "autor": "Hans Hillewaert",
     "licencia": "CC BY-SA 4.0",
@@ -5135,10 +5129,22 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg"
   },
+  "tierra-1": {
+    "autor": "NASA Johnson Space Center / tripulación del Apolo 17",
+    "licencia": "Dominio público",
+    "enlace": "https://science.nasa.gov/resource/the-blue-marble/",
+    "url": "https://science.nasa.gov/resource/the-blue-marble/"
+  },
   "galathea-squamifera-3": {
     "autor": "Echo Severs",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/621150405",
     "url": "https://www.inaturalist.org/photos/621150405"
+  },
+  "galathea-squamifera-1": {
+    "autor": "desconocido",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg"
   }
 }

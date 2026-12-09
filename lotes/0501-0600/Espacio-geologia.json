@@ -1,0 +1,23 @@
+[
+  {
+    "id": "tierra",
+    "tipo": "espacio",
+    "nombre": "Tierra",
+    "alternativas": ["Planeta Tierra"],
+    "imagenes": ["img/tierra-1.webp"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpo rocoso con grandes océanos azules, continentes y nubes blancas.",
+      "Es el tercero desde el Sol y tiene un gran satélite natural."
+    ],
+    "info": [
+      "Planeta rocoso, tercero del sistema solar a partir del Sol.",
+      "Diámetro ecuatorial de unos 12.756 km; a unos 150 millones de km del Sol por término medio.",
+      "En esta fotografía del Apolo 17 se ven África, océanos y nubes blancas.",
+      "A diferencia de Venus, posee grandes océanos de agua líquida en su superficie.",
+      "Se formó hace unos 4.500 millones de años a partir de material del sistema solar joven.",
+      "Su atmósfera está compuesta sobre todo por nitrógeno y oxígeno; tiene un satélite natural."
+    ]
+  }
+]
