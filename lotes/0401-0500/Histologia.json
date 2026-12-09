@@ -1,0 +1,159 @@
+[
+  {
+    "id": "traqueidas",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/traqueidas-1.webp"
+    ],
+    "nombre": "Traqueidas",
+    "alternativas": [
+      "Elemento del xilema",
+      "Célula conductora"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Tejido vascular",
+    "orden": "Xilema",
+    "pistas": [
+      "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
+      "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
+    ],
+    "info": [
+      "Célula muerta y alargada del xilema, conductora de agua y sales.",
+      "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
+      "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
+      "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
+      "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
+      "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
+    ]
+  },
+  {
+    "id": "tejido-conectivo-laxo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tejido-conectivo-laxo-1.webp"
+    ],
+    "nombre": "Tejido conectivo laxo",
+    "alternativas": [
+      "Conectivo laxo",
+      "Tejido areolar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Conectivo laxo",
+    "pistas": [
+      "Fibras finas, células dispersas y mucho espacio entre ellas bajo la piel.",
+      "Colágeno y elastina sueltas entre fibroblastos y otras células bajo la epidermis."
+    ],
+    "info": [
+      "Tejido conectivo de sostén suave y relleno, con matriz poco densa y muchas células.",
+      "Tinción de hematoxilina-eosina o azul de toluidina; aumento de 100 a 400x.",
+      "Fibras de colágeno (eosinófilas) y elastina (basófilas) entre fibroblastos, macrófagos y mastocitos.",
+      "El conectivo denso tiene más fibras y menos células; el adiposo tiene principalmente adipocitos.",
+      "Rellena espacios, sostiene epitelios y permite el paso de nutrientes y células de defensa.",
+      "Bajo la epidermis, alrededor de vasos y nervios, en mucosas y espacios entre órganos."
+    ]
+  },
+  {
+    "id": "nucleo-celular",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/nucleo-celular-1.webp"
+    ],
+    "nombre": "Núcleo celular",
+    "alternativas": [
+      "Núcleo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Núcleo celular",
+    "orden": "Núcleo",
+    "pistas": [
+      "Cuerpo grande, ovalado y oscuro que guarda el ADN y manda en la unidad viva que lo contiene.",
+      "Dentro tiene un cuerpo más oscuro y una membrana que lo separa del citoplasma."
+    ],
+    "info": [
+      "Núcleo de la célula eucariota; guarda el ADN y dirige la actividad celular.",
+      "Tinción de DAPI o hematoxilina-eosina; microscopía de fluorescencia, aumento de 400 a 1.000x.",
+      "Cuerpo ovalado y oscuro, con un nucléolo más denso en su interior.",
+      "El citoplasma no se tiñe con el tinte del ADN; solo el núcleo se marca.",
+      "Almacena el genoma y controla la síntesis de proteínas y la división celular.",
+      "Casi todas las células de animales, plantas, hongos y protistas."
+    ]
+  },
+  {
+    "id": "tallo-de",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tallo-monocotiledonea-1.webp"
+    ],
+    "nombre": "Tallo de monocotiledónea",
+    "alternativas": [
+      "Tallo de maíz"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Tallo",
+    "orden": "Monocotiledóneas",
+    "pistas": [
+      "Corte de planta con hazes vasculares repartidos por toda la sección, no en anillo.",
+      "Hazes con conductos grandes y funda de esclerénquima; típico de las gramíneas."
+    ],
+    "info": [
+      "Tallo de planta monocotiledónea (maíz y otras gramíneas).",
+      "Tinción de safranina-alumbre de hierro; microscopio de luz, aumento de 100 a 400x.",
+      "Haces vasculares dispersos por toda la sección, sin formar un anillo definido.",
+      "En las dicotiledóneas los haces sí forman un anillo claro alrededor de la médula.",
+      "Sostén y conducción de la savia bruta y la elaborada.",
+      "Tallos de maíz, trigo, arroz y otras gramíneas."
+    ]
+  },
+  {
+    "id": "foliculo-piloso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/foliculo-piloso-1.webp"
+    ],
+    "nombre": "Folículo piloso",
+    "alternativas": [
+      "Pelo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Piel",
+    "pistas": [
+      "Estructura en la piel de la que nace un cabello, con su raíz bajo la superficie.",
+      "Tiene una glándula sebácea anexa y un músculo que eriza el cabello cuando hay frío o miedo."
+    ],
+    "info": [
+      "Folículo del pelo: bolsillo de la epidermis que aloja la raíz del cabello.",
+      "Tinción de hematoxilina-eosina; microscopio de luz, aumento de 100 a 400x.",
+      "Bolsillo epidérmico con la raíz del pelo, la papila dérmica en la base y la glándula sebácea al lado.",
+      "El tallo del cabello no tiene raíz propia; el folículo sí incluye la matriz pilosa.",
+      "Produce el cabello, lo ancla a la piel y se erecta con el músculo del folículo.",
+      "Cuero cabelludo, brazos, piernas y casi toda la superficie de la piel."
+    ]
+  }
+]

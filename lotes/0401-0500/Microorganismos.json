@@ -1,0 +1,100 @@
+[
+  {
+    "id": "conjugacion-de-escherichia-coli",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/conjugacion-de-escherichia-coli-1.webp"
+    ],
+    "nombre": "Conjugación de Escherichia coli",
+    "alternativas": [
+      "Conjugación bacteriana"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacteriales",
+    "cientifico": "Escherichia coli",
+    "pistas": [
+      "Dos células se unen por un puente y se pasan material genético una a otra.",
+      "El puente se llama pilo sexual y transfiere plásmidos, como los de resistencia a antibióticos."
+    ],
+    "info": [
+      "Conjugación bacteriana: transferencia de ADN de una bacteria a otra.",
+      "Microscopía electrónica; aumento de decenas de miles de x.",
+      "Dos células unidas por un pilo sexual que forma el puente de transferencia.",
+      "No usa virus ni ADN suelto: requiere contacto directo entre las dos células.",
+      "Recombina material genético y puede transferir resistencia a antibióticos.",
+      "Intestino de personas y animales; suelos y aguas contaminadas."
+    ]
+  },
+  {
+    "id": "virus-de-marburgo",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/virus-de-marburgo-1.webp"
+    ],
+    "nombre": "Virus de Marburgo",
+    "alternativas": [
+      "Marburg",
+      "Virus Marburg"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Heunggongvirae",
+    "grupo": "Monjiviricetes",
+    "orden": "Mononegavirales",
+    "cientifico": "Marburg marburgvirus",
+    "pistas": [
+      "Partícula alargada y filamentosa, como un hilo o un lazo, solo visible al microscopio electrónico.",
+      "Causa fiebre hemorrágica grave y se transmite por contacto con fluidos corporales de personas infectadas."
+    ],
+    "info": [
+      "Partícula del virus de Marburg (filovirus, ARN de cadena negativa).",
+      "Microscopía electrónica de transmisión; aumento de decenas de miles de x.",
+      "Filamento largo, a veces en lazo o en forma de pastor, con envoltura lipídica.",
+      "El ébola es también filovirus pero es distinto en antigenicidad y enfermedad.",
+      "Entra en células, replica su ARN y causa fiebre hemorrágica viral grave.",
+      "Se transmite por fluidos corporales; los murciélagos fruteros son su reserva probable."
+    ]
+  },
+  {
+    "id": "virus-mosaico-tabaco",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/virus-mosaico-tabaco-1.webp"
+    ],
+    "nombre": "Virus del mosaico del tabaco",
+    "alternativas": [
+      "TMV",
+      "Virus del tabaco"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Riboviria",
+    "grupo": "Virgaviridae",
+    "orden": "Martellovirales",
+    "cientifico": "Tobacco mosaic virus",
+    "pistas": [
+      "Partícula en forma de bastoncillo rígido, solo visible al microscopio electrónico.",
+      "Infecta hojas de plantas y provoca manchas claras y oscuras sobre ellas."
+    ],
+    "info": [
+      "Partícula del virus del mosaico del tabaco (TMV): ARN dentro de una cápside de proteínas.",
+      "Microscopía electrónica de transmisión; aumento de decenas de miles de x.",
+      "Bastón rígido y hueco, de unos 300 nanómetros, con proteínas repetidas y ARN interno.",
+      "No tiene envoltura lipídica, a diferencia de muchos virus animales.",
+      "Se multiplica en células vegetales y desordena sus cloroplastos.",
+      "Hoja de tabaco, tomate y pimiento; se propaga por contacto y herramientas."
+    ]
+  }
+]

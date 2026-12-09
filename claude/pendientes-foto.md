@@ -59,3 +59,7 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
 - **Segunda foto repuesta** para goethita (`goethita-4`), pirolusita (`pirolusita-4`) y porfido (`porfido-3`), ya añadidas a sus `imagenes` en `lotes/0001-0100/`.
 - Siguen sin segunda foto: martes-foina, hepatocito, clostridium-tetani (no son de estos grupos; quedan para otros lotes).
 
+## 7. Lote 5 (2026-12-09)
+
+- **desmosomas** (Histología, `lotes/pendientes-foto/Histologia.json`): no se publica en este lote. Motivo: no se consiguió ninguna foto limpia y segura del desmosoma con ≥700 px de lado mayor y sin rótulos, escalas con texto ni marca de agua en Commons (los TEM disponibles miden 640 px o llevan etiquetas TJ/AJ/DS y barra de escala). Se deja pendiente en `lotes/pendientes-foto/` hasta que aparezca una foto válida.
+

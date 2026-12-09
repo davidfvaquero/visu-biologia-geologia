@@ -1,37 +1,8 @@
 [
   {
-    "id": "traqueidas",
-    "tipo": "histologia",
-    "categoria": "Histología",
-    "imagenes": [],
-    "nombre": "Traqueidas",
-    "alternativas": [
-      "Elemento del xilema",
-      "Célula conductora"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "reino": "Plantae",
-    "grupo": "Tejido vascular",
-    "orden": "Xilema",
-    "pistas": [
-      "Alargada, hueca y de paredes reforzadas; lleva la savia bruta desde la raíz hasta las hojas.",
-      "Paredes con punteaduras, no agujeros abiertos; forma la madera de tallos, raíces y hojas."
-    ],
-    "info": [
-      "Célula muerta y alargada del xilema, conductora de agua y sales.",
-      "Tinción de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
-      "Paredes secundarias engrosadas de lignina con punteaduras (no perforaciones) que conectan células vecinas; sin placas cribosas.",
-      "Los vasos del xilema son más anchos y llevan placas perforadas; el floema conduce azúcares, no agua.",
-      "Conduce agua y sales minerales desde las raíces hacia las hojas y aporta sostén mecánico.",
-      "Tallos, raíces y hojas de todas las plantas vasculares, no solo leñosas."
-    ]
-  },
-  {
     "id": "desmosomas",
     "tipo": "histologia",
+    "categoria": "Histología",
     "imagenes": [],
     "nombre": "Desmosomas",
     "alternativas": [
@@ -56,35 +27,6 @@
       "Las uniones estrechas sellan el espacio intercelular; los desmosomas solo anclan, no sellan.",
       "Distribuye la tension mecánica entre celulas y da cohesión al tejido epitelial.",
       "Epitelio estratificado plano de piel, esofago y vagina; tambien en tejido cardiaco (area composita)."
-    ]
-  },
-  {
-    "id": "tejido-conectivo-laxo",
-    "tipo": "histologia",
-    "imagenes": [],
-    "nombre": "Tejido conectivo laxo",
-    "alternativas": [
-      "Conectivo laxo",
-      "Tejido areolar"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Tejido conectivo",
-    "orden": "Conectivo laxo",
-    "pistas": [
-      "Tejido con fibras finas y mucho espacio vacio entre celulas, bajo la epidermis.",
-      "Fibras de colageno y elastina dispersas con celulas de diversos tipos entre ellas."
-    ],
-    "info": [
-      "Tejido conectivo de sostén suave y relleno, con matriz poco densa y muchas celulas.",
-      "Tincion de hematoxilina-eosina o azul de toluidina; aumento de 100 a 400x.",
-      "Fibras de colageno (eosinofilas) y elastina (basofilas) entre fibroblastos, macrófagos y mastocitos.",
-      "El conectivo denso tiene mas fibras y menos celulas; el adiposo tiene principalmente adipocitos.",
-      "Rellena espacios, sostiene epitelios y permite el paso de nutrientes y celulas de defensa.",
-      "Bajo la epidermis, alrededor de vasos y nervios, en mucosas y espacios entre organos."
     ]
   }
 ]
