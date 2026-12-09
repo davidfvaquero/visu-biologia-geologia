@@ -18,7 +18,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Mammalia",
-    "orden": "Mustelidae",
+    "orden": "Carnivora",
     "cientifico": "Mustela erminea",
     "pistas": [
       "Carnívoro pequeño y alargado, pardo arriba y blanco abajo, con la punta de la cola negra.",
@@ -53,7 +53,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Mammalia",
-    "orden": "Otariidae",
+    "orden": "Carnivora",
     "cientifico": "Otaria flavescens",
     "pistas": [
       "Macho enorme con melena y cuello grueso; las hembras son bastante menores.",
@@ -87,7 +87,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Mammalia",
-    "orden": "Lemuridae",
+    "orden": "Primates",
     "cientifico": "Lemur catta",
     "pistas": [
       "Primate gris con antifaz oscuro y una larga extremidad trasera a rayas blancas y negras.",
