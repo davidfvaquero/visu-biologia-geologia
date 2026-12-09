@@ -1,0 +1,124 @@
+[
+  {
+    "id": "amanita-pantherina",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/amanita-pantherina-1.webp",
+      "img/amanita-pantherina-2.webp"
+    ],
+    "nombre": "Amanita pantherina",
+    "alternativas": [
+      "Amanita pantera",
+      "Pantera"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita pantherina",
+    "pistas": [
+      "Seta de sombrero pardo con escamas blancas, láminas blancas y anillo en el pie.",
+      "Su base tiene un collar de volva; crece en bosques y es muy venenosa."
+    ],
+    "info": [
+      "Basidiomicetes, familia Amanitaceae.",
+      "Sombrero pardo-grisáceo con escamas blancas; láminas blancas; pie con anillo y volva en collar.",
+      "Bosques de coníferas y planifolios, sobre todo en suelos ácidos; Europa y Asia; en España, norte y montañas.",
+      "Micorriza con árboles; fructifica de verano a otoño.",
+      "La matamoscas (A. muscaria) es roja con escamas; esta es parda y su volva forma collar.",
+      "Muy tóxica por el muscimol y el ácido iboténico; confundible con especies comestibles."
+    ]
+  },
+  {
+    "id": "boletus-aereus",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/boletus-aereus-1.webp",
+      "img/boletus-aereus-2.webp"
+    ],
+    "nombre": "Boletus aereus",
+    "alternativas": [
+      "Boleto negro",
+      "Hongo negro",
+      "Boleto de bronce"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Boletaceae",
+    "cientifico": "Boletus aereus",
+    "pistas": [
+      "Seta de sombrero pardo muy oscuro, poros blancos y pie robusto con dibujo de red.",
+      "Sale bajo encinas y alcornoques; es uno de los mejores comestibles."
+    ],
+    "info": [
+      "Basidiomicetes, familia Boletaceae (boletos).",
+      "Sombrero pardo oscuro casi negro y mate; poros blancos que amarillean; pie robusto reticulado.",
+      "Bosques de encina, alcornoque y castaño en suelos silíceos; sur y oeste de Europa; en España, oeste y sur.",
+      "Micorriza con frondosas; fructifica desde finales de primavera hasta el otoño.",
+      "El boleto edulis tiene sombrero más claro y pie blanco; este es oscuro y de poros claros.",
+      "Excelente comestible muy apreciado; no confundir con boletos de poros rojos."
+    ]
+  },
+  {
+    "id": "lactarius-sanguifluus",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/lactarius-sanguifluus-1.webp",
+      "img/lactarius-sanguifluus-2.webp"
+    ],
+    "nombre": "Lactarius sanguifluus",
+    "alternativas": [
+      "Níscalo sanguíneo",
+      "Níscalo rojo"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Russulaceae",
+    "cientifico": "Lactarius sanguifluus",
+    "pistas": [
+      "Seta anaranjada cuyo látex, al cortarla, sale de color vinoso.",
+      "Brota en otoño bajo pinos; es una seta comestible muy buscada."
+    ],
+    "info": [
+      "Basidiomicetes, familia Russulaceae.",
+      "Sombrero anaranjado con tonos vinosos; láminas y carne que exudan látex rojo vinoso al romperse.",
+      "Pinares, sobre todo de pino carrasco y resinero, en suelos calizos; cuenca mediterránea.",
+      "Micorriza con pinos; fructifica en otoño.",
+      "El níscalo común (L. deliciosus) tiene látex naranja; este lo tiene rojo vinoso.",
+      "Comestible apreciado, sobre todo en Cataluña y el Levante."
+    ]
+  },
+  {
+    "id": "russula-virescens",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/russula-virescens-1.webp",
+      "img/russula-virescens-2.webp"
+    ],
+    "nombre": "Russula virescens",
+    "alternativas": [
+      "Carbonera",
+      "Rúsula verdosa",
+      "Russula"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Russulaceae",
+    "cientifico": "Russula virescens",
+    "pistas": [
+      "Seta de sombrero verde con grietas que dejan ver la carne clara y láminas blancas.",
+      "Crece bajo robles y hayas en verano; su sombrero se pela con facilidad."
+    ],
+    "info": [
+      "Basidiomicetes, familia Russulaceae.",
+      "Sombrero verde con manchas y grietas que dejan ver la carne clara; láminas blancas; pie blanco.",
+      "Bosques de planifolios, sobre todo robles y hayas; Europa; en España, norte y montañas.",
+      "Micorriza con árboles; fructifica en verano y otoño.",
+      "La rúsula verde-azulada (R. cyanoxantha) tiene láminas flexibles; esta las tiene rígidas y quebradizas.",
+      "Comestible apreciado; su cutícula se pela con facilidad."
+    ]
+  }
+]

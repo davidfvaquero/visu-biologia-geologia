@@ -52,3 +52,28 @@ Fichas contrastadas con [GBIF](https://www.gbif.org/), [WoRMS](https://www.marin
 - **spatangus-purpureus** · Otros invertebrados · B · Castilla y León · Dos fotos (Fotios Christodoulou, CC BY). Ficha: [WoRMS: Spatangus purpureus](https://www.marinespecies.org/aphia.php?p=taxdetails&id=124410).
 - **distomus-variolosus** · Otros invertebrados · B · Galicia · Dos fotos (Bernard Picton y D. Rafael S. Fernandes, CC BY). Ficha: [WoRMS: Distomus variolosus](https://www.marinespecies.org/aphia.php?p=taxdetails&id=103921).
 - **branchiostoma-lanceolatum** · Otros invertebrados · B · Asturias · Una foto (Michal Mañas, CC BY); la segunda toma tenía un objeto en el borde. Ficha: [WoRMS: Branchiostoma lanceolatum](https://www.marinespecies.org/aphia.php?p=taxdetails&id=104912).
+
+## Lote 8 · Plantas, hongos y líquenes (deepseek, 18 muestras)
+
+### Plantas (14)
+- **pteridium-aquilinum** · Plantas · C · Sin comunidad · Tres fotos (Krzysztof Ziarnek, Kenraiz y Stefan.lefnaer, CC BY-SA 4.0). Ficha: [GBIF: Pteridium aquilinum](https://www.gbif.org/species/search?q=Pteridium%20aquilinum).
+- **quercus-suber** · Plantas · C · Sin comunidad · Dos fotos (Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0). Ficha: [GBIF: Quercus suber](https://www.gbif.org/species/search?q=Quercus%20suber).
+- **pinus-pinaster** · Plantas · C · Sin comunidad · Dos fotos (Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0). Ficha: [GBIF: Pinus pinaster](https://www.gbif.org/species/search?q=Pinus%20pinaster).
+- **laurus-nobilis** · Plantas · C · Sin comunidad · Tres fotos (Didier Descouens, Petro Stelte y Krzysztof Ziarnek, Kenraiz, CC BY-SA 4.0). Ficha: [GBIF: Laurus nobilis](https://www.gbif.org/species/search?q=Laurus%20nobilis).
+- **thymus-vulgaris** · Plantas · C · Sin comunidad · Dos fotos (Syrio y Steffen Bauer (www.saatpilot.de), CC BY 4.0 / CC BY-SA 4.0). Ficha: [GBIF: Thymus vulgaris](https://www.gbif.org/species/search?q=Thymus%20vulgaris).
+- **sempervivum-tectorum** · Plantas · C · Sin comunidad · Dos fotos (Arthur Badel y Terragio67, CC BY-SA 4.0). Ficha: [GBIF: Sempervivum tectorum](https://www.gbif.org/species/search?q=Sempervivum%20tectorum).
+- **ulva-lactuca** · Plantas · C · Sin comunidad · Dos fotos (W.carter y Tigerente, CC BY-SA 3.0 / CC0). Ficha: [GBIF: Ulva lactuca](https://www.gbif.org/species/search?q=Ulva%20lactuca).
+- **lavandula-latifolia** · Plantas · C · Sin comunidad · Dos fotos (Ji-Elle y Javier martin, CC BY-SA 3.0 / Public domain). Ficha: [GBIF: Lavandula latifolia](https://www.gbif.org/species/search?q=Lavandula%20latifolia).
+- **quercus-robur** · Plantas · C · Sin comunidad · Dos fotos (Robert Flogaus-Faust y Dominicus Johannes Bergsma, CC BY 4.0 / CC BY-SA 4.0). Ficha: [GBIF: Quercus robur](https://www.gbif.org/species/search?q=Quercus%20robur).
+- **pinus-sylvestris** · Plantas · C · Sin comunidad · Dos fotos (Pihla Kuikka y Akkbula, CC BY-SA 4.0). Ficha: [GBIF: Pinus sylvestris](https://www.gbif.org/species/search?q=Pinus%20sylvestris).
+- **erica-arborea** · Plantas · C · Sin comunidad · Dos fotos (Krzysztof Ziarnek, Kenraiz y Javier martin, CC BY-SA 4.0 / Public domain). Ficha: [GBIF: Erica arborea](https://www.gbif.org/species/search?q=Erica%20arborea).
+- **origanum-vulgare** · Plantas · C · Sin comunidad · Dos fotos (Ivar Leidus y Mickaël Schauli, CC BY-SA 4.0). Ficha: [GBIF: Origanum vulgare](https://www.gbif.org/species/search?q=Origanum%20vulgare).
+- **polytrichum-commune** · Plantas · C · Sin comunidad · Dos fotos (-col- y Chmee2, CC BY-SA 2.0 / CC BY-SA 3.0). Ficha: [GBIF: Polytrichum commune](https://www.gbif.org/species/search?q=Polytrichum%20commune).
+- **fucus-vesiculosus** · Plantas · C · Sin comunidad · Dos fotos (JackyM59, CC BY-SA 4.0). Ficha: [GBIF: Fucus vesiculosus](https://www.gbif.org/species/search?q=Fucus%20vesiculosus).
+
+### Hongos y líquenes (4)
+- **amanita-pantherina** · Hongos y líquenes · C · Sin comunidad · Dos fotos (Tomasz Sobczak, CC BY-SA 4.0). Ficha: [GBIF: Amanita pantherina](https://www.gbif.org/species/search?q=Amanita%20pantherina).
+- **boletus-aereus** · Hongos y líquenes · C · Sin comunidad · Dos fotos (Aereus646 y Sarah Faulwetter, CC BY 4.0 / CC BY-SA 4.0). Ficha: [GBIF: Boletus aereus](https://www.gbif.org/species/search?q=Boletus%20aereus).
+- **lactarius-sanguifluus** · Hongos y líquenes · C · Sin comunidad · Dos fotos (Lucian Clanet y zaca, CC BY 4.0 / CC BY-SA 3.0). Ficha: [GBIF: Lactarius sanguifluus](https://www.gbif.org/species/search?q=Lactarius%20sanguifluus).
+- **russula-virescens** · Hongos y líquenes · C · Sin comunidad · Dos fotos (James St. John y Björn S..., CC BY 2.0 / CC BY-SA 2.0). Ficha: [GBIF: Russula virescens](https://www.gbif.org/species/search?q=Russula%20virescens).
+

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "pteridium-aquilinum",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pteridium-aquilinum-1.webp",
+      "img/pteridium-aquilinum-2.webp",
+      "img/pteridium-aquilinum-3.webp"
+    ],
+    "nombre": "Pteridium aquilinum",
+    "alternativas": [
+      "Helecho común",
+      "Helecho águila",
+      "Falguera"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Helechos",
+    "orden": "Dennstaedtiaceae",
+    "cientifico": "Pteridium aquilinum",
+    "pistas": [
+      "Planta de frondes triangulares muy divididas que invade taludes y terrenos ácidos.",
+      "Su rizoma profundo rebrota tras los incendios; es tóxico para el ganado."
+    ],
+    "info": [
+      "Dennstaedtiáceas (Dennstaedtiaceae); el helecho más común.",
+      "Frondes grandes, triangulares y muy divididas; rizoma subterráneo profundo; soros bajo el borde.",
+      "Terrenos ácidos y degradados, taludes y claros; cosmopolita y común en toda la Península.",
+      "Perenne por rizoma; se expande rápido tras los incendios y es tóxica para el ganado.",
+      "Otros helechos (Athyrium, Dryopteris) tienen frondes más finas; este es grande y triangular.",
+      "Invasora en pastos; contiene carcinógenos y no se come."
+    ]
+  },
+  {
+    "id": "quercus-suber",
+    "tipo": "planta",
+    "imagenes": [
+      "img/quercus-suber-1.webp",
+      "img/quercus-suber-2.webp"
+    ],
+    "nombre": "Quercus suber",
+    "alternativas": [
+      "Alcornoque",
+      "Alcornoque mediterráneo"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus suber",
+    "pistas": [
+      "Árbol perennifolio de corteza gruesa y esponjosa que se desprende en planchas.",
+      "De su corteza se sacan tapones; sus bellotas ceban al cerdo ibérico."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia de las encinas y los robles.",
+      "Árbol perennifolio de corteza gruesa y corchosa muy agrietada; hojas pequeñas, duras y lobuladas.",
+      "Suelos silíceos y clima suave del oeste mediterráneo; en España, Extremadura, Andalucía y Cataluña.",
+      "Perenne; florece en primavera y el corcho se extrae cada 9 o 12 años sin dañar el árbol.",
+      "La encina (Q. ilex) tiene hoja más dura y corteza no corchosa; el quejigo pierde la hoja.",
+      "Su corcho da tapones y aislamientos; sus bellotas alimentan al cerdo ibérico."
+    ]
+  },
+  {
+    "id": "pinus-pinaster",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pinus-pinaster-1.webp",
+      "img/pinus-pinaster-2.webp"
+    ],
+    "nombre": "Pinus pinaster",
+    "alternativas": [
+      "Pino resinero",
+      "Pino marítimo",
+      "Pino negral"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus pinaster",
+    "pistas": [
+      "Conífera de acículas largas en pares y piñas grandes, con tronco alto y corteza agrietada.",
+      "Crece en suelos ácidos del oeste; de ella se saca resina y su madera sirve para vigas."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), coníferas de hoja acicular.",
+      "Acículas largas y en pares; piñas cónicas grandes; corteza muy agrietada en la base; tronco alto.",
+      "Suelos silíceos y clima atlántico-mediterráneo; oeste de la Península, Galicia y Andalucía atlántica.",
+      "Perenne de crecimiento rápido; se repuebla bien tras los incendios y produce resina.",
+      "El pino silvestre tiene acículas más cortas y piñas pequeñas; el piñonero tiene copa en parasol.",
+      "Base de repoblaciones y de la industria resinera; su madera se usa en construcción."
+    ]
+  },
+  {
+    "id": "laurus-nobilis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/laurus-nobilis-1.webp",
+      "img/laurus-nobilis-2.webp",
+      "img/laurus-nobilis-3.webp"
+    ],
+    "nombre": "Laurus nobilis",
+    "alternativas": [
+      "Laurel",
+      "Laurel común"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lauraceae",
+    "cientifico": "Laurus nobilis",
+    "pistas": [
+      "Arbusto de hoja perenne, dura y aromática, con pequeñas flores y bayas negras.",
+      "Sus hojas dan sabor a guisos y sopas; era la corona de los vencedores."
+    ],
+    "info": [
+      "Lauráceas (Lauraceae), la familia del aguacate y la canela.",
+      "Árbol o arbusto perennifolio de hojas coriáceas, ovales y aromáticas; flores pequeñas y bayas negras.",
+      "Barrancos y bosques húmedos del Mediterráneo; en España, sureste y Baleares, y cultivado en casi todo el país.",
+      "Dioico; florece a finales de invierno y sus hojas aromáticas se usan en cocina.",
+      "El laurel cerezo (Prunus laurocerasus) tiene hojas más brillantes y frutos rojos; no es aromático.",
+      "Símbolo de victoria en Grecia; sus hojas son condimento y contienen aceite esencial."
+    ]
+  },
+  {
+    "id": "thymus-vulgaris",
+    "tipo": "planta",
+    "imagenes": [
+      "img/thymus-vulgaris-1.webp",
+      "img/thymus-vulgaris-2.webp"
+    ],
+    "nombre": "Thymus vulgaris",
+    "alternativas": [
+      "Tomillo",
+      "Tomillo vulgar"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Thymus vulgaris",
+    "pistas": [
+      "Mata leñosa y aromática de hojas diminutas y flores rosadas en espigas.",
+      "Crece en matorrales secos y calizos; sus hojas aliñan guisos y su olor es intenso."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia de la salvia y el orégano.",
+      "Mata pequeña de tallos leñosos; hojas diminutas, lineares y aromáticas; flores rosadas o blancas en espiga.",
+      "Matorrales secos y soleados sobre suelos calizos; oeste del Mediterráneo y mitad este peninsular.",
+      "Perenne; florece en primavera y verano, y sus aceites atraen a las abejas.",
+      "El tomillo salsero (T. zygis) tiene hojas más estrechas; el orégano las lleva en corimbo.",
+      "Condimento clásico y medicinal por el timol; da mieles muy apreciadas."
+    ]
+  },
+  {
+    "id": "sempervivum-tectorum",
+    "tipo": "planta",
+    "imagenes": [
+      "img/sempervivum-tectorum-1.webp",
+      "img/sempervivum-tectorum-2.webp"
+    ],
+    "nombre": "Sempervivum tectorum",
+    "alternativas": [
+      "Siempreviva mayor",
+      "Hierba puntera",
+      "Siempreviva de tejados"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Sempervivum tectorum",
+    "pistas": [
+      "Planta suculenta de rosetas de hojas carnosas y puntiagudas, verde-rojizas.",
+      "Vive en muros y roquedos; tras florecer, la roseta que floreció se seca."
+    ],
+    "info": [
+      "Crasuláceas (Crassulaceae), plantas suculentas.",
+      "Rosetas de hojas carnosas y puntiagudas, verde-rojizas; tallo floral con flores púrpuras.",
+      "Roquedos, muros y tejados; montañas del centro y sur de Europa; en España, Pirineos y montañas calizas.",
+      "Perenne; se reproduce por rosetas hijas y cada roseta muere después de florecer una sola vez.",
+      "Otros Sempervivum forman rosetas más pequeñas; los sedos (Sedum) tienen hojas sueltas, no en roseta.",
+      "Se plantaba en tejados; usada en medicina popular para quemaduras."
+    ]
+  },
+  {
+    "id": "ulva-lactuca",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ulva-lactuca-1.webp",
+      "img/ulva-lactuca-2.webp"
+    ],
+    "nombre": "Ulva lactuca",
+    "alternativas": [
+      "Lechuga de mar",
+      "Lechuguilla de mar"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Clorofitas",
+    "orden": "Ulvaceae",
+    "cientifico": "Ulva lactuca",
+    "pistas": [
+      "Alga verde de lámina fina y translúcida, con forma de hoja ancha y lobulada.",
+      "Vive en la orilla del mar; su exceso delata aguas con muchos nutrientes."
+    ],
+    "info": [
+      "Clorófitas (algas verdes), familia Ulvaceae.",
+      "Lámina verde translúcida, delgada y lobulada, de dos capas de células; sin tallo ni raíces.",
+      "Orillas marinas y estuarios, sobre rocas o flotando; cosmopolita en costas templadas.",
+      "Se fija por un disco basal; crece rápido donde hay nutrientes y puede provocar mareas verdes.",
+      "Otras algas verdes son tubulares o filamentosas; esta forma una lámina plana.",
+      "Comestible en ensaladas y sopas; indicadora de contaminación por nutrientes."
+    ]
+  },
+  {
+    "id": "lavandula-latifolia",
+    "tipo": "planta",
+    "imagenes": [
+      "img/lavandula-latifolia-1.webp",
+      "img/lavandula-latifolia-2.webp"
+    ],
+    "nombre": "Lavandula latifolia",
+    "alternativas": [
+      "Lavanda",
+      "Espliego",
+      "Lavanda de hoja ancha"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Lavandula latifolia",
+    "pistas": [
+      "Mata aromática de tallos grisáceos y espigas de flores azuladas sin penacho.",
+      "Crece en laderas calizas y secas; de ella se destila aceite para perfumes."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia del romero y el tomillo.",
+      "Mata de hojas estrechas y grisáceas; espigas de flores azuladas en tallos ramificados.",
+      "Matorrales calizos y soleados del Mediterráneo occidental; en España, mitad este y sur.",
+      "Perenne aromática; florece en verano y su aceite esencial es rico en alcanfor.",
+      "El cantueso (L. stoechas) lleva un penacho de brácteas en la espiga; esta no lo tiene.",
+      "Da aceite esencial, perfumes y miel; se cultiva en campos de lavanda."
+    ]
+  },
+  {
+    "id": "quercus-robur",
+    "tipo": "planta",
+    "imagenes": [
+      "img/quercus-robur-1.webp",
+      "img/quercus-robur-2.webp"
+    ],
+    "nombre": "Quercus robur",
+    "alternativas": [
+      "Roble común",
+      "Carballo",
+      "Roble"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus robur",
+    "pistas": [
+      "Árbol caducifolio de copa amplia con hojas lobuladas que tienen dos lóbulos en la base.",
+      "Sus bellotas cuelgan de un rabillo largo; crece en bosques húmedos del norte."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia de las encinas y los alcornoques.",
+      "Árbol caducifolio de copa amplia; hojas lobuladas con dos aurículas en la base; bellotas en pedúnculo largo.",
+      "Bosques húmedos y suelos profundos; Europa templada; en España, montañas del norte (Galicia, Asturias, País Vasco y Pirineos).",
+      "Caducifolio; florece en primavera y sus bellotas maduran en otoño.",
+      "El quejigo (Q. faginea) tiene hoja más pequeña y bellotas sentadas; la encina es perenne.",
+      "Madera dura para muebles y toneles; sus agallas son ricas en taninos."
+    ]
+  },
+  {
+    "id": "pinus-sylvestris",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pinus-sylvestris-1.webp",
+      "img/pinus-sylvestris-2.webp"
+    ],
+    "nombre": "Pinus sylvestris",
+    "alternativas": [
+      "Pino silvestre",
+      "Pino de Escocia",
+      "Pino común"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus sylvestris",
+    "pistas": [
+      "Conífera de tronco anaranjado arriba, acículas cortas en pares y piñas pequeñas.",
+      "Forma bosques de montaña en suelos ácidos; su madera clara se usa en construcción."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), coníferas de hoja acicular.",
+      "Acículas cortas, verde-azuladas y en pares; piñas pequeñas; corteza anaranjada en la parte alta.",
+      "Bosques de montaña y suelos ácidos; norte de Europa y Asia; en España, Pirineos, Sistema Ibérico y Sistema Central.",
+      "Perenne; crece en suelos pobres y se repuebla tras los incendios.",
+      "El pino resinero tiene acículas más largas y piñas mayores; el pino negro las tiene más duras.",
+      "Madera apreciada y resina; es el árbol típico de los bosques boreales."
+    ]
+  },
+  {
+    "id": "erica-arborea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/erica-arborea-1.webp",
+      "img/erica-arborea-2.webp"
+    ],
+    "nombre": "Erica arborea",
+    "alternativas": [
+      "Brezo blanco",
+      "Brezo arbóreo",
+      "Erica"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Erica arborea",
+    "pistas": [
+      "Arbusto perennifolio de hojas finas y racimos de flores pequeñas en campanilla.",
+      "Florece al final del invierno; de su raíz dura se han hecho pipas y mangos."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae), la familia del brezo y del arándano.",
+      "Arbusto o arbolito perennifolio de hojas aciculares y flores blancas en racimos.",
+      "Matorrales y bosques acidófilos; Mediterráneo y montañas de África oriental; en España, Galicia y oeste peninsular.",
+      "Perenne; florece al final del invierno y principios de la primavera.",
+      "El brezo común (E. scoparia) tiene flores más pequeñas y verdosas; este las tiene mayores y blancas.",
+      "De su raíz se hacen pipas y carbón; su porte puede ser casi de árbol."
+    ]
+  },
+  {
+    "id": "origanum-vulgare",
+    "tipo": "planta",
+    "imagenes": [
+      "img/origanum-vulgare-1.webp",
+      "img/origanum-vulgare-2.webp"
+    ],
+    "nombre": "Origanum vulgare",
+    "alternativas": [
+      "Orégano",
+      "Orégano común",
+      "Mejorana silvestre"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Origanum vulgare",
+    "pistas": [
+      "Herbácea aromática de hoja redondeada y flores rosadas agrupadas en corimbo.",
+      "Crece en bordes de bosque y matorrales; es condimento de pizzas y guisos."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia del tomillo y la salvia.",
+      "Herbácea de tallos erectos; hojas ovadas y pelosas; flores rosadas en corimbos.",
+      "Matorrales, claros y bordes de bosque; Eurasia; común en toda la Península.",
+      "Perenne; florece de junio a septiembre y es muy aromática.",
+      "El tomillo (Thymus) tiene flores en espiga; la mejorana (O. majorana) es más dulce.",
+      "Condimento de la cocina mediterránea; su aceite contiene timol y carvacrol."
+    ]
+  },
+  {
+    "id": "polytrichum-commune",
+    "tipo": "planta",
+    "imagenes": [
+      "img/polytrichum-commune-1.webp",
+      "img/polytrichum-commune-2.webp"
+    ],
+    "nombre": "Polytrichum commune",
+    "alternativas": [
+      "Musgo de pelo",
+      "Musgo grande",
+      "Polytrichum"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Briofitas",
+    "orden": "Polytrichaceae",
+    "cientifico": "Polytrichum commune",
+    "pistas": [
+      "Briofito alto y rígido que forma céspedes densos, con hojitas finas acabadas en punta.",
+      "Vive en suelos ácidos muy húmedos; su esporofito se alza sobre un pedúnculo."
+    ],
+    "info": [
+      "Briofitas (musgos), familia Polytrichaceae.",
+      "Musgo grande de tallos erectos con hojas aciculares y un casquete peludo; esporofitos altos.",
+      "Suelos húmedos ácidos, turberas y bosques; cosmopolita en zonas templadas y frías.",
+      "Perenne; se reproduce por esporas y forma céspedes densos.",
+      "Otros musgos (Sphagnum) son más blandos y paludosos; este tiene hojas rígidas y pelo.",
+      "Se ha usado para rellenar colchones y como cama de cultivo; indica humedad."
+    ]
+  },
+  {
+    "id": "fucus-vesiculosus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/fucus-vesiculosus-1.webp",
+      "img/fucus-vesiculosus-2.webp"
+    ],
+    "nombre": "Fucus vesiculosus",
+    "alternativas": [
+      "Alga vesiculosa",
+      "Sargazo vejigoso",
+      "Fucus"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Feofitas",
+    "orden": "Fucaceae",
+    "cientifico": "Fucus vesiculosus",
+    "pistas": [
+      "Talo pardo, plano y ramificado, con un nervio central y vejigas redondeadas por pares.",
+      "Queda al aire en la bajamar sobre rocas; sus gases la mantienen a flote."
+    ],
+    "info": [
+      "Feófitas (algas pardas), familia Fucaceae.",
+      "Talo aplanado y ramificado con un nervio central y vesículas de flotación en pares.",
+      "Zona intermareal de costas rocosas; Atlántico norte; en España, Galicia y Cantábrico.",
+      "Se fija con un disco; las vejigas la mantienen erguida durante la marea.",
+      "Otras algas pardas no llevan vejigas en pares; F. spiralis carece de ellas.",
+      "Se usa como abono, pienso y para extraer alginatos."
+    ]
+  }
+]
