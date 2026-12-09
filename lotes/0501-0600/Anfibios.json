@@ -1,0 +1,27 @@
+[
+ {
+  "id": "pelodytes-ibericus",
+  "tipo": "animal",
+  "categoria": "Anfibios",
+  "imagenes": ["img/pelodytes-ibericus-1.webp", "img/pelodytes-ibericus-2.webp"],
+  "nombre": "Pelodytes ibericus",
+  "alternativas": ["Sapillo moteado ibérico", "Sapillo moteado"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Amphibia",
+  "orden": "Anura",
+  "cientifico": "Pelodytes ibericus",
+  "pistas": [
+   "Anfibio pequeño de piel rugosa y ojos saltones, con pupila vertical.",
+   "Canta de noche tras las lluvias en charcas temporales del suroeste."
+  ],
+  "info": [
+   "Anfibio anuro de la familia Pelodytidae, endémico de la península ibérica.",
+   "Pequeño, de 3 a 4 cm, con piel verrugosa parda o verdosa y manchas; ojos saltones y patas traseras largas.",
+   "Zonas húmedas del sur y oeste ibérico: charcas, arroyos y acequias en matorral mediterráneo.",
+   "Nocturno; se reproduce tras las lluvias de invierno y primavera, con renacuajos en charcas temporales.",
+   "Los sapos comunes son mayores y tienen glándulas parótidas; este es pequeño, de piel rugosa y pupila vertical.",
+   "Es una especie endémica del suroeste peninsular, descrita como especie distinta en el año 2000."
+  ]
+ }
+]

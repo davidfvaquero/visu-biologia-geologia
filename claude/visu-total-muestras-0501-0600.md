@@ -113,3 +113,43 @@ Nota: en Hongos y líquenes los B disponibles ya estaban en lotes anteriores o n
 - **botryllus-schlosseri** · Otros invertebrados · B · Galicia · Fotos de Thomas Dreux (CC BY), Cricket Raspet (CC BY). Ficha: [GBIF: Botryllus schlosseri](https://www.gbif.org/species/5200757).
 
 Nota: en Insectos solo había un B libre con foto limpia (`periplaneta-americana`); se completó con nueve C habituales del grupo. En Moluscos se agotaron los B con foto limpia y se usaron C. `liocarcinus-depurator` se publica como `polybius-depurator` y `tellina-fabula` como `fabulina-fabula` (nombre actual, el antiguo como alternativa).
+
+## Lote 6 · Vertebrados (deepseek)
+
+Fuentes de ficha: GBIF (taxonomía y distribución), FishBase (peces), Atlas de Aves, Anfibios y Reptiles de España, Atlas de Mamíferos terrestres (MITECO) e IUCN. Fotos de iNaturalist (CC0, CC BY o CC BY-SA) y Wikimedia Commons; autor, licencia y enlace en `creditos.json`.
+
+### Peces
+- **merluccius-merluccius** · Peces · C · Sin comunidad · Dos fotos de iNaturalist (jujurenoult y duarte, CC BY). Ficha: [GBIF: Merluccius merluccius](https://www.gbif.org/species/2415643).
+- **scophthalmus-rhombus** · Peces · C · Sin comunidad · Dos fotos de jujurenoult (CC BY), camuflado en la arena. Ficha: [GBIF: Scophthalmus rhombus](https://www.gbif.org/species/2409403).
+- **pollachius-virens** · Peces · C · Sin comunidad · Fotos de Arnstein Rønning (Commons, CC BY-SA 3.0) y le0p0ld_d (iNaturalist, CC BY). Ficha: [GBIF: Pollachius virens](https://www.gbif.org/species/2415861).
+- **molva-molva** · Peces · C · Sin comunidad · Dos fotos de Vsevolod (Commons/iNaturalist, CC BY 4.0); la primera se ajustó a 700 px para no pasar del tope de KB. Ficha: [GBIF: Molva molva](https://www.gbif.org/species/5214880).
+- **taurulus-bubalis** · Peces · B · Galicia · Una foto de tuenf (iNaturalist, CC BY-SA), tomada en el acuario de Saint-Malo: no había otra toma limpia y distinta. Antes *Cottus bubalis*. Ficha: [GBIF: Taurulus bubalis](https://www.gbif.org/species/2334227).
+- **sardinella-aurita** · Peces · C · Sin comunidad · Una foto de etrusko25 (iNaturalist, CC BY), ejemplar entero sobre la arena. Ficha: [GBIF: Sardinella aurita](https://www.gbif.org/species/2412864).
+
+### Anfibios
+- **pelodytes-ibericus** · Anfibios · C · Sin comunidad · Dos fotos de wouterbeukema y nbasargin (iNaturalist, CC BY). Ficha: [GBIF: Pelodytes ibericus](https://www.gbif.org/species/2424292).
+
+### Reptiles
+- **podarcis-muralis** · Reptiles · C · Sin comunidad · Dos fotos de iNaturalist (biology_student_belgium y yvesbas, CC BY). Se usa en lugar de *Timon lepidus*, que ya estaba en `deck.js`. Ficha: [GBIF: Podarcis muralis](https://www.gbif.org/species/2469188).
+- **macroprotodon-brevis** · Reptiles · B · Castilla y León · Dos fotos de wouterbeukema y danielherasgonzlez (iNaturalist, CC BY). Ficha: [GBIF: Macroprotodon brevis](https://www.gbif.org/species/2455958).
+- **gallotia-galloti** · Reptiles · B · Galicia · Dos fotos de siddantas y allantsouza (iNaturalist, CC BY-SA y CC BY). Ficha: [GBIF: Gallotia galloti](https://www.gbif.org/species/8682680).
+
+### Aves
+- **macronectes-giganteus** · Aves · B · Galicia · Resuelta desde pendientes con dos fotos de liamq (CC BY-SA) e ingvildriska (CC BY) en iNaturalist. Ficha: [GBIF: Macronectes giganteus](https://www.gbif.org/species/2481515).
+- **milvus-migrans** · Aves · C · Sin comunidad · Fotos de andrewbazdyrev y diegodgd (iNaturalist, CC BY). Ficha: [GBIF: Milvus migrans](https://www.gbif.org/species/5229167).
+- **accipiter-nisus** · Aves · C · Sin comunidad · Fotos de stevem4560 y birdmanuk68 (iNaturalist, CC BY). Ficha: [GBIF: Accipiter nisus](https://www.gbif.org/species/2480637).
+- **columba-palumbus** · Aves · C · Sin comunidad · Fotos de jrp01 y tragelaph (iNaturalist, CC BY y CC0). Ficha: [GBIF: Columba palumbus](https://www.gbif.org/species/2495455).
+- **streptopelia-decaocto** · Aves · C · Sin comunidad · Fotos de ra_teo y zebedeugalinha (iNaturalist, CC BY). Ficha: [GBIF: Streptopelia decaocto](https://www.gbif.org/species/2495696).
+- **coturnix-coturnix** · Aves · C · Sin comunidad · Dos fotos de christoph_moning (iNaturalist, CC BY), de pie y agachada. Ficha: [GBIF: Coturnix coturnix](https://www.gbif.org/species/2474156).
+- **phasianus-colchicus** · Aves · C · Sin comunidad · Fotos de johnkrampl y jon_sullivan (iNaturalist, CC BY). Ficha: [GBIF: Phasianus colchicus](https://www.gbif.org/species/9752149).
+- **delichon-urbicum** · Aves · C · Sin comunidad · Dos fotos en vuelo de pcaseirito (iNaturalist, CC0). Ficha: [GBIF: Delichon urbicum](https://www.gbif.org/species/2489214).
+- **tachymarptis-melba** · Aves · C · Sin comunidad · Dos fotos en vuelo de pcaseirito (iNaturalist, CC0). Antes *Apus melba*. Ficha: [GBIF: Tachymarptis melba](https://www.gbif.org/species/2477411).
+- **perdix-perdix** · Aves · C · Sin comunidad · Fotos de elenasmirnova y birdingjulia (iNaturalist, CC BY). Ficha: [GBIF: Perdix perdix](https://www.gbif.org/species/2473958).
+
+### Mamíferos
+- **talpa-europaea** · Mamíferos · C · Sin comunidad · Resuelta desde pendientes con dos fotos de jo-s y bagli (iNaturalist, CC BY) de ejemplares vivos. La ficha aclara que los topos ibéricos son *T. occidentalis* y *T. aquitania*. Ficha: [GBIF: Talpa europaea](https://www.gbif.org/species/7872906).
+- **mustela-putorius** · Mamíferos · B · Galicia · Fotos de Charles J. Sharp (Commons, CC BY-SA 4.0) y Nicolas Weghaupt (Commons, CC0). Ficha: [GBIF: Mustela putorius](https://www.gbif.org/species/5218911).
+- **crocidura-russula** · Mamíferos · B · Cantabria · Fotos de donalddavesne y carlespastor (iNaturalist, CC BY y CC BY-SA). Ficha: [GBIF: Crocidura russula](https://www.gbif.org/species/2435654).
+
+Nota: en Peces solo había un B libre con foto utilizable (`cottus-bubalis`, publicado como *Taurulus bubalis*); el resto son C del grupo. `Timon lepidus` ya estaba en `deck.js`, por lo que se sustituye por `Podarcis muralis`. `talpa-europaea` se publica con la salvedad de distribución que figura en su ficha.
+

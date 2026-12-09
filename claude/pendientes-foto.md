@@ -194,3 +194,13 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **pagurus-prideaux**: resuelta; sale de `lotes/pendientes-foto/Otros-artropodos.json` y entra en `lotes/0501-0600/Otros-artropodos.json` con dos fotos de Libby Keatley (CC BY, iNaturalist) en las que se ve el ermitaño dentro de su concha.
 - **liocarcinus-depurator**: resuelta y publicada como **polybius-depurator** (nombre actual; el antiguo queda como alternativa), con dos fotos CC BY de iNaturalist.
 - El pendiente `Otros-artropodos.json` queda vacío. No hay más pendientes de foto en Insectos, Moluscos ni Otros invertebrados.
+
+## Lote 6 — vertebrados (2026-12-09)
+
+- **macronectes-giganteus** (Aves, B, Galicia): resuelta; sale de `lotes/pendientes-foto/Aves.json` y entra en `lotes/0501-0600/Aves.json` con dos fotos de iNaturalist (liamq CC BY-SA, en vuelo; ingvildriska CC BY, sobre el agua). Se descartaron las tomas de Commons con el ave cortada por el borde.
+- **talpa-europaea** (Mamíferos, C): resuelta; sale de `lotes/pendientes-foto/Mamiferos.json` y entra en `lotes/0501-0600/Mamiferos.json` con dos fotos de ejemplares vivos de iNaturalist (jo-s y bagli, CC BY). La ficha mantiene la salvedad de que en la Península los topos son *T. occidentalis* y *T. aquitania*.
+- **taurulus-bubalis** (Peces, B, Galicia): entra con **una sola foto** (iNaturalist, tuenf, CC BY-SA), tomada en el acuario de Saint-Malo. Las demás candidatas eran dibujos, ejemplares sobre grava o cubetas, o la misma toma duplicada; no había una segunda foto limpia y distinta.
+- **sardinella-aurita** (Peces, C): entra con **una sola foto** (iNaturalist, etrusko25, CC BY). El resto de tomas eran manos, reglas, cajones de pescado o llevaban marca de agua.
+- **merluccius-merluccius** y **scophthalmus-rhombus** (Peces, C): entran con dos fotos cada una de iNaturalist; el resto de candidatas eran mercado, hielo, manos o acuarios.
+- **timon-lepidus**: no entra porque ya estaba en `deck.js`; se sustituye por `podarcis-muralis` (C) con dos fotos de iNaturalist.
+- En Peces solo había un B libre con foto utilizable (el escórpano); los otros cinco son C del grupo. `sprattus-sprattus`, `brosme-brosme` y varias especies abisales de la lista se revisaron y se descartaron por falta de fotos limpias.

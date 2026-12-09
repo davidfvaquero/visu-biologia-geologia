@@ -1,0 +1,153 @@
+[
+ {
+  "id": "merluccius-merluccius",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/merluccius-merluccius-1.webp", "img/merluccius-merluccius-2.webp"],
+  "nombre": "Merluccius merluccius",
+  "alternativas": ["Merluza", "Merluza europea", "Pescada"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Gadiformes",
+  "cientifico": "Merluccius merluccius",
+  "pistas": [
+   "Pez plateado de cabeza grande y boca amplia, con dos aletas dorsales y una anal.",
+   "Vive en fondos profundos y sube de noche a cazar; es muy apreciado en la cocina."
+  ],
+  "info": [
+   "Pez teleósteo del orden Gadiformes, familia Merlucciidae; no es un bacalao.",
+   "Cuerpo alargado y plateado, cabeza grande, dos aletas dorsales y una anal; boca amplia con dientes fuertes.",
+   "Atlántico oriental y Mediterráneo; fondos de 100 a 1.000 m, más somera de noche cuando sube a cazar.",
+   "Depredador de peces y calamares; desova en invierno; crece despacio y puede vivir varias décadas.",
+   "El abadejo tiene tres aletas dorsales y una barbilla; la merluza tiene dos dorsales y carece de barbilla.",
+   "Es una de las especies más consumidas en España; su pesca se regula con cuotas y tallas mínimas."
+  ]
+ },
+ {
+  "id": "scophthalmus-rhombus",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/scophthalmus-rhombus-1.webp", "img/scophthalmus-rhombus-2.webp"],
+  "nombre": "Scophthalmus rhombus",
+  "alternativas": ["Rombo", "Rombo liso", "Rémol"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Pleuronectiformes",
+  "cientifico": "Scophthalmus rhombus",
+  "pistas": [
+   "Pez plano casi circular, de piel lisa y ojos en el lado izquierdo, camuflado en la arena.",
+   "A menudo solo se le ven los ojos y el contorno; su aleta dorsal tiene radios espinosos."
+  ],
+  "info": [
+   "Pez plano del orden Pleuronectiformes, familia Scophthalmidae; los dos ojos quedan en el lado izquierdo.",
+   "Cuerpo rómbico, casi circular y de piel lisa, con manchas claras; aleta dorsal con radios espinosos.",
+   "Fondos arenosos y fangosos de la plataforma, entre 5 y 70 m; Atlántico oriental, Mediterráneo y mar Negro.",
+   "Se entierra en la arena para camuflarse; come peces, crustáceos y cefalópodos; desova en primavera y verano.",
+   "El rodaballo tiene bultos óseos y es más grueso; el lenguado es alargado y con los ojos en el lado derecho.",
+   "Su camuflaje es tan bueno que a menudo solo se distinguen los ojos que sobresalen de la arena."
+  ]
+ },
+ {
+  "id": "pollachius-virens",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/pollachius-virens-1.webp", "img/pollachius-virens-2.webp"],
+  "nombre": "Pollachius virens",
+  "alternativas": ["Abadejo", "Carbonero", "Saithe"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Gadiformes",
+  "cientifico": "Pollachius virens",
+  "pistas": [
+   "Pez alargado de dorso verde oliva y vientre claro, con tres aletas dorsales.",
+   "Nada en cardúmenes en aguas frías del norte; su mandíbula inferior sobresale."
+  ],
+  "info": [
+   "Pez gadiforme de la familia Gadidae, emparentado con el bacalao y la merluza.",
+   "Cuerpo alargado, dorso verde oliva y vientre claro, mandíbula inferior prominente; tres aletas dorsales y dos anales.",
+   "Atlántico norte, desde el Cantábrico hasta el Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+   "De joven come plancton y después peces; realiza migraciones y desova en aguas profundas.",
+   "El bacalao tiene una barbilla en la mandíbula y este pez no; su pariente del sur tiene la mandíbula inferior corta.",
+   "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como abadejo o carbonero."
+  ]
+ },
+ {
+  "id": "molva-molva",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/molva-molva-1.webp", "img/molva-molva-2.webp"],
+  "nombre": "Molva molva",
+  "alternativas": ["Maruca", "Lengua de perro", "Ling"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Gadiformes",
+  "cientifico": "Molva molva",
+  "pistas": [
+   "Pez muy alargado, pardo con moteado claro, que vive entre rocas profundas.",
+   "Tiene una barbilla corta y aletas dorsales largas; se pesca con palangre."
+  ],
+  "info": [
+   "Pez gadiforme de la familia Lotidae, pariente del bacalao; cuerpo de aspecto anguiliforme.",
+   "Cuerpo muy alargado y pardo con moteado claro; cabeza alargada, barbilla corta y aletas dorsales largas.",
+   "Atlántico norte y Mediterráneo occidental; fondos rocosos de 100 a 1.000 m, también en cuevas y grietas.",
+   "Depredador de peces, crustáceos y cefalópodos; desova en primavera y puede vivir más de 20 años.",
+   "El congrio es más oscuro y sin escamas visibles; esta especie tiene escamas pequeñas y una barbilla corta.",
+   "Se pesca con palangre y es apreciada por su carne firme; aparece en mercados del norte de España."
+  ]
+ },
+ {
+  "id": "taurulus-bubalis",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/taurulus-bubalis-1.webp"],
+  "nombre": "Taurulus bubalis",
+  "alternativas": ["Escórpano", "Cavilat", "Cottus bubalis"],
+  "prioridad": "B",
+  "comunidades": ["Galicia"],
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Scorpaeniformes",
+  "cientifico": "Taurulus bubalis",
+  "pistas": [
+   "Pez rechoncho de cabeza grande y espinosa, con cirros y aletas pectorales muy amplias.",
+   "Aguanta fuera del agua en charcos de marea si mantiene húmedas las branquias."
+  ],
+  "info": [
+   "Pez escorpeniforme de la familia Cottidae; antes se llamaba Cottus bubalis.",
+   "Cabeza grande con espinas y cirros, cuerpo rechoncho y color variable; aletas pectorales muy amplias.",
+   "Charcos de marea y fondos someros rocosos del Atlántico nordeste y el Mediterráneo, hasta unos 30 m.",
+   "Depredador de pequeños crustáceos y peces; permanece quieto y camuflado entre algas; desova en invierno y primavera.",
+   "Los escórpanos del género Scorpaena tienen espinas venenosas y el cuerpo más alto; esta especie no es venenosa.",
+   "Soporta bien la bajamar y puede respirar fuera del agua mientras las branquias sigan húmedas."
+  ]
+ },
+ {
+  "id": "sardinella-aurita",
+  "tipo": "animal",
+  "categoria": "Peces",
+  "imagenes": ["img/sardinella-aurita-1.webp"],
+  "nombre": "Sardinella aurita",
+  "alternativas": ["Alacha", "Sardinela", "Sardinella"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Actinopterygii",
+  "orden": "Clupeiformes",
+  "cientifico": "Sardinella aurita",
+  "pistas": [
+   "Pez plateado y esbelto que forma cardúmenes en aguas costeras cálidas.",
+   "Tiene una mancha dorada detrás de la cabeza y una línea lateral marcada."
+  ],
+  "info": [
+   "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
+   "Cuerpo esbelto y plateado, con una mancha dorada detrás del opérculo y línea lateral visible; aleta dorsal corta.",
+   "Aguas costeras cálidas del Atlántico oriental y el Mediterráneo; forma cardúmenes cerca de la superficie.",
+   "Planctófaga; desova en verano; vive pocos años y crece rápido.",
+   "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
+   "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
+  ]
+ }
+]

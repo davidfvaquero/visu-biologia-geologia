@@ -1,0 +1,79 @@
+[
+ {
+  "id": "podarcis-muralis",
+  "tipo": "animal",
+  "categoria": "Reptiles",
+  "imagenes": ["img/podarcis-muralis-1.webp", "img/podarcis-muralis-2.webp"],
+  "nombre": "Podarcis muralis",
+  "alternativas": ["Lagartija roquera", "Lagartija de los muros"],
+  "prioridad": "C",
+  "reino": "Animalia",
+  "grupo": "Reptilia",
+  "orden": "Squamata",
+  "cientifico": "Podarcis muralis",
+  "pistas": [
+   "Saurio pequeño y esbelto que trepa por paredes y rocas y toma el sol.",
+   "Su garganta puede ser rojiza y el dorso muestra un reticulado oscuro."
+  ],
+  "info": [
+   "Saurio de la familia Lacertidae.",
+   "Pequeña y esbelta, hasta 20 cm con la cola; parda o grisácea con dibujo reticulado oscuro y garganta a menudo rojiza.",
+   "Muros, roquedos y edificios de Europa occidental; en España es común en el norte y el centro.",
+   "Insectívora; activa de día; trepa con facilidad por paredes y pone de 2 a 10 huevos.",
+   "La lagartija colilarga es mayor y de cola muy larga; la roquera es más pequeña y de escamas marcadas.",
+   "Es una de las lagartijas más comunes en muros y ruinas; puede perder la cola para escapar."
+  ]
+ },
+ {
+  "id": "macroprotodon-brevis",
+  "tipo": "animal",
+  "categoria": "Reptiles",
+  "imagenes": ["img/macroprotodon-brevis-1.webp", "img/macroprotodon-brevis-2.webp"],
+  "nombre": "Macroprotodon brevis",
+  "alternativas": ["Culebra de cogulla", "Culebra de cogulla occidental"],
+  "prioridad": "B",
+  "comunidades": ["Castilla y León"],
+  "reino": "Animalia",
+  "grupo": "Reptilia",
+  "orden": "Squamata",
+  "cientifico": "Macroprotodon brevis",
+  "pistas": [
+   "Serpiente corta y robusta, parda con manchas, de hábitos subterráneos.",
+   "Tiene dientes posteriores y saliva tóxica para sus presas, inofensiva para las personas."
+  ],
+  "info": [
+   "Serpiente de la familia Colubridae, del grupo de las culebras de cogulla.",
+   "Pequeña, de 40 a 60 cm, cuerpo robusto, cabeza poco diferenciada y color pardo grisáceo con manchas oscuras.",
+   "Matorral y zonas pedregosas del sur de la península ibérica y del norte de África; hábitos subterráneos.",
+   "Nocturna y fosorial; se alimenta sobre todo de pequeños reptiles y anfisbénidos; pone huevos.",
+   "La culebra viperina tiene dibujo en zigzag y es más acuática; esta es parda, corta y de cabeza pequeña.",
+   "Su saliva es tóxica para sus presas, pero no es peligrosa para las personas."
+  ]
+ },
+ {
+  "id": "gallotia-galloti",
+  "tipo": "animal",
+  "categoria": "Reptiles",
+  "imagenes": ["img/gallotia-galloti-1.webp", "img/gallotia-galloti-2.webp"],
+  "nombre": "Gallotia galloti",
+  "alternativas": ["Lagarto tizón", "Lagarto de Tenerife"],
+  "prioridad": "B",
+  "comunidades": ["Galicia"],
+  "reino": "Animalia",
+  "grupo": "Reptilia",
+  "orden": "Squamata",
+  "cientifico": "Gallotia galloti",
+  "pistas": [
+   "Saurio canario con la cabeza negra y la garganta azul en los machos.",
+   "Toma el sol en muros y malpaíses; come insectos y frutos."
+  ],
+  "info": [
+   "Saurio de la familia Lacertidae, endémico de Tenerife y La Palma, en Canarias.",
+   "Hasta 30 cm con la cola; macho con cabeza negra y garganta azul, cuerpo pardo con manchas.",
+   "Matorrales, malpaíses y bordes de pistas de Tenerife y La Palma, desde el nivel del mar hasta el Teide.",
+   "Omnívoro: insectos, frutos y restos vegetales; activo de día; pone de 3 a 8 huevos.",
+   "El lagarto gigante de El Hierro es mucho mayor; los saurios del género Podarcis son más pequeños y sin garganta azul.",
+   "Es muy abundante y confiado; se le ve tomar el sol en muros y senderos de las islas."
+  ]
+ }
+]
