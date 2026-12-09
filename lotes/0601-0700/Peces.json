@@ -115,7 +115,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Actinopterygii",
-    "orden": "Clupeidae",
+    "orden": "Clupeiformes",
     "cientifico": "Sprattus sprattus",
     "pistas": [
       "Pez plateado y pequeño, fusiforme, con una quilla de escamas en el vientre.",
@@ -146,7 +146,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Actinopterygii",
-    "orden": "Gadidae",
+    "orden": "Gadiformes",
     "cientifico": "Raniceps raninus",
     "pistas": [
       "Pez de cabeza ancha y redondeada, pardo oscuro y de piel lisa.",
@@ -178,7 +178,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Actinopterygii",
-    "orden": "Lotidae",
+    "orden": "Gadiformes",
     "cientifico": "Gaidropsarus vulgaris",
     "pistas": [
       "Pez alargado y pardo rojizo con tres barbillas bajo la mandíbula.",
