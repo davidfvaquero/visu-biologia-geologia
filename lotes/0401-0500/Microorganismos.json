@@ -31,5 +31,37 @@
       "Entra en células, replica su ARN y causa fiebre hemorrágica viral grave.",
       "Se transmite por fluidos corporales; los murciélagos fruteros son su reserva probable."
     ]
+  },
+  {
+    "id": "conjugacion-de-escherichia-coli",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/conjugacion-de-escherichia-coli-1.webp"
+    ],
+    "nombre": "Conjugación de Escherichia coli",
+    "alternativas": [
+      "Conjugación bacteriana"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacteriales",
+    "cientifico": "Escherichia coli",
+    "pistas": [
+      "Dos células se unen por un puente y se pasan material genético una a otra.",
+      "El puente se llama pilo sexual y transfiere plásmidos, como los de resistencia a antibióticos."
+    ],
+    "info": [
+      "Conjugación bacteriana: transferencia de ADN de una bacteria a otra.",
+      "Microscopía electrónica; aumento de decenas de miles de x.",
+      "Dos células unidas por un pilo sexual que forma el puente de transferencia.",
+      "No usa virus ni ADN suelto: requiere contacto directo entre las dos células.",
+      "Recombina material genético y puede transferir resistencia a antibióticos.",
+      "Intestino de personas y animales; suelos y aguas contaminadas."
+    ]
   }
 ]

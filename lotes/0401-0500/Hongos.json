@@ -1,136 +1,137 @@
 [
- {
-  "id": "clathrus-archeri",
-  "tipo": "hongo-liquen",
-  "imagenes": [
-   "img/clathrus-archeri-1.webp",
-   "img/clathrus-archeri-2.webp",
-   "img/clathrus-archeri-3.webp"
-  ],
-  "nombre": "Clathrus archeri",
-  "alternativas": [
-   "Hongo pulpo",
-   "Estrella de tierra"
-  ],
-  "prioridad": "B",
-  "comunidades": [
-   "Castilla y León"
-  ],
-  "reino": "Fungi",
-  "grupo": "Basidiomicetos",
-  "orden": "Phallaceae",
-  "cientifico": "Clathrus archeri",
-  "pistas": [
-   "Al principio es un huevo blanco semienterrado; luego abre de 4 a 8 brazos rojos y arrugados.",
-   "Los brazos llevan una pasta parda y fétida que atrae moscas; crece sobre hojarasca y restos de madera."
-  ],
-  "info": [
-   "Filo Basidiomycota, familia Phallaceae; pariente de las falos y de las estrellas de tierra.",
-   "Carpóforo que nace de un huevo blanco y abre en 4 a 8 brazos rojos, sin sombrero ni láminas; gleba parda y maloliente.",
-   "Saprófito de hojarasca y restos vegetales en bosques húmedos; introducido en el norte de España.",
-   "Las moscas acuden al olor y dispersan las esporas; fructifica de verano a otoño.",
-   "Clathrus ruber forma una rejilla esférica, no brazos; Mutinus caninus es un solo pie afilado.",
-   "No es comestible por su olor y textura; llamativo por su aspecto de pulpo y su origen australiano."
-  ]
- },
- {
-  "id": "crucibulum-laeve",
-  "tipo": "hongo-liquen",
-  "imagenes": [
-   "img/crucibulum-laeve-1.webp",
-   "img/crucibulum-laeve-2.webp",
-   "img/crucibulum-laeve-3.webp"
-  ],
-  "nombre": "Crucibulum laeve",
-  "alternativas": [
-   "Nido de pájaro",
-   "Copita de hadas"
-  ],
-  "prioridad": "B",
-  "comunidades": [
-   "Galicia"
-  ],
-  "reino": "Fungi",
-  "grupo": "Basidiomicetos",
-  "orden": "Nidulariaceae",
-  "cientifico": "Crucibulum laeve",
-  "pistas": [
-   "Cuerpos pequeños en forma de copa amarillenta que guardan dentro varias lentejas blanquecinas.",
-   "Crece en grupos sobre ramitas muertas; las lentejas son cápsulas de esporas que saltan con la lluvia."
-  ],
-  "info": [
-   "Filo Basidiomycota, familia Nidulariaceae; uno de los llamados «nidos de pájaro».",
-   "Copa de 5 a 10 mm, exterior amarillo ocráceo y afelpado; dentro, de 3 a 6 peridiolos lenticulares blanquecinos.",
-   "Saprófito sobre ramas, tallos y restos vegetales; común en bosques y setos de todo el mundo.",
-   "La lluvia llena la copa y salpica los peridiolos, que se fijan a la vegetación por un hilo.",
-   "Cyathus striatus tiene el interior estriado y los peridiolos oscuros; C. olla tiene forma de copa alargada.",
-   "No se consume por su tamaño; se usa en el aula para explicar la dispersión por salpicadura."
-  ]
- },
- {
-  "id": "armillaria-mellea",
-  "tipo": "hongo-liquen",
-  "imagenes": [
-   "img/armillaria-mellea-1.webp",
-   "img/armillaria-mellea-2.webp",
-   "img/armillaria-mellea-3.webp"
-  ],
-  "nombre": "Armillaria mellea",
-  "alternativas": [
-   "Seta de miel",
-   "Armilaria"
-  ],
-  "prioridad": "B",
-  "comunidades": [
-   "Galicia"
-  ],
-  "reino": "Fungi",
-  "grupo": "Basidiomicetos",
-  "orden": "Physalacriaceae",
-  "cientifico": "Armillaria mellea",
-  "pistas": [
-   "Crece en racimos apretados al pie de troncos y raíces, con sombreros amarillos y escamitas pardas.",
-   "Cada pie lleva un anillo blanquecino; el micelio forma cordones negros bajo la corteza."
-  ],
-  "info": [
-   "Filo Basidiomycota, familia Physalacriaceae; seta de sombrero y láminas, muy gregaria.",
-   "Sombrero de 3 a 10 cm, miel con escamas oscuras; láminas blanquecinas y pie con anillo membranoso.",
-   "Sobre madera y raíces de planifolios, sobre todo robles y frutales; común en bosques húmedos.",
-   "Parásita y saprófita: mata el árbol y sigue viviendo de su madera; forma rizomorfos negros y su micelio es luminiscente.",
-   "Armillaria ostoyae tiene escamas más oscuras y anillo grueso; otras especies del género son parecidas y difíciles de separar.",
-   "Comestible solo cocinada y en poca cantidad; cruda es tóxica y provoca trastornos digestivos."
-  ]
- },
- {
-  "id": "caloplaca-marina",
-  "tipo": "hongo-liquen",
-  "imagenes": [
-   "img/caloplaca-marina-1.webp",
-   "img/caloplaca-marina-2.webp"
-  ],
-  "nombre": "Caloplaca marina",
-  "alternativas": [
-   "Liquen costroso naranja"
-  ],
-  "prioridad": "B",
-  "comunidades": [
-   "Cantabria"
-  ],
-  "reino": "Fungi",
-  "grupo": "Ascomicetos",
-  "orden": "Teloschistaceae",
-  "cientifico": "Caloplaca marina",
-  "pistas": [
-   "Costra de color zanahoria intenso que tapiza rocas del litoral, en la franja que moja la marea.",
-   "Forma una película gruesa y agrietada, a veces con lóbulos en el borde; soporta la sal y el rocío."
-  ],
-  "info": [
-   "Filo Ascomycota, familia Teloschistaceae; líquen crustáceo de color naranja por la parietina.",
-   "Talo crustáceo, grueso y agrietado, de naranja a anaranjado-rojizo, con apotecios del mismo color.",
-   "Rocas del litoral, en la zona de salpicaduras; abundante en las costas atlánticas y mediterráneas.",
-   "Liquen formado por un hongo ascomicete y un alga; el hongo aporta el pigmento y el alga fotosintetiza.",
-   "Xanthoria parietina es foliácea, con lóbulos anchos y levantados; otras Caloplaca son más finas y menos litorales.",
-   "Bioindicador de la zona marina y de la contaminación por nitrógeno; no tiene uso comercial."
-  ]
- }
+  {
+    "id": "clathrus-archeri",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/clathrus-archeri-1.webp",
+      "img/clathrus-archeri-2.webp",
+      "img/clathrus-archeri-3.webp"
+    ],
+    "nombre": "Clathrus archeri",
+    "alternativas": [
+      "Hongo pulpo",
+      "Estrella de tierra"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Phallaceae",
+    "cientifico": "Clathrus archeri",
+    "pistas": [
+      "Al principio es un huevo blanco semienterrado; luego abre de 4 a 8 brazos rojos y arrugados.",
+      "Los brazos llevan una pasta parda y fétida que atrae moscas; crece sobre hojarasca y restos de madera."
+    ],
+    "info": [
+      "Filo Basidiomycota, familia Phallaceae; pariente de las falos y de las estrellas de tierra.",
+      "Carpóforo que nace de un huevo blanco y abre en 4 a 8 brazos rojos, sin sombrero ni láminas; gleba parda y maloliente.",
+      "Saprófito de hojarasca y restos vegetales en bosques húmedos; introducido en el norte de España.",
+      "Las moscas acuden al olor y dispersan las esporas; fructifica de verano a otoño.",
+      "Clathrus ruber forma una rejilla esférica, no brazos; Mutinus caninus es un solo pie afilado.",
+      "No es comestible por su olor y textura; llamativo por su aspecto de pulpo y su origen australiano."
+    ]
+  },
+  {
+    "id": "crucibulum-laeve",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/crucibulum-laeve-1.webp",
+      "img/crucibulum-laeve-2.webp",
+      "img/crucibulum-laeve-3.webp"
+    ],
+    "nombre": "Crucibulum laeve",
+    "alternativas": [
+      "Nido de pájaro",
+      "Copita de hadas"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Nidulariaceae",
+    "cientifico": "Crucibulum laeve",
+    "pistas": [
+      "Cuerpos pequeños en forma de copa amarillenta que guardan dentro varias lentejas blanquecinas.",
+      "Crece en grupos sobre ramitas muertas; las lentejas son cápsulas de esporas que saltan con la lluvia."
+    ],
+    "info": [
+      "Filo Basidiomycota, familia Nidulariaceae; uno de los llamados «nidos de pájaro».",
+      "Copa de 5 a 10 mm, exterior amarillo ocráceo y afelpado; dentro, de 3 a 6 peridiolos lenticulares blanquecinos.",
+      "Saprófito sobre ramas, tallos y restos vegetales; común en bosques y setos de todo el mundo.",
+      "La lluvia llena la copa y salpica los peridiolos, que se fijan a la vegetación por un hilo.",
+      "Cyathus striatus tiene el interior estriado y los peridiolos oscuros; C. olla tiene forma de copa alargada.",
+      "No se consume por su tamaño; se usa en el aula para explicar la dispersión por salpicadura."
+    ]
+  },
+  {
+    "id": "armillaria-mellea",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/armillaria-mellea-1.webp",
+      "img/armillaria-mellea-2.webp",
+      "img/armillaria-mellea-3.webp"
+    ],
+    "nombre": "Armillaria mellea",
+    "alternativas": [
+      "Seta de miel",
+      "Armilaria"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Physalacriaceae",
+    "cientifico": "Armillaria mellea",
+    "pistas": [
+      "Crece en racimos apretados al pie de troncos y raíces, con sombreros amarillos y escamitas pardas.",
+      "Cada pie lleva un anillo blanquecino; el micelio forma cordones negros bajo la corteza."
+    ],
+    "info": [
+      "Filo Basidiomycota, familia Physalacriaceae; seta de sombrero y láminas, muy gregaria.",
+      "Sombrero de 3 a 10 cm, miel con escamas oscuras; láminas blanquecinas y pie con anillo membranoso.",
+      "Sobre madera y raíces de planifolios, sobre todo robles y frutales; común en bosques húmedos.",
+      "Parásita y saprófita: mata el árbol y sigue viviendo de su madera; forma rizomorfos negros y su micelio es luminiscente.",
+      "Armillaria ostoyae tiene escamas más oscuras y anillo grueso; otras especies del género son parecidas y difíciles de separar.",
+      "Comestible solo cocinada y en poca cantidad; cruda es tóxica y provoca trastornos digestivos."
+    ]
+  },
+  {
+    "id": "caloplaca-marina",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/caloplaca-marina-1.webp",
+      "img/caloplaca-marina-2.webp",
+      "img/caloplaca-marina-3.webp"
+    ],
+    "nombre": "Caloplaca marina",
+    "alternativas": [
+      "Liquen costroso naranja"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Teloschistaceae",
+    "cientifico": "Caloplaca marina",
+    "pistas": [
+      "Costra de color zanahoria intenso que tapiza rocas del litoral, en la franja que moja la marea.",
+      "Forma una película gruesa y agrietada, a veces con lóbulos en el borde; soporta la sal y el rocío."
+    ],
+    "info": [
+      "Filo Ascomycota, familia Teloschistaceae; líquen crustáceo de color naranja por la parietina.",
+      "Talo crustáceo, grueso y agrietado, de naranja a anaranjado-rojizo, con apotecios del mismo color.",
+      "Rocas del litoral, en la zona de salpicaduras; abundante en las costas atlánticas y mediterráneas.",
+      "Liquen formado por un hongo ascomicete y un alga; el hongo aporta el pigmento y el alga fotosintetiza.",
+      "Xanthoria parietina es foliácea, con lóbulos anchos y levantados; otras Caloplaca son más finas y menos litorales.",
+      "Bioindicador de la zona marina y de la contaminación por nitrógeno; no tiene uso comercial."
+    ]
+  }
 ]

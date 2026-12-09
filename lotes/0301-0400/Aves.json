@@ -268,6 +268,7 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": [
+      "img/neophron-percnopterus-1.webp",
       "img/neophron-percnopterus-2.webp"
     ],
     "nombre": "Neophron percnopterus",

@@ -1,35 +1,5 @@
 [
   {
-    "id": "conjugacion-de-escherichia-coli",
-    "tipo": "histologia",
-    "categoria": "Microorganismos",
-    "imagenes": [],
-    "nombre": "Conjugación de Escherichia coli",
-    "alternativas": [
-      "Conjugación bacteriana"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Bacteria",
-    "grupo": "Bacterias",
-    "orden": "Enterobacteriales",
-    "cientifico": "Escherichia coli",
-    "pistas": [
-      "Dos células se unen por un puente y se pasan material genético una a otra.",
-      "El puente se llama pilo sexual y transfiere plásmidos, como los de resistencia a antibióticos."
-    ],
-    "info": [
-      "Conjugación bacteriana: transferencia de ADN de una bacteria a otra.",
-      "Microscopía electrónica; aumento de decenas de miles de x.",
-      "Dos células unidas por un pilo sexual que forma el puente de transferencia.",
-      "No usa virus ni ADN suelto: requiere contacto directo entre las dos células.",
-      "Recombina material genético y puede transferir resistencia a antibióticos.",
-      "Intestino de personas y animales; suelos y aguas contaminadas."
-    ]
-  },
-  {
     "id": "virus-mosaico-tabaco",
     "tipo": "histologia",
     "categoria": "Microorganismos",

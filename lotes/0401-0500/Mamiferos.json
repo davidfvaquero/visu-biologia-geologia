@@ -4,7 +4,8 @@
     "tipo": "animal",
     "categoria": "Mamíferos",
     "imagenes": [
-      "img/galemys-pyrenaicus-1.webp"
+      "img/galemys-pyrenaicus-1.webp",
+      "img/galemys-pyrenaicus-2.webp"
     ],
     "nombre": "Galemys pyrenaicus",
     "alternativas": [

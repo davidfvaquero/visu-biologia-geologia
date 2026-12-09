@@ -3,6 +3,7 @@
     "id": "bloque-erratico",
     "tipo": "estructura-geologica",
     "imagenes": [
+      "img/bloque-erratico-1.webp",
       "img/bloque-erratico-2.webp"
     ],
     "nombre": "Bloque errático",

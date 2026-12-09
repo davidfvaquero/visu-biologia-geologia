@@ -4893,5 +4893,222 @@
     "licencia": "CC-BY",
     "enlace": "https://www.inaturalist.org/photos/767795643",
     "url": "https://www.inaturalist.org/photos/767795643"
+  },
+  "arca-noae-1": {
+    "autor": "kostaszontanos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/356502703",
+    "url": "https://www.inaturalist.org/photos/356502703"
+  },
+  "mustela-nivalis-1": {
+    "autor": "Emad Tahaei",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/149710566",
+    "url": "https://www.inaturalist.org/observations/149710566"
+  },
+  "galathea-squamifera-1": {
+    "autor": "desconocido",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg"
+  },
+  "liocarcinus-depurator-1": {
+    "autor": "Hans Hillewaert",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Liocarcinus_depurator.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Liocarcinus_depurator.jpg"
+  },
+  "macropodia-rostrata-1": {
+    "autor": "desconocido",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Macropodia_rostrata.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Macropodia_rostrata.jpg"
+  },
+  "echinocardium-cordatum-1": {
+    "autor": "Hans Hillewaert",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Echinocardium_cordatum.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Echinocardium_cordatum.jpg"
+  },
+  "lissotriton-boscai-2": {
+    "autor": "Olacho",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Triturus_boscai.001.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Triturus_boscai.001.JPG"
+  },
+  "neophron-percnopterus-1": {
+    "autor": "Viktor Strenada",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417859573",
+    "url": "https://www.inaturalist.org/observations/417859573"
+  },
+  "periplaneta-americana-1": {
+    "autor": "desconocido",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Periplaneta_americana_-_American_cockroach_(25859665686).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Periplaneta_americana_-_American_cockroach_(25859665686).jpg"
+  },
+  "lepidorhombus-whiffiagonis-2": {
+    "autor": "desconocido",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/389172605",
+    "url": "https://www.inaturalist.org/observations/389172605"
+  },
+  "alosa-fallax-1": {
+    "autor": "Duarte Frade",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/308952997",
+    "url": "https://www.inaturalist.org/observations/308952997"
+  },
+  "cottus-gobio-2": {
+    "autor": "sven_gippner",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/400936093",
+    "url": "https://www.inaturalist.org/observations/400936093"
+  },
+  "berberis-darwinii-1": {
+    "autor": "Daniel Kennedy",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419178901",
+    "url": "https://www.inaturalist.org/observations/419178901"
+  },
+  "lacerta-viridis-2": {
+    "autor": "lorenzo_de_luca",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/413302165",
+    "url": "https://www.inaturalist.org/observations/413302165"
+  },
+  "aegypius-monachus-4": {
+    "autor": "egorbirder",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/137313284",
+    "url": "https://www.inaturalist.org/photos/137313284"
+  },
+  "bifurcaria-bifurcata-2": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2022-07-28,_DD_10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2022-07-28,_DD_10.jpg"
+  },
+  "bloque-erratico-1": {
+    "autor": "Marty Aligata",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Glacial_Erratic_in_Ledyard,_CT.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Glacial_Erratic_in_Ledyard,_CT.jpg"
+  },
+  "caloplaca-marina-3": {
+    "autor": "Rosser1954",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg"
+  },
+  "cerusita-2": {
+    "autor": "Slashme",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cerussit_38862_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cerussit_38862_2.jpg"
+  },
+  "conjugacion-de-escherichia-coli-1": {
+    "autor": "Eric Erbe, Christopher Pooley (USDA ARS EMU)",
+    "licencia": "Dominio publico",
+    "enlace": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg"
+  },
+  "crassostrea-gigas-1": {
+    "autor": "daniel75179",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/419325793",
+    "url": "https://www.inaturalist.org/observations/419325793"
+  },
+  "crinoides-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Comatula_pinnata_(fossil_crinoid)_Solnhofen_Limestone.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Comatula_pinnata_(fossil_crinoid)_Solnhofen_Limestone.jpg"
+  },
+  "foliculo-piloso-1": {
+    "autor": "Mikael Häggström",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg"
+  },
+  "formica-rufa-1": {
+    "autor": "EstebanMH",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/415286119",
+    "url": "https://www.inaturalist.org/observations/415286119"
+  },
+  "galemys-pyrenaicus-2": {
+    "autor": "galewski",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/107717774",
+    "url": "https://www.inaturalist.org/observations/107717774"
+  },
+  "iberolacerta-monticola-1": {
+    "autor": "chema_montero",
+    "licencia": "CC-BY",
+    "enlace": "https://www.inaturalist.org/photos/725045102",
+    "url": "https://www.inaturalist.org/photos/725045102",
+    "titulo_origen": null
+  },
+  "leucosolenia-botryoides-2": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/109236335",
+    "url": "https://www.inaturalist.org/observations/109236335"
+  },
+  "lutita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Intensely-burrowed_shale_(Pottsville_Group,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_4_(36593089334).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Intensely-burrowed_shale_(Pottsville_Group,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_4_(36593089334).jpg"
+  },
+  "nucleo-celular-1": {
+    "autor": "DrBib",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg"
+  },
+  "ostrea-edulis-4": {
+    "autor": "Kostas Zontanos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416507920",
+    "url": "https://www.inaturalist.org/observations/416507920"
+  },
+  "otolitos-1": {
+    "autor": "Gunther Tschuch",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius_Otolith.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius_Otolith.jpg"
+  },
+  "pecten-maximus-1": {
+    "autor": "lmw579",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/413589548",
+    "url": "https://www.inaturalist.org/observations/413589548"
+  },
+  "pieris-brassicae-1": {
+    "autor": "osianshirley",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419392325",
+    "url": "https://www.inaturalist.org/observations/419392325"
+  },
+  "stomoxys-calcitrans-2": {
+    "autor": "Karol Ox",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/259078128",
+    "url": "https://www.inaturalist.org/observations/259078128"
+  },
+  "sycon-ciliatum-1": {
+    "autor": "Rebekah Bajkó",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/381745104",
+    "url": "https://www.inaturalist.org/observations/381745104"
+  },
+  "vanessa-atalanta-1": {
+    "autor": "Mary G",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419299850",
+    "url": "https://www.inaturalist.org/observations/419299850"
   }
 }

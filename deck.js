@@ -5255,6 +5255,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Mamíferos",
       "imagenes": [
+        "img/mustela-nivalis-1.webp",
         "img/mustela-nivalis-2.webp"
       ],
       "nombre": "Mustela nivalis",
@@ -5505,6 +5506,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Moluscos",
       "imagenes": [
+        "img/arca-noae-1.webp",
         "img/arca-noae-2.webp"
       ],
       "nombre": "Arca noae",
@@ -7527,6 +7529,7 @@ window.DECK = {
       "tipo": "estructura-geologica",
       "categoria": "Estructuras y relieve",
       "imagenes": [
+        "img/bloque-erratico-1.webp",
         "img/bloque-erratico-2.webp"
       ],
       "nombre": "Bloque errático",
@@ -8292,7 +8295,8 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Insectos",
       "imagenes": [
-        "img/stomoxys-calcitrans-1.webp"
+        "img/stomoxys-calcitrans-1.webp",
+        "img/stomoxys-calcitrans-2.webp"
       ],
       "nombre": "Stomoxys calcitrans",
       "alternativas": [
@@ -10251,7 +10255,8 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Anfibios",
       "imagenes": [
-        "img/lissotriton-boscai-1.webp"
+        "img/lissotriton-boscai-1.webp",
+        "img/lissotriton-boscai-2.webp"
       ],
       "nombre": "Lissotriton boscai",
       "alternativas": [
@@ -10548,6 +10553,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Aves",
       "imagenes": [
+        "img/neophron-percnopterus-1.webp",
         "img/neophron-percnopterus-2.webp"
       ],
       "nombre": "Neophron percnopterus",
@@ -11402,7 +11408,8 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Peces",
       "imagenes": [
-        "img/lepidorhombus-whiffiagonis-1.webp"
+        "img/lepidorhombus-whiffiagonis-1.webp",
+        "img/lepidorhombus-whiffiagonis-2.webp"
       ],
       "nombre": "Lepidorhombus whiffiagonis",
       "alternativas": [
@@ -11436,6 +11443,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Peces",
       "imagenes": [
+        "img/alosa-fallax-1.webp",
         "img/alosa-fallax-2.webp"
       ],
       "nombre": "Alosa fallax",
@@ -11864,6 +11872,7 @@ window.DECK = {
       "tipo": "planta",
       "categoria": "Plantas",
       "imagenes": [
+        "img/berberis-darwinii-1.webp",
         "img/berberis-darwinii-2.webp"
       ],
       "nombre": "Berberis darwinii",

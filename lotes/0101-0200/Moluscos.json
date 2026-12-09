@@ -3,6 +3,7 @@
     "id": "arca-noae",
     "tipo": "animal",
     "imagenes": [
+      "img/arca-noae-1.webp",
       "img/arca-noae-2.webp"
     ],
     "nombre": "Arca noae",

@@ -142,6 +142,7 @@
     "id": "mustela-nivalis",
     "tipo": "animal",
     "imagenes": [
+      "img/mustela-nivalis-1.webp",
       "img/mustela-nivalis-2.webp"
     ],
     "nombre": "Mustela nivalis",

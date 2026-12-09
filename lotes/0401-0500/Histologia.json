@@ -61,5 +61,36 @@
       "Sostén y conducción de la savia bruta y la elaborada.",
       "Tallos de maíz, trigo, arroz y otras gramíneas."
     ]
+  },
+  {
+    "id": "nucleo-celular",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/nucleo-celular-1.webp"
+    ],
+    "nombre": "Núcleo celular",
+    "alternativas": [
+      "Núcleo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Núcleo celular",
+    "orden": "Núcleo",
+    "pistas": [
+      "Cuerpo grande, ovalado y oscuro que guarda el ADN y manda en la unidad viva que lo contiene.",
+      "Dentro tiene un cuerpo más oscuro y una membrana que lo separa del citoplasma."
+    ],
+    "info": [
+      "Núcleo de la célula eucariota; guarda el ADN y dirige la actividad celular.",
+      "Tinción de DAPI o hematoxilina-eosina; microscopía de fluorescencia, aumento de 400 a 1.000x.",
+      "Cuerpo ovalado y oscuro, con un nucléolo más denso en su interior.",
+      "El citoplasma no se tiñe con el tinte del ADN; solo el núcleo se marca.",
+      "Almacena el genoma y controla la síntesis de proteínas y la división celular.",
+      "Casi todas las células de animales, plantas, hongos y protistas."
+    ]
   }
 ]

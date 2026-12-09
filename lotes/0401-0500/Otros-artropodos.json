@@ -91,5 +91,35 @@
       "Carece de crestas en el caparazón, a diferencia de la nécora azul.",
       "Común en el litoral del Atlántico nororiental; no está evaluada en la Lista Roja."
     ]
+  },
+  {
+    "id": "macropodia-rostrata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/macropodia-rostrata-1.webp"
+    ],
+    "nombre": "Macropodia rostrata",
+    "alternativas": [
+      "Cangrejo araña de patas largas",
+      "Araña de mar europea"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Macropodia rostrata",
+    "pistas": [
+      "Crustáceo con apéndices delgados, parecido a un arácnido marino; se camufla con algas y esponjas.",
+      "Vive en fondos rocosos y de algas del litoral; su caparazón es triangular y puntiagudo en el rostro."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Inachidae, cangrejos araña con patas largas y cuerpo pequeño.",
+      "Caparazón triangular y puntiagudo de 5-8 cm; patas muy largas y delgadas, a menudo cubiertas de algas y esponjas para camuflaje.",
+      "Fondos rocosos, praderas de algas y praderas de posidonia del Atlántico nororiental y el Mediterráneo; hasta unos 200 m.",
+      "Omnívoro; se alimenta de pequeños invertebrados, algas y detritos que recoge con sus pequeñas pinzas.",
+      "Se distingue de otros cangrejos araña por su tamaño menor y sus patas extremadamente largas y finas.",
+      "No es peligroso para el ser humano; su camuflaje lo hace difícil de ver entre las algas."
+    ]
   }
 ]

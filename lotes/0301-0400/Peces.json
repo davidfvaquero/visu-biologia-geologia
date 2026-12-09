@@ -38,6 +38,7 @@
     "tipo": "animal",
     "categoria": "Peces",
     "imagenes": [
+      "img/alosa-fallax-1.webp",
       "img/alosa-fallax-2.webp"
     ],
     "nombre": "Alosa fallax",

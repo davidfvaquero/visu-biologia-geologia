@@ -1,134 +1,22 @@
 [
- {
-  "foto": "celestina-2",
-  "motivo": "Tiene aspecto de baritina o selenita, no de celestina. (Pendiente de decidir.)"
- },
- {
-  "foto": "macroglossum-stellatarum-2",
-  "motivo": "La polilla sale muy borrosa y pixelada; cuesta distinguir sus rasgos."
- },
- {
-  "foto": "chalcides-striatus-1",
-  "motivo": "El eslizón está desenfocado y sus marcas no se distinguen bien."
- },
- {
-  "foto": "malpolon-monspessulanus-2",
-  "motivo": "La serpiente está muy desenfocada y apenas se aprecian sus rasgos."
- },
- {
-  "foto": "bubo-bubo-1",
-  "motivo": "La pose rígida y la mirada parecen de taxidermia; hace falta confirmarlo."
- },
- {
-  "foto": "zeus-faber-2",
-  "motivo": "El pez no parece un San Pedro (cuerpo moteado y espinas, no dorado); no se ve claro que sea la especie."
- },
- {
-  "foto": "gadus-morhua-2",
-  "motivo": "Pez alargado y delgado sin rasgos claros de bacalao; no se ve claro que sea la especie."
- },
- {
-  "foto": "arca-noae-1",
-  "motivo": "La concha está sobre tela blanca, no sobre un fondo natural."
- },
- {
-  "foto": "mustela-nivalis-1",
-  "motivo": "Fondo de pared de hormigón y pose de animal posiblemente cautivo; la cola parece más de armiño que de comadreja."
- },
- {
-  "foto": "solanum-tuberosum-1",
-  "motivo": "Tubérculo sobre suelo gris artificial; no muestra la planta."
- },
- {
-  "foto": "datura-stramonium-2",
-  "motivo": "No se distingue la datura; escena de talud, valla y coche."
- },
- {
-  "foto": "galathea-squamifera-1",
-  "motivo": "Ser vivo sobre fondo negro de estudio (fondo no natural)."
- },
- {
-  "foto": "liocarcinus-depurator-1",
-  "motivo": "Ser vivo sobre fondo negro de estudio (fondo no natural)."
- },
- {
-  "foto": "macropodia-rostrata-1",
-  "motivo": "Ser vivo sobre fondo negro de estudio (fondo no natural)."
- },
- {
-  "foto": "echinocardium-cordatum-1",
-  "motivo": "Ser vivo sobre fondo negro de estudio (fondo no natural)."
- },
- {
-  "foto": "lissotriton-boscai-2",
-  "motivo": "Mano o dedos sujetan el tritón (revisión visual lote 4)."
- },
- {
-  "foto": "neophron-percnopterus-1",
-  "motivo": "Alambre de jaula cruza el alimoche (cautiverio)."
- },
- {
-  "foto": "traqueidas-1",
-  "motivo": "Marca de agua y texto impresos: Stem Tracheid 400X 3dham.com."
- },
- {
-  "foto": "traqueidas-2",
-  "motivo": "Marca de agua y texto impresos: Stem Tracheid 400X 3dham.com."
- },
- {
-  "foto": "periplaneta-americana-1",
-  "motivo": "Leyenda y atribución impresas sobre la imagen."
- },
- {
-  "foto": "lepidorhombus-whiffiagonis-2",
-  "motivo": "Guante o mano sostiene el pez."
- },
- {
-  "foto": "alosa-fallax-1",
-  "motivo": "Sábalo sobre red de pesca con otros peces."
- },
- {
-  "foto": "cottus-gobio-1",
-  "motivo": "Mano sostiene el pez."
- },
- {
-  "foto": "cottus-gobio-2",
-  "motivo": "Pez sobre bandeja con restos ajenos."
- },
- {
-  "foto": "berberis-darwinii-1",
-  "motivo": "Mano sostiene la rama."
- },
- {
-  "foto": "lacerta-viridis-1",
-  "motivo": "Montaje con tubo y reflejo; no se ve lagarto."
- },
- {
-  "foto": "lacerta-viridis-2",
-  "motivo": "Revisión de luna: tritón, no lagarto. Lectura de haiku: lagartija; especie sin confirmar."
- },
- {
-  "foto": "apus-apus-4",
-  "motivo": "Probable Apus pallidus (vencejo palido), no Apus apus: plumaje pardo claro y garganta blanca amplia; el comun es casi negro parduzco. Pendiente de decidir (lote 5, verificacion haiku)."
- },
- {
-  "foto": "aquila-adalberti-4",
-  "motivo": "Ave lejana y oscura sobre cielo sin rasgos claros: no se puede confirmar Aquila adalberti frente a otra aguila. Pendiente de decidir (lote 5, verificacion haiku)."
- },
- {
-  "foto": "macronectes-giganteus-4",
-  "motivo": "Juvenil o subadulto mosqueado; la punta del pico no se ve, no se puede separar giganteus de halli. Pendiente de decidir (lote 5, verificacion haiku)."
- },
- {
-  "foto": "macronectes-giganteus-3",
-  "motivo": "No se aprecia la punta del pico y no se puede confirmar la especie frente a Macronectes halli."
- },
- {
-   "foto": "aplita-1",
-   "motivo": "Veta clara visible, pero se confunde con la roca encajante y el recorte aislado no permite reconocer bien la aplita."
- },
- {
-   "foto": "virus-mosaico-tabaco-1",
-   "motivo": "Es una ilustración/render del virus sobre fondo transparente, no una micrografía; no cumple la regla contra dibujos."
- }
- ]
+  {
+    "foto": "celestina-2",
+    "motivo": "Tiene aspecto de baritina o selenita, no de celestina. (Pendiente de decidir.)"
+  },
+  {
+    "foto": "traqueidas-2",
+    "motivo": "Marca de agua y texto impresos: Stem Tracheid 400X 3dham.com."
+  },
+  {
+    "foto": "cottus-gobio-1",
+    "motivo": "Mano sostiene el pez."
+  },
+  {
+    "foto": "aplita-1",
+    "motivo": "Veta clara visible, pero se confunde con la roca encajante y el recorte aislado no permite reconocer bien la aplita."
+  },
+  {
+    "foto": "virus-mosaico-tabaco-1",
+    "motivo": "Es una ilustración/render del virus sobre fondo transparente, no una micrografía; no cumple la regla contra dibujos."
+  }
+]

@@ -577,5 +577,32 @@
       "Resto de un protoplaneta que no llegó a crecer, con hielo de agua y sales en el subsuelo.",
       "Descubierto en 1801 por Piazzi; la sonda Dawn lo orbitó entre 2015 y 2018."
     ]
+  },
+  {
+    "id": "lutita",
+    "tipo": "roca",
+    "imagenes": [
+      "img/lutita-1.webp"
+    ],
+    "nombre": "Lutita",
+    "alternativas": [
+      "Lodolita",
+      "Roca lutítica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca oscura de grano tan fino que no se ven los granos, que se parte en láminas.",
+      "Sedimento de barro y limo compactado en lagos y llanuras de inundación."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica de grano muy fino (pelita).",
+      "Arcillas y limos, con cuarzo fino, micas y a menudo materia orgánica.",
+      "Textura clástica microcristalina, laminada y fácil de exfoliar en lajas.",
+      "La pizarra es su equivalente metamórfico: más dura, brillante y con foliación.",
+      "Decantación lenta en aguas tranquilas, seguida de compactación y deshidratación.",
+      "Materia prima de ladrillos y tejas; cuencas continentales de Teruel, Cuenca y Calatayud."
+    ]
   }
 ]
