@@ -1,0 +1,32 @@
+[
+  {
+    "id": "macronectes-giganteus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [],
+    "nombre": "Macronectes giganteus",
+    "alternativas": [
+      "Petrel gigante antártico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Procellariiformes",
+    "cientifico": "Macronectes giganteus",
+    "pistas": [
+      "Gran ave marina del océano Austral, de pico robusto y vuelo planeador.",
+      "La punta del pico es verdosa; también aprovecha carroña."
+    ],
+    "info": [
+      "Ave marina del orden Procellariiformes y familia Procellariidae.",
+      "Ave grande de pico robusto; existen formas de plumaje oscuro y blanco.",
+      "Habita el océano Austral y cría en costas antárticas e islas subantárticas.",
+      "Se alimenta de peces, calamares, kril, otras aves y carroña.",
+      "La punta verdosa del pico ayuda a distinguirlo del petrel gigante norteño.",
+      "Los machos son mayores que las hembras."
+    ]
+  }
+]

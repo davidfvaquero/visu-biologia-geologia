@@ -1321,20 +1321,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:A_history_of_the_fishes_of_the_British_Islands_(IA_historyoffisheso0218631866couc).pdf",
     "url": "https://commons.wikimedia.org/wiki/File:A_history_of_the_fishes_of_the_British_Islands_(IA_historyoffisheso0218631866couc).pdf"
   },
-  "cottus-gobio-1": {
-    "autor": "Hans Hillewaert",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
-    "titulo_origen": null
-  },
-  "cottus-gobio-2": {
-    "autor": "G.Garitan",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Chabot_nancy_1005833.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Chabot_nancy_1005833.jpg",
-    "titulo_origen": null
-  },
   "coturnix-coturnix-1": {
     "autor": "igor_sikorskiy",
     "licencia": "CC BY",
@@ -2472,20 +2458,6 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lacerta_schreiberi_01_by-dpc.jpg"
-  },
-  "lacerta-viridis-1": {
-    "autor": "Cristian V.",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:European_green_lizard_(Lacerta_viridis).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:European_green_lizard_(Lacerta_viridis).jpg",
-    "titulo_origen": null
-  },
-  "lacerta-viridis-2": {
-    "autor": "Skot",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Je%C5%A1t%C4%9Brka_zelen%C3%A1_(Lacerta_viridis),_PR_Roztock%C3%BD_h%C3%A1j_%E2%80%93_Tich%C3%A9_%C3%BAdol%C3%AD_04.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Je%C5%A1t%C4%9Brka_zelen%C3%A1_(Lacerta_viridis),_PR_Roztock%C3%BD_h%C3%A1j_%E2%80%93_Tich%C3%A9_%C3%BAdol%C3%AD_04.jpg",
-    "titulo_origen": null
   },
   "laetiporus-sulphureus-1": {
     "autor": "George Chernilevsky",
@@ -4957,23 +4929,11 @@
     "enlace": "https://www.inaturalist.org/photos/382277341",
     "url": "https://www.inaturalist.org/photos/382277341"
   },
-  "apus-apus-4": {
-    "autor": "Mourad Harzallah",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/291724145",
-    "url": "https://www.inaturalist.org/photos/291724145"
-  },
   "aquila-adalberti-3": {
     "autor": "antoterryn",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/484557901",
     "url": "https://www.inaturalist.org/photos/484557901"
-  },
-  "aquila-adalberti-4": {
-    "autor": "Diego González Dopico",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/455675954",
-    "url": "https://www.inaturalist.org/photos/455675954"
   },
   "aquila-fasciata-3": {
     "autor": "Aditya Rao",
@@ -4986,12 +4946,6 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/748490919",
     "url": "https://www.inaturalist.org/photos/748490919"
-  },
-  "circus-aeruginosus-3": {
-    "autor": "Paolo Zucca",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/12509634",
-    "url": "https://www.inaturalist.org/photos/12509634"
   },
   "circus-aeruginosus-4": {
     "autor": "Autor no indicado",
@@ -5034,18 +4988,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/772034600",
     "url": "https://www.inaturalist.org/photos/772034600"
-  },
-  "macronectes-giganteus-3": {
-    "autor": "Rosario Douglas",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/463448676",
-    "url": "https://www.inaturalist.org/photos/463448676"
-  },
-  "macronectes-giganteus-4": {
-    "autor": "avocat",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/375412055",
-    "url": "https://www.inaturalist.org/photos/375412055"
   },
   "pollachius-pollachius-1": {
     "autor": "Arturo Nikolai",
@@ -5116,19 +5058,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_98924517.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Monachus_monachus_98924517.jpg",
     "titulo_origen": null
-  },
-  "talpa-europaea-1": {
-    "autor": "Photograph by Michael David Hill, 2005. \n\nOriginal uploader was Mikiwikipikidikipedia at en.wikipedia",
-    "licencia": "CC BY 2.5",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Close-up_of_mole.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_mole.jpg",
-    "titulo_origen": null
-  },
-  "talpa-europaea-2": {
-    "autor": "Pohled 111",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Krtek_(Vyso%C4%8Dina)_02.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Krtek_(Vyso%C4%8Dina)_02.jpg"
   },
   "pelobates-cultripes-1": {
     "autor": "serpentaire44",

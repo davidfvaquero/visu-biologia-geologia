@@ -79,3 +79,89 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
     ibéricos (*L. helveticus*, *L. boscai*) ya están publicados.
   - `merluccius-merluccius` (Peces, C): solo mercado, hielo y acuario. Se sustituye por otras especies de pez
     con foto en el hábitat.
+
+## Lote 5 — reparación única de vertebrados
+
+- `cottus-gobio`: vuelve a Peces pendientes; ambas fotos muestran mano o bandeja.
+- `lacerta-viridis`: vuelve a Reptiles pendientes; fotos no identificables y distribución fuera de la Península. Revisar selección antes de buscar foto.
+- `talpa-europaea`: pasa a Mamíferos pendientes por selección no ibérica; revisar selección antes de buscar foto.
+- `macronectes-giganteus`: pasa a Aves pendientes; ninguna de las dos fotos permite confirmar la especie.
+- `apus-apus`, `aquila-adalberti` y `circus-aeruginosus` quedan con una sola foto segura; se retiran las otras por duda o marca de agua.
+
+Créditos retirados de fotos que ya no están en el lote (se conservan aquí para trazabilidad):
+
+```json
+{
+  "apus-apus-4": {
+    "autor": "Mourad Harzallah",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/291724145",
+    "url": "https://www.inaturalist.org/photos/291724145"
+  },
+  "aquila-adalberti-4": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/455675954",
+    "url": "https://www.inaturalist.org/photos/455675954"
+  },
+  "macronectes-giganteus-3": {
+    "autor": "Rosario Douglas",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/463448676",
+    "url": "https://www.inaturalist.org/photos/463448676"
+  },
+  "macronectes-giganteus-4": {
+    "autor": "avocat",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/375412055",
+    "url": "https://www.inaturalist.org/photos/375412055"
+  },
+  "circus-aeruginosus-3": {
+    "autor": "Paolo Zucca",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/12509634",
+    "url": "https://www.inaturalist.org/photos/12509634"
+  },
+  "cottus-gobio-1": {
+    "autor": "Hans Hillewaert",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
+    "titulo_origen": null
+  },
+  "cottus-gobio-2": {
+    "autor": "G.Garitan",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chabot_nancy_1005833.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chabot_nancy_1005833.jpg",
+    "titulo_origen": null
+  },
+  "lacerta-viridis-1": {
+    "autor": "Cristian V.",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:European_green_lizard_(Lacerta_viridis).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:European_green_lizard_(Lacerta_viridis).jpg",
+    "titulo_origen": null
+  },
+  "lacerta-viridis-2": {
+    "autor": "Skot",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Je%C5%A1t%C4%9Brka_zelen%C3%A1_(Lacerta_viridis),_PR_Roztock%C3%BD_h%C3%A1j_%E2%80%93_Tich%C3%A9_%C3%BAdol%C3%AD_04.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Je%C5%A1t%C4%9Brka_zelen%C3%A1_(Lacerta_viridis),_PR_Roztock%C3%BD_h%C3%A1j_%E2%80%93_Tich%C3%A9_%C3%BAdol%C3%AD_04.jpg",
+    "titulo_origen": null
+  },
+  "talpa-europaea-1": {
+    "autor": "Photograph by Michael David Hill, 2005. \n\nOriginal uploader was Mikiwikipikidikipedia at en.wikipedia",
+    "licencia": "CC BY 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Close-up_of_mole.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_mole.jpg",
+    "titulo_origen": null
+  },
+  "talpa-europaea-2": {
+    "autor": "Pohled 111",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Krtek_(Vyso%C4%8Dina)_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Krtek_(Vyso%C4%8Dina)_02.jpg"
+  }
+}
+```
