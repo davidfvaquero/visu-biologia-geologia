@@ -39,13 +39,13 @@
     "orden": "Enterobacterales",
     "cientifico": "Serratia marcescens",
     "pistas": [
-      "Bastón que forma colonias rojizas sobre placa; el color se lo da un pigmento.",
+      "Bastón; algunas cepas forman colonias rojizas en placa por un pigmento.",
       "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
     ],
     "info": [
       "Bacteria Gram negativa con forma de bacilo, familia Enterobacteriaceae (orden Enterobacterales).",
       "Cultivo en agar nutritivo; vista macroscópica de la placa, sin aumento.",
-      "Colonias pequeñas y rojizas por el pigmento prodigiosina, que muchas cepas pierden.",
+      "Algunas cepas forman colonias rojizas por el pigmento prodigiosina; muchas cepas clínicas no lo producen.",
       "Klebsiella y E. coli fermentan la lactosa y no producen ese pigmento rojo.",
       "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
       "En agua, suelo y superficies húmedas; también en el intestino humano."
