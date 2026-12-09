@@ -16,7 +16,7 @@
     "prioridad": "B",
     "reino": "Animalia",
     "grupo": "Mammalia",
-    "orden": "Talpidae",
+    "orden": "Eulipotyphla",
     "cientifico": "Galemys pyrenaicus",
     "pistas": [
       "Mamífero pequeño de río, con trompa móvil y pelo impermeable, que bucea entre piedras.",
@@ -51,7 +51,7 @@
     "prioridad": "B",
     "reino": "Animalia",
     "grupo": "Mammalia",
-    "orden": "Phocidae",
+    "orden": "Carnivora",
     "cientifico": "Monachus monachus",
     "pistas": [
       "Mamífero costero oscuro y robusto que descansa en playas y cuevas del sur de Europa.",
