@@ -80,3 +80,36 @@ Fuentes de ficha: Flora Iberica (CSIC), Anthos, GBIF, IUCN y, para hongos y líq
 - **lactarius-deliciosus** · Hongos y líquenes · C · Sin comunidad · Fotos de smsergey (CC0) y Eamonn Culhane (CC BY). Ficha: [GBIF: Lactarius deliciosus](https://www.gbif.org/species/5245452).
 
 Nota: en Hongos y líquenes los B disponibles ya estaban en lotes anteriores o no tenían fotos limpias; se completó con tres C habituales del grupo (setas de los géneros Amanita, Boletus y Lactarius). `fumaria-officinalis` deja de estar pendiente.
+
+### Insectos
+- **periplaneta-americana** · Insectos · B · Galicia · Fotos de Emőke Dénes (CC BY-SA 4.0), Gary Alpert (CC BY 2.5), James St. John (CC BY 2.0). Ficha: [GBIF: Periplaneta americana](https://www.gbif.org/species/2000152).
+- **lucanus-cervus** · Insectos · C · Sin comunidad · Fotos de Reinhold Möller Ermell (CC BY-SA 4.0), Holger Krisp (CC BY 4.0), Edoardo Razzetti (CC BY 4.0). Ficha: [GBIF: Lucanus cervus](https://www.gbif.org/species/5743122).
+- **dorcus-parallelipipedus** · Insectos · C · Sin comunidad · Fotos de Holger Krisp (CC BY 3.0), AfroBrazilian (CC BY-SA 4.0). Ficha: [GBIF: Dorcus parallelipipedus](https://www.gbif.org/species/5743112).
+- **polistes-dominula** · Insectos · C · Sin comunidad · Fotos de Ryan Hodnett (CC BY-SA 4.0), Romzig (CC0). Ficha: [GBIF: Polistes dominula](https://www.gbif.org/species/5871389).
+- **harmonia-axyridis** · Insectos · C · Sin comunidad · Fotos de David Ratledge (CC BY 4.0), JackyM59 (CC BY-SA 4.0). Ficha: [GBIF: Harmonia axyridis](https://www.gbif.org/species/4989904).
+- **pieris-napi** · Insectos · C · Sin comunidad · Fotos de Ken Billington (CC BY-SA 3.0), Charles J. Sharp (CC BY-SA 4.0). Ficha: [GBIF: Pieris napi](https://www.gbif.org/species/1920494).
+- **polyommatus-icarus** · Insectos · C · Sin comunidad · Fotos de Andreas Eichler (CC BY-SA 3.0), Andreas Eichler (CC BY-SA 4.0). Ficha: [GBIF: Polyommatus icarus](https://www.gbif.org/species/5140214).
+- **pararge-aegeria** · Insectos · C · Sin comunidad · Fotos de Zeynel Cebeci (CC BY-SA 4.0), Quartl (CC BY-SA 3.0). Ficha: [GBIF: Pararge aegeria](https://www.gbif.org/species/8049830).
+- **nymphalis-antiopa** · Insectos · C · Sin comunidad · Fotos de Billy Lindblom (CC BY 2.0), Aaron Carlson from Menomonie, WI, USA (CC BY-SA 2.0). Ficha: [GBIF: Nymphalis antiopa](https://www.gbif.org/species/5130682).
+- **gonepteryx-rhamni** · Insectos · C · Sin comunidad · Fotos de LG Nyqvist (CC BY-SA 4.0), Charles J. Sharp (CC BY-SA 4.0). Ficha: [GBIF: Gonepteryx rhamni](https://www.gbif.org/species/1920712).
+
+### Otros artrópodos
+- **pagurus-prideaux** · Otros artrópodos · C · Sin comunidad · Fotos de Libby Keatley (CC BY), Libby Keatley (CC BY). Ficha: [GBIF: Pagurus prideaux](https://www.gbif.org/species/4312123).
+- **polybius-depurator** · Otros artrópodos · C · Sin comunidad · Antes Liocarcinus depurator. Fotos de Bernard Picton (CC BY), Kian Hayles-Cotton (CC BY). Ficha: [GBIF: Polybius depurator](https://www.gbif.org/species/4307254).
+- **ixodes-ricinus** · Otros artrópodos · B · Galicia · Fotos de Holger Krisp (CC BY 3.0), Holger Krisp (CC BY 3.0). Ficha: [GBIF: Ixodes ricinus](https://www.gbif.org/species/2182588).
+
+### Moluscos
+- **lutraria-lutraria** · Moluscos · B · Galicia · Fotos de Fernando Losada Rodríguez (CC BY-SA 4.0), S. Rae from Scotland, UK (CC BY 2.0). Ficha: [GBIF: Lutraria lutraria](https://www.gbif.org/species/2286416).
+- **donax-vittatus** · Moluscos · C · Sin comunidad · Fotos de 4028mdk09 (CC BY-SA 3.0), S. Rae from Scotland, UK (CC BY 2.0). Ficha: [GBIF: Donax vittatus](https://www.gbif.org/species/5189106).
+- **modiolus-modiolus** · Moluscos · C · Sin comunidad · Fotos de Ryan Hodnett (CC BY-SA 4.0), Rudolphous (CC BY-SA 4.0). Ficha: [GBIF: Modiolus modiolus](https://www.gbif.org/species/2285656).
+- **glycymeris-glycymeris** · Moluscos · C · Sin comunidad · Fotos de Fernando Losada Rodríguez (CC BY-SA 4.0). Ficha: [GBIF: Glycymeris glycymeris](https://www.gbif.org/species/2286266).
+- **fabulina-fabula** · Moluscos · C · Sin comunidad · Antes Tellina fabula. Fotos de Bernard Picton (CC BY), Julia Henning (CC BY). Ficha: [GBIF: Fabulina fabula](https://www.gbif.org/species/2286847).
+- **barnea-candida** · Moluscos · C · Sin comunidad · Fotos de Japie87 (CC BY). Ficha: [GBIF: Barnea candida](https://www.gbif.org/species/2288763).
+
+### Otros invertebrados
+- **echinocardium-cordatum** · Otros invertebrados · B · Cantabria · Fotos de Kieran Roy Powell (CC BY), Kieran Roy Powell (CC BY). Ficha: [GBIF: Echinocardium cordatum](https://www.gbif.org/species/2278938).
+- **cerianthus-membranaceus** · Otros invertebrados · B · Galicia · Fotos de Diego Delso (CC BY-SA 4.0), Diego Delso (CC BY-SA 4.0). Ficha: [GBIF: Cerianthus membranaceus](https://www.gbif.org/species/5841862).
+- **grantia-compressa** · Otros invertebrados · B · Galicia · Fotos de Jamie O'Neill (CC BY), Jamie O'Neill (CC BY). Ficha: [GBIF: Grantia compressa](https://www.gbif.org/species/10078855).
+- **botryllus-schlosseri** · Otros invertebrados · B · Galicia · Fotos de Thomas Dreux (CC BY), Cricket Raspet (CC BY). Ficha: [GBIF: Botryllus schlosseri](https://www.gbif.org/species/5200757).
+
+Nota: en Insectos solo había un B libre con foto limpia (`periplaneta-americana`); se completó con nueve C habituales del grupo. En Moluscos se agotaron los B con foto limpia y se usaron C. `liocarcinus-depurator` se publica como `polybius-depurator` y `tellina-fabula` como `fabulina-fabula` (nombre actual, el antiguo como alternativa).

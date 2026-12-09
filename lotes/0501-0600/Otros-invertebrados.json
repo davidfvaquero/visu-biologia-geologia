@@ -1,0 +1,138 @@
+[
+ {
+  "id": "echinocardium-cordatum",
+  "tipo": "animal",
+  "categoria": "Otros invertebrados",
+  "imagenes": [
+   "img/echinocardium-cordatum-1.webp",
+   "img/echinocardium-cordatum-2.webp"
+  ],
+  "nombre": "Echinocardium cordatum",
+  "alternativas": [
+   "Erizo corazón",
+   "Erizo de arena"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Cantabria"
+  ],
+  "reino": "Animalia",
+  "grupo": "Echinoidea",
+  "orden": "Spatangoida",
+  "cientifico": "Echinocardium cordatum",
+  "pistas": [
+   "Animal marino de contorno oval y espinas finas que vive enterrado en el sedimento.",
+   "Su caparazón blanco aparece varado en la orilla con un surco profundo."
+  ],
+  "info": [
+   "Echinodermata Echinoidea; un erizo irregular, no un erizo de mar redondo.",
+   "Caparazón de 5 a 8 cm, acorazonado y cubierto de espinas finas; surco anterior con podios.",
+   "Arena y fango de fondos someros del Atlántico y el Mediterráneo; vive enterrado a 10-20 cm.",
+   "Detritívoro: recoge materia orgánica del sedimento con los podios y las espinas.",
+   "Los erizos regulares son redondos y viven sobre rocas; este es acorazonado y vive enterrado.",
+   "Su caparazón blanco es muy común entre los restos que llegan a la orilla."
+  ]
+ },
+ {
+  "id": "cerianthus-membranaceus",
+  "tipo": "animal",
+  "categoria": "Otros invertebrados",
+  "imagenes": [
+   "img/cerianthus-membranaceus-1.webp",
+   "img/cerianthus-membranaceus-2.webp"
+  ],
+  "nombre": "Cerianthus membranaceus",
+  "alternativas": [
+   "Anémona de tubo",
+   "Cerianto"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Animalia",
+  "grupo": "Anthozoa",
+  "orden": "Ceriantharia",
+  "cientifico": "Cerianthus membranaceus",
+  "pistas": [
+   "Animal marino de tentáculos largos y finos que vive dentro de una funda de mucus y sedimento.",
+   "Tiene dos coronas de tentáculos y se esconde al menor contacto."
+  ],
+  "info": [
+   "Cnidaria Anthozoa, orden Ceriantharia; un antozoo de tubo, no una actinia.",
+   "Hasta 40 cm con los tentáculos extendidos; dos coronas: una de tentáculos largos y otra de cortos.",
+   "Fondos de arena y fango del Mediterráneo y del Atlántico oriental, entre 5 y 100 m.",
+   "Vive en un tubo blando que fabrica con mucus y sedimento; de noche extiende los tentáculos para capturar plancton.",
+   "Las actinias no forman tubo y suelen tener una sola corona de tentáculos.",
+   "Sus tubos se ven en fondos arenosos y albergan a otros pequeños animales."
+  ]
+ },
+ {
+  "id": "grantia-compressa",
+  "tipo": "animal",
+  "categoria": "Otros invertebrados",
+  "imagenes": [
+   "img/grantia-compressa-1.webp",
+   "img/grantia-compressa-2.webp"
+  ],
+  "nombre": "Grantia compressa",
+  "alternativas": [
+   "Esponja calcárea",
+   "Grantia"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Animalia",
+  "grupo": "Calcarea",
+  "orden": "Leucosolenida",
+  "cientifico": "Grantia compressa",
+  "pistas": [
+   "Animal filtrador blanco en forma de bolsa aplanada que vive en rocas de la orilla.",
+   "Tiene un orificio grande por el que sale el agua; su esqueleto es de espículas minerales."
+  ],
+  "info": [
+   "Porifera de la clase Calcarea; una esponja calcárea.",
+   "Cuerpo de 2 a 5 cm, blanco y aplanado en forma de bolsa, con un ósculo y poros finos.",
+   "Charcas y rocas de la zona intermareal del Atlántico nororiental; común en el norte de España.",
+   "Filtradora: aspira agua por los poros y retiene partículas; su esqueleto son espículas de carbonato cálcico.",
+   "Otras esponjas son más grandes, de colores y con espículas silíceas.",
+   "Es una de las esponjas más fáciles de ver en las charcas de marea."
+  ]
+ },
+ {
+  "id": "botryllus-schlosseri",
+  "tipo": "animal",
+  "categoria": "Otros invertebrados",
+  "imagenes": [
+   "img/botryllus-schlosseri-1.webp",
+   "img/botryllus-schlosseri-2.webp"
+  ],
+  "nombre": "Botryllus schlosseri",
+  "alternativas": [
+   "Ascidia colonial",
+   "Botrillo"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Animalia",
+  "grupo": "Ascidiacea",
+  "orden": "Stolidobranchia",
+  "cientifico": "Botryllus schlosseri",
+  "pistas": [
+   "Animal marino que forma manchas con pequeñas rosetas de pétalos.",
+   "Cada grupo de zooides comparte un sifón común; vive sobre algas y rocas."
+  ],
+  "info": [
+   "Chordata Tunicata, clase Ascidiacea; una ascidia colonial.",
+   "Colonias de 10 a 20 cm; zooides diminutos agrupados en rosetas alrededor de un sifón común.",
+   "Costas rocosas y algas del Atlántico y el Mediterráneo; común en puertos y zonas someras.",
+   "Filtradora; cada zooide aspira agua y la colonia expulsa el agua por sifones comunes.",
+   "Las ascidias solitarias tienen un cuerpo individual; esta forma colonias en roseta.",
+   "Es una especie invasora cosmopolita y un modelo de estudio del desarrollo y la inmunidad."
+  ]
+ }
+]

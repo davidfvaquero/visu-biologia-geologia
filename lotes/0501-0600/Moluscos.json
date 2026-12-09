@@ -1,0 +1,193 @@
+[
+ {
+  "id": "lutraria-lutraria",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/lutraria-lutraria-1.webp",
+   "img/lutraria-lutraria-2.webp"
+  ],
+  "nombre": "Lutraria lutraria",
+  "alternativas": [
+   "Almejón",
+   "Almeja de mar"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Mactridae",
+  "cientifico": "Lutraria lutraria",
+  "pistas": [
+   "Bivalvo grande y frágil con dos sifones largos pegados que sobresalen de la arena.",
+   "Vive enterrado en fondos de arena y fango; sus valvas son finas y se rompen con facilidad."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Mactridae; un bivalvo marino.",
+   "Valvas de 10 a 15 cm, finas y ovaladas, de color blanco o crema; sifones largos y unidos.",
+   "Fondos arenosos y fangosos del Atlántico y el Mediterráneo, desde la orilla hasta aguas profundas.",
+   "Se entierra hasta 30 cm y filtra agua con los sifones; se alimenta de plancton y materia orgánica.",
+   "La almeja común es menor y más redondeada; el almejón es grande, frágil y con sifones muy largos.",
+   "Se pesca con draga; su carne es apreciada aunque la concha se rompe fácilmente."
+  ]
+ },
+ {
+  "id": "donax-vittatus",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/donax-vittatus-1.webp",
+   "img/donax-vittatus-2.webp"
+  ],
+  "nombre": "Donax vittatus",
+  "alternativas": [
+   "Coquina",
+   "Coquina rayada"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Donacidae",
+  "cientifico": "Donax vittatus",
+  "pistas": [
+   "Bivalvo pequeño y alargado de playas arenosas, con bandas de colores.",
+   "Se entierra muy rápido cuando la ola lo deja al descubierto."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Donacidae; un bivalvo marino.",
+   "Valvas de 2,5 a 3,5 cm, alargadas y en cuña, con bandas moradas, amarillas o blancas.",
+   "Playas de arena fina con oleaje del Atlántico nororiental; en España en la costa atlántica.",
+   "Filtrador; se entierra deprisa con el pie y soporta la resaca; vive en la zona de batiente.",
+   "Donax trunculus es más corto y redondeado; este es más alargado y con bandas.",
+   "Las conchas vacías aparecen en grandes cantidades en la orilla tras el temporal."
+  ]
+ },
+ {
+  "id": "modiolus-modiolus",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/modiolus-modiolus-1.webp",
+   "img/modiolus-modiolus-2.webp"
+  ],
+  "nombre": "Modiolus modiolus",
+  "alternativas": [
+   "Mejillón grande",
+   "Modiolo"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Mytilidae",
+  "cientifico": "Modiolus modiolus",
+  "pistas": [
+   "Bivalvo robusto, de concha hinchada y color pardo.",
+   "Forma agrupaciones en fondos rocosos fríos del Atlántico norte."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Mytilidae; un bivalvo marino.",
+   "Valvas de 10 a 15 cm, gruesas y convexas, pardas o violáceas; umbo por debajo del extremo anterior.",
+   "Fondos rocosos y de grava del Atlántico norte, desde el Ártico hasta el golfo de Vizcaya.",
+   "Se fija con filamentos a rocas y conchas y forma bancos; filtra plancton.",
+   "El mejillón común (Mytilus) es menor, más alargado y con el umbo terminal.",
+   "Sus bancos dan refugio a peces y otros invertebrados; crece muy despacio."
+  ]
+ },
+ {
+  "id": "glycymeris-glycymeris",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/glycymeris-glycymeris.webp"
+  ],
+  "nombre": "Glycymeris glycymeris",
+  "alternativas": [
+   "Almeja redonda"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Glycymerididae",
+  "cientifico": "Glycymeris glycymeris",
+  "pistas": [
+   "Valva gruesa y casi circular con costillas finas y color variable.",
+   "Vive en fondos de arena y grava; sus conchas vacías abundan en las playas."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Glycymerididae; un bivalvo marino.",
+   "Valvas de 4 a 6 cm, casi circulares, con costillas finas y dibujo de bandas pardas o rojizas.",
+   "Fondos de arena y grava del Atlántico nororiental y el Mediterráneo, cerca de la costa.",
+   "Filtrador; vive semienterrado y puede desplazarse lentamente con el pie.",
+   "Otras almejas redondas tienen costillas más gruesas o carecen de ellas.",
+   "Sus valvas fósiles y actuales son muy comunes en las playas."
+  ]
+ },
+ {
+  "id": "fabulina-fabula",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/fabulina-fabula-1.webp",
+   "img/fabulina-fabula-2.webp"
+  ],
+  "nombre": "Fabulina fabula",
+  "alternativas": [
+   "Tellina fabula",
+   "Almeja pequeña"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Tellinidae",
+  "cientifico": "Fabulina fabula",
+  "pistas": [
+   "Bivalvo fino y aplanado, de color rosado o blanco, típico de arena fina.",
+   "Tiene sifones largos y vive enterrado en la arena, donde filtra el agua."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Tellinidae; un bivalvo marino.",
+   "Valvas de 1,5 a 2 cm, finas, ovaladas y algo aplanadas, blancas o rosadas.",
+   "Arena fina de fondos someros del Atlántico nororiental y el Mediterráneo.",
+   "Filtrador; se entierra con sifones largos y ocupa las capas superficiales del sedimento.",
+   "Antes se llamaba Tellina fabula; hoy se incluye en el género Fabulina.",
+   "Es abundante y sirve de alimento a peces y aves limícolas."
+  ]
+ },
+ {
+  "id": "barnea-candida",
+  "tipo": "animal",
+  "categoria": "Moluscos",
+  "imagenes": [
+   "img/barnea-candida.webp"
+  ],
+  "nombre": "Barnea candida",
+  "alternativas": [
+   "Folas",
+   "Barrena blanca"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Bivalvia",
+  "orden": "Pholadidae",
+  "cientifico": "Barnea candida",
+  "pistas": [
+   "Bivalvo alargado y blanco que perfora rocas y maderas con el extremo de la concha.",
+   "Vive dentro de un agujero que él mismo excava en roca blanda o turba."
+  ],
+  "info": [
+   "Mollusca Bivalvia de la familia Pholadidae; un bivalvo perforador.",
+   "Valvas de 5 a 8 cm, alargadas y blancas, con la parte anterior cubierta de finas rugosidades.",
+   "Rocas blandas, margas y maderas sumergidas del Atlántico nororiental y el Mediterráneo.",
+   "Perfora la roca con movimientos de la concha; filtra agua y vive dentro del agujero.",
+   "El dátil de mar (Lithophaga) es más pequeño, pardo y vive en roca caliza; este es blanco y mayor.",
+   "Sus agujeros erosionan rocas costeras y maderas sumergidas."
+  ]
+ }
+]

@@ -188,3 +188,9 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **terebratula** (Fósiles, B): sigue pendiente. En Commons la categoría *Terebratula* solo tiene grabados antiguos y láminas de museo con texto; las dos fotos candidatas revisadas antes por terra llevaban monedas junto a la concha o muchos ejemplares. Concha fósil de braquiópodo, no vale dibujo ni lámina.
 - **otolitos-argyrosomus** (Fósiles, B): sigue pendiente. Las fotos disponibles son de otolitos sueltos sobre fondo de laboratorio, con regla o etiqueta, o de ejemplares diminutos donde no se reconocen los surcos. No hay toma limpia de la sagita de *Argyrosomus regius*.
 - Se descartaron por la misma regla: **bivalvos** (la única foto limpia mostraba moldes poco reconocibles), **turba** y **tonalita** (solo había paisajes o bloques sobre el suelo, con fondo). **Laterita** y **grauvaca** se recortaron hasta dejar solo la roca, sin cielo ni hierba, y sí entran.
+
+## Lote 6 — invertebrados (2026-12-09)
+
+- **pagurus-prideaux**: resuelta; sale de `lotes/pendientes-foto/Otros-artropodos.json` y entra en `lotes/0501-0600/Otros-artropodos.json` con dos fotos de Libby Keatley (CC BY, iNaturalist) en las que se ve el ermitaño dentro de su concha.
+- **liocarcinus-depurator**: resuelta y publicada como **polybius-depurator** (nombre actual; el antiguo queda como alternativa), con dos fotos CC BY de iNaturalist.
+- El pendiente `Otros-artropodos.json` queda vacío. No hay más pendientes de foto en Insectos, Moluscos ni Otros invertebrados.

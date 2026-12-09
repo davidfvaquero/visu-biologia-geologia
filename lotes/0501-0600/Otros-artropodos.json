@@ -1,32 +1,131 @@
 [
-  {
-    "id": "galathea-squamifera",
-    "tipo": "animal",
-    "imagenes": [
-      "img/galathea-squamifera-3.webp"
-    ],
-    "nombre": "Galathea squamifera",
-    "alternativas": [
-      "Sastre negro"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Decapoda",
-    "cientifico": "Galathea squamifera",
-    "pistas": [
-      "Crustáceo marino pardo con el cuerpo aplanado y el primer par de patas terminado en pinzas largas.",
-      "Se refugia bajo piedras; su rostro es triangular y tiene cuatro espinas a cada lado."
-    ],
-    "info": [
-      "Crustáceo decápodo anomuro de la familia Galatheidae.",
-      "Cuerpo aplanado, pardo verdoso; rostro triangular y pinzas largas y bien desarrolladas.",
-      "Costas rocosas del Atlántico nororiental y Mediterráneo; se esconde bajo piedras y en grietas.",
-      "Se alimenta de detritos y carroña; las hembras transportan los huevos.",
-      "A diferencia de Galathea strigosa, carece de las llamativas bandas azules de esa especie.",
-      "Puede desplazarse hacia atrás impulsándose con el abdomen."
-    ],
-    "categoria": "Otros artrópodos"
-  }
+ {
+  "id": "galathea-squamifera",
+  "tipo": "animal",
+  "imagenes": [
+   "img/galathea-squamifera-3.webp"
+  ],
+  "nombre": "Galathea squamifera",
+  "alternativas": [
+   "Sastre negro"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Malacostraca",
+  "orden": "Decapoda",
+  "cientifico": "Galathea squamifera",
+  "pistas": [
+   "Crustáceo marino pardo con el cuerpo aplanado y el primer par de patas terminado en pinzas largas.",
+   "Se refugia bajo piedras; su rostro es triangular y tiene cuatro espinas a cada lado."
+  ],
+  "info": [
+   "Crustáceo decápodo anomuro de la familia Galatheidae.",
+   "Cuerpo aplanado, pardo verdoso; rostro triangular y pinzas largas y bien desarrolladas.",
+   "Costas rocosas del Atlántico nororiental y Mediterráneo; se esconde bajo piedras y en grietas.",
+   "Se alimenta de detritos y carroña; las hembras transportan los huevos.",
+   "A diferencia de Galathea strigosa, carece de las llamativas bandas azules de esa especie.",
+   "Puede desplazarse hacia atrás impulsándose con el abdomen."
+  ],
+  "categoria": "Otros artrópodos"
+ },
+ {
+  "id": "pagurus-prideaux",
+  "tipo": "animal",
+  "categoria": "Otros artrópodos",
+  "imagenes": [
+   "img/pagurus-prideaux-1.webp",
+   "img/pagurus-prideaux-2.webp"
+  ],
+  "nombre": "Pagurus prideaux",
+  "alternativas": [
+   "Ermitaño de Prideaux",
+   "Cangrejo ermitaño de fondo"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Malacostraca",
+  "orden": "Decapoda",
+  "cientifico": "Pagurus prideaux",
+  "pistas": [
+   "Crustáceo de abdomen blando que se refugia en una concha de caracol vacía.",
+   "Suele llevar encima un animal de tentáculos urticantes que lo protege."
+  ],
+  "info": [
+   "Crustacea Decapoda de la familia Paguridae; un cangrejo ermitaño.",
+   "Escudo cefalotorácico de hasta 14 mm y cuerpo total de unos 6 cm; pinzas desiguales y abdomen retorcido.",
+   "Fondos de arena, grava y fango con conchas, desde la orilla hasta unos 400 m; Atlántico y Mediterráneo.",
+   "Carroñero y detritívoro; ocupa conchas de gasterópodos que cambia al crecer.",
+   "El ermitaño común (Pagurus bernhardus) es mayor y no suele llevar anémona sobre la concha.",
+   "Vive asociado a la anémona manto (Anemonia viridis), que se instala sobre su concha."
+  ]
+ },
+ {
+  "id": "polybius-depurator",
+  "tipo": "animal",
+  "categoria": "Otros artrópodos",
+  "imagenes": [
+   "img/polybius-depurator-1.webp",
+   "img/polybius-depurator-2.webp"
+  ],
+  "nombre": "Polybius depurator",
+  "alternativas": [
+   "Nécora azul",
+   "Cangrejo nadador azul",
+   "Liocarcinus depurator"
+  ],
+  "prioridad": "C",
+  "comunidades": [],
+  "reino": "Animalia",
+  "grupo": "Malacostraca",
+  "orden": "Decapoda",
+  "cientifico": "Polybius depurator",
+  "pistas": [
+   "Crustáceo de caparazón ancho, con el último par de patas aplanado como remo.",
+   "Nada con soltura y se entierra en la arena al sentirse amenazado."
+  ],
+  "info": [
+   "Crustacea Decapoda de la familia Polybiidae; un cangrejo nadador.",
+   "Caparazón de 3 a 4 cm, más ancho que largo y algo azulado; último par de patas aplanado en forma de remo.",
+   "Fondos arenosos y fangosos del Atlántico nororiental y el Mediterráneo, hasta unos 100 m.",
+   "Depredador y carroñero de moluscos y pequeños crustáceos; se entierra con rapidez.",
+   "Antes se llamaba Liocarcinus depurator; hoy se sitúa en el género Polybius.",
+   "Es una captura habitual en pesquerías costeras y en la pesca de arrastre."
+  ]
+ },
+ {
+  "id": "ixodes-ricinus",
+  "tipo": "animal",
+  "categoria": "Otros artrópodos",
+  "imagenes": [
+   "img/ixodes-ricinus-1.webp",
+   "img/ixodes-ricinus-2.webp"
+  ],
+  "nombre": "Ixodes ricinus",
+  "alternativas": [
+   "Garrapata común",
+   "Garrapata de los bosques"
+  ],
+  "prioridad": "B",
+  "comunidades": [
+   "Galicia"
+  ],
+  "reino": "Animalia",
+  "grupo": "Arachnida",
+  "orden": "Ixodida",
+  "cientifico": "Ixodes ricinus",
+  "pistas": [
+   "Arácnido parásito de cuerpo ovalado que se hincha al chupar sangre.",
+   "Se sube a la vegetación y espera a que pase un animal o una persona para engancharse."
+  ],
+  "info": [
+   "Arachnida Ixodida de la familia Ixodidae; una garrapata dura.",
+   "Hembra de 3 a 4 mm sin alimentar y hasta 11 mm hinchada; cuerpo oval, sin segmentos, con cuatro pares de patas.",
+   "Bosques y pastos húmedos de Europa; en España sobre todo en el norte y zonas de montaña.",
+   "Parásito hematófago con tres hospedadores en su ciclo; puede transmitir la bacteria de la enfermedad de Lyme.",
+   "El cuerpo blando y el escudo dorsal la distinguen de otros ácaros; la garrapata del perro es otra especie.",
+   "Sus picaduras pueden transmitir borreliosis y otras enfermedades; conviene revisarse tras el campo."
+  ]
+ }
 ]
