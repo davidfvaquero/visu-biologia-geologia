@@ -5146,5 +5146,29 @@
     "licencia": "CC BY-SA 2.5",
     "enlace": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Galathea_squamifera.jpg"
+  },
+  "elastina": {
+    "autor": "Howard Vindin",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:STD_190219_SWITCH_Tissue_2_93x_CMLE_20SNR_50IT_Elastin.png",
+    "url": "https://commons.wikimedia.org/wiki/File:STD_190219_SWITCH_Tissue_2_93x_CMLE_20SNR_50IT_Elastin.png"
+  },
+  "klebsiella-pneumoniae-1": {
+    "autor": "Ajay Kumar Chaurasiya",
+    "licencia": "CC0 1.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Mucoid_lactose-fermenting_(MLF)_colonies_of_Klebsiella_pneumoniae_on_MacConkey_agar.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mucoid_lactose-fermenting_(MLF)_colonies_of_Klebsiella_pneumoniae_on_MacConkey_agar.jpg"
+  },
+  "reticulo-endoplasmatico-rugoso-1": {
+    "autor": "Louisa Howard",
+    "licencia": "dominio publico",
+    "enlace": "https://commons.wikimedia.org/wiki/File:A_red_blood_cell_in_a_capillary,_pancreatic_tissue_-_TEM.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_red_blood_cell_in_a_capillary,_pancreatic_tissue_-_TEM.jpg"
+  },
+  "serratia-marcescens-1": {
+    "autor": "CDC (Public Health Image Library)",
+    "licencia": "dominio publico",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg"
   }
 }

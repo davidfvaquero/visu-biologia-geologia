@@ -172,3 +172,12 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 ## Lote 6 — plantas
 
 - **fumaria-officinalis** (`lotes/pendientes-foto/Plantas.json`): pendiente de fotografías limpias donde sean visibles los rasgos diagnósticos; las candidatas examinadas tienen manos, sujeto pequeño, fondo con objetos o no muestran rasgos suficientes para confirmar la especie. No entra en el lote. Ficha: [Herbario UPNA](https://www.unavarra.es/herbario/htm/Fuma_offi.htm); taxonomía y distribución: [GBIF](https://www.gbif.org/species/5334217).
+
+## Lote 6 — histología y microorganismos
+
+- **plasmodesmos**: en Commons solo hay esquemas y dibujos, y fotos por ocular de epidermis de cebolla con aberración cromática en las que no se distinguen los plasmodesmos (estructura ultraestructural). Sin micrografía electrónica limpia, no entra.
+- **aparato-de** (aparato de Golgi): las candidatas son figuras de libro con rótulos y flechas, dibujos, o fotos tomadas por el ocular con viñeta y desenfocadas. Ninguna micrografía limpia; no entra.
+- **placa-motora**: solo ilustraciones 3D y figuras rotuladas (OpenStax y similares) y preparados patológicos; no aparece una micrografía histológica limpia de la unión neuromuscular.
+- **botón-gustativo**: las micrografías ópticas halladas llevan marca de agua y muestran sobre todo músculo de la lengua, y la única microscopía electrónica disponible es de una papila circunvalada con barra de escala de 100 µm, que no muestra los botones gustativos. No entra.
+- **polirribosoma**: no se localizó una micrografía electrónica limpia de al menos 700 px; las candidatas son esquemas o figuras rotuladas.
+- **desmosomas**: sigue pendiente; las únicas micrografías individuales localizadas en Commons son de 640×480, por debajo del mínimo de 700 px.

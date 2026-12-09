@@ -59,5 +59,69 @@
       "La matriz produce las células queratinizadas del pelo.",
       "En la piel con pelo de los mamíferos."
     ]
+  },
+  {
+    "id": "reticulo-endoplasmatico-rugoso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/reticulo-endoplasmatico-rugoso-1.webp"
+    ],
+    "nombre": "Retículo endoplasmático rugoso",
+    "alternativas": [
+      "RER",
+      "Retículo rugoso",
+      "Retículo endoplásmico rugoso"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Célula",
+    "orden": "Orgánulos",
+    "pistas": [
+      "Orgánulo de membranas apiladas con gránulos; solo se ve al microscopio electrónico.",
+      "Fabrica proteínas que viajan en vesículas hacia el aparato de Golgi."
+    ],
+    "info": [
+      "Orgánulo membranoso de la célula eucariota: retículo endoplasmático rugoso.",
+      "Microscopía electrónica de transmisión de una sección fina de páncreas; aumento no indicado en el original.",
+      "Cisternas apiladas y paralelas con ribosomas adheridos a la cara externa.",
+      "El retículo liso carece de ribosomas y se ocupa de lípidos y detoxificación.",
+      "Sintetiza y pliega proteínas destinadas al Golgi, a la membrana o al exterior celular.",
+      "Muy abundante en células acinares del páncreas, hepatocitos y neuronas."
+    ]
+  },
+  {
+    "id": "elastina",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/elastina.webp"
+    ],
+    "nombre": "Elastina",
+    "alternativas": [
+      "Fibras elásticas"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Fibras elásticas",
+    "pistas": [
+      "Proteína fibrosa que se estira y recupera su forma; abunda en pleura y paredes de arterias.",
+      "Forma una red ondulada y ramificada entre el colágeno, con aspecto de muelle."
+    ],
+    "info": [
+      "Proteína fibrilar del tejido conectivo: componente principal de las fibras elásticas.",
+      "Microscopía multifotón de fluorescencia (láser de 770 nm); fibras marcadas en verde.",
+      "Fibras gruesas, onduladas y ramificadas que se entrecruzan formando una red laxa.",
+      "El colágeno forma haces rectos y estriados; estas fibras son más finas y deformables.",
+      "Confieren elasticidad: devuelven la forma al tejido después de estirarlo.",
+      "En pleura y pulmón, paredes de arterias, piel y ligamentos."
+    ]
   }
 ]

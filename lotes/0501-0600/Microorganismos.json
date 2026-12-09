@@ -32,5 +32,66 @@
       "Se multiplica dentro de células vegetales.",
       "Infecta plantas como el tabaco; se transmite por contacto mecánico."
     ]
+  },
+  {
+    "id": "klebsiella-pneumoniae",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/klebsiella-pneumoniae-1.webp"
+    ],
+    "nombre": "Klebsiella pneumoniae",
+    "alternativas": [
+      "K. pneumoniae",
+      "Bacilo de Friedländer"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Klebsiella pneumoniae",
+    "pistas": [
+      "Bastón inmóvil rodeado de una envoltura pegajosa; en placa forma gotas brillantes y mucosas.",
+      "Crece en hospitales y causa infecciones respiratorias; fermenta la lactosa en agar MacConkey."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo, familia Enterobacteriaceae (orden Enterobacterales).",
+      "Cultivo en placa de agar MacConkey; vista macroscópica, sin aumento.",
+      "Colonias grandes, brillantes y mucosas, rosadas por fermentar la lactosa.",
+      "Escherichia coli es móvil y sus colonias no son tan mucosas; Salmonella no fermenta la lactosa.",
+      "La envoltura dificulta la fagocitosis; causa neumonía e infecciones hospitalarias.",
+      "Comensal del intestino humano; en hospitales pasa por manos y material sanitario."
+    ]
+  },
+  {
+    "id": "serratia-marcescens",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/serratia-marcescens-1.webp"
+    ],
+    "nombre": "Serratia marcescens",
+    "alternativas": [
+      "S. marcescens"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Serratia marcescens",
+    "pistas": [
+      "Bastón que forma colonias rojizas sobre placa; el color se lo da un pigmento.",
+      "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo, familia Enterobacteriaceae (orden Enterobacterales).",
+      "Cultivo en placa de agar XLD; vista macroscópica, sin aumento.",
+      "Colonias pequeñas y rosadas-rojizas por el pigmento prodigiosina, que muchas cepas pierden.",
+      "Klebsiella y E. coli fermentan la lactosa y no producen ese pigmento rojo.",
+      "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
+      "En agua, suelo y superficies húmedas; también en el intestino humano."
+    ]
   }
 ]
