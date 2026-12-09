@@ -221,7 +221,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Lentibulariaceae",
+    "orden": "Lamiales",
     "cientifico": "Pinguicula grandiflora",
     "pistas": [
       "Roseta de hojas carnosas, verde amarillento y brillantes, pegadas al sustrato húmedo.",
@@ -254,7 +254,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Pteridofitas",
-    "orden": "Ophioglossaceae",
+    "orden": "Ophioglossales",
     "cientifico": "Ophioglossum vulgatum",
     "pistas": [
       "Helecho diminuto con una sola hoja entera y ovalada y una espiga delgada que sale de su base.",
@@ -288,7 +288,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Pteridofitas",
-    "orden": "Aspleniaceae",
+    "orden": "Polypodiales",
     "cientifico": "Asplenium scolopendrium",
     "pistas": [
       "Planta de frondes enteras, largas y acintadas, con la base en forma de corazón.",
@@ -321,7 +321,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Bryophyta",
-    "orden": "Polytrichaceae",
+    "orden": "Polytrichales",
     "cientifico": "Polytrichum juniperinum",
     "pistas": [
       "Planta de tallos erectos que forma céspedes densos, con hojas rematadas por una punta rojiza.",
@@ -354,7 +354,7 @@
     ],
     "reino": "Chromista",
     "grupo": "Algas pardas",
-    "orden": "Sargassaceae",
+    "orden": "Fucales",
     "cientifico": "Bifurcaria bifurcata",
     "pistas": [
       "Alga parda de ejes cilíndricos que se dividen en dos por igual, como una horquilla repetida.",
@@ -387,7 +387,7 @@
     ],
     "reino": "Chromista",
     "grupo": "Algas pardas",
-    "orden": "Dictyotaceae",
+    "orden": "Dictyotales",
     "cientifico": "Padina pavonica",
     "pistas": [
       "Alga en forma de abanico abierto, con bandas concéntricas claras y oscuras y el borde rizado.",
