@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": [
-      "img/aegypius-monachus-3.webp",
-      "img/aegypius-monachus-4.webp"
+      "img/aegypius-monachus-3.webp"
     ],
     "nombre": "Aegypius monachus",
     "alternativas": [

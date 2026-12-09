@@ -539,12 +539,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-31,_DD_14.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-31,_DD_14.jpg"
   },
-  "bifurcaria-bifurcata-2": {
-    "autor": "Diego Delso",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2022-07-28,_DD_10.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Alga_parda_(Bifurcaria_bifurcata),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2022-07-28,_DD_10.jpg"
-  },
   "bifurcaria-bifurcata-3": {
     "autor": "rosier",
     "licencia": "CC BY-SA 4.0",
@@ -707,12 +701,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_Sweden.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_Sweden.jpg"
   },
-  "caloplaca-marina-3": {
-    "autor": "Rosser1954",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg"
-  },
   "canis-lupus": {
     "autor": "Bernard Landgraf",
     "licencia": "CC BY-SA 3.0",
@@ -754,13 +742,6 @@
     "licencia": "CC-BY",
     "enlace": "https://www.inaturalist.org/photos/686775498",
     "url": "https://www.inaturalist.org/photos/686775498",
-    "titulo_origen": null
-  },
-  "capros-aper-2": {
-    "autor": "zebedeugalinha",
-    "licencia": "CC-BY",
-    "enlace": "https://www.inaturalist.org/photos/628195328",
-    "url": "https://www.inaturalist.org/photos/628195328",
     "titulo_origen": null
   },
   "carabus-galicianus-1": {
@@ -1117,12 +1098,6 @@
     "enlace": "https://www.inaturalist.org/observations/415932180",
     "url": "https://www.inaturalist.org/observations/415932180"
   },
-  "clibanarius-erythropus-2": {
-    "autor": "petitcrabe",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/411246493",
-    "url": "https://www.inaturalist.org/observations/411246493"
-  },
   "clostridium-tetani-1": {
     "autor": "CDC/Dr. Lillian V. Holdeman",
     "licencia": "Public Domain",
@@ -1212,12 +1187,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Chondrite_H5.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Chondrite_H5.JPG"
-  },
-  "conjugacion-de-escherichia-coli-1": {
-    "autor": "Eric Erbe, Christopher Pooley (USDA ARS EMU)",
-    "licencia": "Dominio publico",
-    "enlace": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg"
   },
   "conos-y-bastones-1": {
     "autor": "Librepath",
@@ -1344,12 +1313,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/418509042",
     "url": "https://www.inaturalist.org/observations/418509042"
-  },
-  "crassostrea-gigas-1": {
-    "autor": "daniel75179",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/419325793",
-    "url": "https://www.inaturalist.org/observations/419325793"
   },
   "crassostrea-gigas-2": {
     "autor": "michaelbomford",
@@ -1648,12 +1611,6 @@
     "url": "https://www.inaturalist.org/observations/129405558"
   },
   "ensis-ensis-1": {
-    "autor": "Rui Ribeiro",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/415185597",
-    "url": "https://www.inaturalist.org/observations/415185597"
-  },
-  "ensis-ensis-2": {
     "autor": "Rui Ribeiro",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/415185597",
@@ -1971,12 +1928,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg"
   },
-  "foliculo-piloso-1": {
-    "autor": "Mikael Häggström",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_a_hair_follicle_at_two_levels.jpg"
-  },
   "fomes-fomentarius-1": {
     "autor": "George Chernilevsky",
     "licencia": "Public domain",
@@ -1988,12 +1939,6 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg"
-  },
-  "formica-rufa-1": {
-    "autor": "EstebanMH",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/415286119",
-    "url": "https://www.inaturalist.org/observations/415286119"
   },
   "formica-rufa-2": {
     "autor": "Joss Carr",
@@ -2048,13 +1993,6 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Galemys_pyrenaicus_01_by-dpc.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Galemys_pyrenaicus_01_by-dpc.jpg",
-    "titulo_origen": null
-  },
-  "galemys-pyrenaicus-2": {
-    "autor": "David Perez",
-    "licencia": "CC BY 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Galemys_pyrenaicus_03_by-dpc.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Galemys_pyrenaicus_03_by-dpc.jpg",
     "titulo_origen": null
   },
   "galena-argentifera-1": {
@@ -2585,12 +2523,6 @@
     "enlace": "https://www.inaturalist.org/observations/163708997",
     "url": "https://www.inaturalist.org/observations/163708997"
   },
-  "leucosolenia-botryoides-2": {
-    "autor": "Bernard Picton",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/109236335",
-    "url": "https://www.inaturalist.org/observations/109236335"
-  },
   "linaria-triornithophora-1": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
@@ -2602,12 +2534,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/373297234",
     "url": "https://www.inaturalist.org/observations/373297234"
-  },
-  "liocarcinus-holsatus-1": {
-    "autor": "Jenni Ly",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/405188333",
-    "url": "https://www.inaturalist.org/observations/405188333"
   },
   "liocarcinus-holsatus-2": {
     "autor": "Japie87",
@@ -3109,12 +3035,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg"
   },
-  "nucleo-celular-1": {
-    "autor": "DrBib",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg"
-  },
   "oedipoda-caerulescens-1": {
     "autor": "kostaszontanos",
     "licencia": "CC BY",
@@ -3253,12 +3173,6 @@
     "enlace": "https://www.inaturalist.org/observations/418819027",
     "url": "https://www.inaturalist.org/observations/418819027"
   },
-  "ostrea-edulis-4": {
-    "autor": "Kostas Zontanos",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/416507920",
-    "url": "https://www.inaturalist.org/observations/416507920"
-  },
   "pachygrapsus-marmoratus-1": {
     "autor": "npdoty",
     "licencia": "CC BY",
@@ -3300,18 +3214,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/163950688",
     "url": "https://www.inaturalist.org/observations/163950688"
-  },
-  "pagurus-prideaux-1": {
-    "autor": "Rebekah Bajkó",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/361772911",
-    "url": "https://www.inaturalist.org/observations/361772911"
-  },
-  "pagurus-prideaux-2": {
-    "autor": "Rory Wilson",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/332902431",
-    "url": "https://www.inaturalist.org/observations/332902431"
   },
   "papilio-machaon": {
     "autor": "Fyodor Pudovikov",
@@ -3373,23 +3275,11 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Patella_pellucida.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Patella_pellucida.jpg"
   },
-  "pecten-maximus-1": {
-    "autor": "lmw579",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/413589548",
-    "url": "https://www.inaturalist.org/observations/413589548"
-  },
   "pecten-maximus-2": {
     "autor": "Rui Ribeiro",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/409634602",
     "url": "https://www.inaturalist.org/observations/409634602"
-  },
-  "pecten-maximus-3": {
-    "autor": "Rui Ribeiro",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/414955361",
-    "url": "https://www.inaturalist.org/observations/414955361"
   },
   "pecten-maximus-4": {
     "autor": "Rui Ribeiro",
@@ -3498,12 +3388,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Piedra_caballera_serrota.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Piedra_caballera_serrota.jpg"
-  },
-  "pieris-brassicae-1": {
-    "autor": "osianshirley",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/419392325",
-    "url": "https://www.inaturalist.org/observations/419392325"
   },
   "pieris-brassicae-2": {
     "autor": "luis2",
@@ -4191,12 +4075,6 @@
     "enlace": "https://www.inaturalist.org/observations/27369598",
     "url": "https://www.inaturalist.org/observations/27369598"
   },
-  "sycon-ciliatum-1": {
-    "autor": "Rebekah Bajkó",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/381745104",
-    "url": "https://www.inaturalist.org/observations/381745104"
-  },
   "sycon-ciliatum-2": {
     "autor": "Vsevolod Rudyi",
     "licencia": "CC BY",
@@ -4268,12 +4146,6 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989335717).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Hyaline_Cartilage_(26989335717).jpg"
-  },
-  "tejido-conectivo-laxo-1": {
-    "autor": "Berkshire Community College Bioscience Image Library",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649122).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Loose_Aerolar_(41743649122).jpg"
   },
   "tejido-pancreatico-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
@@ -4508,12 +4380,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Avefr%C3%ADa_(Vanellus_vanellus).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Avefr%C3%ADa_(Vanellus_vanellus).jpg"
-  },
-  "vanessa-atalanta-1": {
-    "autor": "Mary G",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/419299850",
-    "url": "https://www.inaturalist.org/observations/419299850"
   },
   "vanessa-atalanta-2": {
     "autor": "John Hibbard",
@@ -4761,12 +4627,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cerussite_-_Nakhlak_mine,_Anarak,_Esfahan,_Iran.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cerussite_-_Nakhlak_mine,_Anarak,_Esfahan,_Iran.jpg"
   },
-  "cerusita-2": {
-    "autor": "Slashme",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Cerussit_38862_2.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Cerussit_38862_2.jpg"
-  },
   "aplita-1": {
     "autor": "Kevin M. Gill",
     "licencia": "CC BY 4.0",
@@ -4778,12 +4638,6 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ferruginous_quartz-pebble_conglomerate_(derived_from_boulder_in_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_30.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ferruginous_quartz-pebble_conglomerate_(derived_from_boulder_in_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_30.jpg"
-  },
-  "lutita-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Intensely-burrowed_shale_(Pottsville_Group,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_4_(36593089334).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Intensely-burrowed_shale_(Pottsville_Group,_Middle_Pennsylvanian;_Rock_Cut,_Muskingum_County,_Ohio,_USA)_4_(36593089334).jpg"
   },
   "ignimbrita-1": {
     "autor": "Raflinoer32",
@@ -4802,24 +4656,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:MRGS_369_-_trachyt.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:MRGS_369_-_trachyt.jpg"
-  },
-  "terebratula-1": {
-    "autor": "Wilson44691",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Terebratula_maugerii_Boni,_1933.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Terebratula_maugerii_Boni,_1933.JPG"
-  },
-  "otolitos-1": {
-    "autor": "Gunther Tschuch",
-    "licencia": "CC BY-SA 2.5",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius_Otolith.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Argyrosomus_regius_Otolith.jpg"
-  },
-  "crinoides-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Comatula_pinnata_(fossil_crinoid)_Solnhofen_Limestone.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Comatula_pinnata_(fossil_crinoid)_Solnhofen_Limestone.jpg"
   },
   "corales-rugosos-1": {
     "autor": "James St. John",
@@ -4916,12 +4752,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/652946352",
     "url": "https://www.inaturalist.org/photos/652946352"
-  },
-  "aegypius-monachus-4": {
-    "autor": "egorbirder",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/137313284",
-    "url": "https://www.inaturalist.org/photos/137313284"
   },
   "alectoris-rufa-3": {
     "autor": "Jerry Lanfear",
@@ -5042,13 +4872,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_mediterraneus_160062018.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Gaidropsarus_mediterraneus_160062018.jpg",
     "titulo_origen": "File:Gaidropsarus mediterraneus 160062018.jpg"
-  },
-  "iberolacerta-monticola-1": {
-    "autor": "chema_montero",
-    "licencia": "CC-BY",
-    "enlace": "https://www.inaturalist.org/photos/725045102",
-    "url": "https://www.inaturalist.org/photos/725045102",
-    "titulo_origen": null
   },
   "iberolacerta-monticola-2": {
     "autor": "chema_montero",

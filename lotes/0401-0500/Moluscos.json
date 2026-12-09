@@ -3,8 +3,7 @@
     "id": "ostrea-edulis",
     "tipo": "animal",
     "imagenes": [
-      "img/ostrea-edulis-1.webp",
-      "img/ostrea-edulis-4.webp"
+      "img/ostrea-edulis-1.webp"
     ],
     "nombre": "Ostrea edulis",
     "alternativas": [
@@ -63,42 +62,9 @@
     ]
   },
   {
-    "id": "pecten-maximus",
-    "tipo": "animal",
-    "imagenes": [
-      "img/pecten-maximus-1.webp",
-      "img/pecten-maximus-3.webp"
-    ],
-    "nombre": "Pecten maximus",
-    "alternativas": [
-      "Vieira",
-      "Zamburiña grande",
-      "Concha de peregrino"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Pectinoida",
-    "cientifico": "Pecten maximus",
-    "pistas": [
-      "Molusco en forma de abanico, de colores vivos y radios marcados, que nada abriendo y cerrando sus valvas.",
-      "Habita sobre fondos arenosos y fangosos del Atlántico nororiental y es objeto de pesquería."
-    ],
-    "info": [
-      "Molusco bivalvo de la familia Pectinidae, conocida como vieira o zamburiña grande.",
-      "Concha abaniculada de hasta 15 cm, con radios marcados y colores variables: marrón, naranja, rosa o blanco.",
-      "Fondos arenosos y fangosos someros del Atlántico nororiental, desde Noruega hasta Senegal.",
-      "Puede nadar brevemente chasqueando las valvas para expulsar agua y huir de depredadores.",
-      "Más grande que la zamburiña común, con radios fuertes y oreletas desiguales.",
-      "Pesquería importante, especialmente en las rías gallegas; se consume al natural o en conserva."
-    ]
-  },
-  {
     "id": "crassostrea-gigas",
     "tipo": "animal",
     "imagenes": [
-      "img/crassostrea-gigas-1.webp",
       "img/crassostrea-gigas-2.webp"
     ],
     "nombre": "Magallana gigas",
@@ -162,8 +128,7 @@
     "id": "ensis-ensis",
     "tipo": "animal",
     "imagenes": [
-      "img/ensis-ensis-1.webp",
-      "img/ensis-ensis-2.webp"
+      "img/ensis-ensis-1.webp"
     ],
     "nombre": "Ensis ensis",
     "alternativas": [

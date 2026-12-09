@@ -1,0 +1,103 @@
+[
+  {
+    "id": "lutita",
+    "tipo": "roca",
+    "imagenes": [],
+    "nombre": "Lutita",
+    "alternativas": [
+      "Lodolita",
+      "Roca lutítica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca oscura de grano tan fino que no se ven los granos, que se parte en láminas.",
+      "Sedimento de barro y limo compactado en lagos y llanuras de inundación."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica de grano muy fino (pelita).",
+      "Arcillas y limos, con cuarzo fino, micas y a menudo materia orgánica.",
+      "Textura clástica microcristalina, laminada y fácil de exfoliar en lajas.",
+      "La pizarra es su equivalente metamórfico: más dura, brillante y con foliación.",
+      "Decantación lenta en aguas tranquilas, seguida de compactación y deshidratación.",
+      "Materia prima de ladrillos y tejas; cuencas continentales de Teruel, Cuenca y Calatayud."
+    ]
+  },
+  {
+    "id": "terebratula",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Terebratula",
+    "alternativas": [
+      "Terebrátula",
+      "Braquiópodo terebratúlido"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Andalucía"
+    ],
+    "pistas": [
+      "Concha de dos valvas desiguales, lisa y redondeada, con un pequeño orificio en el extremo.",
+      "Invertebrado marino fijado al fondo por un pedúnculo; abunda en rocas mesozoicas y terciarias."
+    ],
+    "info": [
+      "Braquiópodo articulado del orden Terebratulida, familia Terebratulidae.",
+      "Mesozoico y Cenozoico; la especie de la foto es del Mioceno superior de Córdoba.",
+      "Concha bivalva con valvas desiguales, contorno redondeado y a veces costillas finas.",
+      "En los bivalvos el plano de simetría separa las valvas; aquí las atraviesa y hay pedúnculo.",
+      "Vivía fijada al sustrato en mares someros y templados, filtrando alimento con el lofóforo.",
+      "Fósil útil para datar y reconstruir ambientes marinos del Jurásico al Neógeno."
+    ]
+  },
+  {
+    "id": "otolitos-argyrosomus",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Otolitos de Argyrosomus regius",
+    "alternativas": [
+      "Otolito de corvina",
+      "Sagita de corvina"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Piezas calcáreas duras y brillantes, con surcos y un borde dentado, sacadas del oído de un pez.",
+      "Se usan para identificar especies y calcular la edad de peces actuales y fósiles."
+    ],
+    "info": [
+      "Estructuras de carbonato cálcico (aragonito) del oído interno de peces teleósteos.",
+      "Actuales; la especie vive en el Atlántico oriental y el Mediterráneo.",
+      "Pieza gruesa con un surco central, rostro y borde festoneado; las sagitas son las mayores.",
+      "No es un hueso ni una concha: no tiene células y crece por capas diarias y anuales.",
+      "Se forma por precipitación de carbonato en el laberinto del oído, junto al cerebro.",
+      "Permiten leer la edad del pez y reconocer especies en yacimientos y en arqueología."
+    ]
+  },
+  {
+    "id": "crinoides",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Crinoides",
+    "alternativas": [
+      "Crinoideos",
+      "Lirios de mar fósiles"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil con forma de flor o de cáliz con brazos finos, sobre una placa de caliza.",
+      "Equinodermo filtrador que parece una planta y vive fijo al fondo marino."
+    ],
+    "info": [
+      "Equinodermos de la clase Crinoidea (lirios de mar).",
+      "Paleozoico y Mesozoico; el ejemplar de la foto es del Jurásico superior de Solnhofen.",
+      "Cáliz con brazos pinnados y, en las formas pedunculadas, un tallo de placas calcáreas.",
+      "Los briozoos y las algas no tienen placas ni simetría pentarradial; los crinoides sí.",
+      "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
+      "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
+    ]
+  }
+]

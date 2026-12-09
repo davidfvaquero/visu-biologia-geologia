@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Peces",
     "imagenes": [
-      "img/capros-aper-1.webp",
-      "img/capros-aper-2.webp"
+      "img/capros-aper-1.webp"
     ],
     "nombre": "Capros aper",
     "alternativas": [

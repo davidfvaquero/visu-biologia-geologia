@@ -3,8 +3,7 @@
     "id": "leucosolenia-botryoides",
     "tipo": "animal",
     "imagenes": [
-      "img/leucosolenia-botryoides-1.webp",
-      "img/leucosolenia-botryoides-2.webp"
+      "img/leucosolenia-botryoides-1.webp"
     ],
     "nombre": "Leucosolenia botryoides",
     "alternativas": [
@@ -35,7 +34,6 @@
     "id": "sycon-ciliatum",
     "tipo": "animal",
     "imagenes": [
-      "img/sycon-ciliatum-1.webp",
       "img/sycon-ciliatum-2.webp"
     ],
     "nombre": "Sycon ciliatum",

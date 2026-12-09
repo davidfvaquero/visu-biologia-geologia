@@ -83,5 +83,33 @@
       "Se distingue de otros cangrejos araña por su tamaño menor y sus patas extremadamente largas y finas.",
       "No es peligroso para el ser humano; su camuflaje lo hace difícil de ver entre las algas."
     ]
+  },
+  {
+    "id": "pagurus-prideaux",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Pagurus prideaux",
+    "alternativas": [
+      "Ermitaño de Prideaux",
+      "Cangrejo ermitaño de fondo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Pagurus prideaux",
+    "pistas": [
+      "Crustáceo de cuerpo blando que protege su abdomen dentro de una concha de caracol vacía.",
+      "A menudo comparte la concha con una anémona que lo defiende con sus tentáculos urticantes."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Paguridae, conocido como ermitaño de Prideaux.",
+      "Escudo cefalotórax de hasta 14 mm y cuerpo total de hasta 6 cm, rojizo-pardo, con pinzas desiguales y abdomen retorcido dentro de una concha de gasterópodo.",
+      "Fondos de arena, grava y lodo con conchas, desde la bajamar hasta unos 400 m de profundidad.",
+      "Detritívoro y carroñero que se alimenta de pequeños invertebrados y restos orgánicos del fondo.",
+      "Se diferencia del ermitaño común por ser más pequeño y por vivir asociado frecuentemente con la anémona manto.",
+      "Vive asociado a la anémona manto, que cubre su concha y lo defiende con sus tentáculos urticantes."
+    ]
   }
 ]

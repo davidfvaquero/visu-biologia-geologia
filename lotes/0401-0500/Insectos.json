@@ -3,7 +3,6 @@
     "id": "formica-rufa",
     "tipo": "animal",
     "imagenes": [
-      "img/formica-rufa-1.webp",
       "img/formica-rufa-2.webp"
     ],
     "nombre": "Formica rufa",
@@ -35,7 +34,6 @@
     "id": "vanessa-atalanta",
     "tipo": "animal",
     "imagenes": [
-      "img/vanessa-atalanta-1.webp",
       "img/vanessa-atalanta-2.webp"
     ],
     "nombre": "Vanessa atalanta",
@@ -130,7 +128,6 @@
     "id": "pieris-brassicae",
     "tipo": "animal",
     "imagenes": [
-      "img/pieris-brassicae-1.webp",
       "img/pieris-brassicae-3.webp"
     ],
     "nombre": "Pieris brassicae",

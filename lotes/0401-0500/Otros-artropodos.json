@@ -1,35 +1,15 @@
 [
   {
-    "id": "pagurus-prideaux",
-    "tipo": "animal",
-    "imagenes": ["img/pagurus-prideaux-1.webp", "img/pagurus-prideaux-2.webp"],
-    "nombre": "Pagurus prideaux",
-    "alternativas": ["Ermitaño de Prideaux", "Cangrejo ermitaño de fondo"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Decapoda",
-    "cientifico": "Pagurus prideaux",
-    "pistas": [
-      "Crustáceo de cuerpo blando que protege su abdomen dentro de una concha de caracol vacía.",
-      "A menudo comparte la concha con una anémona que lo defiende con sus tentáculos urticantes."
-    ],
-    "info": [
-      "Crustáceo decápodo de la familia Paguridae, conocido como ermitaño de Prideaux.",
-      "Escudo cefalotórax de hasta 14 mm y cuerpo total de hasta 6 cm, rojizo-pardo, con pinzas desiguales y abdomen retorcido dentro de una concha de gasterópodo.",
-      "Fondos de arena, grava y lodo con conchas, desde la bajamar hasta unos 400 m de profundidad.",
-      "Detritívoro y carroñero que se alimenta de pequeños invertebrados y restos orgánicos del fondo.",
-      "Se diferencia del ermitaño común por ser más pequeño y por vivir asociado frecuentemente con la anémona manto.",
-      "Vive asociado a la anémona manto, que cubre su concha y lo defiende con sus tentáculos urticantes."
-    ]
-  },
-  {
     "id": "clibanarius-erythropus",
     "tipo": "animal",
-    "imagenes": ["img/clibanarius-erythropus-1.webp", "img/clibanarius-erythropus-2.webp"],
+    "imagenes": [
+      "img/clibanarius-erythropus-1.webp"
+    ],
     "nombre": "Clibanarius erythropus",
-    "alternativas": ["Ermitaño de patas rojas", "Cangrejo ermitaño de patas rojas"],
+    "alternativas": [
+      "Ermitaño de patas rojas",
+      "Cangrejo ermitaño de patas rojas"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -52,9 +32,16 @@
   {
     "id": "inachus-phalangium",
     "tipo": "animal",
-    "imagenes": ["img/inachus-phalangium-1.webp", "img/inachus-phalangium-2.webp"],
+    "imagenes": [
+      "img/inachus-phalangium-1.webp",
+      "img/inachus-phalangium-2.webp"
+    ],
     "nombre": "Inachus phalangium",
-    "alternativas": ["Cangrejo araña fantasma", "Araña de mar de Leach", "Araña de las anémonas"],
+    "alternativas": [
+      "Cangrejo araña fantasma",
+      "Araña de mar de Leach",
+      "Araña de las anémonas"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -77,9 +64,15 @@
   {
     "id": "liocarcinus-holsatus",
     "tipo": "animal",
-    "imagenes": ["img/liocarcinus-holsatus-1.webp", "img/liocarcinus-holsatus-2.webp"],
+    "imagenes": [
+      "img/liocarcinus-holsatus-2.webp"
+    ],
     "nombre": "Liocarcinus holsatus",
-    "alternativas": ["Cangrejo volador", "Etrille de agua fría", "Cangrejo nadador"],
+    "alternativas": [
+      "Cangrejo volador",
+      "Etrille de agua fría",
+      "Cangrejo nadador"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
