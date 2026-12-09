@@ -1736,6 +1736,18 @@
     "enlace": "https://www.inaturalist.org/photos/396417471",
     "url": "https://www.inaturalist.org/photos/396417471"
   },
+  "columba-livia-1": {
+    "autor": "Satdeep Gill",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Common_pigeon_at_Waterlow_Park,_London_01.jpg"
+  },
+  "columba-livia-2": {
+    "autor": "Luc Viatour",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Columba_livia_Luc_Viatour.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Columba_livia_Luc_Viatour.jpg"
+  },
   "columba-oenas-1": {
     "autor": "MPF",
     "licencia": "CC BY-SA 4.0",
@@ -2800,11 +2812,23 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_with_autumn_leaf_color_in_Biosph%C3%A4renreservat_Rh%C3%B6n_-_Still.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_with_autumn_leaf_color_in_Biosph%C3%A4renreservat_Rh%C3%B6n_-_Still.jpg"
   },
+  "falco-columbarius-2": {
+    "autor": "lwolfartist",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Merlin_redgate_10.27.24_DSC_3435-topaz-rawdenoise.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Merlin_redgate_10.27.24_DSC_3435-topaz-rawdenoise.jpg"
+  },
   "falco-eleonorae-1": {
     "autor": "Charles J. Sharp",
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Eleonora%27s_falcon_(Falco_eleonorae)_in_flight_3.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Eleonora%27s_falcon_(Falco_eleonorae)_in_flight_3.jpg"
+  },
+  "falco-eleonorae-2": {
+    "autor": "Hectonichus",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Falconidae_-_Falco_eleonorae_(Eleonora%27s_falcon).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Falconidae_-_Falco_eleonorae_(Eleonora%27s_falcon).jpg"
   },
   "falco-naumanni-1": {
     "autor": "Griha Hasanov",
@@ -2853,6 +2877,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Common_kestrel_on_a_tree_in_Krak%C3%B3w,_20250412_1051_3635.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Common_kestrel_on_a_tree_in_Krak%C3%B3w,_20250412_1051_3635.jpg"
+  },
+  "falco-vespertinus-1": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Red-footed_falcon_(Falco_vespertinus)_male.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Red-footed_falcon_(Falco_vespertinus)_male.jpg"
+  },
+  "falco-vespertinus-2": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Red-footed_falcon_(Falco_vespertinus)_female.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Red-footed_falcon_(Falco_vespertinus)_female.jpg"
   },
   "falla-inversa-1": {
     "autor": "Andrew (ARG_Flickr on Flickr) https://www.flickr.com/people/arg_flickr/",
@@ -3717,6 +3753,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Common_Holly,_Ilex_Aquifolium_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Common_Holly,_Ilex_Aquifolium_01.jpg"
   },
+  "ilmenita-1": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1399).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1399).jpg"
+  },
   "ilmenita-2": {
     "autor": "Darla Sondrol",
     "licencia": "CC0",
@@ -3872,6 +3914,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_2019_G1.jpg"
+  },
+  "lagopus-muta-1": {
+    "autor": "Daisuke Tashiro",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lagopus_muta_japonica_Mount_Tsubakuro.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lagopus_muta_japonica_Mount_Tsubakuro.jpg"
   },
   "lagopus-muta-2": {
     "autor": "Chme82",
@@ -4901,6 +4949,12 @@
     "enlace": "https://www.inaturalist.org/photos/98525446",
     "url": "https://www.inaturalist.org/photos/98525446"
   },
+  "neomys-anomalus-1": {
+    "autor": "David Perez",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Neomys_anomalus_05_by-dpc.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neomys_anomalus_05_by-dpc.jpg"
+  },
   "neophron-percnopterus-1": {
     "autor": "Viktor Strenada",
     "licencia": "CC BY",
@@ -5182,6 +5236,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Otolito_de_corvina_02.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Otolito_de_corvina_02.jpg"
+  },
+  "ovis-musimon-1": {
+    "autor": "Marta Boroń",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ovis_aries_musimon_(35595630290).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ovis_aries_musimon_(35595630290).jpg"
+  },
+  "ovis-musimon-2": {
+    "autor": "Usien",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ovis_aries_musimon_-_Europ%C3%A4ischer_Mufflon.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ovis_aries_musimon_-_Europ%C3%A4ischer_Mufflon.jpg"
   },
   "pachygrapsus-marmoratus-1": {
     "autor": "npdoty",
@@ -6740,6 +6806,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/614430450",
     "url": "https://www.inaturalist.org/photos/614430450"
+  },
+  "streptopelia-senegalensis-1": {
+    "autor": "Giles Laurent",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:140_Laughing_dove_in_Twyfelfontein_Photo_by_Giles_Laurent.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:140_Laughing_dove_in_Twyfelfontein_Photo_by_Giles_Laurent.jpg"
+  },
+  "streptopelia-senegalensis-2": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Laughing_dove_(Streptopelia_senegalensis_senegalensis)_female.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Laughing_dove_(Streptopelia_senegalensis_senegalensis)_female.jpg"
   },
   "streptopelia-turtur-1": {
     "autor": "MPF",

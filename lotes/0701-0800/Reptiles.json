@@ -1,0 +1,98 @@
+[
+  {
+    "id": "testudo-graeca",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/testudo-graeca-1.webp",
+      "img/testudo-graeca-2.webp"
+    ],
+    "nombre": "Testudo graeca",
+    "alternativas": [
+      "Tortuga mora",
+      "Tortuga griega"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Testudines",
+    "cientifico": "Testudo graeca",
+    "pistas": [
+      "Quelonio terrestre de caparazón abombado; lleva un tubérculo córneo en el muslo, junto a la cola.",
+      "Vive en matorrales secos y espartales del sureste peninsular y está en peligro por la pérdida de hábitat."
+    ],
+    "info": [
+      "Reptil quelonio de la familia Testudinidae.",
+      "Caparazón abombado de hasta unos 25-30 cm, con escudos córneos bien marcados y un tubérculo en la parte posterior del muslo.",
+      "Matorral seco, espartales y cultivos del sureste de la Península (Almería, Murcia) y del norte de África.",
+      "Herbívora y diurna; hiberna en invierno, entra en letargo en verano y pone de 3 a 7 huevos en un hoyo.",
+      "La tortuga mediterránea carece de tubérculos en los muslos y tiene una banda oscura continua en el plastrón.",
+      "Sufre por la pérdida de hábitat, los incendios y las capturas; está catalogada como vulnerable en España."
+    ]
+  },
+  {
+    "id": "acanthodactylus-erythrurus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/acanthodactylus-erythrurus-1.webp",
+      "img/acanthodactylus-erythrurus-2.webp"
+    ],
+    "nombre": "Acanthodactylus erythrurus",
+    "alternativas": [
+      "Lagartija colirroja",
+      "Lagartija de dedos franjeados"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Acanthodactylus erythrurus",
+    "pistas": [
+      "Saurio esbelto de arenales y suelos sueltos, con escamas laterales en peine en los pies.",
+      "Los jóvenes lucen una cola de color rojo vivo que llama la atención sobre la arena."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae.",
+      "Cuerpo esbelto de unos 20 cm con la cola, dorso pardo con líneas claras y dedos con escamas laterales en forma de peine.",
+      "Arenales, dunas, eriales y suelos pedregosos abiertos de casi toda la Península Ibérica y el norte de África.",
+      "Muy activa y veloz; corre a refugiarse entre la vegetación y come insectos, sobre todo hormigas y escarabajos.",
+      "Otras lagartijas de arenal tienen los dedos sin las escamas laterales en peine y la cola no rojiza.",
+      "Los juveniles tienen la cola roja, que probablemente desvía la atención de los depredadores hacia esa parte que pueden perder."
+    ]
+  },
+  {
+    "id": "lacerta-bilineata",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-bilineata-1.webp",
+      "img/lacerta-bilineata-2.webp"
+    ],
+    "nombre": "Lacerta bilineata",
+    "alternativas": [
+      "Lagarto verde",
+      "Lagarto verde occidental"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta bilineata",
+    "pistas": [
+      "Saurio grande de color esmeralda intenso, con la garganta azul en los machos durante el celo.",
+      "Vive en setos, bordes de bosque y prados húmedos del norte peninsular y del oeste de Europa."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae; antes se consideraba parte de Lacerta viridis.",
+      "Hasta 30-40 cm con la cola; verde brillante con moteado negro, garganta azulada en los machos y vientre amarillento.",
+      "Setos, linderos, prados y bosques frescos del norte de la Península y del oeste de Europa.",
+      "Insectívoro y heliófilo; trepa bien y se refugia en la vegetación densa; pone de 5 a 15 huevos.",
+      "El lagarto verdinegro tiene el dorso verde con manchas negras y vive en zonas húmedas; el ocelado es mucho mayor y muestra ocelos azules.",
+      "En el norte de España es el lagarto verde más común en setos y bordes de camino."
+    ]
+  }
+]

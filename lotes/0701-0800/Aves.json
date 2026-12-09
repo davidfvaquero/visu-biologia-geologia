@@ -1,0 +1,316 @@
+[
+  {
+    "id": "cecropis-rufula",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/cecropis-rufula-1.webp",
+      "img/cecropis-rufula-2.webp"
+    ],
+    "nombre": "Cecropis rufula",
+    "alternativas": [
+      "Golondrina daúrica",
+      "Cecropis daurica",
+      "Hirundo daurica"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Cecropis rufula",
+    "pistas": [
+      "Ave de vuelo rápido, con las partes de arriba oscuras y el obispillo de color teja.",
+      "Construye un nido de barro con forma de botella bajo puentes y aleros."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae; las poblaciones europeas se separan hoy como Cecropis rufula y antes se llamaban Cecropis daurica.",
+      "Dorso negruzco con reflejos azules, obispillo y nuca rojizos, partes inferiores crema con estrías finas y cola ahorquillada con filamentos.",
+      "Campiñas abiertas, pueblos y cortados; cría en el sur de Europa y en la Península es más común en el sur y el oeste; inverna en África.",
+      "Captura insectos en vuelo, a menudo en grupos; el nido es de barro en forma de retorta con un tubo de entrada, y hace una o dos puestas.",
+      "La golondrina común tiene garganta rojiza, banda azul en el pecho y no muestra obispillo rojizo.",
+      "Es un migrador transahariano; en España llega en primavera y se marcha al final del verano."
+    ]
+  },
+  {
+    "id": "circus-cyaneus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/circus-cyaneus-1.webp",
+      "img/circus-cyaneus-2.webp"
+    ],
+    "nombre": "Circus cyaneus",
+    "alternativas": [
+      "Aguilucho pálido",
+      "Aguilucho pálido europeo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Circus cyaneus",
+    "pistas": [
+      "Rapaz de alas largas que vuela bajo sobre el campo, con el obispillo blanco muy visible.",
+      "El macho es gris azulado y la hembra parda con estrías; el macho tiene las puntas de las alas negras."
+    ],
+    "info": [
+      "Ave accipitriforme de la familia Accipitridae.",
+      "Unos 45-55 cm de envergadura alar amplia; macho gris azulado con obispillo blanco y puntas de alas negras, hembra parda estriada.",
+      "Campiñas abiertas, marismas, pastizales y brezales; en España es sobre todo invernante y cría de forma muy local en el norte.",
+      "Caza a baja altura planeando y sorprendiendo a roedores y aves pequeñas; nidifica en el suelo entre la vegetación.",
+      "El aguilucho cenizo es más esbelto y el macho muestra bandas negras en el ala; el pálido no las tiene.",
+      "El dimorfismo es muy marcado; en invierno llega a España desde el norte de Europa y es entonces cuando se ve en nuestros campos."
+    ]
+  },
+  {
+    "id": "falco-eleonorae",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-eleonorae-1.webp",
+      "img/falco-eleonorae-2.webp"
+    ],
+    "nombre": "Falco eleonorae",
+    "alternativas": [
+      "Halcón de Eleonora",
+      "Halcón de Eleonor"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco eleonorae",
+    "pistas": [
+      "Rapaz esbelta de alas largas y puntiagudas que caza sobre el mar y los acantilados.",
+      "Cría muy tarde, al final del verano, cuando pasan por el Mediterráneo millones de aves migratorias."
+    ],
+    "info": [
+      "Ave falconiforme de la familia Falconidae.",
+      "Unos 36-42 cm; el macho es gris pizarra y la hembra parda, ambos con un bigote oscuro y alas largas.",
+      "Acantilados e islotes del Mediterráneo; en España cría en Baleares y Columbretes, y pasa el invierno en Madagascar.",
+      "Caza insectos y, sobre todo en la cría, pequeñas aves migratorias que captura al vuelo; nidifica en colonias en repisas de acantilado.",
+      "El halcón peregrino es mayor y más robusto, con el bigote más ancho y vuelo en picado.",
+      "Su nombre recuerda a Eleonora de Arborea; la puesta tardía coincide con el paso migratorio de aves."
+    ]
+  },
+  {
+    "id": "falco-columbarius",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-columbarius-2.webp"
+    ],
+    "nombre": "Falco columbarius",
+    "alternativas": [
+      "Esmerejón",
+      "Esmerejón europeo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco columbarius",
+    "pistas": [
+      "Halcón pequeño y compacto que persigue pájaros a ras de suelo con vuelo rapidísimo.",
+      "El macho es gris azulado con el pecho anaranjado; la hembra parda; ambos tienen la cola con bandas."
+    ],
+    "info": [
+      "Ave falconiforme de la familia Falconidae.",
+      "Unos 25-33 cm, con alas relativamente cortas y puntiagudas; macho gris azulado con partes inferiores anaranjadas y hembra parda con bandas.",
+      "Cría en el norte de Europa, Islandia y Norteamérica; en España es invernante en costas, campiñas y marismas.",
+      "Vuela bajo y rápido para capturar pequeñas aves, sobre todo al amanecer y al atardecer; no hace cernido tan marcado como el cernícalo.",
+      "El cernícalo vulgar tiene alas y cola más largas y se queda cernido en el aire; el esmerejón es más compacto y veloz.",
+      "La hembra es bastante mayor que el macho; en invierno es un cazador esquivo de marismas y cultivos."
+    ]
+  },
+  {
+    "id": "falco-vespertinus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-vespertinus-1.webp",
+      "img/falco-vespertinus-2.webp"
+    ],
+    "nombre": "Falco vespertinus",
+    "alternativas": [
+      "Cernícalo patirrojo",
+      "Halcón vespertino",
+      "Cernicalo patirrojo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco vespertinus",
+    "pistas": [
+      "Rapaz migradora de patas y base de la cola rojizas; el macho es gris pizarra y la hembra tiene la cabeza rojiza.",
+      "Caza insectos en el aire sobre campos abiertos y a veces anida en colonias de cuervos."
+    ],
+    "info": [
+      "Ave falconiforme de la familia Falconidae.",
+      "Unos 28-34 cm; macho gris pizarra oscuro con patas y base de cola rojizas, hembra con cabeza y partes inferiores rojizas y dorso gris.",
+      "Cría en el este de Europa y Asia central; en España es un migrante escaso en paso, sobre todo en otoño por el Mediterráneo.",
+      "Captura insectos al vuelo y pequeños vertebrados; a veces ocupa nidos viejos de grajos y forma colonias.",
+      "El cernícalo vulgar tiene uñas negras y carece del rojo en patas y cola; el patirrojo los muestra bien.",
+      "Está catalogado como casi amenazado a nivel mundial; en España se ve sobre todo durante la migración."
+    ]
+  },
+  {
+    "id": "columba-livia",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/columba-livia-1.webp",
+      "img/columba-livia-2.webp"
+    ],
+    "nombre": "Columba livia",
+    "alternativas": [
+      "Paloma bravía",
+      "Paloma silvestre",
+      "Paloma doméstica"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Columba livia",
+    "pistas": [
+      "Ave gris con dos bandas negras en cada ala y el obispillo blanco; el cuello brilla en verde y morado.",
+      "Anida en grietas de roquedos y edificios; de ella descienden las aves callejeras de todo el mundo."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae.",
+      "Unos 30-35 cm, plumaje gris azulado con dos bandas negras en el ala, obispillo blanco e iridiscencia verde y púrpura en el cuello.",
+      "Acantilados y roquedos costeros; las poblaciones domésticas y cimarronas viven en ciudades y pueblos de todo el mundo.",
+      "Granívora y gregaria; nidifica en grietas y huecos, con varias puestas al año y dos pichones por puesta.",
+      "La paloma torcaz es mayor, tiene manchas blancas en el cuello y una banda blanca en el ala.",
+      "Es el antepasado de la paloma doméstica; las poblaciones realmente silvestres son escasas y viven en acantilados."
+    ]
+  },
+  {
+    "id": "streptopelia-senegalensis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/streptopelia-senegalensis-1.webp",
+      "img/streptopelia-senegalensis-2.webp"
+    ],
+    "nombre": "Streptopelia senegalensis",
+    "alternativas": [
+      "Tórtola senegalesa",
+      "Tórtola del Senegal"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Streptopelia senegalensis",
+    "pistas": [
+      "Paloma pequeña con el pecho color vino y un collar de motas negras.",
+      "De origen africano, cría en pueblos y campos del extremo sur de la Península."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae.",
+      "Unos 25-28 cm, con cabeza y pecho de tono vinoso y un collar de pequeñas motas negras sobre el cuello; dorso pardo.",
+      "Medios secos, pueblos y cultivos; en Europa cría solo en el sur de la Península Ibérica y sigue expandiéndose.",
+      "Granívora y confiada; anida en árboles, edificios y muros, y hace varias puestas al año.",
+      "La tórtola turca es más pálida y lleva un collar negro continuo, sin motas.",
+      "Es una especie africana que se ha instalado en el Mediterráneo occidental en las últimas décadas."
+    ]
+  },
+  {
+    "id": "lagopus-muta",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/lagopus-muta-1.webp",
+      "img/lagopus-muta-2.webp"
+    ],
+    "nombre": "Lagopus muta",
+    "alternativas": [
+      "Perdiz nival",
+      "Perdiz blanca",
+      "Lagopus mutus"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Lagopus muta",
+    "pistas": [
+      "Ave de montaña que en invierno cambia a plumaje níveo y en verano queda gris moteada.",
+      "Tiene las patas cubiertas de plumas y una ceja roja; vive por encima del límite del bosque."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae.",
+      "Unos 34-36 cm; plumaje blanco en invierno y gris moteado en verano, patas emplumadas y carúncula roja sobre el ojo.",
+      "Tundra alpina y cumbres por encima del límite del bosque; en España solo en los Pirineos, por encima de unos 1.800 m.",
+      "Residente y gregaria fuera de la cría; come brotes, semillas e insectos, y nidifica en el suelo.",
+      "La perdiz pardilla es parda todo el año y no tiene muda blanca invernal.",
+      "Es muy sensible al calentamiento: al subir la temperatura se ve empujada hacia cumbres cada vez más altas."
+    ]
+  },
+  {
+    "id": "tetrao-urogallus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/tetrao-urogallus-1.webp",
+      "img/tetrao-urogallus-2.webp"
+    ],
+    "nombre": "Tetrao urogallus",
+    "alternativas": [
+      "Urogallo",
+      "Urogallo común",
+      "Gallo silvestre"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Tetrao urogallus",
+    "pistas": [
+      "El mayor galliforme de Europa; el macho es negro con el pecho verde y una barba, y la hembra parda barrada.",
+      "En primavera los machos cantan y exhiben en claros del bosque maduro al amanecer."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae.",
+      "El macho mide unos 75-90 cm, es negro con reflejos verdes en el pecho, barba y cola en abanico; la hembra es parda y barrada, mucho menor.",
+      "Bosques maduros de pino, abeto y haya; en España queda en la Cordillera Cantábrica y en los Pirineos.",
+      "Sedentario; se alimenta de agujas de pino, brotes y bayas, y en primavera los machos se reúnen en cantaderos para exhibirse.",
+      "El macho es inconfundible por tamaño y color; la hembra se distingue de otras gallinas de monte por el barrado y el tamaño.",
+      "Sus poblaciones españolas están en declive y la especie figura como en peligro; depende de bosques viejos y tranquilos."
+    ]
+  },
+  {
+    "id": "caprimulgus-ruficollis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/caprimulgus-ruficollis-1.webp",
+      "img/caprimulgus-ruficollis-2.webp"
+    ],
+    "nombre": "Caprimulgus ruficollis",
+    "alternativas": [
+      "Chotacabras cuellirrojo",
+      "Chotacabras pardo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus ruficollis",
+    "pistas": [
+      "Ave nocturna de plumaje mimético que descansa en el suelo y pasa casi inadvertida.",
+      "Tiene un collar rojizo en el cuello y un pico diminuto rodeado de cerdas; caza insectos al anochecer."
+    ],
+    "info": [
+      "Ave caprimulgiforme de la familia Caprimulgidae.",
+      "Unos 30-32 cm, plumaje pardo grisáceo muy críptico, collar rojizo en la nuca y el cuello, alas largas y pico muy corto con cerdas.",
+      "Dehesas, matorral, pinares y campos del sur y el oeste de la Península Ibérica; migra al África tropical en invierno.",
+      "Crepuscular y nocturna; caza insectos en vuelo con la boca abierta y descansa inmóvil en el suelo durante el día.",
+      "El chotacabras europeo es más gris y no tiene el collar rojizo.",
+      "Su canto, un repiqueteo ronco al anochecer, es la mejor forma de detectarlo; el plumaje lo hace casi invisible de día."
+    ]
+  }
+]

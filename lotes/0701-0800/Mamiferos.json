@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ovis-musimon",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/ovis-musimon-1.webp", "img/ovis-musimon-2.webp"],
+    "nombre": "Ovis aries musimon",
+    "alternativas": ["Muflón", "Muflón europeo", "Ovis gmelini musimon"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Artiodactyla",
+    "cientifico": "Ovis aries musimon",
+    "pistas": [
+      "Carnero salvaje con grandes cuernos en espiral y una silla más clara en el lomo.",
+      "Vive en bosques y matorrales de montaña; en España es una especie introducida para la caza."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Bovidae; se considera una subespecie asilvestrada del muflón europeo.",
+      "Los machos pesan 40-50 kg y llevan cuernos curvados en espiral; el pelaje es pardo rojizo con una silla dorsal más clara.",
+      "Bosques, matorrales y montañas; introducido en varias sierras españolas (Cazorla, Sierra Nevada, Pirineos y otras).",
+      "Herbívoro y gregario; el celo es en otoño y las hembras paren una o dos crías en primavera.",
+      "La cabra montés tiene los cuernos hacia atrás y sin espiral; el muflón luce cuernos enrollados y silla clara.",
+      "Desciende de ovejas domésticas asilvestradas hace milenios; en España es especie cinegética y puede hibridar con ovejas."
+    ]
+  },
+  {
+    "id": "neomys-anomalus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/neomys-anomalus-1.webp"],
+    "nombre": "Neomys anomalus",
+    "alternativas": ["Musgaño de Cabrera", "Musaraña de agua meridional"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Neomys anomalus",
+    "pistas": [
+      "Pequeño mamífero de pelaje negro aterciopelado que nada y bucea en arroyos con vegetación.",
+      "Su mordedura paraliza a las presas: es uno de los pocos mamíferos venenosos de Europa."
+    ],
+    "info": [
+      "Mamífero eulipotiflo de la familia Soricidae (musarañas).",
+      "Mide 6-10 cm de cuerpo más la cola, con pelaje denso negro o pardo oscuro, orejas pequeñas y hocico alargado.",
+      "Arroyos, acequias y humedales con vegetación densa del norte y el centro de la Península Ibérica y de buena parte de Europa.",
+      "Semiacuático; come invertebrados acuáticos y pequeños vertebrados, y su saliva venenosa ayuda a paralizar presas mayores que él.",
+      "El musgaño patiblanco es mayor, tiene el vientre claro y pelos natatorios en patas y cola más marcados.",
+      "Tiene que comer casi sin parar por su metabolismo alto; es difícil de ver y se detecta por sus excrementos en las orillas."
+    ]
+  }
+]

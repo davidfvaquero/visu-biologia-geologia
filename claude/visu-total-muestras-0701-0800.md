@@ -77,3 +77,36 @@ Fichas contrastadas con [GBIF](https://www.gbif.org/), [WoRMS](https://www.marin
 - **lactarius-sanguifluus** · Hongos y líquenes · C · Sin comunidad · Dos fotos (Lucian Clanet y zaca, CC BY 4.0 / CC BY-SA 3.0). Ficha: [GBIF: Lactarius sanguifluus](https://www.gbif.org/species/search?q=Lactarius%20sanguifluus).
 - **russula-virescens** · Hongos y líquenes · C · Sin comunidad · Dos fotos (James St. John y Björn S..., CC BY 2.0 / CC BY-SA 2.0). Ficha: [GBIF: Russula virescens](https://www.gbif.org/species/search?q=Russula%20virescens).
 
+
+## Lote 8 · Vertebrados (deepseek, 19 muestras)
+
+Prioridad B de la lista de visus y, donde no había B libre, prioridad C del mismo grupo. Antes de redactar se comprobó que el id y el nombre no estuvieran ya en `deck.js` ni en `lotes/*/*.json` (se descartaron por duplicado `Hyla molleri` = `hyla-arborea`, `Timon lepidus` = `timon-lepidus` del lote 2 y `Halichoerus grypus` = lote 4). Fichas con datos de GBIF, IUCN y los atlas de aves, anfibios y reptiles de España; fotos de Wikimedia Commons e iNaturalist (CC0, CC BY o CC BY-SA) con autor y licencia en `creditos.json`.
+
+### Peces (3)
+- **pollachius-virens** · Peces · C · Sin comunidad · Venía de `lotes/pendientes-foto/`; dos fotos de acuario (Wilhelm Thomas Fiege, CC BY-SA 4.0, y Tino Strauss, CC BY-SA 3.0). Ficha: [GBIF: Pollachius virens](https://www.gbif.org/species/5214529).
+- **sardinella-maderensis** · Peces · C · Sin comunidad · Dos fotos de iNaturalist (Ben Jobson y tunicatedreamz, CC BY), peces vivos en el agua. Ficha: [GBIF: Sardinella maderensis](https://www.gbif.org/species/2413477).
+- **sprattus-sprattus** · Peces · C · Sin comunidad · Venía de `lotes/pendientes-foto/`; una foto de Ecomare/Oscar Bos (CC BY-SA 4.0), ejemplar sobre fondo liso. No había una segunda toma limpia. Ficha: [GBIF: Sprattus sprattus](https://www.gbif.org/species/2413191).
+
+### Anfibios (1)
+- **pelodytes-punctatus** · Anfibios · C · Sin comunidad · Dos fotos (Frank Vassen, CC BY 2.0, y Bernard DUPONT, CC BY-SA 2.0). Ficha: [GBIF: Pelodytes punctatus](https://www.gbif.org/species/2428735).
+
+### Reptiles (3)
+- **testudo-graeca** · Reptiles · B · Asturias · Dos fotos (Charles J. Sharp, CC BY-SA 4.0, y Bouke ten Cate, CC BY 4.0). Ficha: [GBIF: Testudo graeca](https://www.gbif.org/species/8811516).
+- **acanthodactylus-erythrurus** · Reptiles · C · Sin comunidad · Dos fotos (Benny Trapp, CC BY 3.0, y Luis Fernández García, CC BY-SA 4.0). Ficha: [GBIF: Acanthodactylus erythrurus](https://www.gbif.org/species/5226277).
+- **lacerta-bilineata** · Reptiles · C · Sin comunidad · Dos fotos de Wikimedia Commons (CC BY-SA 4.0). Ficha: [GBIF: Lacerta bilineata](https://www.gbif.org/species/6159570).
+
+### Aves (10)
+- **cecropis-rufula** · Aves · C · Sin comunidad · Dos fotos (Simon Speich, CC BY-SA 4.0, en vuelo, y Zeynel Cebeci, CC BY-SA 4.0). Nombre actual: las poblaciones europeas antes se llamaban *Cecropis daurica*. Ficha: [GBIF: Cecropis rufula](https://www.gbif.org/species/11049559).
+- **circus-cyaneus** · Aves · C · Sin comunidad · Dos fotos (Александр Чегодаев, CC0, macho, y Stephan Sprinz, CC BY-SA 4.0, hembra). Ficha: [GBIF: Circus cyaneus](https://www.gbif.org/species/2480490).
+- **falco-eleonorae** · Aves · C · Sin comunidad · Dos fotos de Charles J. Sharp (CC BY-SA 4.0) y Hectonichus (CC BY-SA 4.0). Ficha: [GBIF: Falco eleonorae](https://www.gbif.org/species/2481008).
+- **falco-columbarius** · Aves · C · Sin comunidad · Una foto (lwolfartist, CC BY 2.0); otra toma se descartó porque el ave llevaba una presa. Ficha: [GBIF: Falco columbarius](https://www.gbif.org/species/2481016).
+- **falco-vespertinus** · Aves · C · Sin comunidad · Dos fotos de Charles J. Sharp (CC BY-SA 4.0), macho y hembra. Ficha: [GBIF: Falco vespertinus](https://www.gbif.org/species/2481024).
+- **columba-livia** · Aves · C · Sin comunidad · Dos fotos (Satdeep Gill, CC BY-SA 4.0, y Luc Viatour, CC BY-SA 3.0). Ficha: [GBIF: Columba livia](https://www.gbif.org/species/2495401).
+- **streptopelia-senegalensis** · Aves · C · Sin comunidad · Dos fotos (Giles Laurent, CC BY-SA 4.0, y Charles J. Sharp, CC BY-SA 4.0). Ficha: [GBIF: Streptopelia senegalensis](https://www.gbif.org/species/2495717).
+- **lagopus-muta** · Aves · C · Sin comunidad · Dos fotos (Daisuke Tashiro, CC BY-SA 2.0, y Chme82, CC BY-SA 4.0). Ficha: [GBIF: Lagopus muta](https://www.gbif.org/species/5227588).
+- **tetrao-urogallus** · Aves · C · Sin comunidad · Dos fotos (Tero Laakso, CC BY 2.0, y Ron Knight, CC BY 2.0). Ficha: [GBIF: Tetrao urogallus](https://www.gbif.org/species/2473593).
+- **caprimulgus-ruficollis** · Aves · C · Sin comunidad · Dos fotos (Slim Alileche, CC BY-SA 4.0, y Olivença, CC BY-SA 3.0). Ficha: [GBIF: Caprimulgus ruficollis](https://www.gbif.org/species/2495859).
+
+### Mamíferos (2)
+- **ovis-musimon** · Mamíferos · B · Galicia · Dos fotos (Marta Boroń, CC BY 2.0, y Usien, CC0). Ficha: [GBIF: Ovis aries musimon](https://www.gbif.org/species/9392869).
+- **neomys-anomalus** · Mamíferos · B · Castilla y León · Una foto (David Perez, CC BY 3.0); el resto eran ejemplares en mano o sobre mesa. Ficha: [GBIF: Neomys anomalus](https://www.gbif.org/species/5219459).

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pelodytes-punctatus",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": ["img/pelodytes-punctatus-1.webp", "img/pelodytes-punctatus-2.webp"],
+    "nombre": "Pelodytes punctatus",
+    "alternativas": ["Sapillo moteado común"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Pelodytes punctatus",
+    "pistas": [
+      "Anfibio pequeño de piel verrugosa con manchas verdes sobre fondo pardo.",
+      "Tiene ojos saltones con pupila vertical y se entierra en el barro cuando falta agua."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Pelodytidae, un grupo propio de Europa occidental.",
+      "Mide 3-4,5 cm, con piel verrugosa, manchas verdes u olivas, pupila vertical y sin glándulas parótidas marcadas.",
+      "Zonas abiertas y más bien secas del este y el sur de Francia y del noreste y este de la Península Ibérica.",
+      "Nocturno y esquivo; se entierra en verano y cría en charcas temporales que se llenan con la lluvia.",
+      "Las ranas verdaderas tienen pupila horizontal y piel lisa; el sapillo del oeste peninsular es otra especie del mismo género.",
+      "Su nombre alude al moteado de la piel; el canto es un golpe grave y repetido bajo el agua."
+    ]
+  }
+]

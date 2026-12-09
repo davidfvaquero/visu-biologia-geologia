@@ -240,3 +240,13 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - En Microorganismos se descartaron por rótulos o manos las placas de Proteus con guante y las de Serratia con rotulador; la segunda foto de Serratia era una placa sobre el banco con cinta dentro.
 - `virus-mosaico-tabaco` y `virus-de-marburgo` ya estaban publicados con otros ids (`tobamovirus-tabaci`, `virus-de-marburgo`), así que no se duplican.
 - Ninguna foto ha quedado en `img/dudosas/`.
+
+## 9. Lote 8, vertebrados (2026-12-09)
+
+- **pollachius-virens** y **sprattus-sprattus** (Peces, `lotes/pendientes-foto/Peces.json`): resueltos y pasados a `lotes/0701-0800/Peces.json`.
+- **sardinella-aurita** (Peces, C): sigue sin foto. Revisadas 81 observaciones de iNaturalist y la categoría de Commons: todas son ejemplares muertos en el suelo, en mano, en cubeta o especímenes con escala y etiqueta. Queda en `lotes/pendientes-foto/` con su ficha.
+- **Otras peces C revisadas y descartadas** (no entran en el lote; no hay una sola foto limpia y segura): `argentina-sphyraena` (solo otolitos, dibujos y un ejemplar sobre hormigón rayado), `lepidorhombus-boscii` (ejemplares en hielo o en mano), `molva-dypterygia` (un solo ejemplar muerto en caja con hielo), `brosme-brosme`, `lepidion-lepidion` y `sarda` varias (etiqueta manuscrita, cubierta del barco). Motivo común: no hay tomas del animal vivo en el agua y las de captura llevan manos, hielo, reglas o etiquetas.
+- **plecotus-austriacus** (Mamíferos, B): no entra. Todas las fotos de Commons son murciélagos en mano, sobre mesa de laboratorio o ejemplares de museo.
+- **hyla-molleri** (Anfibios, B) y **timon-lepidus** (Reptiles, B): son las mismas especies que `hyla-arborea` y `timon-lepidus` ya publicadas en lotes anteriores; se descartan por duplicado.
+- **halichoerus-grypus** (Mamíferos, B): ya publicado en el lote 4; se descarta por duplicado.
+- **Sorex coronatus** y **Talpa caeca** (Mamíferos, C): sin foto limpia (mapas, dibujos o ejemplares sobre mesa).
