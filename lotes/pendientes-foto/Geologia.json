@@ -74,31 +74,5 @@
       "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
       "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
     ]
-  },
-  {
-    "id": "aplita",
-    "tipo": "roca",
-    "imagenes": [],
-    "nombre": "Aplita",
-    "alternativas": [
-      "Aplita granítica"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "grupo": "ignea",
-    "pistas": [
-      "Roca filoniana muy clara, de grano fino y aspecto sacaroideo, sin minerales oscuros visibles.",
-      "Dique blanco que corta granitos y pegmatitas en el mismo complejo intrusivo."
-    ],
-    "info": [
-      "Roca ígnea filoniana, de composición granítica (leucogranito).",
-      "Cuarzo y feldespato potásico, con plagioclasa y muy poca mica u hornblenda.",
-      "Textura granuda de grano muy fino y uniforme, sin fenocristales; color blanco o rosado.",
-      "La pegmatita tiene los mismos minerales pero grano enorme; el granito, grano medio y más mica.",
-      "Cristalización de un magma residual rico en sílice en fracturas del plutón ya casi frío.",
-      "Áridos y piedra de cantería; diques en granitos de Galicia, Sistema Central y Pirineo."
-    ]
   }
 ]

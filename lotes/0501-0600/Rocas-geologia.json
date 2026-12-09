@@ -1,0 +1,24 @@
+[
+  {
+    "id": "aplita",
+    "tipo": "roca",
+    "imagenes": ["img/aplita-1.webp"],
+    "nombre": "Aplita",
+    "alternativas": ["Aplita granítica"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca ígnea clara de grano fino y textura granular, formada a menudo en diques.",
+      "Contiene cuarzo y feldespato, como el granito, pero tiene el grano más fino."
+    ],
+    "info": [
+      "Roca ígnea intrusiva de composición habitualmente granítica.",
+      "Predominan el cuarzo y los feldespatos; suele tener poca mica.",
+      "Textura granular de grano fino, generalmente clara o rosada.",
+      "Se forma al cristalizar un magma, con frecuencia en diques que cortan rocas graníticas.",
+      "La pegmatita tiene cristales muy gruesos; esta roca presenta grano fino.",
+      "Sus diques afloran en áreas graníticas, como la región de Ramona, California."
+    ]
+  }
+]
