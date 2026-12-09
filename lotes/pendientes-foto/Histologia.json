@@ -30,35 +30,6 @@
     ]
   },
   {
-    "id": "tricoma-peltado",
-    "tipo": "histologia",
-    "imagenes": [],
-    "nombre": "Tricoma peltado",
-    "alternativas": [
-      "Tricoma",
-      "Pelo vegetal"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Castilla y Leon"
-    ],
-    "reino": "Plantae",
-    "grupo": "Tejido vegetal",
-    "orden": "Epidermis",
-    "pistas": [
-      "Pelo de la epidermis con tallo y cabeza ancha en forma de disco.",
-      "Se encuentra en hojas de olivo y otras plantas; reduce la perdida de agua."
-    ],
-    "info": [
-      "Pelo vegetal pluricelular de la epidermis, con cabeza en forma de disco o escudo sobre un tallo.",
-      "Microscopio de luz o contraste de fase; aumento de 100 a 400x.",
-      "Cabeza ancha y plana unida por un corto tallo a la epidermis; secreta aceites esenciales o resinas.",
-      "El tricoma simple es un solo pelo alargado; el glandular tiene una cabeza secretora distinta.",
-      "Protege contra herbivoros, reduce la transpiracion y secreta sustancias aromáticas o defensivas.",
-      "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterraneas."
-    ]
-  },
-  {
     "id": "desmosomas",
     "tipo": "histologia",
     "imagenes": [],
