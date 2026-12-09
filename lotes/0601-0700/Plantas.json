@@ -1,0 +1,452 @@
+[
+  {
+    "id": "bromus-sterilis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/bromus-sterilis-1.webp",
+      "img/bromus-sterilis-2.webp"
+    ],
+    "nombre": "Bromus sterilis",
+    "alternativas": [
+      "Bromo estéril",
+      "Espiguilla",
+      "Anisantha sterilis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Bromus sterilis",
+    "pistas": [
+      "Gramínea anual de panícula muy abierta, con las espigas colgando de aristas largas y finas.",
+      "Sale en cunetas y cultivos abandonados; sus granos colgantes se secan a finales de primavera."
+    ],
+    "info": [
+      "Poáceas (Gramineae), la familia de los cereales y de las gramíneas de prado.",
+      "Anual de tallos erectos; panícula muy abierta con espiguillas colgantes de aristas largas; hojas con lígula membranosa.",
+      "Ruderal: bordes de camino, cunetas, cultivos abandonados y escombreras; Europa y Asia occidental; común en casi toda la Península.",
+      "Hierba anual de invierno: germina en otoño, florece de abril a junio y muere después de granar.",
+      "Bromus diandrus y B. madritensis tienen panículas más compactas y erguidas; también se llama Anisantha sterilis.",
+      "Mala hierba de cultivos y bordes de camino; forraje pobre y de baja calidad."
+    ]
+  },
+  {
+    "id": "narcissus-dubius",
+    "tipo": "planta",
+    "imagenes": [
+      "img/narcissus-dubius-1.webp",
+      "img/narcissus-dubius-2.webp"
+    ],
+    "nombre": "Narcissus dubius",
+    "alternativas": [
+      "Narciso dudoso"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Amaryllidaceae",
+    "cientifico": "Narcissus dubius",
+    "pistas": [
+      "Bulbosa de flor blanca solitaria, con copa amarilla y hojas acanaladas, en matorral seco.",
+      "Florece muy temprano, entre febrero y abril, en suelos calizos del este peninsular."
+    ],
+    "info": [
+      "Amarilidáceas (Amaryllidaceae), la familia de los narcisos y de los ajos.",
+      "Bulbosa con hojas lineales acanaladas; flor solitaria blanca con corona amarilla y una bráctea membranosa en la base.",
+      "Matorrales y roquedos calizos secos del este y sureste peninsular (Cataluña, Comunidad Valenciana, Murcia y Andalucía oriental) y sur de Francia.",
+      "Bulbosa perenne; florece de febrero a abril, antes de que la sequía del verano deje el suelo desnudo.",
+      "N. pseudonarcissus tiene una trompeta grande y amarilla; N. cantabricus, flores blancas colgantes.",
+      "Tóxica por sus alcaloides; se cultiva como ornamental y está protegida en algunas comunidades."
+    ]
+  },
+  {
+    "id": "saccorhiza-polyschides",
+    "tipo": "planta",
+    "imagenes": [
+      "img/saccorhiza-polyschides-1.webp",
+      "img/saccorhiza-polyschides-2.webp"
+    ],
+    "nombre": "Saccorhiza polyschides",
+    "alternativas": [
+      "Alga golfo",
+      "Saccorhiza"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Phyllariaceae",
+    "cientifico": "Saccorhiza polyschides",
+    "pistas": [
+      "Lámina dividida en tiras y estipe retorcido que acaba en un bulto esponjoso y hueco.",
+      "Aparece arrojada en la playa tras los temporales; su base bulbosa no la tiene ninguna otra parda."
+    ],
+    "info": [
+      "Feofíceas (algas pardas), familia Phyllariaceae.",
+      "Lámina ancha y dividida en tiras, parda; estipe comprimido y retorcido que termina en un bulbo esponjoso (hapterio).",
+      "Infralitoral muy batido del Atlántico europeo; en España en Galicia y en la cornisa cantábrica.",
+      "Anual: crece muy deprisa en primavera, alcanza varios metros y desaparece en invierno.",
+      "Las laminarias no tienen bulbo y su estipe es rígido; el estipe retorcido y el bulbo son propios de esta alga.",
+      "Se usaba como abono y para extraer alginatos."
+    ]
+  },
+  {
+    "id": "undaria-pinnatifida",
+    "tipo": "planta",
+    "imagenes": [
+      "img/undaria-pinnatifida-1.webp",
+      "img/undaria-pinnatifida-2.webp"
+    ],
+    "nombre": "Undaria pinnatifida",
+    "alternativas": [
+      "Wakame"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Alariaceae",
+    "cientifico": "Undaria pinnatifida",
+    "pistas": [
+      "Lámina con una nervadura central de la que salen lóbulos a los lados, como una hoja de helecho.",
+      "Originaria de Asia, invade puertos y escolleras; se come como verdura marina y crece en invierno."
+    ],
+    "info": [
+      "Feofíceas (algas pardas), familia Alariaceae.",
+      "Lámina con nervio central marcado y dividida en pinnas; en la base del estipe lleva una lámina fértil con pliegues.",
+      "Nativa de Japón; invasora en puertos y rocas del infralitoral europeo; en España en Galicia, Cantabria y el Mediterráneo.",
+      "Anual, con el esporofito en invierno y primavera; muy fecunda y de crecimiento rápido.",
+      "Alaria esculenta tiene pinnas más largas y nervio fino; las laminarias carecen de nervio central.",
+      "Comestible muy apreciada; especie invasora que compite con las algas locales."
+    ]
+  },
+  {
+    "id": "vaccinium-myrtillus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/vaccinium-myrtillus-1.webp",
+      "img/vaccinium-myrtillus-2.webp"
+    ],
+    "nombre": "Vaccinium myrtillus",
+    "alternativas": [
+      "Arándano",
+      "Mirtilo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Vaccinium myrtillus",
+    "pistas": [
+      "Matita de tallos verdes con bayas azul-negras cubiertas de polvo y hojas finas aserradas.",
+      "Vive en brezales y bosques de suelo ácido; sus frutos se recogen a mano o con peines."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae), la familia del brezo, la gayuba y el rododendro.",
+      "Matita caducifolia de tallos verdes y angulosos; hojas ovadas y aserradas; flores verdoso-rosadas globosas; bayas azul-negras con pruina.",
+      "Brezales, hayedos y pinares de suelo ácido; montañas del norte y del centro (Pirineos, Cantábrica, Galicia, Sistema Central e Ibérico).",
+      "Perenne con rizoma; florece en mayo y junio y las aves dispersan las semillas.",
+      "V. uliginosum tiene tallos leñosos y hojas redondeadas; el arándano rojo (V. vitis-idaea) tiene hojas coriáceas y bayas rojas.",
+      "Fruto comestible y muy recolectado; se usa en mermeladas y como astringente."
+    ]
+  },
+  {
+    "id": "gelidium-corneum",
+    "tipo": "planta",
+    "imagenes": [
+      "img/gelidium-corneum-1.webp",
+      "img/gelidium-corneum-2.webp"
+    ],
+    "nombre": "Gelidium corneum",
+    "alternativas": [
+      "Gelidio",
+      "Gelidium sesquipedale"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia",
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas rojas",
+    "orden": "Gelidiaceae",
+    "cientifico": "Gelidium corneum",
+    "pistas": [
+      "Rojiza oscura, rígida y muy ramificada, agarrada a las rocas donde rompe el oleaje.",
+      "De ella se saca el gelificante que usan los laboratorios; se cosecha en Galicia y Cantabria."
+    ],
+    "info": [
+      "Rodófitas (algas rojas), familia Gelidiaceae.",
+      "Talo cartilaginoso, rojo oscuro a púrpura, con ejes cilíndricos ramificados de forma pinnada.",
+      "Rocas del infralitoral batido del Atlántico y del Mediterráneo; se cosecha en Galicia y Cantabria.",
+      "Perenne; vive en sitios muy batidos y se recolecta a mano o con escafandra para extraer agar.",
+      "Otras algas rojas ramificadas son más blandas; Pterocladiella es muy parecida y también agarófita.",
+      "Principal fuente de agar en España, gelificante de laboratorio y de cocina. Antes se llamaba Gelidium sesquipedale."
+    ]
+  },
+  {
+    "id": "ellisolandia-elongata",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ellisolandia-elongata-1.webp",
+      "img/ellisolandia-elongata-2.webp"
+    ],
+    "nombre": "Ellisolandia elongata",
+    "alternativas": [
+      "Coralina",
+      "Corallina elongata"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas rojas",
+    "orden": "Corallinaceae",
+    "cientifico": "Ellisolandia elongata",
+    "pistas": [
+      "Rosada y dura como piedra, formada por piececitas articuladas dispuestas en penachos.",
+      "Tapiza charcas y rocas del intermareal; al pisarla cruje porque está impregnada de cal."
+    ],
+    "info": [
+      "Rodófitas coralinas, familia Corallinaceae.",
+      "Talo calcificado y articulado, en penachos de color rosa a violáceo, con artejos cilíndricos.",
+      "Charcas y rocas del intermareal batido del Mediterráneo y del Atlántico; común en todo el litoral.",
+      "Alga roja que calcifica sus paredes; las articulaciones le dan flexibilidad.",
+      "Corallina officinalis tiene artejos más alargados; Lithophyllum forma costras no articuladas.",
+      "Fija carbonato cálcico en el intermareal y sirve de refugio a pequeños invertebrados. Antes se llamaba Corallina elongata."
+    ]
+  },
+  {
+    "id": "metacallophyllis-laciniata",
+    "tipo": "planta",
+    "imagenes": [
+      "img/metacallophyllis-laciniata-1.webp",
+      "img/metacallophyllis-laciniata-2.webp"
+    ],
+    "nombre": "Metacallophyllis laciniata",
+    "alternativas": [
+      "Callophyllis laciniata",
+      "Callofilis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Algas rojas",
+    "orden": "Kallymeniaceae",
+    "cientifico": "Metacallophyllis laciniata",
+    "pistas": [
+      "Roja oscura, brillante y blanda, con la lámina recortada en lóbulos anchos.",
+      "Crece en paredes y extraplomos sombreados del infralitoral, donde llega poca luz."
+    ],
+    "info": [
+      "Rodófitas, familia Kallymeniaceae.",
+      "Lámina membranosa de color rojo oscuro, dividida en lóbulos o lacinias; talo blando y brillante.",
+      "Fondos rocosos sombreados y charcas del infralitoral atlántico; en la Península en el norte y el oeste.",
+      "Perenne; vive en ambientes con poca luz, sobre paredes y extraplomos.",
+      "Otras algas rojas foliosas tienen la lámina entera o con nervios; esta se divide en lacinias.",
+      "Su nombre cambió: antes se llamaba Callophyllis laciniata."
+    ]
+  },
+  {
+    "id": "quercus-ilex",
+    "tipo": "planta",
+    "imagenes": [
+      "img/quercus-ilex-1.webp",
+      "img/quercus-ilex-2.webp"
+    ],
+    "nombre": "Quercus ilex",
+    "alternativas": [
+      "Encina",
+      "Carrasca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus ilex",
+    "pistas": [
+      "Árbol perenne de hojas duras y pequeñas, a veces espinosas, y bellota con cúpula de escamas.",
+      "Forma dehesas y bosques mediterráneos; su fruto engorda al cerdo ibérico en otoño."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia del roble, el alcornoque y el castaño.",
+      "Árbol perenne de hojas coriáceas, pequeñas, con borde espinoso o entero; flores en amentos; bellota con cúpula de escamas.",
+      "Bosques y dehesas de la región mediterránea; casi toda la Península y Baleares, y falta en el norte húmedo.",
+      "Perenne y esclerófilo: resiste la sequía; florece en primavera y la bellota madura en otoño.",
+      "El alcornoque (Q. suber) tiene corteza de corcho; el quejigo (Q. faginea) es marcescente y de hojas lobuladas.",
+      "Su bellota alimenta al cerdo ibérico; la dehesa es un paisaje cultural protegido."
+    ]
+  },
+  {
+    "id": "pinus-halepensis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pinus-halepensis-1.webp",
+      "img/pinus-halepensis-2.webp"
+    ],
+    "nombre": "Pinus halepensis",
+    "alternativas": [
+      "Pino carrasco",
+      "Pino de Alepo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus halepensis",
+    "pistas": [
+      "Conífera de copa clara con acículas finas en parejas y piñas pequeñas de escamas salientes.",
+      "Coloniza suelos calizos secos y repuebla tras los incendios en todo el litoral mediterráneo."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), coníferas.",
+      "Acículas delgadas y flexibles en parejas; piñas pedunculadas de escamas con apófisis; copa irregular y clara.",
+      "Litoral y montes secos mediterráneos sobre calizas; casi todo el este y el sur peninsular y Baleares.",
+      "Polinización por viento en primavera; las piñas maduran a los dos años y se abren con el calor.",
+      "P. pinaster tiene acículas largas y rígidas y piñas sentadas; P. pinea tiene copa en sombrilla y piñones comestibles.",
+      "Se repuebla tras los incendios; su resina se explotó y su madera se usa en palés y construcción."
+    ]
+  },
+  {
+    "id": "fagus-sylvatica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/fagus-sylvatica-1.webp",
+      "img/fagus-sylvatica-2.webp"
+    ],
+    "nombre": "Fagus sylvatica",
+    "alternativas": [
+      "Haya"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Fagus sylvatica",
+    "pistas": [
+      "Árbol de corteza lisa y gris, hojas ovales de nervios marcados y frutos en cúpula erizada.",
+      "Sus bosques buscan la humedad de las montañas; en otoño tiñe el paisaje de cobre."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae).",
+      "Árbol caducifolio de corteza lisa y gris; hojas ovales con nervios marcados; fruto en hayuco, dentro de una cúpula erizada.",
+      "Bosques húmedos y frescos, sobre suelos calizos o silíceos; Pirineos, Cordillera Cantábrica, Sistema Ibérico y algunos macizos catalanes.",
+      "Florece en primavera, a la vez que brotan las hojas, y produce hayucos cada dos a cinco años.",
+      "El castaño tiene hojas aserradas y erizo espinoso; los robles tienen hojas lobuladas.",
+      "Madera muy apreciada para muebles y leña; sus hayedos son hábitat de interés comunitario."
+    ]
+  },
+  {
+    "id": "ilex-aquifolium",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ilex-aquifolium-1.webp",
+      "img/ilex-aquifolium-2.webp"
+    ],
+    "nombre": "Ilex aquifolium",
+    "alternativas": [
+      "Acebo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Aquifoliaceae",
+    "cientifico": "Ilex aquifolium",
+    "pistas": [
+      "Arbusto siempre verde de hojas duras con borde espinoso y frutos rojos que duran el invierno.",
+      "Solo los pies hembra dan frutos; crece en bosques umbrosos del norte y de las montañas."
+    ],
+    "info": [
+      "Aquifoliáceas (Aquifoliaceae).",
+      "Arbusto o arbolito perenne; hojas coriáceas de borde ondulado y espinoso (enteras en las ramas altas); flores blancas pequeñas; fruto en drupa roja.",
+      "Bosques húmedos y sombreados y setos; norte y montañas de la Península (Cantábrica, Pirineos, Galicia, Sistema Central).",
+      "Dioico: hay pies macho y pies hembra, y solo estos dan frutos, que maduran en invierno.",
+      "El durillo (Viburnum tinus) tiene hojas sin espinas; en el rusco (Ruscus) lo que parece hoja es un tallo.",
+      "Frutos tóxicos para las personas pero alimento invernal de las aves; está protegido y es símbolo navideño."
+    ]
+  },
+  {
+    "id": "calluna-vulgaris",
+    "tipo": "planta",
+    "imagenes": [
+      "img/calluna-vulgaris-1.webp",
+      "img/calluna-vulgaris-2.webp"
+    ],
+    "nombre": "Calluna vulgaris",
+    "alternativas": [
+      "Brezo",
+      "Berezo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Calluna vulgaris",
+    "pistas": [
+      "Mata baja de hojas diminutas como escamas y flores rosadas en espigas, que cubre landas ácidas.",
+      "Florece al final del verano y tiñe de malva los montes; con ella se hacían escobas y camas."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae).",
+      "Mata perenne de hojas escuamiformes diminutas; flores rosadas en racimos terminales; fruto en cápsula.",
+      "Brezales y landas de suelo ácido, desde el nivel del mar al piso montano; norte y oeste peninsular y montañas del centro.",
+      "Florece de julio a octubre; necesita suelos ácidos y pobres y tolera el pastoreo.",
+      "Las especies del género Erica tienen hojas aciculares y flores distintas; ninguna tiene hojas escuamiformes.",
+      "Forma los brezales atlánticos, hábitat protegido; se usa en jardinería y para escobas y camas."
+    ]
+  },
+  {
+    "id": "equisetum-arvense",
+    "tipo": "planta",
+    "imagenes": [
+      "img/equisetum-arvense-1.webp",
+      "img/equisetum-arvense-2.webp"
+    ],
+    "nombre": "Equisetum arvense",
+    "alternativas": [
+      "Cola de caballo",
+      "Equiseto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Equisetaceae",
+    "cientifico": "Equisetum arvense",
+    "pistas": [
+      "Hierba de tallos verdes articulados y acanalados, con ruedas de ramitas finas en los nudos.",
+      "En primavera saca tallos pardos con una espiga de esporas; su rizoma invade cultivos y cunetas."
+    ],
+    "info": [
+      "Equisetáceas (Equisetaceae), helechos primitivos.",
+      "Tallos verdes estériles, articulados y acanalados, con verticilos de ramas; los fértiles son pardos y llevan una espiga de esporangios.",
+      "Suelos húmedos, bordes de río, cunetas y cultivos; casi toda la Península.",
+      "Se reproduce por esporas (tallos fértiles en primavera) y sobre todo por un rizoma subterráneo muy profundo.",
+      "E. palustre y E. sylvaticum tienen los tallos y las ramas de otra forma; ninguna otra hierba común los tiene articulados así.",
+      "Planta medicinal antigua (diurética) y mala hierba difícil de erradicar por su rizoma."
+    ]
+  }
+]

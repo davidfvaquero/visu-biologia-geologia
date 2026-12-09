@@ -1,0 +1,125 @@
+[
+  {
+    "id": "amanita-phalloides",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/amanita-phalloides-1.webp",
+      "img/amanita-phalloides-2.webp"
+    ],
+    "nombre": "Amanita phalloides",
+    "alternativas": [
+      "Oronja verde",
+      "Seta mortal"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita phalloides",
+    "pistas": [
+      "Sombrero verdoso, láminas blancas, anillo en el pie y una bolsa blanca en la base.",
+      "Crece bajo robles y hayas en otoño; es la más peligrosa de las que se recogen y no tiene antídoto."
+    ],
+    "info": [
+      "Basidiomiceto del orden Agaricales, familia Amanitaceae.",
+      "Sombrero verde oliva a amarillento y liso; láminas blancas y libres; anillo amplio y blanco; volva en saco en la base.",
+      "Bosques de robles, castaños y hayas, también con pinos; verano y otoño; común en el norte y en las montañas.",
+      "Micorrízica; sus amatoxinas son termoestables y una sola seta puede matar a un adulto.",
+      "Agaricus tiene láminas rosadas o pardas y no lleva volva en saco; A. citrina es más pálida y huele a patata.",
+      "Mortal: causa la mayoría de las intoxicaciones graves por setas; no hay antídoto y solo cabe tratamiento hospitalario."
+    ]
+  },
+  {
+    "id": "cantharellus-cibarius",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/cantharellus-cibarius-1.webp",
+      "img/cantharellus-cibarius-2.webp"
+    ],
+    "nombre": "Cantharellus cibarius",
+    "alternativas": [
+      "Rebozuelo",
+      "Chantarela"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Cantharellaceae",
+    "cientifico": "Cantharellus cibarius",
+    "pistas": [
+      "Amarilla como la yema de huevo, con pliegues bajos en vez de láminas y olor afrutado.",
+      "Sale en grupos bajo robles y hayas en verano y otoño; no se puede cultivar."
+    ],
+    "info": [
+      "Basidiomiceto del orden Cantharellales, familia Cantharellaceae.",
+      "Color amarillo huevo uniforme; sombrero embudado de margen ondulado; himenio con pliegues bajos, no láminas; pie macizo.",
+      "Bosques de robles, hayas y pinos, en suelos frescos; verano y otoño; norte y montañas.",
+      "Micorrízica; crece en grupos y huele a albaricoque; no se cultiva.",
+      "Omphalotus olearius es naranja, con láminillas verdaderas y en manojos sobre madera; Hygrophoropsis aurantiaca también tiene láminas.",
+      "Comestible excelente y muy buscado; hay que evitar la seta de olivo, que es tóxica."
+    ]
+  },
+  {
+    "id": "hydnum-repandum",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/hydnum-repandum-1.webp",
+      "img/hydnum-repandum-2.webp"
+    ],
+    "nombre": "Hydnum repandum",
+    "alternativas": [
+      "Seta de erizo",
+      "Lengua de vaca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Hydnaceae",
+    "cientifico": "Hydnum repandum",
+    "pistas": [
+      "Sombrero de tono crema con aguijones blandos colgando por debajo.",
+      "Crece en el suelo del bosque, no sobre madera; los pinchos se sueltan al tocarla."
+    ],
+    "info": [
+      "Basidiomiceto del orden Cantharellales, familia Hydnaceae.",
+      "Sombrero de crema a anaranjado pálido e irregular; himenio con aguijones colgantes; pie robusto y blanco.",
+      "Bosques de planifolios y coníferas, en suelos frescos; verano y otoño; norte y montañas.",
+      "Micorrízica; los aguijones se desprenden al frotar y la carne es frágil.",
+      "Hydnum rufescens es más rojizo y pequeño; ningún hongo con poros o láminas tiene aguijones.",
+      "Comestible bueno; los ejemplares viejos amarguean y conviene hervirlos un poco."
+    ]
+  },
+  {
+    "id": "amandinea-punctata",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/amandinea-punctata-1.webp",
+      "img/amandinea-punctata-2.webp"
+    ],
+    "nombre": "Amandinea punctata",
+    "alternativas": [
+      "Liquen de puntos negros"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Caliciaceae",
+    "cientifico": "Amandinea punctata",
+    "pistas": [
+      "Costra gris verdosa pegada a la corteza, sembrada de puntitos oscuros diminutos.",
+      "Vive en troncos y ramas, incluso en ciudades; su presencia avisa de polvo y contaminación."
+    ],
+    "info": [
+      "Liquen: hongo ascomicete de la familia Caliciaceae asociado a un alga verde.",
+      "Costra fina, gris verdosa, con apotecios oscuros pequeños y abundantes sobre la corteza.",
+      "Cortezas, ramas y madera muerta, a veces rocas; muy común en toda Europa, también en ciudades.",
+      "El hongo aporta agua y sales y el alga fabrica el alimento por fotosíntesis.",
+      "Otras costras grises con puntos oscuros (Lecidella, Buellia) se separan con microscopio; Xanthoria es naranja y foliácea.",
+      "Bioindicador de contaminación y de aporte de nitrógeno; coloniza cortezas jóvenes."
+    ]
+  }
+]

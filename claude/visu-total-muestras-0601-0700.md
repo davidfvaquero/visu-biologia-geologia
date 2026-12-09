@@ -40,3 +40,33 @@ Fichas contrastadas con [Mindat](https://www.mindat.org/), [Webmineral](https://
 - **hierro** (Hierro meteorítico) · Espacio · C · Sin comunidad · Fotos CC0 de Darla Sondrol (GeoDIL, hierro-níquel) y de Jon Taylor (CC BY-SA 2.0, Henbury). Ficha: [NASA: meteoritos metálicos](https://science.nasa.gov/solar-system/meteors-meteorites/).
 
 Nota: los 4 grupos de geología y el de espacio quedan por debajo de lo pedido en Espacio (3 de 5) porque no había fotos limpias de Eris, Haumea, Makemake, cinturón de asteroides ni nube de Oort (solo recreaciones o puntos sin detalle). Se deja constancia en `claude/pendientes-foto.md`.
+
+## Lote 7 · Plantas, hongos y líquenes (deepseek, 18 muestras)
+
+Fichas contrastadas con [Flora Iberica](http://www.floraiberica.es/), [Anthos](https://www.anthos.es/), [GBIF](https://www.gbif.org/), [AlgaeBase](https://www.algaebase.org/) y [Index Fungorum](https://www.indexfungorum.org/). Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA o dominio público) y de iNaturalist (CC0 o CC BY), con autor y licencia en `creditos.json`.
+
+Aviso de duplicados: seis candidatas de la lista de prioridad B (`Convallaria majalis`, `Corema album`, `Drosera rotundifolia`, `Eryngium maritimum`, `Saccharina latissima` y `Asplenium scolopendrium`) ya estaban publicadas en lotes anteriores con otro id (a veces con el nombre antiguo, como *Phyllitis scolopendrium* o *Laminaria saccharina*); no se repiten. Al agotarse las B con foto limpia (el resto eran microalgas al microscopio), el grupo se completó con prioridad C.
+
+### Plantas (14)
+- **bromus-sterilis** · Plantas · B · Galicia · Dos fotos de Michel Langeveld (CC BY-SA 4.0), espiguillas colgantes. Ficha: [Flora Iberica: Bromus](http://www.floraiberica.es/).
+- **narcissus-dubius** · Plantas · B · Galicia · Flor blanca (dominio público, CavallBernat) y otra de Natur'Oc (CC BY-SA 4.0). Ficha: [Anthos: Narcissus dubius](https://www.anthos.es/).
+- **saccorhiza-polyschides** · Plantas · B · Galicia, Cantabria · Ejemplar varado (Voctir, CC BY-SA 4.0) y base bulbosa (Cwmhiraeth, CC BY-SA 3.0). Ficha: [AlgaeBase: Saccorhiza](https://www.algaebase.org/).
+- **undaria-pinnatifida** · Plantas · B · Galicia, Cantabria · Dos fotos de iNaturalist: John Barkla y Leon Perrie (CC BY). Ficha: [AlgaeBase: Undaria](https://www.algaebase.org/).
+- **vaccinium-myrtillus** · Plantas · B · Galicia · Bayas azul-negras (J. Triepke, CC BY 2.0) y mata con frutos verdes (Ryan Hodnett, CC BY-SA 4.0). Ficha: [Flora Iberica: Vaccinium](http://www.floraiberica.es/).
+- **gelidium-corneum** · Plantas · B · Galicia, Cantabria · Dos fotos: Duarte Frade (CC BY) y Joxemai (CC BY-SA 3.0). Ficha: [AlgaeBase: Gelidium corneum](https://www.algaebase.org/).
+- **ellisolandia-elongata** · Plantas · B · Cantabria · Charca (Rúdisicyon, CC BY-SA 4.0) y talo en roca (Neto et al. 2020, CC BY 4.0). Ficha: [AlgaeBase: Ellisolandia](https://www.algaebase.org/).
+- **metacallophyllis-laciniata** · Plantas · B · Galicia · Dos fotos de iNaturalist: Fraser Higgins (CC BY) y CC0. Ficha: [AlgaeBase: Metacallophyllis](https://www.algaebase.org/).
+- **quercus-ilex** · Plantas · C · Sin comunidad · Bellotas (Meneerke bloem, CC BY-SA 4.0) y bellota entre hojas (SABENCIA, CC BY-SA 4.0). Ficha: [Flora Iberica: Quercus](http://www.floraiberica.es/).
+- **pinus-halepensis** · Plantas · C · Sin comunidad · Árbol (Christian Ferrer, CC BY-SA 3.0) y piña (Christian Ferrer, CC BY-SA 4.0). Ficha: [Flora Iberica: Pinus](http://www.floraiberica.es/).
+- **fagus-sylvatica** · Plantas · C · Sin comunidad · Hojas (Crusier, CC BY-SA 3.0) y copa otoñal (Markusmachtphotos, CC BY-SA 4.0). Ficha: [Flora Iberica: Fagus](http://www.floraiberica.es/).
+- **ilex-aquifolium** · Plantas · C · Sin comunidad · Dos fotos con frutos: Balise42 (CC BY-SA 4.0) y Halfp!nt (CC BY 4.0). Ficha: [Flora Iberica: Ilex](http://www.floraiberica.es/).
+- **calluna-vulgaris** · Plantas · C · Sin comunidad · Brezal en flor (Robert Flogaus-Faust, CC BY 4.0) y flores de cerca (Krzysztof Ziarnek, CC BY-SA 4.0). Ficha: [Flora Iberica: Calluna](http://www.floraiberica.es/).
+- **equisetum-arvense** · Plantas · C · Sin comunidad · Tallos estériles (Stefan.lefnaer, CC BY-SA 4.0) y detalle de los tallos (Sten Porse, CC BY-SA 3.0). Ficha: [Flora Iberica: Equisetum](http://www.floraiberica.es/).
+
+### Hongos y líquenes (4)
+- **amanita-phalloides** · Hongos y líquenes · C · Sin comunidad · Dos fotos: George Chernilevsky (dominio público) y Holger Krisp (CC BY 3.0). Ficha: [Index Fungorum: Amanita phalloides](https://www.indexfungorum.org/).
+- **cantharellus-cibarius** · Hongos y líquenes · C · Sin comunidad · Dos fotos: Andreas Kunze (CC BY-SA 3.0) y George Chernilevsky (dominio público). Ficha: [Index Fungorum: Cantharellus](https://www.indexfungorum.org/).
+- **hydnum-repandum** · Hongos y líquenes · C · Sin comunidad · Dos fotos de Holger Krisp (CC BY 3.0). Ficha: [Index Fungorum: Hydnum](https://www.indexfungorum.org/).
+- **amandinea-punctata** · Hongos y líquenes · C · Sin comunidad · Dos fotos de iNaturalist: CC0 y Alexis Tinker-Tsavalas (CC BY). Ficha: [Index Fungorum: Amandinea](https://www.indexfungorum.org/).
+
+Nota: el resto de las B de plantas disponibles eran microalgas y cianobacterias al microscopio (Asterionella, Scenedesmus, Oscillatoria, Lingulodinium), sin foto limpia de la especie; se quedan fuera del lote.
