@@ -12,15 +12,15 @@
     "orden": "Axonema",
     "pistas": [
       "Microtubos en anillo: nueve dobletes alrededor de un par central, en corte transversal.",
-      "Estructura del cilio y el flagelo; el par central y los dobletes periféricos se ven al microscopio electrónico."
+      "Organelo de movimiento celular con par central y dobletes periféricos en corte transversal."
     ],
     "info": [
-      "Corte transversal de axonema de cilio o flagelo, estructura 9+2 de microtúbulos.",
-      "Microscopía electrónica de transmisión; aumento de varios miles de x.",
-      "Nueve dobletes de microtúbulos en anillo alrededor de dos microtúbulos centrales; nexinas y brazos de dineína.",
+      "Corte transversal de axonema de cilio o flagelo, estructura 9+2 de microtubos.",
+      "Microscopía electron de transmision; aumento de varios miles de x.",
+      "Nueve dobletes de microtubos en anillo alrededor de dos microtubos centrales; nexinas y brazos de dineína.",
       "Un microtubo simple o un anillo incompleto no es un axonema 9+2 completo.",
-      "Estructura ciltual que genera el movimiento de cilios y flagelos por deslizamiento de microtúbulos.",
-      "Base de cilios y flagelos de células eucariotas, epitelios respiratorios y espermatozoides."
+      "Estructura ciltual que genera el movimiento de cilios y flagelos por deslizamiento de microtubos.",
+      "Base de cilios y flagelos de celulas eucariotas, epitelios respiratorios y espermatozoides."
     ]
   },
   {
@@ -28,7 +28,7 @@
     "tipo": "histologia",
     "imagenes": ["img/traqueidas-1.webp", "img/traqueidas-2.webp"],
     "nombre": "Traqueidas",
-    "alternativas": ["Elemento de la xilema", "Célula conductora de agua"],
+    "alternativas": ["Elemento de la xilema", "Celula conductora de agua"],
     "prioridad": "B",
     "comunidades": ["Cantabria"],
     "reino": "Plantae",
@@ -36,15 +36,15 @@
     "orden": "Xilema",
     "pistas": [
       "Celula vegetal muerta y hueca con paredes engrosadas que conduce savia bruta.",
-      "Paredes con hoyos o perforaciones; forma parte de la madera leñosa de tallos y raices."
+      "Paredes con hoyos o perforaciones; forma parte de la madera lenosa de tallos y raices."
     ],
     "info": [
-      "Celula muerta y alargada del xilema leñoso, conductora de agua y sales.",
+      "Celula muerta y alargada del xilema lenoso, conductora de agua y sales.",
       "Tincion de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
       "Paredes secundarias engrosadas de lignina con hoyos (perforaciones) entre celulas; sin placas cribas.",
       "Los vasos de la xilema son mas anchos y llevan placas perforadoras; el floema conduce azucares, no agua.",
-      "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén mecánico.",
-      "Tallos, raices y hojas de plantas vasculares leñosas (arboles y arbustos)."
+      "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén meccanico.",
+      "Tallos, raices y hojas de plantas vasculares lenosas (arboles y arbustos)."
     ]
   },
   {

@@ -1,1 +1,98 @@
-[]
+[
+  {
+    "id": "traqueidas",
+    "tipo": "histologia",
+    "imagenes": [],
+    "nombre": "Traqueidas",
+    "alternativas": ["Elemento de la xilema", "Celula conductora de agua"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Plantae",
+    "grupo": "Tejido vascular",
+    "orden": "Xilema",
+    "pistas": [
+      "Celula vegetal muerta y hueca con paredes engrosadas que conduce savia bruta.",
+      "Paredes con hoyos o perforaciones; forma parte de la madera lenosa de tallos y raices."
+    ],
+    "info": [
+      "Celula muerta y alargada del xilema lenoso, conductora de agua y sales.",
+      "Tincion de safranina-fast green o azul de toluidina; aumento de 100 a 400x.",
+      "Paredes secundarias engrosadas de lignina con hoyos (perforaciones) entre celulas; sin placas cribas.",
+      "Los vasos de la xilema son mas anchos y llevan placas perforadoras; el floema conduce azucares, no agua.",
+      "Conduce agua y sales minerales desde las raices hacia las hojas y aporta sostén mecánico.",
+      "Tallos, raices y hojas de plantas vasculares lenosas (arboles y arbustos)."
+    ]
+  },
+  {
+    "id": "tricoma-peltado",
+    "tipo": "histologia",
+    "imagenes": [],
+    "nombre": "Tricoma peltado",
+    "alternativas": ["Tricoma", "Pelo vegetal"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y Leon"],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Epidermis",
+    "pistas": [
+      "Pelo de la epidermis con tallo y cabeza ancha en forma de disco.",
+      "Se encuentra en hojas de olivo y otras plantas; reduce la perdida de agua."
+    ],
+    "info": [
+      "Pelo vegetal pluricelular de la epidermis, con cabeza en forma de disco o escudo sobre un tallo.",
+      "Microscopio de luz o contraste de fase; aumento de 100 a 400x.",
+      "Cabeza ancha y plana unida por un corto tallo a la epidermis; secreta aceites esenciales o resinas.",
+      "El tricoma simple es un solo pelo alargado; el glandular tiene una cabeza secretora distinta.",
+      "Protege contra herbivoros, reduce la transpiracion y secreta sustancias aromáticas o defensivas.",
+      "Epidermis de hojas y tallos de plantas como el olivo y otras especies mediterraneas."
+    ]
+  },
+  {
+    "id": "desmosomas",
+    "tipo": "histologia",
+    "imagenes": [],
+    "nombre": "Desmosomas",
+    "alternativas": ["Juncion celular", "Desmosoma"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Junciones celulares",
+    "pistas": [
+      "Puntos de adherencia entre celulas vecinas de un epitelio, como remaches.",
+      "Muy abundantes en piel y otras tissues sometidas a estiramiento mecánico."
+    ],
+    "info": [
+      "Juncion celular de anclaje que une celulas adyacentes de un epitelio.",
+      "Microscopía electron de transmision; aumento de decenas de miles de x.",
+      "Placa densa en la membrana citoplasmatica con filamentos de queratina que se insertan en ella.",
+      "Las uniones estrechas sellan el espacio intercelular; los desmosomas solo anclan, no sellan.",
+      "Distribuye la tension mecánica entre celulas y da cohesión al tejido epitelial.",
+      "Epitelio estratificado plano de piel, esofago y vagina; tambien en tejido cardiaco (area composita)."
+    ]
+  },
+  {
+    "id": "tejido-conectivo-laxo",
+    "tipo": "histologia",
+    "imagenes": [],
+    "nombre": "Tejido conectivo laxo",
+    "alternativas": ["Conectivo laxo", "Tejido areolar"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Conectivo laxo",
+    "pistas": [
+      "Tejido con fibras finas y mucho espacio vacio entre celulas, bajo la epidermis.",
+      "Fibras de colageno y elastina dispersas con celulas de diversos tipos entre ellas."
+    ],
+    "info": [
+      "Tejido conectivo de sostén suave y relleno, con matriz poco densa y muchas celulas.",
+      "Tincion de hematoxilina-eosina o azul de toluidina; aumento de 100 a 400x.",
+      "Fibras de colageno (eosinofilas) y elastina (basofilas) entre fibroblastos, macrófagos y mastocitos.",
+      "El conectivo denso tiene mas fibras y menos celulas; el adiposo tiene principalmente adipocitos.",
+      "Rellena espacios, sostiene epitelios y permite el paso de nutrientes y celulas de defensa.",
+      "Bajo la epidermis, alrededor de vasos y nervios, en mucosas y espacios entre organos."
+    ]
+  }
+]

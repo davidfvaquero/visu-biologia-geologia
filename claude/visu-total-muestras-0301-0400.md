@@ -64,4 +64,7 @@
 | bos-taurus | Mamíferos | Bos taurus | B | bos-taurus-1, -2 | foto OK |
 | lynx-pardinus | Mamíferos | Lynx pardinus | B | lynx-pardinus-1, -2 | foto OK |
 | halichoerus-grypus | Mamíferos | Halichoerus grypus | B | halichoerus-grypus-1, -2 | foto OK |
+| traqueidas | Histología | Traqueidas | B | traqueidas-1, traqueidas-2 | en deck.js |
+| tricoma-peltado | Histología | Tricoma peltado | B | tricoma-peltado-1 | en deck.js |
+| ebolavirus-sp | Microorganismos | Virus del Ébola | B | ebolavirus-sp-1, ebolavirus-sp-2 | en deck.js |
 

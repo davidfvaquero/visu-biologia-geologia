@@ -2,7 +2,7 @@
   {
     "id": "ebolavirus-sp",
     "tipo": "histologia",
-    "imagenes": ["img/ebolavirus-sp-1.webp", "img/ebolavirus-sp-2.webp"],
+    "imagenes": ["img/ebolavirus-sp-1.webp"],
     "nombre": "Virus del Ébola",
     "alternativas": ["Ebola", "Filovirus"],
     "prioridad": "B",
@@ -12,7 +12,7 @@
     "orden": "Mononegavirales",
     "cientifico": "Orthoebolavirus sp.",
     "pistas": [
-      "Virus filiforme, en forma de hilo o de lazo, solo visible al microscopio electronico.",
+      "Particula filiforme, en forma de hilo o de lazo, solo visible al microscopio electronico.",
       "Provoca fiebre hemorragica grave; se transmite por contacto con fluidos corporales."
     ],
     "info": [

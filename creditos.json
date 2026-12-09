@@ -1271,6 +1271,12 @@
     "enlace": "https://www.inaturalist.org/photos/592984484",
     "url": "https://www.inaturalist.org/photos/592984484"
   },
+  "ebolavirus-sp-1": {
+    "autor": "CDC/ Cynthia Goldsmith",
+    "licencia": "dominio publico",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ebola_Virus_TEM_PHIL_1832_lores.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ebola_Virus_TEM_PHIL_1832_lores.jpg"
+  },
   "echinaster-sepositus-1": {
     "autor": "mirela88",
     "licencia": "CC0",
@@ -3521,11 +3527,29 @@
     "enlace": "https://www.inaturalist.org/observations/237719717",
     "url": "https://www.inaturalist.org/observations/237719717"
   },
+  "traqueidas-1": {
+    "autor": "John Alan Elson",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x1.jpg"
+  },
+  "traqueidas-2": {
+    "autor": "John Alan Elson",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg"
+  },
   "travertino-1": {
     "autor": "Bobjgalindo",
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Travertine_hot_spring_deposit.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Travertine_hot_spring_deposit.jpg"
+  },
+  "tricoma-peltado-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Peltate_Trichome_in_Abaxial_Epidermis_of_Ligustrum_%2836198189074%29.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Peltate_Trichome_in_Abaxial_Epidermis_of_Ligustrum_%2836198189074%29.jpg"
   },
   "tritia-reticulata-1": {
     "autor": "rebekahbajko",
