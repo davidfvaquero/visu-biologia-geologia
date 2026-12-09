@@ -171,7 +171,7 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 
 ## Lote 6 — plantas
 
-- **fumaria-officinalis** (`lotes/pendientes-foto/Plantas.json`): pendiente de fotografías limpias donde sean visibles los rasgos diagnósticos; las candidatas examinadas tienen manos, sujeto pequeño, fondo con objetos o no muestran rasgos suficientes para confirmar la especie. No entra en el lote. Ficha: [Herbario UPNA](https://www.unavarra.es/herbario/htm/Fuma_offi.htm); taxonomía y distribución: [GBIF](https://www.gbif.org/species/5334217).
+- **fumaria-officinalis**: resuelta; sale de `lotes/pendientes-foto/` y entra en `lotes/0501-0600/Plantas.json` con dos fotos de iNaturalist (Thomas Koffel y zebedeugalinha, CC BY) en las que se ven las flores rosadas con espolón y las hojas divididas.
 
 ## Lote 6 — histología y microorganismos
 

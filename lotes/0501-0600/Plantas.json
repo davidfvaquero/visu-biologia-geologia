@@ -1,0 +1,480 @@
+[
+  {
+    "id": "fumaria-officinalis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/fumaria-officinalis-1.webp",
+      "img/fumaria-officinalis-2.webp"
+    ],
+    "nombre": "Fumaria officinalis",
+    "alternativas": [
+      "Fumaria",
+      "Palomilla"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Papaveraceae",
+    "cientifico": "Fumaria officinalis",
+    "pistas": [
+      "Hierba anual de hojas muy divididas y flores rosadas con la punta púrpura, en racimos.",
+      "Sus florecillas llevan un pequeño espolón; crece como mala hierba en cultivos y terrenos removidos."
+    ],
+    "info": [
+      "Papaveráceas (Papaveraceae), subfamilia Fumarioideae; a veces se ha tratado como familia Fumariaceae.",
+      "Hojas muy divididas, de segmentos estrechos; flores rosadas con el ápice púrpura en racimos; fruto pequeño y globoso.",
+      "Cultivos, baldíos y terrenos removidos; presente en casi toda la península ibérica.",
+      "Planta anual; florece de marzo a junio y se reproduce por semilla.",
+      "Frente a F. capreolata, tiene flores menores y segmentos de hoja más estrechos.",
+      "Maleza frecuente de cultivos; se ha usado en herbolaria tradicional como depurativa."
+    ]
+  },
+  {
+    "id": "arctotheca-calendula",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/arctotheca-calendula-1.webp",
+      "img/arctotheca-calendula-2.webp"
+    ],
+    "nombre": "Arctotheca calendula",
+    "alternativas": [
+      "Arctotheca",
+      "Calendula silvestre"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asteraceae",
+    "cientifico": "Arctotheca calendula",
+    "pistas": [
+      "Hierba baja de hojas lobuladas con flores amarillas parecidas a margaritas de centro oscuro.",
+      "Procede del sur de África y se ha naturalizado en arenales y bordes de caminos del litoral."
+    ],
+    "info": [
+      "Asteráceas (Asteraceae), la familia de las margaritas y los girasoles.",
+      "Hierba anual o perenne de tallos postrados; hojas lobuladas; capítulos amarillos con disco central oscuro.",
+      "Arenales, dunas y lugares alterados; originaria de Sudáfrica y naturalizada en las costas mediterráneas.",
+      "Florece en primavera; se extiende por semillas y por tallos que enraízan.",
+      "Sus capítulos recuerdan a una margarita, pero el centro oscuro y las hojas lobuladas la caracterizan.",
+      "Se cultiva como ornamental y se comporta como colonizadora en zonas alteradas."
+    ]
+  },
+  {
+    "id": "convallaria-majalis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/convallaria-majalis-1.webp",
+      "img/convallaria-majalis-2.webp"
+    ],
+    "nombre": "Convallaria majalis",
+    "alternativas": [
+      "Lirio de los valles",
+      "Muguete",
+      "Convallaria"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asparagaceae",
+    "cientifico": "Convallaria majalis",
+    "pistas": [
+      "Pequeñas flores blancas acampanadas que cuelgan en un racimo bajo dos o tres hojas anchas.",
+      "Después maduran bayas rojas; toda la planta es tóxica y vive en bosques frescos y sombreados."
+    ],
+    "info": [
+      "Asparagáceas (Asparagaceae); antes se incluía en las liliáceas.",
+      "Dos o tres hojas anchas y pecioladas; flores blancas acampanadas colgantes en racimo; bayas rojas.",
+      "Bosques frescos y sombreados de Europa; en España, sobre todo en el Pirineo y la cordillera Cantábrica.",
+      "Perenne y rizomatosa; florece en primavera y se propaga por rizomas.",
+      "El sello de Salomón tiene las flores a lo largo del tallo y en las axilas; aquí cuelgan de un solo escapo.",
+      "Muy tóxica por glucósidos cardíacos; se cultiva como ornamental y tuvo uso medicinal."
+    ]
+  },
+  {
+    "id": "geranium-pusillum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/geranium-pusillum-1.webp",
+      "img/geranium-pusillum-2.webp"
+    ],
+    "nombre": "Geranium pusillum",
+    "alternativas": [
+      "Geranio pequeñito"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Geraniaceae",
+    "cientifico": "Geranium pusillum",
+    "pistas": [
+      "Hierba anual menuda, postrada, con hojas palmeadas lobuladas y flores lilas de cinco pétalos.",
+      "Su fruto alargado recuerda al pico de una grulla; crece en jardines, cultivos y bordes de camino."
+    ],
+    "info": [
+      "Geraniáceas (Geraniaceae), la familia de los geranios y las agujas de pastor.",
+      "Hierba anual de tallos tendidos; hojas palmeadas con lóbulos; flores lilas pequeñas de cinco pétalos; fruto en pico.",
+      "Terrenos ruderales, cultivos, jardines y caminos; extendida por Europa y común en España.",
+      "Anual; florece de primavera a verano y dispersa las semillas al abrirse el fruto.",
+      "Otras especies del género tienen flores mayores o hojas más redondeadas; esta destaca por su tamaño menudo.",
+      "Es una mala hierba frecuente en jardines y huertos, sin uso destacado."
+    ]
+  },
+  {
+    "id": "lolium-multiflorum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/lolium-multiflorum-1.webp",
+      "img/lolium-multiflorum-2.webp"
+    ],
+    "nombre": "Lolium multiflorum",
+    "alternativas": [
+      "Raygrás italiano",
+      "Raigrás italiano",
+      "Lolium"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Lolium multiflorum",
+    "pistas": [
+      "Gramínea de espiga alargada con espiguillas alternas y aristas cortas; hojas verdes y planas.",
+      "Se siembra en praderas de forraje y crece también en bordes de cultivos y caminos."
+    ],
+    "info": [
+      "Poáceas (Poaceae), la familia de los cereales y las gramíneas.",
+      "Espiga con espiguillas alternas pegadas al raquis y aristas cortas; hojas planas y verdes.",
+      "Praderas, bordes de cultivos y caminos; originaria de Europa y el Mediterráneo, cultivada y naturalizada.",
+      "Anual o bienal; florece en primavera y verano; es de crecimiento rápido.",
+      "El raigrás perenne tiene espiguillas sin aristas y más pequeñas; este las lleva.",
+      "Forraje muy apreciado para el ganado y para resembrar céspedes."
+    ]
+  },
+  {
+    "id": "musa-acuminata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/musa-acuminata-1.webp",
+      "img/musa-acuminata-2.webp"
+    ],
+    "nombre": "Musa acuminata",
+    "alternativas": [
+      "Banano",
+      "Platanero",
+      "Musa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Musaceae",
+    "cientifico": "Musa acuminata",
+    "pistas": [
+      "Planta gigante de hojas enormes y pseudotallo, con un racimo colgante de frutos alargados.",
+      "No es un árbol: su tronco es un conjunto de vainas foliares; se cultiva en regiones tropicales."
+    ],
+    "info": [
+      "Musáceas (Musaceae), familia de las plataneras.",
+      "Hierba gigante con pseudotallo y hojas grandes; inflorescencia colgante; frutos agrupados en manos.",
+      "Cultivos tropicales y subtropicales; en España se cultiva en Canarias.",
+      "Perenne rizomatosa; los frutos comerciales son partenocárpicos y sin semillas.",
+      "Las especies silvestres tienen semillas; los cultivares comestibles apenas las forman.",
+      "Su fruto es el plátano o banana, uno de los alimentos más cultivados del mundo."
+    ]
+  },
+  {
+    "id": "passiflora-caerulea",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/passiflora-caerulea-1.webp",
+      "img/passiflora-caerulea-2.webp"
+    ],
+    "nombre": "Passiflora caerulea",
+    "alternativas": [
+      "Pasionaria",
+      "Passiflora"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Passifloraceae",
+    "cientifico": "Passiflora caerulea",
+    "pistas": [
+      "Trepadora con zarcillos y flores llamativas de corona azulada y cinco pétalos pálidos.",
+      "Sus frutos son anaranjados y ovalados; se cultiva en jardines y se asilvestra en la costa."
+    ],
+    "info": [
+      "Pasifloráceas (Passifloraceae), familia de la fruta de la pasión.",
+      "Liana con zarcillos; hojas palmeadas; flores con corona de filamentos azules; fruto anaranjado.",
+      "Originaria de Sudamérica; cultivada y naturalizada en jardines y setos de la España mediterránea.",
+      "Trepadora perenne; florece de primavera a verano y trepa por zarcillos.",
+      "Otras pasionarias tienen flores rojas o frutos comestibles más grandes, como la fruta de la pasión.",
+      "Muy usada como ornamental por su flor; sus frutos no son apreciados."
+    ]
+  },
+  {
+    "id": "viola-canina",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/viola-canina-1.webp",
+      "img/viola-canina-2.webp"
+    ],
+    "nombre": "Viola canina",
+    "alternativas": [
+      "Violeta de perro",
+      "Violeta silvestre"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Violaceae",
+    "cientifico": "Viola canina",
+    "pistas": [
+      "Hierba perenne baja de hojas acorazonadas y flores azuladas sin perfume.",
+      "Su flor lleva un espolón corto; crece en pastos, brezales y claros de bosque."
+    ],
+    "info": [
+      "Violáceas (Violaceae), la familia de las violetas y los pensamientos.",
+      "Hierba perenne con hojas acorazonadas; flores azul-violeta de cinco pétalos y espolón corto.",
+      "Pastos, brezales y claros de bosque de Europa; en España, sobre todo en el norte y montañas.",
+      "Perenne; florece en primavera; además de flores vistosas produce otras pequeñas que se autopolinizan.",
+      "La violeta común es aromática; esta no huele y sus pétalos son de color azul-violeta.",
+      "Sin uso agrícola; forma parte de pastos y matorrales silvestres."
+    ]
+  },
+  {
+    "id": "umbilicus-rupestris",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/umbilicus-rupestris-1.webp",
+      "img/umbilicus-rupestris-2.webp"
+    ],
+    "nombre": "Umbilicus rupestris",
+    "alternativas": [
+      "Sombrerillo de agua",
+      "Hierba callera",
+      "Ombligo de Venus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Umbilicus rupestris",
+    "pistas": [
+      "Planta suculenta con hojas redondas y carnosas, con el rabillo en el centro de la hoja.",
+      "Vive en muros, tejados y rocas húmedas, y echa una espiga de flores verdosas."
+    ],
+    "info": [
+      "Crasuláceas (Crassulaceae), la familia de los sedos y las siemprevivas.",
+      "Hojas redondas, carnosas y peltadas; inflorescencia en espiga con flores verdosas; tallos tiernos.",
+      "Muros, rocas, tejados y taludes húmedos; oeste de Europa y región mediterránea.",
+      "Perenne suculenta; florece en primavera y verano; almacena agua en las hojas.",
+      "Otras crasuláceas forman rosetas apretadas; aquí las hojas son redondas y colgantes.",
+      "Se cultiva en rocallas y muros; sus hojas carnosas resisten la sequía."
+    ]
+  },
+  {
+    "id": "tradescantia-fluminensis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/tradescantia-fluminensis-1.webp",
+      "img/tradescantia-fluminensis-2.webp"
+    ],
+    "nombre": "Tradescantia fluminensis",
+    "alternativas": [
+      "Amor de hombre",
+      "Tradescantia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Commelinaceae",
+    "cientifico": "Tradescantia fluminensis",
+    "pistas": [
+      "Hierba rastrera de hojas lanceoladas y brillantes que forma alfombras densas en la sombra.",
+      "Sus flores tienen tres pétalos blancos; procede de Sudamérica y se asilvestra en jardines y riberas."
+    ],
+    "info": [
+      "Commelináceas (Commelinaceae), familia de las tradescantias.",
+      "Hierba perenne rastrera; hojas lanceoladas y brillantes; flores blancas de tres pétalos.",
+      "Sombra húmeda, jardines y riberas; originaria de Sudamérica y naturalizada en España.",
+      "Se propaga sobre todo de forma vegetativa, por fragmentos de tallo que enraízan.",
+      "La tradescantia zebrina tiene hojas rayadas de púrpura; esta las tiene verdes.",
+      "Ornamental y resistente, pero invasora en muchos ambientes húmedos."
+    ]
+  },
+  {
+    "id": "thujopsis-dolabrata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/thujopsis-dolabrata-1.webp",
+      "img/thujopsis-dolabrata-2.webp"
+    ],
+    "nombre": "Thujopsis dolabrata",
+    "alternativas": [
+      "Hiba",
+      "Ciprés del Japón"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Cupressaceae",
+    "cientifico": "Thujopsis dolabrata",
+    "pistas": [
+      "Conífera de ramillas aplanadas con hojas escamosas anchas y bandas blanquecinas en el envés.",
+      "Sus conos son globosos y verdes; procede de Asia oriental y se planta en jardines."
+    ],
+    "info": [
+      "Cupresáceas (Cupressaceae), la familia de los cipreses y las tuyas.",
+      "Árbol perenne con ramillas aplanadas; hojas escamosas anchas con bandas blancas por debajo; conos globosos.",
+      "Originaria de Japón; cultivada en jardines de Europa y sin asilvestrarse en España.",
+      "Monoica y siempreverde, de crecimiento lento; produce conos leñosos.",
+      "Las tuyas tienen hojas escamosas más pequeñas y menos anchas; aquí destacan las bandas blancas del envés.",
+      "Apreciada como ornamental y por su madera en Japón."
+    ]
+  },
+  {
+    "id": "simethis-mattiazzi",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/simethis-mattiazzi-1.webp",
+      "img/simethis-mattiazzi-2.webp"
+    ],
+    "nombre": "Simethis mattiazzi",
+    "alternativas": [
+      "Simethis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asphodelaceae",
+    "cientifico": "Simethis mattiazzi",
+    "pistas": [
+      "Hierba de hojas lineales y flores blancas estrelladas de seis pétalos en un racimo laxo.",
+      "Crece en brezales y pinares arenosos del occidente europeo, sobre todo en la costa atlántica."
+    ],
+    "info": [
+      "Asfodeláceas (Asphodelaceae); antes se incluía en las liliáceas.",
+      "Hojas lineales en roseta; flores blancas estrelladas de seis pétalos en racimo; fruto en cápsula.",
+      "Brezales, pinares y suelos arenosos y ácidos del oeste europeo; en España, sobre todo en Galicia.",
+      "Perenne con rizoma; florece en primavera.",
+      "Los asfodelos tienen flores amarillas o blancas mayores y hojas distintas; aquí la flor es blanca y estrellada.",
+      "Sin uso agrícola; indica suelos ácidos y arenosos."
+    ]
+  },
+  {
+    "id": "potamogeton-polygonifolius",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/potamogeton-polygonifolius-1.webp",
+      "img/potamogeton-polygonifolius-2.webp"
+    ],
+    "nombre": "Potamogeton polygonifolius",
+    "alternativas": [
+      "Potamogeton"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Potamogetonaceae",
+    "cientifico": "Potamogeton polygonifolius",
+    "pistas": [
+      "Planta acuática enraizada con hojas oblongas que flotan y una espiga de flores sobre el agua.",
+      "Vive en arroyos, turberas y aguas ácidas y tranquilas del occidente europeo."
+    ],
+    "info": [
+      "Potamogetonáceas (Potamogetonaceae), familia de las espigas de agua.",
+      "Hojas flotantes oblongas y pecioladas, además de sumergidas; inflorescencia en espiga sobre un pedúnculo.",
+      "Arroyos, turberas y aguas ácidas y remansadas; oeste de Europa.",
+      "Perenne acuática; florece en verano; polinización por el viento y el agua.",
+      "Otras espigas de agua tienen hojas más estrechas o no flotan; esta combina hojas flotantes anchas y espiga.",
+      "Indicadora de aguas limpias y ácidas; forma parte de la vegetación de turberas."
+    ]
+  },
+  {
+    "id": "zostera-noltii",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/zostera-noltii-1.webp",
+      "img/zostera-noltii-2.webp"
+    ],
+    "nombre": "Zostera noltii",
+    "alternativas": [
+      "Zostera enana",
+      "Seba enana",
+      "Zostera"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Zosteraceae",
+    "cientifico": "Zostera noltii",
+    "pistas": [
+      "Hierba marina de hojas estrechas y largas que forma praderas sobre fangos y arenas.",
+      "Florece bajo el agua con flores diminutas; sus praderas estabilizan el sedimento del litoral."
+    ],
+    "info": [
+      "Zosteráceas (Zosteraceae), fanerógamas marinas.",
+      "Hojas estrechas y largas; rizoma rastrero; flores diminutas en una espata.",
+      "Fangos y arenas intermareales de las costas atlánticas europeas.",
+      "Angiosperma marina perenne; se poliniza bajo el agua y forma praderas densas.",
+      "La zostera marina tiene hojas más largas y anchas; esta es más pequeña y de aguas someras.",
+      "Sus praderas estabilizan el sedimento y sirven de refugio; es un hábitat protegido."
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "diploschistes-muscorum",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/diploschistes-muscorum-1.webp", "img/diploschistes-muscorum-2.webp"],
+    "nombre": "Diploschistes muscorum",
+    "alternativas": ["Diploschistes"],
+    "prioridad": "B",
+    "comunidades": ["Castilla y León"],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Graphidaceae",
+    "cientifico": "Diploschistes muscorum",
+    "pistas": [
+      "Liquen costroso de color blanquecino con puntos negros hundidos, como pequeños cráteres.",
+      "Empieza viviendo sobre musgos y liquenes de suelo pobre, y luego los va cubriendo."
+    ],
+    "info": [
+      "Liquen ascomicete de la familia Graphidaceae; antes se situaba en Thelotremataceae.",
+      "Talo costroso blanquecino o grisáceo; apotecios negros hundidos, urceolados, dispersos por la costra.",
+      "Sobre musgos y líquenes del suelo en brezales, pastos pobres y montañas.",
+      "El hongo se asocia con un alga; al principio parasita líquenes del género Cladonia y después forma su propia costra.",
+      "Otros líquenes costrosos tienen apotecios en forma de disco; aquí están hundidos como cráteres.",
+      "Bioindicador de suelos pobres y poco alterados."
+    ]
+  },
+  {
+    "id": "amanita-muscaria",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/amanita-muscaria-1.webp", "img/amanita-muscaria-2.webp"],
+    "nombre": "Amanita muscaria",
+    "alternativas": ["Matamoscas", "Amanita roja", "Falsa oronja"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita muscaria",
+    "pistas": [
+      "Seta de sombrero rojo con verrugas blancas, láminas blancas y pie con anillo y volva.",
+      "Crece en bosques de coníferas y caducifolios; es tóxica y provoca trastornos nerviosos."
+    ],
+    "info": [
+      "Amanitáceas (Amanitaceae), hongos basidiomicetes.",
+      "Sombrero rojo con verrugas blancas; láminas blancas; pie blanco con anillo y volva.",
+      "Bosques de coníferas y caducifolios, sobre suelos ácidos; común en el norte de España.",
+      "Micorrízica; fructifica en otoño y se asocia con raíces de árboles.",
+      "La oronja tiene sombrero anaranjado, láminas amarillas y no lleva verrugas blancas.",
+      "Tóxica y alucinógena; no debe consumirse."
+    ]
+  },
+  {
+    "id": "boletus-edulis",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/boletus-edulis-1.webp", "img/boletus-edulis-2.webp"],
+    "nombre": "Boletus edulis",
+    "alternativas": ["Boleto comestible", "Ceps", "Hongo blanco"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Boletaceae",
+    "cientifico": "Boletus edulis",
+    "pistas": [
+      "Seta de sombrero marrón y pie grueso y claro, con una red de líneas en la parte alta.",
+      "Debajo del sombrero lleva poros, no láminas; crece en pinares y robledales en otoño."
+    ],
+    "info": [
+      "Boletáceas (Boletaceae), hongos basidiomicetes.",
+      "Sombrero marrón, convexo; poros blancos que amarillean; pie robusto y reticulado; carne blanca.",
+      "Bosques de pinos, robles y hayas; otoño; común en el norte de España.",
+      "Micorrízico; forma simbiosis con las raíces de los árboles.",
+      "Otros boletos tienen el sombrero más oscuro o rojizo; aquí el pie reticulado y los poros son característicos.",
+      "Comestible muy apreciado, de los hongos más buscados."
+    ]
+  },
+  {
+    "id": "lactarius-deliciosus",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/lactarius-deliciosus-1.webp", "img/lactarius-deliciosus-2.webp"],
+    "nombre": "Lactarius deliciosus",
+    "alternativas": ["Níscalo", "Rovellón", "Lactarius"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Russulaceae",
+    "cientifico": "Lactarius deliciosus",
+    "pistas": [
+      "Seta anaranjada con círculos concéntricos en el sombrero y láminas del mismo color.",
+      "Al cortarla suelta un líquido naranja que se vuelve verde; crece en pinares en otoño."
+    ],
+    "info": [
+      "Russuláceas (Russulaceae), hongos basidiomicetes.",
+      "Sombrero anaranjado con bandas concéntricas; láminas anaranjadas; látex naranja que vira a verde.",
+      "Pinares, sobre todo de pino; otoño; frecuente en el norte y el este de España.",
+      "Micorrízico; la carne y el látex se manchan de verde al aire.",
+      "Otros lactarios tienen látex rojo o violáceo; este lo tiene naranja.",
+      "Comestible apreciado, conocido como níscalo o rovellón."
+    ]
+  }
+]

@@ -51,3 +51,32 @@ Fuentes de ficha: [Webmineral](https://webmineral.com/), [Mindat](https://www.mi
 - **acondrita** · Espacio · C · Sin comunidad · Fotos de James St. John (CC BY 2.0) y Steve Jurvetson (CC BY 2.0). Ficha: [Meteoritical Society](https://meteoritical.org/).
 
 Pendientes que no entran: **terebratula** y **otolitos-argyrosomus** (ver `claude/pendientes-foto.md`).
+
+
+## Lote 6 · Plantas, hongos y líquenes (deepseek)
+
+Fuentes de ficha: Flora Iberica (CSIC), Anthos, GBIF, IUCN y, para hongos y líquenes, índices micológicos y fichas de especies de la Sociedad Micológica de Madrid y Asturnatura. Fotos de iNaturalist con licencia CC0 o CC BY, autor y enlace en `creditos.json`.
+
+### Plantas
+- **fumaria-officinalis** · Plantas · B · Cantabria · Dos fotos de Thomas Koffel y zebedeugalinha (CC BY); sale de pendientes. Ficha: [GBIF: Fumaria officinalis](https://www.gbif.org/species/5334217).
+- **arctotheca-calendula** · Plantas · B · Galicia · Dos fotos de zebedeugalinha (CC BY). Ficha: [GBIF: Arctotheca calendula](https://www.gbif.org/species/3106424).
+- **convallaria-majalis** · Plantas · B · Castilla y León · Fotos de J V y Jay Pruett (CC BY). Ficha: [GBIF: Convallaria majalis](https://www.gbif.org/species/5299389).
+- **geranium-pusillum** · Plantas · B · Galicia · Fotos de Edoardo Nardelli y Maria Kohanovskaya (CC BY). Ficha: [GBIF: Geranium pusillum](https://www.gbif.org/species/2890503).
+- **lolium-multiflorum** · Plantas · B · Galicia · Fotos de Cheng-Tao Lin y Alex Zorach (CC BY). Ficha: [GBIF: Lolium multiflorum](https://www.gbif.org/species/7689606).
+- **musa-acuminata** · Plantas · B · Galicia · Fotos de Cheongweei Gan y Sebastián de Jesús Herrera Buenfil (CC BY). Ficha: [GBIF: Musa acuminata](https://www.gbif.org/species/2764188).
+- **passiflora-caerulea** · Plantas · B · Galicia · Fotos de Victoria Prosdocimo y Andrea Gantzer (CC BY). Ficha: [GBIF: Passiflora caerulea](https://www.gbif.org/species/2874206).
+- **viola-canina** · Plantas · B · Galicia · Fotos de Ксения Волянская y Elias (CC BY). Ficha: [GBIF: Viola canina](https://www.gbif.org/species/5331232).
+- **umbilicus-rupestris** · Plantas · B · Galicia · Fotos de zebedeugalinha (CC BY) y jpuf (CC0). Ficha: [GBIF: Umbilicus rupestris](https://www.gbif.org/species/5564533).
+- **tradescantia-fluminensis** · Plantas · B · Galicia · Fotos de zebedeugalinha y kiwialli (CC BY). Ficha: [GBIF: Tradescantia fluminensis](https://www.gbif.org/species/2765450).
+- **thujopsis-dolabrata** · Plantas · B · Galicia · Fotos de Marco Mussita y Yoshihiro Tokue (CC BY). Ficha: [GBIF: Thujopsis dolabrata](https://www.gbif.org/species/2684106).
+- **simethis-mattiazzi** · Plantas · B · Galicia · Fotos de zebedeugalinha y fmunoz (CC BY). Ficha: [GBIF: Simethis mattiazzi](https://www.gbif.org/species/2780510).
+- **potamogeton-polygonifolius** · Plantas · B · Galicia · Fotos de zebedeugalinha y Clément Maouche (CC BY). Ficha: [GBIF: Potamogeton polygonifolius](https://www.gbif.org/species/8360633).
+- **zostera-noltii** · Plantas · B · Galicia · Fotos de Duarte Frade y Tim Johnson (CC BY). Ficha: [GBIF: Zostera noltii](https://www.gbif.org/species/2701033).
+
+### Hongos y líquenes
+- **diploschistes-muscorum** · Hongos y líquenes · B · Castilla y León · Fotos de ffnaturalist y Millie Basden (CC BY). Ficha: [GBIF: Diploschistes muscorum](https://www.gbif.org/species/5476695).
+- **amanita-muscaria** · Hongos y líquenes · C · Sin comunidad · Fotos de Russell P. Rai y luluchouette (CC BY). Ficha: [GBIF: Amanita muscaria](https://www.gbif.org/species/8913641).
+- **boletus-edulis** · Hongos y líquenes · C · Sin comunidad · Fotos de Ken Buegeleisen y Óscar Sampedro (CC BY). Ficha: [GBIF: Boletus edulis](https://www.gbif.org/species/5954906).
+- **lactarius-deliciosus** · Hongos y líquenes · C · Sin comunidad · Fotos de smsergey (CC0) y Eamonn Culhane (CC BY). Ficha: [GBIF: Lactarius deliciosus](https://www.gbif.org/species/5245452).
+
+Nota: en Hongos y líquenes los B disponibles ya estaban en lotes anteriores o no tenían fotos limpias; se completó con tres C habituales del grupo (setas de los géneros Amanita, Boletus y Lactarius). `fumaria-officinalis` deja de estar pendiente.
