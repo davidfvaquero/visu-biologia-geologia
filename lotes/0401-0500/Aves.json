@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aegypius-monachus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aegypius-monachus-3.webp",
+      "img/aegypius-monachus-4.webp"
+    ],
+    "nombre": "Aegypius monachus",
+    "alternativas": [
+      "Buitre negro"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aegypius monachus",
+    "pistas": [
+      "Gran rapaz oscura, de alas anchas y pico robusto, que planea sobre terrenos abiertos.",
+      "Busca carroña y suele criar en árboles de bosques mediterráneos."
+    ],
+    "info": [
+      "Ave rapaz del orden Accipitriformes y familia Accipitridae.",
+      "Gran rapaz de plumaje pardo oscuro y pico robusto.",
+      "Cría en bosques mediterráneos y pinares; busca alimento en terrenos abiertos.",
+      "Se alimenta de cadáveres de animales, tanto pequeños como grandes.",
+      "En vuelo presenta alas anchas y cola corta en cuña.",
+      "Está catalogada como vulnerable en España."
+    ]
+  },
+  {
+    "id": "alectoris-rufa",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/alectoris-rufa-3.webp",
+      "img/alectoris-rufa-4.webp"
+    ],
+    "nombre": "Alectoris rufa",
+    "alternativas": [
+      "Perdiz roja"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Alectoris rufa",
+    "pistas": [
+      "Ave terrestre de cuerpo rechoncho que corre entre cultivos y matorrales.",
+      "Presenta pico y patas rojos, garganta blanca bordeada de negro y flancos con franjas."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae.",
+      "Cuerpo rechoncho, pico y patas rojos, garganta blanca y flancos listados.",
+      "Habita pastizales, cultivos y matorrales abiertos.",
+      "Se desplaza principalmente a pie y nidifica en el suelo.",
+      "La garganta clara está rodeada por una banda negra que se prolonga en el pecho.",
+      "La alteración del paisaje agrario y la presión cinegética afectan a sus poblaciones."
+    ]
+  },
+  {
+    "id": "apus-apus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/apus-apus-3.webp",
+      "img/apus-apus-4.webp"
+    ],
+    "nombre": "Apus apus",
+    "alternativas": [
+      "Vencejo común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Apus apus",
+    "pistas": [
+      "Ave oscura de alas largas y estrechas que pasa gran parte de su vida en el aire.",
+      "Su silueta en forma de ballesta se ve en torno a edificios, donde anida en huecos."
+    ],
+    "info": [
+      "Ave del orden Apodiformes y familia Apodidae.",
+      "Plumaje oscuro, garganta clara y alas largas y estrechas.",
+      "Cría en huecos de edificios y otros lugares elevados; pasa gran parte del tiempo en el aire.",
+      "Captura insectos en vuelo y migra a África fuera de la época de cría.",
+      "Su silueta en vuelo recuerda una ballesta por las alas largas y curvadas.",
+      "La disponibilidad de insectos y los huecos de nidificación influyen en su conservación."
+    ]
+  },
+  {
+    "id": "aquila-adalberti",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aquila-adalberti-3.webp",
+      "img/aquila-adalberti-4.webp"
+    ],
+    "nombre": "Aquila adalberti",
+    "alternativas": [
+      "Águila imperial ibérica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aquila adalberti",
+    "pistas": [
+      "Gran rapaz de monte mediterráneo, con adultos oscuros y jóvenes rojizos.",
+      "El adulto tiene hombros blancos y suele cazar conejos."
+    ],
+    "info": [
+      "Ave rapaz del orden Accipitriformes y familia Accipitridae.",
+      "El adulto es pardo oscuro con hombros blancos; el joven es pardo rojizo.",
+      "Vive en monte mediterráneo y terrenos arbolados del centro y suroeste ibéricos.",
+      "Caza conejos y construye su nido en árboles.",
+      "Los hombros blancos contrastan con el plumaje oscuro del adulto.",
+      "La electrocución y la escasez de presas figuran entre sus amenazas."
+    ]
+  },
+  {
+    "id": "aquila-fasciata",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aquila-fasciata-3.webp",
+      "img/aquila-fasciata-4.webp"
+    ],
+    "nombre": "Aquila fasciata",
+    "alternativas": [
+      "Águila perdicera",
+      "Hieraaetus fasciatus"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aquila fasciata",
+    "pistas": [
+      "Rapaz esbelta de ambientes mediterráneos que suele criar en cortados rocosos.",
+      "El adulto tiene vientre claro, mancha blanca dorsal y banda oscura al final de la cola."
+    ],
+    "info": [
+      "Ave rapaz de la familia Accipitridae, antes llamada Hieraaetus fasciatus.",
+      "Rapaz esbelta; el adulto presenta partes inferiores claras y una banda oscura en la cola.",
+      "Ocupa ambientes mediterráneos, a menudo con cortados rocosos.",
+      "Caza aves y mamíferos de tamaño medio, incluidos conejos.",
+      "La mancha blanca dorsal y la banda terminal oscura de la cola ayudan a reconocer al adulto.",
+      "La electrocución, la persecución y la pérdida de presas son amenazas para la especie."
+    ]
+  },
+  {
+    "id": "circus-aeruginosus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/circus-aeruginosus-3.webp",
+      "img/circus-aeruginosus-4.webp"
+    ],
+    "nombre": "Circus aeruginosus",
+    "alternativas": [
+      "Aguilucho lagunero occidental"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Circus aeruginosus",
+    "pistas": [
+      "Rapaz de alas largas que vuela a baja altura sobre humedales y campos.",
+      "Cría entre carrizos; el macho adulto combina pardo con gris en alas y cola."
+    ],
+    "info": [
+      "Ave rapaz del orden Accipitriformes y familia Accipitridae.",
+      "Rapaz de alas largas; el macho adulto muestra zonas grises en alas y cola.",
+      "Habita humedales con carrizales y también busca alimento en cultivos y pastizales.",
+      "Captura pequeños vertebrados y nidifica entre la vegetación palustre.",
+      "La hembra suele ser mayor y más oscura que el macho adulto.",
+      "La alteración de humedales y los pesticidas afectan a sus poblaciones."
+    ]
+  },
+  {
+    "id": "gypaetus-barbatus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/gypaetus-barbatus-3.webp",
+      "img/gypaetus-barbatus-4.webp"
+    ],
+    "nombre": "Gypaetus barbatus",
+    "alternativas": [
+      "Quebrantahuesos"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Gypaetus barbatus",
+    "pistas": [
+      "Gran rapaz de montaña, con alas largas y cola en forma de cuña.",
+      "Se alimenta principalmente de huesos y puede dejarlos caer sobre rocas para romperlos."
+    ],
+    "info": [
+      "Ave rapaz del orden Accipitriformes y familia Accipitridae.",
+      "Gran rapaz con alas largas y cola larga en forma de cuña.",
+      "Habita montañas con roquedos donde nidificar y ungulados que aportan carroña.",
+      "Consume principalmente huesos, que puede romper dejándolos caer sobre rocas.",
+      "El adulto muestra una barba oscura y una característica cola en cuña.",
+      "El uso de veneno y las colisiones con tendidos son amenazas para la especie."
+    ]
+  },
+  {
+    "id": "gyps-fulvus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/gyps-fulvus-3.webp",
+      "img/gyps-fulvus-4.webp"
+    ],
+    "nombre": "Gyps fulvus",
+    "alternativas": [
+      "Buitre leonado"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Gyps fulvus",
+    "pistas": [
+      "Gran ave carroñera que planea con alas anchas y cría en cortados rocosos.",
+      "Tiene cuello largo cubierto de plumón, gola de plumas y cola corta."
+    ],
+    "info": [
+      "Ave rapaz del orden Accipitriformes y familia Accipitridae.",
+      "Gran rapaz de alas anchas, cuello largo cubierto de plumón y gola de plumas.",
+      "Cría en cortados rocosos y busca alimento en espacios abiertos.",
+      "Es carroñera, se alimenta de grandes ungulados y suele criar en colonias.",
+      "El cuello largo y claro contrasta con su cuerpo pardo y su cola corta.",
+      "Los venenos, tendidos eléctricos y aerogeneradores son amenazas para la especie."
+    ]
+  },
+  {
+    "id": "hirundo-rustica",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/hirundo-rustica-3.webp",
+      "img/hirundo-rustica-4.webp"
+    ],
+    "nombre": "Hirundo rustica",
+    "alternativas": [
+      "Golondrina común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Hirundo rustica",
+    "pistas": [
+      "Ave esbelta de vuelo ágil que captura insectos en espacios abiertos.",
+      "Tiene dorso oscuro azulado, garganta rojiza y cola larga muy ahorquillada."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae.",
+      "Dorso oscuro azulado, garganta rojiza y cola larga y ahorquillada.",
+      "Frecuenta espacios abiertos rurales y construcciones humanas.",
+      "Captura insectos en vuelo; las poblaciones españolas migran a África.",
+      "Destacan sus largas plumas externas de la cola y la garganta rojiza.",
+      "Los cambios en el medio rural y los insecticidas afectan a sus poblaciones."
+    ]
+  },
+  {
+    "id": "macronectes-giganteus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/macronectes-giganteus-3.webp",
+      "img/macronectes-giganteus-4.webp"
+    ],
+    "nombre": "Macronectes giganteus",
+    "alternativas": [
+      "Petrel gigante antártico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Procellariiformes",
+    "cientifico": "Macronectes giganteus",
+    "pistas": [
+      "Gran ave marina del océano Austral, de pico robusto y vuelo planeador.",
+      "La punta del pico es verdosa; también aprovecha carroña."
+    ],
+    "info": [
+      "Ave marina del orden Procellariiformes y familia Procellariidae.",
+      "Ave grande de pico robusto; existen formas de plumaje oscuro y blanco.",
+      "Habita el océano Austral y cría en costas antárticas e islas subantárticas.",
+      "Se alimenta de peces, calamares, kril, otras aves y carroña.",
+      "La punta verdosa del pico ayuda a distinguirlo del petrel gigante norteño.",
+      "Los machos son mayores que las hembras."
+    ]
+  }
+]

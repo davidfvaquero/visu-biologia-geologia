@@ -165,3 +165,20 @@ estructuras y espacio conservan el encuadre natural. Se retiraron por rótulos, 
 podzol con paleta y regla (recortado), y el montaje de *Diplodocus* "Misty" con pedestal.
 
 
+
+## Lote 5 — Aves (10)
+
+| id | Nombre | Prioridad | Fotos | Fuente de datos |
+|---|---|---|---|---|
+| aegypius-monachus | *Aegypius monachus* | C | 2 | https://seo.org/ave/buitre-negro/ |
+| alectoris-rufa | *Alectoris rufa* | C | 2 | https://seo.org/ave/perdiz-roja/ |
+| apus-apus | *Apus apus* | C | 2 | https://seo.org/ave/vencejo-comun/ |
+| aquila-adalberti | *Aquila adalberti* | C | 2 | https://seo.org/ave/aguila-imperial-iberica/ |
+| aquila-fasciata | *Aquila fasciata* | C | 2 | https://seo.org/ave/aguila-perdicera/ |
+| circus-aeruginosus | *Circus aeruginosus* | C | 2 | https://seo.org/ave/aguilucho-lagunero-occidental/ |
+| gypaetus-barbatus | *Gypaetus barbatus* | C | 2 | https://seo.org/ave/quebrantahuesos/ |
+| gyps-fulvus | *Gyps fulvus* | C | 2 | https://seo.org/ave/buitre-leonado/ |
+| hirundo-rustica | *Hirundo rustica* | C | 2 | https://seo.org/ave/golondrina-comun/ |
+| macronectes-giganteus | *Macronectes giganteus* | B | 2 | https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/ |
+
+La lista recoge *Hieraaetus fasciatus*, sinónimo de *Aquila fasciata*. Las imágenes proceden de iNaturalist y conservan sus créditos individuales.
