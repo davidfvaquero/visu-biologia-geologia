@@ -3,11 +3,19 @@
     "id": "chthamalus-stellatus",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/chthamalus-stellatus-1.webp", "img/chthamalus-stellatus-2.webp"],
+    "imagenes": [
+      "img/chthamalus-stellatus-1.webp",
+      "img/chthamalus-stellatus-2.webp"
+    ],
     "nombre": "Chthamalus stellatus",
-    "alternativas": ["Bellota de mar", "Chthamalus stellatus"],
+    "alternativas": [
+      "Bellota de mar",
+      "Chthamalus stellatus"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Crustacea",
     "orden": "Sessilia",
@@ -33,9 +41,15 @@
       "img/galathea-strigosa-1.webp"
     ],
     "nombre": "Galathea strigosa",
-    "alternativas": ["Galatea", "Langostino de roca"],
+    "alternativas": [
+      "Galatea",
+      "Langostino de roca"
+    ],
     "prioridad": "C",
-    "comunidades": ["Galicia", "Cantabria"],
+    "comunidades": [
+      "Galicia",
+      "Cantabria"
+    ],
     "reino": "Animalia",
     "grupo": "Malacostraca",
     "orden": "Decapoda",
@@ -46,7 +60,7 @@
     ],
     "info": [
       "Crustáceo decápodo de la familia Galatheidae, un langostino de roca.",
-      "Con las patas mide 10-18 cm; cuerpo rojo anaranjado con bandas azules y pinzas largas.",
+      "Mide hasta unos 10 cm de longitud; cuerpo rojo anaranjado con bandas azules y pinzas largas.",
       "Fondos rocosos y grietas del Atlántico oriental y del Mediterráneo.",
       "De hábitos nocturnos; se esconde de día y sale a buscar carroña y pequeños animales.",
       "Otros langostinos de roca no muestran bandas azules tan marcadas.",
@@ -57,24 +71,31 @@
     "id": "carcinus-aestuarii",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/carcinus-aestuarii-1.webp"],
+    "imagenes": [
+      "img/carcinus-aestuarii-1.webp"
+    ],
     "nombre": "Carcinus aestuarii",
-    "alternativas": ["Cangrejo verde", "Cangrejo mediterráneo"],
+    "alternativas": [
+      "Cangrejo verde",
+      "Cangrejo mediterráneo"
+    ],
     "prioridad": "C",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Malacostraca",
     "orden": "Decapoda",
     "cientifico": "Carcinus aestuarii",
     "pistas": [
       "Caparazón ancho y aplanado, pardo verdoso, con dientes en el borde anterior.",
-      "Vive en lagunas y estuarios; nada con las patas traseras aplanadas."
+      "Vive en lagunas y estuarios; resiste grandes cambios de salinidad."
     ],
     "info": [
-      "Crustáceo decápodo de la familia Portunidae, un cangrejo nadador.",
+      "Crustáceo decápodo de la familia Carcinidae, un cangrejo costero.",
       "Caparazón ancho de 6-8 cm, pardo verdoso, con cinco dientes a cada lado.",
       "Lagunas, estuarios y costas del Mediterráneo y del Atlántico oriental.",
-      "Nada con las patas traseras aplanadas; come moluscos, gusanos y carroña.",
+      "Se mueve por el fondo y nada poco; come moluscos, gusanos y carroña.",
       "El cangrejo verde atlántico es casi idéntico; este tiene el borde frontal más liso.",
       "Soporta grandes cambios de salinidad, por eso coloniza lagunas y desembocaduras."
     ]
@@ -87,7 +108,10 @@
       "img/zygiella-x-notata-2.webp"
     ],
     "nombre": "Zygiella x-notata",
-    "alternativas": ["Araña de sector faltante", "Araña tejedora"],
+    "alternativas": [
+      "Araña de sector faltante",
+      "Araña tejedora"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Arachnida",
