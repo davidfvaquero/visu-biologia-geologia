@@ -178,7 +178,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Accipitridae",
+    "orden": "Accipitriformes",
     "cientifico": "Hieraaetus pennatus",
     "pistas": [
       "Rapaz mediana con dos plumajes, claro y oscuro, y 'luces' en las primarias.",
@@ -211,7 +211,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Hirundinidae",
+    "orden": "Passeriformes",
     "cientifico": "Ptyonoprogne rupestris",
     "pistas": [
       "Pájaro pardo de alas largas que vuela pegado a los cortados.",
@@ -244,7 +244,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Columbidae",
+    "orden": "Columbiformes",
     "cientifico": "Streptopelia turtur",
     "pistas": [
       "Ave de alas rojizas con escamas negras y cuello rayado en blanco y negro.",
@@ -278,7 +278,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Otididae",
+    "orden": "Otidiformes",
     "cientifico": "Tetrax tetrax",
     "pistas": [
       "Ave esteparia rechoncha; el macho luce cuello negro y collar blanco en celo.",
@@ -310,7 +310,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Hirundinidae",
+    "orden": "Passeriformes",
     "cientifico": "Riparia riparia",
     "pistas": [
       "Pájaro pardo y blanco que cría en colonias dentro de taludes de arena.",
