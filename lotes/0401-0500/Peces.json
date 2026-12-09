@@ -1,0 +1,192 @@
+[
+  {
+    "id": "cottus-gobio",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/cottus-gobio-1.webp",
+      "img/cottus-gobio-2.webp"
+    ],
+    "nombre": "Cottus gobio",
+    "alternativas": [
+      "Cachuelo",
+      "Escorpión de río"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cataluña",
+      "Navarra"
+    ],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Cottus gobio",
+    "pistas": [
+      "Pequeño pez de ríos fríos y limpios, con cabeza grande, boca ancha y aletas pectorales en forma de abanico.",
+      "Vive oculto entre piedras del lecho rocoso; no tiene vejiga natatoria, por eso se mantiene en el fondo."
+    ],
+    "info": [
+      "Pez teleósteo del orden Scorpaeniformes, familia Cottidae (los escorpiónidos de agua dulce).",
+      "Hasta 15 cm; cabeza grande y aplastada, boca amplia, piel sin escamas y aletas pectorales grandes y separadas.",
+      "Ríos y arroyos de agua fría, clara y bien oxigenada, con lecho de grava y piedras; en España solo en los Pirineos (cuencas del Garona, Bidasoa y Nive), no en Galicia.",
+      "Esquivo y nocturno; se alimenta de pequeños invertebrados bentónicos y huevos de otros peces.",
+      "El gobio (Gobius) tiene aleta pélvica modificada en ventosa y vive en mares, no en ríos fríos de montaña.",
+      "Bioindicador de buena calidad del agua; poblaciones fragmentadas por presas y canales; protegido en varios países."
+    ]
+  },
+  {
+    "id": "capros-aper",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/capros-aper-1.webp",
+      "img/capros-aper-2.webp"
+    ],
+    "nombre": "Capros aper",
+    "alternativas": [
+      "Pez jabalí",
+      "Ochavo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Caproidae",
+    "cientifico": "Capros aper",
+    "pistas": [
+      "Pez pequeño y alto, con el hocico estirado como un tubo y un ojo enorme.",
+      "Anaranjado y de cuerpo comprimido; forma bancos sobre fondos profundos y acaba en redes de arrastre."
+    ],
+    "info": [
+      "Pez osteíctio (Actinopterygii); familia Caproidae, antes incluido entre los zeiformes.",
+      "Cuerpo alto y comprimido, hocico prolongado en un tubo protráctil, ojo grande y color rosado anaranjado; hasta 30 cm.",
+      "Fondos de arena y fango de 40 a 700 m del Atlántico oriental y el Mediterráneo; común en Galicia.",
+      "Forma bancos y come invertebrados pequeños; se reproduce en verano.",
+      "El hocico tubular y el cuerpo alto lo separan de los espáridos y de los zeiformes mayores.",
+      "Abundante y sin interés comercial directo; se usa para harina de pescado y como cebo."
+    ]
+  },
+  {
+    "id": "scophthalmus-maximus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/scophthalmus-maximus-1.webp",
+      "img/scophthalmus-maximus-2.webp"
+    ],
+    "nombre": "Scophthalmus maximus",
+    "alternativas": [
+      "Rodaballo",
+      "Psetta maxima"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scophthalmidae",
+    "cientifico": "Scophthalmus maximus",
+    "pistas": [
+      "Pez plano de forma romboidal; los dos ojos están en la misma cara, sobre fondo de arena.",
+      "Piel sin escamas con bultos óseos; es muy apreciado y se cría en granjas marinas."
+    ],
+    "info": [
+      "Pez osteíctio (Actinopterygii, Pleuronectiformes), familia Scophthalmidae.",
+      "Cuerpo romboidal y aplanado con los dos ojos en la cara superior; piel sin escamas y con tubérculos óseos; pardo moteado.",
+      "Fondos de arena y conchas de 10 a 100 m del Atlántico nordeste, el Báltico y el Mediterráneo.",
+      "Depredador bentónico; los juveniles viven en aguas someras; crece despacio y puede pasar de 20 años.",
+      "El gallo (S. rhombus) es más ovalado y de piel lisa; el lenguado tiene los ojos en el lado derecho.",
+      "Muy apreciado; es el pez plano más criado en acuicultura europea."
+    ]
+  },
+  {
+    "id": "pollachius-pollachius",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/pollachius-pollachius-1.webp",
+      "img/pollachius-pollachius-2.webp"
+    ],
+    "nombre": "Pollachius pollachius",
+    "alternativas": [
+      "Abadejo",
+      "Fogonero"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadidae",
+    "cientifico": "Pollachius pollachius",
+    "pistas": [
+      "Pez alargado y pardo verdoso, con tres aletas dorsales y la mandíbula inferior hacia delante.",
+      "No lleva barbilla en el mentón y tiene la línea lateral curva; vive entre rocas y algas."
+    ],
+    "info": [
+      "Pez osteíctio (Actinopterygii, Gadiformes), familia Gadidae.",
+      "Cuerpo alargado, mandíbula inferior prominente, sin barbillón, tres dorsales y dos anales; pardo verdoso con flancos plateados.",
+      "Aguas frías del Atlántico nordeste, de Noruega a Portugal; costero, sobre rocas y algas hasta unos 200 m.",
+      "Depredador de peces y crustáceos; los juveniles se refugian en aguas someras; desova en invierno y primavera.",
+      "El carbonero (P. virens) tiene la línea lateral recta y el bacalao lleva barbillón; este la tiene curva y sin barba.",
+      "Muy buscado por los pescadores deportivos; en Galicia se llama abadejo."
+    ]
+  },
+  {
+    "id": "ciliata-mustela",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/ciliata-mustela-1.webp",
+      "img/ciliata-mustela-2.webp"
+    ],
+    "nombre": "Ciliata mustela",
+    "alternativas": [
+      "Barbada de cinco barbillas",
+      "Motela"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Lotidae",
+    "cientifico": "Ciliata mustela",
+    "pistas": [
+      "Pez alargado de las charcas de marea, con varias proyecciones carnosas bajo la boca.",
+      "Varias proyecciones carnosas: una en el mentón y otras cuatro en el hocico; piel lisa y parda."
+    ],
+    "info": [
+      "Pez osteíctio (Actinopterygii, Gadiformes), familia Lotidae.",
+      "Cuerpo alargado y comprimido de piel lisa, con cinco barbillas: una en el mentón y cuatro en el hocico.",
+      "Charcas de marea y fondos someros de costas rocosas del Atlántico nordeste; entre algas y bajo piedras.",
+      "Crepuscular y nocturno; come crustáceos y gusanos pequeños; desova en invierno.",
+      "Las otras barbadas del género vecino tienen tres barbillas y los gádidos comerciales solo una.",
+      "Soporta bien los cambios de salinidad y temperatura de las charcas de marea."
+    ]
+  },
+  {
+    "id": "gaidropsarus-mediterraneus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/gaidropsarus-mediterraneus-1.webp",
+      "img/gaidropsarus-mediterraneus-2.webp"
+    ],
+    "nombre": "Gaidropsarus mediterraneus",
+    "alternativas": [
+      "Barbada mediterránea",
+      "Motela de roca"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Lotidae",
+    "cientifico": "Gaidropsarus mediterraneus",
+    "pistas": [
+      "Pez alargado que se esconde en grietas y charcas de roca, con proyecciones carnosas en la cabeza.",
+      "Tres proyecciones y aletas dorsal y anal muy largas; nada entre algas y piedras."
+    ],
+    "info": [
+      "Pez osteíctio (Actinopterygii, Gadiformes), familia Lotidae.",
+      "Cuerpo alargado de color pardo oliva con tres barbillas (una en el mentón y dos en el hocico) y aletas dorsal y anal largas.",
+      "Fondos rocosos y charcas de marea del Mediterráneo y del Atlántico oriental, hasta unos 50 m.",
+      "Vive escondido en grietas; se alimenta de crustáceos y peces pequeños; desova en primavera.",
+      "La barbada de cinco barbillas tiene dos más; los góbidos no llevan ninguna.",
+      "Resiste aguas someras y templadas y es muy territorial."
+    ]
+  }
+]

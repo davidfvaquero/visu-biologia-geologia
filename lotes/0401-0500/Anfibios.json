@@ -1,0 +1,64 @@
+[
+  {
+    "id": "discoglossus-galganoi",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/discoglossus-galganoi-1.webp",
+      "img/discoglossus-galganoi-2.webp"
+    ],
+    "nombre": "Discoglossus galganoi",
+    "alternativas": [
+      "Sapillo pintojo ibérico",
+      "Discoglossus pictus galganoi"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Alytidae",
+    "cientifico": "Discoglossus galganoi",
+    "pistas": [
+      "Anfibio rechoncho de hocico puntiagudo que vive en prados y charcas del oeste peninsular.",
+      "Pupila en forma de gota y dorso pardo manchado; pone pocos huevos sueltos, no en masas."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Alytidae (antes Discoglossidae).",
+      "Cuerpo rechoncho de hocico puntiagudo, pupila en forma de gota, dorso pardo con manchas oscuras y glándula parotídea alargada.",
+      "Endémico del oeste y centro de la Península; prados húmedos, charcas, arroyos lentos y matorral mediterráneo.",
+      "Pone los huevos sueltos, en pequeños grupos y varias veces al año; los renacuajos tienen el espiráculo en el vientre.",
+      "El sapillo pintojo mediterráneo (D. pictus) es más moteado y vive en el este y Baleares; los sapos tienen pupila horizontal.",
+      "Endemismo ibérico descrito en 1985; depende de charcas temporales y pierde hábitat."
+    ]
+  },
+  {
+    "id": "pelobates-cultripes",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/pelobates-cultripes-1.webp",
+      "img/pelobates-cultripes-2.webp"
+    ],
+    "nombre": "Pelobates cultripes",
+    "alternativas": [
+      "Sapo de espuelas",
+      "Sapo de espuela ibérico"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Pelobatidae",
+    "cientifico": "Pelobates cultripes",
+    "pistas": [
+      "Anfibio rechoncho que pasa el día enterrado en suelos arenosos y sale de noche.",
+      "Pupila vertical y un tubérculo negro y duro en cada pie trasero para excavar."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Pelobatidae.",
+      "Cuerpo rechoncho, cabeza grande con pupila vertical, piel lisa y un tubérculo negro y afilado (la espuela) en cada pie trasero.",
+      "Zonas arenosas y suelos sueltos del suroeste de Europa: casi toda la Península y el sur de Francia.",
+      "Pasa el día enterrado y sale de noche; se reproduce en charcas temporales tras las lluvias; los renacuajos son enormes.",
+      "Los sapos comunes tienen pupila horizontal y carecen de espuela; los sapillos son más pequeños y de pupila en gota.",
+      "Los renacuajos son enormes y hacen la metamorfosis en pocas semanas; las espuelas le sirven para excavar."
+    ]
+  }
+]

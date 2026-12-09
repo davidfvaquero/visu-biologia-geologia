@@ -63,3 +63,19 @@ Muestras que quedan con 1 sola foto por esta causa: goethita (goethita-3), pirol
 
 - **desmosomas** (Histología, `lotes/pendientes-foto/Histologia.json`): no se publica en este lote. Motivo: no se consiguió ninguna foto limpia y segura del desmosoma con ≥700 px de lado mayor y sin rótulos, escalas con texto ni marca de agua en Commons (los TEM disponibles miden 640 px o llevan etiquetas TJ/AJ/DS y barra de escala). Se deja pendiente en `lotes/pendientes-foto/` hasta que aparezca una foto válida.
 
+## 8. Lote 5, vertebrados parte A (2026-12-09)
+
+- **Resueltas y publicadas** en `lotes/0401-0500/` (salen de `lotes/pendientes-foto/`):
+  - `cottus-gobio` → `Peces.json`, 2 fotos de hábitat (Commons CC BY-SA 4.0, iNaturalist CC BY).
+  - `lacerta-viridis` → `Reptiles.json`, 2 fotos de Commons CC BY-SA 4.0 (adulto entre vegetación y pareja
+    con garganta azul). Se descartaron las 8 observaciones de iNaturalist: todas con el animal en la mano.
+- **No entran en este lote** (no hay una sola foto limpia y segura; quedan sin fragmento):
+  - `chelidonichthys-cuculus` (Peces, B): todas las fotos son dibujos, ejemplares sobre la cubierta del barco,
+    tablas de mercado con etiquetas o manos. Sin toma en el agua.
+  - `taurulus-bubalis` (Peces, B): dibujos, ejemplares muertos sobre grava o en bandeja blanca; ninguna toma
+    viva en charca de marea con fondo natural.
+  - `triturus-vulgaris` (Anfibios, B): descartada por distribución, no por foto. *Lissotriton vulgaris* no vive
+    en la Península Ibérica; la cita de la lista procede de un nombre antiguo mal etiquetado y los tritones
+    ibéricos (*L. helveticus*, *L. boscai*) ya están publicados.
+  - `merluccius-merluccius` (Peces, C): solo mercado, hielo y acuario. Se sustituye por otras especies de pez
+    con foto en el hábitat.

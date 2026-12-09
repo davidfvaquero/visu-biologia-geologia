@@ -182,3 +182,39 @@ podzol con paleta y regla (recortado), y el montaje de *Diplodocus* "Misty" con 
 | macronectes-giganteus | *Macronectes giganteus* | B | 2 | https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/ |
 
 La lista recoge *Hieraaetus fasciatus*, sinónimo de *Aquila fasciata*. Las imágenes proceden de iNaturalist y conservan sus créditos individuales.
+
+
+## Lote 5 — Vertebrados, parte A (Peces 6, Anfibios 2, Reptiles 2, Mamíferos 3) — 2026-12-09
+
+| id | Nombre | Grupo | Prioridad | Fotos | Fuente de datos |
+|---|---|---|---|---|---|
+| cottus-gobio | *Cottus gobio* | Peces | B | 2 | MITECO, Atlas y Libro Rojo de los Peces Continentales de España |
+| capros-aper | *Capros aper* | Peces | C | 2 | FishBase; Asturnatura |
+| scophthalmus-maximus | *Scophthalmus maximus* | Peces | C | 2 | FishBase; FAO |
+| pollachius-pollachius | *Pollachius pollachius* | Peces | C | 2 | FishBase; Asturnatura |
+| ciliata-mustela | *Ciliata mustela* | Peces | C | 2 | FishBase; Asturnatura |
+| gaidropsarus-mediterraneus | *Gaidropsarus mediterraneus* | Peces | C | 2 | FishBase; Asturnatura |
+| discoglossus-galganoi | *Discoglossus galganoi* | Anfibios | C | 2 | AmphibiaWeb; Atlas de Anfibios de España |
+| pelobates-cultripes | *Pelobates cultripes* | Anfibios | C | 2 | AmphibiaWeb; Atlas de Anfibios de España |
+| lacerta-viridis | *Lacerta viridis* | Reptiles | B | 2 | Reptile Database; Atlas de Reptiles de España |
+| iberolacerta-monticola | *Iberolacerta monticola* | Reptiles | B | 2 | Reptile Database; Atlas de Reptiles de España |
+| galemys-pyrenaicus | *Galemys pyrenaicus* | Mamíferos | B | 2 | SECEM, Atlas de Mamíferos; IUCN (EN, 2021) |
+| monachus-monachus | *Monachus monachus* | Mamíferos | B | 2 | IUCN; SECEM |
+| talpa-europaea | *Talpa europaea* | Mamíferos | B | 2 | SECEM, Atlas de Mamíferos |
+
+Fichas y pistas: `cottus-gobio` y `lacerta-viridis` reutilizan la ficha ya revisada de `lotes/pendientes-foto/`
+(ahora publicadas y retiradas de allí); el resto son nuevas, con 6 líneas y 2 pistas <=120 caracteres.
+
+Fotos: 26 WebP de 720-800 px y <=90 KB, dos por muestra, revisadas a ojo en hojas de contacto y a tamaño
+completo. Todas de iNaturalist (CC BY) o Commons (CC BY, CC BY-SA, dominio público) con crédito propio en
+`creditos.json`. Se descartaron por manos, cubetas, tablas, rótulos o fondos negros casi todas las fotos de
+peces de mercado; entran solo tomas en el agua o en el hábitat.
+
+Cambios respecto a la lista inicial de esta parte:
+- `chelidonichthys-cuculus` y `taurulus-bubalis` (prioridad B, Peces): no hay ni una foto limpia (manos, cubierta
+  del barco, tablas de mercado, dibujos). No entran; quedan anotadas en `claude/pendientes-foto.md`.
+- `triturus-vulgaris`: descartada. *Lissotriton vulgaris* no vive en la Península Ibérica (los tritones ibéricos
+  *L. helveticus* y *L. boscai* ya están en `deck.js`); el nombre venía de una cita antigua mal etiquetada.
+  En su lugar entra `pelobates-cultripes`.
+- `merluccius-merluccius`: solo hay fotos de mercado o de acuario; se sustituye por `pollachius-pollachius`,
+  `ciliata-mustela` y `gaidropsarus-mediterraneus`, con fotos en el hábitat.

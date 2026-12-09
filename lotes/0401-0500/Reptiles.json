@@ -1,0 +1,68 @@
+[
+  {
+    "id": "lacerta-viridis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-viridis-1.webp",
+      "img/lacerta-viridis-2.webp"
+    ],
+    "nombre": "Lacerta viridis",
+    "alternativas": [
+      "Lagarto verde",
+      "Lagarto verde europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta viridis",
+    "pistas": [
+      "Reptil de color brillante, más esbelto que el ocelado y sin manchas con ojo en los flancos.",
+      "Vive en setos, bordes de bosque y zonas soleadas con vegetación densa de Europa central y oriental."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Lacertidae.",
+      "Hasta 35-40 cm con la cola; cuerpo verde brillante con puntos negros, cabeza grande y garganta azul en el macho en celo.",
+      "Setos, bordes de bosque, matorrales y prados soleados de Europa central y oriental; no vive en la Península Ibérica: allí el lagarto verde es Lacerta bilineata, que no llega a Galicia, donde el lacértido verde es Lacerta schreiberi.",
+      "Diurno y activo; se alimenta de insectos, arañas, caracoles y pequeños vertebrados; pone huevos bajo piedras o troncos.",
+      "El lagarto ocelado (Timon lepidus) es más robusto y tiene ocelos azules en los flancos del macho; el verde, no.",
+      "Común y no amenazada a nivel global; protegida por normativa europea; sensible a la fragmentación del hábitat."
+    ]
+  },
+  {
+    "id": "iberolacerta-monticola",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/iberolacerta-monticola-1.webp",
+      "img/iberolacerta-monticola-2.webp"
+    ],
+    "nombre": "Iberolacerta monticola",
+    "alternativas": [
+      "Lacerta monticola",
+      "Lagartija serrana"
+    ],
+    "prioridad": "B",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Lacertidae",
+    "cientifico": "Iberolacerta monticola",
+    "pistas": [
+      "Pequeño reptil aplanado que corre entre rocas de montaña y se esconde en las grietas.",
+      "Dorso pardo verdoso con manchas oscuras en los flancos; vive en montañas del noroeste."
+    ],
+    "info": [
+      "Reptil escamoso (Squamata) de la familia Lacertidae.",
+      "Pequeña y aplanada, de dorso pardo verdoso con manchas oscuras en los flancos y cabeza corta; cola larga.",
+      "Endémica del noroeste ibérico: roquedos y matorrales de montaña de Galicia, Asturias, León y la Serra da Estrela.",
+      "Insectívora y muy heliófila; se refugia en grietas de roca y pone pocos huevos bajo piedras.",
+      "Otras lagartijas del género viven en los Pirineos; esta se separa por el dibujo de manchas y por su área.",
+      "Endemismo ibérico ligado a ambientes fríos de montaña; es vulnerable al calentamiento."
+    ],
+    "comunidades": [
+      "Asturias"
+    ]
+  }
+]

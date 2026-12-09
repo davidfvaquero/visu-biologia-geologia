@@ -1,0 +1,107 @@
+[
+  {
+    "id": "galemys-pyrenaicus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/galemys-pyrenaicus-1.webp",
+      "img/galemys-pyrenaicus-2.webp"
+    ],
+    "nombre": "Galemys pyrenaicus",
+    "alternativas": [
+      "Desmán ibérico",
+      "Desmán de los Pirineos",
+      "Rata trompuda"
+    ],
+    "prioridad": "B",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Talpidae",
+    "cientifico": "Galemys pyrenaicus",
+    "pistas": [
+      "Mamífero pequeño de río, con trompa móvil y pelo impermeable, que bucea entre piedras.",
+      "Patas con membrana y cola escamosa; come insectos acuáticos en arroyos fríos y limpios."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla) de la familia Talpidae; pariente de los topos.",
+      "20-25 cm con la cola; hocico largo en forma de trompa, pelo denso e impermeable, patas con membrana y cola escamosa.",
+      "Arroyos rápidos, fríos y limpios del norte ibérico: Pirineos, Cordillera Cantábrica y Sistema Central.",
+      "Bucea y nada contra la corriente; come larvas de insectos acuáticos; es nocturno y muy territorial.",
+      "El desmán ruso es mayor y vive en Rusia; los topos comunes no nadan ni tienen trompa.",
+      "En peligro según la UICN desde 2021 y en peligro de extinción en España; es bioindicador de aguas limpias."
+    ],
+    "comunidades": [
+      "Galicia"
+    ]
+  },
+  {
+    "id": "monachus-monachus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/monachus-monachus-1.webp",
+      "img/monachus-monachus-2.webp"
+    ],
+    "nombre": "Monachus monachus",
+    "alternativas": [
+      "Foca monje del Mediterráneo",
+      "Vell marí",
+      "Foca monje"
+    ],
+    "prioridad": "B",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Phocidae",
+    "cientifico": "Monachus monachus",
+    "pistas": [
+      "Mamífero costero oscuro y robusto que descansa en playas y cuevas del sur de Europa.",
+      "Sin orejas externas y de color pardo muy oscuro; se alimenta de peces y pulpos."
+    ],
+    "info": [
+      "Mamífero carnívoro (Carnivora) de la familia Phocidae.",
+      "2-2,5 m; pelaje pardo muy oscuro en el dorso y claro en el vientre, cabeza redondeada y sin orejas externas.",
+      "Aguas costeras del Mediterráneo y del Atlántico oriental (Madeira, Canarias, Cabo Verde); descansa en cuevas y playas apartadas.",
+      "Come peces y cefalópodos; se reproduce en cuevas y tiene una sola cría por parto.",
+      "La foca gris y la común tienen manchas y hocico más largo; la monje es oscura y de color uniforme.",
+      "Una de las focas más escasas del mundo; en España solo hay citas esporádicas."
+    ],
+    "comunidades": [
+      "Asturias"
+    ]
+  },
+  {
+    "id": "talpa-europaea",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/talpa-europaea-1.webp",
+      "img/talpa-europaea-2.webp"
+    ],
+    "nombre": "Talpa europaea",
+    "alternativas": [
+      "Topo común",
+      "Topo europeo",
+      "Talpa talpa"
+    ],
+    "prioridad": "B",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Talpidae",
+    "cientifico": "Talpa europaea",
+    "pistas": [
+      "Mamífero subterráneo de pelo aterciopelado y patas delanteras anchas para excavar.",
+      "Ojos diminutos y hocico rosado; sus montones de tierra delatan las galerías."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla) de la familia Talpidae.",
+      "12-16 cm; pelaje negro aterciopelado, hocico rosado, ojos diminutos cubiertos y patas delanteras anchas con uñas fuertes.",
+      "Suelos sueltos de prados, huertos y bosques de Europa; en la Península los topos son Talpa occidentalis y T. aquitania.",
+      "Vive en galerías que excava con las patas delanteras; come lombrices e insectos; activo de día y de noche y no hiberna.",
+      "El desmán nada y tiene trompa; los topos ibéricos son especies distintas, casi idénticas a simple vista.",
+      "Los montones de tierra (topineras) delatan sus galerías; no es un roedor, sino un insectívoro."
+    ],
+    "comunidades": [
+      "Asturias"
+    ]
+  }
+]
