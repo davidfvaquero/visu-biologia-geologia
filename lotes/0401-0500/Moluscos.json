@@ -23,7 +23,7 @@
     ],
     "info": [
       "Molusco bivalvo de la familia Ostreidae, conocida como ostra europea o común.",
-      "Concha irregular, rugosa y gris-perlada de hasta 15 cm, fija por la valva izquierda a rocas o somier.",
+      "Concha irregular, rugosa y gris-perlada de hasta 15 cm, fija por la valva izquierda a rocas u otros sustratos.",
       "Estuarios, bahías y rías del Atlántico nororiental y el Mediterráneo, en fondos duros o someros.",
       "Filtra gran volumen de agua para alimentarse de fitoplancton y partículas orgánicas.",
       "Concha más redonda y menos escamosa que la de la ostra del Pacífico.",
@@ -46,7 +46,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Mytiloida",
+    "orden": "Mytilida",
     "cientifico": "Mytilus edulis",
     "pistas": [
       "Molusco de concha negra y alargada que se agrupa en densos bancos de la zona intermareal.",
@@ -54,8 +54,8 @@
     ],
     "info": [
       "Molusco bivalvo de la familia Mytilidae, conocido como mejillón común.",
-      "Concha negra, alargada y asymmetrica de hasta 10 cm, con líneas de crecimiento marcadas.",
-      "Rocas y muelles de la zona intermareal del Atlántico Norte y el Pacífico norte; forma bancos densos.",
+      "Concha negra, alargada y asimétrica de hasta 10 cm, con líneas de crecimiento marcadas.",
+      "Rocas y muelles de la zona intermareal del Atlántico Norte; forma bancos densos.",
       "Se sujeta al sustrato con hilos de biso y filtra fitoplancton del agua de mar.",
       "Concha más alargada y negra que la de otros mejillones y berberechos.",
       "Especie comercial de acuicultura y marisqueo en las costas del Atlántico."
@@ -77,7 +77,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Ostreoida",
+    "orden": "Ostreida",
     "cientifico": "Magallana gigas",
     "pistas": [
       "Molusco bivalvo de valvas muy rugosas e irregulares, de gran tamaño, criado en viveros de la costa atlántica.",
@@ -148,7 +148,7 @@
     ],
     "info": [
       "Molusco bivalvo de la familia Pharidae, conocida como navaja común.",
-      "Concha alargada, rectangular y frágil de hasta 20 cm, de color marrón oscuro con brillo sedoso.",
+      "Concha alargada, rectangular y frágil de hasta 13 cm, de color marrón oscuro con brillo sedoso.",
       "Fondos arenosos someros del Atlántico nororiental y el Mediterráneo, desde la orilla hasta unos 60 m.",
       "Se entierra muy rápido en la arena con su pie muscular cuando se siente amenazada.",
       "Concha más rectangular y alargada que la de otras navajas y cuchillos.",
@@ -171,7 +171,7 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Bivalvia",
-    "orden": "Pectinoida",
+    "orden": "Pectinida",
     "cientifico": "Pecten maximus",
     "pistas": [
       "Molusco en forma de abanico, de colores vivos y radios marcados, que nada abriendo y cerrando sus valvas.",
