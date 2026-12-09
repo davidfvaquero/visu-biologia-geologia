@@ -1,0 +1,153 @@
+[
+  {
+    "id": "mytilus-galloprovincialis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/mytilus-galloprovincialis-1.webp", "img/mytilus-galloprovincialis-2.webp"],
+    "nombre": "Mytilus galloprovincialis",
+    "alternativas": ["Mejillón mediterráneo", "Mejillón"],
+    "prioridad": "C",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Mytilus galloprovincialis",
+    "pistas": [
+      "Concha alargada y azulada, fijada en racimos a las rocas por hilos resistentes.",
+      "Se cultiva en bateas y vive en la orilla, resistiendo horas al aire."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae, el mejillón mediterráneo.",
+      "Concha alargada de hasta 10 cm, azul negruzca, con líneas de crecimiento.",
+      "Rocas de la orilla y bateas del Mediterráneo y del Atlántico ibérico.",
+      "Se fija con el biso y filtra el agua; crece rápido en aguas ricas en plancton.",
+      "El mejillón atlántico es muy parecido; este tiene el umbo más puntiagudo y aguas más cálidas.",
+      "Es uno de los cultivos marinos más importantes de Galicia."
+    ]
+  },
+  {
+    "id": "lithophaga-lithophaga",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/lithophaga-lithophaga-1.webp", "img/lithophaga-lithophaga-2.webp"],
+    "nombre": "Lithophaga lithophaga",
+    "alternativas": ["Dátil de mar", "Mejillón de roca"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Lithophaga lithophaga",
+    "pistas": [
+      "Cuerpo alargado como un dedo, dentro de un agujero que él mismo cava en la caliza.",
+      "Sus perforaciones destruyen la roca de la costa; extraerlo está prohibido."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae, el dátil de mar.",
+      "Concha cilíndrica y alargada de hasta 8 cm, de color pardo.",
+      "Rocas calizas del Mediterráneo y del Atlántico oriental.",
+      "Perfora la roca con la concha y segrega sustancias que disuelven la caliza; filtra el agua.",
+      "Los demás mejillones viven sobre la roca; este vive dentro de un agujero propio.",
+      "Su extracción está prohibida: destruye la roca y tarda décadas en recuperarse."
+    ]
+  },
+  {
+    "id": "spondylus-gaederopus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/spondylus-gaederopus-1.webp", "img/spondylus-gaederopus-2.webp"],
+    "nombre": "Spondylus gaederopus",
+    "alternativas": ["Ostra espinosa", "Ostra brava"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Spondylus gaederopus",
+    "pistas": [
+      "Valvas gruesas y desiguales, cubiertas de espinas y a menudo con algas.",
+      "Vive fijada a rocas y paredes del fondo; una valva queda pegada al sustrato."
+    ],
+    "info": [
+      "Bivalvo de la familia Spondylidae, la ostra espinosa.",
+      "Valvas gruesas de hasta 10 cm, con espinas y a menudo cubiertas de algas.",
+      "Fondos rocosos someros del Mediterráneo y del Atlántico oriental.",
+      "Se fija por una valva al sustrato; filtra el agua y se alimenta de plancton.",
+      "La ostra común es lisa y de valvas finas; esta es gruesa y erizada.",
+      "Sus espinas sirven de defensa y de anclaje frente al oleaje."
+    ]
+  },
+  {
+    "id": "mimachlamys-varia",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/mimachlamys-varia-1.webp", "img/mimachlamys-varia-2.webp"],
+    "nombre": "Mimachlamys varia",
+    "alternativas": ["Chlamys varia", "Vieira varia", "Vieira pequeña"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Mimachlamys varia",
+    "pistas": [
+      "Concha con costillas radiales y colores muy distintos; nada abriendo y cerrando las valvas.",
+      "Vive entre algas y rocas del fondo; sus valvas aparecen a menudo en la orilla."
+    ],
+    "info": [
+      "Bivalvo de la familia Pectinidae; antes se llamaba Chlamys varia.",
+      "Concha de 3-6 cm con costillas radiales y colores del blanco al púrpura.",
+      "Fondos de algas y rocas del Atlántico y del Mediterráneo.",
+      "Nada abriendo y cerrando las valvas; se fija con hilos al sustrato.",
+      "La vieira común es mayor y con una orejeta más larga; esta es pequeña y multicolor.",
+      "Sus conchas vacías aparecen a menudo en la orilla y en los restos de dragado."
+    ]
+  },
+  {
+    "id": "macomangulus-tenuis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/macomangulus-tenuis-1.webp", "img/macomangulus-tenuis-2.webp"],
+    "nombre": "Macomangulus tenuis",
+    "alternativas": ["Tellina tenuis", "Tellina fina"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Cardiida",
+    "cientifico": "Macomangulus tenuis",
+    "pistas": [
+      "Concha ovalada, delgada y brillante, con tonos rosados o amarillentos.",
+      "Vive enterrada en la arena de playas tranquilas; dos sifones llegan a la superficie."
+    ],
+    "info": [
+      "Bivalvo de la familia Tellinidae; antes se llamaba Tellina tenuis.",
+      "Concha ovalada de 2-3 cm, fina, brillante y de tonos rosados o amarillentos.",
+      "Arena de playas tranquilas del Atlántico europeo y del Mediterráneo.",
+      "Vive enterrada y saca dos sifones a la superficie para filtrar agua y sedimento.",
+      "Otras tellinas son más grandes y con estrías marcadas; esta es lisa y pequeña.",
+      "Su concha ligera se acumula en las playas donde rompen las olas."
+    ]
+  },
+  {
+    "id": "donax-semistriatus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/donax-semistriatus-1.webp"],
+    "nombre": "Donax semistriatus",
+    "alternativas": ["Coquina", "Donax"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Venerida",
+    "cientifico": "Donax semistriatus",
+    "pistas": [
+      "Concha pequeña, triangular y alargada, con finas estrías y colores claros.",
+      "Vive en la arena de la orilla y se entierra rápido cuando llega una ola."
+    ],
+    "info": [
+      "Bivalvo de la familia Donacidae, una coquina.",
+      "Concha pequeña de 2-3 cm, triangular y alargada, con estrías finas.",
+      "Arenas de la orilla del Mediterráneo y del Atlántico templado.",
+      "Se entierra rápidamente cuando baja una ola y se alimenta filtrando el agua.",
+      "La coquina común tiene el borde más liso; esta muestra estrías finas.",
+      "Soporta el vaivén de las olas gracias a su pie musculoso y su concha afilada."
+    ]
+  }
+]

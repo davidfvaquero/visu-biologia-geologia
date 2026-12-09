@@ -113,6 +113,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Aequipecten_opercularis_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Aequipecten_opercularis_01.jpg"
   },
+  "aglais-io-1": {
+    "autor": "Cheongweei Gan",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/313591112",
+    "url": "https://www.inaturalist.org/observations/313591112"
+  },
+  "aglais-io-2": {
+    "autor": "jeanpaulboerekamps",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/267524228",
+    "url": "https://www.inaturalist.org/observations/267524228"
+  },
+  "aglais-urticae-1": {
+    "autor": "Piotr Lukasik",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/95084269",
+    "url": "https://www.inaturalist.org/observations/95084269"
+  },
+  "aglais-urticae-2": {
+    "autor": "Stefan Lanz",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/385367206",
+    "url": "https://www.inaturalist.org/observations/385367206"
+  },
   "alectoris-rufa-3": {
     "autor": "Jerry Lanfear",
     "licencia": "CC BY",
@@ -504,7 +528,7 @@
     "url": "https://www.inaturalist.org/observations/334660788"
   },
   "armeria-maritima-1": {
-    "autor": "desconocido",
+    "autor": "fede_munoz",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/419213008",
     "url": "https://www.inaturalist.org/observations/419213008"
@@ -1038,6 +1062,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Carabus_galicianus_up.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Carabus_galicianus_up.jpg"
   },
+  "carabus-violaceus-1": {
+    "autor": "Ludivine Lamare",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/179694299",
+    "url": "https://www.inaturalist.org/observations/179694299"
+  },
+  "carabus-violaceus-2": {
+    "autor": "ivan_humljani",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/14510786",
+    "url": "https://www.inaturalist.org/observations/14510786"
+  },
   "carbonatita-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -1061,6 +1097,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/130721949",
     "url": "https://www.inaturalist.org/observations/130721949"
+  },
+  "carcinus-aestuarii-1": {
+    "autor": "Christian Berg",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/132464315",
+    "url": "https://www.inaturalist.org/observations/132464315"
   },
   "carcinus-maenas-1": {
     "autor": "Hans Hillewaert",
@@ -1308,6 +1350,18 @@
     "enlace": "https://www.inaturalist.org/photos/295606253",
     "url": "https://www.inaturalist.org/photos/295606253"
   },
+  "chthamalus-stellatus-1": {
+    "autor": "Agustina Medina",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/259876188",
+    "url": "https://www.inaturalist.org/observations/259876188"
+  },
+  "chthamalus-stellatus-2": {
+    "autor": "Borja Fierro-Leva",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/351104758",
+    "url": "https://www.inaturalist.org/observations/351104758"
+  },
   "cianita-1": {
     "autor": "User:Aelwyn",
     "licencia": "CC BY-SA 3.0",
@@ -1337,6 +1391,18 @@
     "licencia": "cc-by",
     "enlace": "https://www.inaturalist.org/photos/749501309",
     "url": "https://www.inaturalist.org/photos/749501309"
+  },
+  "cicindela-hybrida-1": {
+    "autor": "Hannes Dahm",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/296756710",
+    "url": "https://www.inaturalist.org/observations/296756710"
+  },
+  "cicindela-hybrida-2": {
+    "autor": "oecophylla",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/274011980",
+    "url": "https://www.inaturalist.org/observations/274011980"
   },
   "ciliata-mustela-1": {
     "autor": "jujurenoult",
@@ -2056,6 +2122,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolostone_(Paleozoic;_Ohio,_USA).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolostone_(Paleozoic;_Ohio,_USA).jpg"
   },
+  "donax-semistriatus-1": {
+    "autor": "Julien Renoult",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/54888184",
+    "url": "https://www.inaturalist.org/observations/54888184"
+  },
   "donax-trunculus-1": {
     "autor": "Josep Fracés Balaguer",
     "licencia": "CC BY",
@@ -2687,7 +2759,7 @@
     "url": "https://www.inaturalist.org/observations/419317201"
   },
   "fraxinus-excelsior-2": {
-    "autor": "desconocido",
+    "autor": "forrest00",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/419176215",
     "url": "https://www.inaturalist.org/observations/419176215"
@@ -2699,7 +2771,7 @@
     "url": "https://www.inaturalist.org/observations/419341703"
   },
   "fuligo-septica-2": {
-    "autor": "desconocido",
+    "autor": "pjd1",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/419059145",
     "url": "https://www.inaturalist.org/observations/419059145"
@@ -2741,6 +2813,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/621150405",
     "url": "https://www.inaturalist.org/photos/621150405"
+  },
+  "galathea-strigosa-1": {
+    "autor": "Daniel Benák",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/131773759",
+    "url": "https://www.inaturalist.org/observations/131773759"
+  },
+  "galathea-strigosa-2": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/339424723",
+    "url": "https://www.inaturalist.org/observations/339424723"
   },
   "galemys-pyrenaicus-1": {
     "autor": "David Perez",
@@ -3514,7 +3598,7 @@
     "url": "https://www.inaturalist.org/observations/7728045"
   },
   "lepidorhombus-whiffiagonis-2": {
-    "autor": "desconocido",
+    "autor": "morten66",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/389172605",
     "url": "https://www.inaturalist.org/observations/389172605"
@@ -3646,6 +3730,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/262794454",
     "url": "https://www.inaturalist.org/photos/262794454"
+  },
+  "lithophaga-lithophaga-1": {
+    "autor": "Chris Taklis",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/58501981",
+    "url": "https://www.inaturalist.org/observations/58501981"
+  },
+  "lithophaga-lithophaga-2": {
+    "autor": "marinolinic",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/153968718",
+    "url": "https://www.inaturalist.org/observations/153968718"
   },
   "lobaria-pulmonaria-1": {
     "autor": "Bernd Haynold",
@@ -3803,6 +3899,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_838).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Staurolite_(GeoDIL_number_-_838).jpg"
   },
+  "macomangulus-tenuis-1": {
+    "autor": "istvan__kovacs",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/392291855",
+    "url": "https://www.inaturalist.org/observations/392291855"
+  },
+  "macomangulus-tenuis-2": {
+    "autor": "Julia Henning",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/205909553",
+    "url": "https://www.inaturalist.org/observations/205909553"
+  },
   "macroglossum-stellatarum-1": {
     "autor": "eyekosaeder",
     "licencia": "CC BY",
@@ -3875,6 +3983,18 @@
     "enlace": "https://www.inaturalist.org/observations/85968234",
     "url": "https://www.inaturalist.org/observations/85968234"
   },
+  "maniola-jurtina-1": {
+    "autor": "Kostas Zontanos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/238668828",
+    "url": "https://www.inaturalist.org/observations/238668828"
+  },
+  "maniola-jurtina-2": {
+    "autor": "Jose Gutierrez Higa",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/386021621",
+    "url": "https://www.inaturalist.org/observations/386021621"
+  },
   "marcasita-1": {
     "autor": "Didier Descouens",
     "licencia": "CC BY-SA 4.0",
@@ -3910,6 +4030,18 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Martes_foina_398534794.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Martes_foina_398534794.jpg"
+  },
+  "marthasterias-glacialis-1": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Estrella_espinosa_com%C3%BAn_(Marthasterias_glacialis),_Madeira,_Portugal,_2019-05-30,_DD_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Estrella_espinosa_com%C3%BAn_(Marthasterias_glacialis),_Madeira,_Portugal,_2019-05-30,_DD_03.jpg"
+  },
+  "marthasterias-glacialis-2": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Estrella_espinosa_com%C3%BAn_(Marthasterias_glacialis),_Madeira,_Portugal,_2019-05-31,_DD_57.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Estrella_espinosa_com%C3%BAn_(Marthasterias_glacialis),_Madeira,_Portugal,_2019-05-31,_DD_57.jpg"
   },
   "meandro-1": {
     "autor": "国土交通省",
@@ -4019,6 +4151,18 @@
     "enlace": "https://www.inaturalist.org/observations/419305228",
     "url": "https://www.inaturalist.org/observations/419305228"
   },
+  "mimachlamys-varia-1": {
+    "autor": "Olivier Dugornay",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:P%C3%A9toncle_noir_(Mimachlamys_varia)_(Ifremer_00664-77619_-_31142).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:P%C3%A9toncle_noir_(Mimachlamys_varia)_(Ifremer_00664-77619_-_31142).jpg"
+  },
+  "mimachlamys-varia-2": {
+    "autor": "Olivier Dugornay",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:P%C3%A9toncle_noir_(Mimachlamys_varia)_(Ifremer_00664-77619_-_31144).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:P%C3%A9toncle_noir_(Mimachlamys_varia)_(Ifremer_00664-77619_-_31144).jpg"
+  },
   "modiolus-modiolus-1": {
     "autor": "Ryan Hodnett",
     "licencia": "CC BY-SA 4.0",
@@ -4064,13 +4208,13 @@
     "titulo_origen": null
   },
   "morchella-conica-1": {
-    "autor": "desconocido",
+    "autor": "pel56",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/405659152",
     "url": "https://www.inaturalist.org/observations/405659152"
   },
   "morchella-conica-2": {
-    "autor": "desconocido",
+    "autor": "cam_boucher",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/377267030",
     "url": "https://www.inaturalist.org/observations/377267030"
@@ -4189,6 +4333,18 @@
     "enlace": "https://www.inaturalist.org/observations/418752798",
     "url": "https://www.inaturalist.org/observations/418752798"
   },
+  "mytilus-galloprovincialis-1": {
+    "autor": "tetyanakuchma",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/126719936",
+    "url": "https://www.inaturalist.org/observations/126719936"
+  },
+  "mytilus-galloprovincialis-2": {
+    "autor": "davis0117",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/291005504",
+    "url": "https://www.inaturalist.org/observations/291005504"
+  },
   "narcissus-dubius-1": {
     "autor": "No machine-readable author provided. CavallBernat assumed (based on copyright claims).",
     "licencia": "Public domain",
@@ -4303,6 +4459,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File%3AMourning_Cloak_%28Nymphalis_antiopa%29_%286044338317%29.jpg",
     "url": "https://commons.wikimedia.org/wiki/File%3AMourning_Cloak_%28Nymphalis_antiopa%29_%286044338317%29.jpg"
   },
+  "nymphalis-polychloros-1": {
+    "autor": "Leon Haag-Fank",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/340431958",
+    "url": "https://www.inaturalist.org/observations/340431958"
+  },
+  "nymphalis-polychloros-2": {
+    "autor": "SteveM4560",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/201491935",
+    "url": "https://www.inaturalist.org/observations/201491935"
+  },
   "oedipoda-caerulescens-1": {
     "autor": "kostaszontanos",
     "licencia": "CC BY",
@@ -4344,6 +4512,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ophioglossum_vulgatum_kz01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ophioglossum_vulgatum_kz01.jpg"
+  },
+  "ophiothrix-fragilis-1": {
+    "autor": "Rebekah Bajkó",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/294883050",
+    "url": "https://www.inaturalist.org/observations/294883050"
+  },
+  "ophiothrix-fragilis-2": {
+    "autor": "Donald Davesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/252173523",
+    "url": "https://www.inaturalist.org/observations/252173523"
   },
   "ophrys-apifera-1": {
     "autor": "JackyM59",
@@ -4753,6 +4933,18 @@
     "enlace": "https://www.inaturalist.org/photos/331997301",
     "url": "https://www.inaturalist.org/photos/331997301"
   },
+  "physalia-physalis-1": {
+    "autor": "Jan Ebr & Ivana Ebrová",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/108680440",
+    "url": "https://www.inaturalist.org/observations/108680440"
+  },
+  "physalia-physalis-2": {
+    "autor": "Chelsea",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/292520423",
+    "url": "https://www.inaturalist.org/observations/292520423"
+  },
   "picus-viridis-1": {
     "autor": "SteveM4560",
     "licencia": "CC BY",
@@ -4951,6 +5143,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File%3AFeldwespe_%28M%C3%A4rz_2023%29_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File%3AFeldwespe_%28M%C3%A4rz_2023%29_1.jpg"
   },
+  "polistes-gallicus-1": {
+    "autor": "Ioda",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418906901",
+    "url": "https://www.inaturalist.org/observations/418906901"
+  },
+  "polistes-gallicus-2": {
+    "autor": "madmagpie",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/250180799",
+    "url": "https://www.inaturalist.org/observations/250180799"
+  },
   "pollachius-pollachius-1": {
     "autor": "Arturo Nikolai",
     "licencia": "CC BY-SA 2.0",
@@ -4976,6 +5180,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/672453771",
     "url": "https://www.inaturalist.org/photos/672453771"
+  },
+  "polygonia-c-album-1": {
+    "autor": "Helen Bovill",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/199975403",
+    "url": "https://www.inaturalist.org/observations/199975403"
+  },
+  "polygonia-c-album-2": {
+    "autor": "Jose Gutierrez Higa",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/382396387",
+    "url": "https://www.inaturalist.org/observations/382396387"
   },
   "polyommatus-icarus-1": {
     "autor": "Andreas Eichler",
@@ -5036,6 +5252,18 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:PREHNITE.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:PREHNITE.jpg"
+  },
+  "propylea-quatuordecimpunctata-1": {
+    "autor": "Christine Rampon",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/274594500",
+    "url": "https://www.inaturalist.org/observations/274594500"
+  },
+  "propylea-quatuordecimpunctata-2": {
+    "autor": "meaningful_name",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/367920873",
+    "url": "https://www.inaturalist.org/observations/367920873"
   },
   "pseudotsuga-menziesii-1": {
     "autor": "nolepi",
@@ -5325,6 +5553,18 @@
     "enlace": "https://images.nasa.gov/details/PIA06193",
     "url": "https://images.nasa.gov/details/PIA06193"
   },
+  "satyrus-ferula-1": {
+    "autor": "Drepanostoma",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/8530405",
+    "url": "https://www.inaturalist.org/observations/8530405"
+  },
+  "satyrus-ferula-2": {
+    "autor": "Svyatoslav Knyazev",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/125452873",
+    "url": "https://www.inaturalist.org/observations/125452873"
+  },
   "scarabaeus-sp-1": {
     "autor": "Tony Rebelo",
     "licencia": "CC BY-SA 4.0",
@@ -5489,6 +5729,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sierra_del_Gayubar.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Sierra_del_Gayubar.JPG"
   },
+  "sipunculus-nudus-1": {
+    "autor": "Alberto Alcalá",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/211327153",
+    "url": "https://www.inaturalist.org/observations/211327153"
+  },
+  "sipunculus-nudus-2": {
+    "autor": "f_biguzzi",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/332206386",
+    "url": "https://www.inaturalist.org/observations/332206386"
+  },
   "smithsonita-1": {
     "autor": "Bureau of Mines",
     "licencia": "Public domain",
@@ -5596,6 +5848,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Wavy_Path_of_Life_-_Limnospira_platensis_and_its_Microbiota.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Wavy_Path_of_Life_-_Limnospira_platensis_and_its_Microbiota.jpg"
+  },
+  "spondylus-gaederopus-1": {
+    "autor": "peter_gabler",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/148844902",
+    "url": "https://www.inaturalist.org/observations/148844902"
+  },
+  "spondylus-gaederopus-2": {
+    "autor": "Arianna",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/394492087",
+    "url": "https://www.inaturalist.org/observations/394492087"
   },
   "spongia-officinalis-1": {
     "autor": "Diego Delso",
@@ -6174,7 +6438,7 @@
     "url": "https://www.inaturalist.org/observations/419304447"
   },
   "vicia-sativa-2": {
-    "autor": "desconocido",
+    "autor": "dianne_and_gordon_purdie",
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/419203273",
     "url": "https://www.inaturalist.org/observations/419203273"
@@ -6328,5 +6592,17 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/14336386",
     "url": "https://www.inaturalist.org/observations/14336386"
+  },
+  "zygiella-x-notata-1": {
+    "autor": "Alexis Tinker-Tsavalas",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/63754872",
+    "url": "https://www.inaturalist.org/observations/63754872"
+  },
+  "zygiella-x-notata-2": {
+    "autor": "Markus Krieger",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/133783134",
+    "url": "https://www.inaturalist.org/observations/133783134"
   }
 }

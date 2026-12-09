@@ -1,0 +1,105 @@
+[
+  {
+    "id": "chthamalus-stellatus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/chthamalus-stellatus-1.webp", "img/chthamalus-stellatus-2.webp"],
+    "nombre": "Chthamalus stellatus",
+    "alternativas": ["Bellota de mar", "Chthamalus stellatus"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Sessilia",
+    "cientifico": "Chthamalus stellatus",
+    "pistas": [
+      "Pequeñas placas grises en forma de volcán, pegadas en racimos a la roca de la orilla.",
+      "Vive en la franja alta de la costa, donde pasa horas fuera del agua."
+    ],
+    "info": [
+      "Crustáceo cirrípedo de la familia Chthamalidae, un percebe sin pedúnculo.",
+      "Placas grises de 5-8 mm en forma de volcán, agrupadas en racimos.",
+      "Franja alta de la costa rocosa atlántica y mediterránea.",
+      "Filtra el agua con las patas cuando la marea lo cubre y cierra las placas al bajar.",
+      "Balanus es mayor y de placas más lisas; este es pequeño y de color gris ceniza.",
+      "Aguanta horas de sol y desecación; marca el nivel superior de la orilla."
+    ]
+  },
+  {
+    "id": "galathea-strigosa",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/galathea-strigosa-1.webp", "img/galathea-strigosa-2.webp"],
+    "nombre": "Galathea strigosa",
+    "alternativas": ["Galatea", "Langostino de roca"],
+    "prioridad": "C",
+    "comunidades": ["Galicia", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Galathea strigosa",
+    "pistas": [
+      "Crustáceo rojo anaranjado con bandas azules, patas largas y quelípedos espinosos.",
+      "Se esconde en grietas y bajo piedras; acorralado, escapa nadando hacia atrás."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Galatheidae, un langostino de roca.",
+      "Con las patas mide 10-18 cm; cuerpo rojo anaranjado con bandas azules y pinzas largas.",
+      "Fondos rocosos y grietas del Atlántico oriental y del Mediterráneo.",
+      "De hábitos nocturnos; se esconde de día y sale a buscar carroña y pequeños animales.",
+      "Otros langostinos de roca no muestran bandas azules tan marcadas.",
+      "Si se siente acorralado, huye nadando hacia atrás con el abdomen."
+    ]
+  },
+  {
+    "id": "carcinus-aestuarii",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/carcinus-aestuarii-1.webp"],
+    "nombre": "Carcinus aestuarii",
+    "alternativas": ["Cangrejo verde", "Cangrejo mediterráneo"],
+    "prioridad": "C",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Carcinus aestuarii",
+    "pistas": [
+      "Caparazón ancho y aplanado, pardo verdoso, con dientes en el borde anterior.",
+      "Vive en lagunas y estuarios; nada con las patas traseras aplanadas."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Portunidae, un cangrejo nadador.",
+      "Caparazón ancho de 6-8 cm, pardo verdoso, con cinco dientes a cada lado.",
+      "Lagunas, estuarios y costas del Mediterráneo y del Atlántico oriental.",
+      "Nada con las patas traseras aplanadas; come moluscos, gusanos y carroña.",
+      "El cangrejo verde atlántico es casi idéntico; este tiene el borde frontal más liso.",
+      "Soporta grandes cambios de salinidad, por eso coloniza lagunas y desembocaduras."
+    ]
+  },
+  {
+    "id": "zygiella-x-notata",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/zygiella-x-notata-1.webp", "img/zygiella-x-notata-2.webp"],
+    "nombre": "Zygiella x-notata",
+    "alternativas": ["Araña de sector faltante", "Araña tejedora"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Zygiella x-notata",
+    "pistas": [
+      "Teje una red circular a la que le falta un trozo, con un hilo que llega a su escondite.",
+      "Muy común en ventanas, barandillas y muros; de día descansa en una grieta."
+    ],
+    "info": [
+      "Arácnido de la familia Araneidae, una araña tejedora orbicular.",
+      "Hembra de 8-10 mm, parda clara con un dibujo oscuro en el abdomen.",
+      "Ventanas, barandillas, muros y setos; muy común en pueblos y ciudades.",
+      "Teje una red circular con un sector sin espiral y un hilo de señal hasta su refugio.",
+      "Araneus diadematus hace la red completa y tiene una cruz blanca; esta deja el hueco.",
+      "Vive a menudo en las casas y espera inmóvil la llegada de presas."
+    ]
+  }
+]

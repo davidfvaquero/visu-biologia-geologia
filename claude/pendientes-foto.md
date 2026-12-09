@@ -214,3 +214,12 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **Descartadas en este lote por falta de foto válida**: `acantita` (los recortes dejaban restos de fondo), `calcosina` (la segunda foto era casi toda cuarzo) y `covellina-1` (restos del fondo en una esquina). En rocas se revisaron y descartaron `piroxenita`, `nefelinita`, `lherzolita` de museo y `esquistos verdes`: solo había ejemplares con etiqueta, martillo, mano o fondo de madera.
 - **Descartadas como forma del relieve**: `falla normal` (las dos fotos de escarpe no se leían bien) y se sustituye por `deslizamiento`; `nube de Oort` y `sol-sistema`, por ser dibujos.
 - Ninguna foto ha quedado en `img/dudosas/`: las que no servían eran claramente malas y se han retirado sin publicar.
+
+## Lote 7 — invertebrados (2026-12-09)
+
+- Los `lotes/pendientes-foto/` de Insectos, Moluscos, Otros artrópodos y Otros invertebrados estaban ya vacíos al empezar; todo lo de este bloque sale de la lista de prioridad B y C.
+- **conchoderma-virgatum** (Otros artrópodos, B, Galicia): no entra. En Commons solo hay un grabado en dominio público y una foto de percebes sobre un cangrejo en la que no se puede confirmar la especie; en iNaturalist no había ninguna con licencia válida.
+- **neptunea-contraria** (Moluscos, B, Galicia): no entra. Las únicas fotos son ejemplares de museo con etiqueta y regla, que no valen según el criterio de fotos.
+- **perla-marginata** no es un molusco sino un plecóptero: se descarta del grupo Moluscos. **chthamalus-stellatus**, en cambio, venía como insecto y es un crustáceo: entra en Otros artrópodos. **vibrio-cholerae** es una bacteria y no entra aquí.
+- **lima-lima** se descartó: la búsqueda devolvía otros organismos y no había foto limpia de la especie (las de Commons eran montajes de valvas o manos).
+- No queda ninguna foto en `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas, montajes) y no se han publicado.

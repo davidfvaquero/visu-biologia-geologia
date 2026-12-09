@@ -1,0 +1,106 @@
+[
+  {
+    "id": "physalia-physalis",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/physalia-physalis-1.webp", "img/physalia-physalis-2.webp"],
+    "nombre": "Physalia physalis",
+    "alternativas": ["Fragata portuguesa", "Carabela portuguesa"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Cnidaria",
+    "orden": "Siphonophorae",
+    "cientifico": "Physalia physalis",
+    "pistas": [
+      "Flota como una vejiga azul con cresta; de ella cuelgan tentáculos larguísimos.",
+      "No es una medusa sino una colonia; su picadura es muy dolorosa."
+    ],
+    "info": [
+      "Cnidario de la familia Physaliidae; en realidad es una colonia de pólipos, no una medusa.",
+      "Flotador azul de hasta 30 cm con cresta, y tentáculos que pueden medir decenas de metros.",
+      "Aguas cálidas del Atlántico, el Mediterráneo y el Índico; llega a la costa con el viento.",
+      "Cada pólipo cumple una función: flotar, capturar, digerir o reproducirse.",
+      "Las medusas tienen campana y tentáculos bajo ella; esta flota en la superficie.",
+      "Su picadura es muy dolorosa y puede ser peligrosa; no hay que tocarla en la playa."
+    ]
+  },
+  {
+    "id": "ophiothrix-fragilis",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/ophiothrix-fragilis-1.webp", "img/ophiothrix-fragilis-2.webp"],
+    "nombre": "Ophiothrix fragilis",
+    "alternativas": ["Ofura", "Estrella quebradiza"],
+    "prioridad": "B",
+    "comunidades": ["Galicia", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Echinodermata",
+    "orden": "Ophiurida",
+    "cientifico": "Ophiothrix fragilis",
+    "pistas": [
+      "Cinco brazos finos y espinosos que se mueven rápido y se rompen con facilidad.",
+      "Se agrupa en miles de individuos sobre rocas y mejillones; filtra el agua para comer."
+    ],
+    "info": [
+      "Equinodermo de la familia Ophiotrichidae, una ofura.",
+      "Disco central de 1-2 cm y cinco brazos espinosos y flexibles de hasta 10 cm.",
+      "Rocas, mejillones y algas del Atlántico y del Mediterráneo, a poca profundidad.",
+      "Se desplaza reptando con los brazos; se alimenta filtrando partículas del agua.",
+      "Las estrellas de mar tienen brazos gruesos y rígidos; los de esta son finos y frágiles.",
+      "Forma agrupaciones enormes, de miles de individuos, sobre los fondos."
+    ]
+  },
+  {
+    "id": "sipunculus-nudus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/sipunculus-nudus-1.webp", "img/sipunculus-nudus-2.webp"],
+    "nombre": "Sipunculus nudus",
+    "alternativas": ["Gusano cacahuete", "Sipuncúlido"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Sipuncula",
+    "orden": "Sipunculida",
+    "cientifico": "Sipunculus nudus",
+    "pistas": [
+      "Cuerpo cilíndrico y carnoso, sin anillos, con la boca rodeada de tentáculos.",
+      "Vive enterrado en arena y fango; se recoge como cebo de pesca."
+    ],
+    "info": [
+      "Gusano del filo Sipuncula, de cuerpo no segmentado.",
+      "Cuerpo cilíndrico y carnoso de 10-20 cm, rosado, con la boca rodeada de tentáculos.",
+      "Arena y fango de fondos someros del Atlántico y del Mediterráneo.",
+      "Vive enterrado en galerías; extiende los tentáculos para capturar materia orgánica.",
+      "Las lombrices de tierra tienen anillos; este es liso y con la boca tentaculada.",
+      "Se usa como cebo de pesca y se estudia por su sistema nervioso sencillo."
+    ]
+  },
+  {
+    "id": "marthasterias-glacialis",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/marthasterias-glacialis-1.webp", "img/marthasterias-glacialis-2.webp"],
+    "nombre": "Marthasterias glacialis",
+    "alternativas": ["Estrella espinosa", "Estrella de mar grande"],
+    "prioridad": "C",
+    "comunidades": ["Galicia", "Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Echinodermata",
+    "orden": "Forcipulatida",
+    "cientifico": "Marthasterias glacialis",
+    "pistas": [
+      "Cinco brazos largos cubiertos de espinas; puede alcanzar el tamaño de un plato.",
+      "Es depredadora de bivalvos y erizos; vive en fondos rocosos y praderas marinas."
+    ],
+    "info": [
+      "Equinodermo de la familia Asteriidae, una estrella de mar grande.",
+      "Cinco brazos largos con espinas; puede medir de 30 a 60 cm de diámetro.",
+      "Fondos rocosos y praderas marinas del Atlántico oriental y el Mediterráneo.",
+      "Depreda bivalvos y erizos; saca el estómago para digerir la presa.",
+      "Otras estrellas son más pequeñas y con menos espinas; esta destaca por su tamaño.",
+      "Puede regenerar los brazos perdidos."
+    ]
+  }
+]

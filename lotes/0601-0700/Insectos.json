@@ -1,0 +1,252 @@
+[
+  {
+    "id": "aglais-io",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/aglais-io-1.webp", "img/aglais-io-2.webp"],
+    "nombre": "Aglais io",
+    "alternativas": ["Inachis io", "Mariposa pavo real", "Pavo real"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Aglais io",
+    "pistas": [
+      "Alas rojizas con cuatro grandes manchas redondas de borde azul, a modo de ojos.",
+      "Sus orugas viven en grupo sobre plantas que pican; los adultos pasan el invierno escondidos."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae; antes se clasificaba como Inachis io.",
+      "Alas de 50-55 mm, rojizas por encima, con cuatro ocelos azules y rojos; reverso oscuro.",
+      "Bordes de bosque, prados húmedos y jardines con ortigas de Europa y Asia templada.",
+      "Una o dos generaciones al año; la oruga come ortigas y los adultos hibernan.",
+      "La ortiguera es naranja y sin ocelos; esta es más rojiza y con cuatro ojos falsos.",
+      "Con las alas cerradas parece una hoja seca; los ocelos amedrentan a las aves."
+    ]
+  },
+  {
+    "id": "aglais-urticae",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/aglais-urticae-1.webp", "img/aglais-urticae-2.webp"],
+    "nombre": "Aglais urticae",
+    "alternativas": ["Nymphalis urticae", "Ortiguera", "Mariposa de la ortiga"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Aglais urticae",
+    "pistas": [
+      "Alas naranjas con manchas negras y una fila de puntos azules en el borde.",
+      "Sus larvas comen hojas que pican; los adultos hibernan en grietas y desvanes."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae; antes se situaba en el género Nymphalis.",
+      "Alas de 45-50 mm, naranjas con manchas negras y una banda de puntos azules.",
+      "Zonas templadas de Europa y Asia; en España sobre todo en la mitad norte.",
+      "Varias generaciones; la oruga come ortigas y los adultos invernan.",
+      "El pavo real es rojizo y con ocelos; esta es naranja y sin ojos falsos.",
+      "Es una de las mariposas que alcanza mayor altitud y latitud en Europa."
+    ]
+  },
+  {
+    "id": "nymphalis-polychloros",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/nymphalis-polychloros-1.webp", "img/nymphalis-polychloros-2.webp"],
+    "nombre": "Nymphalis polychloros",
+    "alternativas": ["Olmera", "Mariposa olmera"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Nymphalis polychloros",
+    "pistas": [
+      "Alas anaranjadas con manchas negras y un borde oscuro salpicado de puntos azules.",
+      "Sus orugas viven en olmos, sauces y frutales; el adulto pasa el invierno escondido."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, mariposa diurna de tamaño medio.",
+      "Alas de 50-55 mm, anaranjadas con manchas negras y borde oscuro con puntos azules.",
+      "Sotos, bosques de ribera y frutales del sur de Europa y el norte de África.",
+      "Una generación; la oruga come hojas de olmos, sauces y frutales, y el adulto hiberna.",
+      "La mariposa del sauce tiene el fondo oscuro con banda clara; esta es naranja y moteada.",
+      "Los adultos invernantes vuelan muy pronto, antes que casi todas las demás."
+    ]
+  },
+  {
+    "id": "polygonia-c-album",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/polygonia-c-album-1.webp", "img/polygonia-c-album-2.webp"],
+    "nombre": "Polygonia c-album",
+    "alternativas": ["C-blanca", "Mariposa de la c blanca"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Polygonia c-album",
+    "pistas": [
+      "Bordes de las alas recortados como una hoja rota; dorso naranja con manchas oscuras.",
+      "En reposo muestra en el reverso un dibujo claro con forma de letra; cría en ortigas y sauces."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, de contorno irregular.",
+      "Alas de 45-50 mm con bordes dentados; dorso naranja moteado y reverso de tonos pardos.",
+      "Claros de bosque, setos y jardines de Europa y Asia templada.",
+      "Dos generaciones; las orugas comen ortigas, sauces y olmos; los adultos hibernan.",
+      "En reposo, el reverso lleva una mancha blanca en forma de ce; otras ninfálidas no la tienen.",
+      "Cerrada, imita una hoja seca, con las patas escondidas bajo el cuerpo."
+    ]
+  },
+  {
+    "id": "maniola-jurtina",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/maniola-jurtina-1.webp", "img/maniola-jurtina-2.webp"],
+    "nombre": "Maniola jurtina",
+    "alternativas": ["Lobito", "Mariposa lobito"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Maniola jurtina",
+    "pistas": [
+      "Alas pardas; la hembra lleva una mancha anaranjada con un punto negro en cada ala.",
+      "Muy común en prados y bordes de camino; sus orugas comen gramíneas."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, uno de los satíridos más comunes.",
+      "Alas de 40-48 mm, pardas; la hembra tiene una mancha anaranjada con un ocelo por ala.",
+      "Prados, bordes de camino y claros de toda Europa y el norte de África.",
+      "Una generación; las orugas comen gramíneas y los adultos vuelan de mayo a septiembre.",
+      "El macho es más oscuro y sin mancha anaranjada; otras pardas no llevan ese ocelo.",
+      "Es la mariposa más abundante en muchos prados europeos; vuela baja, entre la hierba."
+    ]
+  },
+  {
+    "id": "polistes-gallicus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/polistes-gallicus-1.webp", "img/polistes-gallicus-2.webp"],
+    "nombre": "Polistes gallicus",
+    "alternativas": ["Avispa papelera", "Avispa de papel"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Polistes gallicus",
+    "pistas": [
+      "Cuerpo alargado amarillo y negro, con cintura muy estrecha y patas largas colgando al volar.",
+      "Construye un panal de celdas al descubierto, sin envoltura, bajo aleros y piedras."
+    ],
+    "info": [
+      "Himenóptero de la familia Vespidae, una avispa de papel.",
+      "Cuerpo alargado de 13-16 mm, amarillo y negro, con cintura muy fina y patas largas.",
+      "Ambientes mediterráneos: muros, tejados, setos y jardines; común en España.",
+      "La reina funda la colonia en primavera; el panal son celdas al aire, sin envoltura.",
+      "Otras avispas de papel son más robustas; esta es esbelta y con el tórax estrecho.",
+      "No es agresiva si no se toca el nido; come néctar y también orugas."
+    ]
+  },
+  {
+    "id": "propylea-quatuordecimpunctata",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/propylea-quatuordecimpunctata-1.webp", "img/propylea-quatuordecimpunctata-2.webp"],
+    "nombre": "Propylea quatuordecimpunctata",
+    "alternativas": ["Mariquita de catorce puntos", "Mariquita amarilla"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Propylea quatuordecimpunctata",
+    "pistas": [
+      "Élitros de color crema con manchas negras cuadradas que a veces se juntan formando un damero.",
+      "Mide menos de medio centímetro; caza pulgones en herbazales y cultivos."
+    ],
+    "info": [
+      "Coleóptero de la familia Coccinellidae, una mariquita.",
+      "De 3,5 a 4,5 mm; élitros amarillos o crema con manchas negras cuadradas y angulosas.",
+      "Herbazales, cultivos, huertos y jardines de Europa, Asia y el norte de África.",
+      "Adultos y larvas cazan pulgones; pasa el invierno entre la hojarasca.",
+      "Otras mariquitas son rojas y de puntos redondos; esta es amarilla y con manchas cuadradas.",
+      "Es un gran aliado del agricultor: una larva devora cientos de pulgones."
+    ]
+  },
+  {
+    "id": "carabus-violaceus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/carabus-violaceus-1.webp", "img/carabus-violaceus-2.webp"],
+    "nombre": "Carabus violaceus",
+    "alternativas": ["Carábido violáceo", "Escarabajo violáceo"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Carabus violaceus",
+    "pistas": [
+      "Coleóptero grande, negro con rebordes morados metálicos y élitros estriados.",
+      "No vuela: caza de noche sobre el suelo en bosques húmedos."
+    ],
+    "info": [
+      "Coleóptero de la familia Carabidae, escarabajo de suelo.",
+      "De 25 a 35 mm, negro con rebordes violáceos metálicos y élitros con estrías.",
+      "Bosques húmedos, prados y setos de gran parte de Europa.",
+      "Caza de noche insectos y caracoles; muchas poblaciones no vuelan por falta de alas.",
+      "Otros carábidos son más pequeños y sin brillo morado; este es grande y lento.",
+      "Es un buen indicador de bosques poco alterados."
+    ]
+  },
+  {
+    "id": "cicindela-hybrida",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/cicindela-hybrida-1.webp", "img/cicindela-hybrida-2.webp"],
+    "nombre": "Cicindela hybrida",
+    "alternativas": ["Escarabajo tigre", "Cicindela híbrida"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Cicindela hybrida",
+    "pistas": [
+      "Pequeño cazador de patas largas, con élitros cobrizos y anchas bandas blancas.",
+      "Corre por arenas y caminos secos y levanta el vuelo con un zumbido."
+    ],
+    "info": [
+      "Coleóptero de la familia Carabidae, un escarabajo tigre.",
+      "De 12 a 16 mm, élitros cobrizos o verdosos con anchas bandas blancas.",
+      "Arenas, dunas y caminos secos de Europa y Asia.",
+      "Corre rápido y vuela al acercarse; caza otros insectos con grandes mandíbulas.",
+      "El escarabajo tigre de las zonas húmedas tiene dibujo parecido; este prefiere la arena.",
+      "Sus larvas esperan enterradas en un agujero, con las mandíbulas abiertas."
+    ]
+  },
+  {
+    "id": "satyrus-ferula",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/satyrus-ferula-1.webp", "img/satyrus-ferula-2.webp"],
+    "nombre": "Satyrus ferula",
+    "alternativas": ["Satírido grande"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Satyrus ferula",
+    "pistas": [
+      "Ala parda muy oscura; la hembra muestra una ancha franja clara y dos ocelos.",
+      "Vuela en laderas secas y pedregales de montaña durante el verano."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, un satírido grande.",
+      "Alas de 55-65 mm, pardas muy oscuras; la hembra con franja clara y dos ocelos.",
+      "Laderas secas, pedregales y claros de montaña del sur de Europa.",
+      "Una generación; las orugas comen gramíneas y los adultos vuelan en verano.",
+      "Otras pardas son más pequeñas y sin franja clara; esta destaca por su tamaño.",
+      "Vuela con planeos amplios y suele posarse en el suelo y en cardos."
+    ]
+  }
+]

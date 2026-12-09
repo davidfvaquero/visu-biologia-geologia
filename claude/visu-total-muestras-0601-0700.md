@@ -70,3 +70,43 @@ Aviso de duplicados: seis candidatas de la lista de prioridad B (`Convallaria ma
 - **amandinea-punctata** · Hongos y líquenes · C · Sin comunidad · Dos fotos de iNaturalist: CC0 y Alexis Tinker-Tsavalas (CC BY). Ficha: [Index Fungorum: Amandinea](https://www.indexfungorum.org/).
 
 Nota: el resto de las B de plantas disponibles eran microalgas y cianobacterias al microscopio (Asterionella, Scenedesmus, Oscillatoria, Lingulodinium), sin foto limpia de la especie; se quedan fuera del lote.
+
+## Lote 7 · Invertebrados (deepseek, 24 muestras)
+
+Fichas contrastadas con [GBIF](https://www.gbif.org/), [WoRMS](https://www.marinespecies.org/), el [Atlas de las mariposas diurnas de la Península Ibérica](https://www.asturnatura.com/) y [IUCN](https://www.iucnredlist.org/). Fotos de Wikimedia Commons (CC0, CC BY o CC BY-SA) y de iNaturalist (CC0 o CC BY), con autor y licencia en `creditos.json`.
+
+Aviso de duplicados y de prioridades: las prioridad B libres de estos cuatro grupos ya estaban casi todas publicadas en lotes anteriores (a menudo con el nombre científico mal escrito en la lista, p. ej. `Apis mellifera` como «Apismellifera» o `Gonepteryx rhamni` como «Gonopteryx Rhamni»), así que se han comprobado una a una contra `deck.js`. De la lista venían mal clasificadas `chthamalus-stellatus` (es un crustáceo, va a Otros artrópodos), `perla-marginata` (un plecóptero, no un molusco) y `vibrio-cholerae` (una bacteria). Al agotarse las B con foto limpia se completó con prioridad C del mismo grupo; las cuatro B que entran son `chthamalus-stellatus`, `physalia-physalis`, `ophiothrix-fragilis` y `sipunculus-nudus`.
+
+### Insectos (10)
+- **aglais-io** · Insectos · C · Sin comunidad · Dos fotos: Cheongweei Gan (CC BY) y jeanpaulboerekamps (CC0). Antes era *Inachis io*. Ficha: [GBIF: Aglais io](https://www.gbif.org/species/search?q=Aglais%20io).
+- **aglais-urticae** · Insectos · C · Sin comunidad · Piotr Lukasik (CC BY) y Stefan Lanz (CC BY). Antes en el género *Nymphalis*. Ficha: [GBIF: Aglais urticae](https://www.gbif.org/species/search?q=Aglais%20urticae).
+- **nymphalis-polychloros** · Insectos · C · Sin comunidad · Leon Haag-Fank (CC BY) y SteveM4560 (CC BY). Ficha: [GBIF: Nymphalis polychloros](https://www.gbif.org/species/search?q=Nymphalis%20polychloros).
+- **polygonia-c-album** · Insectos · C · Sin comunidad · Helen Bovill (CC BY) y Jose Gutierrez Higa (CC BY). Ficha: [GBIF: Polygonia c-album](https://www.gbif.org/species/search?q=Polygonia%20c-album).
+- **maniola-jurtina** · Insectos · C · Sin comunidad · Kostas Zontanos (CC BY) y Jose Gutierrez Higa (CC BY). Ficha: [GBIF: Maniola jurtina](https://www.gbif.org/species/search?q=Maniola%20jurtina).
+- **polistes-gallicus** · Insectos · C · Sin comunidad · Ioda (CC BY) y madmagpie (CC0). Ficha: [GBIF: Polistes gallicus](https://www.gbif.org/species/search?q=Polistes%20gallicus).
+- **propylea-quatuordecimpunctata** · Insectos · C · Sin comunidad · Christine Rampon (CC BY) y meaningful_name (CC0). Ficha: [GBIF: Propylea quatuordecimpunctata](https://www.gbif.org/species/search?q=Propylea%20quatuordecimpunctata).
+- **carabus-violaceus** · Insectos · C · Sin comunidad · Ludivine Lamare (CC BY) e ivan_humljani (CC0). Ficha: [GBIF: Carabus violaceus](https://www.gbif.org/species/search?q=Carabus%20violaceus).
+- **cicindela-hybrida** · Insectos · C · Sin comunidad · Hannes Dahm (CC BY) y oecophylla (CC0). Ficha: [GBIF: Cicindela hybrida](https://www.gbif.org/species/search?q=Cicindela%20hybrida).
+- **satyrus-ferula** · Insectos · C · Sin comunidad · Drepanostoma (CC BY) y Svyatoslav Knyazev (CC BY). Ficha: [GBIF: Satyrus ferula](https://www.gbif.org/species/search?q=Satyrus%20ferula).
+
+### Otros artrópodos (4)
+- **chthamalus-stellatus** · Otros artrópodos · B · Galicia · Agustina Medina (CC BY) y Borja Fierro-Leva (CC BY). Ficha: [GBIF: Chthamalus stellatus](https://www.gbif.org/species/search?q=Chthamalus%20stellatus).
+- **galathea-strigosa** · Otros artrópodos · C · Galicia, Cantabria · Daniel Benák (CC BY) y Vsevolod Rudyi (CC BY). Ficha: [GBIF: Galathea strigosa](https://www.gbif.org/species/search?q=Galathea%20strigosa).
+- **carcinus-aestuarii** · Otros artrópodos · C · Galicia · Una sola foto, Christian Berg (CC BY); el resto eran manos, asfalto o etiquetas de museo. Ficha: [GBIF: Carcinus aestuarii](https://www.gbif.org/species/search?q=Carcinus%20aestuarii).
+- **zygiella-x-notata** · Otros artrópodos · C · Sin comunidad · Alexis Tinker-Tsavalas (CC BY) y Markus Krieger (CC BY). Ficha: [GBIF: Zygiella x-notata](https://www.gbif.org/species/search?q=Zygiella%20x-notata).
+
+### Moluscos (6)
+- **mytilus-galloprovincialis** · Moluscos · C · Galicia · tetyanakuchma (CC BY) y davis0117 (CC BY). Ficha: [GBIF: Mytilus galloprovincialis](https://www.gbif.org/species/search?q=Mytilus%20galloprovincialis).
+- **lithophaga-lithophaga** · Moluscos · C · Sin comunidad · Chris Taklis (CC BY) y marinolinic (CC0). Ficha: [GBIF: Lithophaga lithophaga](https://www.gbif.org/species/search?q=Lithophaga%20lithophaga).
+- **spondylus-gaederopus** · Moluscos · C · Sin comunidad · peter_gabler (CC0) y Arianna (CC BY). Ficha: [GBIF: Spondylus gaederopus](https://www.gbif.org/species/search?q=Spondylus%20gaederopus).
+- **mimachlamys-varia** · Moluscos · C · Sin comunidad · Dos fotos de Olivier Dugornay (Ifremer, CC BY 4.0) en el fondo marino. Antes *Chlamys varia*. Ficha: [GBIF: Mimachlamys varia](https://www.gbif.org/species/search?q=Mimachlamys%20varia).
+- **macomangulus-tenuis** · Moluscos · C · Sin comunidad · istvan__kovacs (CC0) y Julia Henning (CC BY). Antes *Tellina tenuis*. Ficha: [GBIF: Macomangulus tenuis](https://www.gbif.org/species/search?q=Macomangulus%20tenuis).
+- **donax-semistriatus** · Moluscos · C · Sin comunidad · Una sola foto, Julien Renoult (CC BY); las demás eran manos o reglas. Ficha: [GBIF: Donax semistriatus](https://www.gbif.org/species/search?q=Donax%20semistriatus).
+
+### Otros invertebrados (4)
+- **physalia-physalis** · Otros invertebrados · B · Galicia · Jan Ebr & Ivana Ebrová (CC BY) y Chelsea (CC BY). Ficha: [GBIF: Physalia physalis](https://www.gbif.org/species/search?q=Physalia%20physalis).
+- **ophiothrix-fragilis** · Otros invertebrados · B · Galicia, Cantabria · Rebekah Bajkó (CC BY) y Donald Davesne (CC BY). Ficha: [GBIF: Ophiothrix fragilis](https://www.gbif.org/species/search?q=Ophiothrix%20fragilis).
+- **sipunculus-nudus** · Otros invertebrados · B · Galicia · Alberto Alcalá (CC BY) y f_biguzzi (CC0). Ficha: [GBIF: Sipunculus nudus](https://www.gbif.org/species/search?q=Sipunculus%20nudus).
+- **marthasterias-glacialis** · Otros invertebrados · C · Galicia, Cantabria · Dos fotos de Diego Delso (CC BY-SA 4.0). Ficha: [GBIF: Marthasterias glacialis](https://www.gbif.org/species/search?q=Marthasterias%20glacialis).
+
+Nota: se quedan fuera de este lote `conchoderma-virgatum` y `neptunea-contraria`, que eran B de estos grupos, porque solo había dibujos, ejemplares con etiqueta de museo o percebes sin especie segura. Los motivos están en `claude/pendientes-foto.md`.
