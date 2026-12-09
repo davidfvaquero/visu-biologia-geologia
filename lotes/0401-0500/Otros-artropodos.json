@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pagurus-prideaux",
+    "tipo": "animal",
+    "imagenes": ["img/pagurus-prideaux-1.webp", "img/pagurus-prideaux-2.webp"],
+    "nombre": "Pagurus prideaux",
+    "alternativas": ["Ermitaño de Prideaux", "Cangrejo ermitaño de fondo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Pagurus prideaux",
+    "pistas": [
+      "Crustáceo de cuerpo blando que protege su abdomen dentro de una concha de caracol vacía.",
+      "A menudo comparte la concha con una anémona que lo defiende con sus tentáculos urticantes."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Paguridae, conocido como ermitaño de Prideaux.",
+      "Escudo cefalotórax de hasta 14 mm y cuerpo total de hasta 6 cm, rojizo-pardo, con pinzas desiguales y abdomen retorcido dentro de una concha de gasterópodo.",
+      "Fondos de arena, grava y lodo con conchas, desde la bajamar hasta unos 400 m de profundidad.",
+      "Detritívoro y carroñero que se alimenta de pequeños invertebrados y restos orgánicos del fondo.",
+      "Se diferencia del ermitaño común por ser más pequeño y por vivir asociado frecuentemente con la anémona manto.",
+      "Vive asociado a la anémona manto, que cubre su concha y lo defiende con sus tentáculos urticantes."
+    ]
+  },
+  {
+    "id": "clibanarius-erythropus",
+    "tipo": "animal",
+    "imagenes": ["img/clibanarius-erythropus-1.webp", "img/clibanarius-erythropus-2.webp"],
+    "nombre": "Clibanarius erythropus",
+    "alternativas": ["Ermitaño de patas rojas", "Cangrejo ermitaño de patas rojas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Clibanarius erythropus",
+    "pistas": [
+      "Crustáceo pequeño de extremidades coloradas que vive en pozas de marea entre rocas y cambia de concha al crecer.",
+      "Cambia de concha a medida que crece y se esconde entre guijarros y algas de la orilla."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Diogenidae, conocido como cangrejo ermitaño de patas rojas.",
+      "Cuerpo de 2 a 3 cm, abdomen blando y asimétrico protegido en una concha de molusco vacía; patas y pedúnculos oculares rojos.",
+      "Zona intermareal rocosa: charcas, grietas y guijarros de la orilla, expuestos al vaivén de las mareas.",
+      "Omnívoro; se alimenta de detritos, algas y pequeños organismos que encuentra entre las rocas.",
+      "Sus patas y escamas oculares rojizas lo distinguen de otros cangrejos ermitaños costeros.",
+      "Común en el litoral rocoso del Atlántico oriental y el Mediterráneo; no está amenazada."
+    ]
+  },
+  {
+    "id": "inachus-phalangium",
+    "tipo": "animal",
+    "imagenes": ["img/inachus-phalangium-1.webp", "img/inachus-phalangium-2.webp"],
+    "nombre": "Inachus phalangium",
+    "alternativas": ["Cangrejo araña fantasma", "Araña de mar de Leach", "Araña de las anémonas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Inachus phalangium",
+    "pistas": [
+      "Crustáceo pequeño de caparazón triangular y extremidades largas, a menudo cubierto de algas y epibiontes.",
+      "Vive junto a cnidarios con tentáculos en fondos rocosos y mixtos de la costa poco profunda."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Inachidae, conocido como cangrejo araña fantasma.",
+      "Caparazón triangular de unos 2 cm, pardo-rojizo, con tubérculos y patas largas y delgadas, a menudo cubierto de algas y esponjas.",
+      "Fondos rocosos y mixtos con algas del litoral poco profundo, de 5 a 11 m y hasta más de 50 m.",
+      "Se alimenta de pequeños invertebrados y detritos que encuentra entre el sustrato y las algas.",
+      "Más pequeño y menos espinoso que el cangrejo araña dorso.",
+      "Vive frecuentemente asociado a la anémona de mar, entre cuyos tentáculos se refugia."
+    ]
+  },
+  {
+    "id": "liocarcinus-holsatus",
+    "tipo": "animal",
+    "imagenes": ["img/liocarcinus-holsatus-1.webp", "img/liocarcinus-holsatus-2.webp"],
+    "nombre": "Liocarcinus holsatus",
+    "alternativas": ["Cangrejo volador", "Etrille de agua fría", "Cangrejo nadador"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Liocarcinus holsatus",
+    "pistas": [
+      "Crustáceo de caparazón liso con las últimas extremidades aplanadas que usa como remos para nadar sobre arena y grava.",
+      "Enterra parcialmente su cuerpo en fondos arenosos y fangosos de la costa hasta cuarenta metros."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Polybiidae, conocido como cangrejo volador o nadador.",
+      "Caparazón liso de hasta 4 cm, más largo que ancho, gris parduzco verdoso, con las patas traseras aplanadas como remos.",
+      "Fondos arenosos y fangosos desde la orilla hasta unos 300 m, del Atlántico nororiental.",
+      "Nadador activo que se entierra parcialmente en la arena; come carroña y pequeños invertebrados.",
+      "Carece de crestas en el caparazón, a diferencia de la nécora azul.",
+      "Común en el litoral del Atlántico nororiental; no está evaluada en la Lista Roja."
+    ]
+  }
+]

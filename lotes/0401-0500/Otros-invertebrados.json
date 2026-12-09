@@ -1,0 +1,66 @@
+[
+  {
+    "id": "leucosolenia-botryoides",
+    "tipo": "animal",
+    "imagenes": [
+      "img/leucosolenia-botryoides-1.webp",
+      "img/leucosolenia-botryoides-2.webp"
+    ],
+    "nombre": "Leucosolenia botryoides",
+    "alternativas": [
+      "Esponja tubo naranja",
+      "Uva de mar",
+      "Esponja de racimo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Porifera",
+    "orden": "Leucosolenida",
+    "cientifico": "Leucosolenia botryoides",
+    "pistas": [
+      "Animal marino blanco formado por un manojo de cilindros finos que recuerdan una uva o un pompom.",
+      "Vive adherida a rocas y algas en aguas poco profundas y filtra el agua para alimentarse."
+    ],
+    "info": [
+      "Esponja calcárea de la familia Clathrinidae, conocida como esponja tubo naranja o uva de mar.",
+      "Colonia blanca de tubos finos ramificados de hasta 2 cm, que forman un manojo como un racimo de uvas.",
+      "Aguas someras, desde la línea de marea hasta unos 18 m, sobre algas y sustratos duros someros.",
+      "Filtra partículas microscópicas del agua mediante células con flagelo en cámaras internas.",
+      "A diferencia de Sycon ciliatum, forma colonias de muchos tubos y no un tubo solitario.",
+      "Esponja marina común del Atlántico nororiental; no está protegida."
+    ]
+  },
+  {
+    "id": "sycon-ciliatum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/sycon-ciliatum-1.webp",
+      "img/sycon-ciliatum-2.webp"
+    ],
+    "nombre": "Sycon ciliatum",
+    "alternativas": [
+      "Esponja pequeña",
+      "Bolsa de monedero",
+      "Esponja ciliada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Porifera",
+    "orden": "Leucosolenida",
+    "cientifico": "Sycon ciliatum",
+    "pistas": [
+      "Animal marino tubular de color blanco o grisáceo con un osculo rematado por una corona de espículas.",
+      "Vive sobre rocas y algas en la orilla y en fondos someros, sujetada por una base delgada."
+    ],
+    "info": [
+      "Esponja calcárea de la familia Sycettidae, conocida como esponja pequeña o bolsa de monedero.",
+      "Tubo o vasija individual de hasta 5 cm, blanco crema o grisáceo, con superficie velluda y osculo coronado de espículas.",
+      "Rocas, conchas y algas en la orilla y fondos someros del Atlántico, el mar del Norte y el Mediterráneo.",
+      "Filtra partículas del agua que entra por poros de la superficie y sale por el osculo terminal.",
+      "Antiguamente llamada Scypha ciliata; a simple vista se parece a Grantia compressa, que es aplanada y lisa.",
+      "Común en costas europeas; indica substratos rocosos someros bien oxigenados."
+    ]
+  }
+]

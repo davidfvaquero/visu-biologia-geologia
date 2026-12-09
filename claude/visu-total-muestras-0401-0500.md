@@ -225,3 +225,12 @@ Cambios respecto a la lista inicial de esta parte:
 Las tablas anteriores son históricas: salen del lote `cottus-gobio`, `lacerta-viridis`, `talpa-europaea` y `macronectes-giganteus`; se conservan sus fichas en pendientes. `apus-apus`, `aquila-adalberti` y `circus-aeruginosus` quedan con una foto cada una. Motivos y créditos retirados en `claude/pendientes-foto.md`.
 
 **Total del lote en el árbol de trabajo: 91 muestras** (incluye fragmentos aún no confirmados en Git, si los hay).
+
+## Avance parcial — invertebrados
+
+| id | Grupo | Nombre | Prioridad | Fotos | Fuentes |
+|---|---|---|---|---|---|
+| apis-mellifera | Insectos | *Apis mellifera* | C | 2 | [Animal Diversity Web](https://animaldiversity.org/accounts/apis_mellifera/); [USDA Exotic Bee ID](https://idtools.org/exotic_bee/index.cfm?entityID=9011&packageID=1183) |
+
+Ficha en `lotes/0401-0500/invertebrados-a.json`; fotos Commons CC BY-SA con sus créditos. El resto de la selección sigue sin verificar. La entrada provisional `apismellifera` se retiró del borrador `Insectos.json` para evitar la duplicación.
+

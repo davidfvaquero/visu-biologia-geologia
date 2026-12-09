@@ -1,0 +1,193 @@
+[
+  {
+    "id": "formica-rufa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/formica-rufa-1.webp",
+      "img/formica-rufa-2.webp"
+    ],
+    "nombre": "Formica rufa",
+    "alternativas": [
+      "Hormiga roja",
+      "Hormiga del bosque",
+      "Hormiga de madera"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Formica rufa",
+    "pistas": [
+      "Construye nidos en montículo con hojas secas y defiende la colonia expulsando un líquido ácido por el abdomen.",
+      "Vive en colonias con obreras y reina; se alimenta de insectos y del néctar de los pulgones."
+    ],
+    "info": [
+      "Himenóptero de la familia Formicidae, conocida como hormiga roja o hormiga del bosque.",
+      "Obreras de 8 a 10 mm, cabeza y abdomen negruzcos con tórax y patas rojizos.",
+      "Bosques de coníferas, claros y bordes de Europa; construye nidos en montículos de agujas de pino y vegetación.",
+      "Colonia con una o varias reinas, obreras estériles y zánganos; se alimenta de insectos y miel de pulgón.",
+      "Las obreras defienden el nido expulsando ácido fórmico por el extremo del abdomen.",
+      "Es importante controlador de plagas forestales y está protegida en varios países."
+    ]
+  },
+  {
+    "id": "vanessa-atalanta",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vanessa-atalanta-1.webp",
+      "img/vanessa-atalanta-2.webp"
+    ],
+    "nombre": "Vanessa atalanta",
+    "alternativas": [
+      "Atalanta",
+      "Mariposa atalanta",
+      "Bandera roja"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Vanessa atalanta",
+    "pistas": [
+      "Insecto de alas naranjas con una franja colorada que recorre las alas delanteras y puntas oscuras.",
+      "Migra en otoño al sur de Europa; la oruga se alimenta de ortigas."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, conocida como atalanta o bandera roja.",
+      "Envergadura de 45 a 60 mm; alas naranjas con una banda roja en las delanteras y puntas negras con manchas blancas.",
+      "Jardines, bordes de bosque y prados de Europa y regiones templadas; migra al sur en otoño.",
+      "Los adultos se alimentan de néctar y fruta madura; las orugas comen ortigas.",
+      "La banda roja de las alas delanteras la distingue fácilmente de otras mariposas del jardín.",
+      "Común y no amenazada; es una de las mariposas diurnas más reconocibles de Europa."
+    ]
+  },
+  {
+    "id": "vanessa-cardui",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vanessa-cardui-1.webp",
+      "img/vanessa-cardui-2.webp"
+    ],
+    "nombre": "Vanessa cardui",
+    "alternativas": [
+      "Cardera",
+      "Bella dama",
+      "Mariposa de los cardos"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Vanessa cardui",
+    "pistas": [
+      "Insecto de alas naranjas con manchas negras y puntas claras que recorre continentes en migración.",
+      "La oruga se alimenta de malvas y otras plantas silvestres; es muy extendida en todo el mundo."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae, conocida como cardera o bella dama.",
+      "Alas naranjas con manchas negras y puntas con escamas blancas; envergadura de 50 a 60 mm.",
+      "Cosmopolita; prados, matorrales y jardines de casi todo el mundo salvo Sudamérica y Antártida.",
+      "Realiza migraciones masivas entre África y Europa; la oruga se alimenta de cardos y malvas.",
+      "Sin la banda roja alar de la atalanta; es una de las mariposas más extendidas del planeta.",
+      "No amenazada; su migración es uno de los mayores desplazamientos de insectos."
+    ]
+  },
+  {
+    "id": "vespa-crabro",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vespa-crabro-1.webp",
+      "img/vespa-crabro-2.webp"
+    ],
+    "nombre": "Vespa crabro",
+    "alternativas": [
+      "Avispón",
+      "Avispón europeo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Vespa crabro",
+    "pistas": [
+      "Insecto grande de cabeza y tórax rojizos que construye nidos de papel en huecos de árboles.",
+      "Caza otros insectos para alimentar a las larvas y también come fruta madura y néctar."
+    ],
+    "info": [
+      "Himenóptero de la familia Vespidae, conocida como avispón europeo.",
+      "De hasta 35 mm, cabeza y tórax rojizos, abdomen listado en amarillo y marrón, alas membranosas plegadas.",
+      "Bosques, bordes y pueblos de Europa; el nido de papel se construye en huecos de árboles o edificios.",
+      "Colonia anual con reina fundadora, obreras y machos; caza insectos y come fruta madura y néctar.",
+      "Más grande y más rojiza que las avispas comunes; el zumbido es profundo y grave.",
+      "Controla poblaciones de otros insectos; no es agresiva salvo cerca del nido."
+    ]
+  },
+  {
+    "id": "pieris-brassicae",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pieris-brassicae-1.webp",
+      "img/pieris-brassicae-3.webp"
+    ],
+    "nombre": "Pieris brassicae",
+    "alternativas": [
+      "Mariposa de la col",
+      "Blanca grande",
+      "Mariposa blanca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pieris brassicae",
+    "pistas": [
+      "Insecto de alas claras con el extremo de las anteriores oscuro y manchas oscuras en las alas traseras.",
+      "Su oruga verde se alimenta de hojas de col y hortalizas similares."
+    ],
+    "info": [
+      "Lepidóptero de la familia Pieridae, conocida como mariposa de la col o blanca grande.",
+      "Envergadura de 50 a 60 mm; alas blancas con la punta negra en las delanteras y dos manchas negras en la hembra.",
+      "Huertos, prados y bordes de Europa, Asia y norte de África.",
+      "Las orugas, verdes y peludas, se alimentan de hojas de col y plantas parecidas.",
+      "Más grande que otras mariposas blancas, con el extremo del ala negra sólida.",
+      "Puede ser plaga en cultivos de coles; no está amenazada."
+    ]
+  },
+  {
+    "id": "lycaena-phlaeas",
+    "tipo": "animal",
+    "imagenes": [
+      "img/lycaena-phlaeas-1.webp",
+      "img/lycaena-phlaeas-2.webp"
+    ],
+    "nombre": "Lycaena phlaeas",
+    "alternativas": [
+      "Fuego",
+      "Lirio pequeño",
+      "Mariposa de cobre"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Lycaena phlaeas",
+    "pistas": [
+      "Insecto de alas naranjas con bordes oscuros y lunares claros, que vuela a ras de suelo.",
+      "Vuela cerca del suelo en prados y matorrales soleados de casi toda Europa."
+    ],
+    "info": [
+      "Lepidóptero de la familia Lycaenidae, conocida como fuego o lirio pequeño.",
+      "Alas naranjas de 25 a 35 mm de envergadura con bordes negros marcados por lunares negros.",
+      "Prados, claros y matorrales soleados de casi toda Europa y el norte de África.",
+      "La oruga se alimenta de rumíceas; varios vuelos al año de primavera a otoño.",
+      "El borde negro con puntos naranjas del ala distingue a la especie en reposo.",
+      "Común y no amenazada; una de las lícidas más frecuentes de los prados."
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+[
+  {
+    "id": "ostrea-edulis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ostrea-edulis-1.webp",
+      "img/ostrea-edulis-4.webp"
+    ],
+    "nombre": "Ostrea edulis",
+    "alternativas": [
+      "Ostra europea",
+      "Ostra común",
+      "Ostra plana"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Ostreoida",
+    "cientifico": "Ostrea edulis",
+    "pistas": [
+      "Molusco bivalvo de concha irregular y rugosa que se fija firme a rocas y otros soportes del mar.",
+      "Filtra el agua para alimentarse y forma bancos en estuarios y bahías del Atlántico y el Mediterráneo."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Ostreidae, conocida como ostra europea o común.",
+      "Concha irregular, rugosa y gris-perlada de hasta 15 cm, fija por la valva izquierda a rocas o somier.",
+      "Estuarios, bahías y rías del Atlántico nororiental y el Mediterráneo, en fondos duros o someros.",
+      "Filtra gran volumen de agua para alimentarse de fitoplancton y partículas orgánicas.",
+      "Concha más redonda y menos escamosa que la de la ostra del Pacífico.",
+      "Pesquería y acuicultura tradicionales; poblaciones silvestres reducidas por enfermedades y sobreexplotación."
+    ]
+  },
+  {
+    "id": "mytilus-edulis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/mytilus-edulis-1.webp",
+      "img/mytilus-edulis-2.webp"
+    ],
+    "nombre": "Mytilus edulis",
+    "alternativas": [
+      "Mejillón",
+      "Mejillón común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytiloida",
+    "cientifico": "Mytilus edulis",
+    "pistas": [
+      "Molusco de concha negra y alargada que se agrupa en densos bancos de la zona intermareal.",
+      "Se sujeta al sustrato con hilos resistentes llamados bisos y filtra el agua para comer."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Mytilidae, conocido como mejillón común.",
+      "Concha negra, alargada y asymmetrica de hasta 10 cm, con líneas de crecimiento marcadas.",
+      "Rocas y muelles de la zona intermareal del Atlántico Norte y el Pacífico norte; forma bancos densos.",
+      "Se sujeta al sustrato con hilos de biso y filtra fitoplancton del agua de mar.",
+      "Concha más alargada y negra que la de otros mejillones y berberechos.",
+      "Especie comercial de acuicultura y marisqueo en las costas del Atlántico."
+    ]
+  },
+  {
+    "id": "pecten-maximus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pecten-maximus-1.webp",
+      "img/pecten-maximus-3.webp"
+    ],
+    "nombre": "Pecten maximus",
+    "alternativas": [
+      "Vieira",
+      "Zamburiña grande",
+      "Concha de peregrino"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinoida",
+    "cientifico": "Pecten maximus",
+    "pistas": [
+      "Molusco en forma de abanico, de colores vivos y radios marcados, que nada abriendo y cerrando sus valvas.",
+      "Habita sobre fondos arenosos y fangosos del Atlántico nororiental y es objeto de pesquería."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Pectinidae, conocida como vieira o zamburiña grande.",
+      "Concha abaniculada de hasta 15 cm, con radios marcados y colores variables: marrón, naranja, rosa o blanco.",
+      "Fondos arenosos y fangosos someros del Atlántico nororiental, desde Noruega hasta Senegal.",
+      "Puede nadar brevemente chasqueando las valvas para expulsar agua y huir de depredadores.",
+      "Más grande que la zamburiña común, con radios fuertes y oreletas desiguales.",
+      "Pesquería importante, especialmente en las rías gallegas; se consume al natural o en conserva."
+    ]
+  },
+  {
+    "id": "crassostrea-gigas",
+    "tipo": "animal",
+    "imagenes": [
+      "img/crassostrea-gigas-1.webp",
+      "img/crassostrea-gigas-2.webp"
+    ],
+    "nombre": "Magallana gigas",
+    "alternativas": [
+      "Ostra del Pacífico",
+      "Ostra japonesa",
+      "Crassostrea gigas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Ostreoida",
+    "cientifico": "Magallana gigas",
+    "pistas": [
+      "Molusco bivalvo de valvas muy rugosas e irregulares, de gran tamaño, criado en viveros de la costa atlántica.",
+      "Se cultiva en bancos marinos y estuarios para consumo; filtra el agua del mar para alimentarse."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Ostreidae, conocida como ostra del Pacífico o japonesa.",
+      "Concha irregular, muy rugosa y escamosa, de hasta 25-30 cm, más grande y alargada que la ostra europea.",
+      "Bancos intermareales y estuarios; originaria del Pacífico norte y occidental, introducida en Europa y otros mares.",
+      "Filtra el agua de mar para alimentarse de fitoplancton y detritos en suspensión.",
+      "Nombre cambiado taxonómicamente de Crassostrea gigas a Magallana gigas; el antiguo nombre sigue usándose.",
+      "Es la ostra más cultivada del mundo para consumo humano; fuera de su área es especie introducida."
+    ]
+  },
+  {
+    "id": "donax-trunculus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/donax-trunculus-1.webp",
+      "img/donax-trunculus-2.webp"
+    ],
+    "nombre": "Donax trunculus",
+    "alternativas": [
+      "Coquina",
+      "Concha fina",
+      "Donax"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Cardiida",
+    "cientifico": "Donax trunculus",
+    "pistas": [
+      "Molusco bivalvo triangular y brillante, de colores vivos, que se entierra rápido en la arena mojada de la playa.",
+      "De colores vivos, se deja ver entre las olas y es apreciada en el marisqueo de playa."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Donacidae, conocida como coquina o concha fina.",
+      "Concha pequeña de hasta 25 mm, triangular, brillante y de colores muy variables (amarillo, rosa, violeta, azul).",
+      "Playas de arena fina de Europa y el norte de África, enterrada en la zona de rompiente de las olas.",
+      "Filtra el agua entre granos de arena y se entierra rápidamente al ser descubierta.",
+      "Concha más pequeña y triangular que la de otras almejas de playa.",
+      "Es objeto de marisqueo tradicional en playas del Atlántico y el Mediterráneo."
+    ]
+  },
+  {
+    "id": "ensis-ensis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ensis-ensis-1.webp",
+      "img/ensis-ensis-2.webp"
+    ],
+    "nombre": "Ensis ensis",
+    "alternativas": [
+      "Navaja",
+      "Navaja común",
+      "Navaja de mar"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Adapedonta",
+    "cientifico": "Ensis ensis",
+    "pistas": [
+      "Molusco de concha alargada y rectangular, como una herramienta de corte, que se entierra rápido en la arena.",
+      "Vive en fondos arenosos someros del mar y es muy apreciado en gastronomía."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Pharidae, conocida como navaja común.",
+      "Concha alargada, rectangular y frágil de hasta 20 cm, de color marrón oscuro con brillo sedoso.",
+      "Fondos arenosos someros del Atlántico nororiental y el Mediterráneo, desde la orilla hasta unos 60 m.",
+      "Se entierra muy rápido en la arena con su pie muscular cuando se siente amenazada.",
+      "Concha más rectangular y alargada que la de otras navajas y cuchillos.",
+      "Es muy apreciada en gastronomía y objeto de marisqueo en zonas de marea."
+    ]
+  }
+]

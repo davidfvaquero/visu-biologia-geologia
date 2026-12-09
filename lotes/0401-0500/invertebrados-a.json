@@ -1,0 +1,28 @@
+[
+  {
+    "id": "apis-mellifera",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/apis-mellifera-1.webp", "img/apis-mellifera-2.webp"],
+    "nombre": "Apis mellifera",
+    "alternativas": ["Abeja melífera", "Abeja doméstica"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Apis mellifera",
+    "pistas": [
+      "Insecto social de cuerpo peludo que visita flores y transporta polen en sus patas posteriores.",
+      "Construye panales de cera con celdas hexagonales y comunica a sus compañeras dónde hay alimento."
+    ],
+    "info": [
+      "Insecto himenóptero de la familia Apidae.",
+      "Obreras de 10 a 15 mm; tórax piloso y abdomen con bandas de color variable.",
+      "Prados, bosques claros y jardines; anida en cavidades y también en colmenas.",
+      "Vive en colonias con reina, obreras y machos; las obreras recogen néctar y polen.",
+      "Las obreras tienen en las patas posteriores cestas para transportar polen.",
+      "Una danza de las obreras comunica a sus compañeras la localización del alimento."
+    ]
+  }
+]
