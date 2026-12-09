@@ -145,3 +145,17 @@ Fichas contrastadas con [GBIF](https://www.gbif.org/), la [Lista Patron de Aves 
 - **mustela-erminea** · Mamíferos · B · Cantabria · Tres fotos de Donsky (CC BY). Ficha: [GBIF: Mustela erminea](https://www.gbif.org/species/search?q=Mustela%20erminea).
 - **otaria-flavescens** · Mamíferos · B · Asturias · Tres fotos de Killy Ridols (CC BY-SA 2.0). Ficha: [GBIF: Otaria flavescens](https://www.gbif.org/species/search?q=Otaria%20flavescens).
 - **lemur-catta** · Mamíferos · B · Asturias · William Stephens (CC BY 4.0) y Charles J. Sharp (CC BY-SA 4.0) y Francesco Veronesi (CC BY-SA 2.0). Ficha: [GBIF: Lemur catta](https://www.gbif.org/species/search?q=Lemur%20catta).
+
+## Lote 7 · Histología y microorganismos (deepseek, 8 muestras)
+
+### Histología (5)
+- **mesofilo-con-cloroplastos** · Histología · B · Cantabria · Berkshire Community College Bioscience Image Library (CC0). Ficha: [Atlas de histología vegetal, Universidad de Extremadura](https://www.unex.es/botanica/histologia/).
+- **profase** · Histología · B · Galicia · Natalierussell77 (CC BY-SA 4.0). Ficha: [Atlas de histología animal y vegetal, Universidad de Vigo](https://mmegias.webs.uvigo.es/).
+- **tejido-adiposo** · Histología · C · Sin comunidad · Berkshire Community College Bioscience Image Library (CC0) y Echinaceapallida (CC BY-SA 4.0). Ficha: [Atlas de histología, Universidad de Vigo](https://mmegias.webs.uvigo.es/).
+- **epitelio-cilindrico** · Histología · C · Sin comunidad · Berkshire Community College Bioscience Image Library (CC0). Ficha: [Atlas de histología, Universidad de Vigo](https://mmegias.webs.uvigo.es/).
+- **tejido-oseo** · Histología · C · Sin comunidad · Berkshire Community College Bioscience Image Library (CC0) y Echinaceapallida (CC BY-SA 4.0). Ficha: [Atlas de histología, Universidad de Vigo](https://mmegias.webs.uvigo.es/).
+
+### Microorganismos (3)
+- **klebsiella-pneumoniae** · Microorganismos · C · Sin comunidad · Ajay Kumar Chaurasiya (CC BY 4.0 y CC0). Ficha: [GBIF: Klebsiella pneumoniae](https://www.gbif.org/species/search?q=Klebsiella%20pneumoniae).
+- **serratia-marcescens** · Microorganismos · C · Sin comunidad · de:Benutzer:Brudersohn (CC BY-SA 3.0). Ficha: [GBIF: Serratia marcescens](https://www.gbif.org/species/search?q=Serratia%20marcescens).
+- **yersinia-enterocolitica** · Microorganismos · C · Sin comunidad · CDC (dominio público) y Pavel Dušek (CC BY 3.0). Ficha: [GBIF: Yersinia enterocolitica](https://www.gbif.org/species/search?q=Yersinia%20enterocolitica).

@@ -223,3 +223,11 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **perla-marginata** no es un molusco sino un plecóptero: se descarta del grupo Moluscos. **chthamalus-stellatus**, en cambio, venía como insecto y es un crustáceo: entra en Otros artrópodos. **vibrio-cholerae** es una bacteria y no entra aquí.
 - **lima-lima** se descartó: la búsqueda devolvía otros organismos y no había foto limpia de la especie (las de Commons eran montajes de valvas o manos).
 - No queda ninguna foto en `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas, montajes) y no se han publicado.
+
+## Lote 7 — histología y microorganismos (2026-12-09)
+
+- **Resueltas y publicadas** en `lotes/0601-0700/` desde `lotes/pendientes-foto/Microorganismos.json`: `klebsiella-pneumoniae` (dos fotos de colonias mucosas en MacConkey, Ajay Kumar Chaurasiya, CC BY 4.0 y CC0) y `serratia-marcescens` (**una sola foto**: colonias rojas en agar nutritivo, Brudersohn, CC BY-SA 3.0). El pendiente de Microorganismos queda vacío.
+- **desmosomas** (Histología, B, Cantabria): sigue pendiente, tercer lote seguido. Las micrografías electrónicas de Commons son de 640×480 (por debajo del mínimo de 700 px) o llevan rótulos (TJ, AJ, DS, Mv, GJ), flechas y barra de escala dentro de la imagen; ninguna se puede dejar limpia. Queda con ficha y pistas en `lotes/pendientes-foto/Histologia.json`.
+- Los cinco huecos de Histología se cubrieron con lo que sí tenía foto limpia: `mesofilo-con-cloroplastos` (B) y `profase` (B), y tres C (`tejido-adiposo`, `epitelio-cilindrico`, `tejido-oseo`). Se revisaron y descartaron por falta de foto válida: `aparato-de-golgi` (solo figuras rotuladas), `botón-gustativo` (campos con viñeta circular o macro de la lengua), `peridermis-lenticela` (solo macro de corteza, no micrografía) y `plasmodesmos`/`polirribosoma` (sin micrografía electrónica limpia).
+- En Microorganismos se descartaron por rótulos o manos: las placas de Klebsiella con fecha escrita, las de Serratia con rotulador, `Enterobacter cloacae` (rotulador en la placa) y `Citrobacter freundii` (rotulador); la tercera muestra es `yersinia-enterocolitica` (C) con dos fotos limpias.
+- Ninguna foto ha quedado en `img/dudosas/`.

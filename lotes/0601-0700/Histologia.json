@@ -1,0 +1,127 @@
+[
+  {
+    "id": "mesofilo-con-cloroplastos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/mesofilo-con-cloroplastos-1.webp", "img/mesofilo-con-cloroplastos-2.webp"],
+    "nombre": "Mesófilo con cloroplastos",
+    "alternativas": ["Parénquima clorofílico", "Mesófilo foliar", "Tejido clorofílico"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Hoja",
+    "pistas": [
+      "Corte de un órgano verde: dos capas de células con granos verdes, la de arriba alargada.",
+      "Esos granos verdes fabrican el alimento; entre las células quedan huecos de aire para respirar."
+    ],
+    "info": [
+      "Tejido fundamental de la hoja: parénquima clorofílico, rico en cloroplastos.",
+      "Corte transversal teñido con azul de metileno o verde rápido; unos 100-400 aumentos.",
+      "Células vivas con pared celular y muchos cloroplastos; en empalizada, alargadas y apretadas.",
+      "En empalizada las células son cilíndricas y juntas; en lagunar, redondeadas y con grandes huecos de aire.",
+      "Fabrica la materia orgánica por fotosíntesis y deja circular el aire hasta los estomas.",
+      "En el interior de las hojas de las plantas con flores; aquí, en Syringa y Ligustrum."
+    ]
+  },
+  {
+    "id": "profase",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/profase-1.webp", "img/profase-2.webp"],
+    "nombre": "Profase",
+    "alternativas": ["Profase mitótica", "Primera fase de la mitosis"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Meristemo radical",
+    "pistas": [
+      "En el núcleo, los filamentos de cromatina se condensan en bastones gruesos y visibles.",
+      "La envoltura del núcleo empieza a deshacerse y el huso se forma en los dos polos de la célula."
+    ],
+    "info": [
+      "Fase inicial de la división del núcleo, aquí en células del meristemo de una raíz de cebolla.",
+      "Tinción con orceína o carmín acético; unos 400 aumentos.",
+      "Cromosomas ya visibles como bastones gruesos dentro de un núcleo todavía redondeado.",
+      "En la metafase los cromosomas se alinean en el ecuador; en la telofase se forman dos núcleos.",
+      "Prepara el reparto exacto del material genético entre las dos células hijas.",
+      "En tejidos en crecimiento: meristemos de raíz y tallo, y en células animales en división."
+    ]
+  },
+  {
+    "id": "tejido-adiposo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/tejido-adiposo-1.webp", "img/tejido-adiposo-2.webp"],
+    "nombre": "Tejido adiposo",
+    "alternativas": ["Tejido graso", "Grasa", "Adipocitos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Adiposo",
+    "pistas": [
+      "Células grandes y redondas, vacías por dentro, separadas por finas paredes como un panal.",
+      "Guarda reservas de energía y aísla del frío; se ve bajo la piel y alrededor de órganos."
+    ],
+    "info": [
+      "Tejido conectivo especializado: tejido adiposo blanco.",
+      "Corte teñido con hematoxilina-eosina; unos 100-400 aumentos.",
+      "Células redondeadas y grandes, con el citoplasma ocupado por una gota de lípido que se pierde al teñir.",
+      "El tejido adiposo pardo tiene muchas gotas pequeñas y mitocondrias; el blanco, una sola gota.",
+      "Almacena lípidos como reserva energética, aísla térmicamente y amortigua golpes.",
+      "Bajo la piel, alrededor de riñones y corazón, y en la médula ósea."
+    ]
+  },
+  {
+    "id": "epitelio-cilindrico",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/epitelio-cilindrico-1.webp", "img/epitelio-cilindrico-2.webp"],
+    "nombre": "Epitelio cilíndrico simple",
+    "alternativas": ["Epitelio columnar simple", "Epitelio prismático"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Epitelio de revestimiento",
+    "pistas": [
+      "Una sola fila de células altas y estrechas, con el núcleo alargado pegado a la base.",
+      "Reviste el interior del tubo digestivo; algunas de sus células sueltan moco para lubricarlo."
+    ],
+    "info": [
+      "Tejido epitelial de revestimiento: epitelio cilíndrico simple.",
+      "Corte de intestino teñido con hematoxilina-eosina; unos 200-400 aumentos.",
+      "Células altas dispuestas en una sola capa, con núcleos ovalados en la base y borde libre hacia la luz.",
+      "El estratificado tiene varias capas; el plano simple está formado por células aplanadas.",
+      "Absorbe nutrientes y secreta moco y enzimas; protege la pared del tubo.",
+      "En estómago, intestino, vesícula biliar y algunos conductos glandulares."
+    ]
+  },
+  {
+    "id": "tejido-oseo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/tejido-oseo-1.webp", "img/tejido-oseo-2.webp"],
+    "nombre": "Tejido óseo compacto",
+    "alternativas": ["Hueso compacto", "Tejido óseo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Óseo",
+    "pistas": [
+      "Láminas duras y concéntricas en torno a canales, con pequeñas cavidades donde viven las células.",
+      "Corte por desgaste de una pieza larga: anillos y puntos oscuros, sin huecos de médula."
+    ],
+    "info": [
+      "Tejido conectivo especializado: tejido óseo compacto (cortical).",
+      "Corte por desgaste sin teñir, o descalcificado con hematoxilina-eosina; 40-100 aumentos.",
+      "Sistemas de láminas concéntricas (osteonas) alrededor del conducto de Havers, con lagunas celulares.",
+      "El esponjoso forma trabéculas con médula; el compacto es macizo y forma la pared del hueso.",
+      "Sostiene el cuerpo, protege órganos y almacena calcio y fósforo.",
+      "En la parte externa de los huesos largos y en las láminas del cráneo."
+    ]
+  }
+]
