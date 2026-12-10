@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "xestia-xanthographa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Xestia xanthographa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Xestia xanthographa",
+    "pistas": [
+      "Polilla parda de final del verano, con manchas claras cuadradas en las alas.",
+      "Vuela de noche y se posa en muros y flores; sus orugas viven entre la hierba."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura 32-42 mm; alas pardas con manchas claras cuadradas y una fina línea oscura.",
+      "Pastizales, dunas y jardines de Europa.",
+      "Vuela en agosto-septiembre; orugas en gramíneas y herbáceas bajas.",
+      "Xestia c-nigrum lleva una marca en forma de C; esta, manchas cuadradas.",
+      "Muy atraída por las flores y por la luz artificial."
+    ]
+  }
+]

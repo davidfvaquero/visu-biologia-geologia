@@ -37,8 +37,7 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/quercus-pyrenaica-1.webp",
-      "img/quercus-pyrenaica-2.webp"
+      "img/quercus-pyrenaica-1.webp"
     ],
     "nombre": "Quercus pyrenaica",
     "alternativas": [
@@ -168,7 +167,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/teucrium-chamaedrys-1.webp",
       "img/teucrium-chamaedrys-2.webp"
     ],
     "nombre": "Teucrium chamaedrys",
@@ -328,7 +326,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/selaginella-denticulata-1.webp",
       "img/selaginella-denticulata-2.webp"
     ],
     "nombre": "Selaginella denticulata",

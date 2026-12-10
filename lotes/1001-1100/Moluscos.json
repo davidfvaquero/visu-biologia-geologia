@@ -3,7 +3,9 @@
     "id": "lima-lima",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/lima-lima-1.webp", "img/lima-lima-2.webp"],
+    "imagenes": [
+      "img/lima-lima-2.webp"
+    ],
     "nombre": "Lima lima",
     "alternativas": [],
     "prioridad": "C",
@@ -29,9 +31,14 @@
     "id": "brachidontes-variabilis",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/brachidontes-variabilis-1.webp", "img/brachidontes-variabilis-2.webp"],
+    "imagenes": [
+      "img/brachidontes-variabilis-1.webp",
+      "img/brachidontes-variabilis-2.webp"
+    ],
     "nombre": "Brachidontes variabilis",
-    "alternativas": ["Mejillón variable"],
+    "alternativas": [
+      "Mejillón variable"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -55,9 +62,13 @@
     "id": "moerella-donacina",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/moerella-donacina.webp"],
+    "imagenes": [
+      "img/moerella-donacina.webp"
+    ],
     "nombre": "Moerella donacina",
-    "alternativas": ["Tellina donacina"],
+    "alternativas": [
+      "Tellina donacina"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -75,32 +86,6 @@
       "Vive enterrada y se alimenta de detritos, que recoge con sifones largos.",
       "Tellina tenuis es más pequeña y brillante; Donax tiene el borde posterior estriado.",
       "Su concha aparece con frecuencia en las playas tras los temporales."
-    ]
-  },
-  {
-    "id": "musculus-niger",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "imagenes": ["img/musculus-niger.webp"],
-    "nombre": "Musculus niger",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Mytilida",
-    "cientifico": "Musculus niger",
-    "pistas": [
-      "Bivalvo diminuto y oscuro, de concha fina y ovalada, que vive semienterrado en el fango.",
-      "Es propio de aguas frías del norte del Atlántico; se fija al sedimento con hilos."
-    ],
-    "info": [
-      "Bivalvo de la familia Mytilidae.",
-      "Concha ovalada, fina y pardo-negruzca, de 1-2 cm, con estrías finas.",
-      "Fondos de arena y fango de aguas frías del Atlántico norte y del Ártico.",
-      "Vive semienterrado en el sedimento y filtra el agua; se sujeta con hilos de biso.",
-      "Musculus discors es más pequeño y forma nidos de biso entre las algas.",
-      "Especie de aguas frías, propia del norte de Europa."
     ]
   }
 ]

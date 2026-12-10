@@ -25,31 +25,5 @@
       "Sésiles, formando arrecifes en mares cálidos y someros del Cámbrico.",
       "Fósiles guía del Cámbrico; buenos ejemplos en calizas de Siberia, Marruecos y las Montañas Rocosas."
     ]
-  },
-  {
-    "id": "oncolitos",
-    "tipo": "fosil",
-    "imagenes": [
-      "img/oncolitos-1.webp"
-    ],
-    "nombre": "Oncolitos",
-    "alternativas": [
-      "Oncolito",
-      "Caliza oncolítica"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Nódulos redondeados de capas concéntricas de carbonato, de unos centímetros.",
-      "Los construían tapetes de bacterias en aguas cálidas y someras, rodando sobre el fondo."
-    ],
-    "info": [
-      "Microbialitos: estructuras construidas por cianobacterias, no un organismo único.",
-      "Desde el Precámbrico hasta hoy; frecuentes en el Cámbrico y en el Devónico.",
-      "Masas esféricas u ovoides de capas concéntricas de carbonato, de 2-3 cm, sin base fija al sustrato.",
-      "Los estromatolitos crecen fijos y forman láminas; los oolitos se hacen sin microbios.",
-      "Se forman en aguas cálidas y carbonatadas, marinas o continentales, al rodar sobre un tapete microbiano.",
-      "Indican aguas someras y cálidas; hay calizas oncolíticas del Devónico y del Mioceno continental."
-    ]
   }
 ]

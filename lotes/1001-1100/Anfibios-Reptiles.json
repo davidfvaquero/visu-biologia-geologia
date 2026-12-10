@@ -3,9 +3,14 @@
     "id": "podarcis-hispanicus",
     "tipo": "animal",
     "categoria": "Reptiles",
-    "imagenes": ["img/podarcis-hispanicus-1.webp"],
+    "imagenes": [
+      "img/podarcis-hispanicus-1.webp"
+    ],
     "nombre": "Podarcis hispanicus",
-    "alternativas": ["Lagartija hispánica", "Lagartija ibérica"],
+    "alternativas": [
+      "Lagartija hispánica",
+      "Lagartija ibérica"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -29,9 +34,13 @@
     "id": "psammodromus-occidentalis",
     "tipo": "animal",
     "categoria": "Reptiles",
-    "imagenes": ["img/psammodromus-occidentalis-1.webp", "img/psammodromus-occidentalis-2.webp"],
+    "imagenes": [
+      "img/psammodromus-occidentalis-2.webp"
+    ],
     "nombre": "Psammodromus occidentalis",
-    "alternativas": ["Lagartija occidental"],
+    "alternativas": [
+      "Lagartija occidental"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -55,9 +64,14 @@
     "id": "psammodromus-edwarsianus",
     "tipo": "animal",
     "categoria": "Reptiles",
-    "imagenes": ["img/psammodromus-edwarsianus-1.webp", "img/psammodromus-edwarsianus-2.webp"],
+    "imagenes": [
+      "img/psammodromus-edwarsianus-1.webp",
+      "img/psammodromus-edwarsianus-2.webp"
+    ],
     "nombre": "Psammodromus edwarsianus",
-    "alternativas": ["Lagartija de Edwards"],
+    "alternativas": [
+      "Lagartija de Edwards"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -81,9 +95,14 @@
     "id": "discoglossus-pictus",
     "tipo": "animal",
     "categoria": "Anfibios",
-    "imagenes": ["img/discoglossus-pictus-1.webp", "img/discoglossus-pictus-2.webp"],
+    "imagenes": [
+      "img/discoglossus-pictus-1.webp"
+    ],
     "nombre": "Discoglossus pictus",
-    "alternativas": ["Sapillo pintojo mediterráneo", "Sapillo pintojo norteafricano"],
+    "alternativas": [
+      "Sapillo pintojo mediterráneo",
+      "Sapillo pintojo norteafricano"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",

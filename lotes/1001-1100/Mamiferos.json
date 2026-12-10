@@ -3,11 +3,20 @@
     "id": "equus-africanus-asinus",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/equus-asinus-1.webp", "img/equus-asinus-2.webp", "img/equus-asinus-3.webp"],
+    "imagenes": [
+      "img/equus-asinus-1.webp"
+    ],
     "nombre": "Equus africanus asinus",
-    "alternativas": ["Equus asinus", "Burro", "Asno", "Asno doméstico"],
+    "alternativas": [
+      "Equus asinus",
+      "Burro",
+      "Asno",
+      "Asno doméstico"
+    ],
     "prioridad": "B",
-    "comunidades": ["Asturias"],
+    "comunidades": [
+      "Asturias"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Perissodactyla",
@@ -29,11 +38,19 @@
     "id": "martes-martes",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/martes-martes-1.webp", "img/martes-martes-2.webp"],
+    "imagenes": [
+      "img/martes-martes-1.webp",
+      "img/martes-martes-2.webp"
+    ],
     "nombre": "Martes martes",
-    "alternativas": ["Marta", "Marta común"],
+    "alternativas": [
+      "Marta",
+      "Marta común"
+    ],
     "prioridad": "B",
-    "comunidades": ["Asturias"],
+    "comunidades": [
+      "Asturias"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Carnivora",
@@ -55,11 +72,18 @@
     "id": "plecotus-austriacus",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/plecotus-austriacus-1.webp", "img/plecotus-austriacus-2.webp"],
+    "imagenes": [
+      "img/plecotus-austriacus-1.webp"
+    ],
     "nombre": "Plecotus austriacus",
-    "alternativas": ["Murciélago orejudo meridional", "Orejudo gris"],
+    "alternativas": [
+      "Murciélago orejudo meridional",
+      "Orejudo gris"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Animalia",
     "grupo": "Mammalia",
     "orden": "Chiroptera",

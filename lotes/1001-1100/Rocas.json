@@ -3,7 +3,6 @@
     "id": "migmatita",
     "tipo": "roca",
     "imagenes": [
-      "img/migmatita-1.webp",
       "img/migmatita-2.webp"
     ],
     "nombre": "Migmatita",
@@ -31,7 +30,6 @@
     "id": "silex",
     "tipo": "roca",
     "imagenes": [
-      "img/silex-1.webp",
       "img/silex-2.webp"
     ],
     "nombre": "Sílex",

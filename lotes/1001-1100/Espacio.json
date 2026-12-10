@@ -87,7 +87,6 @@
     "id": "europa",
     "tipo": "espacio",
     "imagenes": [
-      "img/europa-1.webp",
       "img/europa-2.webp"
     ],
     "nombre": "Europa",

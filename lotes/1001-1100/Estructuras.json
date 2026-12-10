@@ -32,8 +32,7 @@
     "id": "playa",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/playa-1.webp",
-      "img/playa-2.webp"
+      "img/playa-1.webp"
     ],
     "nombre": "Playa",
     "alternativas": [

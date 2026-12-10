@@ -3,9 +3,13 @@
     "id": "coccinula-quatuordecimpustulata",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/coccinula-quatuordecimpustulata-1.webp", "img/coccinula-quatuordecimpustulata-2.webp"],
+    "imagenes": [
+      "img/coccinula-quatuordecimpustulata-2.webp"
+    ],
     "nombre": "Coccinula quatuordecimpustulata",
-    "alternativas": ["Mariquita de catorce puntos"],
+    "alternativas": [
+      "Mariquita de catorce puntos"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -29,9 +33,14 @@
     "id": "erynnis-tages",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/erynnis-tages-1.webp", "img/erynnis-tages-2.webp"],
+    "imagenes": [
+      "img/erynnis-tages-1.webp",
+      "img/erynnis-tages-2.webp"
+    ],
     "nombre": "Erynnis tages",
-    "alternativas": ["Saltarina oscura"],
+    "alternativas": [
+      "Saltarina oscura"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -55,9 +64,14 @@
     "id": "pyrgus-malvae",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/pyrgus-malvae-1.webp", "img/pyrgus-malvae-2.webp"],
+    "imagenes": [
+      "img/pyrgus-malvae-1.webp",
+      "img/pyrgus-malvae-2.webp"
+    ],
     "nombre": "Pyrgus malvae",
-    "alternativas": ["Ajedrezada menor"],
+    "alternativas": [
+      "Ajedrezada menor"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -81,9 +95,14 @@
     "id": "thymelicus-lineola",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/thymelicus-lineola-1.webp", "img/thymelicus-lineola-2.webp"],
+    "imagenes": [
+      "img/thymelicus-lineola-1.webp",
+      "img/thymelicus-lineola-2.webp"
+    ],
     "nombre": "Thymelicus lineola",
-    "alternativas": ["Dorada línea"],
+    "alternativas": [
+      "Dorada línea"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -107,9 +126,14 @@
     "id": "camponotus-herculeanus",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/camponotus-herculeanus-1.webp", "img/camponotus-herculeanus-2.webp"],
+    "imagenes": [
+      "img/camponotus-herculeanus-1.webp",
+      "img/camponotus-herculeanus-2.webp"
+    ],
     "nombre": "Camponotus herculeanus",
-    "alternativas": ["Hormiga carpintera"],
+    "alternativas": [
+      "Hormiga carpintera"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -133,7 +157,9 @@
     "id": "apamea-monoglypha",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/apamea-monoglypha-1.webp", "img/apamea-monoglypha-2.webp"],
+    "imagenes": [
+      "img/apamea-monoglypha-1.webp"
+    ],
     "nombre": "Apamea monoglypha",
     "alternativas": [],
     "prioridad": "C",
@@ -159,7 +185,9 @@
     "id": "orthosia-gothica",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/orthosia-gothica-1.webp", "img/orthosia-gothica-2.webp"],
+    "imagenes": [
+      "img/orthosia-gothica-1.webp"
+    ],
     "nombre": "Orthosia gothica",
     "alternativas": [],
     "prioridad": "C",
@@ -182,36 +210,12 @@
     ]
   },
   {
-    "id": "xestia-xanthographa",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": ["img/xestia-xanthographa-1.webp", "img/xestia-xanthographa-2.webp"],
-    "nombre": "Xestia xanthographa",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Lepidoptera",
-    "cientifico": "Xestia xanthographa",
-    "pistas": [
-      "Polilla parda de final del verano, con manchas claras cuadradas en las alas.",
-      "Vuela de noche y se posa en muros y flores; sus orugas viven entre la hierba."
-    ],
-    "info": [
-      "Polilla de la familia Noctuidae.",
-      "Envergadura 32-42 mm; alas pardas con manchas claras cuadradas y una fina línea oscura.",
-      "Pastizales, dunas y jardines de Europa.",
-      "Vuela en agosto-septiembre; orugas en gramíneas y herbáceas bajas.",
-      "Xestia c-nigrum lleva una marca en forma de C; esta, manchas cuadradas.",
-      "Muy atraída por las flores y por la luz artificial."
-    ]
-  },
-  {
     "id": "noctua-comes",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/noctua-comes-1.webp", "img/noctua-comes-2.webp"],
+    "imagenes": [
+      "img/noctua-comes-2.webp"
+    ],
     "nombre": "Noctua comes",
     "alternativas": [],
     "prioridad": "C",
@@ -237,7 +241,10 @@
     "id": "cupido-argiades",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/cupido-argiades-1.webp", "img/cupido-argiades-2.webp"],
+    "imagenes": [
+      "img/cupido-argiades-1.webp",
+      "img/cupido-argiades-2.webp"
+    ],
     "nombre": "Cupido argiades",
     "alternativas": [],
     "prioridad": "C",
@@ -263,7 +270,10 @@
     "id": "arethusana-arethusana",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/arethusana-arethusana-1.webp", "img/arethusana-arethusana-2.webp"],
+    "imagenes": [
+      "img/arethusana-arethusana-1.webp",
+      "img/arethusana-arethusana-2.webp"
+    ],
     "nombre": "Arethusana arethusana",
     "alternativas": [],
     "prioridad": "C",

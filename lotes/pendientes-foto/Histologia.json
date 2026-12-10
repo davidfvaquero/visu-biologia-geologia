@@ -28,5 +28,35 @@
       "Distribuye la tension mecánica entre celulas y da cohesión al tejido epitelial.",
       "Epitelio estratificado plano de piel, esofago y vagina; tambien en tejido cardiaco (area composita)."
     ]
+  },
+  {
+    "id": "boton-gustativo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [],
+    "nombre": "Botón gustativo",
+    "alternativas": [
+      "Botones gustativos",
+      "Yema gustativa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Lengua (papilas)",
+    "pistas": [
+      "Órgano ovalado y pálido en la pared de la lengua, con células alargadas y un poro en la punta.",
+      "Detecta lo dulce, salado, ácido y amargo disuelto en la saliva y manda la señal al cerebro."
+    ],
+    "info": [
+      "Órgano sensorial: grupo de células receptoras del sabor alojado en las papilas de la lengua.",
+      "Corte histológico teñido visto con microscopio óptico: 40x de conjunto y 100x de detalle.",
+      "Estructura ovalada dentro del epitelio, con células estrechas en paralelo y un poro diminuto hacia la superficie.",
+      "El epitelio que lo rodea solo reviste; aquí las células se agrupan en un órgano con poro y nervio propio.",
+      "Reconoce sustancias disueltas (dulce, salado, ácido, amargo y umami) y envía la señal al cerebro.",
+      "En la lengua y el paladar de los mamíferos, dentro de las papilas gustativas."
+    ]
   }
 ]

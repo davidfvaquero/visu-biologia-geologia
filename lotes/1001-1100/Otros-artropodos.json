@@ -3,11 +3,16 @@
     "id": "conchoderma-virgatum",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/conchoderma-virgatum-1.webp", "img/conchoderma-virgatum-2.webp"],
+    "imagenes": [
+      "img/conchoderma-virgatum-1.webp",
+      "img/conchoderma-virgatum-2.webp"
+    ],
     "nombre": "Conchoderma virgatum",
     "alternativas": [],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Maxillopoda",
     "orden": "Lepadiformes",
@@ -29,7 +34,9 @@
     "id": "diogenes-pugilator",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/diogenes-pugilator-1.webp", "img/diogenes-pugilator-2.webp"],
+    "imagenes": [
+      "img/diogenes-pugilator-2.webp"
+    ],
     "nombre": "Diogenes pugilator",
     "alternativas": [],
     "prioridad": "C",
@@ -55,7 +62,10 @@
     "id": "linyphia-triangularis",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/linyphia-triangularis-1.webp", "img/linyphia-triangularis-2.webp"],
+    "imagenes": [
+      "img/linyphia-triangularis-1.webp",
+      "img/linyphia-triangularis-2.webp"
+    ],
     "nombre": "Linyphia triangularis",
     "alternativas": [],
     "prioridad": "C",

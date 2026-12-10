@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "musculus-niger",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [],
+    "nombre": "Musculus niger",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Musculus niger",
+    "pistas": [
+      "Bivalvo diminuto y oscuro, de concha fina y ovalada, que vive semienterrado en el fango.",
+      "Es propio de aguas frías del norte del Atlántico; se fija al sedimento con hilos."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae.",
+      "Concha ovalada, fina y pardo-negruzca, de 1-2 cm, con estrías finas.",
+      "Fondos de arena y fango de aguas frías del Atlántico norte y del Ártico.",
+      "Vive semienterrado en el sedimento y filtra el agua; se sujeta con hilos de biso.",
+      "Musculus discors es más pequeño y forma nidos de biso entre las algas.",
+      "Especie de aguas frías, propia del norte de Europa."
+    ]
+  }
+]

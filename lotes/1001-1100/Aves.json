@@ -3,9 +3,15 @@
     "id": "alectoris-barbara",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/alectoris-barbara-1.webp", "img/alectoris-barbara-2.webp", "img/alectoris-barbara-3.webp"],
+    "imagenes": [
+      "img/alectoris-barbara-1.webp",
+      "img/alectoris-barbara-2.webp",
+      "img/alectoris-barbara-3.webp"
+    ],
     "nombre": "Alectoris barbara",
-    "alternativas": ["Perdiz moruna"],
+    "alternativas": [
+      "Perdiz moruna"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -29,9 +35,15 @@
     "id": "lyrurus-tetrix",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/lyrurus-tetrix-1.webp", "img/lyrurus-tetrix-2.webp"],
+    "imagenes": [
+      "img/lyrurus-tetrix-1.webp",
+      "img/lyrurus-tetrix-2.webp"
+    ],
     "nombre": "Lyrurus tetrix",
-    "alternativas": ["Gallo lira común", "Urogallo menor"],
+    "alternativas": [
+      "Gallo lira común",
+      "Urogallo menor"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -55,9 +67,15 @@
     "id": "buteo-lagopus",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/buteo-lagopus-1.webp", "img/buteo-lagopus-2.webp", "img/buteo-lagopus-3.webp"],
+    "imagenes": [
+      "img/buteo-lagopus-1.webp",
+      "img/buteo-lagopus-3.webp"
+    ],
     "nombre": "Buteo lagopus",
-    "alternativas": ["Busardo calzado", "Ratonero calzado"],
+    "alternativas": [
+      "Busardo calzado",
+      "Ratonero calzado"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -81,9 +99,13 @@
     "id": "coturnix-japonica",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/coturnix-japonica-1.webp", "img/coturnix-japonica-2.webp"],
+    "imagenes": [
+      "img/coturnix-japonica-2.webp"
+    ],
     "nombre": "Coturnix japonica",
-    "alternativas": ["Codorniz japonesa"],
+    "alternativas": [
+      "Codorniz japonesa"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -107,9 +129,15 @@
     "id": "lagopus-lagopus",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/lagopus-lagopus-2.webp", "img/lagopus-lagopus-3.webp"],
+    "imagenes": [
+      "img/lagopus-lagopus-2.webp",
+      "img/lagopus-lagopus-3.webp"
+    ],
     "nombre": "Lagopus lagopus",
-    "alternativas": ["Lagópodo escocés", "Perdiz nival escocesa"],
+    "alternativas": [
+      "Lagópodo escocés",
+      "Perdiz nival escocesa"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",

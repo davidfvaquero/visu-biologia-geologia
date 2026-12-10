@@ -70,5 +70,28 @@
       "Cristaliza a baja temperatura en filones de plata, con galena, pirita y acantita.",
       "Mena secundaria de plata; minas históricas de México, del Harz alemán y de los Andes."
     ]
+  },
+  {
+    "id": "enargita",
+    "tipo": "mineral",
+    "imagenes": [],
+    "nombre": "Enargita",
+    "alternativas": [
+      "Enantita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales alargados o masas negras de brillo metálico, con raya negra y pátina oscura.",
+      "Lleva arsénico además de cobre y azufre; aparece en vetas hidrotermales junto a otros sulfuros."
+    ],
+    "info": [
+      "Sulfuro (sulfosal), fórmula Cu₃AsS₄; es el extremo con arsénico de la serie enargita-famatinita.",
+      "Ortorrómbica; cristales alargados y estriados o masas granudas negras.",
+      "Blanco plateado con pátina negra, brillo metálico, raya negra; dureza 3 y densidad 4,4-4,5.",
+      "La tetraedrita y la tenantita son muy parecidas pero llevan antimonio; la luzonita es su polimorfo tetragonal.",
+      "Secundaria, en vetas hidrotermales de temperatura media con calcopirita, pirita y covellina.",
+      "Mena de cobre (unos 48 % de Cu) y de arsénico; clásica de Perú y de los yacimientos andinos."
+    ]
   }
 ]

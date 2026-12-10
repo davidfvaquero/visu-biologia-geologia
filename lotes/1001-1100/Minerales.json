@@ -30,7 +30,6 @@
     "id": "calcosina",
     "tipo": "mineral",
     "imagenes": [
-      "img/calcosina-1.webp",
       "img/calcosina-2.webp",
       "img/calcosina-3.webp"
     ],
@@ -52,32 +51,6 @@
       "La bornita es más rosada e iridiscente y la covellina tiene brillo más azul; también son sulfuros de cobre.",
       "Se forma en la zona de enriquecimiento supergénico, al reaccionar aguas ricas en cobre con sulfuros primarios.",
       "Mena importante de cobre (cerca del 80 % de Cu); común en las zonas ricas de los yacimientos de Huelva."
-    ]
-  },
-  {
-    "id": "enargita",
-    "tipo": "mineral",
-    "imagenes": [
-      "img/enargita-1.webp",
-      "img/enargita-2.webp"
-    ],
-    "nombre": "Enargita",
-    "alternativas": [
-      "Enantita"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Cristales alargados o masas negras de brillo metálico, con raya negra y pátina oscura.",
-      "Lleva arsénico además de cobre y azufre; aparece en vetas hidrotermales junto a otros sulfuros."
-    ],
-    "info": [
-      "Sulfuro (sulfosal), fórmula Cu₃AsS₄; es el extremo con arsénico de la serie enargita-famatinita.",
-      "Ortorrómbica; cristales alargados y estriados o masas granudas negras.",
-      "Blanco plateado con pátina negra, brillo metálico, raya negra; dureza 3 y densidad 4,4-4,5.",
-      "La tetraedrita y la tenantita son muy parecidas pero llevan antimonio; la luzonita es su polimorfo tetragonal.",
-      "Secundaria, en vetas hidrotermales de temperatura media con calcopirita, pirita y covellina.",
-      "Mena de cobre (unos 48 % de Cu) y de arsénico; clásica de Perú y de los yacimientos andinos."
     ]
   },
   {
