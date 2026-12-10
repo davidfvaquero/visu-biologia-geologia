@@ -29,32 +29,31 @@
     ]
   },
   {
-    "id": "sardinella-aurita",
+    "id": "sardinella-maderensis",
     "tipo": "animal",
     "categoria": "Peces",
     "imagenes": [],
-    "nombre": "Sardinella aurita",
+    "nombre": "Sardinella maderensis",
     "alternativas": [
-      "Alacha",
       "Sardinela",
-      "Sardinella"
+      "Sardinilla de Madeira"
     ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Actinopterygii",
     "orden": "Clupeiformes",
-    "cientifico": "Sardinella aurita",
+    "cientifico": "Sardinella maderensis",
     "pistas": [
-      "Pez plateado y esbelto que forma cardúmenes en aguas costeras cálidas.",
-      "Tiene una mancha dorada detrás de la cabeza y una línea lateral marcada."
+      "Pez plateado y esbelto que nada en cardúmenes junto a la costa.",
+      "Lleva una mancha oscura detrás de la cabeza y los últimos radios de la aleta dorsal alargados."
     ],
     "info": [
       "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
-      "Cuerpo esbelto y plateado, con una mancha dorada detrás del opérculo y línea lateral visible; aleta dorsal corta.",
-      "Aguas costeras cálidas del Atlántico oriental y el Mediterráneo; forma cardúmenes cerca de la superficie.",
-      "Planctófaga; desova en verano; vive pocos años y crece rápido.",
-      "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
-      "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
+      "Cuerpo esbelto y plateado de hasta unos 30 cm, con una mancha oscura detrás del opérculo y escamas que se desprenden con facilidad.",
+      "Aguas costeras del Atlántico oriental, desde Marruecos hasta Angola, y Canarias; también entra en estuarios.",
+      "Planctófaga y gregaria; desova cerca de la costa y vive pocos años.",
+      "La sardina común es más pequeña y no tiene la mancha oscura detrás de la cabeza; la otra alacha del género tiene más branquiespinas.",
+      "Sostiene pesquerías artesanales en Canarias y en la costa de África occidental."
     ]
   },
   {
@@ -88,31 +87,61 @@
     ]
   },
   {
-    "id": "sardinella-maderensis",
+    "id": "sardinella-aurita",
     "tipo": "animal",
     "categoria": "Peces",
     "imagenes": [],
-    "nombre": "Sardinella maderensis",
+    "nombre": "Sardinella aurita",
     "alternativas": [
+      "Alacha",
       "Sardinela",
-      "Sardinilla de Madeira"
+      "Sardinella"
     ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Actinopterygii",
     "orden": "Clupeiformes",
-    "cientifico": "Sardinella maderensis",
+    "cientifico": "Sardinella aurita",
     "pistas": [
-      "Pez plateado y esbelto que nada en cardúmenes junto a la costa.",
-      "Lleva una mancha oscura detrás de la cabeza y los últimos radios de la aleta dorsal alargados."
+      "Pez plateado y esbelto que forma cardúmenes en aguas costeras cálidas.",
+      "Tiene una mancha dorada detrás de la cabeza y una línea lateral marcada."
     ],
     "info": [
       "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
-      "Cuerpo esbelto y plateado de hasta unos 30 cm, con una mancha oscura detrás del opérculo y escamas que se desprenden con facilidad.",
-      "Aguas costeras del Atlántico oriental, desde Marruecos hasta Angola, y Canarias; también entra en estuarios.",
-      "Planctófaga y gregaria; desova cerca de la costa y vive pocos años.",
-      "La sardina común es más pequeña y no tiene la mancha oscura detrás de la cabeza; la otra alacha del género tiene más branquiespinas.",
-      "Sostiene pesquerías artesanales en Canarias y en la costa de África occidental."
+      "Cuerpo esbelto y plateado, con una mancha dorada detrás del opérculo y línea lateral visible; aleta dorsal corta.",
+      "Aguas costeras cálidas del Atlántico oriental y el Mediterráneo; forma cardúmenes cerca de la superficie.",
+      "Planctófaga; desova en verano; vive pocos años y crece rápido.",
+      "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
+      "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
+    ]
+  },
+  {
+    "id": "brosme-brosme",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Brosme brosme",
+    "alternativas": [
+      "Brosme",
+      "Brosmius"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Brosme brosme",
+    "pistas": [
+      "Pez de aguas profundas con un barbigón en la barbilla y una sola aleta dorsal larga.",
+      "Vive sobre fondos rocosos y fangosos del Atlántico norte, lejos de la costa."
+    ],
+    "info": [
+      "Peces óseos (Actinopterygii), familia Gadidae, pariente cercano del bacalao.",
+      "Cuerpo alargado y cónico, color pardo oscuro, barbigón en el mentón y aleta dorsal larga que llega hasta la cola.",
+      "Atlántico norte, desde Islandia y Noruega hasta el Golfo de Vizcaya; aguas profundas de 100 a 1000 m.",
+      "Come peces, crustáceos y cefalópodos del fondo; crecimiento lento y vida larga.",
+      "La merluza tiene dos aletas dorsales y este pez solo una; el bacalao tiene barboleta en el mentón.",
+      "Pesca de arrastre de profundidad; su carne se vende fresca o salada."
     ]
   }
 ]

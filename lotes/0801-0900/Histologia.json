@@ -3,9 +3,15 @@
     "id": "neurona",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/neurona.webp", "img/neurona-1.webp"],
+    "imagenes": [
+      "img/neurona.webp",
+      "img/neurona-1.webp"
+    ],
     "nombre": "Neurona",
-    "alternativas": ["Célula nerviosa", "Neurona del sistema nervioso"],
+    "alternativas": [
+      "Célula nerviosa",
+      "Neurona del sistema nervioso"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -28,9 +34,15 @@
     "id": "epitelio-cubico",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/epitelio-cubico.webp", "img/epitelio-cubico-1.webp"],
+    "imagenes": [
+      "img/epitelio-cubico.webp",
+      "img/epitelio-cubico-1.webp"
+    ],
     "nombre": "Epitelio cuboidal simple",
-    "alternativas": ["Epitelio cubico", "Células cuboidales"],
+    "alternativas": [
+      "Epitelio cubico",
+      "Células cuboidales"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -53,9 +65,15 @@
     "id": "tejido-conectivo-denso",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/tejido-conectivo-denso-1.webp", "img/tejido-conectivo-denso-2.webp"],
+    "imagenes": [
+      "img/tejido-conectivo-denso-1.webp",
+      "img/tejido-conectivo-denso-2.webp"
+    ],
     "nombre": "Tejido conectivo denso",
-    "alternativas": ["Tejido conectivo fibroso denso", "Tejido conectivo denso regular"],
+    "alternativas": [
+      "Tejido conectivo fibroso denso",
+      "Tejido conectivo denso regular"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -78,11 +96,18 @@
     "id": "lenticela",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/lenticela-1.webp", "img/lenticela-2.webp"],
+    "imagenes": [
+      "img/lenticela-1.webp",
+      "img/lenticela-2.webp"
+    ],
     "nombre": "Lenticela",
-    "alternativas": ["Lenticela del tallo"],
+    "alternativas": [
+      "Lenticela del tallo"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Tejido vegetal",
     "orden": "Peridermis",
@@ -103,11 +128,18 @@
     "id": "sarcomeros",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/sarcomeros-1.webp", "img/sarcomeros-2.webp"],
+    "imagenes": [
+      "img/sarcomeros-1.webp",
+      "img/sarcomeros-2.webp"
+    ],
     "nombre": "Sarcómeros",
-    "alternativas": ["Sarcómero"],
+    "alternativas": [
+      "Sarcómero"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Animalia",
     "grupo": "Tejido muscular",
     "orden": "Músculo estriado",
@@ -125,38 +157,16 @@
     ]
   },
   {
-    "id": "serratia-marcescens",
-    "tipo": "histologia",
-    "categoria": "Microorganismos",
-    "imagenes": ["img/serratia-marcescens-1.webp", "img/serratia-marcescens-2.webp"],
-    "nombre": "Serratia marcescens",
-    "alternativas": ["S. marcescens"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Bacteria",
-    "grupo": "Bacterias",
-    "orden": "Enterobacterales",
-    "cientifico": "Serratia marcescens",
-    "pistas": [
-      "Bacilo; algunas cepas forman colonias rojizas en placa por un pigmento.",
-      "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
-    ],
-    "info": [
-      "Bacteria Gram negativa con forma de bacilo; familia Yersiniaceae (orden Enterobacterales).",
-      "Cultivo en placa de agar; vista macroscópica, sin aumento.",
-      "Algunas cepas forman colonias rojizas por el pigmento prodigiosina; muchas cepas clínicas no lo producen.",
-      "Klebsiella y E. coli fermentan la lactosa y no producen ese pigmento rojo.",
-      "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
-      "En agua, suelo y superficies húmedas; también en el intestino humano."
-    ]
-  },
-  {
     "id": "proteus-mirabilis",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/proteus-mirabilis-1.webp", "img/proteus-mirabilis-2.webp"],
+    "imagenes": [
+      "img/proteus-mirabilis-1.webp"
+    ],
     "nombre": "Proteus mirabilis",
-    "alternativas": ["P. mirabilis"],
+    "alternativas": [
+      "P. mirabilis"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Bacteria",
@@ -180,9 +190,14 @@
     "id": "salmonella-enterica",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/salmonella-enterica-1.webp", "img/salmonella-enterica-2.webp"],
+    "imagenes": [
+      "img/salmonella-enterica-1.webp"
+    ],
     "nombre": "Salmonella enterica",
-    "alternativas": ["Salmonela", "Salmonella typhimurium"],
+    "alternativas": [
+      "Salmonela",
+      "Salmonella typhimurium"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Bacteria",

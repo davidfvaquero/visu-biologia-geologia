@@ -1,0 +1,26 @@
+[
+  {
+    "id": "nebulosa-orion",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [],
+    "nombre": "Nebulosa de Orión",
+    "alternativas": [
+      "M42"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mancha difusa luminosa en la espada de un cazador celeste, visible a simple vista.",
+      "Vivero de estrellas a unos 1.300 años luz; brilla por el cúmulo del Trapecio en su centro."
+    ],
+    "info": [
+      "Nebulosa de emisión y reflexión: región de formación de estrellas (M42).",
+      "A unos 1.344 años luz del Sol; unos 24 años luz de ancho.",
+      "Mancha difusa con tonos rosados y azulados; cúmulo del Trapecio en el centro.",
+      "No es un punto (estrella) ni un disco (planeta): es difusa con brillo propio y reflejado.",
+      "Nube de gas y polvo iluminada y esculpida por estrellas jóvenes nacidas en ella.",
+      "Se ve a simple vista en la espada de Orión; el Hubble fotografió sus pilares de gas."
+    ]
+  }
+]

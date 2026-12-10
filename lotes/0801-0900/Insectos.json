@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/dytiscus-marginalis-1.webp",
-      "img/dytiscus-marginalis-2.webp"
+      "img/dytiscus-marginalis-1.webp"
     ],
     "nombre": "Dytiscus marginalis",
     "alternativas": [
@@ -220,7 +219,6 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/acilius-sulcatus-1.webp",
       "img/acilius-sulcatus-2.webp"
     ],
     "nombre": "Acilius sulcatus",

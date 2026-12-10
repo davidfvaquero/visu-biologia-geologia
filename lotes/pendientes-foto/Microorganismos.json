@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "serratia-marcescens",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [],
+    "nombre": "Serratia marcescens",
+    "alternativas": [
+      "S. marcescens"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Serratia marcescens",
+    "pistas": [
+      "Bacilo; algunas cepas forman colonias rojizas en placa por un pigmento.",
+      "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo; familia Yersiniaceae (orden Enterobacterales).",
+      "Cultivo en placa de agar; vista macroscópica, sin aumento.",
+      "Algunas cepas forman colonias rojizas por el pigmento prodigiosina; muchas cepas clínicas no lo producen.",
+      "Klebsiella y E. coli fermentan la lactosa y no producen ese pigmento rojo.",
+      "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
+      "En agua, suelo y superficies húmedas; también en el intestino humano."
+    ]
+  }
+]

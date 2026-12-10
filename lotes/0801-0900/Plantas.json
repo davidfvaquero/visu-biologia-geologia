@@ -3,11 +3,19 @@
     "id": "drosera-rotudifolia",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/drosera-rotudifolia-1.webp", "img/drosera-rotudifolia-2.webp"],
+    "imagenes": [
+      "img/drosera-rotudifolia-1.webp",
+      "img/drosera-rotudifolia-2.webp"
+    ],
     "nombre": "Drosera rotundifolia",
-    "alternativas": ["rocío del sol", "Drosera rotundifolia"],
+    "alternativas": [
+      "rocío del sol",
+      "Drosera rotundifolia"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Droseraceae",
     "orden": "Droseraceae",
@@ -29,11 +37,18 @@
     "id": "eringium-maritimum",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/eringium-maritimum-1.webp", "img/eringium-maritimum-2.webp"],
+    "imagenes": [
+      "img/eringium-maritimum-1.webp"
+    ],
     "nombre": "Eryngium maritimum",
-    "alternativas": ["cardo marino", "Eryngium maritimum"],
+    "alternativas": [
+      "cardo marino",
+      "Eryngium maritimum"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Apiaceae",
     "orden": "Apiaceae",
@@ -55,11 +70,19 @@
     "id": "phyllitis-scolopendrium",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/phyllitis-scolopendrium-1.webp", "img/phyllitis-scolopendrium-2.webp"],
+    "imagenes": [
+      "img/phyllitis-scolopendrium-1.webp",
+      "img/phyllitis-scolopendrium-2.webp"
+    ],
     "nombre": "Asplenium scolopendrium",
-    "alternativas": ["helecho de lengua de ciervo", "Phyllitis scolopendrium"],
+    "alternativas": [
+      "helecho de lengua de ciervo",
+      "Phyllitis scolopendrium"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Aspleniaceae",
     "orden": "Aspleniaceae",
@@ -81,11 +104,18 @@
     "id": "convalaria-majalis",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/convalaria-majalis-1.webp", "img/convalaria-majalis-2.webp"],
+    "imagenes": [
+      "img/convalaria-majalis-2.webp"
+    ],
     "nombre": "Convallaria majalis",
-    "alternativas": ["lirio de los valles", "Convallaria majalis var. rosea"],
+    "alternativas": [
+      "lirio de los valles",
+      "Convallaria majalis var. rosea"
+    ],
     "prioridad": "B",
-    "comunidades": ["Castilla y León"],
+    "comunidades": [
+      "Castilla y León"
+    ],
     "reino": "Plantae",
     "grupo": "Asparagaceae",
     "orden": "Asparagaceae",
@@ -107,11 +137,18 @@
     "id": "pelota-de",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/pelota-de-1.webp", "img/pelota-de-2.webp"],
+    "imagenes": [
+      "img/pelota-de-1.webp"
+    ],
     "nombre": "Posidonia oceanica",
-    "alternativas": ["posidonia", "pelota de posidonia oceanica"],
+    "alternativas": [
+      "posidonia",
+      "pelota de posidonia oceanica"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Posidoniaceae",
     "orden": "Posidoniaceae",
@@ -130,40 +167,21 @@
     ]
   },
   {
-    "id": "callophyllis-laciniata",
-    "tipo": "planta",
-    "categoria": "Plantas",
-    "imagenes": ["img/callophyllis-laciniata-1.webp", "img/callophyllis-laciniata-2.webp"],
-    "nombre": "Metacallophyllis laciniata",
-    "alternativas": ["alga roja abanicada", "Callophyllis laciniata"],
-    "prioridad": "B",
-    "comunidades": ["Galicia"],
-    "reino": "Plantae",
-    "grupo": "Kallymeniaceae",
-    "orden": "Kallymeniaceae",
-    "cientifico": "Metacallophyllis laciniata",
-    "pistas": [
-      "Lámina fina, membranosa y dividida en lóbulos, fijada a rocas marinas por un disco basal.",
-      "Vive fija a rocas y otros vegetales del fondo costero; cambia de color al secar."
-    ],
-    "info": [
-      "Kallymeniaceae, alga roja marina de lámina abanicada.",
-      "Lámina roja, membranosa y dividida en abanico, fijada por disco basal.",
-      "Rocas y sobre laminarias del litoral norte y mediterráneo, hasta 30 m.",
-      "Alga roja perenne; se reproduce por esporas y proliferaciones marginales.",
-      "A diferencia de otras algas rojas, su lámina es carnosa y se divide como un abanico. Nombre antiguo: Callophyllis laciniata.",
-      "Antiguo nombre Callophyllis laciniata; cambia de color al secarse."
-    ]
-  },
-  {
     "id": "laminaria-saccharina",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/laminaria-saccharina-1.webp", "img/laminaria-saccharina-2.webp"],
+    "imagenes": [
+      "img/laminaria-saccharina-1.webp"
+    ],
     "nombre": "Saccharina latissima",
-    "alternativas": ["alga azúcar", "laminaria saccharina"],
+    "alternativas": [
+      "alga azúcar",
+      "laminaria saccharina"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Laminariaceae",
     "orden": "Laminariaceae",
@@ -185,11 +203,18 @@
     "id": "gelidium-sesquipedale",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/gelidium-sesquipedale-1.webp", "img/gelidium-sesquipedale-2.webp"],
+    "imagenes": [
+      "img/gelidium-sesquipedale-2.webp"
+    ],
     "nombre": "Gelidium corneum",
-    "alternativas": ["agar-agar", "Gelidium sesquipedale"],
+    "alternativas": [
+      "agar-agar",
+      "Gelidium sesquipedale"
+    ],
     "prioridad": "B",
-    "comunidades": ["Cantabria"],
+    "comunidades": [
+      "Cantabria"
+    ],
     "reino": "Plantae",
     "grupo": "Gelidiaceae",
     "orden": "Gelidiaceae",
@@ -208,38 +233,18 @@
     ]
   },
   {
-    "id": "pinus-pinea",
-    "tipo": "planta",
-    "categoria": "Plantas",
-    "imagenes": ["img/pinus-pinea-1.webp", "img/pinus-pinea-2.webp"],
-    "nombre": "Pinus pinea",
-    "alternativas": ["piñonero", "Pinus pinea"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Plantae",
-    "grupo": "Pinaceae",
-    "orden": "Pinaceae",
-    "cientifico": "Pinus pinea",
-    "pistas": [
-      "Árbol de copa redonda como un paraguas, con corteza rojiza y piñas grandes de semillas comestibles.",
-      "Vive en la costa mediterránea y da semillas comestibles que se tuestan y se comen."
-    ],
-    "info": [
-      "Pinaceae, piño de copa redonda y piñas grandes con piñones.",
-      "Corteza rojiza y agrietada; copa en paraguas; piñas grandes y redondas con piñones comestibles.",
-      "Litoral mediterráneo y zonas secas de la Península; muy plantado.",
-      "Pino vivaz y longevo de crecimiento lento; resiste sequía y suelos pobres.",
-      "A diferencia de otros pinos, su copa es redonda como un paraguas y sus piñas son grandes.",
-      "Sus piñones son comestibles y muy apreciados; da resina y madera."
-    ]
-  },
-  {
     "id": "cistus-albidus",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/cistus-albidus-1.webp", "img/cistus-albidus-2.webp"],
+    "imagenes": [
+      "img/cistus-albidus-1.webp",
+      "img/cistus-albidus-2.webp"
+    ],
     "nombre": "Cistus albidus",
-    "alternativas": ["jara blanca", "Cistus albidus"],
+    "alternativas": [
+      "jara blanca",
+      "Cistus albidus"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Plantae",
@@ -263,9 +268,15 @@
     "id": "cistus-salviifolius",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/cistus-salviifolius-1.webp", "img/cistus-salviifolius-2.webp"],
+    "imagenes": [
+      "img/cistus-salviifolius-1.webp",
+      "img/cistus-salviifolius-2.webp"
+    ],
     "nombre": "Cistus salviifolius",
-    "alternativas": ["jara de hoja de salvia", "Cistus salviifolius"],
+    "alternativas": [
+      "jara de hoja de salvia",
+      "Cistus salviifolius"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Plantae",
@@ -289,9 +300,14 @@
     "id": "mentha-pulegium",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/mentha-pulegium-1.webp", "img/mentha-pulegium-2.webp"],
+    "imagenes": [
+      "img/mentha-pulegium-1.webp"
+    ],
     "nombre": "Mentha pulegium",
-    "alternativas": ["poleo", "Mentha pulegium"],
+    "alternativas": [
+      "poleo",
+      "Mentha pulegium"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Plantae",
@@ -315,9 +331,15 @@
     "id": "juniperus-thurifera",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/juniperus-thurifera-1.webp", "img/juniperus-thurifera-2.webp"],
+    "imagenes": [
+      "img/juniperus-thurifera-1.webp",
+      "img/juniperus-thurifera-2.webp"
+    ],
     "nombre": "Juniperus thurifera",
-    "alternativas": ["enebro albar", "Juniperus thurifera"],
+    "alternativas": [
+      "enebro albar",
+      "Juniperus thurifera"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Plantae",
@@ -341,9 +363,15 @@
     "id": "dryopteris-filix-mas",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/dryopteris-filix-mas-1.webp", "img/dryopteris-filix-mas-2.webp"],
+    "imagenes": [
+      "img/dryopteris-filix-mas-1.webp",
+      "img/dryopteris-filix-mas-2.webp"
+    ],
     "nombre": "Dryopteris filix-mas",
-    "alternativas": ["helecho macho", "Dryopteris filix-mas"],
+    "alternativas": [
+      "helecho macho",
+      "Dryopteris filix-mas"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Plantae",

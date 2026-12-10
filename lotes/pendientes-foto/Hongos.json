@@ -1,0 +1,31 @@
+[
+  {
+    "id": "boletus-reticulatus",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [],
+    "nombre": "Boletus reticulatus",
+    "alternativas": [
+      "boletus de red",
+      "Boletus reticulatus"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Boletaceae",
+    "orden": "Boletaceae",
+    "cientifico": "Boletus reticulatus",
+    "pistas": [
+      "Sombrero marrón claro y pie con una red clara muy marcada sobre el tallo.",
+      "Crecen bajo encinas y robles en verano y otoño y son muy buenos de comer."
+    ],
+    "info": [
+      "Boletáceas, hongo de sombrero y poros, comestible.",
+      "Sombrero marrón claro y pie con red clara (reticulación); poros amarillentos.",
+      "Bosques de encina, roble y castaño en suelos calcáreos del sur y centro.",
+      "Micorrizado con árboles de hoja caduca; fructifica en verano y otoño.",
+      "A diferencia de otros boletus, su pie tiene una red clara muy marcada.",
+      "Comestible y muy apreciado; similar al boletus edulis."
+    ]
+  }
+]

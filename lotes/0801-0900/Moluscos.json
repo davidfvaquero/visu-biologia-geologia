@@ -96,8 +96,7 @@
     "tipo": "animal",
     "categoria": "Moluscos",
     "imagenes": [
-      "img/pododesmus-squamula-1.webp",
-      "img/pododesmus-squamula-2.webp"
+      "img/pododesmus-squamula-1.webp"
     ],
     "nombre": "Pododesmus squamula",
     "alternativas": [
@@ -127,7 +126,6 @@
     "tipo": "animal",
     "categoria": "Moluscos",
     "imagenes": [
-      "img/tellina-tenuis-1.webp",
       "img/tellina-tenuis-2.webp"
     ],
     "nombre": "Tellina tenuis",

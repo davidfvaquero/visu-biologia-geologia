@@ -1,43 +1,9 @@
 [
   {
-    "id": "chaetopterus-variopedatus",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [
-      "img/chaetopterus-variopedatus.webp"
-    ],
-    "nombre": "Chaetopterus variopedatus",
-    "alternativas": [
-      "Gusano pergamino",
-      "Gusano de tubo de pergamino"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Polychaeta",
-    "orden": "Spionida",
-    "cientifico": "Chaetopterus variopedatus",
-    "pistas": [
-      "Vive enterrado en la arena dentro de una funda blanda, con dos extremos al descubierto.",
-      "Tiene dos brazos plumosos para filtrar y un cuerpo con ventosas y paletas."
-    ],
-    "info": [
-      "Anélido poliqueto de la familia Chaetopteridae, llamado gusano pergamino.",
-      "Cuerpo de hasta 25 cm en un tubo de 30-60 cm, blando y con tres regiones; dos brazos plumosos.",
-      "Arenas y fangos del Atlántico y del Mediterráneo, desde la orilla al submareal.",
-      "Filtra el agua con una red de mucus que mueve con las paletas del cuerpo.",
-      "Su tubo rígido y translúcido es inconfundible; otros poliquetos viven en tubos calcáreos o de arena.",
-      "Produce luz azul (bioluminiscencia) en el mucus; el tubo aparece varado en las playas."
-    ]
-  },
-  {
     "id": "echinus-esculentus",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
     "imagenes": [
-      "img/echinus-esculentus-1.webp",
       "img/echinus-esculentus-2.webp"
     ],
     "nombre": "Echinus esculentus",

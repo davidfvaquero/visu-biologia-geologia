@@ -1,0 +1,96 @@
+[
+  {
+    "id": "nefelinita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [],
+    "nombre": "Nefelinita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca ígnea alcalina casi toda de feldespatoides, sin cuarzo y de grano fino.",
+      "Se forma por magmas pobres en sílice, ricos en aluminio y metales alcalinos."
+    ],
+    "info": [
+      "Ígnea alcalina (foidolita): más del 90 % de feldespatoides, sin cuarzo.",
+      "Nefelina, alcalí feldespato y minerales ferromagnesios en la masa.",
+      "Gris o verdosa, grano fino a porfirítico, brillo vítreo.",
+      "Magma muy pobre en sílice que cristaliza en complejos alcalinos o en la superficie.",
+      "Complejos alcalinos como Ilímaussaq (Groenlandia); provincias de magmatismo alcalino.",
+      "Roca de colección; indicadora de magmatismo alcalino y de tierras raras."
+    ]
+  },
+  {
+    "id": "greenschist",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [],
+    "nombre": "Esquisto verde",
+    "alternativas": [
+      "greenschist"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca foliara fina de clorita, epidota y anfíboles, metamorfismo de bajo grado.",
+      "Se forma por metamorfismo regional de basaltas y lutitas a baja presión."
+    ],
+    "info": [
+      "Metamórfica de bajo grado (facies de tonalidad de clorita).",
+      "Clorita, epidota, albita y anfíboles verdes en matriz de grano fino.",
+      "Textura esquistosa, tonalidad de clorita, división en láminas delgadas.",
+      "Se diferencia del de alta presión por carecer de glaucofana.",
+      "Cordilleras escistosas: Escocia, Noruega y cordilleras del norte de España.",
+      "Roca de colección e indicadora de grados bajos de metamorfismo regional."
+    ]
+  },
+  {
+    "id": "tonalita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [],
+    "nombre": "Tonalita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca plutónica clara con cuarzo, feldespatos y mica negra en grano visible.",
+      "Se enfría lentamente en profundidad, formando batolitos de grano medio."
+    ],
+    "info": [
+      "Ígnea intrusiva (plutónica), composición intermedia-felática.",
+      "Cuarzo, feldespato potásico y sódico, plagioclasa y biotita.",
+      "Textura fanerítica, grano medio, clara de color.",
+      "Enfriamiento lento de magma en profundidad (cúpulas y batolitos).",
+      "Más cuarzo que la diorita; el granito tiene aún más feldespato potásico.",
+      "Piedra de construcción; batolitos de California y de zonas de España."
+    ]
+  },
+  {
+    "id": "piroxenita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [],
+    "nombre": "Piroxenita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca ígnea ultrabásica compuesta casi en su totalidad por minerales oscuros de grano visible.",
+      "Se forma por acumulación de oscuros minerales en cámaras magmáticas profundas."
+    ],
+    "info": [
+      "Ígnea intrusiva ultrabásica: casi exclusivamente piroxenos (augita, hipersteno).",
+      "Cristales de piroxeno en masa, grano medio-grueso, de color oscuro.",
+      "Negro o verde oscuro, brillo vítreo, dureza 5-6, sin cuarzo ni feldespato.",
+      "La peridotita lleva olivino; el gabro tiene plagioclasa visible.",
+      "Acumulación magmática en cámara profunda o xenolitos traídos por volcanes.",
+      "Canteras de piedras oscuras; muestras de interés en vulcanología."
+    ]
+  }
+]

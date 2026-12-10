@@ -1,0 +1,28 @@
+[
+  {
+    "id": "equiseto-fosil",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [],
+    "nombre": "Equiseto fósil",
+    "alternativas": [
+      "annularia"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Verticilos de hojas en anillo sobre tallos de plantas arborescentes del pasado.",
+      "Pantanos del Carbonífero; pariente lejana de las colas de caballo actuales."
+    ],
+    "info": [
+      "Pteridofitas fósiles (Equisetales): Annularia, verticilos de hojas en anillo.",
+      "Carbonífero-Pérmico (Paleozoico superior, hace unos 300 millones de años).",
+      "Hojas estrechas dispuestas en verticilo alrededor del tallo (anillo visible).",
+      "Los equisetos actuales son hierbas pequeñas; estos formaban arbustos altos.",
+      "Pantanos cálidos y húmedos del Carbonífero; ambiente terrestre.",
+      "Parte de la materia fósil que forma los depósitos de carbón; común en esquistos."
+    ]
+  }
+]

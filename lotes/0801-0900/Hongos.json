@@ -1,37 +1,17 @@
 [
   {
-    "id": "boletus-reticulatus",
-    "tipo": "hongo-liquen",
-    "categoria": "Hongos y líquenes",
-    "imagenes": ["img/boletus-reticulatus-1.webp", "img/boletus-reticulatus-2.webp"],
-    "nombre": "Boletus reticulatus",
-    "alternativas": ["boletus de red", "Boletus reticulatus"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Fungi",
-    "grupo": "Boletaceae",
-    "orden": "Boletaceae",
-    "cientifico": "Boletus reticulatus",
-    "pistas": [
-      "Sombrero marrón claro y pie con una red clara muy marcada sobre el tallo.",
-      "Crecen bajo encinas y robles en verano y otoño y son muy buenos de comer."
-    ],
-    "info": [
-      "Boletáceas, hongo de sombrero y poros, comestible.",
-      "Sombrero marrón claro y pie con red clara (reticulación); poros amarillentos.",
-      "Bosques de encina, roble y castaño en suelos calcáreos del sur y centro.",
-      "Micorrizado con árboles de hoja caduca; fructifica en verano y otoño.",
-      "A diferencia de otros boletus, su pie tiene una red clara muy marcada.",
-      "Comestible y muy apreciado; similar al boletus edulis."
-    ]
-  },
-  {
     "id": "craterellus-cornucopioides",
     "tipo": "hongo-liquen",
     "categoria": "Hongos y líquenes",
-    "imagenes": ["img/craterellus-cornucopioides-1.webp", "img/craterellus-cornucopioides-2.webp"],
+    "imagenes": [
+      "img/craterellus-cornucopioides-1.webp",
+      "img/craterellus-cornucopioides-2.webp"
+    ],
     "nombre": "Craterellus cornucopioides",
-    "alternativas": ["trompa de la muerte", "Craterellus cornucopioides"],
+    "alternativas": [
+      "trompa de la muerte",
+      "Craterellus cornucopioides"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Fungi",
@@ -55,11 +35,19 @@
     "id": "schistostega-pennata",
     "tipo": "hongo-liquen",
     "categoria": "Hongos y líquenes",
-    "imagenes": ["img/schistostega-pennata-1.webp", "img/schistostega-pennata-2.webp"],
+    "imagenes": [
+      "img/schistostega-pennata-1.webp",
+      "img/schistostega-pennata-2.webp"
+    ],
     "nombre": "Schistostega pennata",
-    "alternativas": ["musgo luminoso", "Schistostega pennata"],
+    "alternativas": [
+      "musgo luminoso",
+      "Schistostega pennata"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Plantae",
     "grupo": "Schistostegaceae",
     "orden": "Schistostegaceae",
@@ -81,11 +69,18 @@
     "id": "protoparmelia-montagnei",
     "tipo": "hongo-liquen",
     "categoria": "Hongos y líquenes",
-    "imagenes": ["img/protoparmelia-montagnei-1.webp", "img/protoparmelia-montagnei-2.webp"],
+    "imagenes": [
+      "img/protoparmelia-montagnei-1.webp"
+    ],
     "nombre": "Protoparmelia montagnei",
-    "alternativas": ["liquen de roca gris", "Protoparmelia montagnei"],
+    "alternativas": [
+      "liquen de roca gris",
+      "Protoparmelia montagnei"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "reino": "Fungi",
     "grupo": "Parmeliaceae",
     "orden": "Parmeliaceae",
