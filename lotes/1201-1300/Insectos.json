@@ -1,0 +1,308 @@
+[
+  {
+    "id": "xestia-c-nigrum",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Xestia c-nigrum",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Xestia c-nigrum",
+    "pistas": [
+      "Ala gris con una mancha clara que parece una letra C; vuela de noche y acude a la luz.",
+      "Su oruga es polífaga y vive entre las hierbas; la mariposa llega cada año como migradora."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 38 a 46 mm; alas anteriores pardo-grises con una mancha clara en forma de C.",
+      "Jardines, cultivos, prados y bosques claros; común en toda España.",
+      "Una o dos generaciones entre mayo y septiembre; la oruga es polífaga y come hierbas y hojas bajas.",
+      "La mancha clara en forma de C del ala anterior es su seña; otras del género llevan manchas redondas.",
+      "Es migradora: cada año llega a Europa desde el sur y coloniza jardines y huertas."
+    ],
+    "imagenes": [
+      "img/xestia-c-nigrum-1.webp",
+      "img/xestia-c-nigrum-2.webp"
+    ]
+  },
+  {
+    "id": "cupido-osiris",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Cupido osiris",
+    "alternativas": [
+      "Azul de Osiris",
+      "Osiris"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lycaenidae",
+    "cientifico": "Cupido osiris",
+    "pistas": [
+      "Macho de color violáceo y pequeño, con el borde de las alas oscuro; vuela bajo y rápido.",
+      "Su oruga come esparceta en prados secos y calizos de montaña."
+    ],
+    "info": [
+      "Mariposa de la familia Lycaenidae (licénidos), los llamados azules.",
+      "Envergadura de 26 a 32 mm; macho azul violáceo con borde oscuro, hembra parda; envés gris con puntos negros.",
+      "Prados secos y calizos, claros y matorral bajo del sur y el este de Europa; en España en montañas del centro, este y sur.",
+      "Una generación entre mayo y julio; la oruga come hojas de esparceta y otras leguminosas.",
+      "Se parece a Cupido minimus, más pequeño y con menos puntos; el osiris tiene el borde alar más ancho.",
+      "Los machos se posan en el suelo y defienden pequeños territorios; vuela rápido y rasante."
+    ],
+    "imagenes": [
+      "img/cupido-osiris-1.webp",
+      "img/cupido-osiris-2.webp",
+      "img/cupido-osiris-3.webp"
+    ]
+  },
+  {
+    "id": "fabriciana-adippe",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Fabriciana adippe",
+    "alternativas": [
+      "Nacarada",
+      "Mariposa nacarada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Fabriciana adippe",
+    "pistas": [
+      "Anaranjada y grande, con manchas negras; el envés muestra ocelos con brillo plateado.",
+      "La oruga vive en violetas y se esconde de día; propia de claros y prados de montaña."
+    ],
+    "info": [
+      "Mariposa de la familia Nymphalidae (ninfálidos).",
+      "Envergadura de 50 a 60 mm; anaranjada con manchas negras y envés con ocelos de brillo plateado.",
+      "Claros de bosque, prados floridos y bordes de hayedo o robledal; en Europa y en la mitad norte de España.",
+      "Una generación entre junio y agosto; la oruga vive en violetas y se esconde de día.",
+      "Se distingue de la doncella (Argynnis aglaja) por los ocelos plateados del envés.",
+      "Está en regresión en el norte de Europa; en España se mantiene en las montañas."
+    ],
+    "imagenes": [
+      "img/fabriciana-adippe-1.webp",
+      "img/fabriciana-adippe-2.webp"
+    ]
+  },
+  {
+    "id": "apamea-sordens",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Apamea sordens",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Apamea sordens",
+    "pistas": [
+      "Ala pardo-rosada con una banda oscura y una mancha blanca junto al borde.",
+      "Su oruga se come las semillas de las gramíneas, a veces las espigas del cereal."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 32 a 40 mm; alas pardo-rosadas con banda oscura y una mancha blanca junto al borde.",
+      "Prados, ribazos, cultivos de cereal y jardines; amplia en Europa y presente en España.",
+      "Vuela de junio a julio; la oruga come semillas de gramíneas, incluidas las espigas de trigo y cebada.",
+      "Apamea monoglypha es mayor y más oscura; esta es más clara y con mancha blanca en el ala.",
+      "Sus orugas suben a las espigas y comen los granos: plaga menor del cereal en algunos años."
+    ],
+    "imagenes": [
+      "img/apamea-sordens-1.webp",
+      "img/apamea-sordens-2.webp"
+    ]
+  },
+  {
+    "id": "eupsilia-transversa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Eupsilia transversa",
+    "alternativas": [
+      "Polilla satélite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Eupsilia transversa",
+    "pistas": [
+      "Ala parda con una mancha clara de tres puntas que recuerda a un pequeño astro.",
+      "Vuela en otoño y en invierno, incluso con frío; se esconde en huecos de árboles."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 38 a 46 mm; ala parda con una mancha clara de tres puntas y otra pequeña al lado.",
+      "Bosques caducifolios, setos y jardines; en Europa y en la mitad norte de España.",
+      "Vuela de otoño a primavera y pasa el invierno escondida en huecos de árboles y muros.",
+      "La mancha clara en forma de satélite la distingue de las demás polillas invernales.",
+      "Es de las pocas polillas que se ven en invierno; acude a la luz y al azúcar."
+    ],
+    "imagenes": [
+      "img/eupsilia-transversa-1.webp",
+      "img/eupsilia-transversa-2.webp"
+    ]
+  },
+  {
+    "id": "orthosia-incerta",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Orthosia incerta",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Orthosia incerta",
+    "pistas": [
+      "Color muy variable, del gris al pardo rojizo, con una banda oscura y líneas finas.",
+      "Es de las primeras del año: vuela desde marzo y visita las flores del sauce."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 35 a 40 mm; color muy variable, del gris claro al pardo rojizo, con banda oscura.",
+      "Bosques de hoja caduca, frutales y jardines; en Europa y en España, más escasa en el sur.",
+      "Vuela de marzo a mayo; la oruga come hojas de robles, sauces, manzanos y otras frondosas.",
+      "Orthosia gothica tiene un dibujo más contrastado; la incerta es más lisa y de tono uniforme.",
+      "Es una de las primeras polillas del año y visita las flores del sauce en primavera."
+    ],
+    "imagenes": [
+      "img/orthosia-incerta-1.webp",
+      "img/orthosia-incerta-2.webp"
+    ]
+  },
+  {
+    "id": "hygrobia-hermanni",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Hygrobia hermanni",
+    "alternativas": [
+      "Escarabajo chillón"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hygrobiidae",
+    "cientifico": "Hygrobia hermanni",
+    "pistas": [
+      "Coleóptero acuático ovalado y abombado, pardo-amarillento, con élitros estriados.",
+      "En charcas y acequias con barro; emite un chirrido frotando el abdomen."
+    ],
+    "info": [
+      "Coleóptero de la familia Hygrobiidae, emparentado con los ditiscos.",
+      "Cuerpo oval de 8 a 10 mm, pardo-amarillento con élitros estriados y patas con pelos natatorios.",
+      "Aguas estancadas, acequias y charcas con barro; sur y oeste de Europa y norte de África; en buena parte de la península.",
+      "Respira con una burbuja de aire bajo los élitros; caza larvas de mosquito y pequeños gusanos.",
+      "Se distingue de los ditiscos por el cuerpo más abombado y las estrías finas, sin línea amarilla en el borde.",
+      "Produce un chirrido frotando el abdomen contra los élitros, de ahí su nombre."
+    ],
+    "imagenes": [
+      "img/hygrobia-hermanni-1.webp",
+      "img/hygrobia-hermanni-2.webp"
+    ]
+  },
+  {
+    "id": "mesoligia-furuncula",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Mesoligia furuncula",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Mesoligia furuncula",
+    "pistas": [
+      "Alas estrechas pardo-grisáceas que en reposo se pliegan como un tejado.",
+      "Vuela en verano sobre prados secos; su oruga come gramíneas."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 22 a 27 mm; ala estrecha pardo-grisácea con banda oscura y mancha clara en la punta.",
+      "Prados secos, dunas y ribazos con gramíneas; en Europa y en España.",
+      "Vuela de julio a agosto; la oruga se alimenta de gramíneas y pasa el invierno en el suelo.",
+      "Es más pequeña y estrecha que las demás de su grupo; en reposo pliega las alas como un tejado.",
+      "Acude a la luz y al azúcar; su color la hace pasar fácilmente desapercibida."
+    ],
+    "imagenes": [
+      "img/mesoligia-furuncula-1.webp",
+      "img/mesoligia-furuncula-2.webp"
+    ]
+  },
+  {
+    "id": "tetramorium-caespitum",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Tetramorium caespitum",
+    "alternativas": [
+      "Hormiga del pavimento"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Tetramorium caespitum",
+    "pistas": [
+      "Insecto social pequeño y oscuro, con la cabeza y el tórax rugosos y dos espinitas atrás.",
+      "Hace nidos en el suelo y saca montoncitos de tierra; vive en aceras y prados."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae.",
+      "Obrera de 2,5 a 4 mm, pardo-negruzca; cabeza y tórax rugosos y dos espinas cortas en el tórax.",
+      "Nidos en el suelo, bajo piedras y en grietas de aceras; común en Europa y en toda España.",
+      "Colonias grandes con varias reinas; come insectos, semillas y melaza de pulgones.",
+      "Las especies de su grupo son casi idénticas; se separan por los dientes mandibulares y el olor.",
+      "Es una de las hormigas más comunes en ciudades y campos; su nido saca montoncitos de tierra."
+    ],
+    "imagenes": [
+      "img/tetramorium-caespitum-1.webp",
+      "img/tetramorium-caespitum-2.webp"
+    ]
+  },
+  {
+    "id": "lasius-niger",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Lasius niger",
+    "alternativas": [
+      "Hormiga negra",
+      "Hormiga negra común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Lasius niger",
+    "pistas": [
+      "Insecto social de 3 a 5 mm, oscuro y brillante, que cría pulgones para beber su melaza.",
+      "En julio salen los alados en enjambre; sus nidos están bajo piedras y en el suelo."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae.",
+      "Obrera de 3 a 5 mm, parda muy oscura a negra, brillante y con pelos finos.",
+      "Jardines, prados y aceras; casi toda Europa y toda la península.",
+      "Nidos bajo piedras y en el suelo; cría pulgones y se alimenta de su melaza y de insectos muertos.",
+      "Lasius flavus es amarilla y vive casi siempre bajo tierra; la niger es oscura y visible.",
+      "En julio salen machos y reinas alados en enjambres; es la hormiga negra común."
+    ],
+    "imagenes": [
+      "img/lasius-niger-1.webp",
+      "img/lasius-niger-2.webp"
+    ]
+  }
+]

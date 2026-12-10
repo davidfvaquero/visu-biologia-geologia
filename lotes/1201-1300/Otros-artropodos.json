@@ -1,0 +1,123 @@
+[
+  {
+    "id": "rhipicephalus-sanguineus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Rhipicephalus sanguineus",
+    "alternativas": [
+      "Garrapata parda del perro"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Ixodidae",
+    "cientifico": "Rhipicephalus sanguineus",
+    "pistas": [
+      "Arácnido de ocho patas que se hincha de sangre sobre mamíferos y mascotas.",
+      "Su escudo es pardo y liso; puede transmitir enfermedades al ganado y a los animales de compañía."
+    ],
+    "info": [
+      "Arácnido de la familia Ixodidae (garrapatas duras), no un insecto.",
+      "Hembra de 3 mm en ayunas y hasta 12 mm repleta; escudo pardo, patas claras y capítulo corto.",
+      "Parásito de perros y otros mamíferos; cosmopolita y más abundante en climas cálidos.",
+      "Chupa sangre en tres fases y puede pasar meses sin comer; pone miles de huevos.",
+      "Ixodes ricinus tiene el escudo oscuro y las patas negras; esta lo tiene pardo y corto.",
+      "Vector de la babesiosis y la erliquiosis caninas."
+    ],
+    "imagenes": [
+      "img/rhipicephalus-sanguineus-1.webp",
+      "img/rhipicephalus-sanguineus-2.webp"
+    ]
+  },
+  {
+    "id": "munida-sarsi",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Munida sarsi",
+    "alternativas": [
+      "Munida"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Munididae",
+    "cientifico": "Munida sarsi",
+    "pistas": [
+      "Crustáceo rojo-anaranjado de aguas profundas, con quelas largas y caparazón espinoso.",
+      "Vive sobre el fango entre 100 y 1.300 m; es muy abundante en el Atlántico norte."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Munididae, los llamados langostinos de fango.",
+      "Longitud de 4 a 6 cm; caparazón con espinas y quelas largas y delgadas, de color rojo-anaranjado.",
+      "Fondos de fango y arena del Atlántico noreste, entre 100 y 1.300 m; frecuente en el Cantábrico y Galicia.",
+      "Come restos y pequeños animales del sedimento; vive en aguas frías y profundas.",
+      "Munida rugosa es más costera y de caparazón más rugoso; la sarsi es más esbelta y profunda.",
+      "Es uno de los crustáceos más abundantes de los fondos profundos del Atlántico norte."
+    ],
+    "imagenes": [
+      "img/munida-sarsi-1.webp"
+    ]
+  },
+  {
+    "id": "anapagurus-laevis",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Anapagurus laevis",
+    "alternativas": [
+      "Cangrejo ermitaño"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Paguridae",
+    "cientifico": "Anapagurus laevis",
+    "pistas": [
+      "Crustáceo diminuto que vive dentro de una concha de caracol vacía.",
+      "Sus quelas son pequeñas y desiguales; se encuentra en arena y fango del Cantábrico."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Paguridae (cangrejos ermitaños).",
+      "Cuerpo blando de 5 a 8 mm protegido en conchas de gasterópodos; quelas pequeñas y desiguales.",
+      "Fondos de arena y fango del Atlántico noreste y el Mediterráneo; en España en el Cantábrico y Galicia.",
+      "Ocupa conchas vacías y las cambia al crecer; se alimenta de restos.",
+      "Frente a Pagurus, es más pequeño y tiene los pedúnculos oculares más cortos; su color es pardo-rojizo.",
+      "Comparte con otros ermitaños la costumbre de pelear por conchas del tamaño adecuado."
+    ],
+    "imagenes": [
+      "img/anapagurus-laevis-1.webp"
+    ]
+  },
+  {
+    "id": "erigone-atra",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Erigone atra",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Linyphiidae",
+    "cientifico": "Erigone atra",
+    "pistas": [
+      "Araña minúscula y negro brillante que teje una tela entre la hierba.",
+      "Los jóvenes se dejan llevar por el viento colgados de un hilo de seda."
+    ],
+    "info": [
+      "Araña de la familia Linyphiidae, las tejedoras de telas de sábana.",
+      "Macho de 2 a 2,5 mm y hembra de 2,5 a 3 mm; cuerpo negro brillante y patas oscuras.",
+      "Muy común en prados, cultivos y jardines de Europa; en la península en zonas húmedas y de montaña.",
+      "Teje telas pequeñas entre la hierba; los jóvenes se dispersan volando con hilos de seda.",
+      "Otras Erigone son casi iguales; esta se reconoce por el negro brillante y los dientes del quelícero.",
+      "Es una de las arañas más abundantes de los cultivos europeos y consume pulgones y mosquitos."
+    ],
+    "imagenes": [
+      "img/erigone-atra-1.webp"
+    ]
+  }
+]

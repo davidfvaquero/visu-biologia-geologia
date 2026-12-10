@@ -149,3 +149,79 @@ marcas de agua y fotogramas de ROV con texto. En `anguis-fragilis-1`, `sus-scrof
 
 Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (fotos de una foto,
 animales en mano, ejemplares atropellados, acuarios y collages).
+
+## Lote 13 · Invertebrados (tarjeta t_a8671a1c)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Se entregan
+**20 muestras y 36 fotos**: Insectos 10, Otros artrópodos 4, Moluscos 2, Otros invertebrados 4.
+
+En `lotes/pendientes-foto/` de estos grupos quedaban `rhipicephalus-sanguineus` (Otros artrópodos, B),
+`chaetopterus-variopedatus` (Otros invertebrados, B) y `musculus-niger` (Moluscos, C). Los dos primeros
+entran con su ficha y pistas corregidas; los dos ficheros de pendientes quedan vacíos. `musculus-niger`
+**sigue pendiente**: las únicas fotos con licencia válida son ejemplares de museo con etiqueta o dentro de
+una cubeta, y en iNaturalist no hay ninguna observación con foto de la especie.
+
+Las filas B de estos grupos están casi todas ya publicadas en lotes anteriores (a menudo con erratas de la
+lista: `nepa-cinérea` = *Nepa cinerea*, `balanus-sp` = *Balanus* spp., `glycimeris-glycimeris` =
+*Glycymeris glycymeris*, `arca-noae` = *Arca noae*, `perla-marginata` no es un molusco sino un plecóptero).
+Las B que quedaban libres no tenían foto limpia, así que se completó con C del grupo, como manda la tarjeta.
+
+Sinónimos y duplicados comprobados contra `deck.js`, `lotes/*/*.json`, `lotes/pendientes-foto/` y
+`claude/visu-total-lista.md` por id y por nombre científico normalizado (sin tildes ni guiones). Se
+descartaron por duplicado `arca-noae`, `mytilaster-lineatus`, `musculus-discors` y `limaria-hians`, que ya
+estaban publicados con otro id. Ninguna de las elegidas ha cambiado de nombre taxonómico.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| xestia-c-nigrum | animal | Xestia c-nigrum | C | Insectos (Noctuidae) | 2 |
+| cupido-osiris | animal | Cupido osiris | C | Insectos (Lycaenidae) | 3 |
+| fabriciana-adippe | animal | Fabriciana adippe | C | Insectos (Nymphalidae) | 2 |
+| apamea-sordens | animal | Apamea sordens | C | Insectos (Noctuidae) | 2 |
+| eupsilia-transversa | animal | Eupsilia transversa | C | Insectos (Noctuidae) | 2 |
+| orthosia-incerta | animal | Orthosia incerta | C | Insectos (Noctuidae) | 2 |
+| hygrobia-hermanni | animal | Hygrobia hermanni | C | Insectos (Hygrobiidae) | 2 |
+| mesoligia-furuncula | animal | Mesoligia furuncula | C | Insectos (Noctuidae) | 2 |
+| tetramorium-caespitum | animal | Tetramorium caespitum | C | Insectos (Formicidae) | 2 |
+| lasius-niger | animal | Lasius niger | C | Insectos (Formicidae) | 2 |
+| rhipicephalus-sanguineus | animal | Rhipicephalus sanguineus | B | Otros artrópodos (Ixodidae) | 2 |
+| munida-sarsi | animal | Munida sarsi | C | Otros artrópodos (Munididae) | 1 |
+| anapagurus-laevis | animal | Anapagurus laevis | C | Otros artrópodos (Paguridae) | 1 |
+| erigone-atra | animal | Erigone atra | C | Otros artrópodos (Linyphiidae) | 1 |
+| modiolula-phaseolina | animal | Modiolula phaseolina | C | Moluscos (Mytilidae) | 2 |
+| musculus-costulatus | animal | Musculus costulatus | C | Moluscos (Mytilidae) | 2 |
+| chaetopterus-variopedatus | animal | Chaetopterus variopedatus | B | Otros invertebrados (Chaetopteridae) | 2 |
+| branchiostoma-lanceolatum | animal | Branchiostoma lanceolatum | B | Otros invertebrados (Branchiostomidae) | 1 |
+| brissopsis-lyrifera | animal | Brissopsis lyrifera | C | Otros invertebrados (Brissidae) | 1 |
+| henricia-oculata | animal | Henricia oculata | C | Otros invertebrados (Echinasteridae) | 2 |
+
+**Cambio de grupo respecto a la lista.** `brissopsis-lyrifera` y `henricia-oculata` figuran en la lista
+como «Otros artrópodos», pero son equinodermos; según el encargo van a **Otros invertebrados** (la
+`categoria` se deriva del grupo, `Echinoidea` y `Asteroidea`). Por eso este bloque entrega 3 artrópodos (4
+contando el pendiente) y 4 invertebrados. Del mismo modo se usa la `categoria` y no la etiqueta de la lista.
+
+**Moluscos: 2 de 6.** El resto de la lista (B y C) no tiene fotos conformes: `flexopecten-flexuosus`,
+`musculus-costulatus` (las demás tomas), `crenella-decussata` y `mytilaster-minimus` solo tienen ejemplares
+de museo con regla o cartela, collages o fondos negros; `zygochlamys-delicatula`, `perumytilus-purpureus`
+y `xenostrobus-pulex` no tienen citas ibéricas (GBIF: 0 registros en España) y no cuadran con la lista de
+Galicia. `haliotis-lamellosa` es la subespecie de *Haliotis tuberculata*, que ya está en `deck.js`. Se
+prefiere dejar el grupo corto a meter fotos dudosas.
+
+**Otros artrópodos: 4.** `macropodia-tenuirostris` e `inachus-leptochirus` quedan fuera: solo hay ejemplares
+conservados con regla y láminas de microscopio. `munida-sarsi`, `anapagurus-laevis` y `erigone-atra` tienen
+una sola foto limpia cada una (las demás son manos, acuarios, fondos blancos de laboratorio o cortes de
+microscopio).
+
+**Otros invertebrados: 4.** `hydroides-norvegica` y `turritopsis-nutricula` no entran: de la primera solo
+hay láminas de Haeckel y un grabado, y de la segunda una foto de acuario y figuras antiguas. El anfioxo entra
+con una foto de ejemplar completo (Commons, CC BY-SA 3.0) recortada con fondo limpio; la de iNaturalist en
+arena era demasiado tenue para reconocer el animal.
+
+Fotos de iNaturalist (CC0, CC BY y CC BY-SA) y de Wikimedia Commons (CC BY 4.0, CC BY-SA 3.0 y CC0),
+depuradas con `herramientas/depurar_foto.py`. Modo `recorte` (los seres vivos conservan su fondo natural) en
+las 17 muestras de animales vivos; modo `sin_fondo` solo en las conchas de *Modiolula* y *Musculus*, que
+vienen de fotografía de espécimen, y en el anfioxo. ~800 px de lado mayor y ≤90 KB; crédito individual en
+`creditos.json` (clave = nombre del fichero de la foto).
+
+Se descartaron fotos con regla o carta de color, etiquetas de museo, manos y dedos, acuarios y cubetas,
+collages de varias piezas, láminas ilustradas, cortes histológicos y animales diminutos o no reconocibles.
+Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.

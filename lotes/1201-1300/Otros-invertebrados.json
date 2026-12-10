@@ -1,0 +1,128 @@
+[
+  {
+    "id": "chaetopterus-variopedatus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Chaetopterus variopedatus",
+    "alternativas": [
+      "Gusano pergamino",
+      "Gusano de tubo de pergamino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Chaetopteridae",
+    "cientifico": "Chaetopterus variopedatus",
+    "pistas": [
+      "Vive enterrado en la arena dentro de una funda blanda, con dos extremos al descubierto.",
+      "Tiene dos brazos plumosos para filtrar y un cuerpo con ventosas y paletas."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Chaetopteridae, llamado gusano pergamino.",
+      "Cuerpo de hasta 25 cm en un tubo de 30 a 60 cm, blando y con tres regiones; dos brazos plumosos.",
+      "Arenas y fangos del Atlántico y del Mediterráneo, desde la orilla al submareal.",
+      "Filtra el agua con una red de mucus que mueve con las paletas del cuerpo.",
+      "Su tubo rígido y translúcido es inconfundible; otros poliquetos viven en tubos calcáreos o de arena.",
+      "Produce luz azul (bioluminiscencia) en el mucus; el tubo aparece varado en las playas."
+    ],
+    "imagenes": [
+      "img/chaetopterus-variopedatus-1.webp",
+      "img/chaetopterus-variopedatus-2.webp"
+    ]
+  },
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": [
+      "Anfioxo",
+      "Anfioxo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Branchiostomidae",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido, de pocos centímetros, enterrado en la arena.",
+      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
+    ],
+    "info": [
+      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
+      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y miómeros en forma de V.",
+      "Arenas limpias de la orilla y del submareal; Atlántico noreste y Mediterráneo; en España en Galicia y el Cantábrico.",
+      "Se entierra en la arena con la cabeza fuera y filtra el agua; nada en arcos cortos.",
+      "Se parece a un pez pequeño, pero no tiene cráneo, mandíbulas ni aletas pares.",
+      "Es un fósil vivo clave para estudiar el origen de los vertebrados."
+    ],
+    "imagenes": [
+      "img/branchiostoma-lanceolatum-1.webp"
+    ]
+  },
+  {
+    "id": "brissopsis-lyrifera",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Brissopsis lyrifera",
+    "alternativas": [
+      "Erizo corazón"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Brissidae",
+    "cientifico": "Brissopsis lyrifera",
+    "pistas": [
+      "Equinodermo ovalado y pardo que vive enterrado en el fango y tiene un surco delante.",
+      "Sus espinas cortas y finas le sirven para excavar en el sedimento."
+    ],
+    "info": [
+      "Erizo de mar de la familia Brissidae (erizos corazón).",
+      "Caparazón oval de 3 a 5 cm, pardo, con surco anterior y espinas cortas y finas.",
+      "Fondos de fango del Atlántico noreste y el Mediterráneo; en España en Galicia y el Cantábrico.",
+      "Vive enterrado en el fango y come sedimento; sus espinas le sirven para excavar.",
+      "Se distingue de otros erizos corazón por el surco profundo y la forma alargada.",
+      "Es un buen indicador de fondos fangosos ricos en materia orgánica."
+    ],
+    "imagenes": [
+      "img/brissopsis-lyrifera-1.webp"
+    ]
+  },
+  {
+    "id": "henricia-oculata",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Henricia oculata",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Asteroidea",
+    "orden": "Echinasteridae",
+    "cientifico": "Henricia oculata",
+    "pistas": [
+      "Estrella de cinco brazos largos y estrechos, de superficie rugosa y color variable.",
+      "Vive en fondos rocosos y se alimenta de esponjas y restos."
+    ],
+    "info": [
+      "Estrella de mar de la familia Echinasteridae.",
+      "Cinco brazos largos y estrechos, de 5 a 10 cm; superficie rugosa y color rojo, naranja o púrpura.",
+      "Fondos rocosos y de grava del Atlántico noreste; en España en el Cantábrico y Galicia.",
+      "Se alimenta de esponjas, briozoos y detritos, que recoge con los pies ambulacrales.",
+      "Henricia sanguinolenta es muy parecida; se separan por los gránulos y el número de pies.",
+      "Su color variable desconcierta: la misma especie puede ser roja, naranja o violeta."
+    ],
+    "imagenes": [
+      "img/henricia-oculata-1.webp",
+      "img/henricia-oculata-2.webp"
+    ]
+  }
+]

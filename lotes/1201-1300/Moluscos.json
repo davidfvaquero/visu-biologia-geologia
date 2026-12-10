@@ -1,0 +1,60 @@
+[
+  {
+    "id": "modiolula-phaseolina",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Modiolula phaseolina",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilidae",
+    "cientifico": "Modiolula phaseolina",
+    "pistas": [
+      "Bivalvo diminuto, oval y peludo, semienterrado en arena y fango.",
+      "Se sujeta al sedimento con hilos y vive en aguas frías del Atlántico."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae.",
+      "Concha pequeña de 5 a 12 mm, oval y alargada, con el periostraco peludo y pardo.",
+      "Fondos de arena y fango del Atlántico noreste y el Mediterráneo; en España en Galicia y el Cantábrico.",
+      "Vive semienterrado y unido por hilos de biso a granos de arena y conchas.",
+      "Musculus discors es más liso y forma nidos de biso; esta es más peluda y alargada.",
+      "Es una presa habitual de peces y cangrejos de fondo."
+    ],
+    "imagenes": [
+      "img/modiolula-phaseolina-1.webp",
+      "img/modiolula-phaseolina-2.webp"
+    ]
+  },
+  {
+    "id": "musculus-costulatus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Musculus costulatus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilidae",
+    "cientifico": "Musculus costulatus",
+    "pistas": [
+      "Mejillón pequeño de concha oval con costillas finas y color pardo-verdoso.",
+      "Vive pegado a las piedras de la orilla y en grietas, en grupos."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae.",
+      "Concha de 3 a 6 mm, oval, con costillas finas y color pardo-verdoso.",
+      "Bajo piedras y en grietas de la orilla y del submareal somero; Atlántico noreste y Mediterráneo.",
+      "Vive fijo al sustrato con hilos de biso, a menudo en grupos.",
+      "Musculus discors es más liso; la costulatus tiene costillas marcadas.",
+      "Es un filtrador pequeño y abundante en las costas rocosas."
+    ],
+    "imagenes": [
+      "img/musculus-costulatus-1.webp",
+      "img/musculus-costulatus-2.webp"
+    ]
+  }
+]

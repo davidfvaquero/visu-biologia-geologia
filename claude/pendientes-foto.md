@@ -505,3 +505,26 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   medidora, una cubeta o una bolsa transparente; el resto son ejemplares muertos con regla o en la mano.
 - **La lista B/C de vertebrados estaba agotada** para estos grupos (ver el informe del lote), así que el
   resto de muestras son especies ibéricas habituales de visu que no estaban en `deck.js`, todas como C.
+
+## Lote 13 · Invertebrados (t_a8671a1c)
+
+- **Entran 20 muestras** en `lotes/1201-1300/`: Insectos 10, Otros artrópodos 4, Moluscos 2 y Otros
+  invertebrados 4. Detalle, tabla y criterios en `claude/visu-total-muestras-1201-1300.md`.
+- Salen de pendientes `rhipicephalus-sanguineus` (Otros artrópodos, B) y `chaetopterus-variopedatus`
+  (Otros invertebrados, B); sus dos ficheros `lotes/pendientes-foto/Otros-artropodos.json` y
+  `lotes/pendientes-foto/Otros-invertebrados.json` quedan vacíos.
+- **`musculus-niger`** (Moluscos, C) **sigue pendiente**. Las fotos con licencia válida son ejemplares de
+  museo de la Naturalis (fondo gris con etiqueta manuscrita o cartela), una cubeta con reflejos y una
+  lámina de varias figuras; en iNaturalist ninguna observación con foto de la especie. Se guarda con su
+  ficha y pistas en `lotes/pendientes-foto/Moluscos.json`.
+- **Moluscos queda en 2 de 6**: `flexopecten-flexuosus`, `crenella-decussata` y `mytilaster-minimus` solo
+  tienen ejemplares de museo con regla, cartela, collage o fondo negro; `zygochlamys-delicatula`,
+  `perumytilus-purpureus` y `xenostrobus-pulex` no tienen citas en España (GBIF: 0) y `haliotis-lamellosa`
+  es subespecie de una especie que ya está en `deck.js`.
+- **Otros artrópodos queda en 4** (`macropodia-tenuirostris` e `inachus-leptochirus` no entran: solo hay
+  ejemplares conservados con regla y láminas de microscopio). Tres de las cuatro muestras llevan una sola
+  foto limpia. **Otros invertebrados, 4**: `hydroides-norvegica` (solo láminas y un grabado) y
+  `turritopsis-nutricula` (foto de acuario y figuras antiguas) no entran.
+- **Equinodermos recolocados**: `brissopsis-lyrifera` y `henricia-oculata` figuran en la lista como «Otros
+  artrópodos», pero van a Otros invertebrados según el encargo. `perla-marginata` sigue siendo un
+  plecóptero y no un molusco.
