@@ -1,0 +1,84 @@
+[
+  {
+    "id": "nefelinita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/nefelinita-1.webp"
+    ],
+    "nombre": "Nefelinita",
+    "alternativas": [
+      "Nephelinite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca volcánica oscura, sin cuarzo, formada casi solo por feldespatoides.",
+      "Grano fino y composición alcalina: el magma era muy pobre en sílice."
+    ],
+    "info": [
+      "Ígnea volcánica alcalina (foidolita): más del 90 % de feldespatoides.",
+      "Nefelina, clinopiroxeno y, a veces, olivino o minerales opacos.",
+      "Grano fino, a veces porfirítica y con vacuolas; color gris oscuro o verdoso.",
+      "La fonolita lleva feldespato alcalino y suena al golpearla; aquí manda el feldespatoide.",
+      "Cristaliza de magmas muy pobres en sílice, en complejos alcalinos y volcanes intraplaca.",
+      "Roca de interés petrológico; aparece en el vulcanismo alcalino de Canarias y del Campo de Calatrava."
+    ]
+  },
+  {
+    "id": "greenschist",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/greenschist-1.webp"
+    ],
+    "nombre": "Esquisto verde",
+    "alternativas": [
+      "Greenschist"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca foliada que se parte en lajas finas, con brillo sedoso y tonos entre gris y oliva.",
+      "Se forma por metamorfismo de bajo grado de basaltos y lutitas."
+    ],
+    "info": [
+      "Metamórfica de bajo grado, de la facies de los esquistos verdes.",
+      "Clorita, epidota, albita, actinolita y cuarzo en una matriz fina.",
+      "Textura esquistosa y foliada; color verde por la clorita; se divide en placas.",
+      "El esquisto azul tiene glaucofana y se forma a alta presión y baja temperatura.",
+      "Metamorfismo regional de grado bajo sobre basaltos, tobas y lutitas.",
+      "Roca sin uso industrial relevante; aflora en los núcleos hercínicos de Galicia y Sierra Morena."
+    ]
+  },
+  {
+    "id": "piroxenita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/piroxenita-1.webp",
+      "img/piroxenita-2.webp"
+    ],
+    "nombre": "Piroxenita",
+    "alternativas": [
+      "Pyroxenite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca muy oscura y pesada, casi toda de cristales alargados de minerales ferromagnesianos.",
+      "Casi sin feldespato ni cuarzo: viene de acumular cristales en una cámara magmática."
+    ],
+    "info": [
+      "Ígnea intrusiva ultramáfica: más del 90 % de piroxenos.",
+      "Clinopiroxeno y ortopiroxeno; puede llevar olivino, cromita o espinela.",
+      "Fanerítica, de grano medio a grueso; verde oscuro o negra, brillo vítreo.",
+      "La peridotita es sobre todo de olivino; el gabro tiene plagioclasa abundante y es más claro.",
+      "Acumulación de cristales en cámaras magmáticas profundas o fragmentos arrancados por el magma.",
+      "Sin uso ornamental; interés petrológico y como mena de cromita y níquel en macizos ultramáficos."
+    ]
+  }
+]

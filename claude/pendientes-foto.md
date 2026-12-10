@@ -305,3 +305,24 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
   - `celula-glial`, `astrocito`, `oligodendrocito`, `micriglia` (C): figuras rotuladas o licencia GFDL, no admitida.
   - Placas de `citrobacter-freundii`, `morganella-morganii`, `proteus-vulgaris` y `providencia-rettgeri`: todas las de Commons llevan rotulador en la tapa, manos con guante, banco de laboratorio o marca de agua y rótulo incrustado. Se resolvió con micrografías de tinción de Gram limpias para Citrobacter y Morganella.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (rótulos, barras, viñetas de ocular, manos, marcas de agua).
+
+## Lote 10 — geología, espacio y fósiles (2026-12-10)
+
+- **Resueltas y publicadas** en `lotes/0901-1000/`: `auricalcita` y `willemita` (Minerales), `nefelinita`,
+  `greenschist` y `piroxenita` (Rocas), `playa` (Geología) y `nebulosa-orion` (Espacio). Los pendientes
+  `Espacio.json` y `Fosiles.json` quedan **vacíos**.
+- **`seccion-estalactita`**: se publica como `estalactita` (misma muestra, id nuevo y ficha de espeleotema en
+  general). Las fotos de cueva no muestran una sección cortada, así que la ficha no habla de corte.
+- **Duplicados retirados de los pendientes** (ya estaban publicados con otro id): `molybdenita` (`molibdenita`),
+  `pregamento-tumbado` (`pliegue-tumbado`), `cono-deyeccion` (`abanico-aluvial`), `fallas` (`falla-normal` y
+  `falla-inversa`) y `equiseto-fosil` (`annularia-stellata`).
+- **Siguen pendientes**: `silvana` (Minerales; en Commons solo hay escalas de 1 cm impresas o micrografías BSE
+  rotuladas), `tonalita` (Rocas; solo texturas en blanco y negro y mapas), `terraza-fluvial` y
+  `fallas-transcurrente` (Geología; la única foto de falla lleva una escala apoyada en la roca) y
+  `cono-deyeccion` ya no aplica por duplicado.
+- **No entran por falta de foto limpia** (revisadas y descartadas): `acantita` de la categoría de museo
+  (todas con regla y etiqueta; sí entra con dos fotos de otra búsqueda), `clorita` (regla o lámina delgada),
+  `pirargirita` (minerales mezclados, no se confirma la especie), `calaverita` y `petzita` (ejemplares con
+  otros minerales encima), `turba` (la búsqueda no devuelve turba), `klippe` (solo riscos del Harz, no son
+  klippes tectónicos), `acantilado-muerto`, `horizonte-del-suelo`, `meteorizacion` y `oncolitos` (manos,
+  martillos, flores delante o barra de escala).

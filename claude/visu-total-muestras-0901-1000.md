@@ -131,3 +131,32 @@ Notas:
 - Hongos y líquenes: todos los B libres eran de microscopía (Aspergillus, Penicillium, Oidium) o líquenes ya publicados; se completó con C de sombrero y poros, con fotos nítidas en su ambiente.
 - Todas las fotos se revisaron por hojas de contactos de 8-12 y las dudosas a tamaño completo. Ninguna ha quedado en `img/dudosas/`; las descartadas eran claramente malas (pliegos de herbario con escala, mapas de distribución, manos, láminas antiguas, fondos negros).
 
+
+## Lote 10 — geología, espacio y fósiles (14 muestras nuevas)
+
+| id | tipo | nombre | prioridad | categoría | fotos | estado |
+|---|---|---|---|---|---|---|
+| auricalcita | mineral | Auricalcita | C | Minerales | 2 | OK |
+| acantita | mineral | Acantita | C | Minerales | 2 | OK |
+| willemita | mineral | Willemita | C | Minerales | 1 | OK |
+| nefelinita | roca | Nefelinita | C | Rocas | 1 | OK |
+| greenschist | roca | Esquisto verde | C | Rocas | 1 | OK |
+| piroxenita | roca | Piroxenita | C | Rocas | 2 | OK |
+| sigillaria | fosil | Sigillaria | C | Fósiles | 1 | OK |
+| ceratites | fosil | Ceratites | C | Fósiles | 2 | OK |
+| pentremites | fosil | Pentremites | C | Fósiles | 1 | OK |
+| nautiloideos | fosil | Nautiloideos | C | Fósiles | 1 | OK |
+| corales-tabulados | fosil | Corales tabulados | C | Fósiles | 1 | OK |
+| estalactita | estructura-geologica | Estalactita | B | Estructuras y relieve | 2 | OK |
+| playa | estructura-geologica | Playa | C | Estructuras y relieve | 2 | OK |
+| nebulosa-orion | espacio | Nebulosa de Orión | C | Espacio | 2 | OK |
+
+Notas:
+
+- Se revisaron primero los pendientes de foto de estos grupos. Entran `auricalcita`, `willemita`, `nefelinita`, `greenschist` y `piroxenita`. `silvana` no entra: las fotos de Commons llevan escala de 1 cm o son micrografías rotuladas. `tonalita` no entra: solo hay texturas en blanco y negro y mapas.
+ `acantita` se retoma desde la lista (C) con dos fotos limpias de espécimen (antes se había descartado por recortes con restos de fondo).
+- `seccion-estalactita` (pendiente) se publica con el id `estalactita` y ficha de espeleotema; las tomas de cueva no muestran una sección cortada.
+- Duplicados retirados de los pendientes: `molybdenita` (= `molibdenita`, publicada), `pregamento-tumbado` (= `pliegue-tumbado`), `cono-deyeccion` (= `abanico-aluvial`), `fallas` (= `falla-normal` y `falla-inversa`) y `equiseto-fosil` (= `annularia-stellata`).
+- `tonalita`, `silvana`, `fallas-transcurrente` (la única foto lleva una escala encima de la roca), `terraza-fluvial`, `klippe`, `cuenca-sedimentaria`, `horizonte-del-suelo` y `meteorizacion` no entran por falta de foto limpia y segura; el cupo del grupo queda corto.
+- Espacio: solo entra `nebulosa-orion`. El resto de filas libres del grupo (Eris, Haumea, Makemake, cinturones, nube de Oort, «sistema solar») solo tienen recreaciones artísticas o el objeto como un punto sin detalle.
+- Todas las fotos se revisaron en hojas de contactos y a tamaño completo las dudosas. Ninguna queda en `img/dudosas/`: las descartadas eran claramente malas (escalas, etiquetas de museo, micrografías rotuladas, personas, martillos).
