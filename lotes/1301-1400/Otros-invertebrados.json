@@ -5,7 +5,10 @@
     "categoria": "Otros invertebrados",
     "imagenes": ["img/aurelia-aurita-2.webp"],
     "nombre": "Aurelia aurita",
-    "alternativas": ["Medusa común", "Medusa de luna"],
+    "alternativas": [
+      "Medusa común",
+      "Medusa de luna"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -31,7 +34,10 @@
     "categoria": "Otros invertebrados",
     "imagenes": ["img/sabella-spallanzanii-1.webp"],
     "nombre": "Sabella spallanzanii",
-    "alternativas": ["Gusano de plumas", "Gusano abanico"],
+    "alternativas": [
+      "Gusano de plumas",
+      "Gusano abanico"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -46,7 +52,7 @@
       "Anélido poliqueto de la familia Sabellidae.",
       "Tubo blando de hasta 40 cm y penacho branquial en espiral de color pardo o anaranjado con bandas.",
       "Fondos someros y puertos del Mediterráneo y del Atlántico oriental; introducido en Australia y Nueva Zelanda.",
-      "Filtra el agua con el penacho y lo repliega ante cualquier sombra o vibración.",
+      "Filtra el agua con el penacho y, si lo perturban, puede retraerlo por completo dentro del tubo.",
       "Otros sabélidos tienen el penacho menos enrollado y el tubo más fino; este carece de opérculo.",
       "Es una especie invasora en el hemisferio sur y forma densas colonias en muelles y cascos."
     ]
@@ -57,7 +63,10 @@
     "categoria": "Otros invertebrados",
     "imagenes": ["img/holothuria-tubulosa-2.webp"],
     "nombre": "Holothuria tubulosa",
-    "alternativas": ["Cohombro de mar", "Pepino de mar"],
+    "alternativas": [
+      "Cohombro de mar",
+      "Pepino de mar"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -66,7 +75,7 @@
     "cientifico": "Holothuria tubulosa",
     "pistas": [
       "Animal cilíndrico y pardo con papilas blandas que avanza despacio por la arena.",
-      "Traga arena y digiere lo orgánico; al tocarlo se queda blando y suelta agua."
+      "Traga arena y digiere lo orgánico; su cuerpo es casi cilíndrico y la boca lleva unos 20 tentáculos."
     ],
     "info": [
       "Equinodermo de la clase Holothuroidea, familia Holothuriidae.",

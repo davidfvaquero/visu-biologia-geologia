@@ -3,9 +3,16 @@
     "id": "foliculos-tiroideos",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/foliculos-tiroideos-1.webp", "img/foliculos-tiroideos-2.webp"],
+    "imagenes": [
+      "img/foliculos-tiroideos-1.webp",
+      "img/foliculos-tiroideos-2.webp"
+    ],
     "nombre": "Folículos tiroideos",
-    "alternativas": ["Tiroides", "Glándula tiroides", "Corte de tiroides"],
+    "alternativas": [
+      "Tiroides",
+      "Glándula tiroides",
+      "Corte de tiroides"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -28,9 +35,15 @@
     "id": "glomerulo-renal",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/glomerulo-renal.webp"],
+    "imagenes": [
+      "img/glomerulo-renal.webp"
+    ],
     "nombre": "Glomérulo renal",
-    "alternativas": ["Corpúsculo renal", "Glomérulo de Malpighi", "Corpúsculo de Malpighi"],
+    "alternativas": [
+      "Corpúsculo renal",
+      "Glomérulo de Malpighi",
+      "Corpúsculo de Malpighi"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -53,9 +66,16 @@
     "id": "foliculos-ovaricos",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/foliculos-ovaricos-1.webp", "img/foliculos-ovaricos-2.webp"],
+    "imagenes": [
+      "img/foliculos-ovaricos-1.webp",
+      "img/foliculos-ovaricos-2.webp"
+    ],
     "nombre": "Folículos ováricos",
-    "alternativas": ["Folículo ovárico", "Folículo de De Graaf", "Ovario con folículos"],
+    "alternativas": [
+      "Folículo ovárico",
+      "Folículo de De Graaf",
+      "Ovario con folículos"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -78,9 +98,14 @@
     "id": "corteza-cerebelosa",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/corteza-cerebelosa.webp"],
+    "imagenes": [
+      "img/corteza-cerebelosa.webp"
+    ],
     "nombre": "Corteza cerebelosa",
-    "alternativas": ["Corteza del cerebelo", "Cerebelo, corte"],
+    "alternativas": [
+      "Corteza del cerebelo",
+      "Cerebelo, corte"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -103,9 +128,14 @@
     "id": "epididimo",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/epididimo.webp"],
+    "imagenes": [
+      "img/epididimo.webp"
+    ],
     "nombre": "Epidídimo",
-    "alternativas": ["Conducto epididimario", "Corte de epidídimo"],
+    "alternativas": [
+      "Conducto epididimario",
+      "Corte de epidídimo"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",

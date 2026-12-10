@@ -5,7 +5,10 @@
     "categoria": "Moluscos",
     "imagenes": ["img/cornu-aspersum-1.webp"],
     "nombre": "Cornu aspersum",
-    "alternativas": ["Caracol común", "Helix aspersa"],
+    "alternativas": [
+      "Caracol común",
+      "Helix aspersa"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -31,7 +34,10 @@
     "categoria": "Moluscos",
     "imagenes": ["img/bolinus-brandaris-2.webp"],
     "nombre": "Bolinus brandaris",
-    "alternativas": ["Cañadilla", "Múrice"],
+    "alternativas": [
+      "Cañadilla",
+      "Múrice"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -55,9 +61,15 @@
     "id": "cerastoderma-edule",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/cerastoderma-edule-1.webp", "img/cerastoderma-edule-2.webp"],
+    "imagenes": [
+      "img/cerastoderma-edule-1.webp",
+      "img/cerastoderma-edule-2.webp"
+    ],
     "nombre": "Cerastoderma edule",
-    "alternativas": ["Berberecho", "Berberecho común"],
+    "alternativas": [
+      "Berberecho",
+      "Berberecho común"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -70,7 +82,7 @@
     ],
     "info": [
       "Molusco bivalvo de la familia Cardiidae (cardíidos).",
-      "De 3 a 6 cm; valvas redondeadas y abombadas con 20 a 24 costillas radiales y márgenes dentados.",
+      "Hasta 5 cm, aunque lo normal es unos 2,5 cm; valvas redondeadas y abombadas con 22 a 28 costillas radiales y márgenes dentados.",
       "Arenas y fangos de la orilla y del submareal de las costas europeas, también en el Mediterráneo.",
       "Vive enterrado junto a la superficie y filtra el agua con dos sifones cortos.",
       "Otras especies del mismo género son menores o de concha más fina; esta es la de las marismas atlánticas.",
@@ -81,9 +93,14 @@
     "id": "chamelea-gallina",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/chamelea-gallina-1.webp", "img/chamelea-gallina-2.webp"],
+    "imagenes": [
+      "img/chamelea-gallina-1.webp",
+      "img/chamelea-gallina-2.webp"
+    ],
     "nombre": "Chamelea gallina",
-    "alternativas": ["Chirla"],
+    "alternativas": [
+      "Chirla"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -96,7 +113,7 @@
     ],
     "info": [
       "Molusco bivalvo de la familia Veneridae.",
-      "De 2,5 a 5 cm; valvas triangulares y algo aplanadas, con finas líneas concéntricas y color claro.",
+      "Hasta 4 cm; valvas gruesas, triangulares y algo aplanadas, con finas líneas concéntricas y color claro.",
       "Arenas limpias y algo fangosas del Mediterráneo y del Atlántico próximo.",
       "Vive enterrada a pocos centímetros y filtra el agua con sifones cortos.",
       "Otras almejas y tellinas tienen la valva más ovalada o las líneas más gruesas.",
@@ -107,9 +124,15 @@
     "id": "sepia-officinalis",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/sepia-officinalis-1.webp", "img/sepia-officinalis-2.webp"],
+    "imagenes": [
+      "img/sepia-officinalis-1.webp",
+      "img/sepia-officinalis-2.webp"
+    ],
     "nombre": "Sepia officinalis",
-    "alternativas": ["Jibia", "Choco"],
+    "alternativas": [
+      "Jibia",
+      "Choco"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -133,9 +156,14 @@
     "id": "octopus-vulgaris",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": ["img/octopus-vulgaris-1.webp", "img/octopus-vulgaris-2.webp"],
+    "imagenes": [
+      "img/octopus-vulgaris-1.webp",
+      "img/octopus-vulgaris-2.webp"
+    ],
     "nombre": "Octopus vulgaris",
-    "alternativas": ["Pulpo común"],
+    "alternativas": [
+      "Pulpo común"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",

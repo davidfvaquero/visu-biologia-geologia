@@ -5,7 +5,9 @@
     "categoria": "Otros artrópodos",
     "imagenes": ["img/scolopendra-cingulata-1.webp"],
     "nombre": "Scolopendra cingulata",
-    "alternativas": ["Escolopendra"],
+    "alternativas": [
+      "Escolopendra"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -29,9 +31,14 @@
     "id": "maja-brachydactyla",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/maja-brachydactyla-1.webp", "img/maja-brachydactyla-2.webp"],
+    "imagenes": [
+      "img/maja-brachydactyla-1.webp",
+      "img/maja-brachydactyla-2.webp"
+    ],
     "nombre": "Maja brachydactyla",
-    "alternativas": ["Centollo"],
+    "alternativas": [
+      "Centollo"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -57,7 +64,9 @@
     "categoria": "Otros artrópodos",
     "imagenes": ["img/palaemon-serratus-1.webp"],
     "nombre": "Palaemon serratus",
-    "alternativas": ["Camarón común"],
+    "alternativas": [
+      "Camarón común"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -81,9 +90,14 @@
     "id": "homarus-gammarus",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": ["img/homarus-gammarus-1.webp", "img/homarus-gammarus-2.webp"],
+    "imagenes": [
+      "img/homarus-gammarus-1.webp",
+      "img/homarus-gammarus-2.webp"
+    ],
     "nombre": "Homarus gammarus",
-    "alternativas": ["Bogavante europeo"],
+    "alternativas": [
+      "Bogavante europeo"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",

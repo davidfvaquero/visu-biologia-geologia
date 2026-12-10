@@ -3,9 +3,14 @@
     "id": "paramecium-caudatum",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/paramecium-caudatum.webp"],
+    "imagenes": [
+      "img/paramecium-caudatum.webp"
+    ],
     "nombre": "Paramecium caudatum",
-    "alternativas": ["Paramecio", "Paramecium"],
+    "alternativas": [
+      "Paramecio",
+      "Paramecium"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Protoctista",
@@ -31,7 +36,10 @@
     "categoria": "Microorganismos",
     "imagenes": ["img/volvox-1.webp"],
     "nombre": "Volvox aureus",
-    "alternativas": ["Volvox", "Alga colonial verde"],
+    "alternativas": [
+      "Volvox",
+      "Alga colonial verde"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Protoctista",
@@ -55,9 +63,14 @@
     "id": "ceratium-hirundinella",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/ceratium-hirundinella.webp"],
+    "imagenes": [
+      "img/ceratium-hirundinella.webp"
+    ],
     "nombre": "Ceratium hirundinella",
-    "alternativas": ["Ceratium", "Dinoflagelado con cuernos"],
+    "alternativas": [
+      "Ceratium",
+      "Dinoflagelado con cuernos"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Protoctista",

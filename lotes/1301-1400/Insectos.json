@@ -29,7 +29,10 @@
     "id": "mesoligia-furuncula",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/mesoligia-furuncula-1.webp", "img/mesoligia-furuncula-2.webp"],
+    "imagenes": [
+      "img/mesoligia-furuncula-1.webp",
+      "img/mesoligia-furuncula-2.webp"
+    ],
     "nombre": "Mesoligia furuncula",
     "alternativas": [],
     "prioridad": "C",
@@ -55,7 +58,10 @@
     "id": "conistra-vaccinii",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/conistra-vaccinii-1.webp", "img/conistra-vaccinii-2.webp"],
+    "imagenes": [
+      "img/conistra-vaccinii-1.webp",
+      "img/conistra-vaccinii-2.webp"
+    ],
     "nombre": "Conistra vaccinii",
     "alternativas": [],
     "prioridad": "C",
@@ -81,7 +87,10 @@
     "id": "apamea-lithoxylaea",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/apamea-lithoxylaea-1.webp", "img/apamea-lithoxylaea-2.webp"],
+    "imagenes": [
+      "img/apamea-lithoxylaea-1.webp",
+      "img/apamea-lithoxylaea-2.webp"
+    ],
     "nombre": "Apamea lithoxylaea",
     "alternativas": [],
     "prioridad": "C",
@@ -107,7 +116,10 @@
     "id": "hadena-bicruris",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/hadena-bicruris-1.webp", "img/hadena-bicruris-2.webp"],
+    "imagenes": [
+      "img/hadena-bicruris-1.webp",
+      "img/hadena-bicruris-2.webp"
+    ],
     "nombre": "Hadena bicruris",
     "alternativas": [],
     "prioridad": "C",
@@ -133,7 +145,10 @@
     "id": "myrmica-sabuleti",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/myrmica-sabuleti-1.webp", "img/myrmica-sabuleti-2.webp"],
+    "imagenes": [
+      "img/myrmica-sabuleti-1.webp",
+      "img/myrmica-sabuleti-2.webp"
+    ],
     "nombre": "Myrmica sabuleti",
     "alternativas": [],
     "prioridad": "C",
@@ -150,7 +165,7 @@
       "Hormiga de la familia Formicidae, subfamilia Myrmicinae.",
       "Obreras de 4 a 5 mm, pardorrojizas, con dos nudos en el peciolo y aguijón.",
       "Prados secos, matorral bajo y pastos abiertos de Europa; frecuente en la península ibérica.",
-      "Colonias con varias reinas; obreras lentas pero agresivas que defienden el nido con el aguijón.",
+      "Colonias a menudo poligínicas, con varias reinas, aunque su número varía mucho; obreras lentas pero agresivas que defienden el nido con el aguijón.",
       "Otras Myrmica son muy parecidas; se separan por los tubérculos del peciolo y la base de las antenas.",
       "Hospeda a la hormiguera de arion (Phengaris arion), mariposa amenazada en Europa."
     ]
@@ -161,7 +176,10 @@
     "categoria": "Insectos",
     "imagenes": ["img/mantis-religiosa-1.webp"],
     "nombre": "Mantis religiosa",
-    "alternativas": ["Santateresa", "Santa Teresa"],
+    "alternativas": [
+      "Santateresa",
+      "Santa Teresa"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -185,7 +203,10 @@
     "id": "libellula-depressa",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/libellula-depressa-1.webp", "img/libellula-depressa-2.webp"],
+    "imagenes": [
+      "img/libellula-depressa-1.webp",
+      "img/libellula-depressa-2.webp"
+    ],
     "nombre": "Libellula depressa",
     "alternativas": [],
     "prioridad": "C",
@@ -203,7 +224,7 @@
       "Longitud de unos 4,5 cm; abdomen muy ancho y aplanado, azul con manchas amarillas en el macho y pardo en la hembra.",
       "Balsas, charcas y aguas tranquilas con orillas despejadas; común en Europa hasta Asia occidental.",
       "Los adultos vuelan de mayo a agosto y cazan al vuelo; la ninfa vive en el fondo y emerge trepando por los tallos.",
-      "Las demás libélulas tienen el abdomen estrecho y cilíndrico; esta lo tiene ancho y plano.",
+      "Su abdomen es muy ancho y plano, sobre todo en el macho; ese aspecto rechoncho la separa de otras libélulas parecidas.",
       "Es una de las primeras especies en colonizar balsas y charcas recién hechas."
     ]
   },
@@ -211,9 +232,14 @@
     "id": "cerambyx-cerdo",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/cerambyx-cerdo-1.webp", "img/cerambyx-cerdo-2.webp"],
+    "imagenes": [
+      "img/cerambyx-cerdo-1.webp",
+      "img/cerambyx-cerdo-2.webp"
+    ],
     "nombre": "Cerambyx cerdo",
-    "alternativas": ["Escarabajo del roble"],
+    "alternativas": [
+      "Escarabajo del roble"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -237,9 +263,14 @@
     "id": "gryllus-campestris",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": ["img/gryllus-campestris-1.webp", "img/gryllus-campestris-2.webp"],
+    "imagenes": [
+      "img/gryllus-campestris-1.webp",
+      "img/gryllus-campestris-2.webp"
+    ],
     "nombre": "Gryllus campestris",
-    "alternativas": ["Grillo campestre"],
+    "alternativas": [
+      "Grillo campestre"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -248,7 +279,7 @@
     "cientifico": "Gryllus campestris",
     "pistas": [
       "Insecto negro y rechoncho que canta al sol desde la entrada de un agujero en la hierba.",
-      "El macho frota sus alas para llamar a la hembra; la hembra lleva un aguijón corto para poner huevos."
+      "El macho frota sus alas para llamar a la hembra; esta tiene un ovipositor corto para poner huevos en el suelo."
     ],
     "info": [
       "Insecto ortóptero de la familia Gryllidae.",

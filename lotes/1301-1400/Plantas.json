@@ -46,7 +46,7 @@
     "cientifico": "Spirogyra sp.",
     "pistas": [
       "Filamentos verdes sin ramificar vistos al microscopio; dentro, una cinta verde arrollada en hélice.",
-      "En charcas quietas forma masas viscosas; al conjugarse, las células se llenan de esporas ovaladas."
+      "En charcas quietas forma masas viscosas; al conjugarse, dos células fusionan su contenido en un cigoto de pared gruesa."
     ],
     "info": [
       "Alga verde filamentosa, familia Zygnemataceae.",
@@ -221,15 +221,15 @@
     "orden": "Pelliaceae",
     "cientifico": "Pellia epiphylla",
     "pistas": [
-      "Talo verde plano y lobulado, sin nervio central ni poros, pegado a suelos muy húmedos.",
+      "Talo verde plano y lobulado, con nervio central poco marcado y sin poros, pegado a suelos muy húmedos.",
       "Briofito de taludes y orillas sombrías; su cápsula esférica sale sobre un pedúnculo blanco."
     ],
     "info": [
       "Hepática talosa (briofito), familia Pelliaceae.",
-      "Talo verde, plano, lobulado y sin nervio central; la cápsula esférica se alza sobre un pedúnculo blanco.",
+      "Talo verde, plano y lobulado, de nervio central poco marcado e indistinto; la cápsula esférica se alza sobre un pedúnculo blanco.",
       "Taludes húmedos, orillas de arroyos y suelos sombreados y ácidos; frecuente en el norte de la Península.",
       "Necesita humedad constante; el esporofito madura en primavera y la cápsula se abre en cuatro valvas.",
-      "Marchantia tiene poros y umbrelas y Conocephalum dibujo en piel de serpiente; este talo es liso y sin nervio.",
+      "Marchantia tiene poros y umbrelas y Conocephalum dibujo en piel de serpiente; este talo es liso y de nervio apenas marcado.",
       "Indicadora de suelos húmedos y poco alterados."
     ]
   },
@@ -256,7 +256,7 @@
       "Cortezas de árboles y arbustos en sitios húmedos y umbríos; común en la España atlántica.",
       "Crece pegada a la corteza; se reproduce por fragmentos y por esporas.",
       "Frullania y Porella tienen hojas y lóbulos; aquí el talo es una cinta con nervio que se abre en horquilla.",
-      "Sensible a la contaminación y a la sequedad: indica bosques húmedos bien conservados."
+      "Tolera la desecación y es sensible a la contaminación atmosférica."
     ]
   },
   {
@@ -309,7 +309,7 @@
       "Hepática talosa, familia Aytoniaceae.",
       "Talo verde con cámaras internas y poros; los receptáculos femeninos son hemisféricos y se alzan sobre un pie corto.",
       "Suelos, rocas y taludes sombreados y algo calizos; cosmopolita, en la Península en zonas frescas.",
-      "Se reproduce por esporas y por propágulos; los receptáculos en forma de cúpula la delatan.",
+      "Se reproduce por esporas, sin propágulos especializados; los receptáculos en forma de cúpula la delatan.",
       "Marchantia tiene umbrelas con radios; aquí la cúpula es entera, sin radios.",
       "Su nombre alude a la cúpula que protege los órganos femeninos."
     ]
@@ -340,7 +340,7 @@
       "Cortezas de árboles y arbustos, sobre todo en ambientes húmedos; común en la Península.",
       "Perenne; forma tapices pardos sobre troncos y tolera cierta sequía estival.",
       "Porella tiene el lóbulo plano; aquí el lóbulo es un saquito y el color tira a rojo.",
-      "Indicadora de bosques y riberas con aire limpio."
+      "Sensible a la contaminación atmosférica; recoloniza áreas donde la calidad del aire mejora."
     ]
   },
   {
@@ -367,7 +367,7 @@
     "info": [
       "Pteridofito (equiseto), familia Equisetaceae.",
       "Tallos huecos, articulados y acanalados, casi sin ramas; estróbilo terminal ovalado y oscuro.",
-      "Aguas someras, marismas, orillas y turberas; norte y centro de Europa, en la Península en zonas húmedas.",
+      "Aguas someras y encharcadas, canales de curso lento, charcas y turberas; zonas templadas y frías del hemisferio norte, en la Península en su mitad norte.",
       "Perenne con rizoma; los tallos fértiles salen en primavera y después vienen los estériles.",
       "Equisetum arvense tiene tallos con muchas ramas y el estróbilo en un tallo aparte; este apenas ramifica.",
       "Los equisetos se usaban para pulir metales por la sílice de sus tallos."
