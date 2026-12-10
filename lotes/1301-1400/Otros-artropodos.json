@@ -1,0 +1,106 @@
+[
+  {
+    "id": "scolopendra-cingulata",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/scolopendra-cingulata-1.webp", "img/scolopendra-cingulata-2.webp"],
+    "nombre": "Scolopendra cingulata",
+    "alternativas": ["Escolopendra"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Chilopoda",
+    "orden": "Scolopendridae",
+    "cientifico": "Scolopendra cingulata",
+    "pistas": [
+      "Miriápodo a bandas oscuras y claras, con muchas patas y antenas largas, escondido bajo una piedra.",
+      "Se mueve deprisa en la oscuridad y sujeta a sus presas con un par de uñas venenosas."
+    ],
+    "info": [
+      "Miriápodo de la clase Chilopoda, familia Scolopendridae.",
+      "Hasta 10-15 cm, con 21 pares de patas, cuerpo a bandas negras y amarillas y antenas largas.",
+      "Bajo piedras y hojarasca, en ambientes secos y soleados de la cuenca mediterránea.",
+      "Depredador nocturno y veloz; captura insectos y otros invertebrados y los paraliza con su veneno.",
+      "Los milpiés llevan dos pares de patas por anillo y son lentos y herbívoros; este tiene uno por anillo.",
+      "Su picadura es dolorosa, como la de una avispa, pero rara vez grave."
+    ]
+  },
+  {
+    "id": "maja-brachydactyla",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/maja-brachydactyla-1.webp", "img/maja-brachydactyla-2.webp"],
+    "nombre": "Maja brachydactyla",
+    "alternativas": ["Centollo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Majidae",
+    "cientifico": "Maja brachydactyla",
+    "pistas": [
+      "Caparazón redondeado y patas larguísimas; se cubre de algas para pasar desapercibido.",
+      "Vive sobre fondos de arena y algas del Atlántico y es muy apreciado en la cocina."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Majidae (cangrejos araña).",
+      "Caparazón de hasta 20 cm y patas muy largas y espinosas; caparazón redondeado y abombado.",
+      "Fondos arenosos y de algas desde la orilla hasta unos 100 m; Atlántico oriental, de Irlanda a Marruecos.",
+      "Se camufla pegando algas y restos a su caparazón; se entierra en la arena para pasar desapercibido.",
+      "El centollo mediterráneo (Maja squinado) es muy parecido; esta especie es la del Atlántico.",
+      "Es uno de los crustáceos más apreciados de las lonjas del norte de España."
+    ]
+  },
+  {
+    "id": "palaemon-serratus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/palaemon-serratus-1.webp", "img/palaemon-serratus-2.webp"],
+    "nombre": "Palaemon serratus",
+    "alternativas": ["Camarón común"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Palaemonidae",
+    "cientifico": "Palaemon serratus",
+    "pistas": [
+      "Crustáceo translúcido con el rostro aserrado y las patas rayadas, en charcas de marea.",
+      "Nada entre las algas y se pesca con artes pequeñas; es muy apreciado."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Palaemonidae.",
+      "Hasta 10 cm; cuerpo translúcido con líneas oscuras y patas rayadas de pardo, con rostro largo y dentado.",
+      "Charcas de marea y fondos someros con algas del Atlántico y del Mediterráneo.",
+      "Omnívoro y carroñero; se refugia entre las algas y es más activo de noche.",
+      "Otros camarones de charca son menores o de rostro liso; este lo tiene aserrado por arriba y por abajo.",
+      "Es una captura habitual de mariscadores a mano en las charcas."
+    ]
+  },
+  {
+    "id": "homarus-gammarus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/homarus-gammarus-1.webp", "img/homarus-gammarus-2.webp"],
+    "nombre": "Homarus gammarus",
+    "alternativas": ["Bogavante europeo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Nephropidae",
+    "cientifico": "Homarus gammarus",
+    "pistas": [
+      "Grande, de caparazón oscuro y patas anaranjadas en las puntas, escondido en una grieta de la roca.",
+      "Tiene dos pinzas enormes y antenas largas; sale de noche a buscar comida entre las rocas."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Nephropidae (langostas).",
+      "Hasta 50 cm y varios kilos; azul oscuro con las puntas de las patas anaranjadas y pinzas grandes.",
+      "Fondos rocosos y grietas desde la orilla hasta unos 60 m; Atlántico oriental y Mediterráneo.",
+      "De hábitos nocturnos y solitarios; come moluscos, equinodermos y restos.",
+      "La langosta común (Palinurus elephas) carece de pinzas grandes y tiene antenas espinosas.",
+      "En el agua es azulado; se vuelve rojo al cocerlo."
+    ]
+  }
+]

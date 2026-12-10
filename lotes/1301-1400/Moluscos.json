@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cornu-aspersum",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/cornu-aspersum-1.webp", "img/cornu-aspersum-2.webp"],
+    "nombre": "Cornu aspersum",
+    "alternativas": ["Caracol común", "Helix aspersa"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Helicidae",
+    "cientifico": "Cornu aspersum",
+    "pistas": [
+      "Concha globosa y parda con bandas espirales, en jardines y huertas después de la lluvia.",
+      "Deja un rastro de baba y se refugia en rendijas; es hermafrodita."
+    ],
+    "info": [
+      "Molusco gasterópodo de la familia Helicidae. Antes se llamaba Helix aspersa.",
+      "Concha globosa de 2,5 a 4 cm, parda con bandas y manchas; cuerpo gris, húmedo y con dos pares de tentáculos.",
+      "Jardines, huertas, muros y matorral de origen mediterráneo, hoy extendido por todo el mundo.",
+      "Herbívoro y nocturno; es hermafrodita y pone huevos en el suelo húmedo.",
+      "La concha de otros caracoles de jardín es más aplanada o más pequeña; esta es globosa y algo estriada.",
+      "Se consume como escargot y es una plaga menor de huertas y viveros."
+    ]
+  },
+  {
+    "id": "bolinus-brandaris",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/bolinus-brandaris-1.webp", "img/bolinus-brandaris-2.webp"],
+    "nombre": "Bolinus brandaris",
+    "alternativas": ["Cañadilla", "Múrice"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Muricidae",
+    "cientifico": "Bolinus brandaris",
+    "pistas": [
+      "Concha con espinas y un canal largo; el animal la usa para taladrar a otras especies.",
+      "De su glándula salía la tinta púrpura de los antiguos."
+    ],
+    "info": [
+      "Molusco gasterópodo de la familia Muricidae.",
+      "Concha de hasta 10 cm, con espinas y un canal sifonal largo; color pardo o anaranjado.",
+      "Fondos de arena y fango del Mediterráneo occidental y del Atlántico próximo.",
+      "Depredador: taladra las conchas de bivalvos y gasterópodos y chupa su contenido.",
+      "Otros murícidos tienen espinas más cortas o el canal más corto; este lo tiene muy largo y recto.",
+      "Su glándula branquial daba la púrpura de los fenicios y romanos; hoy es un marisco apreciado."
+    ]
+  },
+  {
+    "id": "cerastoderma-edule",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/cerastoderma-edule-1.webp", "img/cerastoderma-edule-2.webp"],
+    "nombre": "Cerastoderma edule",
+    "alternativas": ["Berberecho", "Berberecho común"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Cardiidae",
+    "cientifico": "Cerastoderma edule",
+    "pistas": [
+      "Valva redondeada con costillas radiales marcadas, enterrada en arena y fango.",
+      "Asoma dos sifones cortos a la superficie del fango y se recoge con rastrillo."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Cardiidae (cardíidos).",
+      "De 3 a 6 cm; valvas redondeadas y abombadas con 20 a 24 costillas radiales y márgenes dentados.",
+      "Arenas y fangos de la orilla y del submareal de las costas europeas, también en el Mediterráneo.",
+      "Vive enterrado junto a la superficie y filtra el agua con dos sifones cortos.",
+      "Otras especies del mismo género son menores o de concha más fina; esta es la de las marismas atlánticas.",
+      "Se marisquea a mano y con rastrillo y es uno de los bivalvos más consumidos en Galicia."
+    ]
+  },
+  {
+    "id": "chamelea-gallina",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/chamelea-gallina-1.webp", "img/chamelea-gallina-2.webp"],
+    "nombre": "Chamelea gallina",
+    "alternativas": ["Chirla"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Veneridae",
+    "cientifico": "Chamelea gallina",
+    "pistas": [
+      "Valva triangular con finas líneas concéntricas, enterrada en arena limpia.",
+      "Se pesca con draga y asoma un sifón corto al sedimento."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Veneridae.",
+      "De 2,5 a 5 cm; valvas triangulares y algo aplanadas, con finas líneas concéntricas y color claro.",
+      "Arenas limpias y algo fangosas del Mediterráneo y del Atlántico próximo.",
+      "Vive enterrada a pocos centímetros y filtra el agua con sifones cortos.",
+      "Otras almejas y tellinas tienen la valva más ovalada o las líneas más gruesas.",
+      "Es uno de los bivalvos más pescados del Mediterráneo y se consume al vapor o en arroz."
+    ]
+  },
+  {
+    "id": "sepia-officinalis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/sepia-officinalis-1.webp", "img/sepia-officinalis-2.webp"],
+    "nombre": "Sepia officinalis",
+    "alternativas": ["Jibia", "Choco"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Cephalopoda",
+    "orden": "Sepiidae",
+    "cientifico": "Sepia officinalis",
+    "pistas": [
+      "Cuerpo ovalado con aletas onduladas y ocho brazos; cambia de color en segundos.",
+      "Deja una valva blanca y porosa en la playa y lanza tinta para escapar."
+    ],
+    "info": [
+      "Molusco cefalópodo de la familia Sepiidae.",
+      "Manto oval de 15 a 25 cm; ocho brazos cortos, dos tentáculos retráctiles y aletas onduladas a los lados.",
+      "Aguas costeras del Atlántico oriental y del Mediterráneo, sobre praderas y fondos arenosos.",
+      "Cambia de color y de textura en segundos; caza peces y crustáceos y expulsa tinta.",
+      "El calamar tiene el cuerpo alargado y aletas triangulares; el pulpo carece de concha interna.",
+      "Su concha interna (el hueso) flota en las playas y se usa para pulir y como aporte de calcio."
+    ]
+  },
+  {
+    "id": "octopus-vulgaris",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/octopus-vulgaris-1.webp", "img/octopus-vulgaris-2.webp"],
+    "nombre": "Octopus vulgaris",
+    "alternativas": ["Pulpo común"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Cephalopoda",
+    "orden": "Octopodidae",
+    "cientifico": "Octopus vulgaris",
+    "pistas": [
+      "Ocho brazos con ventosas en dos filas y cuerpo blando; se esconde en grietas de la roca.",
+      "Abre conchas con sus brazos y cambia de color para pasar desapercibido."
+    ],
+    "info": [
+      "Molusco cefalópodo de la familia Octopodidae.",
+      "Ocho brazos con dos filas de ventosas; manto de hasta 25 cm y envergadura de más de un metro.",
+      "Fondos rocosos y arenosos desde la orilla hasta unos 100 m; Atlántico y Mediterráneo.",
+      "Muy inteligente: abre bivalvos, se esconde en grietas y cambia de color; es de hábitos nocturnos.",
+      "Carece de concha interna y de tentáculos; la sepia tiene hueso y el calamar, pluma.",
+      "Usa piedras y conchas como refugio; es el cefalópodo más consumido en España."
+    ]
+  }
+]

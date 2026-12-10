@@ -561,3 +561,23 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
 - Las 8 muestras del bloque son nuevas, porque las filas B/C de estos dos grupos están ya publicadas o sin foto
   limpia (detalle en `claude/visu-total-muestras-1301-1400.md`). Ninguna foto pasó a `img/dudosas/`: las
   descartadas eran claramente malas (un dibujo, viñetas de ocular, letra manuscrita, asterisco sobre el tejido).
+
+## Lote 14 · Invertebrados (t_f1f88b67)
+
+- Entran desde `lotes/pendientes-foto/` **`apamea-sordens`**, **`mesoligia-furuncula`** (Insectos; fotos de
+  Commons sobre corteza, piedra y cardo) y **`branchiostoma-lanceolatum`** (Otros invertebrados; una sola foto
+  en arena, la única limpia). Sus fichas ya estaban escritas y se han respetado.
+- **`musculus-niger`** (Moluscos, C): sigue pendiente, cuarto lote. En iNaturalist no hay ninguna observación
+  con foto de la especie; en Commons solo hay lotes del Naturalis con etiqueta manuscrita, cartela o cubeta,
+  una lámina de figuras, un dibujo antiguo y una foto de valvas con regla y «15 mm». Se queda con ficha y
+  pistas en `lotes/pendientes-foto/Moluscos.json`.
+- **`chaetopterus-variopedatus`** (Otros invertebrados, B): sigue pendiente. Las dos fotos de iNaturalist son
+  sobre placa y en cubeta; en Commons todo son láminas de la «Monograph of the British marine annelids», un
+  grabado y una foto submarina con la marca de agua «© Bernard Picton». Se queda en
+  `lotes/pendientes-foto/Otros-invertebrados.json`.
+- No entran por falta de foto limpia, revisadas y descartadas en este lote: `Nepa cinerea`, `Araneus
+  diadematus`, `Clibanarius erythropus`, `Actinia equina`, `Pecten maximus`, `Ostrea edulis`, `Ensis ensis`
+  y `Donax trunculus` **por duplicado** (ya estaban publicadas en `deck.js`; se detectaron al validar y se
+  repusieron sus fotos y créditos originales con `git checkout`). También `Hyphydrus ovatus`, `Carabus
+  arvensis` y `Tapinoma erraticum` (solo ejemplares en bandeja, cubeta o con regla) y `Cancer pagurus`
+  (caparazones y pinzas sueltas, o ejemplar sobre cubierta de barco).

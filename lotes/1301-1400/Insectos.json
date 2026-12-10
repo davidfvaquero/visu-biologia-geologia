@@ -1,0 +1,262 @@
+[
+  {
+    "id": "apamea-sordens",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/apamea-sordens-1.webp", "img/apamea-sordens-2.webp"],
+    "nombre": "Apamea sordens",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Apamea sordens",
+    "pistas": [
+      "Ala pardo-rosada con una banda oscura y una mancha blanca junto al borde.",
+      "Su oruga se come las semillas de las gramíneas, a veces las espigas del cereal."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 32 a 40 mm; alas pardo-rosadas con banda oscura y una mancha blanca junto al borde.",
+      "Prados, ribazos, cultivos de cereal y jardines; amplia en Europa y presente en España.",
+      "Vuela de junio a julio; la oruga come semillas de gramíneas, incluidas las espigas de trigo y cebada.",
+      "Apamea monoglypha es mayor y más oscura; esta es más clara y con mancha blanca en el ala.",
+      "Sus orugas suben a las espigas y comen los granos: plaga menor del cereal en algunos años."
+    ]
+  },
+  {
+    "id": "mesoligia-furuncula",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/mesoligia-furuncula-1.webp", "img/mesoligia-furuncula-2.webp"],
+    "nombre": "Mesoligia furuncula",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Mesoligia furuncula",
+    "pistas": [
+      "Alas estrechas pardo-grisáceas que en reposo se pliegan como un tejado.",
+      "Vuela en verano sobre prados secos; su oruga come gramíneas."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 22 a 27 mm; ala estrecha pardo-grisácea con banda oscura y mancha clara en la punta.",
+      "Prados secos, dunas y ribazos con gramíneas; en Europa y en España.",
+      "Vuela de julio a agosto; la oruga se alimenta de gramíneas y pasa el invierno en el suelo.",
+      "Es más pequeña y estrecha que las demás de su grupo; en reposo pliega las alas como un tejado.",
+      "Acude a la luz y al azúcar; su color la hace pasar fácilmente desapercibida."
+    ]
+  },
+  {
+    "id": "conistra-vaccinii",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/conistra-vaccinii-1.webp", "img/conistra-vaccinii-2.webp"],
+    "nombre": "Conistra vaccinii",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Conistra vaccinii",
+    "pistas": [
+      "Ala parda rojiza con manchas oscuras y una orla de pelos en el borde; vuela en invierno.",
+      "En días suaves de invierno sale del refugio y liba flores tempranas y savia."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 28 a 36 mm; ala anterior pardo-rojiza, con manchas y líneas poco marcadas.",
+      "Bosques, setos y jardines de Europa templada, incluida la península ibérica.",
+      "Es de las pocas que pasan el invierno como adulto: vuela de octubre a abril en noches suaves.",
+      "Otras especies del mismo género vuelan en otoño y son más oscuras o de tono grisáceo.",
+      "Se refugia en huecos de árboles y muros y acude al azúcar y a la luz."
+    ]
+  },
+  {
+    "id": "apamea-lithoxylaea",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/apamea-lithoxylaea-1.webp", "img/apamea-lithoxylaea-2.webp"],
+    "nombre": "Apamea lithoxylaea",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Apamea lithoxylaea",
+    "pistas": [
+      "Ala color paja con finas líneas pardas y venas marcadas; de noche acude a la luz.",
+      "Descansa en troncos y paredes de piedra con las alas plegadas en tejado."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos). En la lista figura como «Apamea lithoxylea».",
+      "Envergadura de 43 a 50 mm; ala anterior ocre pálida con líneas y venas pardas.",
+      "Prados, linderos y setos de casi toda Europa, desde la península ibérica hasta el Altái.",
+      "Vuela de junio a agosto; la oruga se cría en el suelo, entre las gramíneas.",
+      "Apamea sublustris es casi idéntica; A. monoglypha es más oscura y con manchas.",
+      "Se posa en troncos y muros y acude a la luz y a las flores."
+    ]
+  },
+  {
+    "id": "hadena-bicruris",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/hadena-bicruris-1.webp", "img/hadena-bicruris-2.webp"],
+    "nombre": "Hadena bicruris",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Hadena bicruris",
+    "pistas": [
+      "Ala parda oscura con dos manchas claras ribeteadas de blanco y fleco blanquecino detrás.",
+      "Su oruga crece dentro de las cápsulas de una planta de flores blancas y come sus semillas."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de unos 3,5 cm; ala anterior parda oscura con dos manchas claras ribeteadas de blanco.",
+      "Oeste de Europa y cuenca mediterránea; en España en herbazales, claros y bordes de cultivo.",
+      "Vuela de mayo a septiembre; la oruga vive dentro de las cápsulas de Silene, Dianthus y otras cariofiláceas.",
+      "Hadena perplexa no tiene la mancha negra del borde interno del ala y suele ser menor.",
+      "Es el polinizador principal de la silene blanca: la planta le cede parte de sus semillas."
+    ]
+  },
+  {
+    "id": "myrmica-sabuleti",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/myrmica-sabuleti-1.webp", "img/myrmica-sabuleti-2.webp"],
+    "nombre": "Myrmica sabuleti",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Myrmica sabuleti",
+    "pistas": [
+      "Hormiga rojiza de paso lento y con aguijón que anida en prados secos y zonas abiertas.",
+      "Sus nidos alimentan, sin saberlo, a una mariposa cuya oruga imita a sus larvas."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae, subfamilia Myrmicinae.",
+      "Obreras de 4 a 5 mm, pardorrojizas, con dos nudos en el peciolo y aguijón.",
+      "Prados secos, matorral bajo y pastos abiertos de Europa; frecuente en la península ibérica.",
+      "Colonias con varias reinas; obreras lentas pero agresivas que defienden el nido con el aguijón.",
+      "Otras Myrmica son muy parecidas; se separan por los tubérculos del peciolo y la base de las antenas.",
+      "Hospeda a la hormiguera de arion (Phengaris arion), mariposa amenazada en Europa."
+    ]
+  },
+  {
+    "id": "mantis-religiosa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/mantis-religiosa-1.webp", "img/mantis-religiosa-2.webp"],
+    "nombre": "Mantis religiosa",
+    "alternativas": ["Santateresa", "Santa Teresa"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Mantidae",
+    "cientifico": "Mantis religiosa",
+    "pistas": [
+      "Insecto verde o pardo, de cabeza triangular y patas delanteras con espinas, posado en hierba seca.",
+      "Caza al acecho y pone los huevos en una masa espumosa que se endurece sobre un tallo."
+    ],
+    "info": [
+      "Insecto dictióptero de la familia Mantidae.",
+      "Hembra de 6 a 8 cm, verde o parda; cabeza triangular muy móvil y patas delanteras raptoras con espinas.",
+      "Herbazales secos y matorrales de la península y Baleares; amplia en Europa, África y Asia templada.",
+      "Depredadora de emboscada: caza moscas, saltamontes y otros insectos; la hembra protege los huevos en una ooteca.",
+      "Se reconoce por una mancha negra en la cara interna de las patas delanteras, ausente en otros mántidos ibéricos.",
+      "Su postura con las patas delanteras levantadas le dio el nombre; es inofensiva para el ser humano."
+    ]
+  },
+  {
+    "id": "libellula-depressa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/libellula-depressa-1.webp", "img/libellula-depressa-2.webp"],
+    "nombre": "Libellula depressa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Libellulidae",
+    "cientifico": "Libellula depressa",
+    "pistas": [
+      "Vuela sobre balsas y charcas; el macho es azul con manchas y tiene el abdomen ancho y plano.",
+      "Caza insectos al vuelo con cuatro alas extendidas y se posa al sol en ramas y juncos."
+    ],
+    "info": [
+      "Insecto odonato de la familia Libellulidae (libélulas).",
+      "Longitud de unos 4,5 cm; abdomen muy ancho y aplanado, azul con manchas amarillas en el macho y pardo en la hembra.",
+      "Balsas, charcas y aguas tranquilas con orillas despejadas; común en Europa hasta Asia occidental.",
+      "Los adultos vuelan de mayo a agosto y cazan al vuelo; la ninfa vive en el fondo y emerge trepando por los tallos.",
+      "Las demás libélulas tienen el abdomen estrecho y cilíndrico; esta lo tiene ancho y plano.",
+      "Es una de las primeras especies en colonizar balsas y charcas recién hechas."
+    ]
+  },
+  {
+    "id": "cerambyx-cerdo",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/cerambyx-cerdo-1.webp", "img/cerambyx-cerdo-2.webp"],
+    "nombre": "Cerambyx cerdo",
+    "alternativas": ["Escarabajo del roble"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Cerambycidae",
+    "cientifico": "Cerambyx cerdo",
+    "pistas": [
+      "Coleóptero grande y negro con la mitad trasera de los élitros pardorrojiza y antenas larguísimas.",
+      "Sus larvas taladran troncos de encinas durante años y dejan agujeros ovalados en la corteza."
+    ],
+    "info": [
+      "Insecto coleóptero de la familia Cerambycidae.",
+      "De 2,5 a 5 cm sin antenas; negro con los élitros pardos en su mitad posterior y antenas muy largas.",
+      "Robledales y encinares maduros del sur y centro de Europa; en España en dehesas y alcornocales.",
+      "Las larvas taladran corteza y madera de robles y encinas varios años; los adultos vuelan de mayo a agosto.",
+      "Es la especie mayor de su género en Europa; las demás son menores y más oscuras.",
+      "Está protegido por la directiva europea Hábitats (anexos II y IV) y señala bosques viejos."
+    ]
+  },
+  {
+    "id": "gryllus-campestris",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/gryllus-campestris-1.webp", "img/gryllus-campestris-2.webp"],
+    "nombre": "Gryllus campestris",
+    "alternativas": ["Grillo campestre"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Gryllidae",
+    "cientifico": "Gryllus campestris",
+    "pistas": [
+      "Insecto negro y rechoncho que canta al sol desde la entrada de un agujero en la hierba.",
+      "El macho frota sus alas para llamar a la hembra; la hembra lleva un aguijón corto para poner huevos."
+    ],
+    "info": [
+      "Insecto ortóptero de la familia Gryllidae.",
+      "De 2 a 2,5 cm, negro y rechoncho, con alas cortas; la hembra tiene un oviscapto en forma de aguja.",
+      "Prados cortos, eriales y pastos secos de Europa; presente en buena parte de la península.",
+      "El macho canta desde la boca de su madriguera para atraer a la hembra; la ninfa come hierba y raíces.",
+      "El grillo doméstico es menor y vive en casas y jardines; este cava una madriguera en el suelo.",
+      "Para cantar levanta las alas y las frota; su canto se oye a decenas de metros."
+    ]
+  }
+]

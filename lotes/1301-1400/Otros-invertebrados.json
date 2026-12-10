@@ -1,0 +1,106 @@
+[
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/branchiostoma-lanceolatum-1.webp"],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": ["Anfioxo", "Anfioxo europeo"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Branchiostomidae",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido, de pocos centímetros, enterrado en la arena.",
+      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
+    ],
+    "info": [
+      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
+      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y miómeros en forma de V.",
+      "Arenas limpias de la orilla y del submareal; Atlántico noreste y Mediterráneo; en España en Galicia y el Cantábrico.",
+      "Se entierra en la arena con la cabeza fuera y filtra el agua; nada en arcos cortos.",
+      "Se parece a un pez pequeño, pero no tiene cráneo, mandíbulas ni aletas pares.",
+      "Es un fósil vivo clave para estudiar el origen de los vertebrados."
+    ]
+  },
+  {
+    "id": "aurelia-aurita",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/aurelia-aurita-1.webp", "img/aurelia-aurita-2.webp"],
+    "nombre": "Aurelia aurita",
+    "alternativas": ["Medusa común", "Medusa de luna"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Scyphozoa",
+    "orden": "Ulmaridae",
+    "cientifico": "Aurelia aurita",
+    "pistas": [
+      "Campana transparente con cuatro anillos en herradura que se ven a través del cuerpo.",
+      "Flota cerca de la orilla y apenas pica; nada contrayendo el cuerpo como un paraguas."
+    ],
+    "info": [
+      "Cnidario de la clase Scyphozoa (escifozoos), familia Ulmaridae.",
+      "Campana de 25 a 40 cm, transparente; las cuatro gónadas en herradura se ven a través del cuerpo.",
+      "Aguas costeras y estuarios de casi todo el mundo; común en el Mediterráneo y en el Atlántico.",
+      "Nada contrayendo la campana y captura plancton con los tentáculos; alterna pólipo y medusa.",
+      "Otras medusas llevan tentáculos largos y muy urticantes; esta los tiene cortos y apenas pica.",
+      "Su picadura es leve para el ser humano y tolera aguas poco salinas y contaminadas."
+    ]
+  },
+  {
+    "id": "sabella-spallanzanii",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/sabella-spallanzanii-1.webp", "img/sabella-spallanzanii-2.webp"],
+    "nombre": "Sabella spallanzanii",
+    "alternativas": ["Gusano de plumas", "Gusano abanico"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Sabellidae",
+    "cientifico": "Sabella spallanzanii",
+    "pistas": [
+      "Vive en un tubo blando del que asoma un penacho de filamentos en espiral.",
+      "Filtra el agua con esos filamentos y los repliega al instante si lo tocan."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Sabellidae.",
+      "Tubo blando de hasta 40 cm y penacho branquial en espiral de color pardo o anaranjado con bandas.",
+      "Fondos someros y puertos del Mediterráneo y del Atlántico oriental; introducido en Australia y Nueva Zelanda.",
+      "Filtra el agua con el penacho y lo repliega ante cualquier sombra o vibración.",
+      "Otros sabélidos tienen el penacho menos enrollado y el tubo más fino; este carece de opérculo.",
+      "Es una especie invasora en el hemisferio sur y forma densas colonias en muelles y cascos."
+    ]
+  },
+  {
+    "id": "holothuria-tubulosa",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/holothuria-tubulosa-1.webp", "img/holothuria-tubulosa-2.webp"],
+    "nombre": "Holothuria tubulosa",
+    "alternativas": ["Cohombro de mar", "Pepino de mar"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Holothuroidea",
+    "orden": "Holothuriidae",
+    "cientifico": "Holothuria tubulosa",
+    "pistas": [
+      "Animal cilíndrico y pardo con papilas blandas que avanza despacio por la arena.",
+      "Traga arena y digiere lo orgánico; al tocarlo se queda blando y suelta agua."
+    ],
+    "info": [
+      "Equinodermo de la clase Holothuroidea, familia Holothuriidae.",
+      "Cuerpo cilíndrico de hasta 40 cm, pardo, con papilas puntiagudas y blandas y pies ambulacrales.",
+      "Fondos arenosos y praderas del Mediterráneo y del Atlántico europeo, hasta unos 100 m.",
+      "Come sedimento y digiere la materia orgánica que contiene; recicla el fondo marino.",
+      "Holothuria forskali tiene tubos de Cuvier y pies blancos; esta no tiene tubos de Cuvier.",
+      "Es la holoturia más común del Mediterráneo occidental y tiene interés pesquero."
+    ]
+  }
+]
