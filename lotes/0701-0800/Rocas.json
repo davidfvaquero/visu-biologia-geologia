@@ -69,13 +69,13 @@
     ]
   },
   {
-    "id": "lamproita",
+    "id": "lamprofido",
     "tipo": "roca",
     "grupo": "ignea",
     "categoria": "Rocas",
-    "imagenes": ["img/lamproita-1.webp"],
+    "imagenes": ["img/lamprofido-1.webp"],
     "nombre": "Lamprófido",
-    "alternativas": ["Lamproita", "Camptonita"],
+    "alternativas": ["Camptonita"],
     "prioridad": "C",
     "comunidades": [],
     "pistas": [
