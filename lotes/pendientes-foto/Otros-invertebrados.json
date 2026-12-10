@@ -1,35 +1,5 @@
 [
   {
-    "id": "branchiostoma-lanceolatum",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [],
-    "nombre": "Branchiostoma lanceolatum",
-    "alternativas": [
-      "Anfioxo"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Asturias"
-    ],
-    "reino": "Animalia",
-    "grupo": "Cephalochordata",
-    "orden": "Amphioxiformes",
-    "cientifico": "Branchiostoma lanceolatum",
-    "pistas": [
-      "Animal alargado y translúcido que vive enterrado en la arena y deja ver sus segmentos en V.",
-      "Tiene un cordón flexible en lugar de columna y carece de cráneo, mandíbulas y aletas pares."
-    ],
-    "info": [
-      "Cordado de la clase Cephalochordata, familia Branchiostomidae; no es un pez.",
-      "De 4-6 cm, alargado y translúcido, con notocorda y miómeros en forma de V a lo largo del cuerpo.",
-      "Arenas limpias y someras del Atlántico oriental y del Mediterráneo.",
-      "Filtrador; pasa el día enterrado con la boca fuera y nada rara vez.",
-      "Los peces tienen vértebras, cráneo y aletas pares; este animal carece de todo ello.",
-      "Se considera un modelo de cómo pudo ser el antecesor de los vertebrados."
-    ]
-  },
-  {
     "id": "chaetopterus-variopedatus",
     "tipo": "animal",
     "categoria": "Otros invertebrados",

@@ -327,3 +327,23 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
   otros minerales encima), `turba` (la búsqueda no devuelve turba), `klippe` (solo riscos del Harz, no son
   klippes tectónicos), `acantilado-muerto`, `horizonte-del-suelo`, `meteorizacion` y `oncolitos` (manos,
   martillos, flores delante o barra de escala).
+
+## Lote 11 — invertebrados (2026-12-10)
+
+- `branchiostoma-lanceolatum` (Otros invertebrados, B, Asturias): resuelta; entra en
+  `lotes/1001-1100/Otros-invertebrados.json` con **una sola foto** limpia del animal sobre arena
+  (iNaturalist, CC BY). Las demás tomas eran ejemplares en cubeta, sobre papel o con herramienta al lado.
+- `chaetopterus-variopedatus` (Otros invertebrados, B, Galicia): **sigue pendiente**. Las dos únicas fotos
+  con licencia válida de iNaturalist son de noche y no se reconoce el gusano ni el tubo con seguridad; en
+  Commons solo hay grabados antiguos. Queda con ficha y pistas en `lotes/pendientes-foto/Otros-invertebrados.json`.
+- No entran por falta de foto limpia o por duplicado: `xenostrobus-pulex` (especie austral, no cuadra con
+  la cita gallega), `balanus-sp` (es la misma toma que `balanus-balanus`, ya publicada), `zygochlamys-delicatula`
+  (las tres tomas llevan mano o cubeta), `eurynome-aspera` (animal no reconocible), `munida-sarsi` (acuario y
+  manos), `erigone-atra` y `erigone-dentipalpis` (preparaciones de microscopio con barras de escala),
+  `anapagurus-laevis` y `clibanarius-misanthropus` (sin observaciones con licencia válida),
+  `tellina-donacina`/`moerella-donacina` por Commons (manos, valvas sueltas o etiquetas de museo; sí entró con
+  una foto de Commons en arena) y `tubipora-musica` (sin fotos con licencia válida).
+- Quedan cortos Moluscos (4 de 6), Otros artrópodos (3 de 4) y Otros invertebrados (3 de 4, con el anfioxo):
+  el resto de filas C de esos grupos no tenía ninguna foto limpia y segura.
+- Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas
+  de museo, collages o fondos negros de acuario).

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/branchiostoma-lanceolatum-1.webp"],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": ["Anfioxo"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Amphioxiformes",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido que vive enterrado en la arena y deja ver sus segmentos en V.",
+      "Tiene un cordón flexible en lugar de columna y carece de cráneo, mandíbulas y aletas pares."
+    ],
+    "info": [
+      "Cordado de la clase Cephalochordata, familia Branchiostomidae; no es un pez.",
+      "De 4-6 cm, alargado y translúcido, con notocorda y miómeros en forma de V a lo largo del cuerpo.",
+      "Arenas limpias y someras del Atlántico oriental y del Mediterráneo.",
+      "Filtrador; pasa el día enterrado con la boca fuera y nada rara vez.",
+      "Los peces tienen vértebras, cráneo y aletas pares; este animal carece de todo ello.",
+      "Se considera un modelo de cómo pudo ser el antecesor de los vertebrados."
+    ]
+  },
+  {
+    "id": "ascidia-sp",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/ascidia-sp-1.webp", "img/ascidia-sp-2.webp"],
+    "nombre": "Ascidia sp.",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Phlebobranchia",
+    "cientifico": "Ascidia sp.",
+    "pistas": [
+      "Saco gelatinoso con dos aberturas que vive fijo a las rocas y filtra el agua.",
+      "Su larva nada con una cola y un cordón interno, como la de un vertebrado."
+    ],
+    "info": [
+      "Tunicado (ascidia) del género Ascidia, familia Ascidiidae; es un cordado invertebrado.",
+      "Saco translúcido o anaranjado con dos sifones; hasta 10 cm; cubierto por una túnica dura.",
+      "Rocas, cascos y estructuras sumergidas del Atlántico y del Mediterráneo.",
+      "Filtradora; aspira agua por el sifón oral y la expulsa por el atrial; es hermafrodita.",
+      "Clavelina forma colonias de zooides unidos; Ascidia es solitaria.",
+      "Su larva nadadora tiene notocorda y cola: es un cordado, pariente lejano de los vertebrados."
+    ]
+  },
+  {
+    "id": "cerianthus-sp",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": ["img/cerianthus-sp-1.webp", "img/cerianthus-sp-2.webp"],
+    "nombre": "Cerianthus sp.",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Ceriantharia",
+    "cientifico": "Cerianthus sp.",
+    "pistas": [
+      "Vive en un tubo blando de pergamino enterrado en la arena, con dos círculos de tentáculos.",
+      "Al tocarla se retrae al instante dentro de su funda; caza plancton de noche."
+    ],
+    "info": [
+      "Anémona de tubo del género Cerianthus, orden Ceriantharia; no forma colonias.",
+      "Corona de tentáculos largos y finos en dos círculos; vive en un tubo de pergamino que ella misma segrega.",
+      "Arenas y fangos desde la orilla hasta el submareal del Atlántico y del Mediterráneo.",
+      "Se retrae al menor roce; captura plancton y pequeños animales con los tentáculos.",
+      "Las anémonas verdaderas (Actiniaria) no construyen tubo y tienen la columna desnuda.",
+      "El tubo está hecho de mucus y seda; el animal puede reconstruirlo si se rompe."
+    ]
+  }
+]

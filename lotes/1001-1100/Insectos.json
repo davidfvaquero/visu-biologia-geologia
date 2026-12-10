@@ -1,0 +1,288 @@
+[
+  {
+    "id": "coccinula-quatuordecimpustulata",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/coccinula-quatuordecimpustulata-1.webp", "img/coccinula-quatuordecimpustulata-2.webp"],
+    "nombre": "Coccinula quatuordecimpustulata",
+    "alternativas": ["Mariquita de catorce puntos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Coccinula quatuordecimpustulata",
+    "pistas": [
+      "Escarabajo ovalado de élitros oscuros con manchas amarillentas; se alimenta de pulgones.",
+      "Su dibujo recuerda a un dominó: fondo negro con lunares pálidos alineados sobre las alas."
+    ],
+    "info": [
+      "Escarabajo (coleóptero) de la familia Coccinellidae; una mariquita de catorce manchas.",
+      "Mide 3-4 mm; élitros negros con catorce manchas amarillentas y borde claro; cuerpo ovalado y convexo.",
+      "Herbazales secos, matorrales y bordes de camino de Europa y Asia templadas.",
+      "Adultos y larvas comen pulgones; pasa el invierno en la hojarasca y los tallos secos.",
+      "Otras mariquitas tienen manchas rojas sobre negro; esta es pardo-amarilla con catorce manchas.",
+      "Como el resto de coccinélidos, es un aliado del agricultor contra los pulgones."
+    ]
+  },
+  {
+    "id": "erynnis-tages",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/erynnis-tages-1.webp", "img/erynnis-tages-2.webp"],
+    "nombre": "Erynnis tages",
+    "alternativas": ["Saltarina oscura"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Erynnis tages",
+    "pistas": [
+      "Mariposa pequeña y pardusca que vuela rápida y se posa con las alas abiertas y planas.",
+      "Sus orugas comen loto y corona de rey en praderas secas."
+    ],
+    "info": [
+      "Mariposa diurna (lepidóptero) de la familia Hesperiidae; su vuelo rápido la delata.",
+      "Alas de 12-14 mm, pardo-grisáceas con manchas claras difusas; en reposo las mantiene extendidas y planas.",
+      "Praderas, taludes y claros con loto (Lotus) en Europa y Asia templadas.",
+      "Una o dos generaciones entre abril y agosto; la oruga vive en Lotus corniculatus; inverna como crisálida.",
+      "Otras saltarinas tienen manchas blancas nítidas o marcas plateadas; esta es pardusca y apagada.",
+      "Es una de las pocas mariposas diurnas que se posa con las alas abiertas y aplastadas."
+    ]
+  },
+  {
+    "id": "pyrgus-malvae",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/pyrgus-malvae-1.webp", "img/pyrgus-malvae-2.webp"],
+    "nombre": "Pyrgus malvae",
+    "alternativas": ["Ajedrezada menor"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pyrgus malvae",
+    "pistas": [
+      "Mariposa pequeña y oscura, con manchas blancas que forman un tablero sobre las alas.",
+      "Vuela bajo entre la hierba y sus orugas se crían en potencialas y fresas silvestres."
+    ],
+    "info": [
+      "Mariposa diurna de la familia Hesperiidae, dentro del grupo de las ajedrezadas.",
+      "Alas de 11-13 mm, pardo-negruzcas con manchas blancas ajedrezadas y flecos blancos y negros.",
+      "Herbazales, claros y bordes de bosque de Europa y Asia templadas.",
+      "Vuela en abril-junio; la oruga se cría sobre rosáceas (Potentilla, Fragaria, Rubus); inverna como crisálida.",
+      "Pyrgus armoricanus y P. alveus son casi iguales; se separan por el dibujo del reverso y los genitales.",
+      "En varios países europeos está en regresión por la pérdida de pastizales."
+    ]
+  },
+  {
+    "id": "thymelicus-lineola",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/thymelicus-lineola-1.webp", "img/thymelicus-lineola-2.webp"],
+    "nombre": "Thymelicus lineola",
+    "alternativas": ["Dorada línea"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Thymelicus lineola",
+    "pistas": [
+      "Mariposa anaranjada y pequeña; en reposo pliega las alas y parece un trozo de paja.",
+      "Mira el extremo de sus antenas: oscuro, y las alas con el borde liso y sin dibujos."
+    ],
+    "info": [
+      "Mariposa diurna de la familia Hesperiidae; una de las llamadas doradas.",
+      "Alas de 12-14 mm, anaranjado-doradas; la punta de las antenas es negra, clave frente a T. sylvestris.",
+      "Praderas y herbazales altos de Europa y Asia; introducida en Norteamérica.",
+      "Una generación en junio-agosto; orugas en gramíneas (Dactylis, Phleum); pasa el invierno como huevo.",
+      "Thymelicus sylvestris tiene el extremo de las antenas pardo-anaranjado, no negro.",
+      "Se ha expandido con las semillas de gramíneas transportadas por el hombre."
+    ]
+  },
+  {
+    "id": "camponotus-herculeanus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/camponotus-herculeanus-1.webp", "img/camponotus-herculeanus-2.webp"],
+    "nombre": "Camponotus herculeanus",
+    "alternativas": ["Hormiga carpintera"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Camponotus herculeanus",
+    "pistas": [
+      "Insecto social de cuerpo grande y oscuro que anida en troncos y tocones muertos.",
+      "Sus obreras miden más de un centímetro y tienen el tórax y las patas rojizos."
+    ],
+    "info": [
+      "Himenóptero de la familia Formicidae (Formicinae); una de las mayores hormigas de Europa.",
+      "Obreras de 6-12 mm, negras con tórax y patas rojizos; cabeza grande y mandíbulas fuertes.",
+      "Bosques de coníferas y montañas; nidos en troncos y tocones muertos.",
+      "Colonias de miles de obreras; la reina funda sola; se alimenta de melaza de pulgones e insectos.",
+      "Camponotus ligniperda es casi idéntica; se separa por detalles del clípeo y la pubescencia.",
+      "Excava galerías en madera muerta sin dañar árboles sanos; indica bosque maduro."
+    ]
+  },
+  {
+    "id": "apamea-monoglypha",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/apamea-monoglypha-1.webp", "img/apamea-monoglypha-2.webp"],
+    "nombre": "Apamea monoglypha",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Apamea monoglypha",
+    "pistas": [
+      "Polilla grande, parda y rayada, que acude a la luz de las ventanas en verano.",
+      "En cada ala lleva una marca oscura que recuerda a una letra equis."
+    ],
+    "info": [
+      "Polilla (lepidóptero) de la familia Noctuidae.",
+      "Envergadura 38-52 mm; alas pardas con estrías claras y una mancha oscura en forma de W.",
+      "Praderas, bordes de camino y jardines de Europa y Asia.",
+      "Vuela de junio a septiembre, de noche y atraída por la luz; orugas en raíces de gramíneas.",
+      "Otras Apamea son más pequeñas y sin la marca oscura en W tan marcada.",
+      "Es una de las polillas nocturnas más comunes en Europa."
+    ]
+  },
+  {
+    "id": "orthosia-gothica",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/orthosia-gothica-1.webp", "img/orthosia-gothica-2.webp"],
+    "nombre": "Orthosia gothica",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Orthosia gothica",
+    "pistas": [
+      "Polilla grisácea de primavera, con una mancha oscura en forma de letra hebrea.",
+      "Sus orugas comen hojas de árboles y arbustos; el adulto se esconde de día."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura 35-40 mm; alas gris-pardas con una mancha oscura en forma de letra hebrea.",
+      "Bosques, setos y jardines de Europa; común en primavera.",
+      "Vuela de marzo a mayo; orugas polífagas en árboles, arbustos y herbáceas.",
+      "Orthosia incerta y O. munda carecen de esa mancha tan marcada.",
+      "Su nombre inglés alude a la mancha que recuerda una letra hebrea."
+    ]
+  },
+  {
+    "id": "xestia-xanthographa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/xestia-xanthographa-1.webp", "img/xestia-xanthographa-2.webp"],
+    "nombre": "Xestia xanthographa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Xestia xanthographa",
+    "pistas": [
+      "Polilla parda de final del verano, con manchas claras cuadradas en las alas.",
+      "Vuela de noche y se posa en muros y flores; sus orugas viven entre la hierba."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura 32-42 mm; alas pardas con manchas claras cuadradas y una fina línea oscura.",
+      "Pastizales, dunas y jardines de Europa.",
+      "Vuela en agosto-septiembre; orugas en gramíneas y herbáceas bajas.",
+      "Xestia c-nigrum lleva una marca en forma de C; esta, manchas cuadradas.",
+      "Muy atraída por las flores y por la luz artificial."
+    ]
+  },
+  {
+    "id": "noctua-comes",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/noctua-comes-1.webp", "img/noctua-comes-2.webp"],
+    "nombre": "Noctua comes",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Noctua comes",
+    "pistas": [
+      "Polilla parda con una banda oscura; al volar descubre unas alas posteriores amarillas.",
+      "Sus orugas salen de noche y roen hojas de muchas plantas distintas."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura 38-48 mm; alas anteriores pardas con banda oscura; posteriores amarillo-anaranjadas con banda negra.",
+      "Herbazales, huertos y jardines de Europa y del norte de África.",
+      "Vuela de junio a octubre; orugas polífagas; pasa el invierno como oruga.",
+      "Noctua pronuba es mayor y tiene las alas posteriores amarillas más pálidas.",
+      "Al posarse muestra un destello amarillo que despista a los depredadores."
+    ]
+  },
+  {
+    "id": "cupido-argiades",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/cupido-argiades-1.webp", "img/cupido-argiades-2.webp"],
+    "nombre": "Cupido argiades",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Cupido argiades",
+    "pistas": [
+      "Mariposa pequeña, azulada en el macho y parda en la hembra, con una raya oscura.",
+      "En las alas de atrás lleva una cola diminuta y unos puntos negros con borde naranja."
+    ],
+    "info": [
+      "Mariposa diurna de la familia Lycaenidae.",
+      "Alas de 12-14 mm; macho azul-violáceo, hembra parda; pequeña cola en las alas posteriores.",
+      "Praderas húmedas y bordes de bosque de Europa y Asia.",
+      "Dos o tres generaciones de abril a septiembre; orugas en leguminosas (Trifolium, Lotus).",
+      "Cupido minimus no tiene cola; otras azules con cola son mayores.",
+      "Las orugas se asocian con hormigas, que las protegen."
+    ]
+  },
+  {
+    "id": "arethusana-arethusana",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/arethusana-arethusana-1.webp", "img/arethusana-arethusana-2.webp"],
+    "nombre": "Arethusana arethusana",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Arethusana arethusana",
+    "pistas": [
+      "Mariposa parda de alas anchas con ocelos negros y anillo claro, típica de pastos secos.",
+      "Vuela a finales del verano entre tomillos y gramíneas de montaña."
+    ],
+    "info": [
+      "Mariposa diurna de la familia Nymphalidae, subfamilia Satyrinae.",
+      "Alas de 22-25 mm; pardas con ocelos negros de anillo claro y una banda clara en el reverso.",
+      "Pastizales secos y pedregosos de montaña del sur y el centro de Europa.",
+      "Una generación en julio-agosto; orugas en gramíneas; inverna la oruga.",
+      "Las Hipparchia tienen ocelos mayores y otra forma de ala; esta carece de androconias.",
+      "Es un endemismo europeo, limitado al suroeste y el centro del continente."
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "conchoderma-virgatum",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/conchoderma-virgatum-1.webp", "img/conchoderma-virgatum-2.webp"],
+    "nombre": "Conchoderma virgatum",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Maxillopoda",
+    "orden": "Lepadiformes",
+    "cientifico": "Conchoderma virgatum",
+    "pistas": [
+      "Crustáceo blanquecino con pedúnculo que se pega a ballenas, tortugas y cascos de barco.",
+      "Filtra el agua con cirros plumosos; suele formar racimos de varios individuos juntos."
+    ],
+    "info": [
+      "Crustáceo cirrípedo de la familia Lepadidae, emparentado con los percebes.",
+      "Cuerpo blanco-rosado con dos placas y cinco pares de cirros; se fija por un pedúnculo al hospedador.",
+      "Sobre ballenas, tortugas, tiburones, barcos y objetos flotantes de todos los océanos.",
+      "Filtra plancton con los cirros; es hermafrodita y forma racimos de varios individuos.",
+      "Lepas anatifera tiene cinco placas lisas; esta es menor y rugosa, con solo dos.",
+      "Es un epibionte: vive encima de otros animales sin alimentarse de ellos."
+    ]
+  },
+  {
+    "id": "diogenes-pugilator",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/diogenes-pugilator-1.webp", "img/diogenes-pugilator-2.webp"],
+    "nombre": "Diogenes pugilator",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Diogenes pugilator",
+    "pistas": [
+      "Crustáceo pequeño de cuerpo blando que se protege dentro de una concha vacía.",
+      "Cuando crece busca una casa mayor; come restos y pequeños animales en la arena."
+    ],
+    "info": [
+      "Cangrejo ermitaño de la familia Diogenidae.",
+      "Cuerpo blando protegido en una concha de gasterópodo; pinzas y patas con mechones de pelos.",
+      "Arenas y fondos someros del Atlántico oriental y del Mediterráneo.",
+      "Cambia de concha al crecer; come detritos y pequeños invertebrados.",
+      "Pagurus tiene la pinza derecha mayor y el cuerpo más ancho; este es más pequeño y pálido.",
+      "Las conchas vacías son un recurso escaso por el que compiten varios ermitaños."
+    ]
+  },
+  {
+    "id": "linyphia-triangularis",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/linyphia-triangularis-1.webp", "img/linyphia-triangularis-2.webp"],
+    "nombre": "Linyphia triangularis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Linyphia triangularis",
+    "pistas": [
+      "Araña de patas largas y abdomen con dibujo oscuro en forma de hoja, colgada boca abajo.",
+      "Teje una tela horizontal en forma de sábana entre la vegetación baja."
+    ],
+    "info": [
+      "Araña de la familia Linyphiidae, las tejedoras de telas en sábana.",
+      "Hembra de 5-7 mm; abdomen con dibujo oscuro en forma de hoja; patas largas y finas.",
+      "Herbazales, setos y bordes de bosque de Europa.",
+      "Teje una tela horizontal en forma de sábana bajo la vegetación y cuelga boca abajo.",
+      "Neriene y Microlinyphia tienen dibujos distintos; otras arañas hacen telas orbiculares.",
+      "El macho vive en la periferia de la tela y corteja agitando la seda."
+    ]
+  }
+]
