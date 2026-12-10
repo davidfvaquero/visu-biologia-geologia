@@ -1,0 +1,124 @@
+[
+  {
+    "id": "agaricus-campestris",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/agaricus-campestris-1.webp",
+      "img/agaricus-campestris-2.webp",
+      "img/agaricus-campestris-3.webp"
+    ],
+    "nombre": "Agaricus campestris",
+    "alternativas": [
+      "Champiñón"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Agaricaceae",
+    "cientifico": "Agaricus campestris",
+    "pistas": [
+      "Seta de prado con sombrero blanco, láminas que pasan de rosadas a pardas y pie con anillo frágil.",
+      "Saprófita; su micelio forma corros circulares en la hierba."
+    ],
+    "info": [
+      "Hongo basidiomiceto, familia Agaricaceae, la de los champiñones.",
+      "Sombrero blanco de 3 a 10 cm; láminas primero rosadas y luego pardas; pie blanco con anillo fino y frágil.",
+      "Prados, dehesas y pastos; Europa y Norteamérica, común en la Península en otoño y primavera.",
+      "Saprófito: vive sobre materia orgánica del suelo y su micelio forma corros de brujas en la hierba.",
+      "Amanita phalloides tiene anillo amplio, volva en la base y láminas blancas, nunca rosadas.",
+      "Comestible apreciado, pero hay que distinguirlo bien de las amanitas mortales."
+    ]
+  },
+  {
+    "id": "parmelia-sulcata",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/parmelia-sulcata-1.webp",
+      "img/parmelia-sulcata-2.webp",
+      "img/parmelia-sulcata-3.webp"
+    ],
+    "nombre": "Parmelia sulcata",
+    "alternativas": [
+      "Parmelia"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Parmeliaceae",
+    "cientifico": "Parmelia sulcata",
+    "pistas": [
+      "Liquen folioso gris verdoso pegado a la corteza, con lóbulos y fisuras de las que sale polvo harinoso.",
+      "Muy común en troncos y ramas de árboles; desaparece de las ciudades muy contaminadas."
+    ],
+    "info": [
+      "Liquen folioso formado por un hongo ascomicete y un alga verde, familia Parmeliaceae.",
+      "Talo gris verdoso pegado a la corteza, con lóbulos ramificados y fisuras donde se forman soredios.",
+      "Cortezas de árboles y arbustos, a veces rocas; muy común en la Europa templada.",
+      "Se reproduce por soredios, que la lluvia y el viento dispersan.",
+      "Parmelia saxatilis crece sobre roca y tiene isidios; esta es más lisa y vive en árboles.",
+      "Bioindicador de contaminación: falta en el centro de las ciudades."
+    ]
+  },
+  {
+    "id": "geastrum-triplex",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/geastrum-triplex-1.webp",
+      "img/geastrum-triplex-2.webp",
+      "img/geastrum-triplex-3.webp"
+    ],
+    "nombre": "Geastrum triplex",
+    "alternativas": [
+      "Estrella de tierra",
+      "Geastro de collar"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Geastraceae",
+    "cientifico": "Geastrum triplex",
+    "pistas": [
+      "Hongo con la capa externa abierta en puntas y una bola central con un poro por el que salen esporas.",
+      "Vive en la hojarasca de bosques; las esporas salen al golpear las gotas de lluvia."
+    ],
+    "info": [
+      "Hongo basidiomiceto, familia Geastraceae, las llamadas estrellas de tierra.",
+      "La capa externa carnosa se abre en 5 a 8 puntas y deja en el centro una bola con poro; suele quedar un collar.",
+      "Hojarasca y humus de bosques de planifolios; en la Península en bosques húmedos.",
+      "Saprófito; las esporas salen por el poro cuando las gotas de lluvia golpean la bola.",
+      "Geastrum fimbriatum no tiene collar y su poro es rasgado; este muestra un anillo alrededor de la bola.",
+      "No comestible, de carne dura y correosa; es un hongo muy llamativo para el visu."
+    ]
+  },
+  {
+    "id": "cladonia-rangiferina",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/cladonia-rangiferina-1.webp",
+      "img/cladonia-rangiferina-2.webp",
+      "img/cladonia-rangiferina-3.webp"
+    ],
+    "nombre": "Cladonia rangiferina",
+    "alternativas": [
+      "Liquen de reno",
+      "Musgo de reno"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Cladoniaceae",
+    "cientifico": "Cladonia rangiferina",
+    "pistas": [
+      "Costra blanquecina muy ramificada, como un arbustito de ramillas finas y sin copas.",
+      "Forma alfombras en brezales, pinares y suelos pobres; en el norte sirve de alimento al ganado."
+    ],
+    "info": [
+      "Liquen fruticuloso formado por un hongo ascomicete y un alga verde, familia Cladoniaceae.",
+      "Talo gris blanquecino, muy ramificado, con ramillas finas y sin hojas ni copas.",
+      "Suelos pobres y ácidos: brezales, pinares y tundra; en la Península en montañas frescas.",
+      "Crece despacio y forma extensas alfombras; se reproduce por fragmentos y esporas.",
+      "Cladonia pyxidata tiene copas y C. foliacea escamas verdes; este es un arbustito blanquecino sin copas.",
+      "Alimento del reno en el norte; bioindicador sensible al pastoreo y a la contaminación."
+    ]
+  }
+]

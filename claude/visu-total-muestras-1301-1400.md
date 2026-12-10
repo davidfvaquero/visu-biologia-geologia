@@ -168,3 +168,46 @@ ambiente y modo `recorte` (conservan el fondo natural, no se recorta el sujeto).
   de 90 KB al reducirlas (se cambiaron por otra observación).
 - Las fotos están a ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
   `python3 herramientas/validar_lote.py 1301-1400` da «RESULTADO: lote correcto».
+
+
+## Lote 14 · Plantas, hongos y líquenes (t_ce3bedca, deepseek)
+
+**18 muestras y 45 fotos** en `lotes/1301-1400/`: Plantas 14, Hongos y líquenes 4.
+
+| id | Grupo | Prioridad | Fotos | Origen de la foto |
+| --- | --- | --- | --- | --- |
+| asterionella-formosa | Plantas | B | 1 | Commons: Lino M (CC BY-SA 2.0), micrografía sin rótulos |
+| spirogyra-sp | Plantas | C | 2 | Commons: Spicywalnut (dominio público) + J. Reischig (CC BY-SA 3.0) |
+| salvia-officinalis | Plantas | C | 3 | Commons: Flocci Nivis ×2 (CC BY 4.0) + Dandarmkd (CC BY-SA 4.0) |
+| sedum-acre | Plantas | C | 3 | Commons: T. Bresson (CC BY 3.0) + M. Langeveld ×2 (CC BY-SA 4.0) |
+| phlomis-purpurea | Plantas | C | 3 | Commons: K. Ziarnek ×3 (CC BY-SA 4.0) |
+| calamintha-nepeta | Plantas | C | 3 | Commons: A. Abair ×2 (CC BY 4.0) + A. Kwiecień (CC BY-SA 4.0) |
+| micromeria-graeca | Plantas | C | 3 | Commons: K. Ziarnek ×3 (CC BY-SA 4.0) |
+| pellia-epiphylla | Plantas | C | 2 | Commons: S. Marley (CC BY 4.0) + B. Haynold (CC BY-SA 3.0) |
+| metzgeria-furcata | Plantas | C | 2 | Commons: C. Berg ×2 (CC BY 4.0) |
+| porella-platyphylla | Plantas | C | 3 | Commons: HermannSchachner ×3 (CC0) |
+| reboulia-hemisphaerica | Plantas | C | 2 | Commons: HermannSchachner ×2 (CC0) |
+| frullania-dilatata | Plantas | C | 2 | Commons: Loup-Anne ×2 (CC BY 4.0) |
+| equisetum-fluviatile | Plantas | C | 2 | Commons: M. Lavin (CC BY-SA 2.0) + M. Langeveld (CC BY-SA 4.0) |
+| laminaria-hyperborea | Plantas | C | 2 | Commons: Voctir ×2 (CC BY-SA 4.0) |
+| agaricus-campestris | Hongos y líquenes | C | 3 | Commons: A. Rockefeller (CC BY-SA 4.0) + ahaislip (CC0) + Richard (CC BY-SA 3.0) |
+| parmelia-sulcata | Hongos y líquenes | C | 3 | Commons: marina_sad (CC BY 4.0) + Alexis (CC BY 4.0) + M. Langeveld (CC BY-SA 4.0) |
+| geastrum-triplex | Hongos y líquenes | C | 3 | Commons: JJ Harrison (CC BY-SA 4.0) + Strobilomyces (CC BY-SA 3.0) + S. J. McWilliam (CC BY 4.0) |
+| cladonia-rangiferina | Hongos y líquenes | C | 3 | Commons: P. Morris (CC BY-SA 2.0) + jensu ×2 (CC0) |
+
+- **Punto de partida:** los dos fragmentos de `lotes/pendientes-foto/` de estos grupos estaban vacíos.
+  Las filas B libres de Plantas eran tres, todas de microalgas; de ellas solo **Asterionella formosa**
+  dio foto limpia. Las filas B y C de Hongos estaban agotadas: el grupo ya tenía 52 muestras publicadas
+  (objetivo del encargo, 50). Detalle de las filas descartadas en `claude/pendientes-foto.md`.
+- **Hongos y líquenes (4):** al no quedar filas libres, se completaron con cuatro taxones C del grupo que
+  faltaban en el deck: *Agaricus campestris*, *Parmelia sulcata*, *Geastrum triplex* y
+  *Cladonia rangiferina*. Los cuatro tienen ficha de 6 líneas con datos de fuentes micológicas generales
+  y fotos de Commons con autor y licencia comprobados.
+- **Fotos descartadas en este bloque** (borradas): una toma de *Equisetum fluviatile* con fondo verde de
+  estudio (no es su ambiente), una lámina de *Alaria esculenta* (solo herbario y litografías), las
+  micrografías con barra de escala de *Asterionella*, *Spirogyra* y *Nitella* cuando el rótulo no se podía
+  recortar, y las fotos de *Laminaria* con buzo o con cortes de estipe.
+- **Sin fotos dudosas:** ninguna pasó a `img/dudosas/`; las descartadas eran claramente malas o de la
+  especie equivocada (*Petrosedum rupestre* en vez de *Sedum reflexum*, por eso esa fila no entra).
+- Las fotos están a ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
+  `python3 herramientas/validar_lote.py 1301-1400` no marca ninguna de estas 18 muestras.

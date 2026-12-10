@@ -596,3 +596,31 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   *Timon lepidus*, ya publicado como `timon-lepidus`) y `meles-meles` (solo huellas, excrementos o un
   ejemplar atropellado). Se sustituyen por `zamenis-longissimus` y `oryctolagus-cuniculus`.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.
+
+
+## Lote 14 — Plantas y hongos: filas revisadas que no entran (2026-12-10, t_ce3bedca)
+
+Los fragmentos `lotes/pendientes-foto/Plantas.json` y `Hongos.json` estaban **vacíos**: no había
+fichas heredadas de estos dos grupos. Se recorrieron las filas B y C libres de `claude/visu-total-lista.md`.
+
+| Fila de la lista | Grupo | Prioridad | Motivo |
+|---|---|---|---|
+| lingulodinium-polyedra | Plantas | B | en Commons solo hay paisajes de bioluminiscencia (mar y olas): el organismo no se reconoce |
+| oscillatoria-limosa | Plantas | B | sin micrografías limpias (solo vistas de conjunto o con barras y rótulos) |
+| equisetum-ramosissimum | Plantas | C | solo cortes de tallo con barras de escala 3–10 mm y una foto de hábitat con obra y ladrillos de fondo |
+| nitella-flexilis | Plantas | C | todas las fotos llevan barra de escala con texto dentro del encuadre |
+| chara-globularis | Plantas | C | sin imágenes utilizables en Commons |
+| isoetes-histrix / setacea / velata | Plantas | C | sin imágenes utilizables en Commons |
+| drosera-rotudifolia | Plantas | B | errata de *Drosera rotundifolia*, ya publicada (`drosera-rotundifolia`) |
+| gramínea: bromus | Plantas | B | es *Bromus sterilis*, ya publicada (`bromus-sterilis`) |
+| vaccinum-mytilus | Plantas | B | errata de *Vaccinium myrtillus*, ya publicada (`vaccinium-myrtillus`) |
+| jacinto-de | Plantas | B | «Jacinto de Compostela» es una variedad de cuarzo, no una planta |
+| caloplaca | Hongos y líquenes | B | fila a nivel de género; ya está *Caloplaca marina* |
+| emandinea-punctata | Hongos y líquenes | B | errata de *Amandinea punctata*, ya publicada (`amandinea-punctata`) |
+| garantiana-sp. | Hongos y líquenes | B | nombre no identificable (no corresponde a ningún taxón) |
+| ramalina-delicata | Hongos y líquenes | B | especie no confirmada en las fuentes consultadas; no se usa para no arriesgar el nombre |
+
+Nota: las filas B y C de **Hongos y líquenes** estaban agotadas (el grupo ya tenía 52 muestras
+publicadas frente a las 50 del encargo). Las cuatro de este lote se completaron con taxones C
+equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia sulcata*,
+*Geastrum triplex* y *Cladonia rangiferina*.

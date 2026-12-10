@@ -1,0 +1,424 @@
+[
+  {
+    "id": "asterionella-formosa",
+    "tipo": "planta",
+    "imagenes": [
+      "img/asterionella-formosa-1.webp"
+    ],
+    "nombre": "Asterionella formosa",
+    "alternativas": [
+      "Diatomea"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Castilla y León"
+    ],
+    "reino": "Chromista",
+    "grupo": "Diatomeas",
+    "orden": "Fragilariaceae",
+    "cientifico": "Asterionella formosa",
+    "pistas": [
+      "Al microscopio: varias células alargadas unidas por un extremo, como los radios de una estrella.",
+      "Flota en el plancton de lagos y embalses; su envuelta es de sílice y deja restos fósiles."
+    ],
+    "info": [
+      "Diatomea: alga unicelular con envuelta de sílice, familia Fragilariaceae.",
+      "Células alargadas unidas por un extremo en colonias estrelladas de 4 a 8; la envuelta muestra estrías finas.",
+      "Plancton de aguas dulces, sobre todo lagos y embalses templados; distribución cosmopolita.",
+      "Fotosintética; se divide por bipartición y forma auxosporas para renovar el tamaño celular.",
+      "Tabellaria forma cadenas en zigzag y Fragilaria, cadenas lineales; aquí la colonia es una estrella regular.",
+      "Bioindicador de aguas ricas en nutrientes; sus floraciones enturbian el agua y alimentan al zooplancton."
+    ]
+  },
+  {
+    "id": "spirogyra-sp",
+    "tipo": "planta",
+    "imagenes": [
+      "img/spirogyra-sp-1.webp",
+      "img/spirogyra-sp-2.webp"
+    ],
+    "nombre": "Spirogyra sp.",
+    "alternativas": [
+      "Espirogira",
+      "Alga espiral"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Clorofitas",
+    "orden": "Zygnemataceae",
+    "cientifico": "Spirogyra sp.",
+    "pistas": [
+      "Filamentos verdes sin ramificar vistos al microscopio; dentro, una cinta verde arrollada en hélice.",
+      "En charcas quietas forma masas viscosas; al conjugarse, las células se llenan de esporas ovaladas."
+    ],
+    "info": [
+      "Alga verde filamentosa, familia Zygnemataceae.",
+      "Filamentos no ramificados de células cilíndricas, cada una con una cinta de cloroplasto en hélice.",
+      "Aguas dulces quietas y ricas en nutrientes: charcas, acequias y remansos; cosmopolita.",
+      "Se multiplica por fragmentación y por conjugación: dos filamentos unen células y forman cigosporas.",
+      "Zygnema tiene dos cloroplastos estrellados y Mougeotia una placa plana; en este la cinta va en espiral.",
+      "Clásica en prácticas de botánica; en primavera forma masas verdes flotantes en las orillas."
+    ]
+  },
+  {
+    "id": "salvia-officinalis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/salvia-officinalis-1.webp",
+      "img/salvia-officinalis-2.webp",
+      "img/salvia-officinalis-3.webp"
+    ],
+    "nombre": "Salvia officinalis",
+    "alternativas": [
+      "Salvia común",
+      "Salvia de jardín"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Salvia officinalis",
+    "pistas": [
+      "Mata perenne de hojas grisáceas y aterciopeladas; flores azuladas en espiga al final del tallo.",
+      "Aromática de huerto y de monte seco mediterráneo; sus hojas se usan como condimento."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia del romero y el tomillo.",
+      "Hojas opuestas, oblongas y grisáceas por los pelos; flores azul-violáceas en espiga terminal.",
+      "Matorrales y laderas secas del Mediterráneo; en España en el este y Baleares, y cultivada en huertos.",
+      "Perenne; florece en primavera y verano; sus aceites esenciales atraen abejas y repelen herbívoros.",
+      "Otras salvias tienen flores rojas o amarillas; esta destaca por hojas grisáceas y flores azuladas.",
+      "Aromática y medicinal: condimento, infusiones y aceite esencial."
+    ]
+  },
+  {
+    "id": "sedum-acre",
+    "tipo": "planta",
+    "imagenes": [
+      "img/sedum-acre-1.webp",
+      "img/sedum-acre-2.webp",
+      "img/sedum-acre-3.webp"
+    ],
+    "nombre": "Sedum acre",
+    "alternativas": [
+      "Pampajarito",
+      "Uvas de gato"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Sedum acre",
+    "pistas": [
+      "Planta crasa rastrera de hojas diminutas y carnosas; flores amarillas de cinco pétalos.",
+      "Tapiza muros, tejados y suelos secos; al morderla, la hoja sabe muy picante."
+    ],
+    "info": [
+      "Crasuláceas (Crassulaceae), las plantas crasas de hoja carnosa.",
+      "Tallos rastreros; hojas pequeñas, carnosas e imbricadas, de sabor picante; flores amarillas de cinco pétalos.",
+      "Rocas, muros y suelos secos; Europa templada, frecuente en el norte y el este de la Península.",
+      "Perenne; almacena agua en las hojas y florece en primavera y verano en manchas amarillas densas.",
+      "Sedum album tiene flores blancas y hojas redondeadas; Sedum reflexum, hojas azuladas en roseta.",
+      "Tóxica si se toma en cantidad; antes se usaba como vomitivo y para callos."
+    ]
+  },
+  {
+    "id": "phlomis-purpurea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/phlomis-purpurea-1.webp",
+      "img/phlomis-purpurea-2.webp",
+      "img/phlomis-purpurea-3.webp"
+    ],
+    "nombre": "Phlomis purpurea",
+    "alternativas": [
+      "Matagallo morado",
+      "Salvia morada"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Phlomis purpurea",
+    "pistas": [
+      "Arbusto de hojas blanquecinas y aterciopeladas; flores rosadas en pisos separados a lo largo del tallo.",
+      "Matorral seco y calizo del sur peninsular; sus pisos florales dejan ver el tallo entre ellos."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), el género de las matas con flores en pisos.",
+      "Arbusto con hojas opuestas, blanquecinas y afieltradas; flores rosadas o púrpuras en verticilos separados.",
+      "Matorrales secos y calizos del sur de la Península (Andalucía, Murcia) y del norte de África.",
+      "Perenne y aromática; florece en primavera y sus verticilos separados dejan el tallo a la vista.",
+      "Phlomis lychnitis tiene las flores amarillas y es más pequeña; esta las tiene rosadas.",
+      "Se usa en jardinería de bajo riego y es planta melífera."
+    ]
+  },
+  {
+    "id": "calamintha-nepeta",
+    "tipo": "planta",
+    "imagenes": [
+      "img/calamintha-nepeta-1.webp",
+      "img/calamintha-nepeta-2.webp",
+      "img/calamintha-nepeta-3.webp"
+    ],
+    "nombre": "Clinopodium nepeta",
+    "alternativas": [
+      "Calamintha nepeta",
+      "Calaminta"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Clinopodium nepeta",
+    "pistas": [
+      "Mata olorosa de hojas ovadas y dentadas con flores lilas menudas a lo largo de los tallos.",
+      "Crece en ribazos y matorrales mediterráneos; se ha usado como condimento e infusión."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), pariente del orégano y la menta.",
+      "Hierba perenne con hojas ovadas y dentadas; flores lilas pequeñas en cimas a lo largo del tallo.",
+      "Herbazales, ribazos y matorrales del sur de Europa y el Mediterráneo; frecuente en la Península.",
+      "Florece de primavera a otoño; muy aromática, atrae abejas y otros polinizadores.",
+      "La ajedrea tiene flores mayores y hojas más estrechas; aquí el cáliz es casi cilíndrico y la corola menuda.",
+      "Aromática usada como condimento e infusión; su aceite esencial es rico en pulegona."
+    ]
+  },
+  {
+    "id": "micromeria-graeca",
+    "tipo": "planta",
+    "imagenes": [
+      "img/micromeria-graeca-1.webp",
+      "img/micromeria-graeca-2.webp",
+      "img/micromeria-graeca-3.webp"
+    ],
+    "nombre": "Micromeria graeca",
+    "alternativas": [
+      "Tomillo griego",
+      "Hierba de las piedras"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Micromeria graeca",
+    "pistas": [
+      "Mata leñosa y ramosa de hojas lineares diminutas; flores rosadas en pisos apretados.",
+      "Vive en roquedos y matorrales secos mediterráneos y huele fuertemente a serpillo."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), matas aromáticas de hojas diminutas.",
+      "Mata leñosa y ramosa con hojas lineares de menos de un centímetro y flores rosadas en verticilos.",
+      "Roquedos y matorrales secos del Mediterráneo; en España sobre todo en el este, el sur y Baleares.",
+      "Perenne; florece en primavera y verano y resiste muy bien la sequía.",
+      "Otras especies del género tienen hojas más anchas o pelosas; el serpillo tiene el cáliz distinto.",
+      "Muy aromática, de olor parecido al serpillo; se ha usado en infusiones populares."
+    ]
+  },
+  {
+    "id": "pellia-epiphylla",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pellia-epiphylla-1.webp",
+      "img/pellia-epiphylla-2.webp"
+    ],
+    "nombre": "Pellia epiphylla",
+    "alternativas": [
+      "Hepática lisa"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Pelliaceae",
+    "cientifico": "Pellia epiphylla",
+    "pistas": [
+      "Talo verde plano y lobulado, sin nervio central ni poros, pegado a suelos muy húmedos.",
+      "Briofito de taludes y orillas sombrías; su cápsula esférica sale sobre un pedúnculo blanco."
+    ],
+    "info": [
+      "Hepática talosa (briofito), familia Pelliaceae.",
+      "Talo verde, plano, lobulado y sin nervio central; la cápsula esférica se alza sobre un pedúnculo blanco.",
+      "Taludes húmedos, orillas de arroyos y suelos sombreados y ácidos; frecuente en el norte de la Península.",
+      "Necesita humedad constante; el esporofito madura en primavera y la cápsula se abre en cuatro valvas.",
+      "Marchantia tiene poros y umbrelas y Conocephalum dibujo en piel de serpiente; este talo es liso y sin nervio.",
+      "Indicadora de suelos húmedos y poco alterados."
+    ]
+  },
+  {
+    "id": "metzgeria-furcata",
+    "tipo": "planta",
+    "imagenes": [
+      "img/metzgeria-furcata-1.webp",
+      "img/metzgeria-furcata-2.webp"
+    ],
+    "nombre": "Metzgeria furcata",
+    "alternativas": [
+      "Hepática bifurcada"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Metzgeriaceae",
+    "cientifico": "Metzgeria furcata",
+    "pistas": [
+      "Talo verde en forma de cinta que se divide en horquilla, con un nervio central y pelos finos en el borde.",
+      "Tapiza cortezas de árboles en sitios frescos y umbríos."
+    ],
+    "info": [
+      "Hepática de talo acintado, familia Metzgeriaceae.",
+      "Talo plano y estrecho que se bifurca en dos, con nervio central y pelos finos en el margen.",
+      "Cortezas de árboles y arbustos en sitios húmedos y umbríos; común en la España atlántica.",
+      "Crece pegada a la corteza; se reproduce por fragmentos y por esporas.",
+      "Frullania y Porella tienen hojas y lóbulos; aquí el talo es una cinta con nervio que se abre en horquilla.",
+      "Sensible a la contaminación y a la sequedad: indica bosques húmedos bien conservados."
+    ]
+  },
+  {
+    "id": "porella-platyphylla",
+    "tipo": "planta",
+    "imagenes": [
+      "img/porella-platyphylla-1.webp",
+      "img/porella-platyphylla-2.webp",
+      "img/porella-platyphylla-3.webp"
+    ],
+    "nombre": "Porella platyphylla",
+    "alternativas": [
+      "Hepática de hojas anchas"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Porellaceae",
+    "cientifico": "Porella platyphylla",
+    "pistas": [
+      "Briofito de tallos postrados con lóbulos redondeados y apretados, y un lóbulo pequeño debajo.",
+      "Forma tapices verdes o pardos en troncos viejos y rocas sombreadas."
+    ],
+    "info": [
+      "Hepática foliosa, familia Porellaceae.",
+      "Tallos postrados con hojas redondeadas e imbricadas y un lóbulo inferior pequeño; color verde a pardo.",
+      "Cortezas de árboles y rocas sombreadas; Europa templada, frecuente en el norte y en montañas.",
+      "Perenne; tolera algo de sequía y se reproduce por esporas y fragmentos.",
+      "Frullania tiene el lóbulo en forma de casco y color rojizo; aquí el lóbulo es plano y más ancho.",
+      "Forma tapices en troncos viejos e indica ambientes húmedos y sombreados."
+    ]
+  },
+  {
+    "id": "reboulia-hemisphaerica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/reboulia-hemisphaerica-1.webp",
+      "img/reboulia-hemisphaerica-2.webp"
+    ],
+    "nombre": "Reboulia hemisphaerica",
+    "alternativas": [
+      "Hepática de receptáculos"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Aytoniaceae",
+    "cientifico": "Reboulia hemisphaerica",
+    "pistas": [
+      "Talo verde con poros y cámaras internas; los órganos femeninos forman cúpulas sobre un pie corto.",
+      "Vive en suelos y rocas sombreadas, a menudo calizas, y es cosmopolita."
+    ],
+    "info": [
+      "Hepática talosa, familia Aytoniaceae.",
+      "Talo verde con cámaras internas y poros; los receptáculos femeninos son hemisféricos y se alzan sobre un pie corto.",
+      "Suelos, rocas y taludes sombreados y algo calizos; cosmopolita, en la Península en zonas frescas.",
+      "Se reproduce por esporas y por propágulos; los receptáculos en forma de cúpula la delatan.",
+      "Marchantia tiene umbrelas con radios; aquí la cúpula es entera, sin radios.",
+      "Su nombre alude a la cúpula que protege los órganos femeninos."
+    ]
+  },
+  {
+    "id": "frullania-dilatata",
+    "tipo": "planta",
+    "imagenes": [
+      "img/frullania-dilatata-1.webp",
+      "img/frullania-dilatata-2.webp"
+    ],
+    "nombre": "Frullania dilatata",
+    "alternativas": [
+      "Hepática rojiza"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Hepáticas",
+    "orden": "Frullaniaceae",
+    "cientifico": "Frullania dilatata",
+    "pistas": [
+      "Briofito pardo rojizo de tallos postrados, con hojas redondeadas y un lóbulo en forma de saquito.",
+      "Forma tapices sobre cortezas de árboles y arbustos en ambientes húmedos."
+    ],
+    "info": [
+      "Hepática foliosa, familia Frullaniaceae.",
+      "Tallos postrados muy ramificados, de color pardo rojizo; hojas redondeadas con un lóbulo inferior en forma de casco.",
+      "Cortezas de árboles y arbustos, sobre todo en ambientes húmedos; común en la Península.",
+      "Perenne; forma tapices pardos sobre troncos y tolera cierta sequía estival.",
+      "Porella tiene el lóbulo plano; aquí el lóbulo es un saquito y el color tira a rojo.",
+      "Indicadora de bosques y riberas con aire limpio."
+    ]
+  },
+  {
+    "id": "equisetum-fluviatile",
+    "tipo": "planta",
+    "imagenes": [
+      "img/equisetum-fluviatile-1.webp",
+      "img/equisetum-fluviatile-2.webp"
+    ],
+    "nombre": "Equisetum fluviatile",
+    "alternativas": [
+      "Cola de caballo de agua",
+      "Equiseto de río"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Pteridofitas",
+    "orden": "Equisetaceae",
+    "cientifico": "Equisetum fluviatile",
+    "pistas": [
+      "Tallos huecos, articulados y acanalados, casi sin ramas, con un estróbilo ovalado en la punta.",
+      "Crece en orillas encharcadas, marismas y suelos inundados todo el año."
+    ],
+    "info": [
+      "Pteridofito (equiseto), familia Equisetaceae.",
+      "Tallos huecos, articulados y acanalados, casi sin ramas; estróbilo terminal ovalado y oscuro.",
+      "Aguas someras, marismas, orillas y turberas; norte y centro de Europa, en la Península en zonas húmedas.",
+      "Perenne con rizoma; los tallos fértiles salen en primavera y después vienen los estériles.",
+      "Equisetum arvense tiene tallos con muchas ramas y el estróbilo en un tallo aparte; este apenas ramifica.",
+      "Los equisetos se usaban para pulir metales por la sílice de sus tallos."
+    ]
+  },
+  {
+    "id": "laminaria-hyperborea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/laminaria-hyperborea-1.webp",
+      "img/laminaria-hyperborea-2.webp"
+    ],
+    "nombre": "Laminaria hyperborea",
+    "alternativas": [
+      "Kelp",
+      "Laminaria de estipe rígido"
+    ],
+    "prioridad": "C",
+    "reino": "Chromista",
+    "grupo": "Algas pardas",
+    "orden": "Laminariaceae",
+    "cientifico": "Laminaria hyperborea",
+    "pistas": [
+      "Alga parda grande con un pie áspero y duro, y una hoja ancha partida en tiras largas.",
+      "Forma bosques en fondos rocosos fríos y someros del Atlántico norte."
+    ],
+    "info": [
+      "Alga parda (feofita), familia Laminariaceae, del grupo de los kelps.",
+      "Estipe rígido y erguido que se dobla sin romperse, y una lámina grande dividida en cintas.",
+      "Fondos rocosos submareales y fríos del Atlántico nororiental; forma bosques submarinos.",
+      "Se fija con rizoides y crece en bosques que sirven de refugio a peces e invertebrados.",
+      "Laminaria digitata tiene el estipe flexible y liso; aquí es áspero y rígido por los anillos de crecimiento.",
+      "Se recoge para abono y alginatos; sus bosques son hábitats protegidos."
+    ]
+  }
+]
