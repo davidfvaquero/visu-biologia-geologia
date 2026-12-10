@@ -1,0 +1,140 @@
+[
+  {
+    "id": "brecha-tectonica",
+    "tipo": "roca",
+    "grupo": "metamorfica",
+    "categoria": "Rocas",
+    "imagenes": ["img/brecha-tectonica-1.webp"],
+    "nombre": "Brecha tectónica",
+    "alternativas": ["Brecha de falla"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca hecha de trozos con puntas y aristas, pegados por polvo de la misma roca, sin cantos rodados.",
+      "Se forma al rozar dos bloques a lo largo de una fractura; no la ha transportado ningún río."
+    ],
+    "info": [
+      "Roca cataclástica (brecha de falla).",
+      "Fragmentos angulosos de la roca original cementados por material triturado fino, a veces con cuarzo.",
+      "Clastos angulosos de tamaños muy dispares, sin estratificación ni orden.",
+      "El conglomerado tiene cantos redondeados y se depositó en agua; aquí están rotos y en su sitio.",
+      "Se genera por trituración mecánica en fallas y zonas de cabalgamiento.",
+      "Marca las fracturas y canaliza fluidos; ejemplos en el Pirineo, las Béticas y el túnel del Fumat (Mallorca)."
+    ]
+  },
+  {
+    "id": "ofita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "categoria": "Rocas",
+    "imagenes": ["img/ofita-1.webp", "img/ofita-2.webp"],
+    "nombre": "Ofita",
+    "alternativas": ["Ofita (dolerita)", "Dolerita"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Roca oscura y muy dura, de grano fino, con cristales alargados que se cruzan en todas direcciones.",
+      "Aparece en filones y mantos entre capas; en España se ha usado mucho en pavimentos y fachadas."
+    ],
+    "info": [
+      "Roca ígnea subvolcánica básica (dolerita).",
+      "Plagioclasa cálcica y augita, con algo de olivino y minerales opacos.",
+      "Textura ofítica: tablillas de plagioclasa entrecruzadas con cristales de piroxeno; grano fino o medio.",
+      "El basalto es más fino y el gabro más grueso; los tres tienen la misma composición básica.",
+      "Cristaliza en intrusiones someras: filones, sills y diques.",
+      "Áridos y piedra de construcción; abunda en el País Vasco, Cantabria y los Pirineos."
+    ]
+  },
+  {
+    "id": "basanita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "categoria": "Rocas",
+    "imagenes": ["img/basanita-1.webp"],
+    "nombre": "Basanita",
+    "alternativas": ["Basanita (roca alcalina)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca volcánica negra con granos verdes de olivino; a veces lleva pequeñas cavidades rellenas.",
+      "Roca volcánica pobre en sílice: además de feldespato cálcico lleva un feldespatoide, y por eso es tan oscura."
+    ],
+    "info": [
+      "Roca ígnea volcánica alcalina.",
+      "Plagioclasa cálcica, augita, olivino y nefelina; puede llevar leucita.",
+      "Textura porfídica o afanítica, a menudo vesicular, con matriz microcristalina negra.",
+      "El basalto no tiene feldespatoide y la tefrita no lleva olivino; se separan al microscopio.",
+      "Lavas alcalinas de intraplaca y de volcanes alcalinos.",
+      "Áridos; en España aparece en el vulcanismo neógeno del Levante y en Canarias."
+    ]
+  },
+  {
+    "id": "lamproita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "categoria": "Rocas",
+    "imagenes": ["img/lamproita-1.webp"],
+    "nombre": "Lamprófido",
+    "alternativas": ["Lamproita", "Camptonita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca de dique, oscura, con cristales grandes y brillantes de mica y anfíbol en una pasta muy fina.",
+      "Magma profundo rico en volátiles; forma filones estrechos que cortan otras rocas."
+    ],
+    "info": [
+      "Roca ígnea filoniana alcalina (lamprófido).",
+      "Anfíbol, mica oscura, olivino y piroxeno en una matriz fina con feldespato y feldespatoide.",
+      "Textura porfídica: fenocristales grandes y brillantes en una pasta microcristalina.",
+      "El basalto tiene menos mica y anfíbol y su pasta es más uniforme.",
+      "Se emplaza en diques y chimeneas, con magma profundo rico en agua y dióxido de carbono.",
+      "Indican magmatismo profundo; en España son raros y aparecen en zonas volcánicas neógenas."
+    ]
+  },
+  {
+    "id": "tephrita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "categoria": "Rocas",
+    "imagenes": ["img/tephrita-1.webp", "img/tephrita-2.webp"],
+    "nombre": "Tefrita",
+    "alternativas": ["Tefrita (roca alcalina)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca gris oscura con huecos redondos rellenos de minerales claros; muy pobre en sílice.",
+      "Roca volcánica con feldespatoide; se distingue de las basanitas por el olivino."
+    ],
+    "info": [
+      "Roca ígnea volcánica alcalina.",
+      "Plagioclasa cálcica, augita y feldespatoide (nefelina o leucita), sin cuarzo.",
+      "Textura porfídica o microcristalina, con vacuolas rellenas de ceolitas o calcita.",
+      "La basanita lleva olivino; el basalto tiene vidrio o cuarzo y carece de feldespatoide.",
+      "Lavas alcalinas de volcanes intraplaca; el Vesubio es un ejemplo clásico.",
+      "Áridos y material de construcción; en España aparece en el vulcanismo del Levante."
+    ]
+  },
+  {
+    "id": "potasa",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "categoria": "Rocas",
+    "imagenes": ["img/potasa-1.webp", "img/potasa-2.webp"],
+    "nombre": "Roca potásica (silvinita)",
+    "alternativas": ["Potasa", "Silvinita", "Carnalita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sal roca de colores rojos y blancos, amarga, que se disuelve en agua y se raya con la uña.",
+      "Evaporita rica en el elemento que abona los cultivos; se extrae en minas de Cataluña y Navarra."
+    ],
+    "info": [
+      "Roca evaporítica (sal potásica).",
+      "Halita con silvina (KCl) y carnalita (KMgCl3·6H2O); los tonos rojos vienen de óxidos de hierro.",
+      "Cristalina, translúcida, muy blanda y soluble; sabor salado y amargo.",
+      "La halita es incolora y no lleva potasio; estas sales sí.",
+      "Precipita al evaporarse salmueras ricas en potasio en cuencas cerradas.",
+      "Fertilizantes potásicos; minas de Suria y Cardona (Cataluña) y de Navarra."
+    ]
+  }
+]

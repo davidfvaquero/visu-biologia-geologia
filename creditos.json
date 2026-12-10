@@ -41,6 +41,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Coast,_Australian_Fur_Seals_--_2019_--_3450.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Coast,_Australian_Fur_Seals_--_2019_--_3450.jpg"
   },
+  "acantilado-vivo-1": {
+    "autor": "Gottfried Hoffmann -…",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rocas_Malas,_07829_Sant_Josep_de_sa_Talaia,_Illes_Balears,_Spain_-_panoramio.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocas_Malas,_07829_Sant_Josep_de_sa_Talaia,_Illes_Balears,_Spain_-_panoramio.jpg"
+  },
+  "acantilado-vivo-2": {
+    "autor": "Dietmar Rabich",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Coast,_Australian_Fur_Seals_--_2019_--_3484.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Coast,_Australian_Fur_Seals_--_2019_--_3484.jpg"
+  },
   "accipiter-gentilis-1": {
     "autor": "Валерия Ковалева",
     "licencia": "CC BY",
@@ -755,6 +767,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Basalt_with_pyroxene_and_olivine_(GeoDIL_number_-_390).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Basalt_with_pyroxene_and_olivine_(GeoDIL_number_-_390).jpg"
   },
+  "basanita-1": {
+    "autor": "B.navez",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Basanite%26Dunite_bomb.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Basanite%26Dunite_bomb.JPG"
+  },
   "belone-belone-1": {
     "autor": "Sarah Faulwetter",
     "licencia": "CC BY",
@@ -905,6 +923,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:2522M-bournonite1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:2522M-bournonite1.jpg"
   },
+  "bournonita-2": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Bournonite_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bournonite_2.jpg"
+  },
   "branchiostoma-lanceolatum-1": {
     "autor": "Michal Maňas",
     "licencia": "CC BY",
@@ -922,6 +946,12 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/417656824",
     "url": "https://www.inaturalist.org/observations/417656824"
+  },
+  "brecha-tectonica-1": {
+    "autor": "Piotr Sosnowski",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Brekcja_tektoniczna.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Brekcja_tektoniczna.jpg"
   },
   "brintesia-circe-1": {
     "autor": "Zeynel Cebeci",
@@ -2012,6 +2042,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cyrano_lunar_crater.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cyrano_lunar_crater.jpg"
   },
+  "crinoides-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gilbertsocrinus_tuberosus_(fossil_crinoid)_(Mississippian;_Crawfordsville,_Indiana,_USA)_(42464076385).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Gilbertsocrinus_tuberosus_(fossil_crinoid)_(Mississippian;_Crawfordsville,_Indiana,_USA)_(42464076385).jpg"
+  },
+  "crinoides-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Onychocrinus_ulrichi_fossil_crinoid_(Edwardsville_Formation,_Lower_Mississippian;_Crawfordsville_area,_Montgomery_County,_Indiana,_USA)_(17391524041).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Onychocrinus_ulrichi_fossil_crinoid_(Edwardsville_Formation,_Lower_Mississippian;_Crawfordsville_area,_Montgomery_County,_Indiana,_USA)_(17391524041).jpg"
+  },
   "crocidura-russula-1": {
     "autor": "donalddavesne",
     "licencia": "CC BY",
@@ -2542,6 +2584,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
   },
+  "equinoideos-1": {
+    "autor": "Daderot",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Echinoidea_indet.,_Paleogene_-_Natural_History_Museum_of_Utah_-_DSC07416.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Echinoidea_indet.,_Paleogene_-_Natural_History_Museum_of_Utah_-_DSC07416.JPG"
+  },
+  "equinoideos-2": {
+    "autor": "Gary Todd",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossil_Sea_Urchin.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_Sea_Urchin.jpg"
+  },
   "equisetum-arvense-1": {
     "autor": "Stefan.lefnaer",
     "licencia": "CC BY-SA 4.0",
@@ -2902,6 +2956,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg"
   },
+  "falla-normal-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_the_Lowellville_Limestone_(Lower_Pennsylvanian;_Beach_City_Dam_outcrop,_northeastern_Ohio,_USA)_1_(25151074416).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_the_Lowellville_Limestone_(Lower_Pennsylvanian;_Beach_City_Dam_outcrop,_northeastern_Ohio,_USA)_1_(25151074416).jpg"
+  },
+  "falla-normal-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_the_Lowellville_Limestone_(Lower_Pennsylvanian;_Beach_City_Dam_outcrop,_northeastern_Ohio,_USA)_5_(24809660889).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_the_Lowellville_Limestone_(Lower_Pennsylvanian;_Beach_City_Dam_outcrop,_northeastern_Ohio,_USA)_5_(24809660889).jpg"
+  },
+  "fallas-transcurrente-2": {
+    "autor": "Heruvala",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fault_geology.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fault_geology.jpg"
+  },
   "felimare-cantabrica-1": {
     "autor": "Diego Delso",
     "licencia": "CC BY-SA 4.0",
@@ -3186,6 +3258,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/40998906",
     "url": "https://www.inaturalist.org/observations/40998906"
+  },
+  "gasteropodos-1": {
+    "autor": "laurence comte http://www.geodiversite.net/auteur131",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cretaceous_Gastropod_Fossils_Lebanon.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cretaceous_Gastropod_Fossils_Lebanon.jpg"
+  },
+  "gasteropodos-2": {
+    "autor": "Paul H.",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gastropods_and_Leperditicopid_ostracods_Pogonip_Group_Fossil_Mountain_Utah.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Gastropods_and_Leperditicopid_ostracods_Pogonip_Group_Fossil_Mountain_Utah.jpg"
   },
   "gelidium-corneum-1": {
     "autor": "(c) Duarte Frade, some rights reserved (CC BY)",
@@ -3762,8 +3846,8 @@
   "ilmenita-2": {
     "autor": "Darla Sondrol",
     "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1401).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1401).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1402).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ilmenite_(GeoDIL_number_-_1402).jpg"
   },
   "impactita-1": {
     "autor": "James St. John",
@@ -3938,6 +4022,12 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus_kz02.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus_kz02.jpg"
+  },
+  "lamproita-1": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Camptonite_(GeoDIL_number_-_1757).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Camptonite_(GeoDIL_number_-_1757).jpg"
   },
   "lapiaz-estructural-2": {
     "autor": "JMGuyon",
@@ -5045,6 +5135,18 @@
     "enlace": "https://www.inaturalist.org/photos/514072388",
     "url": "https://www.inaturalist.org/photos/514072388"
   },
+  "ofita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg"
+  },
+  "ofita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_4.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_4.jpg"
+  },
   "ophioderma-longicaudum-1": {
     "autor": "Demian Hiß",
     "licencia": "CC BY",
@@ -5741,6 +5843,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_-_cone.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_-_cone.jpg"
   },
+  "playa-1": {
+    "autor": "Carlquist, Sherwin John, 1930-2021",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:(Aerial_view_of_beach_at_Kauai_Island,_United_States)_-_DPLA_-_e913f52b1bb40700c6104f27fa60a1c6.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:(Aerial_view_of_beach_at_Kauai_Island,_United_States)_-_DPLA_-_e913f52b1bb40700c6104f27fa60a1c6.jpg"
+  },
   "pliegue-anticlinal-1": {
     "autor": "Rudi Winter",
     "licencia": "CC BY-SA 2.0",
@@ -5916,6 +6024,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/287590159",
     "url": "https://www.inaturalist.org/photos/287590159"
+  },
+  "potasa-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sylvinite_(halite-sylvite_evaporite_rock)_(Upper_Kama_Potash_Deposit,_Lower_Permian;_Solikamsk,_Russia)_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sylvinite_(halite-sylvite_evaporite_rock)_(Upper_Kama_Potash_Deposit,_Lower_Permian;_Solikamsk,_Russia)_2.jpg"
+  },
+  "potasa-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sylvinite_(halite-sylvite_evaporite_rock)_(Upper_Kama_Potash_Deposit,_Lower_Permian;_Solikamsk,_Russia)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sylvinite_(halite-sylvite_evaporite_rock)_(Upper_Kama_Potash_Deposit,_Lower_Permian;_Solikamsk,_Russia)_1.jpg"
   },
   "prehnita-1": {
     "autor": "CEphoto, Uwe Aranas",
@@ -6265,6 +6385,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rosalia_alpina_%E2%80%93_tesa%C5%99%C3%ADk_alpsk%C3%BD_%E2%80%93_Bezd%C4%9Bzsk%C3%A1_vrchovina.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Rosalia_alpina_%E2%80%93_tesa%C5%99%C3%ADk_alpsk%C3%BD_%E2%80%93_Bezd%C4%9Bzsk%C3%A1_vrchovina.jpg"
   },
+  "rosasita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rosasite-rosa03d.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rosasite-rosa03d.jpg"
+  },
+  "rosasita-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rosasite-rosa08a.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rosasite-rosa08a.jpg"
+  },
   "rumina-decollata-1": {
     "autor": "rodolfosalinas",
     "licencia": "CC BY",
@@ -6542,12 +6674,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/410591774",
     "url": "https://www.inaturalist.org/observations/410591774"
-  },
-  "sillimanita-1": {
-    "autor": "Darla Sondrol",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Sillimanite_schist_(GeoDIL_number_-_364).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Sillimanite_schist_(GeoDIL_number_-_364).jpg"
   },
   "sillimanita-2": {
     "autor": "Shannon Heinle",
@@ -7005,6 +7131,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_6.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Indochinite_tektite_(Pleistocene,_783-803_ka;_Australasian_Tektite_Strewn_Field,_southeastern_Asia)_6.jpg"
   },
+  "tephrita-1": {
+    "autor": "Marek Novotňák",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tephrite.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tephrite.jpg"
+  },
+  "tephrita-2": {
+    "autor": "Boomersooner6553",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tephrite_found_at_Mt._Vesuvius.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tephrite_found_at_Mt._Vesuvius.jpg"
+  },
+  "terebratula-1": {
+    "autor": "porshunta",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Terebrantula_ampulla.2_-_Plioceno.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Terebrantula_ampulla.2_-_Plioceno.JPG"
+  },
+  "terraza-fluvial-1": {
+    "autor": "Olga Ernst",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Terraces_near_Fish_River_Canyon,_Namibia.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Terraces_near_Fish_River_Canyon,_Namibia.jpg"
+  },
   "testudo-graeca-1": {
     "autor": "Charles J. Sharp",
     "licencia": "CC BY-SA 4.0",
@@ -7016,6 +7166,12 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Moorse_landschildpad_-_Spur-thighed_Tortoise_-_Testudo_graeca.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Moorse_landschildpad_-_Spur-thighed_Tortoise_-_Testudo_graeca.jpg"
+  },
+  "tetraedrita-1": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tetrahedrite_with_quartz_and_pyrite_(GeoDIL_number_-_1250).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tetrahedrite_with_quartz_and_pyrite_(GeoDIL_number_-_1250).jpg"
   },
   "tetraedrita-2": {
     "autor": "Ivar Leidus",

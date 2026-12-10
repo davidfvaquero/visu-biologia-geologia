@@ -1,0 +1,90 @@
+[
+  {
+    "id": "crinoides",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": ["img/crinoides-1.webp", "img/crinoides-2.webp"],
+    "nombre": "Crinoides",
+    "alternativas": ["Crinoideos", "Lirios de mar fósiles"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil con forma de flor o de cáliz con brazos finos, o de discos apilados dentro de la roca.",
+      "Animal marino fijo al fondo que parece una planta; sus placas calcáreas se ven en la caliza."
+    ],
+    "info": [
+      "Equinodermos de la clase Crinoidea (lirios de mar).",
+      "Paleozoico y Mesozoico; los ejemplares fotografiados son del Carbonífero de Indiana.",
+      "Cáliz con placas calcáreas y brazos pinnados; en las formas pedunculadas, tallo de discos.",
+      "Los briozoos y las algas no tienen placas ni simetría pentarradial; los crinoides sí.",
+      "Bentónicos y filtradores, en mares someros y arrecifes; algunos perdieron el tallo.",
+      "Fósiles guía y formadores de calizas; sus tallos se ven como discos en la roca."
+    ]
+  },
+  {
+    "id": "terebratula",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": ["img/terebratula-1.webp"],
+    "nombre": "Terebratula",
+    "alternativas": ["Terebrátula", "Braquiópodo terebratúlido"],
+    "prioridad": "B",
+    "comunidades": ["Andalucía"],
+    "pistas": [
+      "Concha de dos valvas desiguales, lisa y redondeada, con un pequeño orificio en el extremo.",
+      "Invertebrado marino fijado al fondo por un pedúnculo; abunda en calizas terciarias de Almería."
+    ],
+    "info": [
+      "Braquiópodo articulado del orden Terebratulida.",
+      "Mesozoico y Cenozoico; el ejemplar fotografiado es del Plioceno de Almería.",
+      "Concha bivalva con valvas desiguales, contorno redondeado y superficie lisa.",
+      "En los bivalvos el plano de simetría separa las valvas; aquí las atraviesa y hay pedúnculo.",
+      "Vivía fijada al sustrato en mares someros y templados, filtrando con el lofóforo.",
+      "Fósil útil para datar y reconstruir ambientes marinos del Jurásico al Neógeno."
+    ]
+  },
+  {
+    "id": "equinoideos",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": ["img/equinoideos-1.webp", "img/equinoideos-2.webp"],
+    "nombre": "Equinoideos",
+    "alternativas": ["Erizos de mar fósiles", "Echinoidea"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Caparazón globoso y simétrico, con cinco bandas de poros y un dibujo en estrella en el polo.",
+      "Erizo de mar fosilizado: se ve la testa calcárea y a veces espinas sueltas alrededor."
+    ],
+    "info": [
+      "Equinodermos de la clase Echinoidea (erizos de mar).",
+      "Del Paleozoico a la actualidad; muy abundantes en calizas del Jurásico y del Cretácico.",
+      "Testa globosa o acorazonada, con simetría pentarradial, poros ambulacrales y tubérculos.",
+      "Los crinoides tienen brazos y tallo; los erizos, testa cerrada con espinas.",
+      "Bentónicos: unos pastan algas y otros son detritívoros enterrados en la arena.",
+      "Fósiles guía y productores de sílex; la calcita de sus caparazones rellena calizas."
+    ]
+  },
+  {
+    "id": "gasteropodos",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": ["img/gasteropodos-1.webp", "img/gasteropodos-2.webp"],
+    "nombre": "Gasterópodos fósiles",
+    "alternativas": ["Gastropoda", "Caracoles fósiles"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Conchas cónicas enrolladas en espiral, a veces amontonadas y apretadas en la caliza.",
+      "Molusco de una sola pieza; a diferencia del ammonites, no tiene septos ni suturas."
+    ],
+    "info": [
+      "Moluscos de la clase Gastropoda (caracoles).",
+      "Del Paleozoico a la actualidad; abundantes en calizas y margas mesozoicas y terciarias.",
+      "Concha cónica enrollada en espiral, con vueltas y abertura; a menudo se conserva como molde.",
+      "Los ammonites tienen septos y suturas; los bivalvos tienen dos valvas.",
+      "Marinos, dulceacuícolas y terrestres; se acumulan en medios someros y lagunas.",
+      "Datan ambientes y forman calizas de caracoles (calizas de gasterópodos)."
+    ]
+  }
+]

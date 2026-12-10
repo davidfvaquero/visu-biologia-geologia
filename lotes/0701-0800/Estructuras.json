@@ -1,0 +1,112 @@
+[
+  {
+    "id": "acantilado-vivo",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": ["img/acantilado-vivo-1.webp", "img/acantilado-vivo-2.webp"],
+    "nombre": "Acantilado vivo",
+    "alternativas": ["Acantilado activo", "Acantilado marino"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Pared rocosa vertical sobre el mar, con una muesca en la base y bloques caídos al pie.",
+      "El oleaje socava la base hasta que la pared se desploma; la costa retrocede."
+    ],
+    "info": [
+      "Forma costera de erosión marina.",
+      "El oleaje, la abrasión y la presión del aire socavan la base del acantilado.",
+      "Pared vertical o escalonada, muesca de marea, bloques caídos y plataforma de abrasión al pie.",
+      "El acantilado muerto quedó elevado por un ascenso del terreno y ya no recibe el oleaje.",
+      "En España: costa cantábrica de Asturias y Cantabria, y acantilados de Baleares.",
+      "Riesgo natural y pérdida de suelo; es clave para ordenar el litoral."
+    ]
+  },
+  {
+    "id": "terraza-fluvial",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": ["img/terraza-fluvial-1.webp"],
+    "nombre": "Terraza fluvial",
+    "alternativas": ["Terraza aluvial", "Terrazas fluviales"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Escalones planos de sedimento a distinta altura sobre el cauce actual de un río.",
+      "El río depositó aluviones y después se encajó; los restos antiguos quedan colgados."
+    ],
+    "info": [
+      "Forma fluvial de acumulación y encajamiento.",
+      "El río deposita gravas y arenas en épocas de relleno y luego se encaja al bajar el nivel de base.",
+      "Superficies llanas y alargadas, paralelas al cauce, con escarpes entre niveles.",
+      "La llanura de inundación es la más baja y sigue activa; las terrazas son restos abandonados.",
+      "En España: terrazas del Duero, del Ebro y del Tajo, con yacimientos paleolíticos.",
+      "Datan la evolución del relieve y guardan yacimientos arqueológicos."
+    ]
+  },
+  {
+    "id": "falla-normal",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": ["img/falla-normal-1.webp", "img/falla-normal-2.webp"],
+    "nombre": "Falla normal",
+    "alternativas": ["Falla directa", "Falla de gravedad"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Plano inclinado que corta las capas, con un bloque hundido respecto al otro.",
+      "Se genera por estiramiento de la corteza; el bloque de techo baja y el de muro sube."
+    ],
+    "info": [
+      "Estructura tectónica: falla normal.",
+      "Se forma con esfuerzos extensionales: el bloque superior (techo) desciende.",
+      "Plano de falla inclinado con estrías, brecha y salto de capas; relieve en escalones.",
+      "En la falla inversa el bloque de techo sube por compresión; en la de desgarre el salto es horizontal.",
+      "En España: fosas y escalones de las Béticas y del borde del Pirineo.",
+      "Controla el relieve, los acuíferos y la sismicidad."
+    ]
+  },
+  {
+    "id": "playa",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": ["img/playa-1.webp"],
+    "nombre": "Playa",
+    "alternativas": ["Playa de arena"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Franja de sedimento suelto, de grano fino o grueso, entre el mar y la tierra, con dunas detrás.",
+      "La forman el oleaje y las corrientes al depositar sedimentos en una costa protegida."
+    ],
+    "info": [
+      "Forma costera de acumulación.",
+      "El oleaje y las corrientes litorales depositan arena, grava y restos de conchas.",
+      "Franja tendida de sedimento suelto, con bermas, y dunas o cordones detrás.",
+      "La rasa mareal es roca; la flecha y el tómbolo son acumulaciones alargadas unidas a tierra.",
+      "En España: playas de Cádiz, de Baleares y del litoral valenciano.",
+      "Dependen del aporte de sedimentos y de las tormentas; la erosión las hace retroceder."
+    ]
+  },
+  {
+    "id": "fallas-transcurrente",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": ["img/fallas-transcurrente-2.webp"],
+    "nombre": "Falla transcurrente",
+    "alternativas": ["Falla de desgarre", "Falla de dirección"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Plano vertical en el que los dos bloques se desplazan en sentidos opuestos, sin bajar.",
+      "Se reconoce por estrías horizontales y por los surcos y lagunas alineados en superficie."
+    ],
+    "info": [
+      "Estructura tectónica: falla de desgarre o transcurrente.",
+      "Se forma con esfuerzos de cizalla: los bloques se desplazan horizontalmente.",
+      "Plano vertical con estrías horizontales, rocas trituradas y estructuras de arrastre.",
+      "En la falla normal o inversa hay salto vertical; aquí el movimiento es horizontal.",
+      "En España: falla de Alhama de Murcia y otras del sureste bético.",
+      "Genera sismicidad y desplaza cauces y cuencas."
+    ]
+  }
+]

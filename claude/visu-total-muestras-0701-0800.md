@@ -110,3 +110,42 @@ Prioridad B de la lista de visus y, donde no había B libre, prioridad C del mis
 ### Mamíferos (2)
 - **ovis-musimon** · Mamíferos · B · Galicia · Dos fotos (Marta Boroń, CC BY 2.0, y Usien, CC0). Ficha: [GBIF: Ovis aries musimon](https://www.gbif.org/species/9392869).
 - **neomys-anomalus** · Mamíferos · B · Castilla y León · Una foto (David Perez, CC BY 3.0); el resto eran ejemplares en mano o sobre mesa. Ficha: [GBIF: Neomys anomalus](https://www.gbif.org/species/5219459).
+
+## Lote 8 · Geología, espacio y fósiles (deepseek, 21 muestras)
+
+Fichas contrastadas con [Mindat](https://www.mindat.org/), [Webmineral](https://webmineral.com/), memorias del [IGME](https://info.igme.es/), [USGS](https://www.usgs.gov/) y [NASA](https://science.nasa.gov/). Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA o dominio público), con autor y licencia en `creditos.json`.
+
+Antes de redactar se comprobó que ni el id ni el nombre estuvieran ya en `deck.js` ni en `lotes/*/*.json`. Por eso **no** se repiten la blenda/esfalerita, la marcasita, el aragonito, la ortosa, la arcosa, la toba caliza, el circo glaciar, la disyunción columnar, el flysch, el lapiaz ni la anfibolita: ya estaban publicadas (varias con otro id o con el nombre vulgar). El grupo **Espacio no aporta muestras nuevas**: todas sus filas de la lista ya están en `deck.js` (Sol, Luna, planetas, meteoritos, cometas, Ceres, cráteres) o son objetos de los que solo hay recreaciones artísticas o un punto sin detalle (Eris, Haumea, Makemake, cinturón de asteroides, cinturón de Kuiper, nube de Oort, «sistema solar»).
+
+### Minerales (6)
+- **ilmenita** · Minerales · C · Sin comunidad · Dos fotos CC0 de Darla Sondrol (GeoDIL): cristal negro con costra de hierro y muestra masiva. Ficha: [Mindat: ilmenita](https://www.mindat.org/min-2014.html).
+- **sillimanita** · Minerales · C · Sin comunidad · Una foto CC0 de Shannon Heinle de esquisto con sillimanita fibrosa; la otra toma dejaba restos de fondo en el recorte. Ficha: [Mindat: sillimanita](https://www.mindat.org/min-3653.html).
+- **tetraedrita** · Minerales · C · Sin comunidad · Cristales grises con cuarzo: Darla Sondrol (CC0) e Ivar Leidus (CC BY-SA 4.0, mina Black Pine, Montana). Ficha: [Mindat: tetraedrita](https://www.mindat.org/min-3920.html).
+- **proustita** · Minerales · C · Sin comunidad · Una foto de Parent Géry (CC BY-SA 3.0), cristales rojos con rodocrosita. Ficha: [Mindat: proustita](https://www.mindat.org/min-3285.html).
+- **bournonita** · Minerales · C · Sin comunidad · Dos fotos: Carles Millan (CC BY-SA 4.0, mina Viboras) y Didier Descouens (CC BY-SA 4.0, macla en rueda). Ficha: [Mindat: bournonita](https://www.mindat.org/min-734.html).
+- **rosasita** · Minerales · C · Sin comunidad · Dos fotos de Robert M. Lavinsky (CC BY-SA 3.0), mina de Ojuela. Ficha: [Mindat: rosasita](https://www.mindat.org/min-3447.html).
+
+### Rocas (6)
+- **brecha-tectonica** · Rocas (metamórfica, cataclástica) · C · Sin comunidad · Venía de `lotes/pendientes-foto/`; una foto de Piotr Sosnowski (CC BY-SA 4.0), brecha de falla con cemento de bartina. No había una segunda toma limpia. Ficha: [IGME](https://info.igme.es/).
+- **ofita** · Rocas (ígnea) · B · Cantabria · Dos fotos de dolerita de James St. John (CC BY 2.0). Ficha: [Mindat: dolerita](https://www.mindat.org/min-24103.html).
+- **basanita** · Rocas (ígnea) · C · Sin comunidad · Una foto de B.navez (CC BY-SA 3.0): bomba volcánica de basanita con nódulo de dunita. Ficha: [IGME](https://info.igme.es/).
+- **lamproita** · Rocas (ígnea) · C · Sin comunidad · Una foto CC0 de Shannon Heinle (GeoDIL) de una camptonita, variante de lamprófido. Ficha: [Mindat: camptonita](https://www.mindat.org/min-851.html).
+- **tephrita** · Rocas (ígnea) · C · Sin comunidad · Dos fotos: Marek Novotňák (CC BY-SA 4.0, tefrita amigdalar) y Boomersooner6553 (CC0, ejemplar del Vesubio). Ficha: [IGME](https://info.igme.es/).
+- **potasa** · Rocas (sedimentaria, evaporita) · C · Sin comunidad · Dos fotos de James St. John (CC BY 2.0) de sal potásica con silvina y carnalita. Ficha: [IGME: evaporitas](https://info.igme.es/).
+
+### Fósiles (4)
+- **crinoides** · Fósiles · C · Sin comunidad · Venía de `lotes/pendientes-foto/`; dos fotos de James St. John (CC BY 2.0): cáliz de *Gilbertsocrinus* y corona de *Onychocrinus*, del Carbonífero de Crawfordsville. Ficha: [Mindat: Crinoidea](https://www.mindat.org/taxon-412.html).
+- **terebratula** · Fósiles · B · Andalucía · Venía de `lotes/pendientes-foto/`; una foto de porshunta (CC BY-SA 3.0) de *Terebratula ampulla* del Plioceno de Almería. Ficha: [Mindat: Terebratula](https://www.mindat.org/taxon-10427498.html).
+- **equinoideos** · Fósiles · C · Sin comunidad · Dos fotos CC0: Daderot (Natural History Museum of Utah) y Gary Todd (museo geológico de Zhengzhou). Ficha: [Mindat: Echinoidea](https://www.mindat.org/taxon-221.html).
+- **gasteropodos** · Fósiles · C · Sin comunidad · Dos fotos: laurence comte (CC BY-SA 3.0, caliza con *Nerinea* del Cretácico del Líbano) y Paul H. (CC0, caliza ordovícica de Utah). Ficha: [Mindat: Gastropoda](https://www.mindat.org/taxon-215.html).
+
+### Estructuras geológicas y geomorfología (5)
+- **acantilado-vivo** · Estructuras y relieve · C · Sin comunidad · Dos fotos: Gottfried Hoffmann (CC BY 3.0, Baleares) y Dietmar Rabich (CC BY-SA 4.0, costa de Sídney). Ficha: [IGME](https://info.igme.es/).
+- **terraza-fluvial** · Estructuras y relieve · C · Sin comunidad · Una foto de Olga Ernst (CC BY-SA 4.0) de terrazas escalonadas junto al cañón del Fish River (Namibia). Ficha: [IGME](https://info.igme.es/).
+- **falla-normal** · Estructuras y relieve · C · Sin comunidad · Dos fotos de James St. John (CC BY 2.0) del plano de falla en calizas de Ohio. Ficha: [IGME](https://info.igme.es/).
+- **playa** · Estructuras y relieve · C · Sin comunidad · Una foto aérea de Carlquist (CC BY 4.0) de una playa con flecha litoral en Kauai. Ficha: [IGME](https://info.igme.es/).
+- **fallas-transcurrente** · Estructuras y relieve · C · Sin comunidad · Una foto de Heruvala (CC BY-SA 4.0) de una falla con arrastre en Kutch; la otra toma mostraba un hueco con luz que confundía. Ficha: [IGME](https://info.igme.es/).
+
+Quedan **21 muestras** de las ~27 pedidas: 5 de Espacio y 1 de Estructuras no tienen foto limpia y segura y se quedan fuera (antes que publicar fotos dudosas). Total del lote de geología: Minerales 6, Rocas 6, Fósiles 4, Estructuras 5, Espacio 0.
+
+---

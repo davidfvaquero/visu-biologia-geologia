@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ilmenita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/ilmenita-1.webp", "img/ilmenita-2.webp"],
+    "nombre": "Ilmenita",
+    "alternativas": ["Ilmenita (mena de titanio)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral negro, pesado y con brillo metálico; apenas lo atrae un imán, a diferencia de otro óxido muy magnético.",
+      "De ella se extrae el metal ligero y blanco que se usa en aleaciones de aviación y en pigmentos."
+    ],
+    "info": [
+      "Óxido de hierro y titanio, FeTiO3 (clase de los óxidos).",
+      "Cristales tabulares o romboédricos, de negros a pardos; con frecuencia masivo o en granos.",
+      "Negro, brillo semimetálico, raya negra, densidad 4,7 y magnetismo débil.",
+      "La magnetita es muy magnética y la hematites deja raya roja; esta deja raya negra.",
+      "Se forma en rocas ígneas básicas, en sus gabros, y también en arenas y rocas metamórficas.",
+      "Mena de titanio para pigmentos y aleaciones; en España aparece en rocas básicas y en arenas."
+    ]
+  },
+  {
+    "id": "sillimanita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/sillimanita-2.webp"],
+    "nombre": "Sillimanita",
+    "alternativas": ["Sillimanita (fibrolita)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Agujas y fibras blanquecinas, de brillo sedoso, en haces dentro de rocas metamórficas de alto grado.",
+      "Comparte fórmula con otros dos minerales; este se reconoce por su hábito fibroso y por ser muy refractario."
+    ],
+    "info": [
+      "Nesosilicato de aluminio, Al2SiO5 (clase de los silicatos).",
+      "Cristales aciculares y fibrosos, en haces o prismas alargados; blanco, gris o pardo.",
+      "Brillo vítreo a sedoso, dureza 6,5-7 y densidad en torno a 3,2; muy refractario.",
+      "La andalucita forma cristales cortos y la cianita es azul y laminar; las tres tienen la misma fórmula.",
+      "Cristaliza en el metamorfismo de alto grado de rocas pelíticas (gneises y esquistos).",
+      "Se usa en ladrillos refractarios; en España aparece en gneises y migmatitas."
+    ]
+  },
+  {
+    "id": "tetraedrita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/tetraedrita-1.webp", "img/tetraedrita-2.webp"],
+    "nombre": "Tetraedrita",
+    "alternativas": ["Tetraedrita (panabase)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales grises de caras triangulares y brillo metálico, en filones con cuarzo y pirita.",
+      "Sulfosal de cobre y antimonio; se parece mucho a otra de arsénico y solo el análisis las separa."
+    ],
+    "info": [
+      "Sulfosal de cobre y antimonio, (Cu,Fe)12Sb4S13.",
+      "Cristales tetraédricos, a veces masivos, de gris acero a negro.",
+      "Brillo metálico, raya negra o parda, densidad 4,6-5,1; frágil.",
+      "La tennantita es la variedad rica en arsénico y casi idéntica; la galena tiene exfoliación cúbica.",
+      "Origen hidrotermal, en filones con cuarzo, pirita y galena.",
+      "Mena de cobre, plata y antimonio; frecuente en los distritos mineros del sureste peninsular."
+    ]
+  },
+  {
+    "id": "proustita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/proustita-1.webp"],
+    "nombre": "Proustita",
+    "alternativas": ["Proustita (plata roja arsénica)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales rojos translúcidos con brillo casi de gema, que se oscurecen al recibir la luz.",
+      "Sulfosal de rojo intenso; en los filones aparece junto a otra de tono más oscuro."
+    ],
+    "info": [
+      "Sulfosal de plata y arsénico, Ag3AsS3.",
+      "Cristales romboédricos y estriados, de rojo rubí a escarlata; también masivos.",
+      "Brillo adamantino, translúcida, raya roja y dureza baja (2-2,5); se oscurece con la luz.",
+      "La pirargirita es más oscura y lleva antimonio; el cinabrio es más rojo y mucho más pesado.",
+      "Hidrotermal de baja temperatura, en filones de plata con pirargirita y cuarzo.",
+      "Mena de plata; los ejemplares clásicos vienen de Chañarcillo (Chile) y de Sajonia."
+    ]
+  },
+  {
+    "id": "bournonita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/bournonita-1.webp", "img/bournonita-2.webp"],
+    "nombre": "Bournonita",
+    "alternativas": ["Bournonita (mena de plomo y cobre)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales grises en forma de rueda dentada o de macla en cruz, muy pesados para su tamaño.",
+      "Sulfosal gris de tres metales; la galena se exfolia en cubos y esta no."
+    ],
+    "info": [
+      "Sulfosal de plomo, cobre y antimonio, PbCuSbS3.",
+      "Cristales prismáticos cortos, con maclas en «rueda de carro» o en cruz; también granudos.",
+      "Gris acero, brillo metálico, raya gris oscura, densidad 5,8-5,9; frágil.",
+      "La galena es cúbica y de exfoliación perfecta; la tetraedrita no lleva plomo.",
+      "Hidrotermal, en filones de plomo y cobre con cuarzo y siderita.",
+      "Mena menor de cobre y plomo; buenos ejemplares en Cornualles y en Bolivia."
+    ]
+  },
+  {
+    "id": "rosasita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": ["img/rosasita-1.webp", "img/rosasita-2.webp"],
+    "nombre": "Rosasita",
+    "alternativas": ["Rosasita (carbonato de cobre y zinc)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Costras esféricas de color azul verdoso, como terciopelo, sobre roca parda de hierro.",
+      "Costra secundaria que efervece con ácido y aparece en la zona oxidada de las minas."
+    ],
+    "info": [
+      "Carbonato básico de cobre y zinc, (Cu,Zn)2(CO3)(OH)2.",
+      "Costras botrioidales y esféricas, rara vez cristales; azul verdoso claro.",
+      "Brillo sedoso o terroso, dureza 4-4,5, densidad 4-4,3; efervesce con ácido.",
+      "La auricalcita es más azul y la malaquita más verde; las tres son carbonatos de cobre.",
+      "Mineral secundario, en la zona de oxidación de yacimientos de cobre y zinc.",
+      "Mena menor de cobre; la mina de Ojuela (México) da los mejores ejemplares."
+    ]
+  }
+]
