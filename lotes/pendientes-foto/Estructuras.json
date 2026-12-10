@@ -48,5 +48,78 @@
       "Playas de Cádiz, Baleares y el litoral mediterráneo; también calas de bolsillo entre acantilados.",
       "Dependen del aporte de sedimentos: si falta o hay tormentas, retroceden y pierden arena."
     ]
+  },
+  {
+    "id": "falla-transcurrente",
+    "tipo": "estructura-geologica",
+    "imagenes": [],
+    "nombre": "Falla transcurrente",
+    "alternativas": [
+      "Falla de desgarre",
+      "Falla de rumbo",
+      "Falla direccional"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Los estratos aparecen cortados y desplazados de lado, sin que un bloque suba o baje apenas.",
+      "El movimiento es horizontal y paralelo al plano, por esfuerzos de cizalla; produce terremotos."
+    ],
+    "info": [
+      "Falla de rumbo, también llamada direccional o de desgarre.",
+      "Se forma cuando dos bloques se desplazan horizontalmente por esfuerzos de cizalla.",
+      "Plano vertical o casi vertical y desplazamiento horizontal: los estratos quedan cortados y desplazados lateralmente.",
+      "En la falla normal un bloque cae y en la inversa sube; en la transcurrente casi solo hay movimiento horizontal.",
+      "Fallas de Alhama de Murcia y del Bajo Segura, en la Cordillera Bética.",
+      "Genera terremotos y cuencas de pull-apart; la de San Andrés es el ejemplo mundial."
+    ]
+  },
+  {
+    "id": "klippe",
+    "tipo": "estructura-geologica",
+    "imagenes": [],
+    "nombre": "Klippe",
+    "alternativas": [
+      "Isla tectónica",
+      "Klippen"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Afloramiento solitario de rocas extrañas rodeado por completo de otras más modernas.",
+      "Queda cuando la erosión borra casi todo un manto de roca que había cabalgado encima."
+    ],
+    "info": [
+      "Estructura tectónica de cabalgamiento: una isla tectónica o klippe.",
+      "Es el resto aislado de un manto de corrimiento que quedó tras la erosión, sobre rocas autóctonas.",
+      "Afloramiento de rocas alóctonas, más antiguas, rodeado por completo de rocas autóctonas distintas.",
+      "La ventana tectónica es lo contrario: un agujero en el manto por el que aflora lo que hay debajo.",
+      "Picacho de la Sierra de Cabra, en las Sierras Subbéticas (Córdoba).",
+      "Demuestra el transporte horizontal de grandes masas de roca en los orógenos."
+    ]
+  },
+  {
+    "id": "cono-de-deyeccion",
+    "tipo": "estructura-geologica",
+    "imagenes": [],
+    "nombre": "Cono de deyección",
+    "alternativas": [
+      "Abanico aluvial",
+      "Cono aluvial"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Depósito en forma de abanico al pie de una montaña, donde el torrente pierde fuerza.",
+      "Los cantos gruesos quedan arriba y los finos abajo; es zona de riesgo de avenidas."
+    ],
+    "info": [
+      "Forma de modelado fluvial: un depósito de aluviones en abanico.",
+      "Un torrente pierde pendiente al salir del valle y suelta su carga de sedimentos al pie del monte.",
+      "Silueta en abanico o cono, con pendiente suave (1-10°), cantos gruesos arriba y finos abajo.",
+      "El abanico aluvial es la forma grande y coalescente; la terraza fluvial es un escalón junto al río.",
+      "Conos del valle de Benasque (Huesca) y de las sierras Béticas; el camping de Biescas estaba en uno.",
+      "Zona de riesgo de avenidas; además recarga acuíferos y aporta áridos."
+    ]
   }
 ]

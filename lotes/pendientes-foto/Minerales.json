@@ -22,5 +22,53 @@
       "Vetas hidrotermales de oro y plata; asociada a teluroros y otros teluros.",
       "Mena de oro y plata; yacimientos en Rumania, Estados Unidos, Canadá y España."
     ]
+  },
+  {
+    "id": "clorita",
+    "tipo": "mineral",
+    "imagenes": [],
+    "nombre": "Clorita",
+    "alternativas": [
+      "Cloritas",
+      "Grupo de la clorita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Láminas verdosas, flexibles y mates que se separan como las hojas de un libro.",
+      "Mineral típico de rocas metamórficas de bajo grado y de la alteración de minerales oscuros."
+    ],
+    "info": [
+      "Filosilicato (clase silicatos); grupo de las cloritas, de fórmula general (Mg,Fe,Al)₆(Si,Al)₄O₁₀(OH)₈.",
+      "Monoclínica; cristales laminares, escamosos o en agregados finos, poco brillantes.",
+      "Verde en distintas tonalidades, exfoliación perfecta en láminas flexibles, dureza 2-2,5 y tacto untuoso.",
+      "La biotita es más oscura y rígida, y la moscovita clara y brillante; las láminas de clorita son verdosas y flexibles.",
+      "Metamórfica o de alteración: se forma al transformarse augita, biotita u hornblenda en condiciones de bajo grado.",
+      "No es mena; es el mineral que da el color y el brillo sedoso a los esquistos verdes y a muchas rocas alteradas."
+    ]
+  },
+  {
+    "id": "pirargirita",
+    "tipo": "mineral",
+    "imagenes": [],
+    "nombre": "Pirargirita",
+    "alternativas": [
+      "Plata roja",
+      "Pirargiritas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales rojo oscuro y translúcidos, con raya roja, que se oscurecen con la luz.",
+      "Sulfosal de plata y antimonio que cristaliza en filones de plata a baja temperatura."
+    ],
+    "info": [
+      "Sulfosal (clase sulfuros), fórmula Ag₃SbS₃; es el análogo con antimonio de la proustita.",
+      "Trigonal; cristales bien formados, prismáticos o romboédricos, y masas cristalinas.",
+      "Rojo oscuro a gris rojizo, brillo adamantino y algo translúcido; raya roja púrpura; dureza 2,5.",
+      "La proustita es igual pero con arsénico y color más escarlata; la acantita es gris y más blanda.",
+      "Cristaliza a baja temperatura en filones de plata, con galena, pirita y acantita.",
+      "Mena secundaria de plata; minas históricas de México, del Harz alemán y de los Andes."
+    ]
   }
 ]

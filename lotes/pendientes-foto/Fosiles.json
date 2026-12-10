@@ -23,5 +23,29 @@
       "Vivía en mares someros del Tetis, sobre plataformas carbonatadas.",
       "Fósil guía del Triásico medio; muy citado en el Muschelkalk de Alemania."
     ]
+  },
+  {
+    "id": "blastoideos",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Blastoideos",
+    "alternativas": [
+      "Blastoidea",
+      "Blastozoos"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil en forma de capullo o botón calcáreo con cinco surcos y un tallo corto.",
+      "Equinodermo fijo al fondo marino en el Paleozoico, que filtraba el agua con sus «pétalos»."
+    ],
+    "info": [
+      "Equinodermos (subfilo Blastozoa, clase Blastoidea), hoy extinguidos.",
+      "Silúrico a Pérmico; máximo desarrollo en el Carbonífero.",
+      "Cáliz en forma de capullo o botón, con cinco ambulacros en «pétalos» y placas calcáreas.",
+      "Los crinoides tienen brazos libres y los blastoideos no: su cáliz es cerrado, como un capullo.",
+      "Vivían fijos al fondo por un tallo corto y filtraban alimento en aguas someras.",
+      "Fósiles guía del Paleozoico; abundantes en calizas carboníferas de Europa y Norteamérica."
+    ]
   }
 ]
