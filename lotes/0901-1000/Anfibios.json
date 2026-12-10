@@ -1,0 +1,27 @@
+[
+  {
+    "id": "pelobates-fuscus",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": ["img/pelobates-fuscus-1.webp", "img/pelobates-fuscus-2.webp", "img/pelobates-fuscus-3.webp"],
+    "nombre": "Pelobates fuscus",
+    "alternativas": ["Sapo espuelas", "Sapo de espuelas"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Pelobates fuscus",
+    "pistas": [
+      "Anfibio de cuerpo rechoncho con ojos de pupila vertical y patas traseras cortas.",
+      "Entierra su cuerpo en suelos arenosos y cría en charcos temporales de primavera."
+    ],
+    "info": [
+      "Anfibio anuro (Anura), familia Pelobatidae, de los sapos espuelas.",
+      "Cuerpo rechoncho y pardo, pupilas verticales y un callo queratinizado en cada pata trasera para cavar.",
+      "Centro y este de Europa, con subpoblaciones aisladas en el centro de Francia y en el valle del Po (Italia); no vive en la Península Ibérica (el sapo de espuelas ibérico es Pelobates cultripes).",
+      "Pasa buena parte del año enterrado; emerge tras las lluvias para reproducirse en charcos temporales.",
+      "El sapo corredor tiene el cuerpo más esbelto y una franja clara en el lomo; este es más rechoncho y sin franja.",
+      "Poco común y localizada en buena parte de su área, con poblaciones en declive; catalogada como Preocupación Menor (LC) a nivel global."
+    ]
+  }
+]

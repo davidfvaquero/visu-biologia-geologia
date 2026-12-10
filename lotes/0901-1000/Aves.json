@@ -1,0 +1,262 @@
+[
+  {
+    "id": "clanga-heliaca",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/aquila-heliaca-1.webp", "img/aquila-heliaca-2.webp", "img/aquila-heliaca-3.webp"],
+    "nombre": "Aquila heliaca",
+    "alternativas": ["Águila imperial oriental", "Clanga heliaca"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aquila heliaca",
+    "pistas": [
+      "Ave grande de alas anchas y plumaje pardo oscuro con hombros claros.",
+      "Cría en estepas y bosques abiertos de Europa central y Asia e inverna en el sur de Asia."
+    ],
+    "info": [
+      "Ave rapaz (Accipitriformes), familia Accipitridae; también llamada águila imperial oriental.",
+      "Grande, de hasta dos metros de envergadura; pardo oscuro con hombros blancos y pico fuerte y ganchudo.",
+      "Europa central y sur de Rusia hasta el norte de China; estepas, estepa arbolada y bosque abierto.",
+      "Caza pequeños mamíferos, especialmente susliks, y también carroña; construye grandes nidos en árboles.",
+      "El águila imperial ibérica (Aquila adalberti) vive solo en la Península y es más oscura.",
+      "Vulnerable; afectada por la pérdida de estepas y por electrocución en tendidos eléctricos."
+    ]
+  },
+  {
+    "id": "alectoris-chukar",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/alectoris-chukar-1.webp", "img/alectoris-chukar-2.webp", "img/alectoris-chukar-3.webp"],
+    "nombre": "Alectoris chukar",
+    "alternativas": ["Perdiz chukar", "Perdiz de Chukar"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Alectoris chukar",
+    "pistas": [
+      "Ave de espaldas pardas con flancos listados en negro, blanco y castaño y collar negro en el cuello.",
+      "Vive en laderas secas y rocosas de montañas y colinas de Asia y el Mediterráneo oriental."
+    ],
+    "info": [
+      "Ave de caza (Galliformes), familia Phasianidae, de las perdices.",
+      "Gris pardo en el lomo, cara y garganta blancas con collar negro, flancos con rayas negras, blancas y castañas.",
+      "Asia meridional y oriental, desde Turquía a China; introducida en otras regiones; laderas pedregosas y áridas.",
+      "Se alimenta de semillas, brotes e insectos; corre más que vuela y forma grupos fuera de la cría.",
+      "La perdiz roja tiene el pico y las patas rojas y la cara más roja; la chukar tiene collar negro y cara blanca.",
+      "Caza menor muy apreciada en su área de introducción."
+    ]
+  },
+  {
+    "id": "meleagris-gallopavo",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/meleagris-gallopavo-1.webp", "img/meleagris-gallopavo-2.webp"],
+    "nombre": "Meleagris gallopavo",
+    "alternativas": ["Pavo", "Pavo salvaje"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Meleagris gallopavo",
+    "pistas": [
+      "Ave grande de plumaje oscuro con brillo metálico y cabeza sin plumas de color azul y rojo.",
+      "Originaria de América del Norte, corre muy bien y vuela corto para refugiarse en los árboles."
+    ],
+    "info": [
+      "Ave de caza (Galliformes), familia Phasianidae; el pavo es su forma doméstica.",
+      "Grande, hasta un metro; plumaje oscuro con brillo broncíneo y cabeza y cuello sin plumas, azulados y rojizos.",
+      "Bosques y matorrales de América del Norte; introducida en Europa y otros continentes.",
+      "Omnívora: come semillas, frutos, insectos y pequeños animales; el macho hace la rueda en la cría.",
+      "La gallina de Guinea tiene la cabeza desnuda con cresta ósea y el plumaje con puntitos blancos.",
+      "Ave ancestral del pavo doméstico; carne muy apreciada."
+    ]
+  },
+  {
+    "id": "bonasa-bonasia",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/bonasa-bonasia-1.webp", "img/bonasa-bonasia-2.webp", "img/bonasa-bonasia-3.webp"],
+    "nombre": "Tetrastes bonasia",
+    "alternativas": ["Bonasa bonasia", "Grévol", "Grévole"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Tetrastes bonasia",
+    "pistas": [
+      "Ave rechoncha de bosque, del tamaño de una perdiz, con plumaje pardo y gris muy abigarrado.",
+      "El macho tiene la garganta negra y una cresta erizada; vive en bosques húmedos de montaña."
+    ],
+    "info": [
+      "Ave galliforme (Galliformes), familia Phasianidae; en muchos libros aparece como Bonasa bonasia.",
+      "Del tamaño de una perdiz, parda y grisácea moteada; el macho luce garganta negra y cresta erizada.",
+      "Bosques mixtos húmedos con avellano, abeto y abedul del norte y centro de Europa; en España, en el Pirineo.",
+      "Come brotes, amentos, semillas e insectos; nidifica en el suelo y es sedentaria.",
+      "El urogallo es mayor y de cola ahorquillada; la perdiz nival se vuelve blanca en invierno.",
+      "Reliquia de la era glacial; sus poblaciones pirenaicas son escasas y están en regresión."
+    ]
+  },
+  {
+    "id": "falco-cherrug",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/falco-cherrug-1.webp", "img/falco-cherrug-2.webp"],
+    "nombre": "Falco cherrug",
+    "alternativas": ["Halcón sacre", "Sacre"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco cherrug",
+    "pistas": [
+      "Rapaz diurna grande y parda, con bigotera oscura y el pecho listado; planea sobre campos abiertos.",
+      "Cría en cortados y en nidos viejos de otras rapaces de las llanuras del este de Europa y Asia."
+    ],
+    "info": [
+      "Ave rapaz (Falconiformes), familia Falconidae, la misma que el halcón peregrino.",
+      "Grande y parda, con bigotera oscura y partes inferiores listadas; hasta 1,2 m de envergadura.",
+      "Estepas, cultivos y zonas abiertas con cortados desde Europa central hasta Asia; en España solo divagante o escapado.",
+      "Caza roedores y aves; anida en cortados o en nidos viejos de otras rapaces.",
+      "El peregrino es más oscuro y de alas más puntiagudas; el gerifalte es más pálido y vive en la tundra.",
+      "Muy usado en cetrería; sus poblaciones europeas están amenazadas por la captura ilegal."
+    ]
+  },
+  {
+    "id": "falco-rusticolus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/falco-rusticolus-1.webp", "img/falco-rusticolus-2.webp", "img/falco-rusticolus-3.webp"],
+    "nombre": "Falco rusticolus",
+    "alternativas": ["Halcón gerifalte", "Gerifalte"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco rusticolus",
+    "pistas": [
+      "El mayor de su grupo: robusto, con plumaje variable entre casi blanco y gris oscuro.",
+      "Cría en riscos de la tundra ártica y baja en invierno al norte de Europa y Asia."
+    ],
+    "info": [
+      "Ave rapaz (Falconiformes), familia Falconidae; el mayor de los halcones.",
+      "Robusto, de 50 a 60 cm; plumaje muy variable, del casi blanco al gris oscuro, con bigotera poco marcada.",
+      "Tundra y costas del Ártico; en invierno baja algo al norte de Europa y Asia; divagante raro en España.",
+      "Caza perdices nivales, roedores y aves marinas; cría en riscos.",
+      "El peregrino es menor, más oscuro y con bigotera muy marcada.",
+      "El más septentrional de los halcones; muy valorado en cetrería."
+    ]
+  },
+  {
+    "id": "gyps-rueppelli",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/gyps-rueppelli-1.webp", "img/gyps-rueppelli-2.webp", "img/gyps-rueppelli-3.webp"],
+    "nombre": "Gyps rueppelli",
+    "alternativas": ["Buitre moteado", "Buitre de Rüppell"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Gyps rueppelli",
+    "pistas": [
+      "Rapaz planeadora grande, parda con manchas claras y collar blanquecino.",
+      "Vive en el Sahel africano y aparece como divagante raro al cruzar el Estrecho."
+    ],
+    "info": [
+      "Ave rapaz (Accipitriformes), familia Accipitridae, del grupo de los buitres.",
+      "Buitre grande, pardo con manchas claras y collar blanquecino; hasta 2,6 m de envergadura.",
+      "Sahel y África oriental; divagante raro en el sur de Europa, cruza el Estrecho de Gibraltar.",
+      "Carroñero; planea durante horas buscando animales muertos.",
+      "El buitre leonado es más pálido y sin moteado; el buitre negro es más oscuro y de cuello desnudo.",
+      "En peligro crítico según la UICN; se han detectado colisiones con aviones a más de 10.000 m de altura."
+    ]
+  },
+  {
+    "id": "haliaeetus-albicilla",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/haliaeetus-albicilla-1.webp", "img/haliaeetus-albicilla-2.webp"],
+    "nombre": "Haliaeetus albicilla",
+    "alternativas": ["Pigargo europeo", "Pigargo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Haliaeetus albicilla",
+    "pistas": [
+      "Rapaz enorme de color pardo con cola blanca y pico amarillo muy grande.",
+      "Pesca en lagos y costas del norte de Europa; en España aparece de forma escasa en invierno."
+    ],
+    "info": [
+      "Ave rapaz (Accipitriformes), familia Accipitridae; el pigargo europeo.",
+      "Águila grande y parda, con cola blanca y pico amarillo muy grande; hasta 2,4 m de envergadura.",
+      "Costas, lagos y ríos del norte de Europa y Asia; en España es un divagante escaso, sobre todo en invierno.",
+      "Come peces, aves acuáticas y carroña; construye nidos enormes en árboles o riscos.",
+      "El águila real es menor y no tiene la cola blanca; el águila calva americana tiene la cabeza blanca.",
+      "Se ha reintroducido en varios países europeos; en España se han visto aves invernantes en el norte."
+    ]
+  },
+  {
+    "id": "circus-macrourus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/circus-macrourus-1.webp", "img/circus-macrourus-2.webp", "img/circus-macrourus-3.webp"],
+    "nombre": "Circus macrourus",
+    "alternativas": ["Aguilucho papialbo", "Aguilucho pálido"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Circus macrourus",
+    "pistas": [
+      "Rapaz esbelta que vuela baja sobre la hierba; el macho es gris muy claro con la punta del ala negra.",
+      "Cría en estepas del este de Europa y Asia y pasa el invierno en África y la India."
+    ],
+    "info": [
+      "Ave rapaz (Accipitriformes), familia Accipitridae, del grupo de los aguiluchos.",
+      "Aguilucho esbelto; el macho es gris pálido con la punta de las alas negra, la hembra parda.",
+      "Estepas y praderas del este de Europa y Asia central; en paso escaso por el Mediterráneo y Canarias.",
+      "Caza insectos y roedores volando bajo sobre la vegetación.",
+      "El aguilucho cenizo tiene una banda oscura en el ala; este luce punta negra y cuerpo muy claro.",
+      "Migrador de larga distancia entre Rusia y África; sus poblaciones están en declive."
+    ]
+  },
+  {
+    "id": "aquila-nipalensis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/aquila-nipalensis-1.webp", "img/aquila-nipalensis-2.webp", "img/aquila-nipalensis-3.webp"],
+    "nombre": "Aquila nipalensis",
+    "alternativas": ["Águila esteparia", "Águila de las estepas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Aquila nipalensis",
+    "pistas": [
+      "Rapaz mediana y parda, con la nuca clara y las alas largas y anchas.",
+      "Come carroña y roedores en llanuras abiertas de Asia y migra al sur en invierno."
+    ],
+    "info": [
+      "Ave rapaz (Accipitriformes), familia Accipitridae, del grupo de las águilas.",
+      "Águila mediana y parda, con nuca clara y alas largas; hasta 2 m de envergadura.",
+      "Estepas de Europa oriental y Asia central; divagante raro en España, sobre todo en el paso por el Estrecho.",
+      "Come carroña y roedores, como los susliks de la estepa; migra al sur de Asia y África.",
+      "El águila real es mayor y más oscura; el águila culebrera tiene la cola barrada.",
+      "En peligro según la UICN; forma grandes concentraciones en los pasos migratorios de Oriente Medio."
+    ]
+  }
+]

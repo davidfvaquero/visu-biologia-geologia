@@ -1,0 +1,77 @@
+[
+  {
+    "id": "podarcis-bocagei",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/podarcis-bocagei-1.webp", "img/podarcis-bocagei-2.webp", "img/podarcis-bocagei-3.webp"],
+    "nombre": "Podarcis bocagei",
+    "alternativas": ["Lagartija de Bocage"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis bocagei",
+    "pistas": [
+      "Pequeño reptil de muros y roquedos, con el dorso reticulado en pardo y verde.",
+      "Es propia del noroeste húmedo peninsular, desde Galicia hasta el norte de Portugal."
+    ],
+    "info": [
+      "Lagartija (Squamata), familia Lacertidae, del grupo de las lagartijas de pared.",
+      "Pequeña, de unos 5 a 6 cm de cuerpo; dorso pardo o verdoso con retícula oscura y garganta pálida.",
+      "Endémica del noroeste ibérico (Galicia, Asturias y norte de Portugal); muros, roquedos y claros de bosque húmedo.",
+      "Insectívora y diurna; pone de dos a cuatro huevos en primavera y verano y puede soltar la cola para escapar.",
+      "La lagartija mural es más contrastada y trepadora; la de Carbonelli vive más al sur y la ibérica ocupa casi toda España.",
+      "Especie propia del noroeste peninsular, muy ligada a muros y taludes de piedra."
+    ]
+  },
+  {
+    "id": "psammodromus-hispidus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/psammodromus-hispidus-1.webp", "img/psammodromus-hispidus-2.webp", "img/psammodromus-hispidus-3.webp"],
+    "nombre": "Psammodromus hispanicus",
+    "alternativas": ["Psammodromus hispidus", "Lagartija espinosa"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Psammodromus hispanicus",
+    "pistas": [
+      "Reptil de escamas rugosas que parecen espinas y cola larga, en matorrales secos.",
+      "Vive en arenales y encinares del centro y oeste peninsular."
+    ],
+    "info": [
+      "Lagartija (Squamata), familia Lacertidae; en los libros antiguos aparece como Psammodromus hispidus.",
+      "Escamas aquilladas que dan aspecto espinoso, dorso pardo con bandas claras y cola larga.",
+      "Matorral seco, arenales y encinares del centro y oeste de la Península Ibérica.",
+      "Insectívora y diurna; pone de dos a seis huevos bajo piedras o en el suelo.",
+      "La lagartija colilarga es mayor y de cola muy larga; las lagartijas de pared tienen las escamas lisas.",
+      "Endemismo ibérico; su nombre científico pasó de hispidus a hispanicus al revisarse el grupo."
+    ]
+  },
+  {
+    "id": "podarcis-carbonelli",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/podarcis-carbonelli-1.webp", "img/podarcis-carbonelli-2.webp", "img/podarcis-carbonelli-3.webp"],
+    "nombre": "Podarcis carbonelli",
+    "alternativas": ["Lagartija de Carbonell"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis carbonelli",
+    "pistas": [
+      "Reptil grácil de bandas verduscas sobre fondo pardo, en pinares y brezales del oeste.",
+      "Endemismo del oeste ibérico, con poblaciones muy fragmentadas entre Portugal y España."
+    ],
+    "info": [
+      "Lagartija (Squamata), familia Lacertidae, del grupo de las lagartijas de pared.",
+      "Pequeña y grácil; dorso pardo con bandas verduscas y garganta con manchas oscuras.",
+      "Endémica del oeste ibérico: pinares, brezales y arenales costeros del centro de Portugal y del occidente español.",
+      "Insectívora y diurna; activa sobre todo en primavera y pone pocos huevos.",
+      "La lagartija de Bocage, muy parecida, vive más al norte; la ibérica es más robusta y de color más variable.",
+      "Descrita en 1981 como subespecie de la lagartija de Bocage y hoy considerada especie propia."
+    ]
+  }
+]

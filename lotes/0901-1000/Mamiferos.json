@@ -1,0 +1,80 @@
+[
+  {
+    "id": "phascolarctos-cinereus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/phascolarctos-cinereus-1.webp", "img/phascolarctos-cinereus-2.webp", "img/phascolarctos-cinereus-3.webp"],
+    "nombre": "Phascolarctos cinereus",
+    "alternativas": ["Koala", "Oso koala"],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Diprotodontia",
+    "cientifico": "Phascolarctos cinereus",
+    "pistas": [
+      "Marsupial de orejas redondas y nariz grande y negra que vive en los árboles de eucalipto.",
+      "Casi solo come hojas de eucalipto y pasa la mayor parte del día durmiendo en las ramas."
+    ],
+    "info": [
+      "Mamífero marsupial (Mammalia), familia Phascolarctidae, el koala.",
+      "Orejas redondas y peludas, nariz grande y negra, garras fuertes para trepar y pulgares oponibles en las patas.",
+      "Este y sureste de Australia; bosques y bosques abiertos de eucalipto.",
+      "Casi exclusivo comedor de hojas de eucalipto, pobres en nutrientes y tóxicas para la mayoría de los animales.",
+      "El wombat es su pariente más cercano, pero vive en el suelo y es más rechoncho.",
+      "Vulnerable por la pérdida de bosques de eucalipto, incendios y enfermedades."
+    ]
+  },
+  {
+    "id": "gorilla-gorilla",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/gorilla-gorilla-1.webp", "img/gorilla-gorilla-2.webp"],
+    "nombre": "Gorilla gorilla",
+    "alternativas": ["Gorila occidental", "Gorila"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Primates",
+    "cientifico": "Gorilla gorilla",
+    "pistas": [
+      "Primate muy robusto, de pelo pardo oscuro, cara desnuda y una gran cresta ósea en la cabeza.",
+      "Vive en grupos familiares en selvas tropicales del centro de África y come sobre todo hojas y tallos."
+    ],
+    "info": [
+      "Mamífero primate (Primates), familia Hominidae; el gorila occidental.",
+      "Muy robusto, de hasta 1,8 m y 200 kg; pelaje pardo-negro, cara desnuda y cresta ósea en la cabeza.",
+      "Selvas tropicales del centro-oeste de África (Congo, Gabón, Camerún, Guinea Ecuatorial).",
+      "Herbívoro: come hojas, tallos y frutos; vive en grupos familiares y construye un nido para dormir cada noche.",
+      "El gorila oriental tiene el pelo más largo y vive en montaña; el chimpancé es menor y más esbelto.",
+      "Es el primate vivo de mayor tamaño y está en peligro crítico por la caza y la pérdida de selva."
+    ]
+  },
+  {
+    "id": "equus-asinus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/equus-asinus-1.webp", "img/equus-asinus-2.webp"],
+    "nombre": "Equus africanus asinus",
+    "alternativas": ["Equus asinus", "Burro", "Asno"],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Perissodactyla",
+    "cientifico": "Equus africanus asinus",
+    "pistas": [
+      "Mamífero de orejas muy largas, crin corta y erguida y cola con penacho; se usa como animal de carga.",
+      "Herbívoro resistente a la sed, domesticado hace miles de años en el valle del Nilo."
+    ],
+    "info": [
+      "Mamífero perisodáctilo (Perissodactyla), familia Equidae; el asno doméstico.",
+      "Robusto, de orejas muy largas, crin corta y erguida y cola con penacho; pelaje gris, pardo o negro.",
+      "Doméstico en todo el mundo; en España hay razas propias como la zamorano-leonesa y la catalana.",
+      "Herbívoro y muy resistente a la sed; vive de 25 a 30 años y se cruza con el caballo para dar mulas.",
+      "El caballo tiene crin larga y caída y cola con la raíz peluda; la mula y el burdégano son híbridos.",
+      "Domesticado hace unos 5.000 años en el noreste de África; el asno salvaje africano está en peligro crítico."
+    ]
+  }
+]
