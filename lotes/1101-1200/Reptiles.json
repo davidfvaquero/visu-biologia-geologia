@@ -1,39 +1,5 @@
 [
   {
-    "id": "lacerta-lepida",
-    "tipo": "animal",
-    "categoria": "Reptiles",
-    "imagenes": [
-      "img/lacerta-lepida-1.webp",
-      "img/lacerta-lepida-2.webp"
-    ],
-    "nombre": "Timon lepidus",
-    "alternativas": [
-      "Lacerta lepida",
-      "Lagarto ocelado"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "reino": "Animalia",
-    "grupo": "Reptilia",
-    "orden": "Squamata",
-    "cientifico": "Timon lepidus",
-    "pistas": [
-      "El reptil más grande de Europa: verde con ocelos azules en los costados y cabeza fuerte.",
-      "Vive en matorrales secos y viñedos; está protegido en la normativa española."
-    ],
-    "info": [
-      "Reptil escamoso (Squamata), familia Lacertidae; antes se llamaba Lacerta lepida.",
-      "El mayor lagarto europeo: hasta 60-70 cm con la cola, verde con ocelos azules en los flancos y cabeza robusta.",
-      "Matorral mediterráneo, viñedos y zonas secas de casi toda la Península Ibérica y del sur de Francia.",
-      "Diurno; come insectos, caracoles, huevos y pequeños reptiles; la hembra pone de 5 a 12 huevos.",
-      "El lagarto verde (Lacerta bilineata) es más esbelto y sin ocelos azules; las lagartijas son mucho menores.",
-      "Especie protegida; su tamaño y colorido lo hacen inconfundible."
-    ]
-  },
-  {
     "id": "lacerta-agilis",
     "tipo": "animal",
     "categoria": "Reptiles",

@@ -204,7 +204,7 @@ Notas de contenido y de fotos:
 
 ## Vertebrados (tarjeta t_3bfc06ac)
 
-Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **12 muestras**.
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **11 muestras**.
 
 Antes de redactar se comprobó cada id contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`, también por
 sinónimos y por nombre vulgar. El resultado es que **casi todo el cupo está ya publicado**: las 3 filas A de Aves
@@ -223,7 +223,6 @@ Por eso el lote queda corto y se prefiere eso a fotos dudosas.
 | pollachius-virens | animal | Pollachius virens | C | Peces | 1 |
 | lepidorhombus-boscii | animal | Lepidorhombus boscii | C | Peces | 1 |
 | bufo-viridis | animal | Bufotes viridis | C | Anfibios | 1 |
-| lacerta-lepida | animal | Timon lepidus | B | Reptiles | 2 |
 | lacerta-agilis | animal | Lacerta agilis | C | Reptiles | 1 |
 | podarcis-siculus | animal | Podarcis siculus | C | Reptiles | 2 |
 | cecropis-daurica | animal | Cecropis daurica | C | Aves | 2 |
@@ -232,15 +231,14 @@ Por eso el lote queda corto y se prefiere eso a fotos dudosas.
 | talpa-occidentalis | animal | Talpa occidentalis | C | Mamíferos | 2 |
 | erinaceus-roumanicus | animal | Erinaceus roumanicus | C | Mamíferos | 2 |
 
-- **Nombres cambiados**: `lacerta-lepida` lleva el id de la lista pero la respuesta es *Timon lepidus*, con
-  *Lacerta lepida* como alternativa y una línea de la ficha que lo aclara. `bufo-viridis` responde *Bufotes
+- **Nombres cambiados**:  `bufo-viridis` responde *Bufotes
   viridis* (antiguo *Bufo viridis*). `cecropis-daurica` responde *Cecropis daurica* (antiguo *Hirundo daurica*).
 - **Descartadas por duplicado** (misma especie ya publicada): `lacerta-viridis` (= *Lacerta bilineata*, ya en
   `lacerta-bilineata`), `bufo-calamita` (= *Epidalea calamita*), `hieraaetus-fasciatus`, `apus-melba`,
-  `lagopus-mutus` y demás filas A ya citadas.
+  `lagopus-mutus`, `lacerta-lepida` (= *Timon lepidus*, ya publicado) y demás filas A ya citadas.
 - **No entran por falta de foto limpia**: `crocodylus-sp.` (los candidatos eran un cocodrilo con marca de agua y
   un animal muerto), `sorex-araneus` (todas las fotos eran ejemplares muertos, la mayoría en guante) y las
   especies abisales de Peces (0 fotos con licencia). `brosme-brosme` sigue en
   `lotes/pendientes-foto/` con su motivo.
-- **Fotos**: 19 WebP (700-800 px, ≤90 KB), todas CC0/CC BY/CC BY-SA de iNaturalist y Wikimedia Commons. Ninguna
+- **Fotos**: 17 WebP (700-800 px, ≤90 KB), todas CC0/CC BY/CC BY-SA de iNaturalist y Wikimedia Commons. Ninguna
   a `img/dudosas/`: los descartes eran claramente malos (manos, reglas, marcas de agua, animales muertos).
