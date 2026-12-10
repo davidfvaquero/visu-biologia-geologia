@@ -215,7 +215,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Cistaceae",
-    "orden": "Cistaceae",
+    "orden": "Malvales",
     "cientifico": "Cistus albidus",
     "pistas": [
       "Arbusto mediterráneo de hojas vellosas y grandes flores rosadas de pétalo delgado.",
@@ -247,7 +247,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Cistaceae",
-    "orden": "Cistaceae",
+    "orden": "Malvales",
     "cientifico": "Cistus salviifolius",
     "pistas": [
       "Arbusto bajo de follaje arrugado y flores blancas de cinco pétalos con centro amarillo.",
@@ -278,7 +278,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Lamiaceae",
-    "orden": "Lamiaceae",
+    "orden": "Lamiales",
     "cientifico": "Mentha pulegium",
     "pistas": [
       "Aromática de lugar húmedo, con olor intenso a menta y flores rosadas en espiral.",
@@ -310,7 +310,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Cupressaceae",
-    "orden": "Cupressaceae",
+    "orden": "Pinales",
     "cientifico": "Juniperus thurifera",
     "pistas": [
       "Árbol de montaña seca con hojas escamosas y bayas azuladas y resinosas.",
@@ -342,7 +342,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Dryopteridaceae",
-    "orden": "Dryopteridaceae",
+    "orden": "Polypodiales",
     "cientifico": "Dryopteris filix-mas",
     "pistas": [
       "Frondas divididas y lanceoladas, en roseta, que crecen en la sombra húmeda del bosque.",
