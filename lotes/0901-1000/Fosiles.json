@@ -30,8 +30,7 @@
     "tipo": "fosil",
     "categoria": "Fósiles",
     "imagenes": [
-      "img/ceratites-1.webp",
-      "img/ceratites-2.webp"
+      "img/ceratites-1.webp"
     ],
     "nombre": "Ceratites",
     "alternativas": [

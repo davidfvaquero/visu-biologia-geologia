@@ -308,15 +308,16 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 
 ## Lote 10 — geología, espacio y fósiles (2026-12-10)
 
-- **Resueltas y publicadas** en `lotes/0901-1000/`: `auricalcita` y `willemita` (Minerales), `nefelinita`,
-  `greenschist` y `piroxenita` (Rocas), `playa` (Geología) y `nebulosa-orion` (Espacio). Los pendientes
+- **Resueltas y publicadas** en `lotes/0901-1000/`: `auricalcita` y `willemita` (Minerales), `nefelinita`
+  y `piroxenita` (Rocas), `playa` (Geología) y `nebulosa-orion` (Espacio). Los pendientes
   `Espacio.json` y `Fosiles.json` quedan **vacíos**.
 - **`seccion-estalactita`**: se publica como `estalactita` (misma muestra, id nuevo y ficha de espeleotema en
   general). Las fotos de cueva no muestran una sección cortada, así que la ficha no habla de corte.
 - **Duplicados retirados de los pendientes** (ya estaban publicados con otro id): `molybdenita` (`molibdenita`),
   `pregamento-tumbado` (`pliegue-tumbado`), `cono-deyeccion` (`abanico-aluvial`), `fallas` (`falla-normal` y
   `falla-inversa`) y `equiseto-fosil` (`annularia-stellata`).
-- **Siguen pendientes**: `silvana` (Minerales; en Commons solo hay escalas de 1 cm impresas o micrografías BSE
+- **Siguen pendientes**: `greenschist` (el recorte de la única foto limpia deja una lengüeta de plástico
+  bajo la roca; la otra toma es un ejemplar de museo con etiqueta), `silvana` (Minerales; en Commons solo hay escalas de 1 cm impresas o micrografías BSE
   rotuladas), `tonalita` (Rocas; solo texturas en blanco y negro y mapas), `terraza-fluvial` y
   `fallas-transcurrente` (Geología; la única foto de falla lleva una escala apoyada en la roca) y
   `cono-deyeccion` ya no aplica por duplicado.
