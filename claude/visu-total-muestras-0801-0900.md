@@ -31,35 +31,35 @@ Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras y relieve 6, E
 
 | id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
 |----|------|--------|-----------|-------------|-------|----------|
-| prehnita | mineral | Prehnita | B | Minerales | 2 | OK |
-| serpentina | mineral | Serpentina | B | Minerales | 2 | OK |
 | aragonito-fibroso | mineral | Aragonito fibroso | B | Minerales | 2 | OK |
 | aragonito-en-pina | mineral | Aragonito en piña | B | Minerales | 1 | OK |
-| quiastolita | mineral | Quiastolita | B | Minerales | 2 | OK |
-| marcasita-cresta | mineral | Marcasita cresta de gallo | B | Minerales | 2 | OK |
+| auricalcita | mineral | Auricalcita | C | Minerales | 2 | OK |
+| willemita | mineral | Willemita | C | Minerales | 1 | OK |
+| molybdenita | mineral | Molibdenita | C | Minerales | 1 | OK |
+| silvana | mineral | Silvana (sylvanita) | C | Minerales | 1 | OK |
 | blueschist | roca | Esquisto azul | C | Rocas | 1 | OK |
-| grauvaca | roca | Grauvaca | C | Rocas | 1 | OK |
+| nefelinita | roca | Nefelinita | C | Rocas | 1 | OK |
 | cuarcita-arenisca | roca | Cuarcita arenisca | C | Rocas | 2 | OK |
 | greenschist | roca | Esquisto verde | C | Rocas | 2 | OK |
 | tonalita | roca | Tonalita | C | Rocas | 1 | OK |
 | piroxenita | roca | Piroxenita | C | Rocas | 1 | OK |
 | calceola | fosil | Calceola | B | Fósiles | 1 | OK |
 | equiseto-fosil | fosil | Equiseto fósil | B | Fósiles | 1 | OK |
-| neuropteris | fosil | Neuropteris | B | Fósiles | 2 | OK |
-| planorbis | fosil | Planorbis | B | Fósiles | 1 | OK |
+| planorbis | fosil | Planorbis | B | Fósiles | 2 | OK |
+| stigmaria | fosil | Stigmaria | C | Fósiles | 1 | OK |
 | seccion-estalactita | estructura-geologica | Sección estalactita | B | Estructuras y relieve | 1 | OK |
 | anticlinorio | estructura-geologica | Anticlinorio | B | Estructuras y relieve | 1 | OK |
 | pregamento-tumbado | estructura-geologica | Pregamento tumbado | B | Estructuras y relieve | 1 | OK |
 | presa-de | estructura-geologica | Presa de castor | B | Estructuras y relieve | 1 | OK |
-| duna | estructura-geologica | Duna | C | Estructuras y relieve | 1 | OK |
 | cono-deyeccion | estructura-geologica | Cono de deyección | C | Estructuras y relieve | 1 | OK |
+| fallas | estructura-geologica | Fallas | C | Estructuras y relieve | 1 | OK |
 | galaxia-de-andromeda | espacio | Galaxia de Andrómeda | C | Espacio | 1 | OK |
 | nebulosa-orion | espacio | Nebulosa de Orión | C | Espacio | 1 | OK |
 | nebulosa-anillo | espacio | Nebulosa del Anillo | C | Espacio | 1 | OK |
 | galaxia-remolino | espacio | Galaxia del Remolino | C | Espacio | 1 | OK |
 | pilares-de-creacion | espacio | Pilares de la Creación | C | Espacio | 1 | OK |
 
-Notas: Espacio tiene todas sus filas de lista ya publicadas en `deck.js`; se añaden cinco objetos representativos con foto real de NASA/ESA (dominio público) para completar el cupo del lote. `equiseto-fosil` se publica con una foto limpia y segura (precedente de lotes anteriores: muestra con una sola foto antes que foto dudosa).
+Notas: Espacio tiene todas sus filas de lista ya publicadas en `deck.js`; se añaden cinco objetos representativos con foto real de NASA/ESA (dominio público) para completar el cupo del lote. `equiseto-fosil` y `stigmaria` se publican con una foto limpia y segura cada uno (precedente de lotes anteriores: muestra con una sola foto antes que foto dudosa).
 
 # Muestras del lote 0801-0900 — Vertebrados (grupo: gratis)
 

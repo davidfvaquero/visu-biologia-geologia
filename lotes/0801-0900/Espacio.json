@@ -1,0 +1,130 @@
+[
+  {
+    "id": "galaxia-de-andromeda",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/galaxia-de-andromeda-1.webp"
+    ],
+    "nombre": "Galaxia de Andrómeda",
+    "alternativas": [
+      "M31"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sistema de estrellas espiral vecino de la Vía Láctea, visible sin telescopio.",
+      "Unos 2,5 millones de años luz; se acerca y fusionará con la nuestra en 4.000 millones de años."
+    ],
+    "info": [
+      "Galaxia espiral (M31), la galaxia vecina más grande de la Vía Láctea.",
+      "Unos 2,5 millones de años luz; unos 220.000 años luz de diámetro.",
+      "Disco alargado con núcleo brillante y brazos espiralosos difusos.",
+      "No es una nube de la Vía Láctea (tipo Magallanes) ni una nebulosa planetaria.",
+      "Formación de estrellas en brazos; colisión con la Vía Láctea en unos 4.000 millones de años.",
+      "Objeto más distante visible a simple vista desde la Tierra."
+    ]
+  },
+  {
+    "id": "nebulosa-orion",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/nebulosa-orion-1.webp"
+    ],
+    "nombre": "Nebulosa de Orión",
+    "alternativas": [
+      "M42"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mancha difusa luminosa en la espada de un cazador celeste, visible a simple vista.",
+      "Vivero de estrellas a unos 1.300 años luz; brilla por el cúmulo del Trapecio en su centro."
+    ],
+    "info": [
+      "Nebulosa de emisión y reflexión: región de formación de estrellas (M42).",
+      "A unos 1.344 años luz del Sol; unos 24 años luz de ancho.",
+      "Mancha difusa con tonos rosados y azulados; cúmulo del Trapecio en el centro.",
+      "No es un punto (estrella) ni un disco (planeta): es difusa con brillo propio y reflejado.",
+      "Nube de gas y polvo iluminada y esculpida por estrellas jóvenes nacidas en ella.",
+      "Se ve a simple vista en la espada de Orión; el Hubble fotografió sus pilares de gas."
+    ]
+  },
+  {
+    "id": "nebulosa-anillo",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/nebulosa-anillo-1.webp"
+    ],
+    "nombre": "Nebulosa del Anillo",
+    "alternativas": [
+      "M57"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Envoltura de gas luminoso alrededor de una estrella central tenue y moribunda.",
+      "A unos 2.000 años luz; lo que queda de una estrella como el Sol tras morir."
+    ],
+    "info": [
+      "Nebulosa planetaria (M57): envoltura de una estrella moribunda.",
+      "Unos 2.000-2.500 años luz; alrededor de un año luz de diámetro.",
+      "Anillo de gas luminoso alrededor de una estrella central tenue.",
+      "No es un planeta ni una galaxia: es la atmósfera exterior expulsada de una estrella.",
+      "Estrella semejante al Sol que expulsó sus capas exteriores al morir.",
+      "Uno de los objetos más observados y fotografiados del cielo profundo."
+    ]
+  },
+  {
+    "id": "galaxia-remolino",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/galaxia-remolino-1.webp"
+    ],
+    "nombre": "Galaxia del Remolino",
+    "alternativas": [
+      "M51"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Espiral cara vista con brazos bien definidos y una compañera pegada a uno de los brazos.",
+      "A unos 25 millones de años luz; primera espiral reconocida como tal (1845)."
+    ],
+    "info": [
+      "Galaxia espiral en interacción (M51a) con su compañera NGC 5195.",
+      "Unos 23-31 millones de años luz; unos 76.000-100.000 años luz de ancho.",
+      "Espiral vista de cara con brazos desnudos y la compañera NGC 5195 pegada.",
+      "No es una nebulosa de nuestra galaxia: es un sistema de estrellas lejano.",
+      "Espiral grandemente enrollada alterada gravitatoriamente por su compañera.",
+      "Primera galaxia reconocida como espiral (Lord Rosse, 1845)."
+    ]
+  },
+  {
+    "id": "pilares-de-creacion",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/pilares-de-creacion-1.webp"
+    ],
+    "nombre": "Pilares de la Creación",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Columnas de gas y polvo con puntas brillantes, erizadas como dedos de piedra.",
+      "A unos 7.000 años luz; gas erosionado por la radiación de estrellas jóvenes cercanas."
+    ],
+    "info": [
+      "Pilares de gas y polvo en la Nebulosa del Águila (M16).",
+      "Unos 7.000 años luz; varios años luz de largo cada pilar.",
+      "Columnas oscuras erizadas con puntas brillantes iluminadas por estrellas cercanas.",
+      "No son montañas ni rocas: son nubes interestelares de gas y polvo.",
+      "Radiación ultravioleta de estrellas jóvenes las erosiona y las moldea.",
+      "Una de las fotos más famosas del Telescopio Espacial Hubble (1995)."
+    ]
+  }
+]

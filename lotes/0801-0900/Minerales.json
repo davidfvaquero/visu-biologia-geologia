@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aragonito-fibroso",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/aragonito-fibroso-1.webp",
+      "img/aragonito-fibroso-2.webp"
+    ],
+    "nombre": "Aragonito fibroso",
+    "alternativas": [
+      "flos ferri"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Carbonato de calcio en cristales aciculares agrupados en haces radiados blancos.",
+      "Dureza 3,5-4 y brillo vítreo; efervesce con ácidos como todo carbonato."
+    ],
+    "info": [
+      "Carbonato, CaCO3: aragonito (ortorrómbico), polimorfo de la calcita, hábito fibroso.",
+      "Cristales aciculares, blancos o incoloros, en haces radiados (flos ferri).",
+      "Blanco o incoloro, brillo vítreo, dureza 3,5-4, raya blanca.",
+      "La calcita romboédrica tiene fuerte doble refracción; el yeso raya con la uña.",
+      "Precipita a baja temperatura en cavidades, grietas y manantiales calcáreos.",
+      "Ejemplar de colección; yacimientos clásicos de Alemania y de Aragón (España)."
+    ]
+  },
+  {
+    "id": "aragonito-en-pina",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/aragonito-en-pina-1.webp"
+    ],
+    "nombre": "Aragonito en piña",
+    "alternativas": [
+      "aragonito"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Agregados de cristales en radiación que forman un grupo redondeado y abierto.",
+      "Mineral blanco de dureza 3,5-4 que efervesce con ácido y brillo vítreo."
+    ],
+    "info": [
+      "Carbonato, CaCO3: aragonito en hábito agregado globular conocido como 'en piña'.",
+      "Cristales aciculares radiados desde un centro, blancos o incoloros.",
+      "Blanco, brillo vítreo, dureza 3,5-4, raya blanca, frágil.",
+      "El yeso fibroso es más blando (2) y no efervesce con ácidos.",
+      "Precipitación de carbonato en ambientes sedimentarios superficiales y cuevas.",
+      "Pieza de colección; clásico de los yacimientos aragoneses (España)."
+    ]
+  },
+  {
+    "id": "auricalcita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/auricalcita-1.webp",
+      "img/auricalcita-2.webp"
+    ],
+    "nombre": "Auricalcita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Carbonato de zinc y cobre, verde azulado, en acículas o costras lanudas.",
+      "Mineral de la zona de oxidación de yacimientos de cobre y zinc, blando y frágil."
+    ],
+    "info": [
+      "Carbonato, Zn5(CO3)2(OH)6: auricalcita, carbonato de zinc y cobre.",
+      "Acículas, costras lanudas o racimos de cristales diminutos, verde celeste a azul.",
+      "Verde azulado, brillo vítreo a sedoso, dureza 2, raya blanca.",
+      "La malaquita es de cobre solo y más verde; la smithsonita es de zinc sin cobre.",
+      "Zona de oxidación (gossan) de yacimientos sulfurosos de zinc y cobre.",
+      "Mineral de colección; aparece en yacimientos de España y otros distritos mineros."
+    ]
+  },
+  {
+    "id": "willemita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/willemita-1.webp"
+    ],
+    "nombre": "Willemita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Silicato de zinc, verde o incoloro, con brillo resinoso y fluorescencia verde bajo luz ultravioleta.",
+      "Mineral de la zona de oxidación de yacimientos de zinc; mena de zinc secundaria."
+    ],
+    "info": [
+      "Nesosilicato, Zn2SiO4: willemita, silicato de zinc.",
+      "Cristales granulados o en masas, verdes, amarillentos o incoloros.",
+      "Verde, amarillo o incoloro; brillo resinoso a vítreo, dureza 5,5.",
+      "La esfalerita es más blanda y resinoso-negra; la smithsonita es carbonato de zinc.",
+      "Zona de oxidación de yacimientos sulfurosos de zinc (gossan).",
+      "Mena de zinc y mineral de colección; clásico de Franklin, Nueva Jersey (EE. UU.)."
+    ]
+  },
+  {
+    "id": "molybdenita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/molybdenita-1.webp"
+    ],
+    "nombre": "Molibdenita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfuro gris plomo con brillo metálico y tacto graso; raya verdosa y muy blando.",
+      "Mena usada para endurecer aceros y como lubricante sólido a alta temperatura."
+    ],
+    "info": [
+      "Sulfuro, MoS2: molibdenita, sulfuro de molibdeno.",
+      "Cristales en escamas o en masas, gris plomo a gris acerado.",
+      "Gris plomo, brillo metálico, tacto graso, dureza 1-2, raya verdosa.",
+      "La grafita es más blanda y marca papel; la galena es más densa y de cubos.",
+      "Vetas hidrotermales asociadas a granitos; subproducto de la minería del cobre.",
+      "Mena de molibdeno para aceros y superaleaciones; yacimientos en España y todo el mundo."
+    ]
+  },
+  {
+    "id": "silvana",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/silvana-1.webp"
+    ],
+    "nombre": "Silvana (sylvanita)",
+    "alternativas": [
+      "sylvanita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Teluro de plata y oro, blanco plateado, en cristales o masas en vetas auríferas.",
+      "Mena de oro y plata; brillo metálico y raya gris negruzca."
+    ],
+    "info": [
+      "Teluro, AgAuTe4: silvana o sylvanita, teluro de plata y oro.",
+      "Cristales ortorrómbicos o en masas, blanco plateado a gris.",
+      "Blanco plateado, brillo metálico, dureza 1-2, raya gris negruzca.",
+      "La calaverita es teluro de oro más dorada; la petzita también contiene oro y plata.",
+      "Vetas hidrotermales de oro y plata; asociada a teluroros y otros teluros.",
+      "Mena de oro y plata; yacimientos en Rumania, Estados Unidos, Canadá y España."
+    ]
+  }
+]
