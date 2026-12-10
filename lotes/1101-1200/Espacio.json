@@ -23,7 +23,7 @@
   {
     "id": "cinturon-de-kuiper",
     "tipo": "espacio",
-    "imagenes": ["img/cinturon-de-kuiper-1.webp", "img/cinturon-de-kuiper-2.webp"],
+    "imagenes": ["img/cinturon-de-kuiper-1.webp"],
     "nombre": "Cinturón de Kuiper",
     "alternativas": ["Cinturon de Kuiper", "Cinturón de Edgeworth-Kuiper"],
     "prioridad": "C",

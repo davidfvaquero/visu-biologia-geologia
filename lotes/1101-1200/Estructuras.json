@@ -44,7 +44,7 @@
   {
     "id": "seccion-estalactita",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/seccion-estalactita-1.webp", "img/seccion-estalactita-2.webp"],
+    "imagenes": ["img/seccion-estalactita-2.webp"],
     "nombre": "Sección de estalactita",
     "alternativas": ["Seccion estalactita", "Corte de estalactita", "Estalactita en sección"],
     "prioridad": "B",

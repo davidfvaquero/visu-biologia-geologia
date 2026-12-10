@@ -1,38 +1,5 @@
 [
   {
-    "id": "rhipicephalus-sanguineus",
-    "tipo": "animal",
-    "categoria": "Otros artrópodos",
-    "nombre": "Rhipicephalus sanguineus",
-    "alternativas": [
-      "Garrapata parda del perro"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "reino": "Animalia",
-    "grupo": "Arachnida",
-    "orden": "Ixodida",
-    "cientifico": "Rhipicephalus sanguineus",
-    "pistas": [
-      "Arácnido de ocho patas que se hincha de sangre sobre mamíferos y mascotas.",
-      "Su escudo es pardo y liso; puede transmitir enfermedades al ganado y a los animales de compañía."
-    ],
-    "info": [
-      "Arácnido de la familia Ixodidae (garrapatas duras), no un insecto.",
-      "Hembra de 3 mm en ayunas y hasta 12 mm repleta; escudo pardo, patas claras y capítulo corto.",
-      "Parásito de perros y otros mamíferos; cosmopolita y más abundante en climas cálidos.",
-      "Chupa sangre en tres fases y puede pasar meses sin comer; pone miles de huevos.",
-      "Ixodes ricinus tiene el escudo oscuro y las patas negras; esta lo tiene pardo y corto.",
-      "Vector de la babesiosis y la erliquiosis caninas."
-    ],
-    "imagenes": [
-      "img/rhipicephalus-sanguineus-1.webp",
-      "img/rhipicephalus-sanguineus-2.webp"
-    ]
-  },
-  {
     "id": "erigone-dentipalpis",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
@@ -57,7 +24,6 @@
       "Las linyfidas son la mayor familia de arañas y se dispersan en hilos de seda al viento."
     ],
     "imagenes": [
-      "img/erigone-dentipalpis-1.webp",
       "img/erigone-dentipalpis-2.webp"
     ]
   }

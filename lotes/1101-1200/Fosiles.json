@@ -2,7 +2,7 @@
   {
     "id": "ceratites",
     "tipo": "fosil",
-    "imagenes": ["img/ceratites-1.webp", "img/ceratites-2.webp"],
+    "imagenes": ["img/ceratites-2.webp"],
     "nombre": "Ceratites",
     "alternativas": ["Ceratites sp.", "Ceratites nodosus"],
     "prioridad": "C",
@@ -44,7 +44,7 @@
   {
     "id": "oncolitos",
     "tipo": "fosil",
-    "imagenes": ["img/oncolitos-1.webp", "img/oncolitos-2.webp"],
+    "imagenes": ["img/oncolitos-1.webp"],
     "nombre": "Oncolitos",
     "alternativas": ["Oncolito", "Caliza oncolítica"],
     "prioridad": "C",

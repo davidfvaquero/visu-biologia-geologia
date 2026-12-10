@@ -73,8 +73,7 @@
     "tipo": "animal",
     "categoria": "Mamíferos",
     "imagenes": [
-      "img/talpa-occidentalis-1.webp",
-      "img/talpa-occidentalis-2.webp"
+      "img/talpa-occidentalis-1.webp"
     ],
     "nombre": "Talpa occidentalis",
     "alternativas": [

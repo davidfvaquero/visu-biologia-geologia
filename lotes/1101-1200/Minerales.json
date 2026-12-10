@@ -2,7 +2,7 @@
   {
     "id": "clorita",
     "tipo": "mineral",
-    "imagenes": ["img/clorita-1.webp", "img/clorita-2.webp"],
+    "imagenes": ["img/clorita-1.webp"],
     "nombre": "Clorita",
     "alternativas": ["Cloritas", "Grupo de la clorita", "Clinochlore"],
     "prioridad": "C",
@@ -23,7 +23,7 @@
   {
     "id": "pirargirita",
     "tipo": "mineral",
-    "imagenes": ["img/pirargirita-1.webp", "img/pirargirita-2.webp"],
+    "imagenes": ["img/pirargirita-1.webp"],
     "nombre": "Pirargirita",
     "alternativas": ["Plata roja", "Pirargiritas"],
     "prioridad": "C",
@@ -65,7 +65,7 @@
   {
     "id": "calaverita",
     "tipo": "mineral",
-    "imagenes": ["img/calaverita-1.webp", "img/calaverita-2.webp"],
+    "imagenes": ["img/calaverita-2.webp"],
     "nombre": "Calaverita",
     "alternativas": ["Calaveritas", "Oro telúrico"],
     "prioridad": "A",
@@ -86,7 +86,7 @@
   {
     "id": "petzita",
     "tipo": "mineral",
-    "imagenes": ["img/petzita-1.webp", "img/petzita-2.webp"],
+    "imagenes": ["img/petzita-1.webp"],
     "nombre": "Petzita",
     "alternativas": ["Petzitas"],
     "prioridad": "C",
