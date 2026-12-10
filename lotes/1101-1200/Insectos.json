@@ -1,0 +1,298 @@
+[
+  {
+    "id": "xestia-xanthographa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Xestia xanthographa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Xestia xanthographa",
+    "pistas": [
+      "Polilla parda de final del verano, con manchas claras cuadradas en las alas.",
+      "Vuela de noche y se posa en muros y flores; sus orugas viven entre la hierba."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura 32-42 mm; alas pardas con manchas claras cuadradas y una fina línea oscura.",
+      "Pastizales, dunas y jardines de Europa.",
+      "Vuela en agosto-septiembre; orugas en gramíneas y herbáceas bajas.",
+      "Xestia c-nigrum lleva una marca en forma de C; esta, manchas cuadradas.",
+      "Muy atraída por las flores y por la luz artificial."
+    ],
+    "imagenes": [
+      "img/xestia-xanthographa-1.webp",
+      "img/xestia-xanthographa-2.webp"
+    ]
+  },
+  {
+    "id": "mesapamea-secalis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Mesapamea secalis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Mesapamea secalis",
+    "pistas": [
+      "Polilla parda de alas estrechas que se posa en la hierba y en los muros al atardecer.",
+      "De noche acude a la luz; su oruga sube por los tallos y come las semillas de los cereales."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae (noctuidos).",
+      "Envergadura de 27 a 34 mm; alas pardas con manchas oscuras y una banda clara ondulada.",
+      "Herbazales, pastos, bordes de cultivo y jardines de Europa y Asia templada.",
+      "Vuela de julio a septiembre; la oruga come tallos y semillas de gramíneas.",
+      "Es casi idéntica a Mesapamea didyma: solo se separan mirando los genitales.",
+      "Muy común; de noche acude a la luz y al azúcar de las flores."
+    ],
+    "imagenes": [
+      "img/mesapamea-secalis-1.webp",
+      "img/mesapamea-secalis-2.webp"
+    ]
+  },
+  {
+    "id": "argynnis-aglaja",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Argynnis aglaja",
+    "alternativas": [
+      "Fabriciana aglaja",
+      "Speyeria aglaja",
+      "Náyade"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Argynnis aglaja",
+    "pistas": [
+      "Mariposa grande de alas anaranjadas con puntos negros, que vuela sobre cardos y flores.",
+      "El envés de las alas es verde aceituna con manchas plateadas; la oruga come violetas."
+    ],
+    "info": [
+      "Mariposa de la familia Nymphalidae (ninfaálidas).",
+      "Envergadura de 55 a 65 mm; anverso anaranjado con puntos negros y envés verde oliva con manchas plateadas.",
+      "Praderas floridas, claros de bosque y laderas de montaña de Europa y Asia templada.",
+      "Una generación al año; la oruga se alimenta de violetas y se esconde de día.",
+      "El envés verde con plata la separa de las demás náyades, de envés más pardo.",
+      "Su género se discute (Argynnis, Fabriciana o Speyeria); las guías ibéricas usan Argynnis aglaja."
+    ],
+    "imagenes": [
+      "img/argynnis-aglaja-1.webp",
+      "img/argynnis-aglaja-2.webp"
+    ]
+  },
+  {
+    "id": "carabus-hortensis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Carabus hortensis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Carabidae",
+    "cientifico": "Carabus hortensis",
+    "pistas": [
+      "Escarabajo negro de élitros estriados y borde violáceo que corre por el suelo del bosque.",
+      "No vuela: sale de noche a cazar babosas y gusanos entre la hojarasca."
+    ],
+    "info": [
+      "Escarabajo de la familia Carabidae (carábidos), los escarabajos corredores.",
+      "De 18 a 25 mm; negro brillante, con el borde del tórax y de los élitros violáceo; élitros estriados.",
+      "Bosques caducifolios, setos, parques y jardines de Europa central y occidental.",
+      "Cazador nocturno de babosas, lombrices y larvas; sus alas están atrofiadas y no vuela.",
+      "Otros Carabus ibéricos son más estrechos y con brillos metálicos; este destaca por el borde violáceo.",
+      "Es un depredador útil en el huerto; en la Península vive sobre todo en el norte."
+    ],
+    "imagenes": [
+      "img/carabus-hortensis-1.webp",
+      "img/carabus-hortensis-2.webp"
+    ]
+  },
+  {
+    "id": "carterocephalus-palaemon",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Carterocephalus palaemon",
+    "alternativas": [
+      "Palaemon"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hesperiidae",
+    "cientifico": "Carterocephalus palaemon",
+    "pistas": [
+      "Mariposa pequeña de alas pardas con damero crema y vuelo rápido y a saltos.",
+      "Vive en prados húmedos y claros del bosque; su oruga come gramíneas y tarda dos inviernos."
+    ],
+    "info": [
+      "Mariposa de la familia Hesperiidae (hesperíidos), llamadas saltarinas.",
+      "Envergadura de 25 a 30 mm; alas pardas con manchas anaranjadas y el borde ajedrezado.",
+      "Prados húmedos, claros y bordes de bosque de Europa y Asia hasta Japón.",
+      "Una generación al año; la oruga come gramíneas y pasa dos inviernos antes de crisalidar.",
+      "Es la única saltarina europea con ese damero claro tan marcado en el borde alar.",
+      "En España vuela sobre todo en el tercio norte y en zonas de montaña."
+    ],
+    "imagenes": [
+      "img/carterocephalus-palaemon-1.webp",
+      "img/carterocephalus-palaemon-2.webp"
+    ]
+  },
+  {
+    "id": "lasius-flavus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Lasius flavus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Lasius flavus",
+    "pistas": [
+      "Hormiga minúscula de color amarillo pálido que vive casi siempre bajo tierra.",
+      "Cría pulgones de raíz en cámaras subterráneas y deja montoncitos de tierra fina."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae.",
+      "Obreras de 2 a 4 mm, amarillas y de ojos diminutos; la reina mide 7 a 9 mm y es parda.",
+      "Praderas, jardines y claros de toda Europa y Asia templada.",
+      "Cría pulgones de raíz en cámaras y se alimenta de su melaza; sus nidos forman montículos de tierra.",
+      "Lasius niger es parda y anda por caminos y cocinas; esta es amarilla y casi no sale a la superficie.",
+      "Los montículos de tierra fina sobre el césped son su señal más visible."
+    ],
+    "imagenes": [
+      "img/lasius-flavus-1.webp",
+      "img/lasius-flavus-2.webp"
+    ]
+  },
+  {
+    "id": "myrmica-rubra",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Myrmica rubra",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Myrmica rubra",
+    "pistas": [
+      "Hormiga rojiza de cutícula rugosa, con dos espinitas en el tórax.",
+      "Anida bajo piedras en prados húmedos y pica con aguijón si se la molesta."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae, subfamilia Myrmicinae.",
+      "Obreras de 4 a 5 mm, rojizas y rugosas, con dos espinas en el tórax y aguijón.",
+      "Praderas húmedas, bosques y jardines de Europa y Asia templada.",
+      "Nidos bajo piedras o en la hierba, a menudo con varias reinas; come insectos y melaza.",
+      "Es una de las pocas hormigas europeas que pica de verdad con aguijón.",
+      "Introducida en Norteamérica, donde es una invasora molesta."
+    ],
+    "imagenes": [
+      "img/myrmica-rubra-1.webp",
+      "img/myrmica-rubra-2.webp"
+    ]
+  },
+  {
+    "id": "noctua-fimbriata",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Noctua fimbriata",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Noctua fimbriata",
+    "pistas": [
+      "Polilla grande de tonos anaranjados y pardos que descansa con las alas planas.",
+      "Sale de noche de junio a septiembre y acude a la luz; su oruga come hierbas bajas."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura de 45 a 50 mm; alas anteriores anaranjadas o pardas con una banda clara y el centro oscuro.",
+      "Bosques, setos y jardines de Europa, norte de África y Asia templada.",
+      "Vuela de junio a septiembre; la oruga come dientes de león, llantén y otras herbáceas.",
+      "Es la mayor de las polillas del género, más anaranjada y con la banda clara cerca del borde.",
+      "De noche se posa en muros y troncos con las alas extendidas y planas."
+    ],
+    "imagenes": [
+      "img/noctua-fimbriata-1.webp",
+      "img/noctua-fimbriata-2.webp"
+    ]
+  },
+  {
+    "id": "pyrgus-armoricanus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Pyrgus armoricanus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hesperiidae",
+    "cientifico": "Pyrgus armoricanus",
+    "pistas": [
+      "Saltarina pequeña de alas pardas moteadas de blanco y flecos a cuadros.",
+      "Vuela bajo sobre pastos secos y se posa en el suelo; su oruga come rosáceas rastreras."
+    ],
+    "info": [
+      "Mariposa de la familia Hesperiidae (hesperíidos).",
+      "Envergadura de 22 a 26 mm; alas pardas con manchas blancas y flecos ajedrezados.",
+      "Pastos secos, matorral bajo y lugares pedregosos del oeste y centro de Europa.",
+      "Una generación al año; la oruga come Potentilla y otras rosáceas rastreras.",
+      "En el grupo de Pyrgus hay que mirar el envés y los genitales; las manchas blancas ayudan.",
+      "Es una de las saltarinas más pequeñas, de vuelo rapidísimo y rasante."
+    ],
+    "imagenes": [
+      "img/pyrgus-armoricanus-1.webp",
+      "img/pyrgus-armoricanus-2.webp"
+    ]
+  },
+  {
+    "id": "xylocampa-areola",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Xylocampa areola",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Xylocampa areola",
+    "pistas": [
+      "Polilla gris de final del invierno que se camufla en muros y troncos con líquenes.",
+      "Es de las primeras en volar, desde febrero; su oruga come hojas de madreselva."
+    ],
+    "info": [
+      "Polilla de la familia Noctuidae.",
+      "Envergadura de 30 a 36 mm; alas grises con líneas negras y una mancha oscura arqueada.",
+      "Setos, jardines y bosques claros de Europa occidental.",
+      "Vuela de febrero a mayo, cuando aún hay pocas polillas; la oruga come madreselva.",
+      "La mancha oscura en arco de las alas anteriores la separa de las demás de su tamaño.",
+      "Su dibujo la camufla casi por completo sobre la corteza y el liquen."
+    ],
+    "imagenes": [
+      "img/xylocampa-areola-1.webp",
+      "img/xylocampa-areola-2.webp"
+    ]
+  }
+]

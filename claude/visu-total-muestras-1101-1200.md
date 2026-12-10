@@ -131,3 +131,73 @@ Notas:
   lo disputado.
 - **Fotos dudosas**: ninguna enviada a `img/dudosas/`; las descartadas se rechazaron antes de escribir.
 
+
+
+# Lote 1101-1200 — Invertebrados: insectos, otros artrópodos, moluscos y otros invertebrados (tarjeta t_360995f2)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24).
+Entran **16 muestras** (Insectos 10, Otros artrópodos 2, Otros invertebrados 4). Moluscos queda a 0 y
+Otros artrópodos a 2: el resto de filas C de esos dos grupos no tiene ninguna foto limpia (ver abajo).
+
+Se aplicó primero `lotes/pendientes-foto/` de estos grupos:
+- `xestia-xanthographa` (Insectos, C): **resuelta**; sale de `lotes/pendientes-foto/Insectos.json`
+  (queda vacío). Dos fotos de iNaturalist (CC BY, fondo de madera natural).
+- `musculus-niger` (Moluscos, C): **sigue pendiente**. Las dos únicas fotos con licencia válida de Commons
+  (A. C. Tatarinov, CC0) son la valva dentro de una bolsa de plástico con etiqueta detrás y dos valvas con
+  regla de 10 mm. Queda con ficha y pistas en `lotes/pendientes-foto/Moluscos.json`.
+- `chaetopterus-variopedatus` (Otros invertebrados, B): **resuelta**; sale de
+  `lotes/pendientes-foto/Otros-invertebrados.json` (que queda vacío). Las fotos anteriores de iNaturalist
+  eran nocturnas y no se reconocía el tubo; ahora entran dos tomas de día (una de Cádiz) donde se ven los
+  tubos de pergamino sobre la arena y entre conchas.
+- `branchiostoma-lanceolatum`: ya estaba publicado en el lote 11; no se toca.
+
+Después se recorrieron las filas B (y C cuando las B no tenían foto) de esos grupos en
+`claude/visu-total-lista.md`. Casi todas las B de estos grupos son erratas o muestras de otros grupos
+(«vibrio-cholerae», «ornithorhynchus-anatinus», «chelonia-mydas», «egagrópila», «hemocianina»…) o ya están
+publicadas; las C marinas se habían descartado en los lotes 10 y 11 por manos, cubetas y reglas.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| xestia-xanthographa | animal | Xestia xanthographa | C | Insecta | 2 |
+| mesapamea-secalis | animal | Mesapamea secalis | C | Insecta | 2 |
+| argynnis-aglaja | animal | Argynnis aglaja | C | Insecta | 2 |
+| carabus-hortensis | animal | Carabus hortensis | C | Insecta | 2 |
+| carterocephalus-palaemon | animal | Carterocephalus palaemon | C | Insecta | 2 |
+| lasius-flavus | animal | Lasius flavus | C | Insecta | 2 |
+| myrmica-rubra | animal | Myrmica rubra | C | Insecta | 2 |
+| noctua-fimbriata | animal | Noctua fimbriata | C | Insecta | 2 |
+| pyrgus-armoricanus | animal | Pyrgus armoricanus | C | Insecta | 2 |
+| xylocampa-areola | animal | Xylocampa areola | C | Insecta | 2 |
+| rhipicephalus-sanguineus | animal | Rhipicephalus sanguineus | B | Arachnida | 2 |
+| erigone-dentipalpis | animal | Erigone dentipalpis | C | Arachnida | 2 |
+| chaetopterus-variopedatus | animal | Chaetopterus variopedatus | B | Polychaeta | 2 |
+| sphaerechinus-granularis | animal | Sphaerechinus granularis | C | Echinoidea | 2 |
+| porania-pulvillus | animal | Porania pulvillus | C | Asteroidea | 2 |
+| tubipora-musica | animal | Tubipora musica | B | Anthozoa | 2 |
+
+Notas de contenido y de fotos:
+
+- **Nombres disputados**: `argynnis-aglaja` se publica con el nombre clásico de las guías ibéricas y las
+  alternativas `Fabriciana aglaja` y `Speyeria aglaja`; GBIF acepta hoy *Speyeria*, pero las guías españolas
+  siguen usando *Argynnis* y la ficha lo dice sin dar por bueno un único género.
+- **Mesapamea secalis** es indistinguible al ojo de *M. didyma*; la ficha lo advierte en la línea de
+  diferencias en vez de afirmar una identificación por externos.
+- **Rhipicephalus sanguineus** va en «Otros artrópodos» (arácnido, no insecto) y su ficha lo recuerda.
+- **Sphaerechinus granularis** y **Porania pulvillus** están en la lista bajo «Otros artrópodos», pero son
+  equinodermos: la categoría del fragmento es «Otros invertebrados» (la que deriva la app del grupo).
+- **No entran por falta de foto limpia** (revisadas en este lote): `xenostrobus-pulex` y
+  `zygochlamys-delicatula` (especies del hemisferio sur que no cuadran con las citas gallegas; sus fotos sí
+  son limpias, pero enseñarían una identificación falsa), `modiolula-phaseolina`, `crenella-decussata`
+  (solo cajas de museo con etiquetas manuscritas), `musculus-costulatus` (valvas sobre fondo negro con
+  escala), `mytilaster-minimus` y `flexopecten-flexuosus` (H. Zell: varias valvas sobre fondo negro; la otra
+  toma de *Flexopecten* lleva un «28mm» impreso), `eurynome-aspera` (solo ejemplares de museo),
+  `anapagurus-laevis`, `munida-sarsi`, `macropodia-tenuirostris`, `inachus-leptochirus` y
+  `clibanarius-misanthropus` (sin observaciones con licencia válida; *C. misanthropus* es sinónimo de
+  *C. erythropus*, ya publicado), `erigone-atra` (preparaciones de microscopio con barras de 1 mm) y
+  `turritopsis-nutricula` (solo láminas antiguas y una foto suelta con dudas de especie).
+- **Fotos**: 33 WebP (~800 px, ≤90 KB) con licencia CC0/CC BY/CC BY-SA, casi todas de iNaturalist; las de
+  *Musculus*, *Tubipora* y *Chaetopterus* de día vienen de Wikimedia Commons. Ninguna foto a `img/dudosas/`:
+  las descartadas eran claramente malas (manos, reglas, etiquetas, fondos negros, collages de valvas).
+- **Wikimedia Commons** respondió 429 («too many requests») durante más de media sesión, también en
+  `upload.wikimedia.org`; se resolvió pidiendo las miniaturas por `commons.wikimedia.org/w/thumb.php`, que
+  sí servía los ficheros.

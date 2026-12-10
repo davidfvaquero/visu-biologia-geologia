@@ -1,0 +1,64 @@
+[
+  {
+    "id": "rhipicephalus-sanguineus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Rhipicephalus sanguineus",
+    "alternativas": [
+      "Garrapata parda del perro"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Ixodida",
+    "cientifico": "Rhipicephalus sanguineus",
+    "pistas": [
+      "Arácnido de ocho patas que se hincha de sangre sobre mamíferos y mascotas.",
+      "Su escudo es pardo y liso; puede transmitir enfermedades al ganado y a los animales de compañía."
+    ],
+    "info": [
+      "Arácnido de la familia Ixodidae (garrapatas duras), no un insecto.",
+      "Hembra de 3 mm en ayunas y hasta 12 mm repleta; escudo pardo, patas claras y capítulo corto.",
+      "Parásito de perros y otros mamíferos; cosmopolita y más abundante en climas cálidos.",
+      "Chupa sangre en tres fases y puede pasar meses sin comer; pone miles de huevos.",
+      "Ixodes ricinus tiene el escudo oscuro y las patas negras; esta lo tiene pardo y corto.",
+      "Vector de la babesiosis y la erliquiosis caninas."
+    ],
+    "imagenes": [
+      "img/rhipicephalus-sanguineus-1.webp",
+      "img/rhipicephalus-sanguineus-2.webp"
+    ]
+  },
+  {
+    "id": "erigone-dentipalpis",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "nombre": "Erigone dentipalpis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Linyphiidae",
+    "cientifico": "Erigone dentipalpis",
+    "pistas": [
+      "Araña minúscula de patas claras que teje una tela plana entre la hierba.",
+      "El macho lleva un diente curvado en los palpos; sin lupa es casi indistinguible."
+    ],
+    "info": [
+      "Araña de la familia Linyphiidae (arañas sábana).",
+      "Macho de 2 a 3 mm; cefalotórax pardo rojizo, abdomen gris oscuro y patas amarillentas.",
+      "Praderas, cultivos y jardines de Europa y Asia; muy común cerca del suelo.",
+      "Teje una tela pequeña y plana entre la hierba y caza insectos diminutos.",
+      "Las especies de Erigone apenas se distinguen; hay que ver los palpos del macho.",
+      "Las linyfidas son la mayor familia de arañas y se dispersan en hilos de seda al viento."
+    ],
+    "imagenes": [
+      "img/erigone-dentipalpis-1.webp",
+      "img/erigone-dentipalpis-2.webp"
+    ]
+  }
+]

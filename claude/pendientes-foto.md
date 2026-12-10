@@ -407,3 +407,24 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
 - **Resueltas que el lote 11 dejó fuera y ahora sí tienen foto limpia**: `cariotipo-masculino` (cariograma
   46,XY del NHGRI), `posta-de-aplysia` (dos puestas de huevos, en arena y sobre roca), `enterobacter-cloacae`
   (montaje húmedo y colonias en CLED) y `proteus-vulgaris` (agar sangre con crecimiento en oleadas).
+
+## Lote 12 — invertebrados (2026-12-10, t_360995f2)
+
+- **Resueltas y pasadas a `lotes/1101-1200/`**: `xestia-xanthographa` (Insectos, C) con dos fotos CC BY de
+  iNaturalist sobre madera; `chaetopterus-variopedatus` (Otros invertebrados, B) con dos fotos de día
+  (iNaturalist CC BY, una de Cádiz) donde se ven los tubos de pergamino sobre arena y entre conchas.
+  Los pendientes `Insectos.json` y `Otros-invertebrados.json` quedan vacíos.
+- **Sigue pendiente**: `musculus-niger` (Moluscos, C). Las dos únicas fotos con licencia válida de Commons
+  son la valva dentro de una bolsa de plástico con etiqueta detrás y dos valvas con regla de 10 mm; no hay
+  tercera. La ficha y las pistas se conservan en `lotes/pendientes-foto/Moluscos.json`.
+- **No entran por falta de foto limpia** (revisadas en este lote): ver la sección de la tarjeta en
+  `claude/visu-total-muestras-1101-1200.md`. Resumen: en Moluscos se descartaron `musculus-costulatus`,
+  `mytilaster-minimus`, `flexopecten-flexuosus`, `modiolula-phaseolina` y `crenella-decussata` (fondos negros,
+  escalas impresas o cajas de museo) y `xenostrobus-pulex` y `zygochlamys-delicatula` por ser especies del
+  hemisferio sur que no cuadran con las citas gallegas; en Otros artrópodos, `anapagurus-laevis`,
+  `munida-sarsi`, `macropodia-tenuirostris`, `inachus-leptochirus`, `eurynome-aspera` y
+  `clibanarius-misanthropus` (sin fotos con licencia válida o solo ejemplares de museo).
+- **Wikimedia Commons** dio 429 («too many requests») en `upload.wikimedia.org` durante buena parte de la
+  sesión; las miniaturas se pudieron bajar por `commons.wikimedia.org/w/thumb.php?f=<fichero>&w=<ancho>`.
+- Ninguna foto a `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas, fondos
+  negros, collages de valvas).

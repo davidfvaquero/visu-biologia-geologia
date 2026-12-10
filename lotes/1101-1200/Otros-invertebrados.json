@@ -1,0 +1,130 @@
+[
+  {
+    "id": "chaetopterus-variopedatus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/chaetopterus-variopedatus-1.webp",
+      "img/chaetopterus-variopedatus-2.webp"
+    ],
+    "nombre": "Chaetopterus variopedatus",
+    "alternativas": [
+      "Gusano pergamino",
+      "Gusano de tubo de pergamino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Spionida",
+    "cientifico": "Chaetopterus variopedatus",
+    "pistas": [
+      "Vive enterrado en la arena dentro de una funda blanda, con dos extremos al descubierto.",
+      "Tiene dos brazos plumosos para filtrar y un cuerpo con ventosas y paletas."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Chaetopteridae, llamado gusano pergamino.",
+      "Cuerpo de hasta 25 cm en un tubo de 30-60 cm, blando y con tres regiones; dos brazos plumosos.",
+      "Arenas y fangos del Atlántico y del Mediterráneo, desde la orilla al submareal.",
+      "Filtra el agua con una red de mucus que mueve con las paletas del cuerpo.",
+      "Su tubo rígido y translúcido es inconfundible; otros poliquetos viven en tubos calcáreos o de arena.",
+      "Produce luz azul (bioluminiscencia) en el mucus; el tubo aparece varado en las playas."
+    ]
+  },
+  {
+    "id": "sphaerechinus-granularis",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Sphaerechinus granularis",
+    "alternativas": [
+      "Erizo violáceo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Toxopneustidae",
+    "cientifico": "Sphaerechinus granularis",
+    "pistas": [
+      "Equinodermo de espinas cortas y romas, moradas con la punta blanca.",
+      "Raspa algas del fondo con su aparato masticador y se esconde en grietas de día."
+    ],
+    "info": [
+      "Equinodermo de la familia Toxopneustidae.",
+      "Erizo de 10 a 15 cm de diámetro, con espinas cortas y romas, violáceas y de punta blanca.",
+      "Fondos de algas y praderas marinas del Atlántico oriental y del Mediterráneo.",
+      "Raspa algas con la linterna de Aristóteles; de día se refugia en grietas y bajo piedras.",
+      "Paracentrotus lividus tiene espinas largas y afiladas; este las tiene cortas y granulosas.",
+      "Hay ejemplares casi blancos; es comestible pero mucho menos apreciado que el erizo de mar común."
+    ],
+    "imagenes": [
+      "img/sphaerechinus-granularis-1.webp",
+      "img/sphaerechinus-granularis-2.webp"
+    ]
+  },
+  {
+    "id": "porania-pulvillus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Porania pulvillus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Asteroidea",
+    "orden": "Valvatida",
+    "cientifico": "Porania pulvillus",
+    "pistas": [
+      "Estrella de mar abombada, de brazos cortos y color rojo anaranjado.",
+      "Vive sobre fango y arena del Atlántico norte y se alimenta de lo que hay en el sedimento."
+    ],
+    "info": [
+      "Equinodermo de la familia Poraniidae (estrella de mar).",
+      "Cinco brazos cortos y gruesos, 8 a 12 cm, cuerpo abombado y rojo o anaranjado con la punta blanca.",
+      "Fondos de fango, arena y roca del Atlántico norte, de 10 a 300 m.",
+      "Recoge detritos y pequeños organismos del sedimento; se hincha de agua para moverse.",
+      "Asterias rubens es plana y de brazos largos; esta es abombada y de brazos muy cortos.",
+      "No pincha: sus espinas son diminutas y no molestan al buceador."
+    ],
+    "imagenes": [
+      "img/porania-pulvillus-1.webp",
+      "img/porania-pulvillus-2.webp"
+    ]
+  },
+  {
+    "id": "tubipora-musica",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Tubipora musica",
+    "alternativas": [
+      "Coral órgano",
+      "Coral tubíporo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Anthozoa",
+    "orden": "Alcyonacea",
+    "cientifico": "Tubipora musica",
+    "pistas": [
+      "Colonias de tubos rojos paralelos unidos por placas, como los caños de un instrumento.",
+      "Cada tubo aloja un pólipo con ocho tentáculos; vive en arrecifes del Indo-Pacífico."
+    ],
+    "info": [
+      "Cnidario antozoo de la familia Tubiporidae (corales blandos).",
+      "Colonias de tubos rojos paralelos unidos por placas horizontales, de hasta 30 cm.",
+      "Arrecifes y lagunas del Indo-Pacífico, en aguas someras y protegidas.",
+      "Cada tubo aloja un pólipo con ocho tentáculos; el esqueleto es de espículas rojas con sales de hierro.",
+      "Es el único coral con esqueleto de tubos rojos tan marcados; los corales duros no tienen esa forma.",
+      "Su esqueleto se ha usado como piedra ornamental, la tubiporita."
+    ],
+    "imagenes": [
+      "img/tubipora-musica-1.webp",
+      "img/tubipora-musica-2.webp"
+    ]
+  }
+]
