@@ -509,6 +509,18 @@
     "enlace": "https://www.inaturalist.org/observations/334239331",
     "url": "https://www.inaturalist.org/observations/334239331"
   },
+  "anortosita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Anorthosite_(Ankafotia_Anorthosite_Massif,_Neoproterozoic,_~660_Ma;_Madagascar)_14.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Anorthosite_(Ankafotia_Anorthosite_Massif,_Neoproterozoic,_~660_Ma;_Madagascar)_14.jpg"
+  },
+  "anortosita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Anorthosite_(Laramie_Anorthosite_Complex,_Mesoproterozoic,_1.43_Ga;_Sybille_Canyon,_Laramie_Range,_Wyoming,_USA)_3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Anorthosite_(Laramie_Anorthosite_Complex,_Mesoproterozoic,_1.43_Ga;_Sybille_Canyon,_Laramie_Range,_Wyoming,_USA)_3.jpg"
+  },
   "anthocharis-cardamines-1": {
     "autor": "D. Rafael S. Fernandes",
     "licencia": "CC BY",
@@ -844,6 +856,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/417470517",
     "url": "https://www.inaturalist.org/observations/417470517"
+  },
+  "arista-1": {
+    "autor": "Ron Clausen",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ripsaw_Ridge_from_Magic_Mountain.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ripsaw_Ridge_from_Magic_Mountain.jpg"
+  },
+  "arista-2": {
+    "autor": "Jean-Louis Pitteloud",
+    "licencia": "CC BY-SA 2.0 fr",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ar%C3%AAte_du_Brouillard.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ar%C3%AAte_du_Brouillard.jpg"
   },
   "armeria-maritima-1": {
     "autor": "fede_munoz",
@@ -1235,6 +1259,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:AlguesConc9.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:AlguesConc9.JPG"
   },
+  "biotita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Biotite_mica_3_(31304651483).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Biotite_mica_3_(31304651483).jpg"
+  },
+  "biotita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg"
+  },
   "blastoideos-1": {
     "autor": "Diego Delso",
     "licencia": "CC BY-SA 4.0",
@@ -1601,6 +1637,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg"
   },
+  "calamites-1": {
+    "autor": "Ghedoghedo",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calamites_cisti.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Calamites_cisti.JPG"
+  },
+  "calamites-2": {
+    "autor": "Ghedo",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calamites_brongniarti_Commentry.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calamites_brongniarti_Commentry.jpg"
+  },
   "calaverita-2": {
     "autor": "Robert M. Lavinsky",
     "licencia": "CC BY-SA 3.0",
@@ -1708,6 +1756,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Caloplaca_marina_lichen_at_Saltcoats_harbour,_North_Ayrshire,_Scotland.jpg"
+  },
+  "calymene-1": {
+    "autor": "Hallettx",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calymene_Trilobite_Fossil.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calymene_Trilobite_Fossil.jpg"
+  },
+  "calymene-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calymene_blumenbachii_(fossil_trilobite)_(Much_Wenlock_Limestone,_Middle_Silurian;_Wrens_Nest,_Dudley,_England)_5.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calymene_blumenbachii_(fossil_trilobite)_(Much_Wenlock_Limestone,_Middle_Silurian;_Wrens_Nest,_Dudley,_England)_5.jpg"
   },
   "camponotus-herculeanus-1": {
     "autor": "Philipp Hoenle",
@@ -3122,6 +3182,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Globular_Cluster_M10.jpg"
   },
+  "cumulo-m13-1": {
+    "autor": "Keesscherer",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Great_Globular_Cluster_in_Hercules_Messier_13_(M13).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Great_Globular_Cluster_in_Hercules_Messier_13_(M13).jpg"
+  },
   "cupido-argiades-1": {
     "autor": "Norio Nomura",
     "licencia": "CC BY-SA",
@@ -3278,6 +3344,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Landslide_Scar_(8304420059).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Landslide_Scar_(8304420059).jpg"
   },
+  "diatomita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Diatomite_(Sisquoc_Formation,_Miocene-Pliocene;_Palos_Colorados_Quarry,_California,_USA)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Diatomite_(Sisquoc_Formation,_Miocene-Pliocene;_Palos_Colorados_Quarry,_California,_USA)_1.jpg"
+  },
+  "diatomita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Diatomite_(Sisquoc_Formation,_Miocene-Pliocene;_Palos_Colorados_Quarry,_California,_USA)_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Diatomite_(Sisquoc_Formation,_Miocene-Pliocene;_Palos_Colorados_Quarry,_California,_USA)_2.jpg"
+  },
   "dicentrarchus-labrax-1": {
     "autor": "Mirela",
     "licencia": "CC0",
@@ -3405,6 +3483,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Median_Wasp._Dolichovespula_media_(35369679250).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Median_Wasp._Dolichovespula_media_(35369679250).jpg"
+  },
+  "dolina-1": {
+    "autor": "Hendrik Dacquin from Gent, Belgium",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sink_hole.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sink_hole.jpg"
+  },
+  "dolina-2": {
+    "autor": "IgorTrieste",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Karst_sinkhole_with_snow-drift.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Karst_sinkhole_with_snow-drift.jpg"
   },
   "dolomia-1": {
     "autor": "Nessa Eull",
@@ -3718,6 +3808,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
   },
+  "epsomita-1": {
+    "autor": "Manuel Pina L",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epsomita_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epsomita_01.jpg"
+  },
+  "epsomita-2": {
+    "autor": "Manuel Pina L",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epsomita_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epsomita_02.jpg"
+  },
   "equinoideos-1": {
     "autor": "Natural history museum of Neuchâtel",
     "licencia": "CC BY-SA 4.0",
@@ -4011,6 +4113,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:00_1291_Cevennen,_Frankreich_-_Grotte_des_Demoiselles.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:00_1291_Cevennen,_Frankreich_-_Grotte_des_Demoiselles.jpg"
+  },
+  "estalagmita-1": {
+    "autor": "Ivanna 3",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stalagmite_in_Vrelo_Cave.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stalagmite_in_Vrelo_Cave.jpg"
+  },
+  "estalagmita-2": {
+    "autor": "W. Bulach",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:00_0133_Cevennen_-_Aven_d%C2%B4Ornac.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:00_0133_Cevennen_-_Aven_d%C2%B4Ornac.jpg"
   },
   "estaurolita-1": {
     "autor": "Zbynek Burival",
@@ -4366,6 +4480,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fomes_fomentarius_2010_G2.jpg"
   },
+  "foraminiferos-1": {
+    "autor": "Hannes Grobe",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:1979-rem_04_hg.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:1979-rem_04_hg.jpg"
+  },
+  "foraminiferos-2": {
+    "autor": "Hannes Grobe",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg"
+  },
   "formica-rufa-1": {
     "autor": "EstebanMH",
     "licencia": "CC BY",
@@ -4578,6 +4704,18 @@
     "licencia": "CC BY-SA",
     "enlace": "https://www.inaturalist.org/photos/262908815",
     "url": "https://www.inaturalist.org/photos/262908815"
+  },
+  "ganimedes-1": {
+    "autor": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ganymede_-_Perijove_34_Composite.jpg"
+  },
+  "ganimedes-2": {
+    "autor": "Wikideas1",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ganymede_2.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Ganymede_2.png"
   },
   "garrulus-glandarius-1": {
     "autor": "Helen Bovill",
@@ -4818,6 +4956,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/355302737",
     "url": "https://www.inaturalist.org/photos/355302737"
+  },
+  "granulita-1": {
+    "autor": "desconocido",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Granulito.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Granulito.jpg"
+  },
+  "granulita-2": {
+    "autor": "No machine-readable author provided. Zimbres assumed (based on copyright claims).",
+    "licencia": "CC BY 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Granulite.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Granulite.jpg"
   },
   "graphosoma-lineatum-1": {
     "autor": "Quartl",
@@ -5360,6 +5510,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/395577821",
     "url": "https://www.inaturalist.org/observations/395577821"
+  },
+  "io-1": {
+    "autor": "NASA / JPL / University of Arizona",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Io_highest_resolution_true_color.jpg"
+  },
+  "io-2": {
+    "autor": "desconocido",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Io_(north_pole)_from_Galileo_and_Voyager_missions.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Io_(north_pole)_from_Galileo_and_Voyager_missions.jpg"
   },
   "iris-oratoria-1": {
     "autor": "SteveM4560",
@@ -6255,6 +6417,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Polished_slice_of_petrified_wood.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Polished_slice_of_petrified_wood.jpg"
   },
+  "magnesita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Magnesite_piece.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Magnesite_piece.jpg"
+  },
+  "magnesita-2": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:MagnesiteSaxe.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:MagnesiteSaxe.jpg"
+  },
   "malaquita-1": {
     "autor": "TheFurther21",
     "licencia": "CC BY-SA 4.0",
@@ -6614,6 +6788,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_Dykes_in_Migmatitic_Gneiss_Kosterhavet_Sweden_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolerite_Dykes_in_Migmatitic_Gneiss_Kosterhavet_Sweden_2.jpg"
+  },
+  "milonita-1": {
+    "autor": "Nessa Eull",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Mylonite_(GeoDIL_number_-_512).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mylonite_(GeoDIL_number_-_512).jpg"
+  },
+  "milonita-2": {
+    "autor": "Piotr Sosnowski",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ska%C5%82a_zmyllonityzowana.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ska%C5%82a_zmyllonityzowana.jpg"
   },
   "milvus-migrans-1": {
     "autor": "andrewbazdyrev",
@@ -6982,6 +7168,12 @@
     "licencia": "dominio público (NASA)",
     "enlace": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053",
     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053"
+  },
+  "nebulosa-helice-1": {
+    "autor": "NASA, ESA, C.R. O'Dell (Vanderbilt University), M. Meixner and P. McCullough (STScI)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:NGC7293_(2004).jpg"
   },
   "nebulosa-laguna-1": {
     "autor": "NASA/ESA",
@@ -7937,6 +8129,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Picea_abies_001.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Picea_abies_001.jpg"
   },
+  "pico-piramidal-1": {
+    "autor": "duo",
+    "licencia": "CC BY-SA 2.0 fr",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Matterhorn_-_North_face_(2).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Matterhorn_-_North_face_(2).jpg"
+  },
+  "pico-piramidal-2": {
+    "autor": "Carsten Steger",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Matterhorn_(view_from_the_north).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Matterhorn_(view_from_the_north).jpg"
+  },
   "picus-viridis-1": {
     "autor": "SteveM4560",
     "licencia": "CC BY",
@@ -8122,6 +8326,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Bebedourite_(Serra_Negra-Salitre_Complex,_Late_Cretaceous,_83-84_Ma;_NNE_of_Araxa,_Minas_Gerais_State,_Brazil)_3_(48650075986).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Bebedourite_(Serra_Negra-Salitre_Complex,_Late_Cretaceous,_83-84_Ma;_NNE_of_Araxa,_Minas_Gerais_State,_Brazil)_3_(48650075986).jpg"
+  },
+  "pirrotina-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pyrrhotite-t07-117a.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyrrhotite-t07-117a.jpg"
+  },
+  "pirrotina-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pyrrhotite_crystal_(Dalnegorsk,_Russia)_3_(18263429053).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyrrhotite_crystal_(Dalnegorsk,_Russia)_3_(18263429053).jpg"
   },
   "placa-cribosa-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
@@ -8989,6 +9205,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Riparia_riparia_Tommy_Thompson_Park_Toronto.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Riparia_riparia_Tommy_Thompson_Park_Toronto.jpg"
   },
+  "rodocrosita-1": {
+    "autor": "Eric Hunt",
+    "licencia": "CC BY-SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Searchlight_Rhodochrosite_Crystal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Searchlight_Rhodochrosite_Crystal.jpg"
+  },
+  "rodocrosita-2": {
+    "autor": "ZYjacklin",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Single_rhodochrosite_crystal.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Single_rhodochrosite_crystal.png"
+  },
   "rosalia-alpina-1": {
     "autor": "IvanHabiprot",
     "licencia": "CC BY 4.0",
@@ -9434,6 +9662,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg"
+  },
+  "serpentinita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serpentinite_(New_Idria_Serpentinite,_Middle_Miocene,_~14_Ma;_Green_Fire_Mine,_California,_USA)_9.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serpentinite_(New_Idria_Serpentinite,_Middle_Miocene,_~14_Ma;_Green_Fire_Mine,_California,_USA)_9.jpg"
+  },
+  "serpentinita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serpentinite_2_(45536947255).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serpentinite_2_(45536947255).jpg"
   },
   "serranus-cabrilla-1": {
     "autor": "Jérémy Capelle",
@@ -10161,6 +10401,12 @@
     "enlace": "https://www.inaturalist.org/observations/103191200",
     "url": "https://www.inaturalist.org/observations/103191200"
   },
+  "tentaculitos-1": {
+    "autor": "Kyle Hartshorn",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tentaculites_among_the_bryozoans.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tentaculites_among_the_bryozoans.jpg"
+  },
   "tephrita-1": {
     "autor": "Marek Novotňák",
     "licencia": "CC BY-SA 4.0",
@@ -10329,6 +10575,12 @@
     "enlace": "https://science.nasa.gov/resource/the-blue-marble/",
     "url": "https://science.nasa.gov/resource/the-blue-marble/"
   },
+  "tilita-1": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tillite_(GeoDIL_number_-_2255).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tillite_(GeoDIL_number_-_2255).jpg"
+  },
   "timon-lepidus-1": {
     "autor": "Bernard DUPONT from FRANCE",
     "licencia": "CC BY-SA 2.0",
@@ -10341,11 +10593,35 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Timon_lepidus_Jugendzeichnung_Spanien.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Timon_lepidus_Jugendzeichnung_Spanien.jpg"
   },
+  "titan-1": {
+    "autor": "NASA/JPL-Caltech/SSI/Kevin M. Gill",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Titan_in_true_color_by_Kevin_M._Gill.jpg"
+  },
+  "titan-2": {
+    "autor": "Justin Cowart",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Titan_-_Cassini_(31526515062).png",
+    "url": "https://commons.wikimedia.org/wiki/File:Titan_-_Cassini_(31526515062).png"
+  },
   "toba-caliza-1": {
     "autor": "José Saíz Valero",
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG"
+  },
+  "tombolo-1": {
+    "autor": "Steffen Mokosch",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Presquile_de_Giens_and_Hyeres_aerial_view.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Presquile_de_Giens_and_Hyeres_aerial_view.jpg"
+  },
+  "tombolo-2": {
+    "autor": "Mickaël BRUNO",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tombolo_a%C3%A9rien.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tombolo_a%C3%A9rien.jpg"
   },
   "tonalita-1": {
     "autor": "Ingwik",
@@ -10521,6 +10797,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Turbidite-California.jpeg",
     "url": "https://commons.wikimedia.org/wiki/File:Turbidite-California.jpeg"
   },
+  "turmalina-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Schorl_tourmaline_10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Schorl_tourmaline_10.jpg"
+  },
+  "turmalina-2": {
+    "autor": "W.carter",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dark_green,_almost_black_tourmaline_crystal_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dark_green,_almost_black_tourmaline_crystal_2.jpg"
+  },
   "turritella-fosil-1": {
     "autor": "Diego Delso",
     "licencia": "CC BY-SA 4.0",
@@ -10658,6 +10946,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_U-Shaped_Valley,_Glacier_Bay_National_Park_(32239264760).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Glacier_Landforms_U-Shaped_Valley,_Glacier_Bay_National_Park_(32239264760).jpg"
+  },
+  "valle-en-v-1": {
+    "autor": "Daniel Case",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Firth_River,_tributary_and_V-shaped_valley,_Ivvavik_National_Park,_YT.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Firth_River,_tributary_and_V-shaped_valley,_Ivvavik_National_Park,_YT.jpg"
+  },
+  "valle-en-v-2": {
+    "autor": "Nataev",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ak-Suu_River_near_Deynoo.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Ak-Suu_River_near_Deynoo.JPG"
   },
   "vanellus-vanellus": {
     "autor": "Eddy Van 3000",

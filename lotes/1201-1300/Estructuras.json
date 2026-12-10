@@ -1,0 +1,128 @@
+[
+  {
+    "id": "dolina",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/dolina-1.webp", "img/dolina-2.webp"],
+    "nombre": "Dolina",
+    "alternativas": ["Dolina kárstica", "Dolinas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Hoyo cerrado en la caliza por el que el agua se cuela y agranda la roca.",
+      "Suelen salpicar las mesetas de caliza, redondos y con arcilla roja en el fondo."
+    ],
+    "info": [
+      "Forma kárstica de disolución: depresión cerrada.",
+      "El agua disuelve la caliza por las juntas y el fondo se hunde o se ensancha.",
+      "Hoyo cerrado, redondo u oval, con paredes y fondo; a veces con agua o arcilla roja.",
+      "La sima es una cavidad vertical; el poljé es una depresión mucho mayor; el lapiaz está surcado.",
+      "Dolinas en Picos de Europa, en las Sierras Subbéticas y en el Torcal de Antequera.",
+      "Señalan karst activo; indican riesgo de hundimiento y guían el agua subterránea."
+    ]
+  },
+  {
+    "id": "estalagmita",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/estalagmita-1.webp", "img/estalagmita-2.webp"],
+    "nombre": "Estalagmita",
+    "alternativas": ["Estalagmitas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concreción que crece desde el suelo de una cueva hacia arriba.",
+      "La caliza disuelta vuelve a precipitar gota a gota y levanta un pilar estriado."
+    ],
+    "info": [
+      "Espeleotema de crecimiento: concreción del suelo de una cueva.",
+      "El agua con carbonato cálcico gotea y precipita calcita al perder el CO2.",
+      "Columna que crece desde el suelo hacia arriba, de base ancha y superficie estriada o nodosa.",
+      "La estalactita cuelga del techo y crece hacia abajo; si se unen forman una columna.",
+      "Cuevas de El Soplao (Cantabria), de Nerja (Málaga) y las de Mallorca.",
+      "Registran el clima del pasado (isótopos y anillos) y son muy frágiles: no se deben tocar."
+    ]
+  },
+  {
+    "id": "tombolo",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/tombolo-1.webp", "img/tombolo-2.webp"],
+    "nombre": "Tómbolo",
+    "alternativas": ["Tombolo", "Tómbolos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Franja de arena que enlaza una isla con la costa por uno o por los dos lados.",
+      "Se forma donde las olas rodean un islote y sueltan la arena en su sombra de energía."
+    ],
+    "info": [
+      "Forma litoral de sedimentación: barra de arena que une dos tierras.",
+      "Las olas rodean un islote, pierden energía y depositan arena en la zona abrigada.",
+      "Franja de arena que une una isla con la costa o con otra isla.",
+      "La flecha litoral solo se apoya en un extremo; el tómbolo une dos tierras firmes.",
+      "En España, la barra de arena entre Monteagudo y Faro, en las islas Cíes, y la de la isla de Ons.",
+      "Evoluciona con las corrientes; puertos y construcciones pueden desequilibrarlo."
+    ]
+  },
+  {
+    "id": "arista",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/arista-1.webp", "img/arista-2.webp"],
+    "nombre": "Arista",
+    "alternativas": ["Arista glaciar", "Cresta glaciar"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Loma estrecha y cortante que separa dos valles en la alta montaña.",
+      "Se pule cuando dos lenguas de hielo rozan sus laderas; exige crestear para subir."
+    ],
+    "info": [
+      "Forma glaciar de erosión: cresta afilada entre dos circos.",
+      "Dos glaciares erosionan en paralelo sus laderas y dejan entre ellos una cresta estrecha.",
+      "Cresta muy afilada y dentada, con vertientes escarpadas a ambos lados.",
+      "El pico piramidal es la punta donde se juntan tres o más aristas; el circo es la cubeta.",
+      "Aristas en los Pirineos (Aneto, Monte Perdido), Picos de Europa y Sierra Nevada.",
+      "Marca la altura de los glaciares cuaternarios; son itinerarios de alta montaña."
+    ]
+  },
+  {
+    "id": "pico-piramidal",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/pico-piramidal-1.webp", "img/pico-piramidal-2.webp"],
+    "nombre": "Pico piramidal",
+    "alternativas": ["Horn", "Pico glaciar"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cumbre afilada de tres caras que se juntan en aristas rectas.",
+      "Nace cuando tres o más circos erosionan a la vez laderas de una misma montaña."
+    ],
+    "info": [
+      "Forma glaciar de erosión: cumbre en punta de pirámide.",
+      "Tres o más circos glaciares erosionan la misma montaña por lados distintos.",
+      "Cumbre afilada con tres caras cóncavas y aristas que bajan en estrella.",
+      "La arista es la cresta entre dos circos; el pico agudo aparece donde confluyen tres.",
+      "El Aneto y el Monte Perdido, en los Pirineos; el Naranjo de Bulnes, en Picos de Europa.",
+      "Testimonio de la altura de los hielos cuaternarios; referencia del paisaje glaciar."
+    ]
+  },
+  {
+    "id": "valle-en-v",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/valle-en-v-1.webp", "img/valle-en-v-2.webp"],
+    "nombre": "Valle en V",
+    "alternativas": ["Valle fluvial en V", "Valle en uve"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Surco estrecho de laderas rectas que un río excava hacia abajo.",
+      "Su fondo es una línea y no una llanura; delata un cauce joven y encajado."
+    ],
+    "info": [
+      "Forma fluvial de erosión: valle de perfil transversal en V.",
+      "El río encajado erosiona el fondo más rápido que las laderas, que se desmoronan.",
+      "Vertientes rectas y próximas que se juntan en un cauce único, casi sin llanura.",
+      "El valle en U lo excava un glaciar y tiene fondo plano; el de V lo excava un río.",
+      "Barrancos del Pirineo y gargantas del Cares y del Ter; cauces encajados de La Rioja.",
+      "Indica levantamiento reciente y cauce juvenil; controla las avenidas y sus riesgos."
+    ]
+  }
+]

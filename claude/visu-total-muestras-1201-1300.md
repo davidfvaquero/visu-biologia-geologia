@@ -225,3 +225,35 @@ vienen de fotografía de espécimen, y en el anfioxo. ~800 px de lado mayor y �
 Se descartaron fotos con regla o carta de color, etiquetas de museo, manos y dedos, acuarios y cubetas,
 collages de varias piezas, láminas ilustradas, cortes histológicos y animales diminutos o no reconocibles.
 Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.
+
+
+## Lote 13 · Geología, espacio y fósiles (t_916793ab, deepseek)
+
+**26 muestras y 49 fotos** en `lotes/1201-1300/`: Minerales 6, Rocas 6, Fósiles 3, Estructuras y relieve 6,
+Espacio 5. Todas con prioridad C (la lista ya tenía publicadas o duplicadas todas las filas B libres de estos
+grupos: los huecos de Minerales/Rocas que quedan en `claude/visu-total-lista.md` son variantes de nombres ya
+presentes —blenda/esfalerita, pirolusita dendrítica, ortosa, casiterita, arcosa, dunita— o filas
+«rocas complementaria N» sin nombre).
+
+- **Minerales (6):** pirrotina, rodocrosita, magnesita, biotita, turmalina (chorlo) y epsomita. Fotos de
+  espécimen (Commons CC BY-SA 3.0/4.0, CC BY 2.0 y dominio público), recortadas con `sin_fondo`.
+- **Rocas (6):** serpentinita y milonita (metamórficas), granulita (metamórfica), anortosita (ígnea), tilita y
+  diatomita (sedimentarias). `tilita` entra con **una sola foto**: la segunda candidata limpia no existía.
+- **Fósiles (3):** calymene, foraminíferos y calamites. `dalmanites` se descartó al comprobar que **ya está
+  en `deck.js`** (duplicado); en su lugar entra `calymene`. Se revisaron y no entraron `gomphotherium` (solo
+  esqueletos de museo con cartelas, cristales y personas), `tentaculitos` (solo ejemplares con etiqueta
+  impresa; la única laja limpia no permitía reconocer la concha) y `ostracodos` (láminas de varias figuras
+  con letras).
+- **Estructuras y relieve (6):** dolina, estalagmita, tómbolo, arista, pico piramidal y valle en V. Las dos
+  que seguían pendientes de lotes anteriores (`klippe` y `falla-transcurrente`) se intentaron otra vez y
+  siguen fuera: de `klippe` solo hay panorámicas de macizos que no muestran la isla tectónica, y las fallas de
+  rumbo siguen siendo fotos con martillo o esquemas. `drumlin`, `flecha litoral` y `turba` tampoco dieron foto
+  limpia (búsquedas devueltas como portadas de informes, playas sin forma clara y escaneos de libros).
+- **Espacio (5):** Titán, Ío, Ganímedes, nebulosa de la Hélice y cúmulo M13. Las filas C de la lista (Eris,
+  Haumea, Makemake, cinturón de Kuiper, nube de Oort) siguen sin imagen real: solo hay recreaciones
+  artísticas, que no valen. Se completó con cuerpos y objetos con imagen real (NASA/JPL, ESA, Cassini y
+  telescopios terrestres).
+
+Fotos de Wikimedia Commons (NASA/JPL para el espacio), `sin_fondo` en minerales, rocas, fósiles y discos
+planetarios; `recorte` en las formas del relieve y en las imágenes de campo (conservan su fondo natural).
+~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.

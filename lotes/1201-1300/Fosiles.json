@@ -1,0 +1,65 @@
+[
+  {
+    "id": "calymene",
+    "tipo": "fosil",
+    "imagenes": ["img/calymene-1.webp", "img/calymene-2.webp"],
+    "nombre": "Calymene",
+    "alternativas": ["Calymene blumenbachii", "Calimene"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Artrópodo marino fósil que se enrollaba como una cochinilla; caparazón oval y convexo.",
+      "Tiene trece segmentos en el tórax y una cola redondeada, sin espina."
+    ],
+    "info": [
+      "Trilobites (artrópodo marino), familia Calymenidae.",
+      "Silúrico, unos 430 millones de años.",
+      "Cuerpo oval y convexo, con céfalon semicircular, tórax de trece segmentos y pigidio redondeado.",
+      "El dalmanites tiene el pigidio acabado en espina; el calimene lo tiene redondeado y liso.",
+      "Vivía en fondos marinos someros y se enrollaba para protegerse, como una cochinilla.",
+      "Fósil guía del Silúrico; muy común en las calizas de Dudley (Inglaterra)."
+    ]
+  },
+  {
+    "id": "foraminiferos",
+    "tipo": "fosil",
+    "imagenes": ["img/foraminiferos-1.webp", "img/foraminiferos-2.webp"],
+    "nombre": "Foraminíferos",
+    "alternativas": ["Foraminifera", "Foraminífero"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Microorganismo unicelular marino con concha de varias cámaras en espiral.",
+      "Al microscopio se ve una concha agujereada; sirve para saber la edad de las rocas."
+    ],
+    "info": [
+      "Protoctistas con concha (caparazón) calcárea, en su mayoría.",
+      "Cámbrico a la actualidad; los ejemplares fotografiados son actuales.",
+      "Concha de una o varias cámaras enrolladas en espiral, con superficie perforada o reticulada.",
+      "Los radiolarios tienen concha de sílice y aspecto de reja; los ostrácodos, dos valvas.",
+      "Unicelulares marinos, planctónicos o bentónicos; se conservan como microfósiles.",
+      "Sus conchas datan rocas y reconstruyen climas; forman rocas como la caliza de nummulites."
+    ]
+  },
+  {
+    "id": "calamites",
+    "tipo": "fosil",
+    "imagenes": ["img/calamites-1.webp", "img/calamites-2.webp"],
+    "nombre": "Calamites",
+    "alternativas": ["Calamita", "Equiseto fósil"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Tallo hueco con nudos y estrías, como una caña de bambú petrificada.",
+      "Restos de una planta gigante de los pantanos del Carbonífero; forma parte del carbón."
+    ],
+    "info": [
+      "Plantas vasculares fósiles: equisetales gigantes del género Calamites.",
+      "Carbonífero, unos 360–300 millones de años.",
+      "Tallos huecos y articulados, con nudos y costillas longitudinales; a veces con ramas.",
+      "La sigilaria tenía tallos gruesos con cicatrices; la calamita es más fina y estriada.",
+      "Formaba bosques en zonas pantanosas, junto a helechos y licopodios arborescentes.",
+      "Fósil guía del Carbonífero y formador de carbón; ejemplos en Asturias y León."
+    ]
+  }
+]

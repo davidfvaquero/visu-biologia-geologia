@@ -528,3 +528,20 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
 - **Equinodermos recolocados**: `brissopsis-lyrifera` y `henricia-oculata` figuran en la lista como «Otros
   artrópodos», pero van a Otros invertebrados según el encargo. `perla-marginata` sigue siendo un
   plecóptero y no un molusco.
+
+
+## Lote 13 · Geología, espacio y fósiles (t_916793ab)
+
+- **Siguen pendientes**, con ficha y pistas en `lotes/pendientes-foto/`
+  (`Rocas.json` y `Estructuras.json`), tras un intento más en este lote:
+  - `turba` (Rocas): las búsquedas de «peat block» devuelven portadas de informes y escaneos de libros;
+    los bloques de turba disponibles son paisajes de turbera con personas o maquinaria.
+  - `falla-transcurrente` (Estructuras): las fotos de fallas de rumbo siguen llevando martillo, escala
+    impresa, personas o son diagramas.
+  - `klippe` (Estructuras): solo hay panorámicas de macizos montañosos que no permiten ver el afloramiento
+    alóctono aislado.
+- No entran en el lote por falta de foto limpia (revisadas y descartadas): `gomphotherium` (esqueletos de
+  museo con cartelas y cristales), `tentaculitos` (ejemplares con etiqueta impresa), `ostracodos` (láminas
+  con varias figuras y letras), `drumlin`, `flecha litoral`, `trombolitos` y `bisutería`/búsquedas vacías de
+  `Eris`, `Haumea`, `Makemake`, `cinturón de Kuiper` y `nube de Oort` (solo recreaciones artísticas).
+- `dalmanites` se retiró por duplicado: ya estaba publicado en `deck.js`.

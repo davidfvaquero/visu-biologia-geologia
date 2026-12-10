@@ -1,0 +1,134 @@
+[
+  {
+    "id": "serpentinita",
+    "tipo": "roca",
+    "imagenes": ["img/serpentinita-1.webp", "img/serpentinita-2.webp"],
+    "nombre": "Serpentinita",
+    "alternativas": ["Serpentina (roca)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca verde de tacto jabonoso formada a partir de rocas ultrabásicas ricas en olivino.",
+      "Al hidratarse el olivino aparece este material fibroso y blando, con vetas claras."
+    ],
+    "info": [
+      "Roca metamórfica (metaultramáfica).",
+      "Serpentino (antigorita, lizardita, crisotilo) con magnetita y talco; casi sin feldespato.",
+      "Masiva, a veces bandeada o fibrosa; verde oliva, brillo graso y tacto jabonoso.",
+      "Se origina por hidratación (serpentinización) de peridotitas y dunitas en dorsales y obducciones.",
+      "La peridotita es más oscura y granuda; la serpentinita es verde y blanda, con vetas de crisotilo.",
+      "Roca ornamental («mármol verde»); afloramientos en las Béticas, Galicia y el Macizo Ibérico."
+    ]
+  },
+  {
+    "id": "tilita",
+    "tipo": "roca",
+    "imagenes": ["img/tilita-1.webp"],
+    "nombre": "Tilita",
+    "alternativas": ["Tillita", "Tilitas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca con bloques y cantos de todos los tamaños hundidos en una masa fina, sin orden.",
+      "Los cantos angulosos y rayados delatan que los transportó un glaciar y luego se cementaron."
+    ],
+    "info": [
+      "Roca sedimentaria detrítica de origen glaciar: el till consolidado.",
+      "Cantos y bloques de tamaños muy variados, algunos estriados, en matriz fina de limo y arcilla.",
+      "Textura masiva y mal clasificada: los clastos no están ordenados ni redondeados.",
+      "Se forma al consolidarse el till que deja un glaciar; los cantos estriados delatan el hielo.",
+      "El conglomerado tiene cantos redondeados y ordenados; la tilita es heterogénea y angulosa.",
+      "Marca antiguas glaciaciones; ejemplos del Neoproterozoico y del Ordovícico del Sahara."
+    ]
+  },
+  {
+    "id": "milonita",
+    "tipo": "roca",
+    "imagenes": ["img/milonita-1.webp", "img/milonita-2.webp"],
+    "nombre": "Milonita",
+    "alternativas": ["Mylonita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca finamente bandeada que se trituró y recristalizó dentro de una falla.",
+      "Buscamos los granos rotos y estirados: es la roca típica de las zonas de cizalla."
+    ],
+    "info": [
+      "Roca metamórfica de falla (cataclástica-dúctil).",
+      "Fragmentos triturados de la roca original, con cuarzo y feldespato recristalizados en bandas.",
+      "Bandeado y foliación muy marcados, grano fino y aspecto porfiroclástico con «ojos».",
+      "Se forma por cizalla intensa en zonas de falla, a profundidad media.",
+      "La brecha de falla tiene clastos angulosos sin foliación; la milonita está bandeada y es fina.",
+      "Indica fallas y cabalgamientos; ejemplos en el Pirineo y en las Béticas."
+    ]
+  },
+  {
+    "id": "granulita",
+    "tipo": "roca",
+    "imagenes": ["img/granulita-1.webp", "img/granulita-2.webp"],
+    "nombre": "Granulita",
+    "alternativas": ["Granulita (facies)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca granuda y masiva, sin láminas, cocida a gran profundidad y temperatura.",
+      "Sus granos tienen tamaño uniforme y brillo vítreo; suele llevar granates rojizos."
+    ],
+    "info": [
+      "Roca metamórfica de alto grado.",
+      "Feldespato, cuarzo, granate, piroxeno y a veces corindón; sin micas.",
+      "Granoblástica: granos de tamaño parecido, sin foliación y aspecto «azucarado».",
+      "Metamorfismo de alta temperatura y presión en la corteza profunda (facies granulita).",
+      "El gneis tiene foliación y micas; la granulita es masiva, granuda y sin láminas.",
+      "Indica raíces profundas de orógenos; afloramientos en el Macizo Ibérico y en Escandinavia."
+    ]
+  },
+  {
+    "id": "anortosita",
+    "tipo": "roca",
+    "imagenes": ["img/anortosita-1.webp", "img/anortosita-2.webp"],
+    "nombre": "Anortosita",
+    "alternativas": ["Anortosita (labradorita)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca plutónica muy clara porque está hecha casi solo de feldespato cálcico.",
+      "Algunos ejemplares irisados con reflejos azules se tallan como piedra decorativa."
+    ],
+    "info": [
+      "Roca ígnea plutónica.",
+      "Casi solo plagioclasa cálcica con algo de piroxeno y olivino; sin cuarzo.",
+      "Fanerítica, granuda y gruesa; tonos grises o blanquecinos, a veces con irisaciones.",
+      "Cristalización fraccionada en cámaras magmáticas; también en la corteza lunar.",
+      "El gabro tiene mucho piroxeno oscuro; la anortosita es clara porque domina la plagioclasa.",
+      "Piedra ornamental; macizos en Noruega, Canadá y Madagascar, y en las tierras altas de la Luna."
+    ]
+  },
+  {
+    "id": "diatomita",
+    "tipo": "roca",
+    "imagenes": ["img/diatomita-1.webp", "img/diatomita-2.webp"],
+    "nombre": "Diatomita",
+    "alternativas": ["Tierra de diatomeas", "Kieselguhr"],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca blanca y ligerísima que parece tiza pero está hecha de esqueletos de algas.",
+      "No hace efervescencia con ácido y pesa muy poco; se usa para filtrar líquidos."
+    ],
+    "info": [
+      "Roca sedimentaria silícea organógena.",
+      "Frúsculos de sílice (ópalo-A) de algas unicelulares, con arcilla y materia orgánica.",
+      "Blanca, porosa, muy ligera y friable; granulada y de aspecto terroso.",
+      "Acumulación de caparazones silíceos en lagos y mares, luego compactada.",
+      "La caliza efervece con ácido; la diatomita es silícea, no efervece y pesa muy poco.",
+      "Filtros, aislantes y abrasivos; canteras en Lompoc (California) y en Hellín (Albacete)."
+    ]
+  }
+]

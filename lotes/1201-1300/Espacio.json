@@ -1,0 +1,107 @@
+[
+  {
+    "id": "titan",
+    "tipo": "espacio",
+    "imagenes": ["img/titan-1.webp", "img/titan-2.webp"],
+    "nombre": "Titán",
+    "alternativas": ["Titan", "Saturno VI"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Luna envuelta en una neblina anaranjada, con lagos y ríos de metano líquido.",
+      "Es mayor que Mercurio y la única luna donde ha aterrizado una sonda."
+    ],
+    "info": [
+      "Satélite de Saturno, el segundo mayor del sistema solar.",
+      "A unos 1.200 millones de km del Sol; 5.150 km de diámetro, más que Mercurio.",
+      "Disco anaranjado y brumoso, sin cráteres visibles: la niebla oculta la superficie.",
+      "Tiene atmósfera densa de nitrógeno; los demás satélites helados carecen de ella.",
+      "Se formó con Saturno hace 4.500 millones de años; su atmósfera evolucionó con lagos de metano.",
+      "La sonda Huygens (ESA) aterrizó en 2005; es el único satélite con ríos y mares estables."
+    ]
+  },
+  {
+    "id": "io",
+    "tipo": "espacio",
+    "imagenes": ["img/io-1.webp", "img/io-2.webp"],
+    "nombre": "Ío",
+    "alternativas": ["Io", "Júpiter I"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Luna amarillenta y moteada, sin cráteres, con volcanes en erupción.",
+      "La marea de su planeta la estira y la calienta hasta fundir parte de su interior."
+    ],
+    "info": [
+      "Satélite de Júpiter, el más interno de los cuatro galileanos.",
+      "A unos 778 millones de km del Sol; 3.640 km de diámetro.",
+      "Disco amarillo-verdoso con manchas oscuras y anillos rojizos; sin cráteres de impacto.",
+      "Es rocoso y sin hielo; Europa y Ganímedes son helados y más claros.",
+      "Calentado por las mareas de Júpiter, su vulcanismo renueva sin parar la superficie.",
+      "Tiene más de 400 volcanes activos: el cuerpo más volcánico del sistema solar."
+    ]
+  },
+  {
+    "id": "ganimedes",
+    "tipo": "espacio",
+    "imagenes": ["img/ganimedes-1.webp", "img/ganimedes-2.webp"],
+    "nombre": "Ganímedes",
+    "alternativas": ["Ganymede", "Júpiter III"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "La luna más grande del sistema solar, mayor que Mercurio y con hielo en su superficie.",
+      "Tiene su propio campo magnético, algo único entre los satélites."
+    ],
+    "info": [
+      "Satélite de Júpiter, el mayor del sistema solar.",
+      "A unos 778 millones de km del Sol; 5.270 km de diámetro.",
+      "Disco gris con regiones oscuras antiguas y terrenos claros estriados.",
+      "Tiene campo magnético propio; Calisto y Europa no lo tienen.",
+      "Cuerpo helado con núcleo rocoso, formado en la nebulosa que dio origen a Júpiter.",
+      "Es la única luna con magnetosfera; podría esconder un océano bajo el hielo."
+    ]
+  },
+  {
+    "id": "nebulosa-helice",
+    "tipo": "espacio",
+    "imagenes": ["img/nebulosa-helice-1.webp"],
+    "nombre": "Nebulosa de la Hélice",
+    "alternativas": ["Nebulosa Helix", "NGC 7293"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Anillo de gas de colores alrededor de una estrella moribunda, en la constelación de Acuario.",
+      "Un Sol del futuro: las capas expulsadas brillan y el núcleo queda como enana blanca."
+    ],
+    "info": [
+      "Nebulosa planetaria.",
+      "A unos 650 años luz; unos 2,5 años luz de diámetro.",
+      "Anillo de gas con tonos rojos y azul turquesa y un punto central brillante.",
+      "No es una nube de formación estelar: es el gas expulsado por una estrella moribunda.",
+      "Una estrella parecida al Sol expulsó sus capas; el núcleo quedó como enana blanca.",
+      "Es una de las nebulosas planetarias más cercanas; se observa en Acuario."
+    ]
+  },
+  {
+    "id": "cumulo-m13",
+    "tipo": "espacio",
+    "imagenes": ["img/cumulo-m13-1.webp"],
+    "nombre": "Cúmulo de Hércules (M13)",
+    "alternativas": ["M13", "Gran Cúmulo de Hércules"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Esfera de miles de estrellas muy viejas en el halo de nuestra galaxia.",
+      "Se ve como una bolita difusa con prismáticos, en la constelación del héroe griego."
+    ],
+    "info": [
+      "Cúmulo globular.",
+      "A unos 22.000 años luz; unos 145 años luz de diámetro.",
+      "Miles de estrellas apiñadas en una esfera, mucho más densas en el centro.",
+      "El cúmulo abierto es disperso y joven; el globular es denso y muy antiguo.",
+      "Se formó hace unos 11.600 millones de años en el halo de la Vía Láctea.",
+      "Visible con prismáticos en Hércules; reúne unas 300.000 estrellas."
+    ]
+  }
+]

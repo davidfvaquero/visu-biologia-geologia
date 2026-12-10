@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pirrotina",
+    "tipo": "mineral",
+    "imagenes": ["img/pirrotina-1.webp", "img/pirrotina-2.webp"],
+    "nombre": "Pirrotina",
+    "alternativas": ["Pirrotita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral metálico de color bronce que se pega al imán, aunque con menos fuerza que la magnetita.",
+      "Sulfuro de hierro con menos azufre que la pirita; raya negra, dureza 3,5 y masas compactas."
+    ],
+    "info": [
+      "Sulfuro: Fe1−xS, sulfuro de hierro deficiente en azufre.",
+      "Cristales hexagonales o monoclínicos poco visibles; suele formar masas y agregados de color bronce.",
+      "Brillo metálico, raya negra, dureza 3,5–4 y magnetismo débil: se imanta con un imán.",
+      "La pirita es amarilla, más dura y no magnética; la pirrotina es parda-bronce y sí lo es.",
+      "Magmática, en rocas básicas y skarns; también metamórfica en serpentinitas y en filones.",
+      "Mena secundaria de hierro y azufre; yacimientos en Sudbury (Canadá) y Santa Eulalia (México)."
+    ]
+  },
+  {
+    "id": "rodocrosita",
+    "tipo": "mineral",
+    "imagenes": ["img/rodocrosita-1.webp", "img/rodocrosita-2.webp"],
+    "nombre": "Rodocrosita",
+    "alternativas": ["Rosa del Inca", "Dialagita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Carbonato de manganeso de color rojizo a frambuesa, con cristales romboédricos de brillo vítreo.",
+      "Es la mena más vistosa del manganeso: bandas concéntricas y dureza baja, se raya con una moneda."
+    ],
+    "info": [
+      "Carbonato: MnCO3 (carbonato de manganeso).",
+      "Cristales romboédricos de rosa a rojo frambuesa; también masas botrioidales bandeadas.",
+      "Dureza 3,5–4, exfoliación rómbica perfecta, raya blanca y brillo vítreo a nacarado.",
+      "La calcita es blanca o incolora y más blanda; la siderita es parda; el color rosado la distingue.",
+      "Hidrotermal, en filones de plata y manganeso; también sedimentaria en niveles de óxidos.",
+      "Mena de manganeso y pieza de colección; la variedad bandeada de Capillitas (Argentina)."
+    ]
+  },
+  {
+    "id": "magnesita",
+    "tipo": "mineral",
+    "imagenes": ["img/magnesita-1.webp", "img/magnesita-2.webp"],
+    "nombre": "Magnesita",
+    "alternativas": ["Magnesita (mesitita)"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Carbonato blanco, terroso o cristalino, que no hace efervescencia con el ácido si está frío.",
+      "Se extrae para fabricar ladrillos refractarios y para obtener el metal que da nombre al grupo."
+    ],
+    "info": [
+      "Carbonato: MgCO3 (carbonato de magnesio).",
+      "Cristales romboédricos blancos y opacos; con frecuencia masas terrosas o sacaroides.",
+      "Dureza 3,5–4, raya blanca y brillo vítreo; no efervece con ácido frío, solo en caliente.",
+      "La calcita efervece con ácido en frío; la dolomita lleva calcio y es algo más dura.",
+      "Hidrotermal por alteración de rocas ultrabásicas y serpentinitas; también evaporítica.",
+      "Refractarios, magnesio metálico y sales; minas de Eugui (Navarra) y Brumado (Brasil)."
+    ]
+  },
+  {
+    "id": "biotita",
+    "tipo": "mineral",
+    "imagenes": ["img/biotita-1.webp", "img/biotita-2.webp"],
+    "nombre": "Biotita",
+    "alternativas": ["Mica oscura"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral en hojas flexibles pardas que se separan como las páginas de un libro.",
+      "Aparece en granitos y esquistos; sus láminas son elásticas y brillan con tono perlado."
+    ],
+    "info": [
+      "Filosilicato (mica): K(Mg,Fe)3AlSi3O10(OH)2.",
+      "Láminas y «libros» de exfoliación perfecta, negras o pardas, flexibles y elásticas.",
+      "Dureza 2,5–3 y brillo nacarado; se exfolia en hojas finas translúcidas en los bordes.",
+      "La moscovita es incolora o plateada; la clorita es verde y más blanda; la hornblenda no se exfolia en hojas.",
+      "Ígnea, en granitos y andesitas; metamórfica, en esquistos y gneises.",
+      "Indicador del grado metamórfico; se usó como aislante, sin interés económico propio."
+    ]
+  },
+  {
+    "id": "turmalina",
+    "tipo": "mineral",
+    "imagenes": ["img/turmalina-1.webp", "img/turmalina-2.webp"],
+    "nombre": "Turmalina (chorlo)",
+    "alternativas": ["Chorlo", "Turmalina negra"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristal prismático oscuro, con finas estrías a lo largo y dureza tan alta que raya el vidrio.",
+      "Silicato con boro de las pegmatitas; sus variedades de color son gemas muy cotizadas."
+    ],
+    "info": [
+      "Ciclosilicato: NaFe3Al6(BO3)3Si6O18(OH)4 (variedad chorlo, rica en hierro).",
+      "Cristales prismáticos alargados, estriados a lo largo, oscuros y de sección redondeada.",
+      "Dureza 7–7,5, sin exfoliación, raya blanca y brillo vítreo.",
+      "La hornblenda y la augita son más blandas y sin estrías longitudinales; el granate no es prismático.",
+      "Pegmatitas y rocas metamórficas; también en filones hidrotermales y arenas detríticas.",
+      "Gemas (verdelita, rubelita, indicolita); el chorlo abunda en las pegmatitas graníticas."
+    ]
+  },
+  {
+    "id": "epsomita",
+    "tipo": "mineral",
+    "imagenes": ["img/epsomita-1.webp", "img/epsomita-2.webp"],
+    "nombre": "Epsomita",
+    "alternativas": ["Sal de Epsom"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfato de magnesio hidratado, en cristales finos como agujas que se disuelven en agua.",
+      "Se forma al evaporarse aguas magnesianas; de sabor amargo, se usa en baños y como laxante."
+    ],
+    "info": [
+      "Sulfato hidratado: MgSO4·7H2O.",
+      "Cristales aciculares y fibrosos, incoloros o blancos, en eflorescencias y costras.",
+      "Dureza 2–2,5, muy soluble en agua, sabor amargo y salino; se deshidrata al aire seco.",
+      "El yeso es menos soluble, de dureza 2 y con exfoliación; la mirabilita es sulfato de sodio.",
+      "Evaporítica: precipita al secarse aguas ricas en magnesio; también en cuevas y suelos.",
+      "Las sales de Epsom (laxante y baños); se usó para obtener magnesio; minas de Epsom (Inglaterra)."
+    ]
+  }
+]
