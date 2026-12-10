@@ -1,0 +1,34 @@
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Salamandridae",
+    "categoria": "Anfibios",
+    "id": "salamandra-salamandra",
+    "imagenes": [
+      "img/salamandra-salamandra-1.webp",
+      "img/salamandra-salamandra-2.webp",
+      "img/salamandra-salamandra-3.webp"
+    ],
+    "nombre": "Salamandra salamandra",
+    "alternativas": [
+      "Salamandra común",
+      "Salamandra comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Salamandra salamandra",
+    "pistas": [
+      "Anfibio de piel lisa, negro con manchas amarillas, que vive en bosques húmedos.",
+      "Sale de noche con la lluvia; sus glándulas del cuello segregan una sustancia irritante."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae.",
+      "Piel lisa y brillante, negra con manchas amarillas; mide entre 15 y 25 cm.",
+      "Bosques húmedos y umbríos junto a arroyos y manantiales, en Europa central y meridional.",
+      "Nocturna y terrestre; en muchas poblaciones las hembras paren larvas directamente en el agua.",
+      "Los tritones son más pequeños y acuáticos; ella es terrestre y luce colores vivos de aviso.",
+      "Sus glándulas segregan una toxina que irrita; es inofensiva si no se manipula."
+    ]
+  }
+]

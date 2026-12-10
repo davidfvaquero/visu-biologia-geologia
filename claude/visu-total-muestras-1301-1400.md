@@ -105,3 +105,66 @@ de ejemplares pinados o de museo con regla o cartela (así cayeron `Carabus arve
 `Tapinoma erraticum` y `Cancer pagurus`), nada de fondos negros de laboratorio ni fotos con marca de agua.
 
 `validar_lote.py 1301-1400` pasa (lote correcto, 32 muestras contando los otros bloques de la carpeta).
+
+## Lote 14 · Vertebrados (tarjeta t_d536a4b6, deepseek)
+
+**23 muestras y 52 fotos** en `lotes/1301-1400/`: Peces 6, Anfibios 1, Reptiles 3, Aves 10,
+Mamíferos 3. Todas de prioridad C; fotos de iNaturalist (CC0, CC BY o CC BY-SA), animal vivo en su
+ambiente y modo `recorte` (conservan el fondo natural, no se recorta el sujeto).
+
+| id | Grupo | Prioridad | Fotos | Autor y licencia |
+| --- | --- | --- | --- | --- |
+| pagrus-pagrus | Peces | C | 2 | Julien Renoult (CC BY); Julien Renoult (CC BY) |
+| conger-conger | Peces | C | 1 | Ben Jobson (CC BY) |
+| muraena-helena | Peces | C | 2 | nbasargin (CC BY); no rights reserved (CC0) |
+| trachurus-trachurus | Peces | C | 1 | Xavier Mas (CC BY) |
+| mugil-cephalus | Peces | C | 1 | no rights reserved (CC0) |
+| sarpa-salpa | Peces | C | 2 | no rights reserved (CC0); nbasargin (CC BY) |
+| salamandra-salamandra | Anfibios | C | 3 | Diego González Dopico (CC BY); Diego González Dopico (CC BY); Oriol Sastre (CC BY) |
+| natrix-maura | Reptiles | C | 3 | euqirneto (CC BY); euqirneto (CC BY); euqirneto (CC BY) |
+| emys-orbicularis | Reptiles | C | 3 | Jordi Casanovas (CC BY); Louis Aureglia (CC BY); Jordi Casanovas (CC BY) |
+| zamenis-longissimus | Reptiles | C | 2 | Felix Meyer (CC BY); Patrick Hacker (CC BY) |
+| tyto-alba | Aves | C | 2 | Nuno Fialho (CC BY); Nuno Fialho (CC BY) |
+| pica-pica | Aves | C | 2 | no rights reserved (CC0); no rights reserved (CC0) |
+| passer-domesticus | Aves | C | 3 | no rights reserved (CC0); no rights reserved (CC0); Mayela y Ramón (CC BY-SA) |
+| parus-major | Aves | C | 2 | Ian Andrews (CC BY); no rights reserved (CC0) |
+| dendrocopos-major | Aves | C | 2 | no rights reserved (CC0); no rights reserved (CC0) |
+| strix-aluco | Aves | C | 3 | Timo Leistner (CC BY-SA); Donald Davesne (CC BY); Ilka Serpell (CC BY) |
+| otus-scops | Aves | C | 3 | Полина Полежанкина (CC BY); Ani Sarkisyan (CC BY); Diego González Dopico (CC BY) |
+| cyanopica-cooki | Aves | C | 3 | Diego González Dopico (CC BY); Diego González Dopico (CC BY); Christoph Moning (CC BY) |
+| turdus-merula | Aves | C | 2 | Juan Martínez Reina (CC BY); no rights reserved (CC0) |
+| cyanistes-caeruleus | Aves | C | 2 | OLGA Krasnoborova (CC BY); Ian Andrews (CC BY) |
+| lutra-lutra | Mamíferos | C | 3 | Hamas Fathani (CC BY-SA); Carrie Seltzer (CC BY); Carrie Seltzer (CC BY) |
+| capra-pyrenaica | Mamíferos | C | 3 | Santiago Martín-Bravo (CC BY); Diego González Dopico (CC BY); Santiago Martín-Bravo (CC BY) |
+| oryctolagus-cuniculus | Mamíferos | C | 2 | Vi Murphy (CC BY); tobijw (CC BY) |
+
+- **Recuperadas de `lotes/pendientes-foto/`** (salían con ficha y pistas del lote 13 y ya estaban
+  revisadas): `pagrus-pagrus`, `salamandra-salamandra`, `tyto-alba` y `lutra-lutra`. Las fichas se
+  mantienen tal cual; solo cambian las fotos y el `categoria`/`orden`.
+- **Siguen pendientes** los cuatro peces de siempre, con la misma ficha y pistas en
+  `lotes/pendientes-foto/Peces.json`: `brosme-brosme`, `sprattus-sprattus`, `pollachius-virens` y
+  `lepidorhombus-boscii`. Revisadas otra vez sus categorías de iNaturalist y de Commons: solo hay
+  ejemplares muertos sobre cubierta, hielo, grava o cubeta, con regla, etiqueta o en la mano. No hay
+  una sola toma viva y limpia.
+- **La lista B/C estaba agotada** para estos grupos (como en el lote 13). Las filas B libres eran
+  duplicados por sinónimo o especies que no son ibéricas: `cottus-bubalis` = *Taurulus bubalis* (ya
+  publicado), `morus-basana` = *Morus bassanus*, `aspitrigla-cuculus` repetido, `triturus-vulgaris`
+  = *Lissotriton vulgaris* (ya publicado), `lacerta-monticola` = *Iberolacerta monticola*,
+  `crocodylus-sp.` es un cocodrilo. Las filas C libres de Peces son peces abisales (Cyclothone,
+  Gonostoma, Bathylagus, Thryssa, Coilia) de los que solo hay fotos de ejemplares de arrastre. Por eso
+  el resto de muestras son especies ibéricas habituales de visu que no estaban en `deck.js`, todas C:
+  `conger-conger`, `muraena-helena`, `trachurus-trachurus`, `mugil-cephalus`, `sarpa-salpa`,
+  `natrix-maura`, `emys-orbicularis`, `zamenis-longissimus`, `pica-pica`, `passer-domesticus`,
+  `parus-major`, `dendrocopos-major`, `strix-aluco`, `otus-scops`, `cyanopica-cooki`,
+  `turdus-merula`, `cyanistes-caeruleus`, `capra-pyrenaica` y `oryctolagus-cuniculus`.
+- **Cambios de nombre**: `zamenis-longissimus` va con el nombre actual y `Elaphe longissima` como
+  alternativa. `lacerta-lepida` se descartó por duplicado: es *Timon lepidus* y ya está publicada como
+  `timon-lepidus`; se sustituyó por la culebra de Esculapio. `meles-meles` también se descartó: las
+  fotos buenas eran de huellas, excrementos o un ejemplar atropellado; en su lugar entra el conejo.
+- **Fotos descartadas en este bloque** (claramente malas, borradas; ninguna pasó a `img/dudosas/`):
+  un congrio varado en la arena, un jurel de mercado, láminas antiguas de *Pagrus*, *Conger* y
+  *Trachurus*, una bisbita identificada como urraca, un lagarto casi tapado por ramas secas, una
+  lechuza en una ventana muy oscura, conejos donde no se veía el animal y tres tomas de conejo de más
+  de 90 KB al reducirlas (se cambiaron por otra observación).
+- Las fotos están a ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
+  `python3 herramientas/validar_lote.py 1301-1400` da «RESULTADO: lote correcto».

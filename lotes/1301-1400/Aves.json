@@ -1,0 +1,318 @@
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Tytonidae",
+    "categoria": "Aves",
+    "id": "tyto-alba",
+    "imagenes": [
+      "img/tyto-alba-1.webp",
+      "img/tyto-alba-2.webp"
+    ],
+    "nombre": "Tyto alba",
+    "alternativas": [
+      "Lechuza",
+      "Lechuza común",
+      "Lechuza comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Tyto alba",
+    "pistas": [
+      "Rapaz nocturna de cara blanca en forma de corazón y vuelo silencioso.",
+      "Anida en graneros y campanarios; se alimenta sobre todo de ratones."
+    ],
+    "info": [
+      "Ave rapaz nocturna del orden Strigiformes, familia Tytonidae.",
+      "Disco facial blanco en forma de corazón, dorso dorado y gris, y vuelo muy silencioso.",
+      "Campiñas, graneros y ruinas de Europa, África y Asia occidental; las lechuzas de América y del sudeste asiático son especies distintas (Tyto furcata y T. javanica).",
+      "Caza ratones y topillos de noche; anida en huecos de edificios y pone de 4 a 7 huevos.",
+      "Los búhos tienen la cara redonda y a menudo penachos; ella tiene el disco en forma de corazón.",
+      "Una pareja puede consumir más de mil roedores al año, por eso se instalan cajas nido."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Corvidae",
+    "categoria": "Aves",
+    "id": "pica-pica",
+    "imagenes": [
+      "img/pica-pica-1.webp",
+      "img/pica-pica-2.webp"
+    ],
+    "nombre": "Pica pica",
+    "alternativas": [
+      "Urraca",
+      "Picaza"
+    ],
+    "prioridad": "C",
+    "cientifico": "Pica pica",
+    "pistas": [
+      "Ave blanquinegra de cola muy larga que brilla en azul y verde al sol.",
+      "Construye un nido con cúpula de ramas y esconde objetos brillantes."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae.",
+      "Blanco y negro con irisaciones azules y verdes en alas y cola, cola escalonada muy larga.",
+      "Campos, dehesas, parques y pueblos de casi toda Europa y Asia; común en España.",
+      "Omnívora y oportunista; nido con cúpula de ramas y territorial todo el año.",
+      "El rabilargo tiene el cuerpo azul y la cabeza negra; el arrendajo es pardo rosado con obispillo blanco.",
+      "Es una de las pocas aves que se reconoce en un espejo."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeridae",
+    "categoria": "Aves",
+    "id": "passer-domesticus",
+    "imagenes": [
+      "img/passer-domesticus-1.webp",
+      "img/passer-domesticus-2.webp",
+      "img/passer-domesticus-3.webp"
+    ],
+    "nombre": "Passer domesticus",
+    "alternativas": [
+      "Gorrión común",
+      "Gorrion comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Passer domesticus",
+    "pistas": [
+      "Pajarillo pardo con pico cónico; el macho lleva babero negro y nuca castaña.",
+      "Vive siempre cerca de las personas, en aleros, tejados y setos."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Passeridae.",
+      "Macho con babero negro, píleo gris y nuca castaña; hembra parda rayada; pico cónico y robusto.",
+      "Pueblos, ciudades y granjas de casi todo el mundo, ligado al ser humano.",
+      "Gregario y sedentario; come semillas y restos y anida en huecos y aleros.",
+      "El gorrión molinero es más pequeño, con píleo castaño y mejilla blanca.",
+      "En muchas ciudades europeas está en claro declive desde los años ochenta."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Paridae",
+    "categoria": "Aves",
+    "id": "parus-major",
+    "imagenes": [
+      "img/parus-major-1.webp",
+      "img/parus-major-2.webp"
+    ],
+    "nombre": "Parus major",
+    "alternativas": [
+      "Carbonero común",
+      "Carbonero comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Parus major",
+    "pistas": [
+      "Pájaro de cabeza negra con mejillas blancas y pecho amarillo con una corbata oscura.",
+      "En primavera busca orugas en los robles y anida en cajas nido."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Paridae.",
+      "Cabeza negra con mejillas blancas, dorso verde oliva y partes inferiores amarillas con franja negra ventral.",
+      "Bosques, sotos, jardines y parques de Europa, norte de África y Asia.",
+      "Insectívoro en primavera y granívoro en invierno; anida en huecos.",
+      "El herrerillo tiene el píleo azul; el carbonero garrapinos, píleo negro y dorso gris.",
+      "Aprendió a abrir las cápsulas de leche por la tapa, una conducta que se extendió por Gran Bretaña."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Picidae",
+    "categoria": "Aves",
+    "id": "dendrocopos-major",
+    "imagenes": [
+      "img/dendrocopos-major-1.webp",
+      "img/dendrocopos-major-2.webp"
+    ],
+    "nombre": "Dendrocopos major",
+    "alternativas": [
+      "Pico picapinos",
+      "Pito picapinos"
+    ],
+    "prioridad": "C",
+    "cientifico": "Dendrocopos major",
+    "pistas": [
+      "Ave trepadora blanquinegra con el bajo vientre rojo que golpea los troncos.",
+      "Tamborilea en primavera para marcar su territorio y excava su nido en la madera."
+    ],
+    "info": [
+      "Ave piciforme de la familia Picidae.",
+      "Blanco y negro con manchas blancas en las alas, obispillo rojo y rojo bajo la cola; el macho tiene la nuca roja.",
+      "Bosques y arboledas de Europa y Asia templada; común en España en zonas arboladas.",
+      "Taladra troncos buscando larvas, tamborilea para marcar territorio y excava su nido.",
+      "El pito real es verde; el pico menor es mucho más pequeño y sin rojo.",
+      "Su cráneo está reforzado para resistir los picotazos; otras aves usan las cavidades que deja."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Strigidae",
+    "categoria": "Aves",
+    "id": "strix-aluco",
+    "imagenes": [
+      "img/strix-aluco-1.webp",
+      "img/strix-aluco-2.webp",
+      "img/strix-aluco-3.webp"
+    ],
+    "nombre": "Strix aluco",
+    "alternativas": [
+      "Cárabo común",
+      "Carabo comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Strix aluco",
+    "pistas": [
+      "Rapaz nocturna rechoncha, parda y rayada, con cabeza redonda y ojos negros sin penachos.",
+      "Su ululato tiembla como una risa; cría en huecos de árboles viejos."
+    ],
+    "info": [
+      "Ave rapaz nocturna de la familia Strigidae.",
+      "Plumaje pardo grisáceo con moteado y rayado, cabeza redonda y grande, ojos negros y sin penachos.",
+      "Bosques caducifolios, parques y jardines de Europa, norte de África y Asia occidental.",
+      "Nocturno y territorial; come ratones, topillos, aves y anfibios y nidifica en huecos.",
+      "El búho chico tiene penachos y ojos anaranjados; la lechuza tiene la cara blanca en corazón.",
+      "Su reclamo de contacto es un ulular tembloroso que parece una risa."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Strigidae",
+    "categoria": "Aves",
+    "id": "otus-scops",
+    "imagenes": [
+      "img/otus-scops-1.webp",
+      "img/otus-scops-2.webp",
+      "img/otus-scops-3.webp"
+    ],
+    "nombre": "Otus scops",
+    "alternativas": [
+      "Autillo europeo",
+      "Autillo"
+    ],
+    "prioridad": "C",
+    "cientifico": "Otus scops",
+    "pistas": [
+      "Búho diminuto y estirado, gris o pardo rayado, con dos penachos cortos y ojos amarillos.",
+      "En primavera repite un silbido monótono toda la noche desde árboles y tejados."
+    ],
+    "info": [
+      "Ave rapaz nocturna de la familia Strigidae.",
+      "Pequeño, gris o pardo con finas rayas, penachos cortos y ojos amarillos.",
+      "Sotos, olivares, jardines y pueblos del sur de Europa y Asia occidental; migrador transahariano.",
+      "Insectívoro sobre todo; caza al acecho desde una rama y canta un silbido monótono en primavera.",
+      "El mochuelo es más rechoncho, sin penachos, con cejas blancas.",
+      "Se camufla como una rama seca y pasa el invierno al sur del Sáhara."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Corvidae",
+    "categoria": "Aves",
+    "id": "cyanopica-cooki",
+    "imagenes": [
+      "img/cyanopica-cooki-1.webp",
+      "img/cyanopica-cooki-2.webp",
+      "img/cyanopica-cooki-3.webp"
+    ],
+    "nombre": "Cyanopica cooki",
+    "alternativas": [
+      "Rabilargo ibérico",
+      "Rabilargo iberico",
+      "Urraca azul"
+    ],
+    "prioridad": "C",
+    "cientifico": "Cyanopica cooki",
+    "pistas": [
+      "Pájaro de cabeza negra y cuerpo claro con cola larguísima, siempre en bandadas ruidosas.",
+      "Es exclusivo de la Península, donde vive en encinares y dehesas del centro y el suroeste."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae.",
+      "Cabeza negra, cuerpo azul grisáceo y cola larga azul; alas cortas y redondeadas.",
+      "Encinar y dehesas del centro y suroeste de la Península Ibérica; endémico.",
+      "Gregario todo el año; omnívoro, come insectos, frutos y restos, y anida en árboles.",
+      "La urraca es blanquinegra y de cola más larga; la especie asiática vive en el este de Asia.",
+      "Se separó del rabilargo asiático hace millones de años; es exclusivo de Iberia."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Turdidae",
+    "categoria": "Aves",
+    "id": "turdus-merula",
+    "imagenes": [
+      "img/turdus-merula-1.webp",
+      "img/turdus-merula-2.webp"
+    ],
+    "nombre": "Turdus merula",
+    "alternativas": [
+      "Mirlo común",
+      "Mirlo comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Turdus merula",
+    "pistas": [
+      "El macho es negro con el pico amarillo; la hembra, parda con el pecho moteado.",
+      "Canta muy melodioso al amanecer desde setos y tejados, y come lombrices en el césped."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Turdidae.",
+      "Macho negro con pico y anillo ocular amarillos; hembra parda con el pecho moteado.",
+      "Sotos, bosques, jardines y ciudades de Europa, norte de África y Asia occidental.",
+      "Come lombrices, insectos y frutos; canta al amanecer y al atardecer y anida en setos.",
+      "El mirlo capiblanco tiene una banda blanca en el pecho; los zorzales son pardos con manchas.",
+      "Las hembras también cantan, sobre todo en otoño."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Paridae",
+    "categoria": "Aves",
+    "id": "cyanistes-caeruleus",
+    "imagenes": [
+      "img/cyanistes-caeruleus-1.webp",
+      "img/cyanistes-caeruleus-2.webp"
+    ],
+    "nombre": "Cyanistes caeruleus",
+    "alternativas": [
+      "Herrerillo común",
+      "Herrerillo comun"
+    ],
+    "prioridad": "C",
+    "cientifico": "Cyanistes caeruleus",
+    "pistas": [
+      "Pajarillo de gorra azul, mejillas blancas y pecho amarillo sin corbata ancha.",
+      "Se cuelga boca abajo de las ramas para buscar orugas y ocupa cajas nido."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Paridae.",
+      "Píleo azul, mejillas blancas, dorso verde y partes inferiores amarillas con una línea oscura fina.",
+      "Bosques caducifolios, sotos y jardines de Europa y Asia occidental y del norte de África.",
+      "Insectívoro; se cuelga de las ramas para buscar orugas y anida en huecos y cajas nido.",
+      "El carbonero común es mayor y tiene una franja negra ancha en el vientre.",
+      "En primavera come orugas de roble, muy ricas en proteína, para cebar a los pollos."
+    ]
+  }
+]

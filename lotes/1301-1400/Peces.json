@@ -1,0 +1,186 @@
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "categoria": "Peces",
+    "id": "pagrus-pagrus",
+    "imagenes": [
+      "img/pagrus-pagrus-1.webp",
+      "img/pagrus-pagrus-2.webp"
+    ],
+    "nombre": "Pagrus pagrus",
+    "alternativas": [
+      "Pargo",
+      "Besugo"
+    ],
+    "prioridad": "C",
+    "cientifico": "Pagrus pagrus",
+    "pistas": [
+      "Cuerpo ovalado de tono rosado con puntos azules brillantes en el lomo.",
+      "Tritura invertebrados con dientes robustos en fondos de roca y arena."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Sparidae (espáridos).",
+      "Cuerpo ovalado de tono rosado plateado, con motas azules en el dorso y cola ahorquillada.",
+      "Fondos rocosos y arenosos de 10 a 100 m en el Atlántico oriental y el Mediterráneo.",
+      "Hermafrodita protogínico; come invertebrados de fondo y crece despacio.",
+      "El besugo tiene una mancha negra al inicio de la línea lateral, sobre la base de la pectoral; el pargo es rosado, con motas azules ocasionales y puntas blancas en la caudal.",
+      "Es muy valorado en la pesca comercial y deportiva."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Anguilliformes",
+    "categoria": "Peces",
+    "id": "conger-conger",
+    "imagenes": [
+      "img/conger-conger-1.webp"
+    ],
+    "nombre": "Conger conger",
+    "alternativas": [
+      "Congrio",
+      "Congrio común"
+    ],
+    "prioridad": "C",
+    "cientifico": "Conger conger",
+    "pistas": [
+      "Cuerpo alargado como una serpiente, gris y sin escamas visibles, con hocico romo.",
+      "De día se esconde en grietas de las rocas y sale de noche a cazar peces."
+    ],
+    "info": [
+      "Pez actinopterigio del orden Anguilliformes, familia Congridae.",
+      "Cuerpo alargado y cilíndrico, sin escamas visibles, gris pardusco; las aletas dorsal, caudal y anal forman una banda continua.",
+      "Fondos rocosos y arenosos desde aguas someras hasta más de 500 m, en el Atlántico oriental y el Mediterráneo.",
+      "Depredador nocturno de peces y cefalópodos; sus larvas, transparentes y planctónicas, se llaman leptocéfalos.",
+      "La morena tiene la piel moteada de amarillo y dientes largos; el congrio es liso, gris y de hocico más corto.",
+      "Puede superar los dos metros de longitud y es muy apreciado en la cocina."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Anguilliformes",
+    "categoria": "Peces",
+    "id": "muraena-helena",
+    "imagenes": [
+      "img/muraena-helena-1.webp",
+      "img/muraena-helena-2.webp"
+    ],
+    "nombre": "Muraena helena",
+    "alternativas": [
+      "Morena",
+      "Morena mediterránea"
+    ],
+    "prioridad": "C",
+    "cientifico": "Muraena helena",
+    "pistas": [
+      "Cuerpo con forma de cinta, pardo oscuro con manchas amarillas, siempre entre rocas.",
+      "Abre y cierra la boca sin parar para hacer pasar el agua por las branquias."
+    ],
+    "info": [
+      "Pez actinopterigio del orden Anguilliformes, familia Muraenidae.",
+      "Cuerpo serpentiforme sin aletas pectorales ni pélvicas, piel lisa pardo oscura con manchas amarillentas y boca grande con dientes.",
+      "Fondos rocosos con grietas y cuevas, entre 5 y 50 m, en el Mediterráneo y el Atlántico oriental.",
+      "Depredadora nocturna; de día asoma la cabeza fuera de su guarida.",
+      "El congrio es gris y liso, sin el moteado amarillo; las anguilas tienen aletas pectorales.",
+      "Su mordisco puede infectarse, pero no ataca si no se la molesta."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Carangiformes",
+    "categoria": "Peces",
+    "id": "trachurus-trachurus",
+    "imagenes": [
+      "img/trachurus-trachurus-1.webp"
+    ],
+    "nombre": "Trachurus trachurus",
+    "alternativas": [
+      "Jurel",
+      "Chicharro"
+    ],
+    "prioridad": "C",
+    "cientifico": "Trachurus trachurus",
+    "pistas": [
+      "Pez plateado y fusiforme que nada en bancos, con una fila de escamas duras en el costado.",
+      "Su cola ahorquillada y su línea lateral áspera lo delatan; es común en pescaderías."
+    ],
+    "info": [
+      "Pez actinopterigio del orden Carangiformes, familia Carangidae.",
+      "Cuerpo fusiforme y plateado, con una línea lateral de escudos duros en la mitad posterior y cola ahorquillada.",
+      "Cardúmenes en aguas costeras y de plataforma del Atlántico oriental y el Mediterráneo, desde la superficie hasta unos 200 m.",
+      "Nada en bancos y come plancton, pequeños peces y crustáceos; desova en primavera y verano.",
+      "La caballa tiene rayas oscuras en el dorso y no lleva escudos en la línea lateral; la sardina es más pequeña y tiene una sola aleta dorsal.",
+      "Es uno de los peces más capturados de Europa; los jóvenes se refugian bajo las medusas."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Mugiliformes",
+    "categoria": "Peces",
+    "id": "mugil-cephalus",
+    "imagenes": [
+      "img/mugil-cephalus-1.webp"
+    ],
+    "nombre": "Mugil cephalus",
+    "alternativas": [
+      "Lisa",
+      "Liza",
+      "Mújol"
+    ],
+    "prioridad": "C",
+    "cientifico": "Mugil cephalus",
+    "pistas": [
+      "Pez gris plateado de boca pequeña que nada en aguas salobres y entra en los estuarios.",
+      "Raspa algas y detritos del fondo; sus huevas se salan y se venden como manjar."
+    ],
+    "info": [
+      "Pez actinopterigio del orden Mugiliformes, familia Mugilidae.",
+      "Cuerpo alargado y gris plateado, dos aletas dorsales separadas, boca pequeña y ojos con párpado adiposo.",
+      "Aguas costeras, estuarios y desembocaduras, tolera salinidades muy variables; Atlántico, Mediterráneo y mares cálidos.",
+      "Come detritos y algas que raspa del fondo; remonta estuarios y soporta grandes cambios de salinidad.",
+      "Otras lisas se distinguen por el número de escamas y la forma del labio; la liseta es más pequeña.",
+      "Sus huevas curadas (botarga) son un manjar y la especie se cría en piscifactorías."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "categoria": "Peces",
+    "id": "sarpa-salpa",
+    "imagenes": [
+      "img/sarpa-salpa-1.webp",
+      "img/sarpa-salpa-2.webp"
+    ],
+    "nombre": "Sarpa salpa",
+    "alternativas": [
+      "Salema",
+      "Mojarra"
+    ],
+    "prioridad": "C",
+    "cientifico": "Sarpa salpa",
+    "pistas": [
+      "Pez plateado con finas rayas doradas a lo largo del cuerpo y una mancha oscura en la cola.",
+      "Pasta algas en grupos sobre las praderas marinas y a veces intoxicó a quien lo comió."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Sparidae (espáridos).",
+      "Cuerpo ovalado, plateado con líneas doradas horizontales y una mancha oscura en la base de la cola.",
+      "Praderas de fanerógamas marinas y fondos rocosos someros del Mediterráneo y el Atlántico oriental.",
+      "Herbívora: pasta algas y fanerógamas en grupo; es hermafrodita.",
+      "La dorada tiene una banda dorada entre los ojos; el sargo lleva bandas verticales oscuras.",
+      "Puede provocar intoxicaciones (ictiosarcotoxismo) si come algas con toxinas."
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Mustelidae",
+    "categoria": "Mamíferos",
+    "id": "lutra-lutra",
+    "imagenes": [
+      "img/lutra-lutra-1.webp",
+      "img/lutra-lutra-2.webp",
+      "img/lutra-lutra-3.webp"
+    ],
+    "nombre": "Lutra lutra",
+    "alternativas": [
+      "Nutria",
+      "Nutria europea"
+    ],
+    "prioridad": "C",
+    "cientifico": "Lutra lutra",
+    "pistas": [
+      "Mamífero de río, alargado y pardo, con patas palmeadas y bigotes.",
+      "Come peces y cangrejos; su presencia indica agua limpia."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae.",
+      "Cuerpo alargado y pardo, cola gruesa, patas palmeadas y bigotes largos.",
+      "Ríos, embalses y costas con agua limpia de Europa, Asia y del norte de África.",
+      "Nada con gran agilidad y come peces, cangrejos y anfibios; descansa en madrigueras de orilla.",
+      "El visón americano, exótico, es más pequeño y oscuro y no tiene la cola gruesa.",
+      "Su presencia indica que el río está en buen estado; está protegida."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Bovidae",
+    "categoria": "Mamíferos",
+    "id": "capra-pyrenaica",
+    "imagenes": [
+      "img/capra-pyrenaica-1.webp",
+      "img/capra-pyrenaica-2.webp",
+      "img/capra-pyrenaica-3.webp"
+    ],
+    "nombre": "Capra pyrenaica",
+    "alternativas": [
+      "Cabra montés",
+      "Cabra montes",
+      "Íbice ibérico"
+    ],
+    "prioridad": "C",
+    "cientifico": "Capra pyrenaica",
+    "pistas": [
+      "Rumiente de montaña con cuernos largos curvados hacia atrás y anillados.",
+      "Trepa por riscos y canchales; es exclusiva de las sierras de la Península."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Bovidae.",
+      "Pelaje pardo grisáceo, cuernos largos curvados hacia atrás con anillos; el macho es mayor y tiene barba.",
+      "Sierras rocosas de la Península Ibérica, sobre todo Pirineos, Sierra Nevada y Gredos.",
+      "Herbívora y gregaria; las hembras forman grupos con crías y los machos viven aparte fuera del celo.",
+      "El rebeco es más pequeño, con cuernos cortos ganchudos y hocico oscuro.",
+      "Es endémica de Iberia, con poblaciones diferenciadas en Gredos y en los Pirineos."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Leporidae",
+    "categoria": "Mamíferos",
+    "id": "oryctolagus-cuniculus",
+    "imagenes": [
+      "img/oryctolagus-cuniculus-1.webp",
+      "img/oryctolagus-cuniculus-2.webp"
+    ],
+    "nombre": "Oryctolagus cuniculus",
+    "alternativas": [
+      "Conejo",
+      "Conejo europeo"
+    ],
+    "prioridad": "C",
+    "cientifico": "Oryctolagus cuniculus",
+    "pistas": [
+      "Mamífero de orejas largas y cola blanca por debajo que vive en madrigueras.",
+      "Es la presa principal del monte mediterráneo y ha sufrido epidemias víricas."
+    ],
+    "info": [
+      "Mamífero lagomorfo de la familia Leporidae.",
+      "Pelaje pardo grisáceo, orejas largas, patas traseras grandes y cola blanca por debajo.",
+      "Matorrales, dehesas y cultivos de la Península Ibérica, sur de Francia y norte de África; introducido en muchos países.",
+      "Vive en madrigueras formando colonias; come hierbas al atardecer.",
+      "La liebre es mayor, con orejas más largas y negras en la punta, y no vive en madrigueras.",
+      "Originario de Iberia y presa clave del monte mediterráneo; sufre la mixomatosis y la neumonía vírica."
+    ]
+  }
+]

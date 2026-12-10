@@ -3568,18 +3568,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Angular_Unconformity_in_Wyoming.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Angular_Unconformity_in_Wyoming.jpg"
   },
-  "distena-1": {
-    "autor": "Géry PARENT",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Kyanite,_quartz.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Kyanite,_quartz.JPG"
-  },
-  "distena-2": {
-    "autor": "Marie-Lan Taÿ Pamart",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Kyanite_Minas_Gerais_Minéraux_SU.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Kyanite_Minas_Gerais_Minéraux_SU.jpg"
-  },
   "distomus-variolosus-1": {
     "autor": "Bernard Picton",
     "licencia": "CC BY",
@@ -3603,12 +3591,6 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Columnar_jointing_in_basalt_-_geograph.org.uk_-_7381301.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Columnar_jointing_in_basalt_-_geograph.org.uk_-_7381301.jpg"
-  },
-  "dolerita-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Diabase_(Somerville,_Massachusetts,_USA)_1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Diabase_(Somerville,_Massachusetts,_USA)_1.jpg"
   },
   "dolichovespula-media-1": {
     "autor": "gailhampshire from Cradley, Malvern, U.K",
@@ -4215,12 +4197,6 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sphène_-_titanite_sur_orthose_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sphène_-_titanite_sur_orthose_1.jpg"
-  },
-  "esfena-2": {
-    "autor": "Géry PARENT",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Titanite-sphene.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Titanite-sphene.jpg"
   },
   "espato-de-islandia-2": {
     "autor": "Parent Géry",
@@ -7137,18 +7113,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Molva_molva_243643723.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Molva_molva_243643723.jpg"
   },
-  "molybdenita-1": {
-    "autor": "Didier Descouens",
-    "licencia": "CC BY 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Molybdenite_quebec2.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Molybdenite_quebec2.jpg"
-  },
-  "molybdenita-2": {
-    "autor": "Nessa Eull",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Molybdenite_(GeoDIL_number_-_1061).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Molybdenite_(GeoDIL_number_-_1061).jpg"
-  },
   "monachus-monachus-1": {
     "autor": "Atsoukali",
     "licencia": "CC BY-SA 4.0",
@@ -7872,10 +7836,10 @@
     "url": "https://www.inaturalist.org/observations/407532323"
   },
   "oryctolagus-cuniculus-2": {
-    "autor": "James K. Douch",
-    "licencia": "CC BY-SA",
-    "enlace": "https://www.inaturalist.org/observations/261698500",
-    "url": "https://www.inaturalist.org/observations/261698500"
+    "autor": "tobijw",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/409076258",
+    "url": "https://www.inaturalist.org/observations/409076258"
   },
   "osmunda-regalis-1": {
     "autor": "Christian Fischer",
@@ -8040,10 +8004,10 @@
     "url": "https://www.inaturalist.org/observations/310594019"
   },
   "pagrus-pagrus-2": {
-    "autor": "Vsevolod Rudyi",
+    "autor": "Julien Renoult",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/385453184",
-    "url": "https://www.inaturalist.org/observations/385453184"
+    "enlace": "https://www.inaturalist.org/observations/414906020",
+    "url": "https://www.inaturalist.org/observations/414906020"
   },
   "pagurus-bernhardus-1": {
     "autor": "Sean Hartnett",
@@ -9606,18 +9570,6 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Single_rhodochrosite_crystal.png",
     "url": "https://commons.wikimedia.org/wiki/File:Single_rhodochrosite_crystal.png"
-  },
-  "rosa-del-desierto-1": {
-    "autor": "Géry PARENT",
-    "licencia": "Public domain",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Gypsum_12.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Gypsum_12.jpg"
-  },
-  "rosa-del-desierto-2": {
-    "autor": "Hadley Paul Garland from El Paso, USA",
-    "licencia": "CC BY-SA 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Desert_Rose_(3603556389).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Desert_Rose_(3603556389).jpg"
   },
   "rosalia-alpina-1": {
     "autor": "IvanHabiprot",
@@ -11732,6 +11684,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_1.jpg"
+  },
+  "zamenis-longissimus-1": {
+    "autor": "Felix Meyer",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/377658021",
+    "url": "https://www.inaturalist.org/observations/377658021"
+  },
+  "zamenis-longissimus-2": {
+    "autor": "Patrick Hacker",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/335527432",
+    "url": "https://www.inaturalist.org/observations/335527432"
   },
   "zeus-faber-1": {
     "autor": "Libby Keatley",

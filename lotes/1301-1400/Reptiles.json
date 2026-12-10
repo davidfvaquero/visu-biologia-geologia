@@ -1,0 +1,97 @@
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Natricidae",
+    "categoria": "Reptiles",
+    "id": "natrix-maura",
+    "imagenes": [
+      "img/natrix-maura-1.webp",
+      "img/natrix-maura-2.webp",
+      "img/natrix-maura-3.webp"
+    ],
+    "nombre": "Natrix maura",
+    "alternativas": [
+      "Culebra viperina",
+      "Culebra de agua"
+    ],
+    "prioridad": "C",
+    "cientifico": "Natrix maura",
+    "pistas": [
+      "Serpiente ligada a charcas y acequias, con dibujo en zigzag o ajedrezado y pupila redonda.",
+      "Nada y bucea con soltura; si se siente acosada aplana la cabeza e imita a una víbora."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Natricidae (antes incluida en Colubridae).",
+      "Serpiente de 60 a 80 cm, con dibujo dorsal en zigzag o reticulado pardo y escamas carenadas.",
+      "Cursos de agua, acequias, embalses y marismas de la Península Ibérica, sur de Francia y norte de África.",
+      "Nada y bucea bien; come peces, anfibios y renacuajos y no es venenosa.",
+      "La víbora tiene pupila vertical y cabeza triangular; esta tiene pupila redonda y suele estar en el agua.",
+      "Imita a las víboras: aplana la cabeza y sisea cuando se siente amenazada."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Testudines",
+    "categoria": "Reptiles",
+    "id": "emys-orbicularis",
+    "imagenes": [
+      "img/emys-orbicularis-1.webp",
+      "img/emys-orbicularis-2.webp",
+      "img/emys-orbicularis-3.webp"
+    ],
+    "nombre": "Emys orbicularis",
+    "alternativas": [
+      "Galápago europeo",
+      "Galapago europeo"
+    ],
+    "prioridad": "C",
+    "cientifico": "Emys orbicularis",
+    "pistas": [
+      "Tortuga de agua con puntos amarillos en el cuello y las patas, y caparazón oscuro.",
+      "Toma el sol sobre troncos en acequias y marismas tranquilas; hiberna en el fango."
+    ],
+    "info": [
+      "Reptil quelonio de la familia Emydidae.",
+      "Caparazón pardo con líneas amarillas, cuello y patas oscuros con motas amarillas y plastrón con bisagra.",
+      "Charcas, acequias y marismas con vegetación y agua tranquila; Europa, norte de África y Asia occidental; escaso en España.",
+      "Semiaquático y diurno; come invertebrados, carroña y plantas; hiberna enterrado en el fango.",
+      "El galápago leproso tiene el caparazón abombado y gris y la cabeza sin motas amarillas.",
+      "Está en regresión por la pérdida de humedales y la competencia con galápagos exóticos."
+    ]
+  },
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Colubridae",
+    "categoria": "Reptiles",
+    "id": "zamenis-longissimus",
+    "imagenes": [
+      "img/zamenis-longissimus-1.webp",
+      "img/zamenis-longissimus-2.webp"
+    ],
+    "nombre": "Zamenis longissimus",
+    "alternativas": [
+      "Culebra de Esculapio",
+      "Elaphe longissima"
+    ],
+    "prioridad": "C",
+    "cientifico": "Zamenis longissimus",
+    "pistas": [
+      "Serpiente grande y brillante, pardo olivácea con manchas claras, que trepa a los árboles.",
+      "Debe su nombre al bastón del dios griego de la medicina, con una serpiente enroscada."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Colubridae.",
+      "Serpiente grande y esbelta, de hasta metro y medio o dos metros, pardo olivácea con manchas claras y escamas lisas muy brillantes.",
+      "Bosques húmedos, setos y muros de piedra de Europa central y meridional; en España, Pirineos y Cordillera Cantábrica.",
+      "Diurna y trepadora; come roedores, aves y huevos y no es venenosa.",
+      "Las culebras de agua y la verdiamarilla tienen escamas carenadas y otro dibujo; esta es lisa y brillante.",
+      "Su nombre procede del bastón de Esculapio, símbolo de la medicina."
+    ]
+  }
+]

@@ -581,3 +581,18 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   repusieron sus fotos y créditos originales con `git checkout`). También `Hyphydrus ovatus`, `Carabus
   arvensis` y `Tapinoma erraticum` (solo ejemplares en bandeja, cubeta o con regla) y `Cancer pagurus`
   (caparazones y pinzas sueltas, o ejemplar sobre cubierta de barco).
+
+## Lote 14 · Vertebrados (t_d536a4b6)
+
+- **Resueltas y fuera de `lotes/pendientes-foto/`** (entran en `lotes/1301-1400/` con las mismas fichas y
+  pistas, y fotos nuevas de iNaturalist): `pagrus-pagrus` (Peces, 2 fotos), `salamandra-salamandra`
+  (Anfibios, 3), `tyto-alba` (Aves, 2) y `lutra-lutra` (Mamíferos, 3). Los ficheros
+  `lotes/pendientes-foto/Anfibios.json`, `Aves.json` y `Mamiferos.json` quedan **vacíos**.
+- **Siguen pendientes** en `lotes/pendientes-foto/Peces.json`, con ficha y pistas: `brosme-brosme`,
+  `sprattus-sprattus`, `pollachius-virens` y `lepidorhombus-boscii`. Cuarto lote seguido sin foto
+  válida: en iNaturalist y Commons solo hay ejemplares muertos sobre cubierta, hielo, grava o cubeta,
+  con regla, etiqueta o en la mano.
+- **No entran por falta de foto limpia o por duplicado** (revisadas en este lote): `lacerta-lepida` (es
+  *Timon lepidus*, ya publicado como `timon-lepidus`) y `meles-meles` (solo huellas, excrementos o un
+  ejemplar atropellado). Se sustituyen por `zamenis-longissimus` y `oryctolagus-cuniculus`.
+- Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.
