@@ -47,8 +47,8 @@
       "Galicia"
     ],
     "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Sessilia",
+    "grupo": "Thecostraca",
+    "orden": "Balanomorpha",
     "cientifico": "Balanus balanus",
     "pistas": [
       "Vive fijo a las rocas del fondo y filtra el agua con cirros plumosos.",
@@ -56,7 +56,7 @@
     ],
     "info": [
       "Crustáceo cirrípedo de la familia Balanidae, un percebe de mar abierto.",
-      "Cono calcáreo de hasta 30 mm, rosado o blanquecino, con cuatro placas y opérculo romboidal.",
+      "Cono calcáreo grisáceo o blanquecino, de hasta 50 mm (habitualmente unos 15 mm), con seis placas y opérculo.",
       "Fondos rocosos submareales del Atlántico norte; a menudo sobre mejillones y cascos.",
       "Filtra plancton con los cirros; es hermafrodita y libera larvas nadadoras.",
       "Mayor y más liso que los percebes de la orilla; el balano común es más pequeño y grisáceo.",
@@ -114,7 +114,7 @@
     "cientifico": "Calcinus tubularis",
     "pistas": [
       "Vive dentro de una envuelta calcárea alargada y saca solo las patas y las antenas.",
-      "Ojos en pedúnculos y pinza derecha mayor; color rojizo con puntos claros."
+      "Ojos en pedúnculos y pinza izquierda mayor; color rojizo con puntos claros."
     ],
     "info": [
       "Crustáceo decápodo de la familia Diogenidae, cangrejos ermitaños.",
