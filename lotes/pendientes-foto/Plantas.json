@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "laminaria-hyperborea",
+    "tipo": "planta",
+    "nombre": "Laminaria hyperborea",
+    "alternativas": [
+      "Kelp",
+      "Laminaria de estipe rígido"
+    ],
+    "prioridad": "C",
+    "reino": "Chromista",
+    "grupo": "Algas pardas",
+    "orden": "Laminariaceae",
+    "cientifico": "Laminaria hyperborea",
+    "pistas": [
+      "Alga parda grande con un pie áspero y duro, y una hoja ancha partida en tiras largas.",
+      "Forma bosques en fondos rocosos fríos y someros del Atlántico norte."
+    ],
+    "info": [
+      "Alga parda (feofita), familia Laminariaceae, del grupo de los kelps.",
+      "Estipe rígido y erguido que se dobla sin romperse, y una lámina grande dividida en cintas.",
+      "Fondos rocosos submareales y fríos del Atlántico nororiental; forma bosques submarinos.",
+      "Se fija con rizoides y crece en bosques que sirven de refugio a peces e invertebrados.",
+      "Laminaria digitata tiene el estipe flexible y liso; aquí es áspero y rígido por los anillos de crecimiento.",
+      "Se recoge para abono y alginatos; sus bosques son hábitats protegidos."
+    ],
+    "imagenes": []
+  }
+]

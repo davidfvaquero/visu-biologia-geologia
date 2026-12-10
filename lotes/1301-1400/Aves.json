@@ -35,45 +35,10 @@
     "tipo": "animal",
     "reino": "Animalia",
     "grupo": "Aves",
-    "orden": "Corvidae",
-    "categoria": "Aves",
-    "id": "pica-pica",
-    "imagenes": [
-      "img/pica-pica-1.webp",
-      "img/pica-pica-2.webp"
-    ],
-    "nombre": "Pica pica",
-    "alternativas": [
-      "Urraca",
-      "Picaza"
-    ],
-    "prioridad": "C",
-    "cientifico": "Pica pica",
-    "pistas": [
-      "Ave blanquinegra de cola muy larga que brilla en azul y verde al sol.",
-      "Construye un nido con cúpula de ramas y esconde objetos brillantes."
-    ],
-    "info": [
-      "Ave paseriforme de la familia Corvidae.",
-      "Blanco y negro con irisaciones azules y verdes en alas y cola, cola escalonada muy larga.",
-      "Campos, dehesas, parques y pueblos de casi toda Europa y Asia; común en España.",
-      "Omnívora y oportunista; nido con cúpula de ramas y territorial todo el año.",
-      "El rabilargo tiene el cuerpo azul y la cabeza negra; el arrendajo es pardo rosado con obispillo blanco.",
-      "Es una de las pocas aves que se reconoce en un espejo."
-    ]
-  },
-  {
-    "tipo": "animal",
-    "reino": "Animalia",
-    "grupo": "Aves",
     "orden": "Passeridae",
     "categoria": "Aves",
     "id": "passer-domesticus",
-    "imagenes": [
-      "img/passer-domesticus-1.webp",
-      "img/passer-domesticus-2.webp",
-      "img/passer-domesticus-3.webp"
-    ],
+    "imagenes": ["img/passer-domesticus-1.webp", "img/passer-domesticus-3.webp"],
     "nombre": "Passer domesticus",
     "alternativas": [
       "Gorrión común",
@@ -101,10 +66,7 @@
     "orden": "Paridae",
     "categoria": "Aves",
     "id": "parus-major",
-    "imagenes": [
-      "img/parus-major-1.webp",
-      "img/parus-major-2.webp"
-    ],
+    "imagenes": ["img/parus-major-1.webp"],
     "nombre": "Parus major",
     "alternativas": [
       "Carbonero común",
@@ -195,11 +157,7 @@
     "orden": "Strigidae",
     "categoria": "Aves",
     "id": "otus-scops",
-    "imagenes": [
-      "img/otus-scops-1.webp",
-      "img/otus-scops-2.webp",
-      "img/otus-scops-3.webp"
-    ],
+    "imagenes": ["img/otus-scops-1.webp", "img/otus-scops-2.webp"],
     "nombre": "Otus scops",
     "alternativas": [
       "Autillo europeo",
@@ -227,11 +185,7 @@
     "orden": "Corvidae",
     "categoria": "Aves",
     "id": "cyanopica-cooki",
-    "imagenes": [
-      "img/cyanopica-cooki-1.webp",
-      "img/cyanopica-cooki-2.webp",
-      "img/cyanopica-cooki-3.webp"
-    ],
+    "imagenes": ["img/cyanopica-cooki-2.webp", "img/cyanopica-cooki-3.webp"],
     "nombre": "Cyanopica cooki",
     "alternativas": [
       "Rabilargo ibérico",
@@ -260,10 +214,7 @@
     "orden": "Turdidae",
     "categoria": "Aves",
     "id": "turdus-merula",
-    "imagenes": [
-      "img/turdus-merula-1.webp",
-      "img/turdus-merula-2.webp"
-    ],
+    "imagenes": ["img/turdus-merula-2.webp"],
     "nombre": "Turdus merula",
     "alternativas": [
       "Mirlo común",

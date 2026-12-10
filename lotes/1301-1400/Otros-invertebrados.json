@@ -1,35 +1,9 @@
 [
   {
-    "id": "branchiostoma-lanceolatum",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": ["img/branchiostoma-lanceolatum-1.webp"],
-    "nombre": "Branchiostoma lanceolatum",
-    "alternativas": ["Anfioxo", "Anfioxo europeo"],
-    "prioridad": "B",
-    "comunidades": ["Asturias"],
-    "reino": "Animalia",
-    "grupo": "Cephalochordata",
-    "orden": "Branchiostomidae",
-    "cientifico": "Branchiostoma lanceolatum",
-    "pistas": [
-      "Animal alargado y translúcido, de pocos centímetros, enterrado en la arena.",
-      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
-    ],
-    "info": [
-      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
-      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y miómeros en forma de V.",
-      "Arenas limpias de la orilla y del submareal; Atlántico noreste y Mediterráneo; en España en Galicia y el Cantábrico.",
-      "Se entierra en la arena con la cabeza fuera y filtra el agua; nada en arcos cortos.",
-      "Se parece a un pez pequeño, pero no tiene cráneo, mandíbulas ni aletas pares.",
-      "Es un fósil vivo clave para estudiar el origen de los vertebrados."
-    ]
-  },
-  {
     "id": "aurelia-aurita",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
-    "imagenes": ["img/aurelia-aurita-1.webp", "img/aurelia-aurita-2.webp"],
+    "imagenes": ["img/aurelia-aurita-2.webp"],
     "nombre": "Aurelia aurita",
     "alternativas": ["Medusa común", "Medusa de luna"],
     "prioridad": "C",
@@ -55,7 +29,7 @@
     "id": "sabella-spallanzanii",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
-    "imagenes": ["img/sabella-spallanzanii-1.webp", "img/sabella-spallanzanii-2.webp"],
+    "imagenes": ["img/sabella-spallanzanii-1.webp"],
     "nombre": "Sabella spallanzanii",
     "alternativas": ["Gusano de plumas", "Gusano abanico"],
     "prioridad": "C",
@@ -81,7 +55,7 @@
     "id": "holothuria-tubulosa",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
-    "imagenes": ["img/holothuria-tubulosa-1.webp", "img/holothuria-tubulosa-2.webp"],
+    "imagenes": ["img/holothuria-tubulosa-2.webp"],
     "nombre": "Holothuria tubulosa",
     "alternativas": ["Cohombro de mar", "Pepino de mar"],
     "prioridad": "C",

@@ -6,11 +6,7 @@
     "orden": "Natricidae",
     "categoria": "Reptiles",
     "id": "natrix-maura",
-    "imagenes": [
-      "img/natrix-maura-1.webp",
-      "img/natrix-maura-2.webp",
-      "img/natrix-maura-3.webp"
-    ],
+    "imagenes": ["img/natrix-maura-1.webp"],
     "nombre": "Natrix maura",
     "alternativas": [
       "Culebra viperina",
@@ -38,11 +34,7 @@
     "orden": "Testudines",
     "categoria": "Reptiles",
     "id": "emys-orbicularis",
-    "imagenes": [
-      "img/emys-orbicularis-1.webp",
-      "img/emys-orbicularis-2.webp",
-      "img/emys-orbicularis-3.webp"
-    ],
+    "imagenes": ["img/emys-orbicularis-1.webp", "img/emys-orbicularis-2.webp"],
     "nombre": "Emys orbicularis",
     "alternativas": [
       "Galápago europeo",
@@ -70,10 +62,7 @@
     "orden": "Colubridae",
     "categoria": "Reptiles",
     "id": "zamenis-longissimus",
-    "imagenes": [
-      "img/zamenis-longissimus-1.webp",
-      "img/zamenis-longissimus-2.webp"
-    ],
+    "imagenes": ["img/zamenis-longissimus-1.webp"],
     "nombre": "Zamenis longissimus",
     "alternativas": [
       "Culebra de Esculapio",

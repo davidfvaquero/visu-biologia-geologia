@@ -2,11 +2,7 @@
   {
     "id": "agaricus-campestris",
     "tipo": "hongo-liquen",
-    "imagenes": [
-      "img/agaricus-campestris-1.webp",
-      "img/agaricus-campestris-2.webp",
-      "img/agaricus-campestris-3.webp"
-    ],
+    "imagenes": ["img/agaricus-campestris-1.webp", "img/agaricus-campestris-3.webp"],
     "nombre": "Agaricus campestris",
     "alternativas": [
       "Champiñón"

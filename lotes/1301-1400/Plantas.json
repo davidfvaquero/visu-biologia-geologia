@@ -33,10 +33,7 @@
   {
     "id": "spirogyra-sp",
     "tipo": "planta",
-    "imagenes": [
-      "img/spirogyra-sp-1.webp",
-      "img/spirogyra-sp-2.webp"
-    ],
+    "imagenes": ["img/spirogyra-sp-2.webp"],
     "nombre": "Spirogyra sp.",
     "alternativas": [
       "Espirogira",
@@ -63,11 +60,7 @@
   {
     "id": "salvia-officinalis",
     "tipo": "planta",
-    "imagenes": [
-      "img/salvia-officinalis-1.webp",
-      "img/salvia-officinalis-2.webp",
-      "img/salvia-officinalis-3.webp"
-    ],
+    "imagenes": ["img/salvia-officinalis-2.webp"],
     "nombre": "Salvia officinalis",
     "alternativas": [
       "Salvia común",
@@ -94,11 +87,7 @@
   {
     "id": "sedum-acre",
     "tipo": "planta",
-    "imagenes": [
-      "img/sedum-acre-1.webp",
-      "img/sedum-acre-2.webp",
-      "img/sedum-acre-3.webp"
-    ],
+    "imagenes": ["img/sedum-acre-1.webp", "img/sedum-acre-3.webp"],
     "nombre": "Sedum acre",
     "alternativas": [
       "Pampajarito",
@@ -247,10 +236,7 @@
   {
     "id": "metzgeria-furcata",
     "tipo": "planta",
-    "imagenes": [
-      "img/metzgeria-furcata-1.webp",
-      "img/metzgeria-furcata-2.webp"
-    ],
+    "imagenes": ["img/metzgeria-furcata-1.webp"],
     "nombre": "Metzgeria furcata",
     "alternativas": [
       "Hepática bifurcada"
@@ -276,11 +262,7 @@
   {
     "id": "porella-platyphylla",
     "tipo": "planta",
-    "imagenes": [
-      "img/porella-platyphylla-1.webp",
-      "img/porella-platyphylla-2.webp",
-      "img/porella-platyphylla-3.webp"
-    ],
+    "imagenes": ["img/porella-platyphylla-3.webp"],
     "nombre": "Porella platyphylla",
     "alternativas": [
       "Hepática de hojas anchas"
@@ -389,36 +371,6 @@
       "Perenne con rizoma; los tallos fértiles salen en primavera y después vienen los estériles.",
       "Equisetum arvense tiene tallos con muchas ramas y el estróbilo en un tallo aparte; este apenas ramifica.",
       "Los equisetos se usaban para pulir metales por la sílice de sus tallos."
-    ]
-  },
-  {
-    "id": "laminaria-hyperborea",
-    "tipo": "planta",
-    "imagenes": [
-      "img/laminaria-hyperborea-1.webp",
-      "img/laminaria-hyperborea-2.webp"
-    ],
-    "nombre": "Laminaria hyperborea",
-    "alternativas": [
-      "Kelp",
-      "Laminaria de estipe rígido"
-    ],
-    "prioridad": "C",
-    "reino": "Chromista",
-    "grupo": "Algas pardas",
-    "orden": "Laminariaceae",
-    "cientifico": "Laminaria hyperborea",
-    "pistas": [
-      "Alga parda grande con un pie áspero y duro, y una hoja ancha partida en tiras largas.",
-      "Forma bosques en fondos rocosos fríos y someros del Atlántico norte."
-    ],
-    "info": [
-      "Alga parda (feofita), familia Laminariaceae, del grupo de los kelps.",
-      "Estipe rígido y erguido que se dobla sin romperse, y una lámina grande dividida en cintas.",
-      "Fondos rocosos submareales y fríos del Atlántico nororiental; forma bosques submarinos.",
-      "Se fija con rizoides y crece en bosques que sirven de refugio a peces e invertebrados.",
-      "Laminaria digitata tiene el estipe flexible y liso; aquí es áspero y rígido por los anillos de crecimiento.",
-      "Se recoge para abono y alginatos; sus bosques son hábitats protegidos."
     ]
   }
 ]

@@ -29,7 +29,7 @@
     "id": "volvox",
     "tipo": "histologia",
     "categoria": "Microorganismos",
-    "imagenes": ["img/volvox-1.webp", "img/volvox-2.webp"],
+    "imagenes": ["img/volvox-1.webp"],
     "nombre": "Volvox aureus",
     "alternativas": ["Volvox", "Alga colonial verde"],
     "prioridad": "C",

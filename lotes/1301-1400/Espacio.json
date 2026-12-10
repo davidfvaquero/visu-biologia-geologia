@@ -2,10 +2,7 @@
   {
     "id": "nebulosa-helice",
     "tipo": "espacio",
-    "imagenes": [
-      "img/nebulosa-helice-1.webp",
-      "img/nebulosa-helice-2.webp"
-    ],
+    "imagenes": ["img/nebulosa-helice-2.webp"],
     "nombre": "Nebulosa de la Hélice",
     "alternativas": [
       "Nebulosa Helix",

@@ -54,10 +54,7 @@
   {
     "id": "equinodermos",
     "tipo": "fosil",
-    "imagenes": [
-      "img/equinodermos-1.webp",
-      "img/equinodermos-2.webp"
-    ],
+    "imagenes": ["img/equinodermos-2.webp"],
     "nombre": "Equinodermos",
     "alternativas": [
       "Echinodermata",

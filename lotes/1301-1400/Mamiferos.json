@@ -6,11 +6,7 @@
     "orden": "Mustelidae",
     "categoria": "Mamíferos",
     "id": "lutra-lutra",
-    "imagenes": [
-      "img/lutra-lutra-1.webp",
-      "img/lutra-lutra-2.webp",
-      "img/lutra-lutra-3.webp"
-    ],
+    "imagenes": ["img/lutra-lutra-1.webp", "img/lutra-lutra-2.webp"],
     "nombre": "Lutra lutra",
     "alternativas": [
       "Nutria",
@@ -38,11 +34,7 @@
     "orden": "Bovidae",
     "categoria": "Mamíferos",
     "id": "capra-pyrenaica",
-    "imagenes": [
-      "img/capra-pyrenaica-1.webp",
-      "img/capra-pyrenaica-2.webp",
-      "img/capra-pyrenaica-3.webp"
-    ],
+    "imagenes": ["img/capra-pyrenaica-1.webp", "img/capra-pyrenaica-2.webp"],
     "nombre": "Capra pyrenaica",
     "alternativas": [
       "Cabra montés",

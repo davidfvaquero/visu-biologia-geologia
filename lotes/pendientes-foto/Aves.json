@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "tipo": "animal",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Corvidae",
+    "categoria": "Aves",
+    "id": "pica-pica",
+    "nombre": "Pica pica",
+    "alternativas": [
+      "Urraca",
+      "Picaza"
+    ],
+    "prioridad": "C",
+    "cientifico": "Pica pica",
+    "pistas": [
+      "Ave blanquinegra de cola muy larga que brilla en azul y verde al sol.",
+      "Construye un nido con cúpula de ramas y esconde objetos brillantes."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae.",
+      "Blanco y negro con irisaciones azules y verdes en alas y cola, cola escalonada muy larga.",
+      "Campos, dehesas, parques y pueblos de casi toda Europa y Asia; común en España.",
+      "Omnívora y oportunista; nido con cúpula de ramas y territorial todo el año.",
+      "El rabilargo tiene el cuerpo azul y la cabeza negra; el arrendajo es pardo rosado con obispillo blanco.",
+      "Es una de las pocas aves que se reconoce en un espejo."
+    ],
+    "imagenes": []
+  }
+]
