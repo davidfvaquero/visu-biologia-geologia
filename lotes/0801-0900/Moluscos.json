@@ -7,7 +7,7 @@
       "img/glycymeris-insubrica-1.webp",
       "img/glycymeris-insubrica-2.webp"
     ],
-    "nombre": "Glycymeris insubrica",
+    "nombre": "Glycymeris nummaria",
     "alternativas": [
       "Almeja de perro",
       "Concha insubrica"
@@ -16,7 +16,7 @@
     "reino": "Animalia",
     "grupo": "Bivalvia",
     "orden": "Arcida",
-    "cientifico": "Glycymeris insubrica",
+    "cientifico": "Glycymeris nummaria",
     "pistas": [
       "Valva redondeada y gruesa, con estrías finas que salen del umbo.",
       "Color pardo claro con bandas más oscuras; charnela en arco con muchos dientecillos."
@@ -98,7 +98,7 @@
     "imagenes": [
       "img/pododesmus-squamula-1.webp"
     ],
-    "nombre": "Pododesmus squamula",
+    "nombre": "Heteranomia squamula",
     "alternativas": [
       "Anomia escamosa",
       "Ostra escamosa"
@@ -107,7 +107,7 @@
     "reino": "Animalia",
     "grupo": "Bivalvia",
     "orden": "Pectinida",
-    "cientifico": "Pododesmus squamula",
+    "cientifico": "Heteranomia squamula",
     "pistas": [
       "Valva fina y translúcida pegada a rocas y conchas, con un agujero cerca del umbo.",
       "Concha casi circular, verde o pardusca, con estrías irregulares y borde ondulado."
@@ -128,7 +128,7 @@
     "imagenes": [
       "img/tellina-tenuis-2.webp"
     ],
-    "nombre": "Tellina tenuis",
+    "nombre": "Macomangulus tenuis",
     "alternativas": [
       "Tellina fina",
       "Almeja fina de arena"
@@ -137,7 +137,7 @@
     "reino": "Animalia",
     "grupo": "Bivalvia",
     "orden": "Cardiida",
-    "cientifico": "Tellina tenuis",
+    "cientifico": "Macomangulus tenuis",
     "pistas": [
       "Valva delgada y aplanada que se entierra en el sedimento de la orilla.",
       "Contorno ovalado y alargado, blanco rosado y brillante, con sifones largos."
