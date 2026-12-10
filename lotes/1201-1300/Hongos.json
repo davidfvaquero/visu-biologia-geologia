@@ -1,0 +1,102 @@
+[
+  {
+    "id": "lycoperdon-perlatum",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/lycoperdon-perlatum-1.webp", "img/lycoperdon-perlatum-2.webp"],
+    "nombre": "Lycoperdon perlatum",
+    "alternativas": ["Bejín perlado"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Agaricaceae",
+    "cientifico": "Lycoperdon perlatum",
+    "pistas": [
+      "Cuerpo redondeado y blanco con pequeñas verrugas que se desprenden al frotarlo.",
+      "Al madurar se abre por un poro en la punta y suelta una nube de polvo al tocarlo."
+    ],
+    "info": [
+      "Familia Agaricaceae; hongo basidiomicete con forma de bola (gasteromicete).",
+      "Carpóforo piriforme cubierto de espinitas cónicas; el interior blanco acaba siendo polvo oscuro.",
+      "Suelos y hojarasca de bosques, prados y claros; común en toda España en otoño.",
+      "Las esporas maduran dentro y salen por un orificio al golpearlas la lluvia o los animales.",
+      "Otros bejines tienen la superficie lisa o espinas mayores; este destaca por las verrugas pequeñas.",
+      "Comestible solo de joven, cuando la carne es blanca; después es puro polvo de esporas."
+    ]
+  },
+  {
+    "id": "pleurotus-ostreatus",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/pleurotus-ostreatus-1.webp", "img/pleurotus-ostreatus-3.webp"],
+    "nombre": "Pleurotus ostreatus",
+    "alternativas": ["Seta de ostra"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Pleurotaceae",
+    "cientifico": "Pleurotus ostreatus",
+    "pistas": [
+      "Crece en repisas superpuestas sobre troncos, con sombrero en forma de abanico.",
+      "Sus láminas blancas bajan por el pie hasta la madera; el sombrero es gris o pardo."
+    ],
+    "info": [
+      "Familia Pleurotaceae; hongo basidiomicete que vive sobre madera.",
+      "Sombrero en abanico, liso, gris oscuro a pardo; láminas blancas que bajan por el pie corto.",
+      "Sobre troncos y tocones de planifolios; bosques de ribera y de montaña.",
+      "Es saprófito: descompone la madera y fructifica en otoño e invierno.",
+      "La seta de cardo tiene las láminas separadas del pie; aquí bajan hasta la madera.",
+      "Muy cultivada y comestible; se emplea para degradar residuos vegetales."
+    ]
+  },
+  {
+    "id": "trametes-versicolor",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/trametes-versicolor-1.webp", "img/trametes-versicolor-2.webp"],
+    "nombre": "Trametes versicolor",
+    "alternativas": ["Yesquero multicolor"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Polyporaceae",
+    "cientifico": "Trametes versicolor",
+    "pistas": [
+      "Costras duras en repisas sobre madera muerta, con bandas de colores en anillos.",
+      "El borde es claro y la cara inferior tiene poros finos; no tiene pie."
+    ],
+    "info": [
+      "Familia Polyporaceae; hongo basidiomicete de la madera (políporo).",
+      "Cuerpos coriáceos en repisa, con zonas concéntricas de varios colores y poros en la cara inferior.",
+      "Troncos caídos y tocones, sobre todo de planifolios; muy común en toda España.",
+      "Saprófito: degrada la lignina y participa en el reciclaje de la madera.",
+      "Otros políporos son de un solo color o con el borde grueso y blanco; este muestra anillos multicolores.",
+      "Se estudia por sus polisacáridos y se ha usado para encender fuego; no es comestible."
+    ]
+  },
+  {
+    "id": "xanthoria-parietina",
+    "tipo": "hongo-liquen",
+    "imagenes": ["img/xanthoria-parietina-1.webp", "img/xanthoria-parietina-2.webp", "img/xanthoria-parietina-3.webp"],
+    "nombre": "Xanthoria parietina",
+    "alternativas": ["Liquen naranja"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Teloschistaceae",
+    "cientifico": "Xanthoria parietina",
+    "pistas": [
+      "Costra de color zanahoria con lóbulos redondeados que crece sobre cortezas, muros y rocas.",
+      "Sus discos centrales son más oscuros y con reborde; abunda donde hay excrementos de aves."
+    ],
+    "info": [
+      "Familia Teloschistaceae; liquen formado por un hongo ascomicete y un alga verde.",
+      "Talo foliáceo anaranjado con lóbulos anchos y apotecios agrupados en el centro.",
+      "Cortezas, muros, tejados y rocas; muy común en toda España, sobre todo en sitios soleados.",
+      "El hongo aporta agua y minerales y el alga hace la fotosíntesis; el color lo da un pigmento.",
+      "Otras costras anaranjadas son más finas o no forman lóbulos anchos y apretados.",
+      "Bioindicador de nitrógeno: prolifera en árboles y muros con polvo o deyecciones."
+    ]
+  }
+]

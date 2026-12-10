@@ -454,3 +454,16 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   `silvana`, que ya está publicada como `silvanita`.
 - **Wikimedia Commons** siguió dando 429 intermitentes en la API y en `upload.wikimedia.org`; las fotos se
   bajaron al final por `commons.wikimedia.org/wiki/Special:FilePath` y por la miniatura de 1280 px.
+
+## Lote 13 · Plantas, hongos y líquenes (t_620d0905)
+
+- `lotes/pendientes-foto/Plantas.json` y `lotes/pendientes-foto/Hongos.json` siguen **vacíos**: no había
+  nada que recuperar en este lote.
+- Las 18 muestras del lote son nuevas, con foto limpia (2-3 por muestra) y ficha de 6 líneas; están en
+  `lotes/1201-1300/Plantas.json` y `lotes/1201-1300/Hongos.json`.
+- **No quedó ninguna muestra pendiente por falta de foto**: las candidatas que no valían se descartaron
+  antes de escribir la ficha, así que no hay que arrastrarlas. Las rechazadas por criterio de foto fueron
+  `Chara globularis`, `Pellia epiphylla`, `Frullania dilatata`, `Isoetes histrix`, `Nitella flexilis`,
+  `Alaria esculenta` y `Laminaria hyperborea` (micrografías con escala, matas diminutas o ejemplares secos
+  sobre papel). Detalle en `claude/visu-total-muestras-1201-1300.md`.
+- Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.
