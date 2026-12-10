@@ -1,0 +1,132 @@
+[
+  {
+    "id": "posta-de-aplysia",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/posta-de-aplysia-1.webp", "img/posta-de-aplysia-2.webp"],
+    "nombre": "Posta de Aplysia",
+    "alternativas": ["Liebre de mar", "Huevos de Aplysia", "Puesta de liebre de mar"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Aparato reproductor",
+    "orden": "Aplysiidae",
+    "cientifico": "Aplysia sp.",
+    "pistas": [
+      "Madeja gelatinosa amarilla o rosada, enredada entre algas en la orilla o en el fondo somero.",
+      "Son miles de cápsulas en un cordón elástico; el animal que lo pone es un caracol marino sin concha visible."
+    ],
+    "info": [
+      "Puesta (cápsulas de huevos) del molusco gasterópodo Aplysia, la liebre de mar.",
+      "Fotografía macroscópica, sin tinción ni microscopio: la muestra se ve fresca sobre las rocas.",
+      "Cordón gelatinoso y elástico, muy enredado, de color amarillo, naranja o rosado, con miles de cápsulas.",
+      "No forma una masa compacta como la de la sepia, negra y arracimada: aquí es un hilo largo y sinuoso.",
+      "Agrupa y protege los huevos hasta que eclosionan las larvas velígeras, que nadan libres.",
+      "Fondos someros con algas del Atlántico y del Mediterráneo; en primavera aparece varada en la orilla."
+    ]
+  },
+  {
+    "id": "cariotipo-masculino",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/cariotipo-masculino-1.webp"],
+    "nombre": "Cariotipo masculino",
+    "alternativas": ["Cariograma", "Cariotipo humano masculino", "46,XY"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Cromosomas",
+    "orden": "Homo sapiens",
+    "cientifico": "Homo sapiens",
+    "pistas": [
+      "Cuarenta y seis bastones manchados en bandas, alineados en parejas sobre un fondo claro.",
+      "La pareja final no es igual: uno grande y otro menudo. Delata el sexo de la persona."
+    ],
+    "info": [
+      "Conjunto ordenado de los 46 cromosomas de una célula somática humana, colocados por parejas.",
+      "Bandas G con tinción de Giemsa; metafase vista al microscopio óptico con objetivo de inmersión.",
+      "Veintitrés parejas de cromosomas; la última está formada por un X grande y un Y pequeño.",
+      "En la mujer esa pareja son dos X; aquí hay un X y un Y, propios del varón.",
+      "Sirve para contar y revisar los cromosomas y detectar alteraciones de número o de estructura.",
+      "Se prepara en el laboratorio a partir de linfocitos de sangre o de células amnióticas."
+    ]
+  },
+  {
+    "id": "astrocito",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/astrocito-1.webp"],
+    "nombre": "Astrocito",
+    "alternativas": ["Astroglia", "Célula astrocitaria"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Neuroglía",
+    "cientifico": "Mus musculus",
+    "pistas": [
+      "Forma de estrella con brazos que abrazan los vasos; se marca con un anticuerpo de filamentos.",
+      "Sostiene y alimenta a las neuronas vecinas y sella la frontera entre la sangre y el tejido nervioso."
+    ],
+    "info": [
+      "Célula glial del sistema nervioso central, la más abundante del encéfalo.",
+      "Inmunofluorescencia con anticuerpo anti-GFAP; microscopio de fluorescencia, campo oscuro.",
+      "Cuerpo estrellado con muchas prolongaciones radiadas que brillan en blanco sobre fondo negro.",
+      "El oligodendrocito fabrica mielina y tiene menos brazos; la neurona es grande y con axón largo.",
+      "Sostiene a las neuronas, regula iones y azúcares y forma parte de la barrera hematoencefálica.",
+      "En el encéfalo y la médula espinal, entre las neuronas y los capilares."
+    ]
+  },
+  {
+    "id": "colar-de-perlas",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/colar-de-perlas-1.webp"],
+    "nombre": "Colar de perlas",
+    "alternativas": ["Nucleosoma", "Collar de perlas", "Cadena de nucleosomas"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Cromatina",
+    "orden": "Núcleo interfásico",
+    "cientifico": "Gallus gallus",
+    "pistas": [
+      "Hilo delgado con abalorios regulares, fotografiado con electrones y sombreado en gris.",
+      "Cada bolita guarda ADN enrollado sobre proteínas; es el primer nivel de empaquetamiento."
+    ],
+    "info": [
+      "Cromatina descondensada del núcleo, extendida y vista como una cadena de cuentas.",
+      "Microscopía electrónica de transmisión con sombreado metálico; aumento muy alto.",
+      "Hilo fino de ADN con gránulos redondos y regulares engarzados, como un collar.",
+      "La cromatina condensada forma la fibra gruesa de 30 nm en espiral; aquí el hilo está estirado.",
+      "Cada cuenta es un nucleosoma: ADN enrollado sobre histonas, primer paso para empaquetar el genoma.",
+      "En el núcleo de las células eucariotas; esta muestra procede de eritrocitos de ave."
+    ]
+  },
+  {
+    "id": "tejido-sanguineo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/tejido-sanguineo-1.webp"],
+    "nombre": "Tejido sanguíneo",
+    "alternativas": ["Sangre", "Frotis sanguíneo", "Extendido de sangre"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Sangre",
+    "cientifico": "Homo sapiens",
+    "pistas": [
+      "Fondo claro con discos rosados sin núcleo y alguna célula mayor con núcleo violeta lobulado.",
+      "Los discos llevan oxígeno; la célula grande y segmentada es un glóbulo blanco que defiende."
+    ],
+    "info": [
+      "Tejido conectivo líquido extendido en una capa fina sobre el portaobjetos.",
+      "Tinción de Wright-Giemsa; microscopio óptico con objetivo de 100x y aceite de inmersión.",
+      "Hematíes rosados y sin núcleo; un leucocito con núcleo violeta multilobulado; plaquetas sueltas.",
+      "Aquí las células van libres en un líquido; en un epitelio están unidas formando capas.",
+      "Transporta oxígeno y nutrientes, defiende de las infecciones y coagula las heridas.",
+      "Dentro de los vasos de todo el cuerpo; el frotis se hace con una gota de sangre periférica."
+    ]
+  }
+]

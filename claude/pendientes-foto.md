@@ -392,3 +392,18 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
 - `klippe` (Estructuras): solo dos fotos, ambas esquemas rotulados.
 - `cono-de-deyeccion` (Estructuras): las fotos disponibles son valles con derrubios, no un cono claro; una de
   ellas es un deslizamiento.
+
+## Lote 12 · Histología y microorganismos (t_d49d2863)
+
+- **`desmosomas`** (Histología, B): sigue pendiente. Los TEM de desmosoma de Commons miden 640 px (por debajo
+  del mínimo de 700) o llevan barras de escala y etiquetas TJ/AJ/DS. Sin foto válida.
+- **`boton-gustativo`** (Histología, B): sigue pendiente. La verificación del lote 11 retiró sus dos fotos
+  (no se distinguía el botón) y en Commons solo hay esquemas y una micrografía SEM de *papila* caliciforme
+  (el sujeto es la papila, no el botón).
+- **`plasmodesmos`** (Histología, B): sigue sin entrar. La única micrografía real de Commons es una foto
+  tomada por el ocular en células de cebolla, con viñeta circular y sin plasmodesmos distinguibles.
+- **`serratia-marcescens`** (Microorganismos, C): **resuelta**, publicada en `lotes/1101-1200/Microorganismos.json`;
+  se retira de `lotes/pendientes-foto/Microorganismos.json`.
+- **Resueltas que el lote 11 dejó fuera y ahora sí tienen foto limpia**: `cariotipo-masculino` (cariograma
+  46,XY del NHGRI), `posta-de-aplysia` (dos puestas de huevos, en arena y sobre roca), `enterobacter-cloacae`
+  (montaje húmedo y colonias en CLED) y `proteus-vulgaris` (agar sangre con crecimiento en oleadas).

@@ -67,3 +67,67 @@ Notas:
   algas verdes y las plantas terrestres se redacta como «emparentada con ambas»).
 - **Fotos dudosas**: ninguna se ha mandado a `img/dudosas/`; las que no valían se descartaron antes de
   escribir (fondos negros de estudio, manos, hojas de herbario con etiqueta y regla, collages numerados).
+
+---
+
+# Lote 1101-1200 — Histología y microorganismos (tarjeta t_d49d2863)
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se aplicó primero `lotes/pendientes-foto/`:
+- `desmosomas` (Histología, B): sigue pendiente. Los únicos TEM de desmosoma en Commons miden 640 px
+  (<700 px) o llevan barras de escala y etiquetas TJ/AJ/DS; no hay foto válida. Se queda en
+  `lotes/pendientes-foto/Histologia.json`.
+- `boton-gustativo` (Histología, B): sigue pendiente. Las dos fotos del lote 11 las retiró la verificación
+  (no se distinguía el botón) y en Commons solo hay esquemas y una micrografía SEM de papila caliciforme,
+  que es la papila y no el botón. Se queda en `lotes/pendientes-foto/Histologia.json`.
+- `serratia-marcescens` (Microorganismos, C): **resuelta**; se retira de `lotes/pendientes-foto/Microorganismos.json`
+  (que queda vacío) y entra en `lotes/1101-1200/Microorganismos.json`.
+
+Después se recorrieron las filas B con mayor «Veces» de `claude/visu-total-lista.md` (todas con Veces = 1 en
+estos dos grupos); casi todas estaban ya publicadas o no tenían foto limpia (Golgi, ATP sintetasa, placa
+motora, polirribosoma, ribozima, inmunoglobulina M, espliceosoma, anclaje del flagelo: solo esquemas o TEM
+de 640 px; tricomas, lenticela, pared celular, vasos conductores, tubo seminífero, axonema, profase,
+sarcómeros, Purkinje, conos y bastones, larva de Anopheles: ya en el deck). Por eso se completó con
+**prioridad C** del grupo, según la tarjeta.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| posta-de-aplysia | histologia | Posta de Aplysia | B | Aparato reproductor | 2 |
+| cariotipo-masculino | histologia | Cariotipo masculino | B | Cromosomas | 1 |
+| colar-de-perlas | histologia | Colar de perlas | B | Cromatina | 1 |
+| astrocito | histologia | Astrocito | C | Tejido nervioso | 1 |
+| tejido-sanguineo | histologia | Tejido sanguíneo | C | Tejido conectivo | 1 |
+| serratia-marcescens | histologia | Serratia marcescens | C | Bacterias | 1 |
+| enterobacter-cloacae | histologia | Enterobacter cloacae | C | Bacterias | 2 |
+| proteus-vulgaris | histologia | Proteus vulgaris | C | Bacterias | 1 |
+
+**8 muestras y 10 fotos.** Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA y dominio público), depuradas con
+`herramientas/depurar_foto.py` en modo recorte, ~800 px de lado mayor y ≤90 KB, con crédito individual en
+`creditos.json`.
+
+Notas:
+
+- **Sinónimos y duplicados** comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/` antes de
+  escribir (por id y por nombre, sin tildes). No se repiten `tubo-seminifero`, `musculo-cardiaco`,
+  `tejido-pancreatico`, `conos-y-bastones`, `lenticela`, `pared-celular`, `seccion-vasos`, `larva-de-anopheles`,
+  `sarcómeros`, `profase`, ni las bacterias ya publicadas (Shigella, Klebsiella, Proteus mirabilis).
+- **Una sola foto** en seis muestras: el resto de candidatas de cada especie o eran la misma toma, o llevaban
+  texto, rotulación a mano en la placa, manos con guantes o el borde de la placa de Petri. Mejor una buena
+  que dos con una dudosa.
+- **Botón gustativo**: la foto SEM de papila caliciforme se descartó por sujeto (papila, no botón) aunque se
+  podía recortar la barra de escala de 100 µm.
+- **Proteus vulgaris**: se usó el cultivo en agar sangre con crecimiento en oleadas. Las otras dos placas de
+  la serie llevaban rotulación a mano en el plástico.
+- **Serratia marcescens**: colonias rojas por prodigiosina en agar nutritivo; muchas cepas clínicas no
+  pigmentan, y así se dice en la ficha.
+- **Enterobacter cloacae**: montaje húmedo a 1600x (bacilos móviles) y colonias en agar CLED.
+- **Cariotipo**: cariograma 46,XY del NHGRI (dominio público), sin rótulos ni leyenda.
+- **Colar de perlas**: micrografía electrónica de cromatina descondensada de eritrocito de ave (Chris
+  Woodcock, dominio público); se recortó la barra de escala con texto de la izquierda.
+- **Astrocito**: inmunofluorescencia anti-GFAP (Yann Bernardinelli, CC BY-SA 3.0); el negro es el propio de
+  la técnica.
+- **Fichas**: 6 líneas con los rótulos de histología del encargo (Tejido u órgano · Tinción y aumento · Rasgos
+  que lo identifican · Diferencias · Función · Dónde se encuentra). En las bacterias el orden de líneas sigue
+  el mismo esquema que las fichas de microorganismos ya publicadas. Donde las fuentes discrepan no se afirma
+  lo disputado.
+- **Fotos dudosas**: ninguna enviada a `img/dudosas/`; las descartadas se rechazaron antes de escribir.
+

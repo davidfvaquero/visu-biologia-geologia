@@ -1,0 +1,80 @@
+[
+  {
+    "id": "serratia-marcescens",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/serratia-marcescens-1.webp"],
+    "nombre": "Serratia marcescens",
+    "alternativas": ["S. marcescens"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Serratia marcescens",
+    "pistas": [
+      "Bastón que forma colonias rojo anaranjado, un pigmento raro entre las enterobacterias.",
+      "Mancha rosada en pan húmedo o en la ducha; en hospitales se pega a catéteres y sondas."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo, familia Yersiniaceae (orden Enterobacterales).",
+      "Cultivo en placa de agar nutritivo; las colonias se ven a simple vista, sin microscopio.",
+      "Colonias redondas, convexas y de color rojo anaranjado por el pigmento prodigiosina.",
+      "Klebsiella y Enterobacter forman colonias mucosas sin ese rojo; Proteus invade toda la placa.",
+      "Oportunista: contamina heridas, vías urinarias y catéteres, sobre todo en hospitales.",
+      "En el suelo, el agua y el polvo; también crece en pan húmedo y en baños, donde deja manchas rosadas."
+    ]
+  },
+  {
+    "id": "enterobacter-cloacae",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/enterobacter-cloacae-1.webp", "img/enterobacter-cloacae-2.webp"],
+    "nombre": "Enterobacter cloacae",
+    "alternativas": ["E. cloacae"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Enterobacter cloacae",
+    "pistas": [
+      "Bastón que nada con numerosos flagelos y fermenta la lactosa en medios de cultivo.",
+      "Vive en el intestino sin dar guerra, pero aprovecha sondas y heridas para infectar."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo, familia Enterobacteriaceae (orden Enterobacterales).",
+      "Montaje húmedo visto a 1600x y cultivo en agar CLED; las colonias se aprecian a simple vista.",
+      "Bacilos móviles por flagelos perítricos; en agar CLED crece en colonias amarillas o rosadas.",
+      "Serratia produce pigmento rojo y Klebsiella es inmóvil y muy mucosa; esta se mueve mucho.",
+      "Oportunista: infecciones urinarias, respiratorias y de heridas, a menudo en hospitalizados.",
+      "En el intestino de personas y animales, en aguas y en el suelo; resiste muchos antibióticos."
+    ]
+  },
+  {
+    "id": "proteus-vulgaris",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/proteus-vulgaris-1.webp"],
+    "nombre": "Proteus vulgaris",
+    "alternativas": ["P. vulgaris", "Bacilo de Hauser"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Proteus vulgaris",
+    "pistas": [
+      "Bastón muy móvil que invade la placa en anillos sucesivos, como olas desde la siembra.",
+      "En aguas y heces; aprovecha heridas y sondas y alcaliniza la orina descomponiendo urea."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo, familia Morganellaceae (orden Enterobacterales).",
+      "Cultivo en agar sangre; las colonias y sus ondas de crecimiento se ven a simple vista.",
+      "Crece en oleadas concéntricas que acaban cubriendo la placa, con colonias de centro oscuro.",
+      "E. coli no invade la placa en oleadas y Serratia se distingue por su pigmento rojo.",
+      "Oportunista: infecciones urinarias y de heridas; es muy móvil y produce ureasa.",
+      "En el intestino de personas y animales, en el suelo y en aguas residuales."
+    ]
+  }
+]
