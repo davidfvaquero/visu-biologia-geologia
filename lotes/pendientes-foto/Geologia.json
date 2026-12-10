@@ -1,1 +1,101 @@
-[]
+[
+  {
+    "id": "terraza-fluvial",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [],
+    "nombre": "Terraza fluvial",
+    "alternativas": [
+      "Terraza aluvial",
+      "Terrazas fluviales"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Escalones planos de sedimento a distinta altura sobre el cauce actual de un río.",
+      "El río depositó aluviones y después se encajó; los restos antiguos quedan colgados."
+    ],
+    "info": [
+      "Forma fluvial de acumulación y encajamiento.",
+      "El río deposita gravas y arenas en épocas de relleno y luego se encaja al bajar el nivel de base.",
+      "Superficies llanas y alargadas, paralelas al cauce, con escarpes entre niveles.",
+      "La llanura de inundación es la más baja y sigue activa; las terrazas son restos abandonados.",
+      "En España: terrazas del Duero, del Ebro y del Tajo, con yacimientos paleolíticos.",
+      "Datan la evolución del relieve y guardan yacimientos arqueológicos."
+    ]
+  },
+  {
+    "id": "playa",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [],
+    "nombre": "Playa",
+    "alternativas": [
+      "Playa de arena"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Franja de sedimento suelto, de grano fino o grueso, entre el mar y la tierra, con dunas detrás.",
+      "La forman el oleaje y las corrientes al depositar sedimentos en una costa protegida."
+    ],
+    "info": [
+      "Forma costera de acumulación.",
+      "El oleaje y las corrientes litorales depositan arena, grava y restos de conchas.",
+      "Franja tendida de sedimento suelto, con bermas, y dunas o cordones detrás.",
+      "La rasa mareal es roca; la flecha y el tómbolo son acumulaciones alargadas unidas a tierra.",
+      "En España: playas de Cádiz, de Baleares y del litoral valenciano.",
+      "Dependen del aporte de sedimentos y de las tormentas; la erosión las hace retroceder."
+    ]
+  },
+  {
+    "id": "fallas-transcurrente",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [],
+    "nombre": "Falla transcurrente",
+    "alternativas": [
+      "Falla de desgarre",
+      "Falla de dirección"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Plano vertical en el que los dos bloques se desplazan en sentidos opuestos, sin bajar.",
+      "Se reconoce por estrías horizontales y por los surcos y lagunas alineados en superficie."
+    ],
+    "info": [
+      "Estructura tectónica: falla de desgarre o transcurrente.",
+      "Se forma con esfuerzos de cizalla: los bloques se desplazan horizontalmente.",
+      "Plano vertical con estrías horizontales, rocas trituradas y estructuras de arrastre.",
+      "En la falla normal o inversa hay salto vertical; aquí el movimiento es horizontal.",
+      "En España: falla de Alhama de Murcia y otras del sureste bético.",
+      "Genera sismicidad y desplaza cauces y cuencas."
+    ]
+  },
+  {
+    "id": "equinoideos",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [],
+    "nombre": "Equinoideos",
+    "alternativas": [
+      "Erizos de mar fósiles",
+      "Echinoidea"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Caparazón globoso y simétrico, con cinco bandas de poros y un dibujo en estrella en el polo.",
+      "Erizo de mar fosilizado: se ve la testa calcárea y a veces espinas sueltas alrededor."
+    ],
+    "info": [
+      "Equinodermos de la clase Echinoidea (erizos de mar).",
+      "Del Paleozoico a la actualidad; muy abundantes en calizas del Jurásico y del Cretácico.",
+      "Testa globosa o acorazonada, con simetría pentarradial, poros ambulacrales y tubérculos.",
+      "Los crinoides tienen brazos y tallo; los erizos, testa cerrada con espinas.",
+      "Bentónicos: unos pastan algas y otros son detritívoros enterrados en la arena.",
+      "Fósiles guía y productores de sílex; la calcita de sus caparazones rellena calizas."
+    ]
+  }
+]

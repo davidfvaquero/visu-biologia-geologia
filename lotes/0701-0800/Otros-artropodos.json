@@ -34,10 +34,7 @@
     "id": "inachus-dorsettensis",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
-    "imagenes": [
-      "img/inachus-dorsettensis-1.webp",
-      "img/inachus-dorsettensis-2.webp"
-    ],
+    "imagenes": ["img/inachus-dorsettensis-1.webp"],
     "nombre": "Inachus dorsettensis",
     "alternativas": [
       "Cangrejo decorador",

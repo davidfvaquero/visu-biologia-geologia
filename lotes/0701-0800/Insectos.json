@@ -3,11 +3,7 @@
     "id": "coenonympha-pamphilus",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": [
-      "img/coenonympha-pamphilus-1.webp",
-      "img/coenonympha-pamphilus-2.webp",
-      "img/coenonympha-pamphilus-3.webp"
-    ],
+    "imagenes": ["img/coenonympha-pamphilus-1.webp", "img/coenonympha-pamphilus-3.webp"],
     "nombre": "Coenonympha pamphilus",
     "alternativas": [
       "Ninfa de los prados",
@@ -35,10 +31,7 @@
     "id": "anthocharis-cardamines",
     "tipo": "animal",
     "categoria": "Insectos",
-    "imagenes": [
-      "img/anthocharis-cardamines-1.webp",
-      "img/anthocharis-cardamines-2.webp"
-    ],
+    "imagenes": ["img/anthocharis-cardamines-1.webp"],
     "nombre": "Anthocharis cardamines",
     "alternativas": [
       "Mariposa aurora",
@@ -122,37 +115,6 @@
       "Una generación al año, de junio a septiembre; la oruga come gramíneas y la especie inverna como oruga.",
       "El sátiro común tiene un solo ocelo patente y el anverso más pálido; esta especie muestra dos juntos.",
       "Su nombre inglés alude a que patrulla los setos que bordean los caminos."
-    ]
-  },
-  {
-    "id": "dytiscus-marginalis",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [
-      "img/dytiscus-marginalis-1.webp",
-      "img/dytiscus-marginalis-2.webp"
-    ],
-    "nombre": "Dytiscus marginalis",
-    "alternativas": [
-      "Escarabajo buceador",
-      "Ditisco"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Coleoptera",
-    "cientifico": "Dytiscus marginalis",
-    "pistas": [
-      "Coleóptero grande y ovalado que nada en charcas y sube a la superficie a respirar.",
-      "Cuerpo verde oscuro con un ribete amarillo en el borde; la hembra tiene los élitros acanalados."
-    ],
-    "info": [
-      "Coleóptero de la familia Dytiscidae, los escarabajos acuáticos depredadores.",
-      "De 27-35 mm, cuerpo ovalado verde oscuro con borde amarillo; hembra con élitros estriados.",
-      "Charcas, lagunas y acequias con vegetación de Europa y Asia templada.",
-      "Caza insectos, renacuajos y peces pequeños; la larva también es depredadora y respira por un sifón.",
-      "Otros escarabajos acuáticos son más pequeños y sin el ribete claro tan marcado.",
-      "Vuela de noche para colonizar charcas nuevas y es sensible a la contaminación del agua."
     ]
   },
   {

@@ -3,10 +3,7 @@
     "id": "barbatia-barbata",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": [
-      "img/barbatia-barbata-1.webp",
-      "img/barbatia-barbata-2.webp"
-    ],
+    "imagenes": ["img/barbatia-barbata-2.webp"],
     "nombre": "Barbatia barbata",
     "alternativas": [
       "Arca peluda",
@@ -34,10 +31,7 @@
     "id": "flexopecten-glaber",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": [
-      "img/flexopecten-glaber-1.webp",
-      "img/flexopecten-glaber-2.webp"
-    ],
+    "imagenes": ["img/flexopecten-glaber-1.webp"],
     "nombre": "Flexopecten glaber",
     "alternativas": [
       "Vieira lisa"
@@ -94,10 +88,7 @@
     "id": "limaria-hians",
     "tipo": "animal",
     "categoria": "Moluscos",
-    "imagenes": [
-      "img/limaria-hians-1.webp",
-      "img/limaria-hians-2.webp"
-    ],
+    "imagenes": ["img/limaria-hians-2.webp"],
     "nombre": "Limaria hians",
     "alternativas": [
       "Almeja lima"

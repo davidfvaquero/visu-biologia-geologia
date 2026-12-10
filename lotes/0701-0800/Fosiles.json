@@ -44,28 +44,6 @@
     ]
   },
   {
-    "id": "equinoideos",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": ["img/equinoideos-1.webp", "img/equinoideos-2.webp"],
-    "nombre": "Equinoideos",
-    "alternativas": ["Erizos de mar fósiles", "Echinoidea"],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Caparazón globoso y simétrico, con cinco bandas de poros y un dibujo en estrella en el polo.",
-      "Erizo de mar fosilizado: se ve la testa calcárea y a veces espinas sueltas alrededor."
-    ],
-    "info": [
-      "Equinodermos de la clase Echinoidea (erizos de mar).",
-      "Del Paleozoico a la actualidad; muy abundantes en calizas del Jurásico y del Cretácico.",
-      "Testa globosa o acorazonada, con simetría pentarradial, poros ambulacrales y tubérculos.",
-      "Los crinoides tienen brazos y tallo; los erizos, testa cerrada con espinas.",
-      "Bentónicos: unos pastan algas y otros son detritívoros enterrados en la arena.",
-      "Fósiles guía y productores de sílex; la calcita de sus caparazones rellena calizas."
-    ]
-  },
-  {
     "id": "gasteropodos",
     "tipo": "fosil",
     "categoria": "Fósiles",

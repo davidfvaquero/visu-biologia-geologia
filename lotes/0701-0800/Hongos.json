@@ -93,10 +93,7 @@
   {
     "id": "russula-virescens",
     "tipo": "hongo-liquen",
-    "imagenes": [
-      "img/russula-virescens-1.webp",
-      "img/russula-virescens-2.webp"
-    ],
+    "imagenes": ["img/russula-virescens-2.webp"],
     "nombre": "Russula virescens",
     "alternativas": [
       "Carbonera",

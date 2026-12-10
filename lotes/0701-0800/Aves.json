@@ -66,10 +66,7 @@
     "id": "falco-eleonorae",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": [
-      "img/falco-eleonorae-1.webp",
-      "img/falco-eleonorae-2.webp"
-    ],
+    "imagenes": ["img/falco-eleonorae-1.webp"],
     "nombre": "Falco eleonorae",
     "alternativas": [
       "Halcón de Eleonora",

@@ -6,9 +6,9 @@
     "imagenes": [],
     "nombre": "Pollachius virens",
     "alternativas": [
-      "Abadejo",
       "Carbonero",
-      "Saithe"
+      "Saithe",
+      "Colín"
     ],
     "prioridad": "C",
     "reino": "Animalia",
@@ -25,7 +25,7 @@
       "Atlántico norte, desde el Cantábrico hasta el Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
       "De joven come plancton y después peces; realiza migraciones y desova en aguas profundas.",
       "El bacalao tiene una barbilla en la mandíbula y este pez no; su pariente del sur tiene la mandíbula inferior corta.",
-      "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como abadejo o carbonero."
+      "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como carbonero o colín."
     ]
   },
   {
@@ -85,6 +85,34 @@
       "Planctófago; desova en primavera y verano; vive unos 3 a 5 años.",
       "La sardina es mayor y lleva una fila de manchas oscuras en el flanco; el arenque es más alto.",
       "Sostiene pesquerías del norte de Europa y es presa clave de aves marinas."
+    ]
+  },
+  {
+    "id": "sardinella-maderensis",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Sardinella maderensis",
+    "alternativas": [
+      "Sardinela",
+      "Sardinilla de Madeira"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sardinella maderensis",
+    "pistas": [
+      "Pez plateado y esbelto que nada en cardúmenes junto a la costa.",
+      "Lleva una mancha oscura detrás de la cabeza y los últimos radios de la aleta dorsal alargados."
+    ],
+    "info": [
+      "Pez clupeiforme de la familia Clupeidae, emparentado con la sardina.",
+      "Cuerpo esbelto y plateado de hasta unos 30 cm, con una mancha oscura detrás del opérculo y escamas que se desprenden con facilidad.",
+      "Aguas costeras del Atlántico oriental, desde Marruecos hasta Angola, y Canarias; también entra en estuarios.",
+      "Planctófaga y gregaria; desova cerca de la costa y vive pocos años.",
+      "La sardina común es más pequeña y no tiene la mancha oscura detrás de la cabeza; la otra alacha del género tiene más branquiespinas.",
+      "Sostiene pesquerías artesanales en Canarias y en la costa de África occidental."
     ]
   }
 ]

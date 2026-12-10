@@ -64,10 +64,7 @@
   {
     "id": "pinus-pinaster",
     "tipo": "planta",
-    "imagenes": [
-      "img/pinus-pinaster-1.webp",
-      "img/pinus-pinaster-2.webp"
-    ],
+    "imagenes": ["img/pinus-pinaster-1.webp"],
     "nombre": "Pinus pinaster",
     "alternativas": [
       "Pino resinero",
@@ -217,10 +214,7 @@
   {
     "id": "lavandula-latifolia",
     "tipo": "planta",
-    "imagenes": [
-      "img/lavandula-latifolia-1.webp",
-      "img/lavandula-latifolia-2.webp"
-    ],
+    "imagenes": ["img/lavandula-latifolia-1.webp"],
     "nombre": "Lavandula latifolia",
     "alternativas": [
       "Lavanda",
@@ -341,10 +335,7 @@
   {
     "id": "origanum-vulgare",
     "tipo": "planta",
-    "imagenes": [
-      "img/origanum-vulgare-1.webp",
-      "img/origanum-vulgare-2.webp"
-    ],
+    "imagenes": ["img/origanum-vulgare-1.webp"],
     "nombre": "Origanum vulgare",
     "alternativas": [
       "Orégano",

@@ -3,10 +3,7 @@
     "id": "testudo-graeca",
     "tipo": "animal",
     "categoria": "Reptiles",
-    "imagenes": [
-      "img/testudo-graeca-1.webp",
-      "img/testudo-graeca-2.webp"
-    ],
+    "imagenes": ["img/testudo-graeca-1.webp"],
     "nombre": "Testudo graeca",
     "alternativas": [
       "Tortuga mora",
