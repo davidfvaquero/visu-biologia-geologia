@@ -87,7 +87,7 @@
     "grupo": "Insecta",
     "orden": "Diptera",
     "pistas": [
-      "Cuerpo alargado y segmentado, sin patas, con cepillos bucales y un sifón corto.",
+      "Cuerpo alargado y segmentado, sin patas, con cepillos bucales; sin sifón, respira por espiráculos abdominales.",
       "Vive en agua estancada y se tumba paralela a la superficie para respirar."
     ],
     "info": [
@@ -95,7 +95,7 @@
       "Microscopía óptica de la larva entera, sin tinción; poco aumento.",
       "Cuerpo segmentado; cabeza con cepillos bucales, tórax ancho y abdomen con espiráculos.",
       "Las larvas de Culex cuelgan en ángulo con un sifón largo; las de Anopheles flotan horizontales.",
-      "Filtra materia orgánica del agua y respira por un sifón corto en la superficie.",
+      "Filtra materia orgánica del agua y respira por espiráculos abdominales, con el cuerpo paralelo a la superficie.",
       "En charcas y acequias de agua quieta; es la fase larvaria del mosquito que transmite el paludismo."
     ]
   },
