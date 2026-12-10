@@ -863,12 +863,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B5%D1%81%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B3%D1%80%D0%B8%D0%B1%D1%8B_Aspergillus.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B5%D1%81%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5_%D0%B3%D1%80%D0%B8%D0%B1%D1%8B_Aspergillus.jpg"
   },
-  "aspergillus-sp-2": {
-    "autor": "Korinna",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Microscpe_image_of_an_Aspergillus_mold_01.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Microscpe_image_of_an_Aspergillus_mold_01.jpg"
-  },
   "aspitrigla-cuculus-1": {
     "autor": "jeremy_capelle",
     "licencia": "CC0",
@@ -1127,6 +1121,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:AlguesConc9.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:AlguesConc9.JPG"
   },
+  "blastoideos-1": {
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_%28Pentremites_godoni%29,_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_%28Pentremites_godoni%29,_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg"
+  },
   "blastoides-1": {
     "autor": "Diego Delso",
     "licencia": "CC BY-SA 4.0",
@@ -1258,12 +1258,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Botryche_lunaire_-_img_50315.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Botryche_lunaire_-_img_50315.jpg"
-  },
-  "botrychium-lunaria-2": {
-    "autor": "Pmau",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Botrychium_lunaria,_lac_d%27Amour_-_img_44728.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Botrychium_lunaria,_lac_d%27Amour_-_img_44728.jpg"
   },
   "botryllus-schlosseri-1": {
     "autor": "Thomas Dreux",
@@ -1481,6 +1475,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg"
   },
+  "calaverita-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calaverite-255187.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calaverite-255187.jpg"
+  },
   "calceola-1": {
     "autor": "Gyik Toma (Tommy the paleobear) from Romania",
     "licencia": "CC BY 2.0",
@@ -1540,6 +1540,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Fossiliferous_limestone.jpg"
+  },
+  "caliza-oolitica-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_%28Salem_Limestone,_Middle_Mississippian%3B_southern_Indiana,_USA%29_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_%28Salem_Limestone,_Middle_Mississippian%3B_southern_Indiana,_USA%29_2.jpg"
   },
   "calliteara-pudibunda-1": {
     "autor": "desconocido",
@@ -1812,12 +1818,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cassiterite4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cassiterite4.jpg"
   },
-  "cecropis-daurica-1": {
-    "autor": "Andy Kleinhesselink",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/24440872",
-    "url": "https://www.inaturalist.org/photos/24440872"
-  },
   "cecropis-daurica-2": {
     "autor": "Jean-Paul Boerekamps",
     "licencia": "CC0",
@@ -1914,6 +1914,12 @@
     "enlace": "https://www.inaturalist.org/observations/82042714",
     "url": "https://www.inaturalist.org/observations/82042714"
   },
+  "ceratites-2": {
+    "autor": "Dguendel",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ohrdruf,_Schloss_Ehrenstein,_Museum,_Ceratites_atavus_%28Fundort_Ohrdruf%29.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ohrdruf,_Schloss_Ehrenstein,_Museum,_Ceratites_atavus_%28Fundort_Ohrdruf%29.jpg"
+  },
   "cercis-siliquastrum-1": {
     "autor": "Harukano",
     "licencia": "CC0",
@@ -1998,18 +2004,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ceterach_officinarum_Zingaro_128.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ceterach_officinarum_Zingaro_128.jpg"
   },
-  "chaetopterus-variopedatus-1": {
-    "autor": "katrin_simon",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/636203540",
-    "url": "https://www.inaturalist.org/photos/636203540"
-  },
-  "chaetopterus-variopedatus-2": {
-    "autor": "rebekahbajko",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/620251754",
-    "url": "https://www.inaturalist.org/photos/620251754"
-  },
   "chalcides-bedriagai-1": {
     "autor": "Nanosanchez",
     "licencia": "CC BY-SA 4.0",
@@ -2021,12 +2015,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/233758712",
     "url": "https://www.inaturalist.org/observations/233758712"
-  },
-  "chara-vulgaris-1": {
-    "autor": "Lorenz Seebauer",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Chara_vulgaris_internodia.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Chara_vulgaris_internodia.jpg"
   },
   "chara-vulgaris-2": {
     "autor": "Stefan.lefnaer",
@@ -2191,6 +2179,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/199455283",
     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351748439/square.jpeg"
+  },
+  "cinturon-asteroides-1": {
+    "autor": "NASA/JPL",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:951_Gaspra.png",
+    "url": "https://commons.wikimedia.org/wiki/File:951_Gaspra.png"
+  },
+  "cinturon-de-kuiper-1": {
+    "autor": "NASA/JHUAPL/SwRI/Roman Tkachenko",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:ARROKOTH_%28Reworked_image%29.png",
+    "url": "https://commons.wikimedia.org/wiki/File:ARROKOTH_%28Reworked_image%29.png"
   },
   "circaetus-gallicus-1": {
     "autor": "sableplains",
@@ -2414,6 +2414,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Clinopodium_vulgare_09.2026_(4).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Clinopodium_vulgare_09.2026_(4).jpg"
   },
+  "clorita-1": {
+    "autor": "Kritzolina",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Clinochlore,_quartzite_and_calcite_03.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Clinochlore,_quartzite_and_calcite_03.jpg"
+  },
   "clostridium-tetani-1": {
     "autor": "CDC/Dr. Lillian V. Holdeman",
     "licencia": "Public Domain",
@@ -2569,6 +2575,18 @@
     "licencia": "Dominio publico",
     "enlace": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:E_coli_at_10000x.jpg"
+  },
+  "cono-de-deyeccion-1": {
+    "autor": "NASA/JPL (ASTER)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Alluvial_fan,_Taklimakan_Desert,_XinJiang_Province,_China,_NASA,_ASTER.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Alluvial_fan,_Taklimakan_Desert,_XinJiang_Province,_China,_NASA,_ASTER.jpg"
+  },
+  "cono-de-deyeccion-2": {
+    "autor": "Vyacheslav Argenberg",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Leh-Manali_Highway,_Peak,_Alluvial_fan,_Ladakh,_India.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Leh-Manali_Highway,_Peak,_Alluvial_fan,_Ladakh,_India.jpg"
   },
   "conocephalum-conicum-1": {
     "autor": "Des Callaghan",
@@ -3388,6 +3406,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ellisolandia_elongata_(10.3897-BDJ.8.e57461)_Figure_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ellisolandia_elongata_(10.3897-BDJ.8.e57461)_Figure_4.jpg"
   },
+  "enargita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Enargite-40431.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Enargite-40431.jpg"
+  },
+  "enargita-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Enargite-256809.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Enargite-256809.jpg"
+  },
   "engraulis-encrasicolus-1": {
     "autor": "Michel Langeveld",
     "licencia": "CC BY",
@@ -3411,12 +3441,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Enterobacter_cloacae_in_wet_mount.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Enterobacter_cloacae_in_wet_mount.jpg"
-  },
-  "enterobacter-cloacae-2": {
-    "autor": "Ajay Kumar Chaurasiya",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Enterobacter_cloacae_Colony_Morphology_on_CLED_Agar.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Enterobacter_cloacae_Colony_Morphology_on_CLED_Agar.jpg"
   },
   "epidalea-calamita-1": {
     "autor": "Diego González Dopico",
@@ -3495,6 +3519,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
+  },
+  "equinoideos-1": {
+    "autor": "Natural history museum of Neuchâtel",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Echinocorys_conicus_FOS_2320_-_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Echinocorys_conicus_FOS_2320_-_1.jpg"
   },
   "equiseto-fosil-2": {
     "autor": "Paconfuncio",
@@ -3579,12 +3609,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Erica_scoparia,_Santa_Coloma_de_Farners.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Erica_scoparia,_Santa_Coloma_de_Farners.jpg"
-  },
-  "erigone-dentipalpis-1": {
-    "autor": "Jordon-Jack Williams",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/746704771",
-    "url": "https://www.inaturalist.org/photos/746704771"
   },
   "erigone-dentipalpis-2": {
     "autor": "Jordon-Jack Williams",
@@ -3724,6 +3748,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Calcite_(Chine).JPG"
   },
+  "esquisto-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_schist_%28Keivy_Schist%3B_Mt._Ploskaya,_Kola_Peninsula,_Russia%29_6.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Staurolite_schist_%28Keivy_Schist%3B_Mt._Ploskaya,_Kola_Peninsula,_Russia%29_6.jpg"
+  },
   "esquisto-azul-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -3759,6 +3789,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Staurolite_mica_schist_(Charlestown,_Sullivan_County,_New_Hampshire,_USA)_(41334396675).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Staurolite_mica_schist_(Charlestown,_Sullivan_County,_New_Hampshire,_USA)_(41334396675).jpg"
+  },
+  "esquisto-verde-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Auriferous_greenschist_2,_Homestake_Mine.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Auriferous_greenschist_2,_Homestake_Mine.jpg"
+  },
+  "esquisto-verde-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Auriferous_greenschist,_Homestake_Mine_SD.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Auriferous_greenschist,_Homestake_Mine_SD.jpg"
   },
   "estalactita-2": {
     "autor": "W. Bulach",
@@ -4819,6 +4861,18 @@
     "enlace": "https://www.inaturalist.org/observations/305783894",
     "url": "https://www.inaturalist.org/observations/305783894"
   },
+  "hessita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hessite-tmu68a.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hessite-tmu68a.jpg"
+  },
+  "hessita-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gold-Hessite-mf11c.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Gold-Hessite-mf11c.jpg"
+  },
   "hexagonaria-1": {
     "autor": "Adam Kelliher / Rubble Rock and Gem",
     "licencia": "CC BY-SA 4.0",
@@ -5241,6 +5295,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Camptonite_(GeoDIL_number_-_1757).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Camptonite_(GeoDIL_number_-_1757).jpg"
   },
+  "lamproita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sandy_lamproite_tuff_%28Argyle_Lamproite,_Mesoproterozoic,_1.178_Ga%3B_Argyle_Mine,_Western_Australia%29_3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sandy_lamproite_tuff_%28Argyle_Lamproite,_Mesoproterozoic,_1.178_Ga%3B_Argyle_Mine,_Western_Australia%29_3.jpg"
+  },
   "lapiaz-estructural-2": {
     "autor": "JMGuyon",
     "licencia": "CC BY-SA 4.0",
@@ -5282,12 +5342,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/418322046",
     "url": "https://www.inaturalist.org/observations/418322046"
-  },
-  "lasius-flavus-1": {
-    "autor": "Jonghyun Park",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/747494633",
-    "url": "https://www.inaturalist.org/photos/747494633"
   },
   "lasius-flavus-2": {
     "autor": "Jonghyun Park",
@@ -5408,12 +5462,6 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg"
-  },
-  "lepidorhombus-boscii": {
-    "autor": "Isabelle Cheret",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Cardine_%C3%A0_quatre_t%C3%A2ches_(Lepidorhombus_boscii)_(Ifremer_00710-82222_-_35068).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Cardine_%C3%A0_quatre_t%C3%A2ches_(Lepidorhombus_boscii)_(Ifremer_00710-82222_-_35068).jpg"
   },
   "lepidorhombus-whiffiagonis-1": {
     "autor": "Viktor V. Grøtan",
@@ -6671,12 +6719,6 @@
     "enlace": "https://www.inaturalist.org/photos/159788018",
     "url": "https://www.inaturalist.org/photos/159788018"
   },
-  "noctua-fimbriata-1": {
-    "autor": "Joos Van Rompaey",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/756491762",
-    "url": "https://www.inaturalist.org/photos/756491762"
-  },
   "noctua-fimbriata-2": {
     "autor": "Sin autor (CC0)",
     "licencia": "CC0",
@@ -6766,6 +6808,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg"
+  },
+  "oncolitos-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oncolitic_limestone_%28Gros_Ventre_Formation,_Upper_Cambrian%3B_Beartooth_Butte,_Wyoming,_USA%29_3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oncolitic_limestone_%28Gros_Ventre_Formation,_Upper_Cambrian%3B_Beartooth_Butte,_Wyoming,_USA%29_3.jpg"
   },
   "ooteca-de-1": {
     "autor": "Bernard DUPONT",
@@ -7259,12 +7307,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Penicillium_20200526a.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Penicillium_20200526a.jpg"
   },
-  "penicillium-sp-2": {
-    "autor": "Atalyssa",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:P.polonicum.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:P.polonicum.jpg"
-  },
   "perdix-perdix-2": {
     "autor": "birdingjulia",
     "licencia": "CC BY",
@@ -7318,6 +7360,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/68579512",
     "url": "https://www.inaturalist.org/observations/68579512"
+  },
+  "petzita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coloradoite,_Petzite-784592.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coloradoite,_Petzite-784592.jpg"
   },
   "phascolarctos-cinereus-1": {
     "autor": "Sin autor (CC0)",
@@ -7583,6 +7631,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_bark_2025.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_bark_2025.jpg"
   },
+  "pirargirita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pyrargyrite-177493.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyrargyrite-177493.jpg"
+  },
   "pirolusita-3": {
     "autor": "Aram Dulyan (User:Aramgutang)",
     "licencia": "Public domain",
@@ -7801,12 +7855,6 @@
     "url": "https://commons.wikimedia.org/wiki/File:Lieu_jaune_(Pollachius_pollachius)_(Ifremer_00575-68677).jpg",
     "titulo_origen": "File:Lieu jaune (Pollachius pollachius) (Ifremer 00575-68677).jpg"
   },
-  "pollachius-virens": {
-    "autor": "John Kenrick Gibson",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/556371171",
-    "url": "https://www.inaturalist.org/photos/556371171"
-  },
   "polybius-depurator-1": {
     "autor": "Bernard Picton",
     "licencia": "CC BY",
@@ -7890,12 +7938,6 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Polytrichum_juniperinum_118387076.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Polytrichum_juniperinum_118387076.jpg"
-  },
-  "porania-pulvillus-1": {
-    "autor": "Tony Gilbert",
-    "licencia": "CC BY-SA",
-    "enlace": "https://www.inaturalist.org/photos/750368069",
-    "url": "https://www.inaturalist.org/photos/750368069"
   },
   "porania-pulvillus-2": {
     "autor": "Tony Gilbert",
@@ -8389,18 +8431,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ladder_Snake_(Rhinechis_scalaris)_(35986056770).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ladder_Snake_(Rhinechis_scalaris)_(35986056770).jpg"
   },
-  "rhipicephalus-sanguineus-1": {
-    "autor": "Louis Aureglia",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/672061351",
-    "url": "https://www.inaturalist.org/photos/672061351"
-  },
-  "rhipicephalus-sanguineus-2": {
-    "autor": "Vasco Henrique Oliveira Fonseca",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/681439245",
-    "url": "https://www.inaturalist.org/photos/681439245"
-  },
   "rhizocarpon-geographicum-1": {
     "autor": "Christopher Stephens",
     "licencia": "CC BY-SA 4.0",
@@ -8739,6 +8769,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Chlamydomanas_reinhardtii_Flagella_9_-_TEM.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chlamydomanas_reinhardtii_Flagella_9_-_TEM.jpg"
   },
+  "seccion-estalactita-2": {
+    "autor": "John Cummings",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Cave,_Gibraltar,_stalactite_cross_section.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:St_Michael%27s_Cave,_Gibraltar,_stalactite_cross_section.JPG"
+  },
   "seccion-vasos-1": {
     "autor": "Berkshire Community College  Bioscience Image Library",
     "licencia": "CC0",
@@ -8822,12 +8858,6 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg"
-  },
-  "serratia-marcescens-1": {
-    "autor": "Brudersohn",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg"
   },
   "shigella-sp-1": {
     "autor": "Ajay Kumar Chaurasiya",
@@ -9099,12 +9129,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg"
   },
-  "sprattus-sprattus": {
-    "autor": "Ecomare/Oscar Bos",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Ecomare_-_sprot_(sprot-4461-ogb).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Ecomare_-_sprot_(sprot-4461-ogb).jpg"
-  },
   "squilla-mantis-1": {
     "autor": "desconocido",
     "licencia": "Public domain",
@@ -9272,12 +9296,6 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/317891798",
     "url": "https://www.inaturalist.org/photos/317891798"
-  },
-  "talpa-occidentalis-2": {
-    "autor": "Heiko Hentschel",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/665715901",
-    "url": "https://www.inaturalist.org/photos/665715901"
   },
   "talpa-talpa-1": {
     "autor": "solokultas",
@@ -9483,6 +9501,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Terebrantula_ampulla.2_-_Plioceno.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Terebrantula_ampulla.2_-_Plioceno.JPG"
   },
+  "terraza-fluvial-1": {
+    "autor": "Sumita Roy Dutta",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sanglung_village_and_Lingti_river.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sanglung_village_and_Lingti_river.jpg"
+  },
   "testudo-graeca-1": {
     "autor": "Charles J. Sharp",
     "licencia": "CC BY-SA 4.0",
@@ -9632,6 +9656,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG"
+  },
+  "tonalita-1": {
+    "autor": "Ingwik",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tonalite.png",
+    "url": "https://commons.wikimedia.org/wiki/File:Tonalite.png"
+  },
+  "tonalita-2": {
+    "autor": "Vberger",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tonalite_-_Helle_River_-_02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tonalite_-_Helle_River_-_02.jpg"
   },
   "trachinus-draco-1": {
     "autor": "Charlotte Kirchner",
@@ -10130,12 +10166,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/323231180",
     "url": "https://www.inaturalist.org/photos/323231180"
-  },
-  "xestia-xanthographa-2": {
-    "autor": "SteveM4560",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/321799550",
-    "url": "https://www.inaturalist.org/photos/321799550"
   },
   "xylocampa-areola-1": {
     "autor": "Donald Hobern",
