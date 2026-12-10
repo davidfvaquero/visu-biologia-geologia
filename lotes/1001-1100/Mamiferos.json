@@ -1,0 +1,80 @@
+[
+  {
+    "id": "equus-africanus-asinus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/equus-asinus-1.webp", "img/equus-asinus-2.webp", "img/equus-asinus-3.webp"],
+    "nombre": "Equus africanus asinus",
+    "alternativas": ["Equus asinus", "Burro", "Asno", "Asno doméstico"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Perissodactyla",
+    "cientifico": "Equus africanus asinus",
+    "pistas": [
+      "Mamífero de orejas muy largas, crin corta y erguida y cola con penacho; se usa como animal de carga.",
+      "Herbívoro resistente a la sed, criado desde hace miles de años en el valle del Nilo."
+    ],
+    "info": [
+      "Mamífero perisodáctilo (orden Perissodactyla), familia Equidae; el asno doméstico, antes llamado Equus asinus.",
+      "Robusto, de orejas muy largas, crin corta y erguida y cola con penacho; pelaje gris, pardo o negro.",
+      "Doméstico en todo el mundo; en España hay razas propias como la zamorano-leonesa y la catalana.",
+      "Herbívoro y muy resistente a la sed; vive de 25 a 30 años y se cruza con el caballo para dar mulas.",
+      "El caballo tiene crin larga y caída; la mula y el burdégano son híbridos y casi siempre estériles.",
+      "Domesticado hace unos 5.000 años en el noreste de África; el asno salvaje africano está en peligro crítico."
+    ]
+  },
+  {
+    "id": "martes-martes",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/martes-martes-1.webp", "img/martes-martes-2.webp"],
+    "nombre": "Martes martes",
+    "alternativas": ["Marta", "Marta común"],
+    "prioridad": "B",
+    "comunidades": ["Asturias"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Martes martes",
+    "pistas": [
+      "Carnívoro de cuerpo alargado y cola larga, pardo con un babero amarillento.",
+      "Vive en bosques maduros del norte y caza de noche; trepa con mucha facilidad."
+    ],
+    "info": [
+      "Mamífero carnívoro (orden Carnivora), familia Mustelidae; un mustélido arborícola.",
+      "Pardo, con babero amarillento y cola larga y peluda; planta del pie muy peluda.",
+      "Bosques maduros de Europa y norte de Asia; en España, en el Pirineo y la Cordillera Cantábrica.",
+      "Arborícola y nocturna; come pequeños mamíferos, aves, huevos y frutos del bosque.",
+      "La garduña tiene el babero blanco y bífido y vive en medios más humanizados, incluso en pueblos.",
+      "Especie protegida; su presencia indica bosques bien conservados."
+    ]
+  },
+  {
+    "id": "plecotus-austriacus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/plecotus-austriacus-1.webp", "img/plecotus-austriacus-2.webp"],
+    "nombre": "Plecotus austriacus",
+    "alternativas": ["Murciélago orejudo meridional", "Orejudo gris"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Chiroptera",
+    "cientifico": "Plecotus austriacus",
+    "pistas": [
+      "Vuela de noche y tiene orejas enormes unidas por la base; caza mariposas y otros insectos.",
+      "Duerme en cuevas y desvanes; es un mamífero volador protegido por la ley."
+    ],
+    "info": [
+      "Mamífero quiróptero (orden Chiroptera), familia Vespertilionidae; un murciélago orejudo.",
+      "Orejas enormes unidas por su base, hocico con tubérculos y pelaje gris pardusco.",
+      "Europa central y meridional, norte de África y Asia occidental; en España, en casi toda la península.",
+      "Caza insectos al vuelo o al acecho; hiberna en cuevas, sótanos y desvanes.",
+      "El orejudo dorado es más claro, tiene el pulgar largo y se distingue por el trago y la voz.",
+      "Está protegido; los quirópteros son el grupo de mamíferos más amenazado en Europa."
+    ]
+  }
+]

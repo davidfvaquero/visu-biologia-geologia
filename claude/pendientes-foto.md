@@ -347,3 +347,10 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
   el resto de filas C de esos grupos no tenía ninguna foto limpia y segura.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas
   de museo, collages o fondos negros de acuario).
+
+## Lote 11 (t_3fa49a88) · Vertebrados
+
+Resueltos y retirados de `lotes/pendientes-foto/`: `sprattus-sprattus` (1 foto, Ecomare/Commons),
+`pollachius-virens` (2), `brosme-brosme` (2, iNaturalist) y `equus-asinus`, publicado como
+`equus-africanus-asinus` (3 fotos de Commons). `lotes/pendientes-foto/Peces.json` y `Mamiferos.json`
+quedan vacíos. No hay pendientes nuevos de estos grupos.

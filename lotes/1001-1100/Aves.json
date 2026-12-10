@@ -1,0 +1,132 @@
+[
+  {
+    "id": "alectoris-barbara",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/alectoris-barbara-1.webp", "img/alectoris-barbara-2.webp", "img/alectoris-barbara-3.webp"],
+    "nombre": "Alectoris barbara",
+    "alternativas": ["Perdiz moruna"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Alectoris barbara",
+    "pistas": [
+      "Gallinácea de garganta gris orlada de castaño y flancos rayados en blanco y negro.",
+      "Sedentaria, vive en matorrales secos del norte de África y en zonas del sur de Europa."
+    ],
+    "info": [
+      "Ave galliforme (orden Galliformes), familia Phasianidae; una perdiz norteafricana.",
+      "Garganta gris rodeada por un collar castaño moteado, flancos con barras negras y blancas y patas rojizas.",
+      "Norte de África y, en Europa, poblaciones introducidas en el noreste de la península y en Baleares; matorral seco y cultivos.",
+      "Sedentaria y gregaria fuera de la cría; come semillas, brotes e insectos y anida en el suelo.",
+      "La perdiz roja tiene la garganta blanca con collar negro y los flancos rayados de otra forma.",
+      "Especie cinegética; en el norte de África y en Ceuta y Melilla vive la subespecie koenigi."
+    ]
+  },
+  {
+    "id": "lyrurus-tetrix",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/lyrurus-tetrix-1.webp", "img/lyrurus-tetrix-2.webp"],
+    "nombre": "Lyrurus tetrix",
+    "alternativas": ["Gallo lira común", "Urogallo menor"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Lyrurus tetrix",
+    "pistas": [
+      "El macho es negro, con la cola ahorquillada hacia fuera y carúnculas rojas sobre el ojo.",
+      "Se exhibe en grupos al amanecer en brezales y turberas del norte de Europa."
+    ],
+    "info": [
+      "Ave galliforme (orden Galliformes), familia Phasianidae; el gallo lira euroasiático.",
+      "Macho negro azulado con cola en forma de lira y carúnculas rojas; hembra parda y críptica.",
+      "Turberas, brezales y bosques abiertos del norte de Europa y Asia; no vive en España.",
+      "El macho se exhibe en arenas de cortejo al amanecer; come brotes, hojas, semillas y bayas.",
+      "El urogallo es mayor y no tiene la cola ahorquillada; la perdiz nival se vuelve blanca en invierno.",
+      "Está en regresión en Europa por pérdida de hábitat; es especie cinegética en varios países."
+    ]
+  },
+  {
+    "id": "buteo-lagopus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/buteo-lagopus-1.webp", "img/buteo-lagopus-2.webp", "img/buteo-lagopus-3.webp"],
+    "nombre": "Buteo lagopus",
+    "alternativas": ["Busardo calzado", "Ratonero calzado"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Accipitriformes",
+    "cientifico": "Buteo lagopus",
+    "pistas": [
+      "Rapaz de alas y cola largas, parda por arriba y clara por abajo, con plumas hasta los dedos.",
+      "Cría en la tundra y pasa el invierno más al sur; en España aparece muy escasa."
+    ],
+    "info": [
+      "Ave accipitriforme (orden Accipitriformes), familia Accipitridae; una rapaz ratonera.",
+      "Alas y cola largas, plumaje pardo con zona clara en la cola y patas cubiertas de plumas hasta los dedos.",
+      "Cría en la tundra del norte de Eurasia y Norteamérica; en España es invernante escasa.",
+      "Caza roedores al acecho o planeando; anida en el suelo o en riscos.",
+      "El ratonero común tiene la cola más corta, sin banda terminal clara, y las patas desnudas.",
+      "Especie protegida; en España no se caza y sus visitas dependen de los ciclos de roedores del norte."
+    ]
+  },
+  {
+    "id": "coturnix-japonica",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/coturnix-japonica-1.webp", "img/coturnix-japonica-2.webp"],
+    "nombre": "Coturnix japonica",
+    "alternativas": ["Codorniz japonesa"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Coturnix japonica",
+    "pistas": [
+      "Ave pequeña y redondeada, parda con estrías, criada por sus huevos y su carne.",
+      "El macho tiene la garganta castaña; es el ave clásica de los laboratorios."
+    ],
+    "info": [
+      "Ave galliforme (orden Galliformes), familia Phasianidae; la codorniz doméstica.",
+      "Pequeña y parda con estrías claras y oscuras; el macho tiene la garganta castaña.",
+      "Doméstica, criada en todo el mundo para carne y huevos; asilvestrada en algunos lugares.",
+      "En cautividad pone hasta 300 huevos al año; alcanza la madurez en pocas semanas.",
+      "La codorniz común es migratoria y el macho tiene una mancha oscura en forma de ancla en la garganta.",
+      "Es el ave de laboratorio clásica en estudios de canto, genética y desarrollo."
+    ]
+  },
+  {
+    "id": "lagopus-lagopus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/lagopus-lagopus-2.webp", "img/lagopus-lagopus-3.webp"],
+    "nombre": "Lagopus lagopus",
+    "alternativas": ["Lagópodo escocés", "Perdiz nival escocesa"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Lagopus lagopus",
+    "pistas": [
+      "Cambia de color con las estaciones: nívea en invierno y parda rojiza en verano.",
+      "Tiene plumas en los dedos, come brotes de sauce y abedul y se entierra en la nieve."
+    ],
+    "info": [
+      "Ave galliforme (orden Galliformes), familia Phasianidae; un lagópodo de la tundra.",
+      "Plumaje blanco en invierno y pardo rojizo en verano; plumas en los dedos y cola corta.",
+      "Tundra, turberas y montes del norte de Europa, Asia y Norteamérica; no vive en España.",
+      "Sedentaria; come brotes de sauce y abedul, hojas y bayas, y se entierra en la nieve para dormir.",
+      "La perdiz nival es la especie alpina, presente en los Pirineos, y el macho en verano es más gris.",
+      "Su muda estacional es un caso clásico de camuflaje adaptado a la nieve."
+    ]
+  }
+]

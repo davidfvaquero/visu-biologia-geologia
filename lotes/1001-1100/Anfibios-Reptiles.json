@@ -1,0 +1,106 @@
+[
+  {
+    "id": "podarcis-hispanicus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/podarcis-hispanicus-1.webp"],
+    "nombre": "Podarcis hispanicus",
+    "alternativas": ["Lagartija hispánica", "Lagartija ibérica"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis hispanicus",
+    "pistas": [
+      "Reptil pequeño y esbelto de muros y rocas, pardo o verdoso, con dibujo reticulado.",
+      "Muy activa al sol; fácil de ver en muros, tejados y escombreras."
+    ],
+    "info": [
+      "Reptil escamoso (orden Squamata), familia Lacertidae; una lagartija pequeña y esbelta.",
+      "Parda o verdosa, de 5 a 6 cm de cuerpo más la cola, con reticulado o bandas oscuras y garganta clara.",
+      "Endémica de la península ibérica; muros, rocas, ruinas y escombreras, también en ciudades.",
+      "Insectívora y muy activa, sobre todo de febrero a octubre; pone de 2 a 4 huevos.",
+      "La lagartija roquera es más robusta y verde; las del género Psammodromus tienen escamas grandes y líneas claras.",
+      "No está amenazada; su taxonomía se ha dividido en varias especies en los últimos años."
+    ]
+  },
+  {
+    "id": "psammodromus-occidentalis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/psammodromus-occidentalis-1.webp", "img/psammodromus-occidentalis-2.webp"],
+    "nombre": "Psammodromus occidentalis",
+    "alternativas": ["Lagartija occidental"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Psammodromus occidentalis",
+    "pistas": [
+      "Pequeña, parda y rayada, con escamas grandes y aquilladas; vive entre matorral bajo.",
+      "Del oeste de la península; hasta hace poco se consideraba la misma especie que la del este."
+    ],
+    "info": [
+      "Reptil escamoso (orden Squamata), familia Lacertidae; del grupo de lagartijas rayadas ibéricas.",
+      "Pequeña y parda, con líneas dorsales claras, escamas grandes y aquilladas y cola larga.",
+      "Occidente de la península ibérica; matorral bajo, arenales y claros de bosque.",
+      "Insectívora y diurna; se refugia entre hojarasca y piedras y pone pocos huevos.",
+      "Las otras rayadas del género se separan por escamación y dibujo; la distinción es reciente.",
+      "Las poblaciones del oeste se incluían en la especie oriental hasta hace pocos años."
+    ]
+  },
+  {
+    "id": "psammodromus-edwarsianus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/psammodromus-edwarsianus-1.webp", "img/psammodromus-edwarsianus-2.webp"],
+    "nombre": "Psammodromus edwarsianus",
+    "alternativas": ["Lagartija de Edwards"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Psammodromus edwarsianus",
+    "pistas": [
+      "Parda con líneas claras a lo largo del dorso y cola muy larga; corre entre hojarasca y arena.",
+      "Del este de la península; su nombre se recuperó hace poco para estas poblaciones."
+    ],
+    "info": [
+      "Reptil escamoso (orden Squamata), familia Lacertidae; nombre recuperado para las poblaciones orientales.",
+      "Parda con líneas claras longitudinales, escamas aquilladas y cola muy larga.",
+      "Este y sureste de la península ibérica y sur de Francia; matorral seco, arenales y dunas.",
+      "Insectívora y activa de día; corre rápida entre la vegetación baja y pone de 2 a 4 huevos.",
+      "Muy parecida a las otras rayadas; se separa por escamación, dibujo y número de escamas.",
+      "Estudios moleculares recientes le devolvieron este nombre, antes tratado como sinónimo."
+    ]
+  },
+  {
+    "id": "discoglossus-pictus",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": ["img/discoglossus-pictus-1.webp", "img/discoglossus-pictus-2.webp"],
+    "nombre": "Discoglossus pictus",
+    "alternativas": ["Sapillo pintojo mediterráneo", "Sapillo pintojo norteafricano"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Discoglossus pictus",
+    "pistas": [
+      "Anfibio rechoncho de pupila vertical que nada en acequias y charcas del noreste.",
+      "Suelta sus huevos uno a uno y su renacuajo es grande; llegó de África hace un siglo."
+    ],
+    "info": [
+      "Anfibio anuro (orden Anura), familia Alytidae (antes Discoglossidae); un sapillo de lengua redonda.",
+      "Cuerpo rechoncho, hocico puntiagudo, pupila vertical y dorso con manchas o bandas oscuras sobre fondo pardo.",
+      "Norte de África y noreste de la península ibérica, donde fue introducido; acequias, charcas y fuentes.",
+      "Pone huevos sueltos en el agua; los renacuajos son grandes y de desarrollo rápido.",
+      "El sapillo pintojo ibérico es muy parecido; se distinguen por el dibujo y por la distribución.",
+      "Especie introducida en España desde hace más de un siglo; no está amenazada."
+    ]
+  }
+]

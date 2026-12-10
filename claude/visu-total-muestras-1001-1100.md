@@ -49,3 +49,59 @@ Notas:
   Commons (manos, reglas o etiquetas de museo) y `tubipora-musica` (sin fotos con licencia válida).
 - Quedan cortos Moluscos (4 de 6) y Otros artrópodos y Otros invertebrados (3 de 4 cada uno): el resto de
   filas C de esos grupos no tenía ninguna foto limpia y segura en Commons ni en iNaturalist.
+
+## Lote 11 · Vertebrados (tarjeta t_3fa49a88)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
+Se aplicó primero `lotes/pendientes-foto/` (quedaban en estos grupos `sprattus-sprattus`,
+`pollachius-virens`, `brosme-brosme` y `equus-asinus`). Sinónimos comprobados en `deck.js`,
+`lotes/*/*.json` y la lista: `felis-pardina` = `lynx-pardinus` (ya publicado), `cottus-bubalis` =
+`taurulus-bubalis` (ya publicado), `lacerta-monticola` = `iberolacerta-monticola` (ya publicado),
+`lacerta-lepida` = `timon-lepidus` (ya publicado), `morus-basana` = `morus-bassanus` (ya publicado),
+`percnopterus-percnopterus` = `neophron-percnopterus` (ya publicado), `aquila-pomarina` =
+`clanga-pomarina` (ya publicado), `talpa-talpa` = `talpa-europaea` (ya publicado), `apus-melba` =
+`tachymarptis-melba` (ya publicado).
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| sprattus-sprattus | animal | Sprattus sprattus | C | Peces | 1 | OK |
+| pollachius-virens | animal | Pollachius virens | C | Peces | 2 | OK |
+| brosme-brosme | animal | Brosme brosme | C | Peces | 2 | OK |
+| lepidorhombus-boscii | animal | Lepidorhombus boscii | C | Peces | 1 | OK |
+| podarcis-hispanicus | animal | Podarcis hispanicus | C | Reptiles | 1 | OK |
+| psammodromus-occidentalis | animal | Psammodromus occidentalis | C | Reptiles | 2 | OK |
+| psammodromus-edwarsianus | animal | Psammodromus edwarsianus | C | Reptiles | 2 | OK |
+| discoglossus-pictus | animal | Discoglossus pictus | C | Anfibios | 2 | OK |
+| alectoris-barbara | animal | Alectoris barbara | C | Aves | 3 | OK |
+| lyrurus-tetrix | animal | Lyrurus tetrix | C | Aves | 2 | OK |
+| buteo-lagopus | animal | Buteo lagopus | C | Aves | 3 | OK |
+| coturnix-japonica | animal | Coturnix japonica | C | Aves | 2 | OK |
+| lagopus-lagopus | animal | Lagopus lagopus | C | Aves | 2 | OK |
+| equus-africanus-asinus | animal | Equus africanus asinus | B | Mamíferos | 3 | OK |
+| martes-martes | animal | Martes martes | B | Mamíferos | 2 | OK |
+| plecotus-austriacus | animal | Plecotus austriacus | B | Mamíferos | 2 | OK |
+
+Notas:
+
+- 16 muestras y 32 fotos, CC0/CC BY/CC BY-SA o dominio público, de iNaturalist y Wikimedia Commons;
+  depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px
+  (una a 700 px) y ≤90 KB, con crédito individual en `creditos.json`. Se revisaron en hojas de
+  contactos (≤16) y a tamaño completo las dudosas; no ha quedado ninguna en `img/dudosas/`.
+- El cupo queda corto y es deliberado (mejor menos muestras que fotos dudosas):
+  - Peces (4 de 6): de la lista solo quedaban filas C de peces abisales (`Cyclothone`, `Thryssa`,
+    `Coilia`, `Nettastoma`…) sin fotos libres reconocibles, más `carcharodon-megalodon` (diente fósil).
+    `mora-moro` y `argentina-sphyraena` no tenían ninguna foto con licencia válida. `sprattus-sprattus`
+    y `lepidorhombus-boscii` entran con una sola foto.
+  - Aves (5 de 10): las filas B/C libres son casi todas especies asiáticas o africanas
+    (`Aerodramus`, `Caprimulgus` asiáticos, `Riparia` asiáticas, `Columba` africanas, `Phasianus`
+    versicolor/mongolicus) o sinónimos ya publicados. Se incluyen solo las de área paleártica.
+  - Anfibios y Reptiles (4): las filas libres son lagartijas del género `Podarcis` y `Psammodromus`
+    (varias de islas o del norte de África) o especies fuera de la península (`Lacerta agilis`,
+    `L. strigata`, `Bufotes viridis`). `podarcis-latifrons` no tiene fotos con licencia válida.
+  - Mamíferos (3 de 3).
+- Nombres: `equus-africanus-asinus` es el nombre actual del asno doméstico y `Equus asinus` queda como
+  alternativa; la ficha lo aclara en la primera línea. `psammodromus-occidentalis` y
+  `psammodromus-edwarsianus` son escisiones recientes del grupo de *Psammodromus hispanicus* y la ficha
+  lo indica.
+- Los cuatro pendientes de estos grupos salen de `lotes/pendientes-foto/` (Peces y Mamíferos quedan
+  vacíos para estos grupos).
