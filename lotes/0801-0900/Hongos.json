@@ -1,0 +1,106 @@
+[
+  {
+    "id": "boletus-reticulatus",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/boletus-reticulatus-1.webp", "img/boletus-reticulatus-2.webp"],
+    "nombre": "Boletus reticulatus",
+    "alternativas": ["boletus de red", "Boletus reticulatus"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Boletaceae",
+    "orden": "Boletaceae",
+    "cientifico": "Boletus reticulatus",
+    "pistas": [
+      "Sombrero marrón claro y pie con una red clara muy marcada sobre el tallo.",
+      "Crecen bajo encinas y robles en verano y otoño y son muy buenos de comer."
+    ],
+    "info": [
+      "Boletáceas, hongo de sombrero y poros, comestible.",
+      "Sombrero marrón claro y pie con red clara (reticulación); poros amarillentos.",
+      "Bosques de encina, roble y castaño en suelos calcáreos del sur y centro.",
+      "Micorrizado con árboles de hoja caduca; fructifica en verano y otoño.",
+      "A diferencia de otros boletus, su pie tiene una red clara muy marcada.",
+      "Comestible y muy apreciado; similar al boletus edulis."
+    ]
+  },
+  {
+    "id": "craterellus-cornucopioides",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/craterellus-cornucopioides-1.webp", "img/craterellus-cornucopioides-2.webp"],
+    "nombre": "Craterellus cornucopioides",
+    "alternativas": ["trompa de la muerte", "Craterellus cornucopioides"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Cantharellaceae",
+    "orden": "Cantharellaceae",
+    "cientifico": "Craterellus cornucopioides",
+    "pistas": [
+      "Negro, hueco y en forma de trompeta, crece entre hojas caídas del bosque.",
+      "Sin sombrero ni pie claros, es negro por dentro y por fuera y muy buen comestible."
+    ],
+    "info": [
+      "Cantarelas, hongo negro de forma de embudo o trompeta.",
+      "Cuerpo fructífero negro, hueco, en forma de trompeta o embudo, sin sombrero ni pie claros.",
+      "Bosques húmedos de hoja caduca, sobre hojas caídas y musgo.",
+      "Saprófito; fructifica en otoño tras las lluvias, a menudo en grupos.",
+      "A diferencia de otros hongos, es negro, hueco y sin distinción sombrero-pie.",
+      "Comestible y muy apreciado; se seca bien y conserva el aroma."
+    ]
+  },
+  {
+    "id": "schistostega-pennata",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/schistostega-pennata-1.webp", "img/schistostega-pennata-2.webp"],
+    "nombre": "Schistostega pennata",
+    "alternativas": ["musgo luminoso", "Schistostega pennata"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Schistostegaceae",
+    "orden": "Schistostegaceae",
+    "cientifico": "Schistostega pennata",
+    "pistas": [
+      "Briófita diminuta que brilla con luz dorada en grietas y cuevas muy oscuras.",
+      "Captura la luz tenue con células-lente para vivir donde otros vegetales no pueden."
+    ],
+    "info": [
+      "Briófitas, musgo de la familia Schistostegaceae, único miembro de su familia.",
+      "Musgo verde claro de tallos pequeños y hojas diminutas, con brillo dorado-verdoso en la oscuridad.",
+      "Grietas oscuras, cuevas, raíces de árboles caídas y suelos húmedos con poca luz.",
+      "Concentra la luz tenue con células-lente para fotosintetizar en la penumbra.",
+      "A diferencia de otros musgos, brilla con luz dorada en sitios muy oscuros.",
+      "No es comestible; curiosidad biológica por su brillo en la oscuridad."
+    ]
+  },
+  {
+    "id": "protoparmelia-montagnei",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/protoparmelia-montagnei-1.webp", "img/protoparmelia-montagnei-2.webp"],
+    "nombre": "Protoparmelia montagnei",
+    "alternativas": ["liquen de roca gris", "Protoparmelia montagnei"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Fungi",
+    "grupo": "Parmeliaceae",
+    "orden": "Parmeliaceae",
+    "cientifico": "Protoparmelia montagnei",
+    "pistas": [
+      "Talo de lóbulos redondeados y verdoso, pegado firmemente a rocas soleadas.",
+      "Símbolo de aire limpio; vive solo donde la atmósfera está poco contaminada."
+    ],
+    "info": [
+      "Líquen foliáceo de la familia Parmeliaceae, asociado de hongo y alga.",
+      "Talo foliáceo, de lóbulos redondeados, gris-verdoso, pegado a la roca.",
+      "Rocas soleadas y muros de piedra en ambientes abiertos.",
+      "Simbiótico; el hongo da estructura y el alga hace la fotosíntesis.",
+      "A diferencia de otros liquenes, sus lóbulos son anchos y el color es gris-verde.",
+      "No comestible; bioindicador de calidad del aire."
+    ]
+  }
+]
