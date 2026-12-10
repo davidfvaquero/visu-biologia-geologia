@@ -17,7 +17,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Apiaceae",
-    "orden": "Apiaceae",
+    "orden": "Apiales",
     "cientifico": "Eryngium maritimum",
     "pistas": [
       "De dunas, con hojas espinosas y cabezuelas azules rodeadas de brácteas plateadas.",
@@ -28,7 +28,7 @@
       "Hojas rígidas y espinosas, azul-verdosas; flores en cabezuelas rodeadas de brácteas espinosas plateadas.",
       "Dunas y playas arenosas del litoral atlántico y mediterráneo de España.",
       "Vivaz tolerante a la salinidad y la arena movediza; florece en verano.",
-      "A diferencia de otros eringos, crece solo en dunas costeras y es muy leñosa.",
+      "A diferencia de otros eringios, aparece en dunas costeras; tiene cepa leñosa, pero sus tallos no son leñosos.",
       "Sus raíces y jóvenes brotes se comían en conserva en algunas zonas costeras."
     ]
   },
@@ -51,7 +51,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Aspleniaceae",
-    "orden": "Aspleniaceae",
+    "orden": "Polypodiales",
     "cientifico": "Asplenium scolopendrium",
     "pistas": [
       "Fronda simple, entera y brillante, que crece en la sombra húmeda de bosques y muros.",
@@ -84,7 +84,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Asparagaceae",
-    "orden": "Asparagaceae",
+    "orden": "Asparagales",
     "cientifico": "Convallaria majalis",
     "pistas": [
       "De bosque, con dos hojas anchas y campanillas blancas colgantes y fragantes.",
@@ -117,7 +117,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Posidoniaceae",
-    "orden": "Posidoniaceae",
+    "orden": "Alismatales",
     "cientifico": "Posidonia oceanica",
     "pistas": [
       "Marina, con hojas largas y verdes que forma praderas bajo el mar.",
@@ -150,7 +150,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Laminariaceae",
-    "orden": "Laminariaceae",
+    "orden": "Laminariales",
     "cientifico": "Saccharina latissima",
     "pistas": [
       "Cinta parda entera, sin nervio central, superficie arrugada y bordes ondulados, fijada por disco y estipe corto.",
@@ -183,7 +183,7 @@
     ],
     "reino": "Plantae",
     "grupo": "Gelidiaceae",
-    "orden": "Gelidiaceae",
+    "orden": "Gelidiales",
     "cientifico": "Gelidium corneum",
     "pistas": [
       "Rojo y cartilaginoso, forma pequeños arbustos sobre las rocas batidas por el mar.",
