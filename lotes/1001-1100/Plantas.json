@@ -1,0 +1,452 @@
+[
+  {
+    "id": "pinus-nigra",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/pinus-nigra-1.webp",
+      "img/pinus-nigra-2.webp"
+    ],
+    "nombre": "Pinus nigra",
+    "alternativas": [
+      "Pino laricio",
+      "Pino negral",
+      "Pino salgareño"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus nigra",
+    "pistas": [
+      "Conífera de montaña con acículas largas y rígidas agrupadas de dos en dos, y piñas pequeñas casi sentadas.",
+      "Su madera recta y resinosa se usa en construcción; en España forma bosques en los Pirineos y en sierras del este."
+    ],
+    "info": [
+      "Pináceas (Pinaceae); conífera perennifolia.",
+      "Acículas en parejas, largas y rígidas, verde oscuro; piñas pequeñas, sentadas y simétricas.",
+      "Montañas del Mediterráneo y de Europa central; en España forma bosques en los Pirineos, el Sistema Ibérico y las Béticas.",
+      "Vive siglos; flores masculinas y femeninas en el mismo pie y polinización por el viento.",
+      "El pino silvestre tiene acículas más cortas y piñas con pedúnculo; el laricio las tiene en parejas y piñas casi pegadas a la rama.",
+      "Madera apreciada en construcción; la subespecie salzmannii es propia de la Península y del sur de Francia."
+    ]
+  },
+  {
+    "id": "quercus-pyrenaica",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/quercus-pyrenaica-1.webp",
+      "img/quercus-pyrenaica-2.webp"
+    ],
+    "nombre": "Quercus pyrenaica",
+    "alternativas": [
+      "Roble melojo",
+      "Melojo",
+      "Rebollo",
+      "Roble rebollo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus pyrenaica",
+    "pistas": [
+      "Árbol de sierra con hojas lobuladas y blandas que se secan y siguen puestas en la rama parte del invierno.",
+      "Sus bellotas cuelgan de pedúnculos largos; forma bosques en suelos ácidos del oeste peninsular."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae).",
+      "Hojas lobuladas, blandas y pelosas por el envés; bellotas alargadas sobre pedúnculos largos.",
+      "Sierras silíceas del oeste peninsular (Galicia, Sistema Central, Montes de Toledo) y del norte de Portugal.",
+      "Caducifolio marcescente: las hojas secas permanecen en el árbol; rebrota de cepa tras el fuego.",
+      "El quejigo tiene hojas más duras y bellotas con cúpula mayor, y el rebollo común pierde la hoja antes.",
+      "Sus bosques, llamados melojares, crían setas y ganado; su madera se ha usado para carbón y traviesas."
+    ]
+  },
+  {
+    "id": "salvia-rosmarinus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/rosmarinus-officinalis-1.webp",
+      "img/rosmarinus-officinalis-2.webp"
+    ],
+    "nombre": "Salvia rosmarinus",
+    "alternativas": [
+      "Rosmarinus officinalis",
+      "Romero"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Salvia rosmarinus",
+    "pistas": [
+      "Mata leñosa de hojas estrechas y aromáticas con flores azuladas de dos labios.",
+      "Crece en matorrales secos del Mediterráneo; de ella se sacan aceite esencial y condimento."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae); antes se clasificaba en el género Rosmarinus y hoy se incluye en Salvia.",
+      "Mata o arbusto con hojas lineales, revolutas y verde-grisáceas; flores azul-violeta de dos labios.",
+      "Matorrales secos y soleados del Mediterráneo; común en casi toda la Península y las islas.",
+      "Perenne y muy aromática; florece casi todo el año y sus flores atraen abejas.",
+      "La lavanda tiene hojas más anchas y flores en espiga con brácteas; el romero las tiene en ramilletes.",
+      "Aromática y medicinal; da aceite esencial, condimento y miel monofloral."
+    ]
+  },
+  {
+    "id": "polypodium-vulgare",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/polypodium-vulgare-1.webp",
+      "img/polypodium-vulgare-2.webp"
+    ],
+    "nombre": "Polypodium vulgare",
+    "alternativas": [
+      "Polipodio",
+      "Helecho polipodio",
+      "Regaliz de pobre"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Helechos",
+    "orden": "Polypodiaceae",
+    "cientifico": "Polypodium vulgare",
+    "pistas": [
+      "Planta de rocas y muros con frondes lobuladas y puntos anaranjados en dos filas por el envés.",
+      "Su tallo subterráneo es carnoso y de sabor dulce; crece en piedras y troncos sombreados."
+    ],
+    "info": [
+      "Polipodiáceas (Polypodiaceae); helecho.",
+      "Frondes profundamente lobuladas de margen entero; soros redondos y anaranjados en dos filas.",
+      "Roquedos, muros y troncos sombreados y húmedos; casi toda Europa y buena parte de la Península.",
+      "Rizoma carnoso y reptante; perenne; esporula en verano.",
+      "El polipodio austral tiene lóbulos más anchos y soros mayores; este los tiene pequeños y en filas.",
+      "Su rizoma dulce se ha usado en infusión, de ahí el nombre de regaliz de pobre."
+    ]
+  },
+  {
+    "id": "sempervivum-arachnoideum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/sempervivum-arachnoideum-1.webp",
+      "img/sempervivum-arachnoideum-2.webp"
+    ],
+    "nombre": "Sempervivum arachnoideum",
+    "alternativas": [
+      "Siempreviva de telaraña",
+      "Siempreviva"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Sempervivum arachnoideum",
+    "pistas": [
+      "Rosetas de hojas carnosas punteadas, unidas por hebras blancas que parecen tela de araña.",
+      "Vive en roquedos de montaña y sus rosetas hijas ruedan y arraigan al desprenderse."
+    ],
+    "info": [
+      "Crasuláceas (Crassulaceae).",
+      "Rosetas de hojas carnosas con puntos y hebras blancas entre ellas; flores rosadas en tallo peloso.",
+      "Roquedos y pastos pedregosos de montaña de los Alpes, Pirineos y Cordillera Cantábrica.",
+      "Perenne; se reproduce por rosetas hijas y por semilla, y resiste la sequía y el frío.",
+      "Otras siemprevivas no tienen el entramado blanco entre las hojas de la roseta.",
+      "Muy usada en jardinería de rocalla; sus rosetas hijas se desprenden y ruedan."
+    ]
+  },
+  {
+    "id": "teucrium-chamaedrys",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/teucrium-chamaedrys-1.webp",
+      "img/teucrium-chamaedrys-2.webp"
+    ],
+    "nombre": "Teucrium chamaedrys",
+    "alternativas": [
+      "Camedrio",
+      "Encimilla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Teucrium chamaedrys",
+    "pistas": [
+      "Mata pequeña de hojas dentadas y flores rosadas en espiga, con el labio de abajo muy grande.",
+      "Crece en claros y ribazos secos; es aromática y la visitan las abejas."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Mata de hojas opuestas y dentadas; flores rosadas en espiga con el labio inferior grande.",
+      "Matorrales, ribazos y claros secos; casi toda Europa y buena parte de la Península.",
+      "Perenne y aromática; florece de primavera a verano y la visitan abejas y abejorros.",
+      "El Teucrium polium es grisáceo y de flores pálidas; este tiene hojas verdes, brillantes y dentadas.",
+      "Se ha usado en infusión y como planta de rocalla en jardinería."
+    ]
+  },
+  {
+    "id": "prunella-vulgaris",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/prunella-vulgaris-1.webp",
+      "img/prunella-vulgaris-2.webp"
+    ],
+    "nombre": "Prunella vulgaris",
+    "alternativas": [
+      "Consuelda menor",
+      "Cenicienta"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Prunella vulgaris",
+    "pistas": [
+      "Hierba de hojas ovales con espigas densas de flores violeta y brácteas en la base.",
+      "Brota en prados y bordes de camino; atrae a abejas y mariposas."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Hojas ovales y opuestas; flores violeta en espigas densas, con dos brácteas en la base.",
+      "Prados, bordes de camino y claros húmedos; casi cosmopolita y presente en toda la Península.",
+      "Perenne; florece de primavera a otoño y sus flores atraen abejas y mariposas.",
+      "La Prunella hyssopifolia tiene hojas lineales; esta las tiene anchas y ovales.",
+      "Llamada consuelda menor, se ha usado en infusión para la garganta."
+    ]
+  },
+  {
+    "id": "melissa-officinalis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/melissa-officinalis-1.webp",
+      "img/melissa-officinalis-2.webp"
+    ],
+    "nombre": "Melissa officinalis",
+    "alternativas": [
+      "Melisa",
+      "Toronjil",
+      "Hierba limonera"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Melissa officinalis",
+    "pistas": [
+      "Planta de hojas dentadas que huelen a limón y flores de color claro agrupadas en las axilas.",
+      "Templa los nervios en infusión; en verano sus corolas atraen abejas."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Hojas ovales y dentadas, muy aromáticas y con olor a limón; flores blancas en racimos en las axilas.",
+      "Cultivada y asilvestrada en setos, huertos y ribazos; originaria del Mediterráneo oriental.",
+      "Perenne; florece en verano; muy visitada por abejas, de donde viene su nombre griego.",
+      "La hierbabuena tiene hojas más estrechas y sabor a mentol; la melisa huele claramente a limón.",
+      "Se usa en infusiones relajantes; su aceite esencial se emplea en perfumería."
+    ]
+  },
+  {
+    "id": "hyssopus-officinalis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/hyssopus-officinalis-1.webp",
+      "img/hyssopus-officinalis-2.webp"
+    ],
+    "nombre": "Hyssopus officinalis",
+    "alternativas": [
+      "Hisopo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Hyssopus officinalis",
+    "pistas": [
+      "Mata leñosa de hojas estrechas con espigas de flores azul-violeta de dos labios.",
+      "Aromática y melífera, crece en roquedos y matorrales secos del Mediterráneo."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Mata o subarbusto con hojas estrechas y flores azul-violeta de dos labios en espigas.",
+      "Roquedos, ribazos y matorrales secos del Mediterráneo; en la Península, cultivada y asilvestrada sobre todo en el este.",
+      "Perenne y aromática; florece en verano y es muy melífera.",
+      "El romero tiene flores parecidas pero hojas más largas y tomentosas; el hisopo las tiene pequeñas y casi lineales.",
+      "Se usa en condimentos, licores e infusiones; en el jardín atrae abejas."
+    ]
+  },
+  {
+    "id": "sempervivum-globiferum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/jovibarba-globifera-1.webp",
+      "img/jovibarba-globifera-2.webp"
+    ],
+    "nombre": "Sempervivum globiferum",
+    "alternativas": [
+      "Jovibarba globifera",
+      "Siempreviva globosa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Sempervivum globiferum",
+    "pistas": [
+      "Rosetas carnosas que forman bolitas y ruedan al soltarse de la planta madre.",
+      "Vive en roquedos secos; antes se clasificaba en un género propio y hoy se incluye en las crasuláceas."
+    ],
+    "info": [
+      "Crasuláceas (Crassulaceae); antes se clasificaba en el género Jovibarba.",
+      "Rosetas de hojas carnosas y puntiagudas que se agrupan en glomérulos; flores amarillo-verdosas.",
+      "Roquedos y pastos pedregosos secos de montaña de Europa central y sureste.",
+      "Perenne; las rosetas hijas se sueltan y ruedan para arraigar lejos de la madre.",
+      "La siempreviva de telaraña tiene hebras blancas entre las hojas; esta no las tiene y forma bolitas.",
+      "Se cultiva en rocallas por su resistencia a la sequía."
+    ]
+  },
+  {
+    "id": "selaginella-denticulata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/selaginella-denticulata-1.webp",
+      "img/selaginella-denticulata-2.webp"
+    ],
+    "nombre": "Selaginella denticulata",
+    "alternativas": [
+      "Selaginela"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Lycopodiopsida",
+    "orden": "Selaginellaceae",
+    "cientifico": "Selaginella denticulata",
+    "pistas": [
+      "Planta rastrera de hojitas brillantes en cuatro filas que tapiza taludes sombreados.",
+      "No es un musgo: sus esporas nacen en espiguillas en la punta de los tallos."
+    ],
+    "info": [
+      "Selagineláceas (Selaginellaceae); licopodio.",
+      "Tallos rastreros con hojitas en cuatro filas, dos mayores y dos menores; esporangios en espigas terminales.",
+      "Suelos húmedos y sombreados, taludes y muros; oeste de la cuenca mediterránea.",
+      "Perenne; se reproduce por esporas y también se extiende por fragmentos de tallo.",
+      "Los musgos tienen hojas no dispuestas en estas cuatro filas y no forman espigas de esporangios.",
+      "Forma alfombras verdes en invierno y resiste la sombra y la humedad."
+    ]
+  },
+  {
+    "id": "bryum-capillare",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/bryum-capillare-1.webp",
+      "img/bryum-capillare-2.webp"
+    ],
+    "nombre": "Bryum capillare",
+    "alternativas": [
+      "Musgo de pared"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Musgos",
+    "orden": "Bryaceae",
+    "cientifico": "Bryum capillare",
+    "pistas": [
+      "Cojines verdes de hojitas en espiral con cápsulas colgantes sobre una seta larga.",
+      "Crece en muros, tejados y rocas, y revive al mojarse tras secarse del todo."
+    ],
+    "info": [
+      "Briáceas (Bryaceae); musgo.",
+      "Cojines verdes con hojas en espiral; cápsulas péndulas sobre una seta larga.",
+      "Muros, tejados, suelos y rocas; especie cosmopolita presente en toda la Península.",
+      "Se reproduce por esporas; tolera la sequía y revive rápidamente al mojarse.",
+      "Otros musgos del mismo género tienen cápsulas erguidas o hojas de otra forma.",
+      "Su capacidad de revivir tras secarse se estudia en biología de la desecación."
+    ]
+  },
+  {
+    "id": "sargassum-muticum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/sargassum-muticum-1.webp",
+      "img/sargassum-muticum-2.webp"
+    ],
+    "nombre": "Sargassum muticum",
+    "alternativas": [
+      "Alga de Japón",
+      "Sargazo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Feofitas",
+    "orden": "Sargassaceae",
+    "cientifico": "Sargassum muticum",
+    "pistas": [
+      "Parda, con ramitas, hojitas y bolitas llenas de aire que flotan en el agua.",
+      "Llegó de Asia y se extiende por charcas y fondos del litoral atlántico."
+    ],
+    "info": [
+      "Sargáceas (Sargassaceae); alga parda.",
+      "Talo con «hojitas», ramas y vesículas esféricas de flotación.",
+      "Charcas y fondos someros del litoral; introducida en Europa y hoy común en Galicia y el Cantábrico.",
+      "Perenne; se propaga por fragmentos y crece muy rápido en verano.",
+      "Otras algas pardas no reúnen vesículas tan pequeñas y redondas en ramas laterales.",
+      "Especie invasora que compite con las algas nativas; se investiga su aprovechamiento."
+    ]
+  },
+  {
+    "id": "halimium-halimifolium",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/halimium-halimifolium-1.webp",
+      "img/halimium-halimifolium-2.webp"
+    ],
+    "nombre": "Halimium halimifolium",
+    "alternativas": [
+      "Jaguarzo",
+      "Jara de hojas de romero"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Cistaceae",
+    "cientifico": "Halimium halimifolium",
+    "pistas": [
+      "Mata baja de color gris-verdoso con flores amarillas de cinco pétalos.",
+      "Forma matorral en arenales y dunas costeras; resiste la sequía y el viento."
+    ],
+    "info": [
+      "Cistáceas (Cistaceae).",
+      "Mata con hojas estrechas y grisáceas; flores amarillas de cinco pétalos.",
+      "Arenales y matorrales costeros del oeste y del sur peninsular y del norte de África.",
+      "Perenne; florece en primavera y resiste la sequía y el viento del litoral.",
+      "Otras jaras amarillas tienen hojas más anchas; esta las tiene casi lineales, como el romero.",
+      "Fija las arenas y forma parte del matorral costero."
+    ]
+  }
+]

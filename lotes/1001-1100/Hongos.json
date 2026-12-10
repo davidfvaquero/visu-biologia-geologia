@@ -1,0 +1,128 @@
+[
+  {
+    "id": "amanita-gemmata",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/amanita-gemmata-1.webp",
+      "img/amanita-gemmata-2.webp"
+    ],
+    "nombre": "Amanita gemmata",
+    "alternativas": [
+      "Amanita gemada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita gemmata",
+    "pistas": [
+      "Seta de sombrero amarillo pálido con verrugas blancas, láminas blancas y anillo en el pie.",
+      "Sale en pinares y robledales, sola o en grupos, en primavera y otoño."
+    ],
+    "info": [
+      "Basidiomicete del orden Agaricales, familia Amanitaceae.",
+      "Sombrero amarillo pálido con verrugas blancas; láminas blancas libres; anillo y base bulbosa.",
+      "Suelos ácidos de pinares y robledales; fructifica en primavera y otoño.",
+      "Micorriza con pinos y robles; el sombrero amarillea con la edad.",
+      "La matamoscas es roja con verrugas blancas y la pantera es parda con anillo estriado.",
+      "Tóxica: no se debe comer; provoca intoxicaciones con vómitos y confusión."
+    ]
+  },
+  {
+    "id": "amanita-verna",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/amanita-verna-1.webp",
+      "img/amanita-verna-2.webp"
+    ],
+    "nombre": "Amanita verna",
+    "alternativas": [
+      "Oronja blanca",
+      "Amanita de primavera"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita verna",
+    "pistas": [
+      "Seta de color uniforme y muy pálido, con anillo en el pie y una bolsa en la base.",
+      "Brota en bosques mediterráneos de hoja ancha al final del invierno y con los primeros calores."
+    ],
+    "info": [
+      "Basidiomicete del orden Agaricales, familia Amanitaceae.",
+      "Sombrero blanco puro y liso; láminas blancas; anillo blanco y volva en saco en la base.",
+      "Suelos calcáreos de bosques mediterráneos de robles y encinas; fructifica en primavera.",
+      "Micorriza con planifolios; su olor es dulce al principio.",
+      "La oronja verde tiene sombrero verdoso; la virosa es otoñal, de sombrero cónico y en bosques húmedos.",
+      "Mortalmente tóxica: contiene amatoxinas y no tiene antídoto casero."
+    ]
+  },
+  {
+    "id": "amanita-virosa",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/amanita-virosa-1.webp",
+      "img/amanita-virosa-2.webp"
+    ],
+    "nombre": "Amanita virosa",
+    "alternativas": [
+      "Cucumelo blanco"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita virosa",
+    "pistas": [
+      "Seta blanca de sombrero cónico algo pegajoso, con anillo ancho y bolsa en la base.",
+      "Crece en bosques húmedos del norte en verano y otoño; huele mal al madurar."
+    ],
+    "info": [
+      "Basidiomicete del orden Agaricales, familia Amanitaceae.",
+      "Sombrero blanco cónico y algo viscoso; láminas blancas; anillo amplio y volva en saco.",
+      "Bosques húmedos de coníferas y frondosas del norte; fructifica en verano y otoño.",
+      "Micorriza; su olor se vuelve desagradable en la madurez.",
+      "La verna sale en primavera en suelos calcáreos; esta es otoñal y de bosques más húmedos.",
+      "Mortalmente tóxica: contiene amatoxinas."
+    ]
+  },
+  {
+    "id": "erysiphe-alphitoides",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/erysiphe-alphitoides-1.webp",
+      "img/erysiphe-alphitoides-2.webp"
+    ],
+    "nombre": "Erysiphe alphitoides",
+    "alternativas": [
+      "Oidium quercinum",
+      "Oídio del roble"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Erysiphaceae",
+    "cientifico": "Erysiphe alphitoides",
+    "pistas": [
+      "Manchas de polvo claro sobre las hojas de los árboles del género Quercus al final del verano.",
+      "Al final de la estación aparecen puntos negros redondos sobre esas manchas claras."
+    ],
+    "info": [
+      "Ascomicete del orden Erysiphales, familia Erysiphaceae; hongo parásito.",
+      "Manchas de polvo blanco sobre las hojas, con puntos negros redondos al final del verano.",
+      "Hojas de robles de toda Europa; se detectó en el continente a comienzos del siglo XX y hoy es común.",
+      "Vive sobre la superficie de la hoja y se propaga por conidias que lleva el viento.",
+      "Otros oídios atacan a otras plantas; este se ciñe a los robles.",
+      "Debilita a los robles jóvenes y causa daños en viveros y plantaciones."
+    ]
+  }
+]

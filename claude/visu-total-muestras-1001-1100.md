@@ -105,3 +105,50 @@ Notas:
   lo indica.
 - Los cuatro pendientes de estos grupos salen de `lotes/pendientes-foto/` (Peces y Mamíferos quedan
   vacíos para estos grupos).
+
+## Plantas, hongos y líquenes (tarjeta t_0dc840ab)
+
+Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se aplicaron 18 muestras y 36 fotos.
+
+En `lotes/pendientes-foto/` no quedaba ninguna de estos dos grupos (los dos ficheros estaban vacíos).
+Las filas de prioridad B libres de la lista eran casi todas erratas del propio listado
+(`drosera rotudifolia`, `vaccinum mytilus`, `phyllitis scolopendrium`, `bromus sterilis`, `jacinto-de`)
+o géneros sueltos sin especie identificable (`aspergillus sp.`, `penicillium sp.`, `garantiana sp.`,
+`caloplaca`, `oidium quercinum`), así que se completó con prioridad C de los mismos grupos.
+Sinónimos comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/` antes de escribir.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| pinus-nigra | planta | Pinus nigra | C | Plantas | 2 | OK |
+| quercus-pyrenaica | planta | Quercus pyrenaica | C | Plantas | 2 | OK |
+| salvia-rosmarinus | planta | Salvia rosmarinus | C | Plantas | 2 | OK |
+| polypodium-vulgare | planta | Polypodium vulgare | C | Plantas | 2 | OK |
+| sempervivum-arachnoideum | planta | Sempervivum arachnoideum | C | Plantas | 2 | OK |
+| teucrium-chamaedrys | planta | Teucrium chamaedrys | C | Plantas | 2 | OK |
+| prunella-vulgaris | planta | Prunella vulgaris | C | Plantas | 2 | OK |
+| melissa-officinalis | planta | Melissa officinalis | C | Plantas | 2 | OK |
+| hyssopus-officinalis | planta | Hyssopus officinalis | C | Plantas | 2 | OK |
+| sempervivum-globiferum | planta | Sempervivum globiferum | C | Plantas | 2 | OK |
+| selaginella-denticulata | planta | Selaginella denticulata | C | Plantas | 2 | OK |
+| bryum-capillare | planta | Bryum capillare | C | Plantas | 2 | OK |
+| sargassum-muticum | planta | Sargassum muticum | C | Plantas | 2 | OK |
+| halimium-halimifolium | planta | Halimium halimifolium | C | Plantas | 2 | OK |
+| amanita-gemmata | hongo-liquen | Amanita gemmata | C | Hongos y líquenes | 2 | OK |
+| amanita-verna | hongo-liquen | Amanita verna | C | Hongos y líquenes | 2 | OK |
+| amanita-virosa | hongo-liquen | Amanita virosa | C | Hongos y líquenes | 2 | OK |
+| erysiphe-alphitoides | hongo-liquen | Erysiphe alphitoides | C | Hongos y líquenes | 2 | OK |
+
+Notas:
+
+- Las 36 fotos vienen de Wikimedia Commons con licencia CC0, CC BY o CC BY-SA, en modo recorte (fondo
+  natural conservado), ~800 px de lado mayor (dos a 700 px) y ≤86 KB, con crédito individual en
+  `creditos.json` (clave = fichero de la foto). Revisadas en hojas de contacto de 9 y a tamaño completo
+  las dudosas; no queda ninguna en `img/dudosas/`.
+- Nombres cambiados: `salvia-rosmarinus` es el nombre actual del romero (antes *Rosmarinus officinalis*),
+  `sempervivum-globiferum` el de *Jovibarba globifera* y `erysiphe-alphitoides` el del oídio del roble
+  (antes *Oidium quercinum*). En los tres casos el nombre antiguo va en `alternativas` y la ficha lo aclara.
+- Se descartaron, por no reunir fotos limpias: *Satureja montana* (solo dos tomas casi iguales del mismo
+  ejemplar y el resto demasiado ruidosas para el tope de KB), *Sphagnum palustre* (las de campo eran dos
+  fotos casi idénticas del mismo césped y el resto microscopía con barra de escala), *Porphyra umbilicalis*
+  y *Laminaria hyperborea* (solo herbario, cortes de laboratorio o láminas secas).
+- `Pinus nigra` y `Quercus pyrenaica` entran con 700 px en una de sus fotos para no pasar de 90 KB.
