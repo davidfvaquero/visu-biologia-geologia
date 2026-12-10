@@ -283,3 +283,16 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - `branchiostoma-lanceolatum` y `chaetopterus-variopedatus` (Otros invertebrados, B): resueltos y pasados a `lotes/0901-1000/Otros-invertebrados.json`. El anfioxo entra con **una sola foto** en arena (iNaturalist, CC BY); las demás eran el animal sobre placa con carta de color o dentro de un recipiente. El gusano pergamino reutiliza sus dos fotos de tubo ya depuradas en el lote 9. El pendiente `Otros-invertebrados.json` queda **vacío**.
 - No entran por falta de foto limpia (revisadas y descartadas en este lote): `flexopecten-flexuosus` (manos, reglas y fondos negros), `macropodia-tenuirostris`, `inachus-leptochirus`, `anapagurus-laevis`, `turritopsis-nutricula` (sin fotos con licencia válida en iNaturalist), `erigone-atra` (microscopio, manos, rótulos y escalas), `musculus-costulatus` (una sola foto) y `zygochlamys-delicatula` (ejemplares en mano o cubeta).
 - `henricia-oculata` (estrella de sangre) se descarta para no duplicar a *Echinaster sepositus*, ya publicado: sus fotos son casi indistinguibles. `spondylus-spinosus`, rechazada en el lote 9 por las fotos en mano de Commons, entra aquí con una foto submarina de iNaturalist (animal vivo sobre el arrecife).
+
+## Lote 10 — Histología y microorganismos (2026-12-10)
+
+- **Resuelta y publicada** en `lotes/0901-1000/Microorganismos.json`: `serratia-marcescens` (placas rojas en agar, Brudersohn, CC BY-SA 3.0). El pendiente `Microorganismos.json` queda **vacío**.
+- **Sin foto válida, no entran en este lote** (revisadas en este lote, quedan fuera del cupo):
+  - `desmosomas` (Histología, B): sigue en `lotes/pendientes-foto/Histologia.json`, quinto lote seguido. Las dos TEM de Commons miden 640 px (mínimo 700) y el resto son esquemas con rótulos (TJ, AJ, DS, Mv).
+  - `cariotipo-masculino` (B): todos los cariotipos humanos de Commons llevan impresos los números de los pares y X/Y; no hay ninguno limpio.
+  - `plexo-coroideo` (C): la única H&E humana («Choroid plexus (human).jpg», CC0) lleva rótulos en inglés y barra de escala; las demás son patológicas (teratoma, psamomas) o microscopía electrónica rotulada (Mv, J, ER, G).
+  - `meninges` (C): solo esquemas de libro.
+  - `ooteca-de-blatta` (B): las fotos utilizables miden 700-739 px de lado y el servidor de imágenes de Commons devolvía 429 al pedirlas.
+  - `celula-glial`, `astrocito`, `oligodendrocito`, `micriglia` (C): figuras rotuladas o licencia GFDL, no admitida.
+  - Placas de `citrobacter-freundii`, `morganella-morganii`, `proteus-vulgaris` y `providencia-rettgeri`: todas las de Commons llevan rotulador en la tapa, manos con guante, banco de laboratorio o marca de agua y rótulo incrustado. Se resolvió con micrografías de tinción de Gram limpias para Citrobacter y Morganella.
+- Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (rótulos, barras, viñetas de ocular, manos, marcas de agua).

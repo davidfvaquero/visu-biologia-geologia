@@ -1,0 +1,92 @@
+[
+  {
+    "id": "serratia-marcescens",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/serratia-marcescens-placa-1.webp"
+    ],
+    "nombre": "Serratia marcescens",
+    "alternativas": [
+      "S. marcescens"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Serratia marcescens",
+    "pistas": [
+      "Bacilo; algunas cepas forman colonias rojizas en placa por un pigmento.",
+      "Oportunista de hospital: infecta heridas y vías urinarias; vive en agua y superficies húmedas."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo; familia Yersiniaceae, orden Enterobacterales.",
+      "Cultivo en placa de agar nutritivo; vista macroscópica de las colonias, sin aumento.",
+      "Colonias rojizas por el pigmento prodigiosina; muchas cepas clínicas no lo producen.",
+      "Klebsiella y E. coli no forman ese pigmento rojo; las colonias de Salmonella son incoloras.",
+      "Oportunista: causa infecciones urinarias, respiratorias y de heridas, sobre todo en hospitales.",
+      "En agua, suelo y superficies húmedas; también en el intestino humano."
+    ]
+  },
+  {
+    "id": "citrobacter-freundii",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/citrobacter-freundii-gran-1.webp"
+    ],
+    "nombre": "Citrobacter freundii",
+    "alternativas": [
+      "C. freundii"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Citrobacter freundii",
+    "pistas": [
+      "Bacilo Gram negativo que fermenta la lactosa y crece en medios de laboratorio.",
+      "Oportunista: causa infecciones urinarias y de heridas; también vive en el intestino."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo; familia Enterobacteriaceae.",
+      "Tinción de Gram al microscopio óptico, objetivo de inmersión (unos 1.000x).",
+      "Bacilos cortos y rosados, dispersos en grupos y en cadenas cortas.",
+      "E. coli fermenta la lactosa con más gas; otras enterobacterias no la fermentan.",
+      "Fermenta la glucosa y la lactosa y crece con citrato como única fuente de carbono.",
+      "En agua, suelo, aguas residuales y el intestino de personas y animales."
+    ]
+  },
+  {
+    "id": "morganella-morganii",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/morganella-morganii-1.webp"
+    ],
+    "nombre": "Morganella morganii",
+    "alternativas": [
+      "M. morganii"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Morganella morganii",
+    "pistas": [
+      "Bacilos Gram negativos cortos y rosados, sueltos o en cadenas cortas.",
+      "Oportunista intestinal: produce ureasa y suele provocar infecciones urinarias y de heridas."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo; familia Morganellaceae, orden Enterobacterales.",
+      "Tinción de Gram al microscopio óptico, objetivo de inmersión (unos 1.000x).",
+      "Bacilos rectos y rosados, dispersos, sin agruparse en racimos.",
+      "Proteus también es Gram negativo y móvil, pero forma enjambres en la placa; este no.",
+      "Fermenta la glucosa, produce ureasa e indol; oportunista en hospitales.",
+      "En el intestino de personas y animales y en el ambiente."
+    ]
+  }
+]

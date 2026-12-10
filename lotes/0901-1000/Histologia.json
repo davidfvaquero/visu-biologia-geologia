@@ -1,0 +1,93 @@
+[
+  {
+    "id": "tejido-nervioso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tejido-nervioso-1.webp"
+    ],
+    "nombre": "Médula espinal (corte transversal)",
+    "alternativas": [
+      "Médula espinal",
+      "Corte transversal de médula espinal"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Sistema nervioso central",
+    "pistas": [
+      "En el centro hay una figura en H más oscura, con un canal diminuto en medio.",
+      "Rodeada de blanco por fuera; la mitad inferior muestra dos astas anchas y surcos profundos."
+    ],
+    "info": [
+      "Órgano del sistema nervioso central: sección completa de la médula espinal de un mamífero (rata).",
+      "Corte teñido en violeta; vista de conjunto a bajo aumento, del orden de 4x.",
+      "Sustancia gris central en forma de H o de mariposa, con el canal central; alrededor, sustancia blanca.",
+      "En el cerebro la sustancia gris va por fuera, en la corteza; aquí ocupa el centro.",
+      "Conduce los impulsos entre el encéfalo y el resto del cuerpo y coordina los reflejos.",
+      "En el canal vertebral, envuelta por las meninges, en todos los vertebrados."
+    ]
+  },
+  {
+    "id": "pared-celular",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/pared-celular-1.webp",
+      "img/pared-celular-2.webp"
+    ],
+    "nombre": "Pared celular vegetal",
+    "alternativas": [
+      "Pared celular"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Paredes celulares",
+    "pistas": [
+      "Límite rígido que separa unos compartimentos de otros y se ve como una doble línea.",
+      "De celulosa; da forma y sostén, y deja pasar agua entre los compartimentos vecinos."
+    ],
+    "info": [
+      "Estructura de las células vegetales: cubierta rígida que rodea a cada célula.",
+      "Corte transversal de tallo teñido; microscopio óptico, de bajo a medio aumento.",
+      "Banda doble, gruesa y refringente, entre célula y célula, con punteaduras.",
+      "La membrana plasmática es fina y flexible; esta capa es gruesa, dura y de celulosa.",
+      "Da forma, sostén y protección, y resiste la presión del agua interior.",
+      "En todas las células vegetales: tallo, raíz, hoja, fruto y semilla."
+    ]
+  },
+  {
+    "id": "epitelio-glandular",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/epitelio-glandular-1.webp"
+    ],
+    "nombre": "Epitelio glandular",
+    "alternativas": [
+      "Epitelio secretor"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Glándulas",
+    "pistas": [
+      "Células altas en fila que vierten su producto a una luz; se ven tubos redondos cortados.",
+      "Tapiza cavidades cerradas y vierte lo que fabrica; no solo recubre una superficie."
+    ],
+    "info": [
+      "Tejido epitelial especializado en secretar: forma las glándulas y sus conductos.",
+      "Corte teñido con hematoxilina-eosina; microscopio óptico, unos 100x.",
+      "Células cilíndricas o piramidales con el núcleo en la base, agrupadas en tubos y acinos.",
+      "El epitelio de revestimiento solo cubre superficies; aquí las células vierten su producto.",
+      "Fabrica y libera saliva, moco, enzimas u hormonas, según la glándula.",
+      "En glándulas salivales, intestino, páncreas, mama y sudoríparas."
+    ]
+  }
+]

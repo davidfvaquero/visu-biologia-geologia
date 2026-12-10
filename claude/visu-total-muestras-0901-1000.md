@@ -74,3 +74,26 @@ Notas:
 - Descartadas por foto (no entran): `macropodia-tenuirostris`, `inachus-leptochirus` y `anapagurus-laevis` (en iNaturalist no hay observaciones con licencia válida); `erigone-atra` (microscopio, mano, ejemplares con escala o rótulo); `flexopecten-flexuosus` (manos, reglas y fondos negros; ya se había descartado en el lote 9); `musculus-costulatus` y `barnea` de Commons (una sola foto útil o láminas de museo con etiqueta); `zygochlamys-delicatula` (solo tres fotos, todas de ejemplares en mano o cubeta); `turritopsis-nutricula` (sin observaciones con licencia válida y nombre en discusión).
 - Corregidos de grupo respecto a la lista: `henricia-oculata` se revisó como posible cuarto de otros invertebrados, pero sus fotos son muy parecidas a *Echinaster sepositus*, ya publicado, y se descarta para no duplicar; `psammechinus-miliaris` y `luidia-ciliaris` figuran en la lista bajo Otros artrópodos y son equinodermos, por lo que entran en Otros invertebrados.
 - `carabus-coriaceus` y `carabus-intricatus` se eligieron entre los C del grupo (los *Carabus* ya publicados eran otros). Todas las fotos se revisaron por hojas de contactos de 8 y las dudosas a tamaño completo; ninguna ha quedado en `img/dudosas/`.
+
+## Lote 10 — Histología y Microorganismos (grupo: deepseek)
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Entran 6 muestras: no se completó el cupo de Histología porque el resto de candidatas de la lista (cariotipo, plexo coroideo, meninges, ooteca de cucaracha, glía) no tenían ni una foto limpia en Commons (ver notas).
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| tejido-nervioso | histologia | Médula espinal (corte transversal) | C | Histología | 1 | OK |
+| pared-celular | histologia | Pared celular vegetal | B | Histología | 2 | OK |
+| epitelio-glandular | histologia | Epitelio glandular | C | Histología | 1 | OK |
+| serratia-marcescens | histologia | Serratia marcescens | C | Microorganismos | 1 | OK |
+| citrobacter-freundii | histologia | Citrobacter freundii | C | Microorganismos | 1 | OK |
+| morganella-morganii | histologia | Morganella morganii | C | Microorganismos | 1 | OK |
+
+Notas:
+
+- `serratia-marcescens` sale de `lotes/pendientes-foto/Microorganismos.json` (ese pendiente queda vacío). Se corrigió su ficha: tenían erratas («tissues») y la línea de tinción describía un cultivo en placa en vez de la tinción y el aumento.
+- Todo el cupo de Microorganismos B ya estaba publicado (bacterias-gram, ebolavirus, giardia, trypanosoma, blepharisma, clostridium, conjugación, E. coli, spirulina, bacteriófago, marburgo, tobamovirus, vorticella), así que se completó con C. Las placas de Citrobacter y Morganella de Commons se descartaron una por una: a rotulador en la tapa, manos con guante o banco de laboratorio, o marca de agua y rótulo dentro de la imagen (las de Pavel Dušek y de bacteria in photos). Entran micrografías de tinción de Gram limpias.
+- Histología: no se repiten `cariotipo-masculino` (todos los cariotipos de Commons llevan los números 1-22 y X/Y dentro), `plexo-coroideo` (la única H&E humana está rotulada en inglés con barra; el resto son piezas patológicas), `meninges` (solo esquemas), `ooteca-de-blatta` (las dos fotos útiles miden 700-739 px y además el servidor de Commons devolvía 429) y `celula-glial`/`astrocito` (figuras rotuladas o licencia GFDL, no admitida).
+- Fotos: `tejido-nervioso-1` y `pared-celular-2` son de Josef Reischig (CC BY-SA 3.0) con la barra de escala recortada; `tejido-nervioso-1` mide 800x445 y se ve el corte casi completo. `pared-celular-1` (tallo de rosal, Misiek1962, CC BY 4.0) y `epitelio-glandular-1` (colon, Otávio Astor Vaz Costa, CC BY 4.0) son cortes limpios sin rótulos.
+- Cada muestra entra con una sola foto cuando no había una segunda toma limpia y distinta: mejor una foto que una dudosa (misma regla que en los lotes 8 y 9).
+- `desmosomas` (Histología, B) sigue sin foto válida y permanece en `lotes/pendientes-foto/Histologia.json`; es el quinto lote seguido. En Commons solo hay dos TEM de 640 px (por debajo del mínimo de 700) y esquemas rotulados.
+- Ninguna foto ha quedado en `img/dudosas/`.
