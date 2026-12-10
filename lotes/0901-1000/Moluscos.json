@@ -1,0 +1,180 @@
+[
+  {
+    "id": "brachidontes-pharaonis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/brachidontes-pharaonis-1.webp",
+      "img/brachidontes-pharaonis-2.webp"
+    ],
+    "nombre": "Brachidontes pharaonis",
+    "alternativas": [
+      "Mejillón del mar Rojo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Brachidontes pharaonis",
+    "pistas": [
+      "Bivalvo de conchas alargadas que forma racimos en rocas del litoral.",
+      "Es una especie llegada del Índico que se ha extendido por el Mediterráneo."
+    ],
+    "info": [
+      "Bivalvo mitílido (Mytilidae).",
+      "Valvas de 2-4 cm, alargadas y estriadas, de color pardo oscuro.",
+      "Rocas y estructuras del litoral mediterráneo; invasora de origen mar Rojo.",
+      "Se fija con el biso y filtra el agua para alimentarse.",
+      "El mejillón común es mayor y de valvas más lisas.",
+      "Su expansión se ve favorecida por el agua templada y los puertos."
+    ]
+  },
+  {
+    "id": "barnea-parva",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/barnea-parva-1.webp"
+    ],
+    "nombre": "Barnea parva",
+    "alternativas": [
+      "Barrenador pequeño"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Myida",
+    "cientifico": "Barnea parva",
+    "pistas": [
+      "Bivalvo alargado que perfora rocas y vive dentro del agujero.",
+      "Su concha es blanca y áspera, con el extremo en punta."
+    ],
+    "info": [
+      "Bivalvo foládido (Pholadidae), un barrenador.",
+      "Valvas de 1-2 cm, alargadas, blancas y rugosas, con umbo puntiagudo.",
+      "Rocas y arcillas del litoral del Atlántico oriental y el Mediterráneo.",
+      "Perfora la roca por medios mecánicos y químicos y vive en la galería.",
+      "Otros barrenadores son mayores o de concha más redondeada.",
+      "Los agujeros que deja son un rastro característico en las rocas."
+    ]
+  },
+  {
+    "id": "mytilaster-lineatus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/mytilaster-lineatus-1.webp",
+      "img/mytilaster-lineatus-2.webp"
+    ],
+    "nombre": "Mytilaster lineatus",
+    "alternativas": [
+      "Mejillón estriado pequeño"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Mytilaster lineatus",
+    "pistas": [
+      "Bivalvo de color púrpura con costillas finas en la concha.",
+      "Vive en grietas y bajo piedras del litoral, formando grupos densos."
+    ],
+    "info": [
+      "Bivalvo mitílido (Mytilidae).",
+      "Valvas de 1-2 cm, pardo-purpúreas con estrías finas.",
+      "Litoral rocoso del Mediterráneo y del Atlántico templado.",
+      "Se fija con biso en grietas y bajo piedras.",
+      "El mejillón común es mucho mayor y de concha lisa.",
+      "Es un filtrador muy abundante en aguas poco profundas."
+    ]
+  },
+  {
+    "id": "spondylus-spinosus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/spondylus-spinosus-1.webp"
+    ],
+    "nombre": "Spondylus spinosus",
+    "alternativas": [
+      "Ostra espinosa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Spondylus spinosus",
+    "pistas": [
+      "Bivalvo de valvas cubiertas de púas largas y puntiagudas.",
+      "Vive fijo a rocas y coral del Mediterráneo oriental."
+    ],
+    "info": [
+      "Bivalvo espondílido (Spondylidae), una ostra espinosa.",
+      "Hasta 10 cm; valvas con espinas largas, rojizas o anaranjadas.",
+      "Fondos rocosos y coralígenos del Mediterráneo oriental; origen mar Rojo.",
+      "Se fija a la roca y filtra el agua; las espinas disuaden a los depredadores.",
+      "Otras ostras no tienen espinas tan largas y marcadas.",
+      "Es una especie invasora que ha ampliado su área por el Mediterráneo."
+    ]
+  },
+  {
+    "id": "xenostrobus-securis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/xenostrobus-securis-1.webp",
+      "img/xenostrobus-securis-2.webp"
+    ],
+    "nombre": "Xenostrobus securis",
+    "alternativas": [
+      "Mejillón oscuro de ría"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Xenostrobus securis",
+    "pistas": [
+      "Bivalvo negruzco que forma densas camadas en fangos de estuario.",
+      "Llegó del hemisferio sur y compite con las especies locales."
+    ],
+    "info": [
+      "Bivalvo mitílido (Mytilidae).",
+      "Valvas de 2-3 cm, alargadas y negruzcas, con el borde algo curvo.",
+      "Estuarios y rías del Atlántico y el Mediterráneo; originario de Australia y Nueva Zelanda.",
+      "Forma camadas densas sobre el fango y filtra el agua.",
+      "El mejillón común es mayor y vive más expuesto en las rocas.",
+      "Es una especie invasora detectada en Galicia y en el delta del Ebro."
+    ]
+  },
+  {
+    "id": "zygochlamys-patagonica",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/zygochlamys-patagonica-1.webp",
+      "img/zygochlamys-patagonica-2.webp"
+    ],
+    "nombre": "Zygochlamys patagonica",
+    "alternativas": [
+      "Vieira patagónica"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Zygochlamys patagonica",
+    "pistas": [
+      "Bivalvo de valvas rojizas con costillas radiales marcadas.",
+      "Es una especie comercial del Atlántico sur, capturada por buques arrastreros."
+    ],
+    "info": [
+      "Bivalvo pectínido (Pectinidae), una vieira.",
+      "De 5-7 cm; valvas rojizas o rosadas con costillas radiales.",
+      "Plataforma continental del Atlántico sudoccidental (Argentina y Uruguay).",
+      "Filtra el agua y es objeto de pesca comercial.",
+      "Otras vieiras tienen costillas más finas o colores distintos.",
+      "Sus poblaciones se explotan con cuotas de pesca."
+    ]
+  }
+]

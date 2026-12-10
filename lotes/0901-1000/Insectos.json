@@ -1,0 +1,312 @@
+[
+  {
+    "id": "carabus-coriaceus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/carabus-coriaceus-1.webp",
+      "img/carabus-coriaceus-2.webp"
+    ],
+    "nombre": "Carabus coriaceus",
+    "alternativas": [
+      "Escarabajo coriáceo",
+      "Carabo coriáceo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Carabus coriaceus",
+    "pistas": [
+      "Coleóptero negro mate de cuerpo robusto que caza de noche entre la hojarasca.",
+      "Sus élitros parecen cuero granulado y no tiene alas para volar; segrega un líquido fétido."
+    ],
+    "info": [
+      "Carábido (familia Carabidae), depredador de suelo.",
+      "De 30-42 mm, negro mate, élitros rugosos y soldados; alas membranosas reducidas.",
+      "Bosques caducifolios, setos y prados húmedos de Europa; común en el norte de España.",
+      "Caza de noche caracoles, lombrices e insectos; la larva vive en el suelo.",
+      "Otros congéneres ibéricos son más brillantes o con estrías; este tiene élitros coriáceos.",
+      "Se defiende expulsando un líquido aceitoso de olor penetrante."
+    ]
+  },
+  {
+    "id": "carabus-intricatus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/carabus-intricatus-1.webp",
+      "img/carabus-intricatus-2.webp"
+    ],
+    "nombre": "Carabus intricatus",
+    "alternativas": [
+      "Carabo azul",
+      "Escarabajo azul de bosque"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Carabus intricatus",
+    "pistas": [
+      "Insecto de brillo violáceo que anda entre hojarasca y musgo de hayedos húmedos.",
+      "Sus élitros llevan hileras de hoyuelos que forman un dibujo en cadena."
+    ],
+    "info": [
+      "Carábido (Carabidae) de hábitos nocturnos.",
+      "De 25-35 mm, azul o violáceo metálico; élitros con hileras de fosetas.",
+      "Bosques húmedos de hoja caduca del oeste de Europa; en España, cordillera Cantábrica y Pirineos.",
+      "Depredador nocturno de babosas, gusanos e insectos.",
+      "Se distingue de otros carábidos azules por las fosetas alineadas en cadena.",
+      "Es indicador de bosques maduros y húmedos, sensible a la tala."
+    ]
+  },
+  {
+    "id": "adalia-bipunctata",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/adalia-bipunctata-1.webp",
+      "img/adalia-bipunctata-2.webp"
+    ],
+    "nombre": "Adalia bipunctata",
+    "alternativas": [
+      "Mariquita de dos puntos",
+      "Mariquita de dos manchas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Adalia bipunctata",
+    "pistas": [
+      "Pequeño coleóptero redondeado que come pulgones en hojas y ramas.",
+      "Rojo con dos lunares negros, aunque a veces es negro con lunares rojos."
+    ],
+    "info": [
+      "Coccinélido (Coccinellidae), una mariquita.",
+      "De 3-5 mm, hemisférica; roja con dos puntos negros, o negra con puntos rojos.",
+      "Árboles, arbustos y jardines de Europa, Asia y Norteamérica.",
+      "Adulto y larva devoran pulgones; hiberna en cortezas y muros.",
+      "La de siete puntos es mayor y más convexa; la de diez puntos tiene más manchas.",
+      "Su color variable avisa a los depredadores; segrega sustancias amargas."
+    ]
+  },
+  {
+    "id": "celastrina-argiolus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/celastrina-argiolus-1.webp",
+      "img/celastrina-argiolus-2.webp"
+    ],
+    "nombre": "Celastrina argiolus",
+    "alternativas": [
+      "Nina azul",
+      "Azul de los acebos"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Celastrina argiolus",
+    "pistas": [
+      "Mariposa pequeña que vuela pronto en primavera entre setos y hiedras.",
+      "El macho es violáceo por arriba; el envés es pálido, casi sin dibujo."
+    ],
+    "info": [
+      "Licénido (Lycaenidae), de las mariposas azules.",
+      "Envergadura 26-34 mm; macho azul violáceo, hembra con bordes oscuros; envés gris plateado.",
+      "Setos, claros y jardines con acebo, hiedra o cornejo; Europa y Asia templada.",
+      "Dos generaciones; la oruga come flores y frutos de acebo, hiedra y cornejo.",
+      "Otras azules tienen puntos negros y lunares naranjas en el envés; esta carece de ellos.",
+      "Pasa el invierno como crisálida y es una de las primeras en volar."
+    ]
+  },
+  {
+    "id": "carcharodus-alceae",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/carcharodus-alceae-1.webp",
+      "img/carcharodus-alceae-2.webp"
+    ],
+    "nombre": "Carcharodus alceae",
+    "alternativas": [
+      "Piquitos de la malva",
+      "Hesperia de la malva"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Carcharodus alceae",
+    "pistas": [
+      "Mariposa parda de vuelo rápido y posado bajo, con aspecto de polilla.",
+      "Alas con manchas claras en cuadrícula; frecuenta las flores rosadas de herbazales secos."
+    ],
+    "info": [
+      "Hespérido (Hesperiidae), de las llamadas saltadoras.",
+      "Envergadura 25-34 mm; pardo grisáceo con manchas blancas y franjas.",
+      "Herbazales secos, cunetas y descampados con malvas; sur de Europa y Asia.",
+      "Varias generaciones; la oruga se alimenta de malvas y se refugia en hojas enrolladas.",
+      "Otros hespéridos pardos son parecidos; este es el más común y de manchas más contrastadas.",
+      "Vuela bajo entre la vegetación y se posa con las alas abiertas."
+    ]
+  },
+  {
+    "id": "pseudophilotes-panoptes",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/pseudophilotes-panoptes-1.webp",
+      "img/pseudophilotes-panoptes-2.webp"
+    ],
+    "nombre": "Pseudophilotes panoptes",
+    "alternativas": [
+      "Azul de Panoptes",
+      "Licénido de los tomillares"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Pseudophilotes panoptes",
+    "pistas": [
+      "Mariposa diminuta que vive en matorrales secos y pedregosos.",
+      "Por el envés es gris con puntos negros y sin lunares anaranjados."
+    ],
+    "info": [
+      "Licénido (Lycaenidae); endémica de la Península Ibérica.",
+      "Envergadura 20-24 mm; macho azul violáceo con puntos negros, hembra pardusca; envés gris.",
+      "Tomillares y pastizales secos calizos de España y sureste de Portugal.",
+      "Una o dos generaciones; la oruga come tomillo y es atendida por hormigas.",
+      "Su pariente de puntos naranjas (P. baton) tiene lunares anaranjados en el envés.",
+      "Es un endemismo ibérico, por lo que solo se encuentra en esta península."
+    ]
+  },
+  {
+    "id": "chazara-briseis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/chazara-briseis-1.webp",
+      "img/chazara-briseis-2.webp"
+    ],
+    "nombre": "Chazara briseis",
+    "alternativas": [
+      "Ermitaña",
+      "Mariposa ermitaña"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Chazara briseis",
+    "pistas": [
+      "Lepidóptero grande y robusto de laderas secas y pedregales.",
+      "Al posarse muestra una banda blanca y dos ojos negros en el ala posterior."
+    ],
+    "info": [
+      "Ninfálido (Nymphalidae), de la tribu Satyrini.",
+      "Envergadura 45-60 mm; parda con banda blanca y dos ocelos en el envés posterior.",
+      "Laderas secas, estepas y canchales del sur de Europa y Asia central.",
+      "Una generación; la oruga come gramíneas y crisalida en el suelo.",
+      "Otras mariposas pardas similares no tienen la banda blanca tan marcada.",
+      "El macho patrulla las laderas y persigue a las hembras."
+    ]
+  },
+  {
+    "id": "plebejus-argus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/plebejus-argus-1.webp",
+      "img/plebejus-argus-2.webp"
+    ],
+    "nombre": "Plebejus argus",
+    "alternativas": [
+      "Azul argos",
+      "Niña de los brezales"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Plebejus argus",
+    "pistas": [
+      "Mariposa pequeña de landas y pastizales, con puntos negros y lunares naranjas.",
+      "Sus orugas segregan un líquido dulce que atrae a las hormigas."
+    ],
+    "info": [
+      "Licénido (Lycaenidae), de las azules.",
+      "Envergadura 25-31 mm; macho azul con borde oscuro, hembra parda; envés gris con puntos.",
+      "Brezales, landas y pastizales secos de Europa y Asia.",
+      "Una generación; la oruga come Lotus, Calluna y otras leguminosas.",
+      "El envés lleva puntos negros con lunares naranjas y reflejos plateados.",
+      "Las hormigas cuidan sus orugas y crisálidas a cambio de néctar."
+    ]
+  },
+  {
+    "id": "noctua-pronuba",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/noctua-pronuba-1.webp",
+      "img/noctua-pronuba-2.webp"
+    ],
+    "nombre": "Noctua pronuba",
+    "alternativas": [
+      "Polilla de las alas amarillas",
+      "Noctua de las gradas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Noctua pronuba",
+    "pistas": [
+      "Insecto nocturno grande que acude a la luz y se posa en muros y troncos.",
+      "Al abrirse muestra las posteriores doradas con una banda negra."
+    ],
+    "info": [
+      "Noctuido (Noctuidae), polilla nocturna.",
+      "Envergadura 45-60 mm; alas anteriores pardas, posteriores amarillas con banda negra.",
+      "Prados, cultivos y jardines de Europa, Norte de África y Asia.",
+      "Una generación; la oruga es polífaga y come raíces y hojas de hierbas y cultivos.",
+      "Otras polillas pardas tienen las posteriores de otro color o sin banda.",
+      "Es una de las polillas más comunes en las trampas de luz."
+    ]
+  },
+  {
+    "id": "mamestra-brassicae",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/mamestra-brassicae-1.webp",
+      "img/mamestra-brassicae-2.webp"
+    ],
+    "nombre": "Mamestra brassicae",
+    "alternativas": [
+      "Polilla de la col",
+      "Noctua de las coles"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Mamestra brassicae",
+    "pistas": [
+      "Insecto gris con una mancha clara en forma de riñón en cada ala.",
+      "Sus orugas verdes o pardas comen hojas de repollos y otras crucíferas."
+    ],
+    "info": [
+      "Noctuido (Noctuidae).",
+      "Envergadura 37-45 mm; gris pardusca con riñón blanco y zonas verdosas.",
+      "Huertos, cultivos y jardines de Europa y Asia.",
+      "Una o dos generaciones; la oruga es plaga de coles y otras crucíferas.",
+      "Otras noctuidos grises tienen manchas distintas o alas posteriores blancas.",
+      "La oruga se entierra para crisalidar en el suelo."
+    ]
+  }
+]

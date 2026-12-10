@@ -1,0 +1,124 @@
+[
+  {
+    "id": "anapagurus-hyndmanni",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/anapagurus-hyndmanni-1.webp",
+      "img/anapagurus-hyndmanni-2.webp"
+    ],
+    "nombre": "Anapagurus hyndmanni",
+    "alternativas": [
+      "Ermitaño diminuto"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Anapagurus hyndmanni",
+    "pistas": [
+      "Cangrejo muy pequeño que ocupa conchas de caracol y arrastra otra en la pinza.",
+      "Vive en fondos de arena y fango y es de color rojizo pálido."
+    ],
+    "info": [
+      "Crustáceo decápodo anomuro (Paguridae), un cangrejo ermitaño.",
+      "Cuerpo blando de 5-8 mm, rojizo; vive en conchas de gasterópodos pequeños.",
+      "Fondos de arena y fango de 5-100 m del Atlántico oriental y el Mediterráneo.",
+      "Omnívoro y carroñero; cambia de concha al crecer.",
+      "Otros ermitaños son mayores y ocupan conchas más grandes.",
+      "El macho lleva una pinza mayor que usa para tapar la entrada de la concha."
+    ]
+  },
+  {
+    "id": "galathea-intermedia",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/galathea-intermedia-1.webp",
+      "img/galathea-intermedia-2.webp"
+    ],
+    "nombre": "Galathea intermedia",
+    "alternativas": [
+      "Galatea pequeña",
+      "Cangrejo de las algas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Galathea intermedia",
+    "pistas": [
+      "Crustáceo alargado y rojizo que se esconde entre piedras del fondo.",
+      "Tiene pinzas largas y espinosas y el abdomen doblado bajo el cuerpo."
+    ],
+    "info": [
+      "Crustáceo decápodo anomuro (Galatheidae), una galatea.",
+      "De 10-20 mm, rojizo anaranjado, cuerpo aplanado y pinzas largas.",
+      "Fondos rocosos y de algas desde la orilla a 100 m; Atlántico y Mediterráneo.",
+      "Se alimenta de restos y pequeños animales; se oculta en grietas.",
+      "Otras galateas son mayores o de colores distintos; esta es pequeña y rojiza.",
+      "No es un cangrejo verdadero: lleva el abdomen replegado bajo el cuerpo."
+    ]
+  },
+  {
+    "id": "neriene-radiata",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/neriene-radiata-1.webp",
+      "img/neriene-radiata-2.webp"
+    ],
+    "nombre": "Neriene radiata",
+    "alternativas": [
+      "Araña de la cúpula",
+      "Linyfia radiada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Araneae",
+    "cientifico": "Neriene radiata",
+    "pistas": [
+      "Teje una tela en forma de bóveda entre ramas y hojas.",
+      "El macho es oscuro con un dibujo claro en el abdomen y patas largas."
+    ],
+    "info": [
+      "Araña araneomorfa (Linyphiidae), de telas en sábana.",
+      "Hembra 4-6 mm, macho 4-5 mm; abdomen con dibujo claro sobre fondo oscuro.",
+      "Bosques, setos y jardines de la región holártica.",
+      "Teje una cúpula de seda bajo la que espera a sus presas.",
+      "Otras arañas de la misma familia hacen telas parecidas pero sin ese dibujo.",
+      "La tela en cúpula la protege de la lluvia y de los depredadores."
+    ]
+  },
+  {
+    "id": "microlinyphia-pusilla",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/microlinyphia-pusilla-1.webp",
+      "img/microlinyphia-pusilla-2.webp"
+    ],
+    "nombre": "Microlinyphia pusilla",
+    "alternativas": [
+      "Linyfia menuda"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Araneae",
+    "cientifico": "Microlinyphia pusilla",
+    "pistas": [
+      "Araña pequeña de patas largas que teje telas entre hierbas altas.",
+      "El macho tiene el abdomen oscuro y brillante; la hembra es más clara."
+    ],
+    "info": [
+      "Araña araneomorfa (Linyphiidae), de telas en sábana.",
+      "De 2,5-4 mm; macho con abdomen oscuro, hembra parda; patas largas.",
+      "Herbazales, juncales y bordes de bosque de Europa y Asia.",
+      "Teje una tela pequeña entre tallos y captura insectos voladores.",
+      "Otras arañas de la familia son parecidas; el macho oscuro la distingue.",
+      "Es muy sensible a la siega y a la desecación del herbazal."
+    ]
+  }
+]

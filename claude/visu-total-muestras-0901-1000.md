@@ -34,3 +34,43 @@ Notas:
 - Aves: los 7 huecos se cubrieron con C del grupo porque el único B libre (`morus-basana`) es *Morus bassanus*, ya publicado como `morus-bassanus`.
 - Mamíferos: `talpa-talpa` y `felis-pardina` son duplicados de *Talpa europaea* y *Lynx pardinus*, ya publicados; `plecotus-austriacus` sigue sin foto limpia (murciélagos en mano). Entran `gorilla-gorilla` y `equus-asinus`.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, cubetas, marcas de agua, collages o animales no reconocibles).
+
+## Lote 10 — invertebrados (grupo: deepseek)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Primero las dos muestras que quedaban en `lotes/pendientes-foto/Otros-invertebrados.json` y después prioridad B y C de `claude/visu-total-lista.md` del grupo. Sinónimos y duplicados comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`. Fotos CC0/CC BY de iNaturalist (2) y de Wikimedia Commons (2 de *Chaetopterus*), depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ≤90 KB.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| carabus-coriaceus | animal | Carabus coriaceus | C | Insectos | 2 | OK |
+| carabus-intricatus | animal | Carabus intricatus | C | Insectos | 2 | OK |
+| adalia-bipunctata | animal | Adalia bipunctata | C | Insectos | 2 | OK |
+| celastrina-argiolus | animal | Celastrina argiolus | C | Insectos | 2 | OK |
+| carcharodus-alceae | animal | Carcharodus alceae | C | Insectos | 2 | OK |
+| pseudophilotes-panoptes | animal | Pseudophilotes panoptes | C | Insectos | 2 | OK |
+| chazara-briseis | animal | Chazara briseis | C | Insectos | 2 | OK |
+| plebejus-argus | animal | Plebejus argus | C | Insectos | 2 | OK |
+| noctua-pronuba | animal | Noctua pronuba | C | Insectos | 2 | OK |
+| mamestra-brassicae | animal | Mamestra brassicae | C | Insectos | 2 | OK |
+| anapagurus-hyndmanni | animal | Anapagurus hyndmanni | C | Otros artrópodos | 2 | OK |
+| galathea-intermedia | animal | Galathea intermedia | C | Otros artrópodos | 2 | OK |
+| neriene-radiata | animal | Neriene radiata | C | Otros artrópodos | 2 | OK |
+| microlinyphia-pusilla | animal | Microlinyphia pusilla | C | Otros artrópodos | 2 | OK |
+| brachidontes-pharaonis | animal | Brachidontes pharaonis | C | Moluscos | 2 | OK |
+| barnea-parva | animal | Barnea parva | C | Moluscos | 1 | OK |
+| mytilaster-lineatus | animal | Mytilaster lineatus | C | Moluscos | 2 | OK |
+| spondylus-spinosus | animal | Spondylus spinosus | C | Moluscos | 1 | OK |
+| xenostrobus-securis | animal | Xenostrobus securis | C | Moluscos | 2 | OK |
+| zygochlamys-patagonica | animal | Zygochlamys patagonica | C | Moluscos | 2 | OK |
+| branchiostoma-lanceolatum | animal | Branchiostoma lanceolatum | B | Otros invertebrados | 1 | OK |
+| chaetopterus-variopedatus | animal | Chaetopterus variopedatus | B | Otros invertebrados | 2 | OK |
+| psammechinus-miliaris | animal | Psammechinus miliaris | C | Otros invertebrados | 2 | OK |
+| luidia-ciliaris | animal | Luidia ciliaris | C | Otros invertebrados | 2 | OK |
+
+Notas:
+
+- Muestras que entran con una sola foto: `barnea-parva`, `spondylus-spinosus` y `branchiostoma-lanceolatum` (no había una segunda toma limpia y distinta; mejor una que una dudosa).
+- `chaetopterus-variopedatus` y `branchiostoma-lanceolatum` salen de `lotes/pendientes-foto/Otros-invertebrados.json`, que queda vacío; se reutilizan las dos fotos del gusano pergamino ya depuradas en el lote 9 (Commons, CC BY) y una foto nueva de anfioxo en arena (iNaturalist, CC BY).
+- Duplicados y nombres ya publicados descartados antes de redactar: `dytsicus-marginalis` (ya está `dytiscus-marginalis`), `manjola-jurtina` (`maniola-jurtina`), `apismellifera` (`apis-mellifera`), `lucanuscervus` (`lucanus-cervus`), `gonopteryx-rhamni` (`gonepteryx-rhamni`), `carabus` de otras especies ya publicadas (`galicianus`, `violaceus`, `nemoralis`), `glycimeris-glycimeris`, `turritella-sp.`, `haliotis-lamellosa` (sinónimo de *H. tuberculata*), `perla-marginata` (es un plecóptero), `lima-lima`, `liocarcinus-depurator` (ya publicado como `polybius-depurator`) y `balanus-sp.` (`balanus-balanus`).
+- Descartadas por foto (no entran): `macropodia-tenuirostris`, `inachus-leptochirus` y `anapagurus-laevis` (en iNaturalist no hay observaciones con licencia válida); `erigone-atra` (microscopio, mano, ejemplares con escala o rótulo); `flexopecten-flexuosus` (manos, reglas y fondos negros; ya se había descartado en el lote 9); `musculus-costulatus` y `barnea` de Commons (una sola foto útil o láminas de museo con etiqueta); `zygochlamys-delicatula` (solo tres fotos, todas de ejemplares en mano o cubeta); `turritopsis-nutricula` (sin observaciones con licencia válida y nombre en discusión).
+- Corregidos de grupo respecto a la lista: `henricia-oculata` se revisó como posible cuarto de otros invertebrados, pero sus fotos son muy parecidas a *Echinaster sepositus*, ya publicado, y se descarta para no duplicar; `psammechinus-miliaris` y `luidia-ciliaris` figuran en la lista bajo Otros artrópodos y son equinodermos, por lo que entran en Otros invertebrados.
+- `carabus-coriaceus` y `carabus-intricatus` se eligieron entre los C del grupo (los *Carabus* ya publicados eran otros). Todas las fotos se revisaron por hojas de contactos de 8 y las dudosas a tamaño completo; ninguna ha quedado en `img/dudosas/`.
