@@ -49,3 +49,41 @@ escala ni collages. Por eso se dejaron fuera `Chara globularis`, `Pellia epiphyl
 utilizables eran micrografías con barra de escala, matas diminutas irreconocibles o algas secas sobre papel. `Sphagnum magellanicum` se publica con
 una línea que advierte de que en Europa el grupo se ha separado en *S. medium* y *S. divinum* (no se
 afirma la especie al detalle).
+
+## Histología y microorganismos (tarjeta t_d1085d28)
+
+Cupo de la tarjeta: **Histología 5, Microorganismos 3 (~8)**. Entran **6 muestras**: 4 de Histología y 2 de
+Microorganismos. Se aplicó primero `lotes/pendientes-foto/`: allí solo había tres fichas con pistas y sin foto
+(`desmosomas`, `boton-gustativo` y `serratia-marcescens`); de ellas solo la última tenía foto limpia. Después se
+recorrieron las filas B (y luego C) de `claude/visu-total-lista.md` del grupo, comprobando sinónimos contra
+`deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`. Casi todas las B estaban ya publicadas con otro id
+(`sección-tubo` = `tubo-seminifero`, `sección-axonema` = `seccion-axonema`, `conos-y` = `conos-y-bastones`,
+`mesófilo-con` = `mesofilo-con-cloroplastos`, `músculo-cardiaco` = `musculo-cardiaco`, `peridermis-lenticela` =
+`lenticela`, `virus-do` = `tobamovirus-tabaci`, etc.), y las B/C que quedaban libres no tienen ninguna foto limpia
+en Commons (ver motivos abajo). Por eso el lote se queda corto: **mejor menos muestras que fotos dudosas**.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| placa-motora | histologia | Placa motora | B | Tejido muscular | 1 |
+| oligodendrocito | histologia | Oligodendrocito | C | Tejido nervioso | 2 |
+| micriglia | histologia | Microglía | C | Tejido nervioso | 1 |
+| plasmodesmos | histologia | Plasmodesmos | B | Tejido vegetal | 1 |
+| serratia-marcescens | histologia | Serratia marcescens | C | Bacterias | 2 |
+| shigella-dysenteriae | histologia | Shigella dysenteriae | C | Bacterias | 1 |
+
+Fotos de Wikimedia Commons (CC BY, CC BY-SA, dominio público), depuradas con `herramientas/depurar_foto.py` en
+modo recorte (se conserva el campo microscópico), ~700-800 px de lado mayor y ≤90 KB, con crédito individual en
+`creditos.json`. En las de microscopía se recortó lo que había en el borde (la marca de agua de una placa de
+Serratia) y no se usó ninguna con rótulos, flechas ni barras de escala dentro de la imagen.
+
+Criterios de descarte aplicados a las candidatas: fuera las ilustraciones y esquemas (el botón gustativo solo
+tenía dibujos o macro de lengua), los paneles múltiples (las dos de microglía marcada de Syed07 eran collages de
+8 viñetas), los TEM con rótulos y barra de escala (`Hepatocito Golgi RER`, `Ultrastructure of choroid
+epithelium`), los que llevan texto de aumento y dominio (`Dogtastebuds*`, de 3dham.com) y los que no llegan a
+700 px (`Two desmosomes - TEM`, 640×480). `micriglia-1` (células fluorescentes muy dispersas, no se reconoce
+bien la microglía) se movió a `img/dudosas/` y quedó anotada en `claude/fotos-dudosas.json`.
+
+Quedan en `lotes/pendientes-foto/` con su ficha y pistas, sin publicar: `desmosomas` (sexto lote seguido: los
+TEM de Commons miden 640 px o llevan rótulos TJ/AJ/DS), `boton-gustativo` (solo dibujos, macro de lengua o
+micrografías con marca de agua) y los huecos de Microorganismos (`providencia-rettgeri` no tiene ni una foto
+libre; el resto de las C ya estaban publicadas).

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "placa-motora",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/placa-motora-1.webp"],
+    "nombre": "Placa motora",
+    "alternativas": ["Unión neuromuscular"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Tejido muscular",
+    "orden": "Unión neuromuscular",
+    "pistas": [
+      "Terminación nerviosa en forma de arbusto apoyada sobre una fibra muscular.",
+      "Al llegar el impulso suelta una sustancia que hace contraerse al músculo."
+    ],
+    "info": [
+      "Sinapsis periférica: unión entre la terminación de una motoneurona y una fibra muscular esquelética.",
+      "Inmunofluorescencia: el nervio motor se ve verde y los receptores de acetilcolina aparecen marcados; objetivo de 40x a 63x.",
+      "Terminación nerviosa ramificada, en forma de arbusto, que se apoya sobre una placa de la membrana muscular.",
+      "En una sinapsis entre neuronas no hay fibra muscular; aquí el axón contacta con la fibra y la excita directamente.",
+      "La acetilcolina liberada abre canales de la membrana y desencadena la contracción de la fibra.",
+      "En el punto donde el axón de cada motoneurona se ramifica sobre las fibras del músculo esquelético."
+    ]
+  },
+  {
+    "id": "oligodendrocito",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/oligodendrocito-1.webp", "img/oligodendrocito-2.webp"],
+    "nombre": "Oligodendrocito",
+    "alternativas": ["Oligodendroglía"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Neuroglía",
+    "pistas": [
+      "Célula de núcleo redondo y halo claro, alineada entre fibras nerviosas.",
+      "Envuelve varios axones con una funda aislante y acelera el impulso."
+    ],
+    "info": [
+      "Célula glial del sistema nervioso central que fabrica la vaina de mielina.",
+      "Un corte teñido con hematoxilina-eosina y una célula marcada con fluorescencia (núcleos en azul).",
+      "Núcleo pequeño y redondo con un halo claro alrededor, alineado en hileras entre los axones.",
+      "La célula de Schwann mieliniza en los nervios y envuelve un solo axón; esta célula mieliniza varios a la vez.",
+      "Aísla los axones y acelera la conducción del impulso nervioso.",
+      "En la sustancia blanca del encéfalo y de la médula espinal."
+    ]
+  },
+  {
+    "id": "micriglia",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/micriglia-1.webp"],
+    "nombre": "Microglía",
+    "alternativas": ["Micriglia", "Microglia"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Neuroglía",
+    "pistas": [
+      "Célula menuda de ramas finas y espinosas que patrulla el tejido nervioso.",
+      "Hace de defensa: come restos y microbios y aviva la inflamación."
+    ],
+    "info": [
+      "Célula glial pequeña: el macrófago residente del sistema nervioso central.",
+      "Inmunofluorescencia con células marcadas en verde y neuronas en rojo; objetivo de 40x.",
+      "Cuerpo alargado con muchas prolongaciones finas y espinosas, más pequeña que una neurona.",
+      "El astrocito tiene prolongaciones gruesas y forma la barrera hematoencefálica; esta célula las tiene finas.",
+      "Vigila el tejido, fagocita restos y microbios y participa en la inflamación.",
+      "En todo el encéfalo y la médula espinal, en reposo o activada tras una lesión."
+    ]
+  },
+  {
+    "id": "plasmodesmos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/plasmodesmos-1.webp"],
+    "nombre": "Plasmodesmos",
+    "alternativas": ["Plasmodesmo"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Paredes celulares",
+    "pistas": [
+      "Canales diminutos que cruzan la pared entre células vegetales vecinas.",
+      "Por ellos pasa agua y alguna molécula entre células contiguas."
+    ],
+    "info": [
+      "Conductos que atraviesan la pared celular vegetal y comunican los citoplasmas de células vecinas.",
+      "Microscopía óptica de epidermis de cebolla; se ven los campos de punteaduras de la pared.",
+      "Paredes celulares gruesas con puntitos o canales finos que las cruzan de lado a lado.",
+      "Los desmosomas unen células animales mediante proteínas; aquí el canal es un puente de citoplasma.",
+      "Dejan pasar agua, iones y moléculas pequeñas de una célula a otra.",
+      "En las paredes de todas las células vegetales vivas; abundan en pelos radicales y hojas."
+    ]
+  }
+]

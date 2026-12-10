@@ -467,3 +467,24 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   `Alaria esculenta` y `Laminaria hyperborea` (micrografías con escala, matas diminutas o ejemplares secos
   sobre papel). Detalle en `claude/visu-total-muestras-1201-1300.md`.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas.
+
+## Lote 13 · Histología y microorganismos (t_d1085d28)
+
+- **Entran 6 muestras** en `lotes/1201-1300/`: Histología `placa-motora` (B), `oligodendrocito` (C),
+  `micriglia` (C) y `plasmodesmos` (B); Microorganismos `serratia-marcescens` (C, sale del pendiente) y
+  `shigella-dysenteriae` (C).
+- **`desmosomas`** (Histología, B): sigue pendiente, sexto lote seguido. En Commons las dos únicas TEM
+  (`Two desmosomes - TEM.jpg`, `Desmosome - epithelial cell from mammalian lung tissue - TEM.jpg`) miden
+  640×480, por debajo del mínimo de 700 px, y el resto son esquemas con rótulos (TJ, AJ, DS, Mv). Queda con
+  ficha y pistas en `lotes/pendientes-foto/Histologia.json`.
+- **`boton-gustativo`** (Histología, B, Galicia): sigue pendiente. Solo hay dibujos, macro de la lengua sin
+  botones reconocibles y las micrografías de perro de John Alan Elson, que llevan impresos «Dog taste buds 400X»
+  y «3dham.com» en el borde; recortando el texto el campo no deja ver un botón con poro.
+- **`providencia-rettgeri`** (Microorganismos, C): sigue pendiente. No hay ninguna foto libre de la especie en
+  Commons (solo fotos de la comuna de Providencia, en Chile).
+- **`micriglia-1`** se movió a `img/dudosas/`: células fluorescentes muy dispersas, la microglía no se reconoce
+  con claridad. La muestra se publica con una sola foto (`micriglia-1`, la buena, renumerada).
+- Descartadas por rótulos, paneles o tamaño: `aparato-de-golgi` (`Hepatocito Golgi RER`, TEM rotulada),
+  `polirribosoma` y `espliciosoma` (sin micrografía limpia), `plexo-coroideo` (H&E con rótulos y flechas),
+  `meninges` y `ependima` (solo figuras de artículo) y las dos de microglía marcada de Syed07 (collage de 8
+  viñetas).
