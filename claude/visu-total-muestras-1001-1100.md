@@ -152,3 +152,46 @@ Notas:
   fotos casi idénticas del mismo césped y el resto microscopía con barra de escala), *Porphyra umbilicalis*
   y *Laminaria hyperborea* (solo herbario, cortes de laboratorio o láminas secas).
 - `Pinus nigra` y `Quercus pyrenaica` entran con 700 px en una de sus fotos para no pasar de 90 KB.
+
+
+## Lote 11 · Histología y microorganismos (tarjeta t_69046ca9)
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se aplicó primero `lotes/pendientes-foto/`
+(quedaba `desmosomas` en Histología; el pendiente de Microorganismos estaba vacío porque
+`serratia-marcescens` ya se publicó en el lote 10). Antes de redactar se comprobaron sinónimos y
+conceptos ya publicados en `deck.js`, `lotes/*/*.json` y la lista: casi todas las filas B de estos dos
+grupos ya estaban puestas con otro id (`tubo-seminifero`, `foliculo-piloso`, `mesofilo-con-cloroplastos`,
+`seccion-vasos`, `musculo-cardiaco`, `giardia-sp`, `blepharisma-sp`, `vorticella-sp`…), de modo que no se
+repiten.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| boton-gustativo | histologia | Botón gustativo | B | Histología | 2 | OK |
+| ooteca-de | histologia | Ooteca de cucaracha | B | Histología | 1 | OK |
+| shigella-sp | histologia | Shigella sp. | C | Microorganismos | 2 | OK |
+
+Notas:
+
+- 3 muestras y 5 fotos, todas de Wikimedia Commons con licencia CC0, CC BY-SA 2.0/3.0/4.0; depuradas con
+  `herramientas/depurar_foto.py` en modo recorte (fondo conservado), 800 px de lado mayor y ≤80 KB, con
+  crédito individual en `creditos.json`. Revisadas en hojas de contacto y a tamaño completo; no queda ninguna
+  en `img/dudosas/`.
+- El cupo queda corto a propósito (mejor menos muestras que fotos dudosas). Filas B/C de los dos grupos que
+  no entran por falta de foto limpia y segura:
+  - `desmosomas` (B): sexto lote seguido en `lotes/pendientes-foto/Histologia.json`. Las TEM de Commons miden
+    640 px (mínimo 700) y el resto son esquemas rotulados o ilustraciones de agencia (Smart-Servier).
+  - `placa-motora` (B): solo ilustraciones 3D rotuladas de la unión neuromuscular.
+  - `aparato-de-golgi`/`dictiosoma`, `atp-sintetasa`, `polirribosoma`, `plasmodesmos`, `cariotipo-masculino`
+    (B): figuras de artículo con rótulos, esquemas o EM por debajo del mínimo.
+  - `test-indol` (B): las tres fotos de tubos llevan guante, rejilla de laboratorio o rótulo impreso en el tubo.
+  - `posta-de` (Aplysia) (B): sin fotos con licencia válida.
+  - Microorganismos: todas las filas B ya estaban publicadas. De las C libres, `enterobacter-cloacae` solo
+    tiene placas con rotulador o fondo de banco, `proteus-vulgaris` placas con rotulador, y
+    `providencia-rettgeri` no tiene ninguna foto. `shigella-dysenteriae` no tiene fotos de la especie: se
+    publica como `shigella-sp` (nombre de género) con micrografías de tinción de Gram de *S. sonnei* (CC0) y
+    *S. flexneri* (CC BY-SA 4.0), que es lo que la imagen permite identificar.
+- `ooteca-de` va con una sola foto (ooteca sobre musgo, Bernard DUPONT, CC BY-SA 2.0). Se descartó una segunda
+  toma sobre una toalla, con fondo de tela y sombra dura. La ficha usa los rótulos de histología y avisa en la
+  segunda línea de que no es un corte teñido sino una foto macro del estuche.
+- `boton-gustativo`: dos tomas de la serie de John Alan Elson (40x y 100x), recortada la franja inferior donde
+  venían el pie de foto y la marca «3dham.com».

@@ -1199,6 +1199,18 @@
     "enlace": "https://www.inaturalist.org/observations/419012434",
     "url": "https://www.inaturalist.org/observations/419012434"
   },
+  "boton-gustativo-1": {
+    "autor": "John Alan Elson",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dogtastebuds40x1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dogtastebuds40x1.jpg"
+  },
+  "boton-gustativo-2": {
+    "autor": "John Alan Elson",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dogtastebuds100x3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dogtastebuds100x3.jpg"
+  },
   "botryllus-schlosseri-1": {
     "autor": "Thomas Dreux",
     "licencia": "CC BY",
@@ -6497,6 +6509,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg"
   },
+  "ooteca-de-1": {
+    "autor": "Bernard DUPONT",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg"
+  },
   "ophioderma-longicaudum-1": {
     "autor": "Demian Hiß",
     "licencia": "CC BY",
@@ -8456,6 +8474,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg"
+  },
+  "shigella-sp-1": {
+    "autor": "Ajay Kumar Chaurasiya",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Gram-negative_rods_(GNRs)_of_Shigella_sonnei.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Gram-negative_rods_(GNRs)_of_Shigella_sonnei.jpg"
+  },
+  "shigella-sp-2": {
+    "autor": "B. Domangue",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Shigella_flexneri_Gram_Stain_on_Microscope_Slide.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Shigella_flexneri_Gram_Stain_on_Microscope_Slide.jpg"
   },
   "sideritis-hyssopifolia-1": {
     "autor": "Kian Hayles-Cotton",

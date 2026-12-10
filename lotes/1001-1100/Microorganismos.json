@@ -1,0 +1,33 @@
+[
+  {
+    "id": "shigella-sp",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": [
+      "img/shigella-sp-1.webp",
+      "img/shigella-sp-2.webp"
+    ],
+    "nombre": "Shigella sp.",
+    "alternativas": [
+      "Shigella"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Bacteria",
+    "grupo": "Bacterias",
+    "orden": "Enterobacterales",
+    "cientifico": "Shigella sp.",
+    "pistas": [
+      "Bacilos cortos y rosados, sueltos o en cadenas breves, sobre un fondo claro de tinción.",
+      "No fermenta la lactosa, no se mueve y provoca disentería por agua o comida contaminada."
+    ],
+    "info": [
+      "Bacteria Gram negativa con forma de bacilo; familia Enterobacteriaceae, orden Enterobacterales.",
+      "Tinción de Gram al microscopio óptico, objetivo de inmersión (unos 1.000x).",
+      "Bacilos rectos y rosados, dispersos, sin esporas ni flagelos visibles.",
+      "E. coli es también bacilo Gram negativo, pero fermenta la lactosa; esta no la fermenta.",
+      "Inmóvil; invade el epitelio del colon y causa disentería bacilar.",
+      "En el intestino humano; se transmite por agua y alimentos contaminados (vía fecal-oral)."
+    ]
+  }
+]

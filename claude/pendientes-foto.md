@@ -354,3 +354,19 @@ Resueltos y retirados de `lotes/pendientes-foto/`: `sprattus-sprattus` (1 foto, 
 `pollachius-virens` (2), `brosme-brosme` (2, iNaturalist) y `equus-asinus`, publicado como
 `equus-africanus-asinus` (3 fotos de Commons). `lotes/pendientes-foto/Peces.json` y `Mamiferos.json`
 quedan vacíos. No hay pendientes nuevos de estos grupos.
+
+
+## Lote 11 · Histología y microorganismos (t_69046ca9)
+
+- **Resueltas y publicadas** en `lotes/1001-1100/`: `boton-gustativo` (2 fotos, serie de John Alan Elson,
+  CC BY-SA) y `ooteca-de` (1 foto, Bernard DUPONT, CC BY-SA 2.0). El pendiente `Microorganismos.json` sigue
+  vacío; entra `shigella-sp` desde la lista C.
+- **Sigue pendiente**: `desmosomas` (Histología, B), sexto lote. Solo hay TEM de 640 px (mínimo 700) y
+  esquemas o ilustraciones con rótulos; queda con ficha y pistas en `lotes/pendientes-foto/Histologia.json`.
+- **No entran por falta de foto limpia**: `placa-motora` (ilustraciones 3D rotuladas), `aparato-de-golgi`,
+  `polirribosoma`, `plasmodesmos`, `cariotipo-masculino` (figuras rotuladas o EM pequeña), `test-indol`
+  (guantes, rejilla o rótulo en el tubo), `posta-de` (sin fotos válidas), `enterobacter-cloacae` y
+  `proteus-vulgaris` (placas con rotulador o banco) y `providencia-rettgeri` (sin fotos).
+- `shigella-dysenteriae` se publica como `shigella-sp` con micrografías de Gram de *S. sonnei* y *S. flexneri*.
+- Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (rótulos, marca de agua,
+  guantes, placas rotuladas, ilustraciones o fondo de toalla).
