@@ -1,0 +1,56 @@
+[
+  {
+    "id": "turba",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/turba-1.webp"
+    ],
+    "nombre": "Turba",
+    "alternativas": [
+      "Turbas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Masa parda y esponjosa de restos de plantas, ligera, que arde y se usa en jardinería.",
+      "Se acumula en zonas encharcadas, donde el agua impide que los restos se descompongan."
+    ],
+    "info": [
+      "Roca sedimentaria organógena: el primer estadio de formación del carbón.",
+      "Restos vegetales poco transformados, ricos en carbono y en agua; esponjosa y ligera.",
+      "Sin granos minerales visibles: fibras y restos de musgos, juncos y raíces.",
+      "Se forma en turberas y pantanos, donde el agua estancada impide la oxidación y frena la descomposición.",
+      "El lignito y la hulla están más carbonizados; en la turba aún se ven los restos de plantas.",
+      "Combustible pobre (se seca y se prensa) y sustrato de jardinería; turberas de Galicia, Asturias y Pirineos."
+    ]
+  },
+  {
+    "id": "corte-petrografico",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/corte-petrografico-1.webp",
+      "img/corte-petrografico-2.webp"
+    ],
+    "nombre": "Corte petrográfico",
+    "alternativas": [
+      "Lámina delgada",
+      "Corte de roca al microscopio"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Roca cortada muy fina y vista con luz polarizada: los minerales brillan con colores vivos.",
+      "Sirve para identificar los minerales de una roca; se prepara puliéndola hasta el grosor de un papel."
+    ],
+    "info": [
+      "Lámina delgada de roca (unos 0,03 mm) observada con luz polarizada cruzada.",
+      "Mosaico de cristales: cada mineral muestra un color de interferencia distinto.",
+      "Textura granular; el color cambia al girar la preparación sobre la platina.",
+      "En muestra de mano los minerales no tienen esos colores ni se distinguen sus bordes.",
+      "Se obtiene cortando, pegando y puliendo la roca hasta el grosor de un papel.",
+      "Sirve para identificar minerales y clasificar la roca: es la base de la petrografía."
+    ]
+  }
+]

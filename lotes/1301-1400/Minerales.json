@@ -1,0 +1,82 @@
+[
+  {
+    "id": "epsomita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/epsomita-1.webp",
+      "img/epsomita-2.webp"
+    ],
+    "nombre": "Epsomita",
+    "alternativas": [
+      "Sal de Epsom"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfato de magnesio hidratado, en cristales finos como agujas que se disuelven en agua.",
+      "Se forma al evaporarse aguas magnesianas; de sabor amargo, se usa en baños y como laxante."
+    ],
+    "info": [
+      "Sulfato hidratado: MgSO4·7H2O.",
+      "Cristales aciculares y fibrosos, incoloros o blancos, en eflorescencias y costras.",
+      "Dureza 2–2,5, muy soluble en agua, sabor amargo y salino; se deshidrata al aire seco.",
+      "El yeso es menos soluble, de dureza 2 y con exfoliación; la mirabilita es sulfato de sodio.",
+      "Evaporítica: precipita al secarse aguas ricas en magnesio; también en cuevas y suelos.",
+      "Las sales de Epsom (laxante y baños); se usó para obtener magnesio; minas de Epsom (Inglaterra)."
+    ]
+  },
+  {
+    "id": "esfena",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/esfena-1.webp",
+      "img/esfena-2.webp"
+    ],
+    "nombre": "Esfena",
+    "alternativas": [
+      "Titanita",
+      "Sphene"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Cristal en forma de cuña, de color miel o verde, con brillo de diamante.",
+      "Lleva calcio y un metal gris; aparece en granitos y sienitas y es pieza de colección."
+    ],
+    "info": [
+      "Nesosilicato de calcio y titanio: CaTiSiO5.",
+      "Cristales en cuña o sobre (de ahí el nombre), en tonos miel, verdes o pardos.",
+      "Brillo adamantino, dureza 5–5,5 y exfoliación poco marcada.",
+      "El rutilo es más duro y más oscuro; la esfena se reconoce por su hábito en cuña.",
+      "Aparece en granitos, sienitas, pegmatitas y en esquistos calcáreos.",
+      "Mena menor de titanio y pieza de colección; buenos cristales en Suiza y Noruega."
+    ]
+  },
+  {
+    "id": "altaita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/altaita-1.webp",
+      "img/altaita-2.webp"
+    ],
+    "nombre": "Altaíta",
+    "alternativas": [
+      "Altaite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Granos metálicos blancos como el estaño, muy pesados, en una ganga oscura.",
+      "Es un telururo de plomo; debe el nombre a las montañas de Siberia donde se descubrió."
+    ],
+    "info": [
+      "Telururo de plomo: PbTe.",
+      "Cristales cúbicos pequeños, de color blanco estaño a amarillento, con brillo metálico.",
+      "Dureza 2,5–3 y densidad muy alta (unos 8,2 g/cm³).",
+      "La galena es gris y con exfoliación cúbica perfecta; la altaíta es más blanca y rara.",
+      "Hidrotermal: en vetas con oro, plata y otros telururos.",
+      "Mena menor de teluro; se cita en los montes Altái (Siberia), Colorado y México."
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "braquiopodos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/braquiopodos-1.webp"
+    ],
+    "nombre": "Braquiópodos",
+    "alternativas": [
+      "Brachiopoda",
+      "Braquiópodo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concha fósil de dos valvas desiguales y simetría bilateral, con costillas radiales.",
+      "Animal marino filtrador, fijo al fondo; muy abundante en rocas del Paleozoico."
+    ],
+    "info": [
+      "Filo Brachiopoda: animales marinos con concha de dos valvas.",
+      "Del Cámbrico a la actualidad; su auge fue el Paleozoico.",
+      "Valvas desiguales, simetría bilateral y a menudo un pico con foramen y costillas radiales.",
+      "Los bivalvos tienen valvas iguales y su plano de simetría es el de unión de las valvas.",
+      "Bentónicos y filtradores, fijos al sustrato por un pedúnculo.",
+      "Muy usados como fósiles guía y para reconstruir ambientes marinos antiguos."
+    ]
+  },
+  {
+    "id": "bivalvos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/bivalvos-1.webp"
+    ],
+    "nombre": "Bivalvos",
+    "alternativas": [
+      "Bivalvia",
+      "Lamelibranquios"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concha fósil de dos valvas iguales unidas por una charnela con dientes.",
+      "Molusco filtrador que vive enterrado en la arena o fijo a las rocas."
+    ],
+    "info": [
+      "Moluscos bivalvos (clase Bivalvia).",
+      "Del Cámbrico a la actualidad; muy comunes en rocas mesozoicas y cenozoicas.",
+      "Dos valvas iguales con charnela dentada, impresiones musculares y a veces costillas o estrías.",
+      "En los braquiópodos las valvas son desiguales y hay pico; aquí son simétricas y sin pico.",
+      "Filtradores, enterrados en el sedimento o fijos con el biso.",
+      "Fósiles de ambiente muy útiles; los rudistas y ostreidos datan calizas del Cretácico."
+    ]
+  },
+  {
+    "id": "equinodermos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/equinodermos-1.webp",
+      "img/equinodermos-2.webp"
+    ],
+    "nombre": "Equinodermos",
+    "alternativas": [
+      "Echinodermata",
+      "Equinodermo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil de placas calcáreas con simetría de cinco radios; a veces un tallo articulado.",
+      "Animal marino del grupo de las estrellas y erizos; sus restos forman calizas."
+    ],
+    "info": [
+      "Filo Echinodermata: estrellas, erizos, crinoideos y grupos afines.",
+      "Del Cámbrico a la actualidad.",
+      "Esqueleto de placas calcáreas con simetría pentarradial; los crinoideos dejan tallos de columnas.",
+      "Los corales tienen tabiques radiales; las placas de los equinodermos son porosas y con cinco radios.",
+      "Marinos y bentónicos; muchos son filtradores o ramoneadores.",
+      "Sus restos acumulados forman calizas de crinoideos, frecuentes en el Paleozoico."
+    ]
+  }
+]

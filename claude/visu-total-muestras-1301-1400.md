@@ -211,3 +211,42 @@ ambiente y modo `recorte` (conservan el fondo natural, no se recorta el sujeto).
   especie equivocada (*Petrosedum rupestre* en vez de *Sedum reflexum*, por eso esa fila no entra).
 - Las fotos están a ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
   `python3 herramientas/validar_lote.py 1301-1400` no marca ninguna de estas 18 muestras.
+
+## Lote 14 · Geología, espacio y fósiles (tarjeta t_5b2c9672, deepseek)
+
+- **10 muestras y 17 fotos** en `lotes/1301-1400/`, todas prioridad C salvo `esfena` (B):
+  - Minerales (`Minerales.json`): `epsomita`, `esfena`, `altaita` (2 fotos cada una).
+  - Rocas (`Rocas.json`): `turba` (1 foto), `corte-petrografico` (2 fotos).
+  - Fósiles (`Fosiles.json`): `braquiopodos` (1 foto), `bivalvos` (1 foto), `equinodermos` (2 fotos).
+  - Estructuras y relieve (`Estructuras.json`): `falla-transcurrente` (2 fotos).
+  - Espacio (`Espacio.json`): `nebulosa-helice` (2 fotos).
+- **Recuperadas de `lotes/pendientes-foto/`**: `epsomita` (Minerales), `turba` (Rocas),
+  `falla-transcurrente` (Estructuras) y `nebulosa-helice` (Espacio); conservan su ficha y pistas y solo
+  se les han añadido fotos.
+- **La lista B/C estaba prácticamente agotada** en estos grupos y casi todas las filas libres eran
+  duplicados por sinónimo ya publicados: `distena` = Cianita, `molybdenita` = Molibdenita,
+  `rosa del desierto` y `quiastolita` = variedades ya publicadas, `dolerita` = Diabasa,
+  `didymograptus` = *Didymograptus murchisoni*, `annularia` = *Annularia stellata*,
+  `rhynchonella`, `turritella fósil`, `arqueociatos`, `blastoideos`, `abanico aluvial` = Abanico
+  aluvial, `pliegue sinclinal` = Sinclinal, `deslizamiento` = Deslizamiento de ladera, `asbesto` =
+  Amianto, `blenda` = Esfalerita, `marcasita cresta de gallo` = Marcasita, `peridotita/dunita`,
+  `espato de islandia`... Las filas `rocas-complementaria-1..35` no tienen nombre y no se pueden usar.
+- **Espacio**: solo quedaba libre `nebulosa-helice`; las demás filas libres (`eris`, `haumea`,
+  `makemake`, `cinturon-kuiper`, `nube-oort`, `sol-sistema`) solo tienen ilustraciones o mapas, no
+  fotos reales.
+- **Quedan pendientes** en `lotes/pendientes-foto/` con su ficha y pistas: `klippe` (no hay ninguna
+  foto limpia de un klippe real: los resultados de «klippe» son monedas con ese nombre y paisajes) y
+  `asteroideos` (las fotos de Commons son estrellas rotas o placas de crinoideos donde no se reconoce
+  la estrella).
+- **Fotos descartadas** (borradas, no pasaron a `img/dudosas/`): `Epsomita 02` recortada a 184 px
+  por el quitafondos; `Molybdenite (GeoDIL 1061)` con flecos azules del fondo; titanita sobre ortosa
+  con restos flotantes; ejemplares de museo con etiqueta, regla o moneda; un montón de briquetas de
+  turba con una varilla; las dos estrellas de mar apenas visibles; un braquiópodo en lajas rotas y un
+  bivalvo en molde poco claro.
+- **Nota de infraestructura**: a mitad del lote Wikimedia empezó a responder **HTTP 429** a las
+  descargas (`upload.wikimedia.org` y `commons.wikimedia.org`, durante más de una hora). Se siguió
+  bajando por `en.wikipedia.org/wiki/Special:FilePath/...` con esperas largas; por eso el lote es más
+  corto de lo previsto. Las muestras que faltan no se han inventado: o son duplicados de la lista o se
+  quedan en `pendientes-foto` con su motivo.
+- Todas las fotos van a ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
+  `python3 herramientas/validar_lote.py 1301-1400` da «RESULTADO: lote correcto».

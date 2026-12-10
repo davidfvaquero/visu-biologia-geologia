@@ -624,3 +624,9 @@ Nota: las filas B y C de **Hongos y líquenes** estaban agotadas (el grupo ya te
 publicadas frente a las 50 del encargo). Las cuatro de este lote se completaron con taxones C
 equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia sulcata*,
 *Geastrum triplex* y *Cladonia rangiferina*.
+
+## 9. Lote 14, geología y espacio (t_5b2c9672, deepseek) — 2026-12-10
+- **Resueltas y pasadas a `lotes/1301-1400/`**: `epsomita` (Minerales), `turba` (Rocas), `falla-transcurrente` (Estructuras) y `nebulosa-helice` (Espacio).
+- **Sigue pendiente `klippe`** (Estructuras): no hay ninguna foto limpia de un klippe real en Commons (los resultados de «klippe» son monedas con ese nombre, paisajes o rocas que no son klippes). Se queda con ficha y pistas.
+- **Se añade a pendientes `asteroideos`** (Fósiles): las fotos de Commons son estrellas de mar rotas o placas de crinoideos donde no se reconoce la estrella, o ejemplares de museo con etiqueta.
+- Wikimedia devolvió HTTP 429 a las descargas durante más de una hora a mitad del lote; se siguió bajando por `en.wikipedia.org/wiki/Special:FilePath` con esperas largas.

@@ -311,6 +311,18 @@
     "enlace": "https://www.inaturalist.org/observations/347280774",
     "url": "https://www.inaturalist.org/observations/347280774"
   },
+  "altaita-1": {
+    "autor": "Raimond Spekking",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Altaite._Las_Cruces,_New_Mexico,_USA-9185.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Altaite._Las_Cruces,_New_Mexico,_USA-9185.jpg"
+  },
+  "altaita-2": {
+    "autor": "HolDu",
+    "licencia": "CC BY-SA 3.0 de",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Altaite_(OM1-298A).JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Altaite_(OM1-298A).JPG"
+  },
   "alytes-obstetricans-1": {
     "autor": "Christian Fischer",
     "licencia": "CC BY-SA 3.0",
@@ -1295,6 +1307,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg"
   },
+  "bivalvos-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossil_bivalve_(Upper_Ordovician;_Monroe,_Butler_County,_Ohio,_USA).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_bivalve_(Upper_Ordovician;_Monroe,_Butler_County,_Ohio,_USA).jpg"
+  },
   "blastoideos-1": {
     "autor": "Diego Delso",
     "licencia": "CC BY-SA 4.0",
@@ -1510,6 +1528,12 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/417656824",
     "url": "https://www.inaturalist.org/observations/417656824"
+  },
+  "braquiopodos-1": {
+    "autor": "Rynoceras",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossil_Brachiopod_(Strophomena_filitexta).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_Brachiopod_(Strophomena_filitexta).jpg"
   },
   "brecha-tectonica-1": {
     "autor": "Piotr Sosnowski",
@@ -3116,6 +3140,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cerebellum_silver_stain.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cerebellum_silver_stain.jpg"
   },
+  "corte-petrografico-1": {
+    "autor": "Cheryl Cameron",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Rock_thin_section_andesite.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Rock_thin_section_andesite.jpg"
+  },
+  "corte-petrografico-2": {
+    "autor": "kallerna",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Thin_section_scan_crossed_polarizers_Siilinjärvi_R636-105.90_edit.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Thin_section_scan_crossed_polarizers_Siilinjärvi_R636-105.90_edit.jpg"
+  },
   "corteza-cerebelosa": {
     "autor": "Polina DTsareva",
     "licencia": "CC BY 4.0",
@@ -4024,6 +4060,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Epsomita_02.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Epsomita_02.jpg"
   },
+  "equinodermos-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Onychocrinus_exculptus_fossil_crinoid_(Edwardsville_Formation,_Lower_Mississippian;_Crawfordsville_area,_Montgomery_County,_Indiana,_USA)_(17204172290).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Onychocrinus_exculptus_fossil_crinoid_(Edwardsville_Formation,_Lower_Mississippian;_Crawfordsville_area,_Montgomery_County,_Indiana,_USA)_(17204172290).jpg"
+  },
+  "equinodermos-2": {
+    "autor": "Andy Dingley",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pentacrinites_crinoid_fossil_stem.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pentacrinites_crinoid_fossil_stem.jpg"
+  },
   "equinoideos-1": {
     "autor": "Natural history museum of Neuchâtel",
     "licencia": "CC BY-SA 4.0",
@@ -4269,6 +4317,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Titanite-sphene.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Titanite-sphene.jpg"
+  },
+  "esfena-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Titanite-rom08d.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Titanite-rom08d.jpg"
   },
   "espato-de-islandia-2": {
     "autor": "Parent Géry",
@@ -11450,6 +11504,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm_low_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Seminiferous_tubule_and_sperm_low_mag.jpg"
+  },
+  "turba-1": {
+    "autor": "Claire Pegrum",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Peat_blocks_drying_below_Crògearraidh_Beag,_North_Uist_-_geograph.org.uk_-_8090417.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Peat_blocks_drying_below_Crògearraidh_Beag,_North_Uist_-_geograph.org.uk_-_8090417.jpg"
   },
   "turbidita-2": {
     "autor": "Eurico Zimbres",

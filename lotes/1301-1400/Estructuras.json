@@ -1,0 +1,30 @@
+[
+  {
+    "id": "falla-transcurrente",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/falla-transcurrente-1.webp",
+      "img/falla-transcurrente-2.webp"
+    ],
+    "nombre": "Falla transcurrente",
+    "alternativas": [
+      "Falla de desgarre",
+      "Falla de rumbo",
+      "Falla direccional"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Los estratos aparecen cortados y desplazados de lado, sin que un bloque suba o baje apenas.",
+      "El movimiento es horizontal y paralelo al plano, por esfuerzos de cizalla; produce terremotos."
+    ],
+    "info": [
+      "Falla de rumbo, también llamada direccional o de desgarre.",
+      "Se forma cuando dos bloques se desplazan horizontalmente por esfuerzos de cizalla.",
+      "Plano vertical o casi vertical y desplazamiento horizontal: los estratos y los cauces quedan cortados y desplazados.",
+      "En la falla normal un bloque cae y en la inversa sube; en la transcurrente casi solo hay movimiento horizontal.",
+      "Fallas de Alhama de Murcia y del Bajo Segura, en la Cordillera Bética.",
+      "Genera terremotos y cuencas de pull-apart; la de San Andrés es el ejemplo mundial."
+    ]
+  }
+]
