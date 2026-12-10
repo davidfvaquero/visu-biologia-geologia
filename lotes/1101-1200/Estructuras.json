@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cono-de-deyeccion",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/cono-de-deyeccion-1.webp", "img/cono-de-deyeccion-2.webp"],
+    "nombre": "Cono de deyección",
+    "alternativas": ["Cono de deyeccion", "Cono aluvial"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Depósito en forma de abanico al pie de una montaña, donde el torrente pierde fuerza.",
+      "Los cantos gruesos quedan arriba y los finos abajo; es zona de riesgo de avenidas."
+    ],
+    "info": [
+      "Forma de modelado fluvial: un depósito de aluviones en abanico.",
+      "Un torrente pierde pendiente al salir del valle y suelta su carga de sedimentos al pie del monte.",
+      "Silueta en abanico o cono, con pendiente suave (1-10°), cantos gruesos arriba y finos abajo.",
+      "El abanico aluvial es la forma grande y coalescente; la terraza fluvial es un escalón junto al río.",
+      "Conos del valle de Benasque (Huesca) y de las sierras Béticas; el camping de Biescas estaba en uno.",
+      "Zona de riesgo de avenidas; además recarga acuíferos y aporta áridos."
+    ]
+  },
+  {
+    "id": "terraza-fluvial",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/terraza-fluvial-1.webp"],
+    "nombre": "Terraza fluvial",
+    "alternativas": ["Terraza aluvial", "Terrazas fluviales"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Escalones planos de sedimento a distinta altura sobre el cauce actual de un río.",
+      "El río depositó aluviones y después se encajó; los restos antiguos quedan colgados."
+    ],
+    "info": [
+      "Forma fluvial de acumulación y encajamiento.",
+      "El río deposita gravas y arenas en épocas de relleno y luego se encaja al bajar el nivel de base.",
+      "Superficies llanas y alargadas, paralelas al cauce, con escarpes entre niveles.",
+      "La llanura de inundación es la más baja y sigue activa; las terrazas son restos abandonados.",
+      "En España: terrazas del Duero, del Ebro y del Tajo, con yacimientos paleolíticos.",
+      "Datan la evolución del relieve y guardan yacimientos arqueológicos."
+    ]
+  },
+  {
+    "id": "seccion-estalactita",
+    "tipo": "estructura-geologica",
+    "imagenes": ["img/seccion-estalactita-1.webp", "img/seccion-estalactita-2.webp"],
+    "nombre": "Sección de estalactita",
+    "alternativas": ["Seccion estalactita", "Corte de estalactita", "Estalactita en sección"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Al cortarla se ven anillos de colores concéntricos, como los de un tronco.",
+      "Cada anillo es una capa de carbonato que se depositó gota a gota en el techo de una cueva."
+    ],
+    "info": [
+      "Espeleotema: una concreción de carbonato que cuelga del techo de una cavidad.",
+      "El agua que gotea lleva carbonato disuelto y lo precipita al perder dióxido de carbono.",
+      "En el corte se ven capas concéntricas claras y oscuras, paralelas al eje de crecimiento.",
+      "La estalagmita crece desde el suelo hacia arriba; la columna, cuando ambas se juntan.",
+      "Cuevas calcáreas de Cantabria, Asturias, Mallorca y Andalucía.",
+      "Los anillos guardan un registro del clima y de la vegetación de miles de años."
+    ]
+  }
+]

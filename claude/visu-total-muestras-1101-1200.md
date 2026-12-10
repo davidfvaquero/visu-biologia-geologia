@@ -242,3 +242,53 @@ Por eso el lote queda corto y se prefiere eso a fotos dudosas.
   `lotes/pendientes-foto/` con su motivo.
 - **Fotos**: 17 WebP (700-800 px, ≤90 KB), todas CC0/CC BY/CC BY-SA de iNaturalist y Wikimedia Commons. Ninguna
   a `img/dudosas/`: los descartes eran claramente malos (manos, reglas, marcas de agua, animales muertos).
+
+
+## Geología, espacio y fósiles — tarjeta t_d2c7c520 (2026-12-10)
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras 6, Espacio 5 (~27).
+**Resultado: 20 muestras y 36 fotos.**
+
+Se recuperó primero `lotes/pendientes-foto/`: entran `clorita`, `pirargirita`, `enargita` (Minerales),
+`esquisto-verde` (antes `greenschist`), `caliza-oolitica` y `tonalita` (Rocas), `ceratites`, `blastoideos`,
+`oncolitos` y `equinoideos` (Fósiles), `cono-de-deyeccion` y `terraza-fluvial` (Estructuras). Después se
+completaron filas B/C de la lista: `calaverita`, `petzita` y `hessita` (Minerales), `esquisto` y `lamproita`
+(Rocas) y `seccion-estalactita` (Estructuras), y en Espacio `cinturon-asteroides` y `cinturon-de-kuiper`.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| clorita | mineral | Clorita | C | Minerales | 2 |
+| pirargirita | mineral | Pirargirita | C | Minerales | 2 |
+| enargita | mineral | Enargita | C | Minerales | 2 |
+| calaverita | mineral | Calaverita | C | Minerales | 2 |
+| petzita | mineral | Petzita | C | Minerales | 2 |
+| hessita | mineral | Hessita | C | Minerales | 2 |
+| esquisto-verde | roca | Esquisto verde | C | Rocas | 2 |
+| esquisto | roca | Esquisto | B | Rocas | 2 |
+| caliza-oolitica | roca | Caliza oolítica | C | Rocas | 2 |
+| tonalita | roca | Tonalita | C | Rocas | 2 |
+| lamproita | roca | Lamproita | C | Rocas | 2 |
+| ceratites | fosil | Ceratites | C | Fósiles | 2 |
+| blastoideos | fosil | Blastoideos | C | Fósiles | 1 |
+| oncolitos | fosil | Oncolitos | C | Fósiles | 2 |
+| equinoideos | fosil | Equinoideos | C | Fósiles | 1 |
+| cono-de-deyeccion | estructura-geologica | Cono de deyección | C | Estructuras y relieve | 2 |
+| terraza-fluvial | estructura-geologica | Terraza fluvial | C | Estructuras y relieve | 1 |
+| seccion-estalactita | estructura-geologica | Sección de estalactita | B | Estructuras y relieve | 2 |
+| cinturon-asteroides | espacio | Cinturón de asteroides | C | Espacio | 1 |
+| cinturon-de-kuiper | espacio | Cinturón de Kuiper | C | Espacio | 2 |
+
+- **Duplicados descartados antes de escribir**: `dunita`, `filon-de-cuarzo` y `falla-normal` ya estaban en
+  `deck.js` con su propio id (la lista los traía con el nombre escrito de otra forma), así que no se repiten.
+- **Fotos del cinturón de asteroides y del cinturón de Kuiper**: se usan imágenes reales de cuerpos de esas
+  regiones (asteroide 951 Gaspra, foto de Galileo 1991; Arrokoth, foto de New Horizons 2019), no recreaciones.
+- **No entran por falta de foto limpia y segura**: `turba` (solo paisajes de turberas y bloques con personas),
+  `anfibolita` (lámina con escala o afloramientos), `klippe` (solo fotos de bosque donde no se ve la estructura),
+  `falla-transcurrente` (las únicas fotos llevan escala impresa o personas) y, en Espacio, `eris`, `haumea` y
+  `makemake` (no hay imagen resuelta del objeto, solo recreaciones artísticas), `nube-oort` (solo ilustraciones)
+  y `sol-sistema` (esquema).
+- Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA, dominio público y NASA/JPL para Espacio), depuradas con
+  `herramientas/depurar_foto.py`; minerales, rocas y fósiles en modo `sin_fondo` (especímenes recortados) y las
+  formas del relieve y del espacio en modo `recorte`. ~700-800 px de lado mayor y ≤90 KB.
+- Ninguna foto a `img/dudosas/`: los descartes eran claramente malos (regla o etiqueta de museo, manos,
+  recortes defectuosos, collages o mapas).

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cinturon-asteroides",
+    "tipo": "espacio",
+    "imagenes": ["img/cinturon-asteroides-1.webp"],
+    "nombre": "Cinturón de asteroides",
+    "alternativas": ["Cinturon de asteroides", "Cinturón principal", "Cinturón de asteroides principal"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Región del sistema solar, entre dos planetas, donde giran miles de rocas irregulares.",
+      "Sus cuerpos son rocosos y secos; ninguno llegó a formar un planeta entero."
+    ],
+    "info": [
+      "Región del sistema solar formada por cuerpos rocosos menores, los asteroides.",
+      "Entre las órbitas de Marte y Júpiter, a 2,2-3,2 unidades astronómicas del Sol.",
+      "En la imagen, el asteroide 951 Gaspra fotografiado por la sonda Galileo en 1991: forma irregular y llena de cráteres.",
+      "El cinturón de Kuiper está más lejos, más allá de Neptuno, y sus cuerpos son de hielo, no de roca.",
+      "Restos de la nebulosa solar que no se unieron en un planeta por la influencia gravitatoria de Júpiter.",
+      "Su masa total es menor que la de la Luna; el mayor cuerpo es Ceres, con unos 940 km de diámetro."
+    ]
+  },
+  {
+    "id": "cinturon-de-kuiper",
+    "tipo": "espacio",
+    "imagenes": ["img/cinturon-de-kuiper-1.webp", "img/cinturon-de-kuiper-2.webp"],
+    "nombre": "Cinturón de Kuiper",
+    "alternativas": ["Cinturon de Kuiper", "Cinturón de Edgeworth-Kuiper"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Anillo de cuerpos helados que gira más allá del último planeta grande.",
+      "De aquí vienen muchos cometas de periodo corto; Plutón es su miembro más famoso."
+    ],
+    "info": [
+      "Región del sistema solar exterior poblada por cuerpos helados y planetas enanos.",
+      "A unas 30-50 unidades astronómicas del Sol, más allá de la órbita de Neptuno.",
+      "En las imágenes, Arrokoth (2014 MU69), un cuerpo doble de unos 36 km fotografiado de cerca por New Horizons en 2019.",
+      "El cinturón de asteroides es rocoso y está entre Marte y Júpiter; este es helado y mucho más lejano.",
+      "Restos de la nebulosa solar que quedaron en órbita tras la formación de los planetas gigantes.",
+      "De él proceden los cometas de periodo corto; se conocen miles de objetos y Plutón forma parte de él."
+    ]
+  }
+]

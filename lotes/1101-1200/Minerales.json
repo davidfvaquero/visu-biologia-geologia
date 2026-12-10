@@ -1,0 +1,128 @@
+[
+  {
+    "id": "clorita",
+    "tipo": "mineral",
+    "imagenes": ["img/clorita-1.webp", "img/clorita-2.webp"],
+    "nombre": "Clorita",
+    "alternativas": ["Cloritas", "Grupo de la clorita", "Clinochlore"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Láminas verdosas, flexibles y mates que se separan como las hojas de un libro.",
+      "Mineral típico de rocas metamórficas de bajo grado y de la alteración de minerales oscuros."
+    ],
+    "info": [
+      "Filosilicato (clase silicatos); grupo de las cloritas, de fórmula general (Mg,Fe,Al)₆(Si,Al)₄O₁₀(OH)₈.",
+      "Monoclínica; cristales laminares, escamosos o en agregados finos, poco brillantes.",
+      "Verde en distintas tonalidades, exfoliación perfecta en láminas flexibles, dureza 2-2,5 y tacto untuoso.",
+      "La biotita es más oscura y rígida, y la moscovita clara y brillante; las láminas de clorita son verdosas y flexibles.",
+      "Metamórfica o de alteración: se forma al transformarse augita, biotita u hornblenda en condiciones de bajo grado.",
+      "No es mena; es el mineral que da el color y el brillo sedoso a los esquistos verdes y a muchas rocas alteradas."
+    ]
+  },
+  {
+    "id": "pirargirita",
+    "tipo": "mineral",
+    "imagenes": ["img/pirargirita-1.webp", "img/pirargirita-2.webp"],
+    "nombre": "Pirargirita",
+    "alternativas": ["Plata roja", "Pirargiritas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales rojo oscuro y translúcidos, con raya roja, que se oscurecen con la luz.",
+      "Sulfosal de antimonio que cristaliza en filones a baja temperatura, junto a otros sulfuros."
+    ],
+    "info": [
+      "Sulfosal (clase sulfuros), fórmula Ag₃SbS₃; es el análogo con antimonio de la proustita.",
+      "Trigonal; cristales bien formados, prismáticos o romboédricos, y masas cristalinas.",
+      "Rojo oscuro a gris rojizo, brillo adamantino y algo translúcido; raya roja púrpura; dureza 2,5.",
+      "La proustita es igual pero con arsénico y color más escarlata; la acantita es gris y más blanda.",
+      "Cristaliza a baja temperatura en filones de plata, con galena, pirita y acantita.",
+      "Mena secundaria de plata; minas históricas de México, del Harz alemán y de los Andes."
+    ]
+  },
+  {
+    "id": "enargita",
+    "tipo": "mineral",
+    "imagenes": ["img/enargita-1.webp", "img/enargita-2.webp"],
+    "nombre": "Enargita",
+    "alternativas": ["Enantita"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales alargados o masas negras de brillo metálico, con raya negra y pátina oscura.",
+      "Lleva arsénico además de cobre y azufre; aparece en vetas hidrotermales junto a otros sulfuros."
+    ],
+    "info": [
+      "Sulfuro (sulfosal), fórmula Cu₃AsS₄; es el extremo con arsénico de la serie enargita-famatinita.",
+      "Ortorrómbica; cristales alargados y estriados o masas granudas negras.",
+      "Blanco plateado con pátina negra, brillo metálico, raya negra; dureza 3 y densidad 4,4-4,5.",
+      "La tetraedrita y la tenantita son muy parecidas pero llevan antimonio; la luzonita es su polimorfo tetragonal.",
+      "Secundaria, en vetas hidrotermales de temperatura media con calcopirita, pirita y covellina.",
+      "Mena de cobre (unos 48 % de Cu) y de arsénico; clásica de Perú y de los yacimientos andinos."
+    ]
+  },
+  {
+    "id": "calaverita",
+    "tipo": "mineral",
+    "imagenes": ["img/calaverita-1.webp", "img/calaverita-2.webp"],
+    "nombre": "Calaverita",
+    "alternativas": ["Calaveritas", "Oro telúrico"],
+    "prioridad": "A",
+    "comunidades": [],
+    "pistas": [
+      "Cristales amarillentos de brillo metálico, con rayas finas y aspecto de oro pálido.",
+      "Teluro de oro; aparece en vetas de baja temperatura junto a otros telururos."
+    ],
+    "info": [
+      "Telururo (clase sulfuros), fórmula AuTe₂; el teluro de oro más común.",
+      "Monoclínica; cristales prismáticos y estriados o masas granudas.",
+      "De blanco amarillento a bronce claro, brillo metálico, dureza 2,5-3; raya gris verdosa.",
+      "La silvanita lleva también plata y la petzita es Ag₃AuTe₂; la calaverita es sobre todo oro y teluro.",
+      "Vetas hidrotermales de baja temperatura, en zonas volcánicas, con cuarzo y oro libre.",
+      "Mena de oro y teluro; clásica de Cripple Creek (Colorado), Kalgoorlie (Australia) y Rumania."
+    ]
+  },
+  {
+    "id": "petzita",
+    "tipo": "mineral",
+    "imagenes": ["img/petzita-1.webp", "img/petzita-2.webp"],
+    "nombre": "Petzita",
+    "alternativas": ["Petzitas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Granos gris acero, de brillo metálico, incrustados en roca oscura junto a otros minerales.",
+      "Telururo de plata y oro que acompaña al oro en vetas hidrotermales."
+    ],
+    "info": [
+      "Telururo (clase sulfuros), fórmula Ag₃AuTe₂: teluro de plata y oro.",
+      "Cúbica; masas granudas o cristales escasos y pequeños.",
+      "Gris acero a gris hierro, brillo metálico, dureza 2,5-3; no tiene exfoliación.",
+      "La silvanita también es teluro de plata y oro pero cristaliza en otro sistema; la hessita no lleva oro.",
+      "Vetas hidrotermales de baja temperatura con oro, silvanita y calaverita.",
+      "Mena menor de oro y plata; se cita en Kalgoorlie, Cripple Creek y en yacimientos de Rumania."
+    ]
+  },
+  {
+    "id": "hessita",
+    "tipo": "mineral",
+    "imagenes": ["img/hessita-1.webp", "img/hessita-2.webp"],
+    "nombre": "Hessita",
+    "alternativas": ["Hessitas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Masas de gris plomo, algo deformables, en cavidades con cuarzo.",
+      "Telururo de plata, fácil de confundir con galena por su brillo metálico."
+    ],
+    "info": [
+      "Telururo (clase sulfuros), fórmula Ag₂Te: teluro de plata.",
+      "Monoclínica; cristales pseudocúbicos, rara vez visibles, y masas granudas.",
+      "Gris plomo a gris oscuro, brillo metálico, dureza 2-3; raya gris.",
+      "La galena lleva azufre y es más dura; la petzita contiene además oro.",
+      "Vetas hidrotermales de plata de temperatura baja a media, con oro y sulfuros.",
+      "Mena de plata y de teluro; yacimientos de Colorado, Rumania y Australia."
+    ]
+  }
+]

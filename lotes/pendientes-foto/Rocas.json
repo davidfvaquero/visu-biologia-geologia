@@ -1,53 +1,5 @@
 [
   {
-    "id": "greenschist",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "imagenes": [],
-    "nombre": "Esquisto verde",
-    "alternativas": [
-      "Greenschist"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "grupo": "metamorfica",
-    "pistas": [
-      "Roca foliada que se parte en lajas finas, con brillo sedoso y tonos entre gris y oliva.",
-      "Se forma por metamorfismo de bajo grado de basaltos y lutitas."
-    ],
-    "info": [
-      "Metamórfica de bajo grado, de la facies de los esquistos verdes.",
-      "Clorita, epidota, albita, actinolita y cuarzo en una matriz fina.",
-      "Textura esquistosa y foliada; color verde por la clorita; se divide en placas.",
-      "El esquisto azul tiene glaucofana y se forma a alta presión y baja temperatura.",
-      "Metamorfismo regional de grado bajo sobre basaltos, tobas y lutitas.",
-      "Roca sin uso industrial relevante; aflora en los núcleos hercínicos de Galicia y Sierra Morena."
-    ]
-  },
-  {
-    "id": "tonalita",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "imagenes": [],
-    "nombre": "Tonalita",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "grupo": "ignea",
-    "pistas": [
-      "Roca plutónica clara con cuarzo, feldespatos y mica negra en grano visible.",
-      "Se enfría lentamente en profundidad, formando batolitos de grano medio."
-    ],
-    "info": [
-      "Ígnea intrusiva (plutónica), composición intermedia-felática.",
-      "Cuarzo, feldespato potásico y sódico, plagioclasa y biotita.",
-      "Textura fanerítica, grano medio, clara de color.",
-      "Enfriamiento lento de magma en profundidad (cúpulas y batolitos).",
-      "Más cuarzo que la diorita; el granito tiene aún más feldespato potásico.",
-      "Piedra de construcción; batolitos de California y de zonas de España."
-    ]
-  },
-  {
     "id": "turba",
     "tipo": "roca",
     "imagenes": [],
@@ -69,31 +21,6 @@
       "Se forma en turberas y pantanos, donde el agua estancada impide la oxidación y frena la descomposición.",
       "El lignito y la hulla están más carbonizados; en la turba aún se ven los restos de plantas.",
       "Combustible pobre (se seca y se prensa) y sustrato de jardinería; turberas de Galicia, Asturias y Pirineos."
-    ]
-  },
-  {
-    "id": "caliza-oolitica",
-    "tipo": "roca",
-    "imagenes": [],
-    "nombre": "Caliza oolítica",
-    "alternativas": [
-      "Caliza oolitica",
-      "Oolita"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "grupo": "sedimentaria",
-    "pistas": [
-      "Roca carbonatada hecha de esferillas de un par de milímetros, como huevas de pescado.",
-      "Se genera en mares cálidos y agitados, donde el carbonato recubre granos al rodar."
-    ],
-    "info": [
-      "Roca sedimentaria carbonatada (caliza) formada por oolitos.",
-      "Oolitos de calcita en capas concéntricas, con cemento carbonatado y algunos restos de conchas.",
-      "Grano grueso de esferas milimétricas (0,5-2 mm); tacto áspero y aspecto de «huevas».",
-      "Precipitación de carbonato en aguas cálidas, someras y agitadas: los oolitos ruedan y se recubren de capas.",
-      "La caliza fosilífera muestra conchas y fósiles; la oolítica son granos esféricos sin fósiles visibles.",
-      "Piedra de sillería y cemento; calizas oolíticas jurásicas de la Cordillera Ibérica y de la Bética."
     ]
   }
 ]

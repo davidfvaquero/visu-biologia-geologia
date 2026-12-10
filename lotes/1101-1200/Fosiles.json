@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ceratites",
+    "tipo": "fosil",
+    "imagenes": ["img/ceratites-1.webp", "img/ceratites-2.webp"],
+    "nombre": "Ceratites",
+    "alternativas": ["Ceratites sp.", "Ceratites nodosus"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concha enrollada con costillas marcadas y tubérculos en la parte exterior.",
+      "Cefalópodo del Triásico con suturas simples y redondeadas, abundante en calizas alemanas."
+    ],
+    "info": [
+      "Cefalópodo ammonoideo de la familia Ceratitidae.",
+      "Triásico medio (Ladiniense, hace unos 240 millones de años).",
+      "Concha evoluta y deprimida, con costillas radiales y tubérculos; sutura ceratítica, con sillas lisas y redondeadas y lóbulos dentados.",
+      "Los ammonites del Jurásico y del Cretácico tienen suturas mucho más complejas y dentadas.",
+      "Vivía en mares someros del Tetis, sobre plataformas carbonatadas.",
+      "Fósil guía del Triásico medio; muy citado en el Muschelkalk de Alemania."
+    ]
+  },
+  {
+    "id": "blastoideos",
+    "tipo": "fosil",
+    "imagenes": ["img/blastoideos-1.webp"],
+    "nombre": "Blastoideos",
+    "alternativas": ["Blastoidea", "Blastozoos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil en forma de capullo o botón calcáreo con cinco surcos y un tallo corto.",
+      "Equinodermo fijo al fondo marino en el Paleozoico, que filtraba el agua con sus «pétalos»."
+    ],
+    "info": [
+      "Equinodermos (subfilo Blastozoa, clase Blastoidea), hoy extinguidos.",
+      "Silúrico a Pérmico; máximo desarrollo en el Carbonífero.",
+      "Cáliz en forma de capullo o botón, con cinco ambulacros en «pétalos» y placas calcáreas.",
+      "Los crinoides tienen brazos libres y los blastoideos no: su cáliz es cerrado, como un capullo.",
+      "Vivían fijos al fondo por un tallo corto y filtraban alimento en aguas someras.",
+      "Fósiles guía del Paleozoico; abundantes en calizas carboníferas de Europa y Norteamérica."
+    ]
+  },
+  {
+    "id": "oncolitos",
+    "tipo": "fosil",
+    "imagenes": ["img/oncolitos-1.webp", "img/oncolitos-2.webp"],
+    "nombre": "Oncolitos",
+    "alternativas": ["Oncolito", "Caliza oncolítica"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Nódulos redondeados de capas concéntricas de carbonato, de unos centímetros.",
+      "Los construían tapetes de bacterias en aguas cálidas y someras, rodando sobre el fondo."
+    ],
+    "info": [
+      "Microbialitos: estructuras construidas por cianobacterias, no un organismo único.",
+      "Desde el Precámbrico hasta hoy; frecuentes en el Cámbrico y en el Devónico.",
+      "Masas esféricas u ovoides de capas concéntricas de carbonato, de 2-3 cm, sin base fija al sustrato.",
+      "Los estromatolitos crecen fijos y forman láminas; los oolitos se hacen sin microbios.",
+      "Se forman en aguas cálidas y carbonatadas, marinas o continentales, al rodar sobre un tapete microbiano.",
+      "Indican aguas someras y cálidas; hay calizas oncolíticas del Devónico y del Mioceno continental."
+    ]
+  },
+  {
+    "id": "equinoideos",
+    "tipo": "fosil",
+    "imagenes": ["img/equinoideos-1.webp"],
+    "nombre": "Equinoideos",
+    "alternativas": ["Erizos de mar fósiles", "Echinoidea"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Caparazón globoso y simétrico, con cinco bandas de poros y un dibujo en estrella en el polo.",
+      "Erizo de mar fosilizado: se ve la testa calcárea y a veces espinas sueltas alrededor."
+    ],
+    "info": [
+      "Equinodermos de la clase Echinoidea (erizos de mar).",
+      "Del Paleozoico a la actualidad; muy abundantes en calizas del Jurásico y del Cretácico.",
+      "Testa globosa o acorazonada, con simetría pentarradial, poros ambulacrales y tubérculos.",
+      "Los crinoides tienen brazos y tallo; los erizos, testa cerrada con espinas.",
+      "Bentónicos: unos pastan algas y otros son detritívoros enterrados en la arena.",
+      "Fósiles guía y productores de sílex; la calcita de sus caparazones rellena calizas."
+    ]
+  }
+]

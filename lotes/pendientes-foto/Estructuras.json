@@ -1,31 +1,5 @@
 [
   {
-    "id": "presa-de",
-    "tipo": "estructura-geologica",
-    "categoria": "Estructuras y relieve",
-    "imagenes": [],
-    "nombre": "Presa de castor",
-    "alternativas": [
-      "presa de castor canadensis"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Dique de ramas y lodo que el roedor construye para embalsar un arroyo.",
-      "Charca aguas arriba del dique con ramas atravesando el curso de agua."
-    ],
-    "info": [
-      "Forma del relieve zoogénico: dique de ramas y lodo sobre un arroyo.",
-      "El castor acumula ramas y barro para embalsar el agua y proteger su madriguera.",
-      "Dique transversal vegetal e irregular con charca de agua estancada arriba.",
-      "Una presa humana es de hormigón o tierra compactada, no de ramas sueltas.",
-      "Cursos fluviales del norte de la Península (castor europeo reintroducido).",
-      "Crea humedales, retiene sedimentos y modifica el drenaje fluvial."
-    ]
-  },
-  {
     "id": "falla-transcurrente",
     "tipo": "estructura-geologica",
     "imagenes": [],
@@ -72,30 +46,6 @@
       "La ventana tectónica es lo contrario: un agujero en el manto por el que aflora lo que hay debajo.",
       "Picacho de la Sierra de Cabra, en las Sierras Subbéticas (Córdoba).",
       "Demuestra el transporte horizontal de grandes masas de roca en los orógenos."
-    ]
-  },
-  {
-    "id": "cono-de-deyeccion",
-    "tipo": "estructura-geologica",
-    "imagenes": [],
-    "nombre": "Cono de deyección",
-    "alternativas": [
-      "Abanico aluvial",
-      "Cono aluvial"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Depósito en forma de abanico al pie de una montaña, donde el torrente pierde fuerza.",
-      "Los cantos gruesos quedan arriba y los finos abajo; es zona de riesgo de avenidas."
-    ],
-    "info": [
-      "Forma de modelado fluvial: un depósito de aluviones en abanico.",
-      "Un torrente pierde pendiente al salir del valle y suelta su carga de sedimentos al pie del monte.",
-      "Silueta en abanico o cono, con pendiente suave (1-10°), cantos gruesos arriba y finos abajo.",
-      "El abanico aluvial es la forma grande y coalescente; la terraza fluvial es un escalón junto al río.",
-      "Conos del valle de Benasque (Huesca) y de las sierras Béticas; el camping de Biescas estaba en uno.",
-      "Zona de riesgo de avenidas; además recarga acuíferos y aporta áridos."
     ]
   }
 ]

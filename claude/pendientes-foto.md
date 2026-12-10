@@ -438,3 +438,19 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   Queda con su ficha y pistas en `lotes/pendientes-foto/Peces.json`.
 - `Anfibios.json`, `Reptiles.json`, `Aves.json` y `Mamiferos.json` estaban vacíos: no había nada que recuperar.
 
+
+
+## Lote 12 · Geología, espacio y fósiles (t_d2c7c520)
+
+- **Resueltas y publicadas** en `lotes/1101-1200/`: `clorita`, `pirargirita`, `enargita`, `esquisto verde`
+  (id `esquisto-verde`), `caliza-oolitica`, `tonalita`, `ceratites`, `blastoideos`, `oncolitos`,
+  `equinoideos`, `cono-de-deyeccion` y `terraza-fluvial`. Salen de `lotes/pendientes-foto/`.
+- **Siguen pendientes** (con ficha y pistas, sin foto limpia y segura):
+  - `turba` (Rocas): solo paisajes de turberas, bloques con personas o maquinaria.
+  - `falla-transcurrente` (Estructuras): las fotos de fallas de rumbo llevan escala impresa, personas o son
+    diagramas.
+  - `klippe` (Estructuras): solo fotos de bosque donde no se distingue el afloramiento aislado.
+- **Fuera de pendientes por duplicado**: `presa-de` y `playa`, ya publicadas como `presa-castor` y `playa`;
+  `silvana`, que ya está publicada como `silvanita`.
+- **Wikimedia Commons** siguió dando 429 intermitentes en la API y en `upload.wikimedia.org`; las fotos se
+  bajaron al final por `commons.wikimedia.org/wiki/Special:FilePath` y por la miniatura de 1280 px.
