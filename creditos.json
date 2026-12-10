@@ -2902,6 +2902,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41006485014).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Columnar_Epithelium_(41006485014).jpg"
   },
+  "epitelio-cubico": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914417240).jpg"
+  },
+  "epitelio-cubico-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914418360).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Epithelial_Tissues_Simple_Cuboidal_Epithelium_(39914418360).jpg"
+  },
   "epitelio-escamoso-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
     "licencia": "CC0",
@@ -4587,6 +4599,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Lemur_Catta_-_Anja_Reserve_-_Madagascar_MG_1611_(15286231925).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lemur_Catta_-_Anja_Reserve_-_Madagascar_MG_1611_(15286231925).jpg"
   },
+  "lenticela-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_(35083077774).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Mature_Lenticel_in_Sambucus_(35083077774).jpg"
+  },
+  "lenticela-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Second_Season_Lenticel_Development_in_Sambuscus_(36806134835).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Second_Season_Lenticel_Development_in_Sambuscus_(36806134835).jpg"
+  },
   "lepidolita-1": {
     "autor": "Zbynek Burival",
     "licencia": "CC BY-SA 4.0",
@@ -5626,6 +5650,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg"
+  },
+  "neurona": {
+    "autor": "Mikael Häggström",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Histology_of_thalamic_neuron.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Histology_of_thalamic_neuron.jpg"
+  },
+  "neurona-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850849912).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Nervous_Tissue_Spinal_Cord_Motor_Neuron_(41850849912).jpg"
   },
   "neuropteris-1": {
     "autor": "Abyssal (Wikimedia Commons)",
@@ -6709,6 +6745,18 @@
     "enlace": "https://www.inaturalist.org/observations/367920873",
     "url": "https://www.inaturalist.org/observations/367920873"
   },
+  "proteus-mirabilis-1": {
+    "autor": "Microrao",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Proteus_swarming_on_blood_agar.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Proteus_swarming_on_blood_agar.jpg"
+  },
+  "proteus-mirabilis-2": {
+    "autor": "Pavel Dušek",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Proteus_mirabilis-blood_agar.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Proteus_mirabilis-blood_agar.jpg"
+  },
   "protoparmelia-montagnei-1": {
     "autor": "valeriidarmostuk",
     "licencia": "CC BY",
@@ -7142,16 +7190,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Saccorhiza_polyschides_2.jpg"
   },
   "salmonella-enterica-1": {
-    "autor": "desconocido",
-    "licencia": "Dominio público",
+    "autor": "CDC",
+    "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Salmonella_enterica_serovar_typhimurium_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Salmonella_enterica_serovar_typhimurium_01.jpg"
   },
   "salmonella-enterica-2": {
-    "autor": "Graham Beards",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Salmonella_growing_on_XLD_agar.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Salmonella_growing_on_XLD_agar.JPG"
+    "autor": "Chiara.marraccini",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Salmonella_spp.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Salmonella_spp.jpg"
   },
   "salvia-officinalis-1": {
     "autor": "anderson_porto",
@@ -7176,6 +7224,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_kz18.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_kz18.jpg"
+  },
+  "sarcomeros-1": {
+    "autor": "Louisa Howard",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_1_-_TEM.jpg"
+  },
+  "sarcomeros-2": {
+    "autor": "Louisa Howard",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_3_-_TEM.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_3_-_TEM.jpg"
   },
   "sardina-pilchardus": {
     "autor": "Etrusko25",
@@ -7358,6 +7418,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Magnetitic_serpentinite_(Red_Lodge_Chromite_District,_Precambrian;_Rock_Creek_Canyon,_Beartooth_Mountains,_Montana,_USA)_4.jpg"
+  },
+  "serratia-marcescens-1": {
+    "autor": "Brudersohn",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens.jpg"
+  },
+  "serratia-marcescens-2": {
+    "autor": "Desconocido",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_01.jpg"
   },
   "sideritis-hyssopifolia-1": {
     "autor": "Kian Hayles-Cotton",

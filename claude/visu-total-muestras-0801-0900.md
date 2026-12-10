@@ -83,3 +83,20 @@ Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
 | phascolarctos-cinereus | animal | Phascolarctos cinereus | C | Mamíferos | 2 | OK |
 
 Notas: Todas las fotos son CC0/CC BY de iNaturalist o Wikimedia Commons, depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ~80 KB; crédito en `creditos.json`. `clanga-heliaca`, `clanga-pomarina` y `numida-meleagris` se publican con una sola foto segura antes que con foto dudosa.
+
+# Muestras del lote 0801-0900 — Histología y microorganismos (grupo: deepseek)
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se rehízo el fragmento que había quedado a medias: `neurona`, `epitelio-cubico` y `tejido-conectivo-denso` se conservan con ficha corregida (tildes, «Tejido epitelial») y fotos nuevas con crédito; `img/neurona-1.webp` era una foto de una mariposa y se sustituyó. Los dos pendientes de `lotes/pendientes-foto/Microorganismos.json` (Serratia, Proteus) se publican; `desmosomas` sigue pendiente (ver `claude/pendientes-foto.md`).
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| neurona | histologia | Neurona | C | Histología | 2 | OK |
+| epitelio-cubico | histologia | Epitelio cuboidal simple | C | Histología | 2 | OK |
+| tejido-conectivo-denso | histologia | Tejido conectivo denso | C | Histología | 2 | OK |
+| lenticela | histologia | Lenticela | B | Histología | 2 | OK |
+| sarcomeros | histologia | Sarcómeros | B | Histología | 2 | OK |
+| serratia-marcescens | histologia | Serratia marcescens | C | Microorganismos | 2 | OK |
+| proteus-mirabilis | histologia | Proteus mirabilis | C | Microorganismos | 2 | OK |
+| salmonella-enterica | histologia | Salmonella enterica | C | Microorganismos | 2 | OK |
+
+Notas: micrografías de Wikimedia Commons (CC0, CC BY, CC BY-SA y dominio público), modo recorte, ~800 px y ≤80 KB (sarcomeros-2 a 720 px para no pasar de 90 KB). En los TEM de sarcómeros se recortó la barra de escala con texto; en la placa de Serratia se recortó el título y en la de Proteus los dedos del borde. `desmosomas` no entra: en Commons solo hay TEM de 640 px con rótulos TJ/AJ/DS.

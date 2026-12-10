@@ -259,3 +259,8 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - **Minerales y rocas descartadas por falta de foto limpia**: `anfibolita` ya está publicada (lote 0301-0400) con otro id, así que no se repite; `piroxenita` (los ejemplares limpios eran meteoritos o llevaban etiqueta), `nefelinita` (escalas «1 cm» dentro de la imagen), `tonalita` (solo panorámicas de cantera o un primer plano de textura), `turba` (la búsqueda devolvía auriculares) y `dolerita`/`dunita` (duplicados de `ofita` y `dunita`). Se completó con `basanita`, `lamproita`, `tephrita`, `potasa`, `ilmenita`, `sillimanita`, `tetraedrita`, `proustita`, `bournonita` y `rosasita`.
 - Muestras que entran con **una sola foto** por no haber una segunda toma limpia: `brecha-tectonica`, `proustita`, `basanita`, `lamproita`, `terebratula`, `terraza-fluvial` y `playa`.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (etiquetas, escalas, tapas de objetivo, fotos de mapa o de estatua).
+
+## Lote 9 — Histología y microorganismos (2026-12-10)
+
+- **serratia-marcescens** y **proteus-mirabilis**: resueltas y publicadas en `lotes/0801-0900/Histologia.json` con dos fotos de placa cada una (Commons, CC BY-SA y CC BY). El pendiente `lotes/pendientes-foto/Microorganismos.json` queda **vacío**.
+- **desmosomas** (Histología, B): sigue sin foto válida. Revisada de nuevo Commons: solo hay dos TEM (`Desmosome - epithelial cell from mammalian lung tissue - TEM.jpg` y `Two desmosomes - TEM.jpg`), ambas de 640 px y bajo el mínimo de 700; el resto son esquemas. Se queda en `lotes/pendientes-foto/Histologia.json`.
