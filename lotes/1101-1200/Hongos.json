@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ramalina-sp",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/ramalina-sp-1.webp", "img/ramalina-sp-2.webp"],
+    "nombre": "Ramalina sp.",
+    "alternativas": ["Ramalina", "Liquen fruticuloso"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Ramalinaceae",
+    "cientifico": "Ramalina sp.",
+    "pistas": [
+      "Matojo pajizo de ramitas aplanadas que crece sobre ramas y rocas en sitios aireados y soleados.",
+      "No es una planta: es un consorcio de hongo y alga que crece muy despacio y delata aire limpio."
+    ],
+    "info": [
+      "Liquen formado por un hongo ascomicete y un alga verde; familia Ramalinaceae.",
+      "Talo fruticuloso en matojo, con ramas aplanadas de color verde pálido o pajizo y apotecios en el borde.",
+      "Sobre cortezas, ramas y rocas soleadas, sobre todo cerca de la costa y en el norte peninsular.",
+      "El hongo aporta agua y minerales y el alga fabrica el alimento; crece despacio y aguanta la sequedad.",
+      "Usnea tiene ramas cilíndricas con un eje central elástico; Evernia es blanda y sin eje.",
+      "Sensible a la contaminación: se usa como bioindicador de aire limpio."
+    ]
+  },
+  {
+    "id": "penicillium-sp",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/penicillium-sp-1.webp", "img/penicillium-sp-2.webp"],
+    "nombre": "Penicillium sp.",
+    "alternativas": ["Penicilio"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Aspergillaceae",
+    "cientifico": "Penicillium sp.",
+    "pistas": [
+      "Moho de color verde azulado que cubre frutas y pan; al microscopio sus cabezas parecen pinceles.",
+      "De uno de estos mohos se obtuvo el primer antibiótico, descubierto por Fleming en 1928."
+    ],
+    "info": [
+      "Hongo ascomicete filamentoso, familia Aspergillaceae; forma micelios microscópicos.",
+      "Colonias verde-azuladas o grisáceas; conidióforos ramificados en pincel (penicilo) con cadenas de conidias.",
+      "En materia orgánica en descomposición: fruta, pan, papel y suelo; ubicuo en interiores húmedos.",
+      "Se reproduce por conidias que dispersa el aire; algunas especies producen micotoxinas.",
+      "Aspergillus forma cabezas redondeadas y no pinceles; Mucor y Rhizopus son más gruesos y oscuros.",
+      "De este género salió la penicilina; otras especies estropean alimentos y producen toxinas."
+    ]
+  },
+  {
+    "id": "aspergillus-sp",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": ["img/aspergillus-sp-1.webp", "img/aspergillus-sp-2.webp"],
+    "nombre": "Aspergillus sp.",
+    "alternativas": ["Aspergilo"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Aspergillaceae",
+    "cientifico": "Aspergillus sp.",
+    "pistas": [
+      "Moho de colonias blanquecinas, amarillas o negras; al microscopio su cabeza es un globo con rayos.",
+      "Crece en fruta, grano y paredes húmedas; uno de sus parientes produce ácido cítrico."
+    ],
+    "info": [
+      "Hongo ascomicete filamentoso, familia Aspergillaceae.",
+      "Colonias de colores variados; conidióforo con una vesícula redonda de la que salen fiálides y cadenas de conidias.",
+      "En suelo, materia vegetal en descomposición, granos y ambientes húmedos; también en interiores.",
+      "Se reproduce por conidias que viajan con el aire y crece rápido a temperatura ambiente.",
+      "Penicillium forma pinceles; aquí la cabeza es un globo con rayos. Mucor tiene esporangios cerrados.",
+      "A. niger se usa en industria (ácido cítrico, enzimas); A. fumigatus puede causar aspergilosis."
+    ]
+  }
+]
