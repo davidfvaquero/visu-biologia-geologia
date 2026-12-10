@@ -24,3 +24,62 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Primera prioridad B 
 | protoparmelia-montagnei | hongo-liquen | Protoparmelia montagnei | B | Hongos y líquenes | 2 | OK |
 
 Notas: `phyllitis-scolopendrium` (nombre antiguo Phyllitis scolopendrium), `callophyllis-laciniata` (antiguo Callophyllis laciniata) y `gelidium-sesquipedale` (ahora Gelidium corneum) llevan el nombre actual como `nombre`, el antiguo en `alternativas` y una línea aclaratoria en la ficha. Todas las fotos son CC0/CC BY de iNaturalist, depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ~80 KB.
+
+# Muestras del lote 0801-0900 — Geología, espacio y fósiles (grupo: gratis)
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras y relieve 6, Espacio 5 (~27). Primera prioridad B de `claude/visu-total-lista.md` y C para completar los grupos. Ninguna id repetía en `deck.js`, `lotes/*/*.json` ni `lotes/pendientes-foto/` al momento de escribir. Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA y dominio público), depuradas con `herramientas/depurar_foto.py`, ~800 px y ~80 KB; crédito en `creditos.json`.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| prehnita | mineral | Prehnita | B | Minerales | 2 | OK |
+| serpentina | mineral | Serpentina | B | Minerales | 2 | OK |
+| aragonito-fibroso | mineral | Aragonito fibroso | B | Minerales | 2 | OK |
+| aragonito-en-pina | mineral | Aragonito en piña | B | Minerales | 1 | OK |
+| quiastolita | mineral | Quiastolita | B | Minerales | 2 | OK |
+| marcasita-cresta | mineral | Marcasita cresta de gallo | B | Minerales | 2 | OK |
+| blueschist | roca | Esquisto azul | C | Rocas | 1 | OK |
+| grauvaca | roca | Grauvaca | C | Rocas | 1 | OK |
+| cuarcita-arenisca | roca | Cuarcita arenisca | C | Rocas | 2 | OK |
+| greenschist | roca | Esquisto verde | C | Rocas | 2 | OK |
+| tonalita | roca | Tonalita | C | Rocas | 1 | OK |
+| piroxenita | roca | Piroxenita | C | Rocas | 1 | OK |
+| calceola | fosil | Calceola | B | Fósiles | 1 | OK |
+| equiseto-fosil | fosil | Equiseto fósil | B | Fósiles | 1 | OK |
+| neuropteris | fosil | Neuropteris | B | Fósiles | 2 | OK |
+| planorbis | fosil | Planorbis | B | Fósiles | 1 | OK |
+| seccion-estalactita | estructura-geologica | Sección estalactita | B | Estructuras y relieve | 1 | OK |
+| anticlinorio | estructura-geologica | Anticlinorio | B | Estructuras y relieve | 1 | OK |
+| pregamento-tumbado | estructura-geologica | Pregamento tumbado | B | Estructuras y relieve | 1 | OK |
+| presa-de | estructura-geologica | Presa de castor | B | Estructuras y relieve | 1 | OK |
+| duna | estructura-geologica | Duna | C | Estructuras y relieve | 1 | OK |
+| cono-deyeccion | estructura-geologica | Cono de deyección | C | Estructuras y relieve | 1 | OK |
+| galaxia-de-andromeda | espacio | Galaxia de Andrómeda | C | Espacio | 1 | OK |
+| nebulosa-orion | espacio | Nebulosa de Orión | C | Espacio | 1 | OK |
+| nebulosa-anillo | espacio | Nebulosa del Anillo | C | Espacio | 1 | OK |
+| galaxia-remolino | espacio | Galaxia del Remolino | C | Espacio | 1 | OK |
+| pilares-de-creacion | espacio | Pilares de la Creación | C | Espacio | 1 | OK |
+
+Notas: Espacio tiene todas sus filas de lista ya publicadas en `deck.js`; se añaden cinco objetos representativos con foto real de NASA/ESA (dominio público) para completar el cupo del lote. `equiseto-fosil` se publica con una foto limpia y segura (precedente de lotes anteriores: muestra con una sola foto antes que foto dudosa).
+
+# Muestras del lote 0801-0900 — Vertebrados (grupo: gratis)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se usaron primero los pendientes-foto y después prioridad B/C de `claude/visu-total-lista.md`; nueve de las muestras seleccionadas ya estaban publicadas en `deck.js` (lotes previos) y no se duplicaron, por tanto se publican 14. Sinónimos comprobados antes de redactar. Ninguna id repetía en `deck.js`, `lotes/*/*.json` ni `lotes/pendientes-foto/` al momento de escribir.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| sprattus-sprattus | animal | Sprattus sprattus | C | Peces | 2 | OK |
+| sardinella-aurita | animal | Sardinella aurita | C | Peces | 2 | OK |
+| brosme-brosme | animal | Brosme brosme | C | Peces | 2 | OK |
+| ciliata-septentrionalis | animal | Ciliata septentrionalis | C | Peces | 2 | OK |
+| pelobates-fuscus | animal | Pelobates fuscus | C | Anfibios | 2 | OK |
+| clanga-heliaca | animal | Clanga heliaca | C | Aves | 1 | OK |
+| aquila-rapax | animal | Aquila rapax | C | Aves | 2 | OK |
+| clanga-pomarina | animal | Clanga pomarina | C | Aves | 1 | OK |
+| alectoris-chukar | animal | Alectoris chukar | C | Aves | 2 | OK |
+| meleagris-gallopavo | animal | Meleagris gallopavo | C | Aves | 2 | OK |
+| numida-meleagris | animal | Numida meleagris | C | Aves | 1 | OK |
+| bureo-bureo | animal | Buteo buteo | C | Aves | 2 | OK |
+| osphranter-rufus | animal | Osphranter rufus | C | Mamíferos | 2 | OK |
+| phascolarctos-cinereus | animal | Phascolarctos cinereus | C | Mamíferos | 2 | OK |
+
+Notas: Todas las fotos son CC0/CC BY de iNaturalist o Wikimedia Commons, depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ~80 KB; crédito en `creditos.json`. `clanga-heliaca`, `clanga-pomarina` y `numida-meleagris` se publican con una sola foto segura antes que con foto dudosa.

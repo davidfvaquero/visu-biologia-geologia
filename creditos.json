@@ -185,6 +185,18 @@
     "enlace": "https://www.inaturalist.org/observations/418947026",
     "url": "https://www.inaturalist.org/observations/418947026"
   },
+  "alectoris-chukar-1": {
+    "autor": "Viktor Strenada",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418997236",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772072023/original.jpg"
+  },
+  "alectoris-chukar-2": {
+    "autor": "Viktor Strenada",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418997236",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772072023/original.jpg"
+  },
   "alectoris-rufa-3": {
     "autor": "Jerry Lanfear",
     "licencia": "CC BY",
@@ -485,6 +497,30 @@
     "enlace": "https://www.inaturalist.org/photos/748490919",
     "url": "https://www.inaturalist.org/photos/748490919"
   },
+  "aquila-nipalensis-1": {
+    "autor": "Jesenia K.",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417906100",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769873763/original.jpg"
+  },
+  "aquila-nipalensis-2": {
+    "autor": "Jesenia K.",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417906100",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769873763/original.jpg"
+  },
+  "aquila-rapax-1": {
+    "autor": "Sheelagh Halsey",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418119929",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770299033/original.jpg"
+  },
+  "aquila-rapax-2": {
+    "autor": "Sheelagh Halsey",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/418119929",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770299033/original.jpg"
+  },
   "aquilegia-vulgaris-1": {
     "autor": "abumadsen",
     "licencia": "CC0",
@@ -778,6 +814,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/198744192",
     "url": "https://www.inaturalist.org/photos/198744192"
+  },
+  "auricalcita-1": {
+    "autor": "Dexter Perkins",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Aurichalcite_(GeoDIL_number_-_901).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aurichalcite_(GeoDIL_number_-_901).jpg"
+  },
+  "auricalcita-2": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Aurichalcite_on_limonite_(GeoDIL_number_-_795).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aurichalcite_on_limonite_(GeoDIL_number_-_795).jpg"
   },
   "bacterias-gram-1": {
     "autor": "Y tambe",
@@ -1079,6 +1127,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Bromus_sterilis_212820384.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Bromus_sterilis_212820384.jpg"
   },
+  "brosme-brosme-1": {
+    "autor": "Joey M",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/377826033",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690959616/original.jpg"
+  },
+  "brosme-brosme-2": {
+    "autor": "Joey M",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/377826033",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690959616/original.jpg"
+  },
   "bubo-bubo-2": {
     "autor": "Artemy Savko",
     "licencia": "CC0",
@@ -1109,6 +1169,18 @@
     "enlace": "https://www.inaturalist.org/observations/268902430",
     "url": "https://www.inaturalist.org/observations/268902430"
   },
+  "bureo-bureo-1": {
+    "autor": "Monica Ventrice",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419500631",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773119386/original.jpg"
+  },
+  "bureo-bureo-2": {
+    "autor": "Monica Ventrice",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419500631",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773119386/original.jpg"
+  },
   "buthus-occitanus-1": {
     "autor": "Benjamin Carbuccia",
     "licencia": "CC BY 4.0",
@@ -1132,6 +1204,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Champlain_Thrust_Fault_(near_Lone_Rock_Point,_Lake_Champlain,_Vermont,_USA)_4.jpg"
+  },
+  "calceola-1": {
+    "autor": "Gyik Toma (Tommy the paleobear) from Romania",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calceola_(15668904352).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calceola_(15668904352).jpg"
   },
   "calceola-sandalina-1": {
     "autor": "porshunta",
@@ -1670,6 +1748,18 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ciliata_mustela_160057988.jpg",
     "titulo_origen": "File:Ciliata mustela 160057988.jpg"
   },
+  "ciliata-septentrionalis-1": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/199455283",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351748439/square.jpeg"
+  },
+  "ciliata-septentrionalis-2": {
+    "autor": "Libby Keatley",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/198516466",
+    "url": "https://www.inaturalist.org/observations/198516466"
+  },
   "circaetus-gallicus-1": {
     "autor": "sableplains",
     "licencia": "CC BY",
@@ -1789,6 +1879,24 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Citrobacter_freundii_colony_characteristics_on_CLED_agar.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Citrobacter_freundii_colony_characteristics_on_CLED_agar.jpg"
+  },
+  "clanga-heliaca-1": {
+    "autor": "SIA",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419424338",
+    "url": "https://www.inaturalist.org/observations/419424338"
+  },
+  "clanga-pomarina-1": {
+    "autor": "James Heal",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416202501",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766462960/original.jpg"
+  },
+  "clanga-pomarina-2": {
+    "autor": "James Heal",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416202501",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766462960/original.jpg"
   },
   "clathrus-archeri-1": {
     "autor": "Oilys",
@@ -2848,6 +2956,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
   },
+  "equiseto-fosil-1": {
+    "autor": "Jstuby at en.wikipedia",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia_PAMuseum.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia_PAMuseum.jpg"
+  },
+  "equiseto-fosil-2": {
+    "autor": "Paconfuncio",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia1.jpg"
+  },
   "equisetum-arvense-1": {
     "autor": "Stefan.lefnaer",
     "licencia": "CC BY-SA 4.0",
@@ -3393,6 +3513,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg"
+  },
+  "fratercula-arctica-2": {
+    "autor": "Nuno Fialho",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419299636",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772700962/original.jpg"
   },
   "fraxinus-excelsior-1": {
     "autor": "Henry Miller",
@@ -4869,6 +4995,12 @@
     "enlace": "https://www.inaturalist.org/photos/413909766",
     "url": "https://www.inaturalist.org/photos/413909766"
   },
+  "macroprotodon-brevis-2": {
+    "autor": "Vitória Maurício",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/410676142",
+    "url": "https://www.inaturalist.org/observations/410676142"
+  },
   "madera-fosil-2": {
     "autor": "Michael Gäbler",
     "licencia": "CC BY 3.0",
@@ -4898,6 +5030,12 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/85968234",
     "url": "https://www.inaturalist.org/observations/85968234"
+  },
+  "malpolon-monspessulanus-2": {
+    "autor": "Samuel GUIRAUDOU",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/415278906",
+    "url": "https://www.inaturalist.org/observations/415278906"
   },
   "mangora-acalypha-1": {
     "autor": "Letizia Weichgrebe",
@@ -5006,6 +5144,18 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Humpback_Whale-Megaptera_novaeangliae_(16612807787).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale-Megaptera_novaeangliae_(16612807787).jpg"
+  },
+  "meleagris-gallopavo-1": {
+    "autor": "Mark Silverberg",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419475416",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773064934/original.jpg"
+  },
+  "meleagris-gallopavo-2": {
+    "autor": "Mark Silverberg",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419475416",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773064934/original.jpg"
   },
   "melitaea-cinxia-1": {
     "autor": "Wolfgang Thomas",
@@ -5471,6 +5621,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_cropped.jpg"
   },
+  "neuropteris-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg"
+  },
   "nubes-kelvin-helmholtz-1": {
     "autor": "N O E L | F E A N S",
     "licencia": "CC BY 2.0",
@@ -5482,6 +5638,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:DAPI-stained_nuclei_of_HeLa_cells.jpg"
+  },
+  "numida-meleagris-1": {
+    "autor": "Antoine Thivolle",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419327352",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772706265/original.jpg"
+  },
+  "numida-meleagris-2": {
+    "autor": "Antoine Thivolle",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419327352",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772706265/original.jpg"
   },
   "nymphalis-antiopa-1": {
     "autor": "Billy Lindblom",
@@ -5650,6 +5818,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Osmunda_regalis_-_Royal_fern_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Osmunda_regalis_-_Royal_fern_01.jpg"
+  },
+  "osphranter-rufus-1": {
+    "autor": "Patrick Connolly",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417824745",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769677392/original.jpg"
+  },
+  "osphranter-rufus-2": {
+    "autor": "Patrick Connolly",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/417824745",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769677392/original.jpg"
   },
   "ostrea-1": {
     "autor": "H. Zell",
@@ -5909,6 +6089,18 @@
     "enlace": "https://www.inaturalist.org/photos/767795643",
     "url": "https://www.inaturalist.org/photos/767795643"
   },
+  "pelobates-fuscus-1": {
+    "autor": "Galyna Mykytynets",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419487314",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773083432/original.jpg"
+  },
+  "pelobates-fuscus-2": {
+    "autor": "Galyna Mykytynets",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419487314",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773083432/original.jpg"
+  },
   "pelodytes-ibericus-1": {
     "autor": "wouterbeukema",
     "licencia": "CC BY",
@@ -5998,6 +6190,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/68579512",
     "url": "https://www.inaturalist.org/observations/68579512"
+  },
+  "phascolarctos-cinereus-1": {
+    "autor": "Mark Clarke",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419480756",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773074204/original.jpg"
+  },
+  "phascolarctos-cinereus-2": {
+    "autor": "Mark Clarke",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419480756",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773074204/original.jpg"
   },
   "phasianus-colchicus-1": {
     "autor": "johnkrampl",
@@ -6238,6 +6442,12 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Secondary_Phloem_in_Two_Year_Tilia_(34319701184).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Secondary_Phloem_in_Two_Year_Tilia_(34319701184).jpg"
+  },
+  "planorbis-1": {
+    "autor": "H. Zell",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Planorbis_sibiricus_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Planorbis_sibiricus_01.jpg"
   },
   "platycladus-orientalis-1": {
     "autor": "yeowatzup at Flickr",
@@ -6943,6 +7153,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus_Sardinia.JPG"
   },
+  "sardinella-aurita-1": {
+    "autor": "Karim Haddad",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416391645",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766847216/original.jpg"
+  },
+  "sardinella-aurita-2": {
+    "autor": "Karim Haddad",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/416391645",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766847216/original.jpg"
+  },
   "saturno-1": {
     "autor": "NASA/JPL-Caltech",
     "licencia": "Dominio público (NASA)",
@@ -7162,16 +7384,16 @@
     "url": "https://www.inaturalist.org/observations/332206386"
   },
   "smithsonita-1": {
-    "autor": "Bureau of Mines",
-    "licencia": "Public domain",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Smithsonite_-_USGS_Mineral_Specimens_016.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Smithsonite_-_USGS_Mineral_Specimens_016.jpg"
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Smithsonite_(GeoDIL_number_-_755).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Smithsonite_(GeoDIL_number_-_755).jpg"
   },
   "smithsonita-2": {
-    "autor": "Robert M. Lavinsky",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Smithsonite-75432.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Smithsonite-75432.jpg"
+    "autor": "Dexter Perkins",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Smithsonite_(GeoDIL_number_-_902).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Smithsonite_(GeoDIL_number_-_902).jpg"
   },
   "sol-1": {
     "autor": "NASA/SDO, ALMA (ESO/NAOJ/NRAO)",

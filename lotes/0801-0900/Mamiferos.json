@@ -1,0 +1,66 @@
+[
+  {
+    "id": "osphranter-rufus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/osphranter-rufus-1.webp",
+      "img/osphranter-rufus-2.webp"
+    ],
+    "nombre": "Osphranter rufus",
+    "alternativas": [
+      "Macropus rufus",
+      "Canguro rojo"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Diprotodontia",
+    "cientifico": "Osphranter rufus",
+    "pistas": [
+      "Marsupial grande de color rojizo con patas traseras poderosas y una larga cola de equilibrio.",
+      "Vive en las llanuras áridas del interior de Australia y cría a su cría en una bolsa abdominal."
+    ],
+    "info": [
+      "Mamífero marsupial (Mammalia), familia Macropodidae, de los canguros y wallabies.",
+      "El mayor marsupial vivo; machos de color rojo ladrillo y hembras más grises, patas traseras enormes y cola gruesa.",
+      "Llanuras áridas y desiertos del centro de Australia; zonas abiertas con arbustos bajos.",
+      "Herbívoro que come hierbas y arbustos; puede pasar tiempo sin beber y salta a gran velocidad.",
+      "El canguro gris es más grande y de color gris; el rojo es más colorado y vive más al interior.",
+      "No amenazado; abundante en Australia y símbolo del país."
+    ]
+  },
+  {
+    "id": "phascolarctos-cinereus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/phascolarctos-cinereus-1.webp",
+      "img/phascolarctos-cinereus-2.webp"
+    ],
+    "nombre": "Phascolarctos cinereus",
+    "alternativas": [
+      "Koala",
+      "Oso koala"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Diprotodontia",
+    "cientifico": "Phascolarctos cinereus",
+    "pistas": [
+      "Marsupial de orejas redondas y nariz grande y negra que vive en los árboles de eucalipto.",
+      "Casi solo come hojas de eucalipto y pasa la mayor parte del día durmiendo en las ramas."
+    ],
+    "info": [
+      "Mamífero marsupial (Mammalia), familia Phascolarctidae, el koala.",
+      "Orejas redondas y peludas, nariz grande y negra, garras fuertes para trepar y pulgares oponibles en las patas.",
+      "Este y sureste de Australia; bosques y bosques abiertos de eucalipto.",
+      "Casi exclusivo comedor de hojas de eucalipto, pobres en nutrientes y tóxicas para la mayoría de los animales.",
+      "El wombat es su pariente más cercano, pero vive en el suelo y es más rechoncho.",
+      "Vulnerable por la pérdida de bosques de eucalipto, incendios y enfermedades."
+    ]
+  }
+]
