@@ -264,3 +264,9 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 
 - **serratia-marcescens** y **proteus-mirabilis**: resueltas y publicadas en `lotes/0801-0900/Histologia.json` con dos fotos de placa cada una (Commons, CC BY-SA y CC BY). El pendiente `lotes/pendientes-foto/Microorganismos.json` queda **vacío**.
 - **desmosomas** (Histología, B): sigue sin foto válida. Revisada de nuevo Commons: solo hay dos TEM (`Desmosome - epithelial cell from mammalian lung tissue - TEM.jpg` y `Two desmosomes - TEM.jpg`), ambas de 640 px y bajo el mínimo de 700; el resto son esquemas. Se queda en `lotes/pendientes-foto/Histologia.json`.
+
+## Lote 9 — invertebrados (2026-12-10)
+
+- **dytiscus-marginalis** (Insectos, C): resuelta; sale de `lotes/pendientes-foto/Insectos.json` y entra en `lotes/0801-0900/Insectos.json` con dos fotos CC BY de iNaturalist. Se corrigió una línea de la ficha: la larva respira por espiráculos posteriores, no por un sifón. El pendiente de Insectos queda vacío, igual que los de Moluscos, Otros artrópodos y Otros invertebrados.
+- No entran por falta de foto limpia (revisadas y descartadas): `carcinus-aestuarii` (manos, bandejas y sustrato turbio), `diogenes-pugilator` (todas con manos), `spondylus-spinosus` (todas en mano), `flexopecten-flexuosus` (manos, reglas y tela roja), `sphaerechinus-granularis` (tests de museo sobre fondo negro), `tubipora-musica` (solo ejemplares sobre fondo negro), `linyphia-triangularis` (papel cuadriculado y pinzas), `lasius-niger` (una sola toma útil) y `hydroides-norvegicus` (láminas antiguas).
+- `ascidia-mentula-1` se movió a `img/dudosas/` (masa roja poco clara, sin sifones visibles) y consta en `claude/fotos-dudosas.json`; la muestra se publica con la foto 2.

@@ -1,0 +1,311 @@
+[
+  {
+    "id": "dytiscus-marginalis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/dytiscus-marginalis-1.webp",
+      "img/dytiscus-marginalis-2.webp"
+    ],
+    "nombre": "Dytiscus marginalis",
+    "alternativas": [
+      "Escarabajo buceador",
+      "Ditisco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Dytiscus marginalis",
+    "pistas": [
+      "Coleóptero grande y ovalado que nada en charcas y sube a la superficie a respirar.",
+      "Cuerpo verde oscuro con un ribete amarillo en el borde; la hembra tiene los élitros acanalados."
+    ],
+    "info": [
+      "Coleóptero de la familia Dytiscidae, los escarabajos acuáticos depredadores.",
+      "De 27-35 mm, cuerpo ovalado verde oscuro con borde amarillo; hembra con élitros estriados.",
+      "Charcas, lagunas y acequias con vegetación de Europa y Asia templada.",
+      "Caza insectos, renacuajos y peces pequeños; la larva también es depredadora y respira por espiráculos posteriores.",
+      "Otros escarabajos acuáticos son más pequeños y sin el ribete claro tan marcado.",
+      "Vuela de noche para colonizar charcas nuevas y es sensible a la contaminación del agua."
+    ]
+  },
+  {
+    "id": "cicindela-sylvatica",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/cicindela-sylvatica-1.webp",
+      "img/cicindela-sylvatica-2.webp"
+    ],
+    "nombre": "Cicindela sylvatica",
+    "alternativas": [
+      "Escarabajo tigre de los brezales",
+      "Cicindela de los brezales"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Cicindela sylvatica",
+    "pistas": [
+      "Corre por senderos arenosos y claros secos de pinares y landas, y levanta el vuelo al acercarse.",
+      "Élitros cobrizos con manchas crema; patas largas y mandíbulas grandes de cazador."
+    ],
+    "info": [
+      "Coleóptero carábido de la subfamilia Cicindelinae, los escarabajos tigre.",
+      "De 14-18 mm, color bronce o verde oscuro con manchas crema en los élitros; patas largas.",
+      "Brezales, claros de pinares y senderos arenosos secos de Europa central y septentrional.",
+      "Depredador activo de día: persigue hormigas, moscas y arañas y las atrapa con las mandíbulas.",
+      "La larva vive en una galería vertical en la arena y espera asomada a la entrada.",
+      "Sus poblaciones dependen de suelos desnudos y soleados; desaparece si se cubre el terreno."
+    ]
+  },
+  {
+    "id": "hesperia-comma",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/hesperia-comma-1.webp",
+      "img/hesperia-comma-2.webp"
+    ],
+    "nombre": "Hesperia comma",
+    "alternativas": [
+      "Dorada de manchas blancas",
+      "Hesperia"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Hesperia comma",
+    "pistas": [
+      "Mariposa pequeña y rechoncha, de vuelo rápido y rasante entre hierbas secas.",
+      "Alas anaranjadas por arriba; por debajo, fondo verdoso salpicado de puntos claros."
+    ],
+    "info": [
+      "Lepidóptero de la familia Hesperiidae, las mariposas saltarinas o hespéridas.",
+      "Envergadura de 25-30 mm; alas cortas y anchas, anaranjadas con bordes oscuros; envés con manchas blancas.",
+      "Pastizales secos y pedregosos, claros y bordes de bosque de Europa, norte de África y Asia templada.",
+      "Una generación al año; la oruga vive en matas de festuca y otras gramíneas y crisalida en el suelo.",
+      "Otras saltarinas son más oscuras y sin el contraste verdoso y blanco del envés.",
+      "Es un buen indicador de pastizales bien conservados y no intensificados."
+    ]
+  },
+  {
+    "id": "cupido-minimus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/cupido-minimus-1.webp",
+      "img/cupido-minimus-2.webp"
+    ],
+    "nombre": "Cupido minimus",
+    "alternativas": [
+      "Azul mínima",
+      "Náyade pequeña"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Cupido minimus",
+    "pistas": [
+      "Una de las mariposas diurnas de menor tamaño; vuela baja entre flores de pastizales secos.",
+      "Macho grisáceo con borde oscuro; hembra parda; envés gris con puntos negros."
+    ],
+    "info": [
+      "Lepidóptero de la familia Lycaenidae, las mariposas azules.",
+      "Envergadura de 18-24 mm, la menor de las azules ibéricas; macho azul grisáceo, hembra parda.",
+      "Pastizales calizos secos y pedregales con su planta nutricia, de Europa y Asia templada.",
+      "La oruga come flores y semillas de vulneraria y es atendida por hormigas.",
+      "Otras azules pequeñas tienen el envés más oscuro y sin esta combinación de puntos.",
+      "Sus colonias son pequeñas y aisladas; desaparecen si se abandona el pastoreo extensivo."
+    ]
+  },
+  {
+    "id": "thymelicus-sylvestris",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/thymelicus-sylvestris-1.webp",
+      "img/thymelicus-sylvestris-2.webp"
+    ],
+    "nombre": "Thymelicus sylvestris",
+    "alternativas": [
+      "Dorada de los bosques",
+      "Saltarina dorada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Thymelicus sylvestris",
+    "pistas": [
+      "Mariposa anaranjada que vuela en verano entre hierbas altas y bordes de camino.",
+      "Alas anaranjadas con venas oscuras; la maza de la antena es alargada, no ganchuda."
+    ],
+    "info": [
+      "Lepidóptero de la familia Hesperiidae, las mariposas saltarinas.",
+      "Envergadura de 26-30 mm; alas doradas con venas oscuras y flecos claros; antena con maza alargada.",
+      "Herbazales altos, bordes de bosque y cunetas de Europa, norte de África y Asia occidental.",
+      "Una generación anual; la oruga se alimenta de gramíneas como Holcus y crisalida entre hojas.",
+      "Muy parecida a otras doradas; se distingue por la forma de la maza antenal y el color del envés.",
+      "Es común en la Península y coloniza bien los bordes de cultivos sin tratar."
+    ]
+  },
+  {
+    "id": "carabus-nemoralis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/carabus-nemoralis.webp"
+    ],
+    "nombre": "Carabus nemoralis",
+    "alternativas": [
+      "Carábido nemoral",
+      "Escarabajo de los bosques"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Carabus nemoralis",
+    "pistas": [
+      "Coleóptero negro de brillo metálico que caza de noche entre la hojarasca.",
+      "Élitros con tres hileras de puntos y margen violáceo; no vuela, se desplaza caminando."
+    ],
+    "info": [
+      "Coleóptero carábido del género Carabus, escarabajos depredadores de suelo.",
+      "De 20-27 mm, negro con reflejos bronce o violáceos; élitros estriados con puntos en hileras.",
+      "Bosques, setos, jardines y parques de Europa central y norte; introducido en Norteamérica.",
+      "Depredador nocturno de lombrices, babosas, caracoles y larvas; sus alas están reducidas.",
+      "Otros carábidos son más pequeños o tienen los élitros lisos; este muestra hileras de puntos.",
+      "Se refugia bajo troncos y hojarasca; es sensible a la desecación y a los plaguicidas."
+    ]
+  },
+  {
+    "id": "ochlodes-sylvanus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/ochlodes-sylvanus-1.webp",
+      "img/ochlodes-sylvanus-2.webp"
+    ],
+    "nombre": "Ochlodes sylvanus",
+    "alternativas": [
+      "Dorada grande",
+      "Saltarina grande"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lepidoptera",
+    "cientifico": "Ochlodes sylvanus",
+    "pistas": [
+      "Mariposa anaranjada y robusta que posa con las alas abiertas en zarzas y cardos.",
+      "Alas con venas oscuras y flecos; el macho lleva una banda oscura de olor en el ala anterior."
+    ],
+    "info": [
+      "Lepidóptero de la familia Hesperiidae, las mariposas saltarinas.",
+      "Envergadura de 28-32 mm; anaranjada con venas y bordes oscuros; macho con banda androconial.",
+      "Bordes de bosque, zarzales, cunetas y prados húmedos de Europa y Asia templada.",
+      "Una generación al año; la oruga come gramíneas y crisalida dentro de un capullo de hojas.",
+      "Mayor que otras doradas y con manchas claras poco marcadas; el macho muestra la banda oscura.",
+      "Muy común en la Península; visita flores de zarza y cardo en pleno verano."
+    ]
+  },
+  {
+    "id": "acilius-sulcatus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/acilius-sulcatus-1.webp",
+      "img/acilius-sulcatus-2.webp"
+    ],
+    "nombre": "Acilius sulcatus",
+    "alternativas": [
+      "Escarabajo acuático surcado",
+      "Acilio"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Acilius sulcatus",
+    "pistas": [
+      "Coleóptero ovalado que bucea entre plantas de charcas tranquilas.",
+      "Cuerpo pardo oliva con una franja amarilla a cada lado; la hembra tiene élitros acanalados."
+    ],
+    "info": [
+      "Coleóptero de la familia Dytiscidae, escarabajos acuáticos depredadores.",
+      "De 15-18 mm, ovalado y aplanado, pardo oliva con dos franjas amarillas; hembra con surcos.",
+      "Charcas, lagunas y remansos con mucha vegetación de Europa y Asia templada.",
+      "Nada con las patas traseras y renueva el aire bajo los élitros en la superficie.",
+      "Más pequeño y aplanado que el gran escarabajo buceador, con franjas laterales claras.",
+      "La hembra surcada se agarra al macho durante el apareamiento; ambos vuelan de noche."
+    ]
+  },
+  {
+    "id": "dolichovespula-media",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/dolichovespula-media-1.webp",
+      "img/dolichovespula-media-2.webp"
+    ],
+    "nombre": "Dolichovespula media",
+    "alternativas": [
+      "Avispa mediana",
+      "Avispa de los árboles"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Dolichovespula media",
+    "pistas": [
+      "Cuerpo alargado y patas largas; cuelga su nido de papel de una rama o un alero.",
+      "Negra con bandas amarillas y manchas rojizas; cara larga y vuelo pausado."
+    ],
+    "info": [
+      "Insecto himenóptero de la familia Vespidae, una avispa social.",
+      "Reina de 18-22 mm y obreras de 14-17 mm; negra con bandas amarillas y marcas rojizas.",
+      "Zonas arboladas, setos y jardines de Europa templada y Asia.",
+      "Construye un nido aéreo de papel con una envuelta gris; la colonia dura un verano.",
+      "Es más alargada y oscura que la avispa común, con manchas rojizas en el tórax.",
+      "Poco agresiva salvo junto al nido; captura insectos y visita flores y fruta madura."
+    ]
+  },
+  {
+    "id": "camponotus-ligniperda",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/camponotus-ligniperda-1.webp",
+      "img/camponotus-ligniperda-2.webp"
+    ],
+    "nombre": "Camponotus ligniperda",
+    "alternativas": [
+      "Hormiga carpintera",
+      "Hormiga de la madera"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Camponotus ligniperda",
+    "pistas": [
+      "Insecto social grande y negro que anida en troncos y tocones soleados.",
+      "Tórax rojizo y abdomen negro brillante; las obreras mayores tienen cabeza enorme."
+    ],
+    "info": [
+      "Insecto himenóptero de la familia Formicidae, una hormiga del género Camponotus.",
+      "Obreras de 6-14 mm y reina de 16-18 mm; negra con tórax y patas rojizas.",
+      "Pinares, robledales y claros soleados de Europa central y meridional.",
+      "Excava galerías en madera muerta sin dañar la madera viva; se alimenta de melaza y insectos.",
+      "Otras hormigas grandes son totalmente negras o pardas, sin el contraste rojo y negro.",
+      "Las colonias son lentas y duran años; la reina puede vivir más de una década."
+    ]
+  }
+]

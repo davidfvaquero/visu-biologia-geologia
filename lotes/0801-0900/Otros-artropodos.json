@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pilumnus-hirtellus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/pilumnus-hirtellus.webp"
+    ],
+    "nombre": "Pilumnus hirtellus",
+    "alternativas": [
+      "Cangrejo peludo",
+      "Cangrejo velludo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Pilumnus hirtellus",
+    "pistas": [
+      "Crustáceo pequeño de caparazón rojizo cubierto de cerdas, escondido bajo piedras.",
+      "Pinzas desiguales con pelos; caparazón más ancho que largo y de bordes erizados."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Pilumnidae, cangrejos de caparazón peludo.",
+      "Caparazón de 20-25 mm, rojizo o parduzco y cubierto de cerdas; pinzas con pelos y bordes dentados.",
+      "Charcas intermareales y fondos rocosos poco profundos del Atlántico noreste y el Mediterráneo.",
+      "Omnívoro y carroñero: come algas, restos animales y pequeños invertebrados.",
+      "Otros cangrejos de roca son lisos o verdosos; este destaca por su pelusa y sus pinzas rojizas.",
+      "Se refugia entre piedras y algas con la marea baja; es común en las costas gallegas."
+    ]
+  },
+  {
+    "id": "balanus-balanus",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/balanus-balanus-1.webp",
+      "img/balanus-balanus-2.webp"
+    ],
+    "nombre": "Balanus balanus",
+    "alternativas": [
+      "Percebe balano",
+      "Bellota de mar"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Sessilia",
+    "cientifico": "Balanus balanus",
+    "pistas": [
+      "Vive fijo a las rocas del fondo y filtra el agua con cirros plumosos.",
+      "Cono calcáreo rosado o blanquecino, grande, con la abertura en forma de rombo."
+    ],
+    "info": [
+      "Crustáceo cirrípedo de la familia Balanidae, un percebe de mar abierto.",
+      "Cono calcáreo de hasta 30 mm, rosado o blanquecino, con cuatro placas y opérculo romboidal.",
+      "Fondos rocosos submareales del Atlántico norte; a menudo sobre mejillones y cascos.",
+      "Filtra plancton con los cirros; es hermafrodita y libera larvas nadadoras.",
+      "Mayor y más liso que los percebes de la orilla; el balano común es más pequeño y grisáceo.",
+      "Su cono resiste la presión y la abrasión; crece formando agregados densos."
+    ]
+  },
+  {
+    "id": "zygiella-atrica",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/zygiella-atrica-1.webp",
+      "img/zygiella-atrica-2.webp"
+    ],
+    "nombre": "Zygiella atrica",
+    "alternativas": [
+      "Araña de sector abierto",
+      "Tejedora atrica"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Zygiella atrica",
+    "pistas": [
+      "Teje una tela orbicular con un hueco sin hilos y espera en el borde.",
+      "Cuerpo pálido con una mancha oscura en forma de hoja sobre el abdomen."
+    ],
+    "info": [
+      "Arácnido de la familia Araneidae, arañas tejedoras de telas orbiculares.",
+      "Hembra de 6-8 mm; abdomen pálido con una banda oscura lobulada y patas claras.",
+      "Setos, arbustos y muros de Europa occidental, sobre todo cerca de la costa.",
+      "Construye una tela circular con un sector libre por el que corre; come insectos voladores.",
+      "La tela con sector abierto y la mancha dorsal la distinguen de otras tejedoras.",
+      "Renueva la tela a menudo y se esconde en una hoja o grieta cercana."
+    ]
+  },
+  {
+    "id": "calcinus-tubularis",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": [
+      "img/calcinus-tubularis-1.webp",
+      "img/calcinus-tubularis-2.webp"
+    ],
+    "nombre": "Calcinus tubularis",
+    "alternativas": [
+      "Cangrejo ermitaño tubular",
+      "Ermitaño de tubo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Decapoda",
+    "cientifico": "Calcinus tubularis",
+    "pistas": [
+      "Vive dentro de una envuelta calcárea alargada y saca solo las patas y las antenas.",
+      "Ojos en pedúnculos y pinza derecha mayor; color rojizo con puntos claros."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Diogenidae, cangrejos ermitaños.",
+      "Pequeño, con pinza derecha mayor; ojos en pedúnculos y color rojizo con motas.",
+      "Charcas y fondos rocosos del Mediterráneo y del Atlántico oriental.",
+      "Ocupa conchas alargadas de gasterópodos o tubos de gusanos y cambia de casa al crecer.",
+      "Otros ermitaños usan conchas redondeadas; este prefiere tubos largos y estrechos.",
+      "Es omnívoro y muy activo de noche, cuando recorre las rocas buscando restos."
+    ]
+  }
+]

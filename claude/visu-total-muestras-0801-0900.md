@@ -100,3 +100,36 @@ Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se rehízo el fragmen
 | salmonella-enterica | histologia | Salmonella enterica | C | Microorganismos | 2 | OK |
 
 Notas: micrografías de Wikimedia Commons (CC0, CC BY, CC BY-SA y dominio público), modo recorte, ~800 px y ≤80 KB (sarcomeros-2 a 720 px para no pasar de 90 KB). En los TEM de sarcómeros se recortó la barra de escala con texto; en la placa de Serratia se recortó el título y en la de Proteus los dedos del borde. `desmosomas` no entra: en Commons solo hay TEM de 640 px con rótulos TJ/AJ/DS.
+
+# Muestras del lote 0801-0900 — Invertebrados (grupo: deepseek)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Se usaron primero los pendientes-foto (solo quedaba `dytiscus-marginalis`, ahora publicado) y después prioridad B/C de `claude/visu-total-lista.md`; muchas filas B ya estaban publicadas o eran sinónimos de especies ya presentes (p. ej. `glycimeris-glycimeris` = *Glycymeris glycymeris*, `haliotis-lamellosa` = *H. tuberculata*), así que casi todo el cupo sale de C. Sinónimos comprobados antes de redactar. Ninguna id repetía en `deck.js`, `lotes/*/*.json` ni `lotes/pendientes-foto/` al momento de escribir.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| dytiscus-marginalis | animal | Dytiscus marginalis | C | Insectos | 2 | OK |
+| cicindela-sylvatica | animal | Cicindela sylvatica | C | Insectos | 2 | OK |
+| hesperia-comma | animal | Hesperia comma | C | Insectos | 2 | OK |
+| cupido-minimus | animal | Cupido minimus | C | Insectos | 2 | OK |
+| thymelicus-sylvestris | animal | Thymelicus sylvestris | C | Insectos | 2 | OK |
+| carabus-nemoralis | animal | Carabus nemoralis | C | Insectos | 1 | OK |
+| ochlodes-sylvanus | animal | Ochlodes sylvanus | C | Insectos | 2 | OK |
+| acilius-sulcatus | animal | Acilius sulcatus | C | Insectos | 2 | OK |
+| dolichovespula-media | animal | Dolichovespula media | C | Insectos | 2 | OK |
+| camponotus-ligniperda | animal | Camponotus ligniperda | C | Insectos | 2 | OK |
+| pilumnus-hirtellus | animal | Pilumnus hirtellus | C | Otros artrópodos | 1 | OK |
+| balanus-balanus | animal | Balanus balanus | B | Otros artrópodos | 2 | OK |
+| zygiella-atrica | animal | Zygiella atrica | C | Otros artrópodos | 2 | OK |
+| calcinus-tubularis | animal | Calcinus tubularis | C | Otros artrópodos | 2 | OK |
+| glycymeris-insubrica | animal | Glycymeris insubrica | C | Moluscos | 2 | OK |
+| musculus-discors | animal | Musculus discors | C | Moluscos | 1 | OK |
+| ostrea-chilensis | animal | Ostrea chilensis | C | Moluscos | 2 | OK |
+| pododesmus-squamula | animal | Pododesmus squamula | C | Moluscos | 2 | OK |
+| tellina-tenuis | animal | Tellina tenuis | C | Moluscos | 2 | OK |
+| septifer-bilocularis | animal | Septifer bilocularis | C | Moluscos | 2 | OK |
+| chaetopterus-variopedatus | animal | Chaetopterus variopedatus | B | Otros invertebrados | 1 | OK |
+| echinus-esculentus | animal | Echinus esculentus | C | Otros invertebrados | 2 | OK |
+| ascidia-mentula | animal | Ascidia mentula | B | Otros invertebrados | 1 | OK |
+| linterna-de-aristoteles | animal | Linterna de Aristóteles | B | Otros invertebrados | 2 | OK |
+
+Notas: todas las fotos son CC0/CC BY (iNaturalist) o CC0/CC BY/CC BY-SA (Wikimedia Commons), depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ≤90 KB; crédito individual en `creditos.json`. Entran con una sola foto `carabus-nemoralis`, `musculus-discors`, `chaetopterus-variopedatus`, `ascidia-mentula` y `pilumnus-hirtellus` (antes que una segunda dudosa). `ascidia-mentula-1` se descartó a `img/dudosas/` y consta en `claude/fotos-dudosas.json`. Corregidos de grupo respecto a la lista: `echinus-esculentus` y `linterna-de-aristoteles` figuran en la lista bajo Otros artrópodos y son equinodermos (Otros invertebrados), y `balanus-balanus` cubre la fila «balanus sp.».

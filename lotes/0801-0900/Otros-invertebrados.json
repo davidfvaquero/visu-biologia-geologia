@@ -1,0 +1,133 @@
+[
+  {
+    "id": "chaetopterus-variopedatus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/chaetopterus-variopedatus.webp"
+    ],
+    "nombre": "Chaetopterus variopedatus",
+    "alternativas": [
+      "Gusano pergamino",
+      "Gusano de tubo de pergamino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Spionida",
+    "cientifico": "Chaetopterus variopedatus",
+    "pistas": [
+      "Vive enterrado en la arena dentro de una funda blanda, con dos extremos al descubierto.",
+      "Tiene dos brazos plumosos para filtrar y un cuerpo con ventosas y paletas."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Chaetopteridae, llamado gusano pergamino.",
+      "Cuerpo de hasta 25 cm en un tubo de 30-60 cm, blando y con tres regiones; dos brazos plumosos.",
+      "Arenas y fangos del Atlántico y del Mediterráneo, desde la orilla al submareal.",
+      "Filtra el agua con una red de mucus que mueve con las paletas del cuerpo.",
+      "Su tubo rígido y translúcido es inconfundible; otros poliquetos viven en tubos calcáreos o de arena.",
+      "Produce luz azul (bioluminiscencia) en el mucus; el tubo aparece varado en las playas."
+    ]
+  },
+  {
+    "id": "echinus-esculentus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/echinus-esculentus-1.webp",
+      "img/echinus-esculentus-2.webp"
+    ],
+    "nombre": "Echinus esculentus",
+    "alternativas": [
+      "Erizo de mar comestible",
+      "Erizo común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Camarodonta",
+    "cientifico": "Echinus esculentus",
+    "pistas": [
+      "Equinodermo grande de color rojizo o violáceo que pasta algas en rocas sumergidas.",
+      "Espinas cortas y densas, test globoso; se le ven cinco bandas de poros."
+    ],
+    "info": [
+      "Equinodermo de la clase Echinoidea, los erizos de mar.",
+      "Test de 10-15 cm, rojizo o violáceo, con espinas cortas y cinco bandas ambulacrales de poros.",
+      "Fondos rocosos submareales del Atlántico noreste, hasta unos 100 m.",
+      "Raspa algas con las cinco mandíbulas de la linterna de Aristóteles.",
+      "Otros erizos son más pequeños o tienen espinas largas y gruesas.",
+      "Es comestible y se pesca; sus poblaciones regulan las algas de los fondos."
+    ]
+  },
+  {
+    "id": "ascidia-mentula",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/ascidia-mentula-2.webp"
+    ],
+    "nombre": "Ascidia mentula",
+    "alternativas": [
+      "Ascidia solitaria",
+      "Túnico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Enterogona",
+    "cientifico": "Ascidia mentula",
+    "pistas": [
+      "Saco carnoso y alargado pegado a la roca, con dos sifones en la parte superior.",
+      "Túnica dura y arrugada, rosada o pardusca; filtra agua por un sifón y la expulsa por el otro."
+    ],
+    "info": [
+      "Tunicado de la clase Ascidiacea, un cordado invertebrado emparentado con los vertebrados.",
+      "Cuerpo de hasta 10 cm, alargado y carnoso, con túnica dura y dos sifones.",
+      "Rocas y paredes sumergidas del Atlántico noreste y del Mediterráneo, en aguas someras.",
+      "Filtra el agua por el sifón bucal y expulsa la filtrada por el atrial; come plancton.",
+      "Otras ascidias forman colonias de muchos individuos; esta es solitaria y grande.",
+      "Su larva nadadora tiene notocorda, rasgo que la relaciona con los vertebrados."
+    ]
+  },
+  {
+    "id": "linterna-de-aristoteles",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/linterna-de-aristoteles-1.webp",
+      "img/linterna-de-aristoteles-2.webp"
+    ],
+    "nombre": "Linterna de Aristóteles",
+    "alternativas": [
+      "Aparato masticador del erizo",
+      "Linterna de Aristóteles del erizo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Echinoidea",
+    "orden": "Camarodonta",
+    "cientifico": "Echinus sp.",
+    "pistas": [
+      "Conjunto de cinco dientes y mandíbulas que raspa las rocas desde dentro del caparazón.",
+      "Se ve al abrir el caparazón: cinco piezas duras en estrella, con músculos y dientes afilados."
+    ],
+    "info": [
+      "Aparato masticador de los erizos regulares, formado por cinco mandíbulas y sus músculos.",
+      "Unos 10 mm; cinco dientes calcáreos en estrella, con pirámides y varillas que los sostienen.",
+      "En el interior del caparazón, alrededor de la boca, en la cara inferior del erizo.",
+      "Raspa algas y detritos de la roca; los dientes se afilan al usarse y crecen de continuo.",
+      "No es un órgano sensorial ni una concha: es el aparato bucal completo del erizo.",
+      "Lo describió Aristóteles y de ahí su nombre; es un ejemplo clásico de estructura en estrella."
+    ]
+  }
+]

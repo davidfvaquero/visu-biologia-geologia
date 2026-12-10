@@ -2795,16 +2795,16 @@
     "url": "https://www.inaturalist.org/photos/556467228"
   },
   "echinus-esculentus-1": {
-    "autor": "desconocido",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/417894798",
-    "url": "https://www.inaturalist.org/observations/417894798"
+    "autor": "Ron Pasieczna",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/92574233",
+    "url": "https://www.inaturalist.org/observations/92574233"
   },
   "echinus-esculentus-2": {
-    "autor": "Bernard Picton",
+    "autor": "Ron Pasieczna",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/415244236",
-    "url": "https://www.inaturalist.org/observations/415244236"
+    "enlace": "https://www.inaturalist.org/observations/92574233",
+    "url": "https://www.inaturalist.org/observations/92574233"
   },
   "eclogita-1": {
     "autor": "James St. John",
@@ -5724,16 +5724,16 @@
     "url": "https://www.inaturalist.org/observations/201491935"
   },
   "ochlodes-sylvanus-1": {
-    "autor": "BJ Smit",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/418540388",
-    "url": "https://www.inaturalist.org/observations/418540388"
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Large_skipper_(Ochlodes_sylvanus)_ab._no_chequered_marks.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Large_skipper_(Ochlodes_sylvanus)_ab._no_chequered_marks.jpg"
   },
   "ochlodes-sylvanus-2": {
-    "autor": "BJ Smit",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/418540380",
-    "url": "https://www.inaturalist.org/observations/418540380"
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Large_skipper_(Ochlodes_sylvanus)_underside_Bled.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Large_skipper_(Ochlodes_sylvanus)_underside_Bled.jpg"
   },
   "oedipoda-caerulescens-1": {
     "autor": "kostaszontanos",
@@ -7990,16 +7990,16 @@
     "url": "https://www.inaturalist.org/observations/350080538"
   },
   "tellina-tenuis-1": {
-    "autor": "Сергей Крыленко",
+    "autor": "Mikhail Nevsky",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/412660366",
-    "url": "https://www.inaturalist.org/observations/412660366"
+    "enlace": "https://www.inaturalist.org/observations/302711931",
+    "url": "https://www.inaturalist.org/observations/302711931"
   },
   "tellina-tenuis-2": {
-    "autor": "Susan Marley",
+    "autor": "Anna Petrosyan",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/410297222",
-    "url": "https://www.inaturalist.org/observations/410297222"
+    "enlace": "https://www.inaturalist.org/observations/103191200",
+    "url": "https://www.inaturalist.org/observations/103191200"
   },
   "tephrita-1": {
     "autor": "Marek Novotňák",
@@ -8678,5 +8678,233 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/419245983",
     "url": "https://www.inaturalist.org/observations/419245983"
+  },
+  "acilius-sulcatus-1": {
+    "autor": "Donald Davesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/246032329",
+    "url": "https://www.inaturalist.org/observations/246032329"
+  },
+  "acilius-sulcatus-2": {
+    "autor": "Donald Davesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/246032329",
+    "url": "https://www.inaturalist.org/observations/246032329"
+  },
+  "ascidia-mentula-1": {
+    "autor": "Julien Renoult",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/10621669",
+    "url": "https://www.inaturalist.org/observations/10621669"
+  },
+  "ascidia-mentula-2": {
+    "autor": "Lou Wagstaffe",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/343706695",
+    "url": "https://www.inaturalist.org/observations/343706695"
+  },
+  "balanus-balanus-1": {
+    "autor": "Saryu Mae 前 朝琉",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/204690432",
+    "url": "https://www.inaturalist.org/observations/204690432"
+  },
+  "balanus-balanus-2": {
+    "autor": "Charla",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/141048300",
+    "url": "https://www.inaturalist.org/observations/141048300"
+  },
+  "calcinus-tubularis-1": {
+    "autor": "Donald Davesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/83996982",
+    "url": "https://www.inaturalist.org/observations/83996982"
+  },
+  "calcinus-tubularis-2": {
+    "autor": "Jan Ebr & Ivana Ebrová",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/301918140",
+    "url": "https://www.inaturalist.org/observations/301918140"
+  },
+  "camponotus-ligniperda-1": {
+    "autor": "Dezinformator15",
+    "licencia": "CC BY SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Camponotus_ligniperda_brood_transfer_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Camponotus_ligniperda_brood_transfer_2.jpg"
+  },
+  "camponotus-ligniperda-2": {
+    "autor": "Richard Bartz, Munich Makro Freak",
+    "licencia": "CC BY SA 2.5",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg"
+  },
+  "carabus-nemoralis": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Carabus_nemoralis_MHNT_Dos.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carabus_nemoralis_MHNT_Dos.jpg"
+  },
+  "chaetopterus-variopedatus": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/19467015",
+    "url": "https://www.inaturalist.org/observations/19467015"
+  },
+  "cicindela-sylvatica-1": {
+    "autor": "Thomas Gyselinck",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/206497014",
+    "url": "https://www.inaturalist.org/observations/206497014"
+  },
+  "cicindela-sylvatica-2": {
+    "autor": "Maxim Shashkov",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/162817006",
+    "url": "https://www.inaturalist.org/observations/162817006"
+  },
+  "cupido-minimus-1": {
+    "autor": "dphone",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/356885050",
+    "url": "https://www.inaturalist.org/observations/356885050"
+  },
+  "cupido-minimus-2": {
+    "autor": "Michael Knapp",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/125081506",
+    "url": "https://www.inaturalist.org/observations/125081506"
+  },
+  "dolichovespula-media-1": {
+    "autor": "gailhampshire from Cradley, Malvern, U.K",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolichovespula_media_-_Median_Wasp_(43523154942).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolichovespula_media_-_Median_Wasp_(43523154942).jpg"
+  },
+  "dolichovespula-media-2": {
+    "autor": "gailhampshire from Cradley, Malvern, U.K",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Median_Wasp._Dolichovespula_media_(35369679250).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Median_Wasp._Dolichovespula_media_(35369679250).jpg"
+  },
+  "dytiscus-marginalis-1": {
+    "autor": "Fyodor Pudovikov",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/243995858",
+    "url": "https://www.inaturalist.org/observations/243995858"
+  },
+  "dytiscus-marginalis-2": {
+    "autor": "Fyodor Pudovikov",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/243995858",
+    "url": "https://www.inaturalist.org/observations/243995858"
+  },
+  "glycymeris-insubrica-1": {
+    "autor": "Codrin Bucur",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/92339930",
+    "url": "https://www.inaturalist.org/observations/92339930"
+  },
+  "glycymeris-insubrica-2": {
+    "autor": "Paolo Zucca",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/241150072",
+    "url": "https://www.inaturalist.org/observations/241150072"
+  },
+  "hesperia-comma-1": {
+    "autor": "John Hibbard",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/92047866",
+    "url": "https://www.inaturalist.org/observations/92047866"
+  },
+  "hesperia-comma-2": {
+    "autor": "Harukano",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/305783894",
+    "url": "https://www.inaturalist.org/observations/305783894"
+  },
+  "linterna-de-aristoteles-1": {
+    "autor": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+    "licencia": "CC BY SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dientes_de_erizo_de_mar,_linterna_de_Arist%C3%B3teles.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dientes_de_erizo_de_mar,_linterna_de_Arist%C3%B3teles.jpg"
+  },
+  "linterna-de-aristoteles-2": {
+    "autor": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+    "licencia": "CC BY SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Linterna_de_arist%C3%B3teles,_dientes_de_erizo_de_mar.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Linterna_de_arist%C3%B3teles,_dientes_de_erizo_de_mar.jpg"
+  },
+  "musculus-discors": {
+    "autor": "Erin McKittrick",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/41668448",
+    "url": "https://www.inaturalist.org/observations/41668448"
+  },
+  "ostrea-chilensis-1": {
+    "autor": "Javier",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/66625584",
+    "url": "https://www.inaturalist.org/observations/66625584"
+  },
+  "ostrea-chilensis-2": {
+    "autor": "Jenny Saito",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/178140893",
+    "url": "https://www.inaturalist.org/observations/178140893"
+  },
+  "pododesmus-squamula-1": {
+    "autor": "Ian Manning",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/311350850",
+    "url": "https://www.inaturalist.org/observations/311350850"
+  },
+  "pododesmus-squamula-2": {
+    "autor": "Ian Manning",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/311350850",
+    "url": "https://www.inaturalist.org/observations/311350850"
+  },
+  "septifer-bilocularis-1": {
+    "autor": "Agnes Trekker",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/253353794",
+    "url": "https://www.inaturalist.org/observations/253353794"
+  },
+  "septifer-bilocularis-2": {
+    "autor": "Agnes Trekker",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/253353794",
+    "url": "https://www.inaturalist.org/observations/253353794"
+  },
+  "thymelicus-sylvestris-1": {
+    "autor": "SteveM4560",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/177016958",
+    "url": "https://www.inaturalist.org/observations/177016958"
+  },
+  "thymelicus-sylvestris-2": {
+    "autor": "Jerry Lanfear",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/293333169",
+    "url": "https://www.inaturalist.org/observations/293333169"
+  },
+  "zygiella-atrica-1": {
+    "autor": "Therese Phillips",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237799723",
+    "url": "https://www.inaturalist.org/observations/237799723"
+  },
+  "zygiella-atrica-2": {
+    "autor": "Therese Phillips",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237799723",
+    "url": "https://www.inaturalist.org/observations/237799723"
+  },
+  "pilumnus-hirtellus": {
+    "autor": "Ben Jobson",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/245825958",
+    "url": "https://www.inaturalist.org/observations/245825958"
   }
 }

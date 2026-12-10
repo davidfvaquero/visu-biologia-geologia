@@ -1,0 +1,187 @@
+[
+  {
+    "id": "glycymeris-insubrica",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/glycymeris-insubrica-1.webp",
+      "img/glycymeris-insubrica-2.webp"
+    ],
+    "nombre": "Glycymeris insubrica",
+    "alternativas": [
+      "Almeja de perro",
+      "Concha insubrica"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Arcida",
+    "cientifico": "Glycymeris insubrica",
+    "pistas": [
+      "Valva redondeada y gruesa, con estrías finas que salen del umbo.",
+      "Color pardo claro con bandas más oscuras; charnela en arco con muchos dientecillos."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Glycymerididae, las almejas de perro.",
+      "Concha de 30-40 mm, ovalada y gruesa, con costillas finas y charnela arqueada de dientes pequeños.",
+      "Fondos de arena y grava del Mediterráneo y del Atlántico próximo, desde la orilla al submareal.",
+      "Vive enterrada poco profunda y filtra el agua con sus sifones; se entierra con el pie.",
+      "Otras almejas redondeadas tienen la charnela recta y menos dientes.",
+      "Las valvas vacías se acumulan en las playas y son fáciles de encontrar."
+    ]
+  },
+  {
+    "id": "musculus-discors",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/musculus-discors.webp"
+    ],
+    "nombre": "Musculus discors",
+    "alternativas": [
+      "Mejillón de las algas",
+      "Modiolo discordante"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Musculus discors",
+    "pistas": [
+      "Bivalvo pequeño y rechoncho que se esconde entre la vegetación del fondo.",
+      "Concha fina de color verde oliva, con costillas finas y el umbo muy adelantado."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Mytilidae, los mejillones.",
+      "Concha de 15-30 mm, ovalada, fina y verde oliva o pardusca, con estrías radiales finas.",
+      "Atlántico norte, entre algas, raíces de laminarias y huecos de roca.",
+      "Se fija con hilos de biso y forma nidos de algas y biso donde viven varios individuos.",
+      "Mucho más pequeño y redondeado que el mejillón común, con el extremo anterior agudo.",
+      "Es hermafrodita y sus larvas se asientan sobre las algas donde vive la colonia."
+    ]
+  },
+  {
+    "id": "ostrea-chilensis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/ostrea-chilensis-1.webp",
+      "img/ostrea-chilensis-2.webp"
+    ],
+    "nombre": "Ostrea chilensis",
+    "alternativas": [
+      "Ostra chilena",
+      "Ostra de Chile"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Ostreida",
+    "cientifico": "Ostrea chilensis",
+    "pistas": [
+      "Concha irregular y rugosa, pegada a las rocas; una valva es plana y la otra cóncava.",
+      "Interior blanco nacarado y borde ondulado; vive en aguas frías del Pacífico sur."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Ostreidae, las ostras verdaderas.",
+      "Concha de 60-100 mm, muy irregular, con valva izquierda cóncava y derecha plana; interior nacarado.",
+      "Fondos rocosos y bancos submareales de Chile y Nueva Zelanda.",
+      "Se fija a las rocas y filtra plancton con sus branquias; es hermafrodita alternante.",
+      "Otras ostras tienen la concha más lisa y ovalada y viven en otras regiones.",
+      "Es una especie de gran interés comercial y objeto de cultivo en Chile."
+    ]
+  },
+  {
+    "id": "pododesmus-squamula",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/pododesmus-squamula-1.webp",
+      "img/pododesmus-squamula-2.webp"
+    ],
+    "nombre": "Pododesmus squamula",
+    "alternativas": [
+      "Anomia escamosa",
+      "Ostra escamosa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinida",
+    "cientifico": "Pododesmus squamula",
+    "pistas": [
+      "Valva fina y translúcida pegada a rocas y conchas, con un agujero cerca del umbo.",
+      "Concha casi circular, verde o pardusca, con estrías irregulares y borde ondulado."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Anomiidae, las ostras anomia.",
+      "Concha de hasta 20 mm, fina y translúcida, con un seno o agujero por donde sale el biso.",
+      "Atlántico norte, sobre rocas, conchas y algas del submareal.",
+      "Se fija con un biso calcificado que atraviesa la valva inferior.",
+      "Otras anomias son mayores y más opacas; esta es pequeña y de contorno irregular.",
+      "Vive en agregados y tolera aguas frías y turbias."
+    ]
+  },
+  {
+    "id": "tellina-tenuis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/tellina-tenuis-1.webp",
+      "img/tellina-tenuis-2.webp"
+    ],
+    "nombre": "Tellina tenuis",
+    "alternativas": [
+      "Tellina fina",
+      "Almeja fina de arena"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Cardiida",
+    "cientifico": "Tellina tenuis",
+    "pistas": [
+      "Valva delgada y aplanada que se entierra en el sedimento de la orilla.",
+      "Contorno ovalado y alargado, blanco rosado y brillante, con sifones largos."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Tellinidae, las almejas tellina.",
+      "Concha de 20-30 mm, fina, ovalada y algo alargada, blanco rosada y lisa.",
+      "Arenas finas y limpias del Atlántico noreste, desde la orilla hasta aguas someras.",
+      "Vive enterrada y aspira agua con sifones largos; se alimenta de materia orgánica del sedimento.",
+      "Otras tellinas son más gruesas y con estrías marcadas; esta es lisa y frágil.",
+      "Las valvas vacías aparecen en gran número tras las tormentas."
+    ]
+  },
+  {
+    "id": "septifer-bilocularis",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/septifer-bilocularis-1.webp",
+      "img/septifer-bilocularis-2.webp"
+    ],
+    "nombre": "Septifer bilocularis",
+    "alternativas": [
+      "Mejillón bilocular",
+      "Mejillón de dos cámaras"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilida",
+    "cientifico": "Septifer bilocularis",
+    "pistas": [
+      "Bivalvo de valva gruesa y curvada, fijado a rocas de arrecifes tropicales.",
+      "Color verde azulado con costillas radiales; por dentro, un pequeño hueco junto al umbo."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Mytilidae, los mejillones.",
+      "Concha de 20-40 mm, gruesa y triangular, verde azulada con costillas radiales.",
+      "Arrecifes y rocas costeras del Indopacífico, en la zona intermareal y somera.",
+      "Se fija con biso en grietas y paredes batidas por el oleaje.",
+      "La cámara interna junto al umbo, que le da nombre, falta en otros mejillones.",
+      "Soporta bien el oleaje y forma densos racimos en el borde del arrecife."
+    ]
+  }
+]
