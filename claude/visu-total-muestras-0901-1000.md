@@ -97,3 +97,37 @@ Notas:
 - Cada muestra entra con una sola foto cuando no había una segunda toma limpia y distinta: mejor una foto que una dudosa (misma regla que en los lotes 8 y 9).
 - `desmosomas` (Histología, B) sigue sin foto válida y permanece en `lotes/pendientes-foto/Histologia.json`; es el quinto lote seguido. En Commons solo hay dos TEM de 640 px (por debajo del mínimo de 700) y esquemas rotulados.
 - Ninguna foto ha quedado en `img/dudosas/`.
+
+## Lote 10 — Plantas, hongos y líquenes (grupo: deepseek)
+
+Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Entran 18 muestras: las 3 que quedaban en `lotes/pendientes-foto/Plantas.json` y `Hongos.json` (una de ellas se retiró por duplicado, ver notas) y el resto de `claude/visu-total-lista.md` del grupo. Sinónimos y duplicados comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/` antes de redactar. Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA y dominio público), depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~700-800 px de lado mayor y ≤90 KB.
+
+| id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
+|----|------|--------|-----------|-------------|-------|----------|
+| pinus-pinea | planta | Pinus pinea | C | Plantas | 2 | OK |
+| corallina-officinalis | planta | Corallina officinalis | C | Plantas | 2 | OK |
+| fucus-spiralis | planta | Fucus spiralis | C | Plantas | 2 | OK |
+| funaria-hygrometrica | planta | Funaria hygrometrica | C | Plantas | 2 | OK |
+| bryum-argenteum | planta | Bryum argenteum | C | Plantas | 2 | OK |
+| asplenium-adiantum-nigrum | planta | Asplenium adiantum-nigrum | C | Plantas | 2 | OK |
+| juniperus-communis | planta | Juniperus communis | C | Plantas | 2 | OK |
+| ajuga-reptans | planta | Ajuga reptans | C | Plantas | 2 | OK |
+| mentha-spicata | planta | Mentha spicata | C | Plantas | 2 | OK |
+| picea-abies | planta | Picea abies | C | Plantas | 2 | OK |
+| abies-alba | planta | Abies alba | C | Plantas | 2 | OK |
+| erica-scoparia | planta | Erica scoparia | C | Plantas | 2 | OK |
+| pelvetia-canaliculata | planta | Pelvetia canaliculata | C | Plantas | 2 | OK |
+| scenedesmus-sp | planta | Scenedesmus sp. | B | Plantas | 2 | OK |
+| boletus-reticulatus | hongo-liquen | Boletus reticulatus | C | Hongos y líquenes | 2 | OK |
+| amanita-rubescens | hongo-liquen | Amanita rubescens | C | Hongos y líquenes | 2 | OK |
+| russula-cyanoxantha | hongo-liquen | Russula cyanoxantha | C | Hongos y líquenes | 2 | OK |
+| boletus-pinophilus | hongo-liquen | Boletus pinophilus | C | Hongos y líquenes | 2 | OK |
+
+Notas:
+
+- `pinus-pinea` y `boletus-reticulatus` salen de `lotes/pendientes-foto/` (Plantas y Hongos), que quedan **vacíos**. Las fotos anteriores del lote 9 no valían (una con mano sujetando el hongo), así que se buscaron tomas nuevas en Commons; las 4 se revisaron a tamaño completo.
+- `callophyllis-laciniata` (pendiente de Plantas) **no entra: es duplicado**. *Metacallophyllis laciniata* ya está publicada en `lotes/0601-0700/Plantas.json` con el nombre actual y *Callophyllis laciniata* como alternativa. Se quitaron del pendiente, y sus dos fotos y créditos provisionales se borraron.
+- Prioridad: de las filas B libres de Plantas solo quedaban `asterionella-formosa`, `jacinto-de` (es un mineral), `lingulodinium-polyedra`, `oscillatoria-limosa` y `scenedesmus-sp`; el resto de los B de la lista ya estaban publicados con el nombre bien escrito (`vaccinium-myrtillus`, `bromus-sterilis`, `asplenium-scolopendrium`, `amandinea-punctata`, etc.). Entra `scenedesmus-sp` (B). Se descartaron `asterionella-formosa` (la única foto mide 780 px pero el servidor de Commons bloquea la descarga directa del original), `oscillatoria-limosa` (en Commons solo hay portadas de libros y láminas antiguas) y `lingulodinium-polyedra` (solo bioluminiscencia genérica y una micrografía con fondo negro). Los huecos se cubrieron con C del grupo.
+- Hongos y líquenes: todos los B libres eran de microscopía (Aspergillus, Penicillium, Oidium) o líquenes ya publicados; se completó con C de sombrero y poros, con fotos nítidas en su ambiente.
+- Todas las fotos se revisaron por hojas de contactos de 8-12 y las dudosas a tamaño completo. Ninguna ha quedado en `img/dudosas/`; las descartadas eran claramente malas (pliegos de herbario con escala, mapas de distribución, manos, láminas antiguas, fondos negros).
+

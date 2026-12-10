@@ -271,6 +271,15 @@ Créditos retirados de fotos que ya no están en el lote (se conservan aquí par
 - No entran por falta de foto limpia (revisadas y descartadas): `carcinus-aestuarii` (manos, bandejas y sustrato turbio), `diogenes-pugilator` (todas con manos), `spondylus-spinosus` (todas en mano), `flexopecten-flexuosus` (manos, reglas y tela roja), `sphaerechinus-granularis` (tests de museo sobre fondo negro), `tubipora-musica` (solo ejemplares sobre fondo negro), `linyphia-triangularis` (papel cuadriculado y pinzas), `lasius-niger` (una sola toma útil) y `hydroides-norvegicus` (láminas antiguas).
 - `ascidia-mentula-1` se movió a `img/dudosas/` (masa roja poco clara, sin sifones visibles) y consta en `claude/fotos-dudosas.json`; la muestra se publica con la foto 2.
 
+## Lote 10 — plantas, hongos y líquenes (2026-12-10)
+
+- `lotes/pendientes-foto/Plantas.json` y `lotes/pendientes-foto/Hongos.json` quedan **vacíos**.
+- **pinus-pinea**: resuelta; entra en `lotes/0901-1000/Plantas.json` con dos fotos nuevas de Commons (Krzysztof Ziarnek, CC BY-SA 4.0; Jebulon, CC0). Las del lote 9 se habían retirado.
+- **boletus-reticulatus**: resuelta; entra en `lotes/0901-1000/Hongos.json` con dos fotos de George Chernilevsky (dominio público). Se descartó la toma anterior porque una foto llevaba una mano sujetando el hongo.
+- **callophyllis-laciniata**: no entra. Es la misma especie que `metacallophyllis-laciniata`, ya publicada en `lotes/0601-0700/Plantas.json` con el nombre actual y el antiguo como alternativa; se retira del pendiente y se borran sus fotos y créditos provisionales.
+- No entra `asterionella-formosa` (su única foto de Commons mide 780 px y el servidor bloquea la descarga del original), ni `oscillatoria-limosa` (solo portadas de libros y láminas antiguas), ni `lingulodinium-polyedra` (solo bioluminiscencia genérica y una micrografía con fondo negro).
+- Ninguna foto ha quedado en `img/dudosas/`.
+
 ## Lote 10 — vertebrados (2026-12-10)
 
 - **Resueltas y publicadas** en `lotes/0901-1000/` (salen de sus ficheros de `lotes/pendientes-foto/`): `pollachius-virens`, `sardinella-maderensis`, `sardinella-aurita` y `brosme-brosme` (Peces); `pelobates-fuscus` (Anfibios); `clanga-heliaca`, `alectoris-chukar` y `meleagris-gallopavo` (Aves); `phascolarctos-cinereus` (Mamíferos). Todas con 2 o 3 fotos CC BY/CC0 de iNaturalist en fondo natural.

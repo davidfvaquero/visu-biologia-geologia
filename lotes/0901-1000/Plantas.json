@@ -1,0 +1,366 @@
+[
+  {
+    "id": "pinus-pinea",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/pinus-pinea-1.webp", "img/pinus-pinea-2.webp"],
+    "nombre": "Pinus pinea",
+    "alternativas": ["Pino piñonero", "Pino doncel", "Piñonero"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus pinea",
+    "pistas": [
+      "Árbol de copa ancha y redondeada como un parasol, con piñas grandes y sentadas.",
+      "Sus semillas se tuestan y se comen; forma pinares en la costa mediterránea."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), coníferas.",
+      "Copa ancha y redondeada en sombrilla; acículas en parejas; piñas grandes y redondas con semillas aladas.",
+      "Litoral y suelos secos del Mediterráneo; muy plantado en el sur y el centro-oeste peninsular.",
+      "Vivaz y longevo; poliniza por el viento y las piñas tardan unos tres años en madurar.",
+      "Los otros pinos peninsulares tienen copa más irregular o piñas pequeñas; aquí la copa es en parasol.",
+      "Semillas comestibles; madera y sombra en los pinares costeros."
+    ]
+  },
+  {
+    "id": "corallina-officinalis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/corallina-officinalis-1.webp", "img/corallina-officinalis-2.webp"],
+    "nombre": "Corallina officinalis",
+    "alternativas": ["Coralina"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Rhodofitas",
+    "orden": "Corallinaceae",
+    "cientifico": "Corallina officinalis",
+    "pistas": [
+      "Alga de ramitas duras y articuladas, de color rosado, pegada a las rocas.",
+      "Vive en charcas del litoral y blanquea al secarse al sol."
+    ],
+    "info": [
+      "Corallináceas (Corallinaceae); alga roja calcárea.",
+      "Talo rosado o violáceo, articulado en segmentos duros y ramas en penacho.",
+      "Charcas y rocas del intermareal; Atlántico y Mediterráneo; frecuente en Galicia y el Cantábrico.",
+      "Perenne; sus segmentos se calcifican y resisten el oleaje.",
+      "Otras algas rojas no tienen el talo dividido en segmentos calcificados.",
+      "Indica aguas limpias; sus restos forman arenas calcáreas."
+    ]
+  },
+  {
+    "id": "fucus-spiralis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/fucus-spiralis-1.webp", "img/fucus-spiralis-2.webp"],
+    "nombre": "Fucus spiralis",
+    "alternativas": ["Fucus espiral"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Feofitas",
+    "orden": "Fucaceae",
+    "cientifico": "Fucus spiralis",
+    "pistas": [
+      "Alga parda de talo plano y retorcido, sin vejigas, en lo alto de la orilla.",
+      "Queda al aire muchas horas en la bajamar, en costas batidas del norte."
+    ],
+    "info": [
+      "Fucáceas (Fucaceae); alga parda.",
+      "Talo aplanado, pardo verdoso y retorcido, sin vejigas de flotación.",
+      "Franja alta del intermareal en costas atlánticas; en España, Galicia y el Cantábrico.",
+      "Vive horas al aire entre mareas; se reproduce en verano.",
+      "F. vesiculosus lleva vejigas por pares; F. serratus tiene el borde aserrado.",
+      "Resiste muy bien la desecación; se aprovecha como abono."
+    ]
+  },
+  {
+    "id": "funaria-hygrometrica",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/funaria-hygrometrica-1.webp", "img/funaria-hygrometrica-2.webp"],
+    "nombre": "Funaria hygrometrica",
+    "alternativas": ["Musgo de fuego"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Bryophyta",
+    "orden": "Funariaceae",
+    "cientifico": "Funaria hygrometrica",
+    "pistas": [
+      "Plantitas verde claro que cubren suelos removidos y quemados.",
+      "Sus cápsulas cuelgan torcidas de un pie largo y sueltan esporas al viento."
+    ],
+    "info": [
+      "Funariáceas (Funariaceae); musgo.",
+      "Plantas verde claro con hojas ovales y cápsulas asimétricas y colgantes sobre pedicelos largos.",
+      "Suelos removidos, taludes y zonas quemadas; cosmopolita, en toda la Península.",
+      "Anual o bianual; coloniza rápido los suelos alterados y dispersa esporas con el viento.",
+      "Otros musgos no tienen cápsulas tan asimétricas y colgantes.",
+      "Especie pionera tras los incendios; se usa para estudiar la sucesión."
+    ]
+  },
+  {
+    "id": "bryum-argenteum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/bryum-argenteum-1.webp", "img/bryum-argenteum-2.webp"],
+    "nombre": "Bryum argenteum",
+    "alternativas": ["Musgo plateado"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Bryophyta",
+    "orden": "Bryaceae",
+    "cientifico": "Bryum argenteum",
+    "pistas": [
+      "Colonias pequeñas y tupidas con brillo blanquecino en las puntas.",
+      "Crece en muros, tejados y grietas de las ciudades."
+    ],
+    "info": [
+      "Briáceas (Bryaceae); musgo.",
+      "Céspedes pequeños y tupidos; hojas con la punta blanquecina que dan brillo metálico.",
+      "Muros, tejados, grietas y suelos pobres; cosmopolita, en toda España.",
+      "Forma colonias densas que retienen humedad; se propaga por esporas y fragmentos.",
+      "Su brillo claro lo separa de otros musgos verdes del mismo género.",
+      "Indicador de contaminación y de suelos alterados en las ciudades."
+    ]
+  },
+  {
+    "id": "asplenium-adiantum-nigrum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/asplenium-adiantum-nigrum-1.webp", "img/asplenium-adiantum-nigrum-2.webp"],
+    "nombre": "Asplenium adiantum-nigrum",
+    "alternativas": ["Culantrillo negro"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Helechos",
+    "orden": "Aspleniaceae",
+    "cientifico": "Asplenium adiantum-nigrum",
+    "pistas": [
+      "Frondas triangulares y brillantes, con el rabo oscuro y soros alargados por debajo.",
+      "Vive en muros y rocas, incluso al sol, en casi toda la Península."
+    ],
+    "info": [
+      "Aspleniáceas (Aspleniaceae); helecho.",
+      "Frondas triangulares, verde oscuro y brillantes, con pecíolo oscuro y soros alargados en el envés.",
+      "Muros, rocas y taludes, también en sitios secos; casi toda la Península y Baleares.",
+      "Vivaz; esporula de primavera a otoño.",
+      "El culantrillo de pozo es menor y con pinnas redondeadas.",
+      "Tolera el sol y la sequedad; muy común en muros viejos."
+    ]
+  },
+  {
+    "id": "juniperus-communis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/juniperus-communis-1.webp", "img/juniperus-communis-2.webp"],
+    "nombre": "Juniperus communis",
+    "alternativas": ["Enebro común"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Cupressaceae",
+    "cientifico": "Juniperus communis",
+    "pistas": [
+      "Arbusto de montaña con hojas punzantes y bolitas azuladas aromáticas.",
+      "Sus bolitas dan sabor a la ginebra; crece rastrero o como arbolillo."
+    ],
+    "info": [
+      "Cupresáceas (Cupressaceae); conífera.",
+      "Arbusto rastrero o arbolillo con acículas cortas y punzantes y gálbulas azuladas.",
+      "Matorrales y montañas de casi toda la Península; escaso en las tierras bajas del sur.",
+      "Dioico; las gálbulas tardan dos años en madurar.",
+      "La sabina negral tiene hojas más largas y gálbulas rojizas.",
+      "Sus gálbulas aromatizan la ginebra."
+    ]
+  },
+  {
+    "id": "ajuga-reptans",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/ajuga-reptans-1.webp", "img/ajuga-reptans-2.webp"],
+    "nombre": "Ajuga reptans",
+    "alternativas": ["Búgula"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Ajuga reptans",
+    "pistas": [
+      "Herbácea rastrera de flores azul violeta en espiga y hojas ovales brillantes.",
+      "Se extiende por estolones y tapiza prados húmedos en primavera."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Herbácea rastrera con estolones; hojas ovales y brillantes; flores azul violeta en espiga.",
+      "Prados húmedos, bosques y bordes de camino; norte y centro de la Península.",
+      "Perenne; se extiende por estolones y florece en primavera.",
+      "Otras lamiáceas no forman estolones con roseta y espiga azul.",
+      "Se planta en jardines como tapizante."
+    ]
+  },
+  {
+    "id": "mentha-spicata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/mentha-spicata-1.webp", "img/mentha-spicata-2.webp"],
+    "nombre": "Mentha spicata",
+    "alternativas": ["Hierbabuena"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Mentha spicata",
+    "pistas": [
+      "Planta aromática de hojas rugosas y dentadas, con espigas de flores lilas.",
+      "Crece en suelos húmedos y se usa en cocina y en infusiones."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae).",
+      "Hojas ovales, rugosas y dentadas; flores lilas en espigas terminales.",
+      "Suelos húmedos, huertos y riberas; cultivada y asilvestrada en casi toda España.",
+      "Perenne y muy aromática; se extiende por estolones subterráneos.",
+      "El mastrancho tiene hojas redondeadas y peludas.",
+      "Es la planta de cocina por excelencia; se usa en infusiones y como aromatizante."
+    ]
+  },
+  {
+    "id": "picea-abies",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/picea-abies-1.webp", "img/picea-abies-2.webp"],
+    "nombre": "Picea abies",
+    "alternativas": ["Abeto rojo", "Picea"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Picea abies",
+    "pistas": [
+      "Conífera de copa cónica estrecha con piñas que cuelgan de las ramas.",
+      "Sus acículas son cortas y rígidas; su madera sirve para instrumentos."
+    ],
+    "info": [
+      "Pináceas (Pinaceae); conífera.",
+      "Copa cónica y estrecha, acículas cortas y rígidas y piñas colgantes.",
+      "Montañas frías de Europa central y del norte; en España, cultivada y asilvestrada en el Pirineo.",
+      "Vivaz y longeva; las piñas maduran en un año y caen enteras.",
+      "El abeto blanco tiene acículas planas y piñas erguidas.",
+      "Madera para instrumentos musicales y pasta de papel."
+    ]
+  },
+  {
+    "id": "abies-alba",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/abies-alba-1.webp", "img/abies-alba-2.webp"],
+    "nombre": "Abies alba",
+    "alternativas": ["Abeto blanco"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Abies alba",
+    "pistas": [
+      "Conífera de copa cónica con piñas erguidas sobre las ramas.",
+      "Sus acículas planas muestran dos bandas claras por debajo."
+    ],
+    "info": [
+      "Pináceas (Pinaceae); conífera.",
+      "Copa cónica; acículas planas con dos bandas claras en el envés; piñas erguidas.",
+      "Montañas húmedas de Europa; en España, Pirineo, Cordillera Cantábrica y puntos del Sistema Ibérico.",
+      "Vivaz y longeva; las piñas se deshacen en la rama al madurar.",
+      "La picea tiene piñas colgantes y acículas cuadrangulares.",
+      "Madera de calidad y árbol emblemático de los bosques de montaña."
+    ]
+  },
+  {
+    "id": "erica-scoparia",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/erica-scoparia-1.webp", "img/erica-scoparia-2.webp"],
+    "nombre": "Erica scoparia",
+    "alternativas": ["Brezo de escobas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ericaceae",
+    "cientifico": "Erica scoparia",
+    "pistas": [
+      "Arbusto de ramas verdes y flores menudas amarillentas en brezales.",
+      "Sus ramas flexibles se ataban para barrer; rebrota tras el fuego."
+    ],
+    "info": [
+      "Ericáceas (Ericaceae).",
+      "Arbusto de ramas verdes y erguidas, hojas aciculares y flores pequeñas verdoso-amarillentas.",
+      "Brezales y matorrales atlánticos; oeste peninsular, sobre todo Galicia y Portugal.",
+      "Perenne; florece en primavera y rebrota tras el fuego.",
+      "El brezo arbóreo es mayor y con flores blancas.",
+      "Sus ramas se usaban para hacer escobas."
+    ]
+  },
+  {
+    "id": "pelvetia-canaliculata",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/pelvetia-canaliculata-1.webp", "img/pelvetia-canaliculata-2.webp"],
+    "nombre": "Pelvetia canaliculata",
+    "alternativas": ["Alga de canales"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Feofitas",
+    "orden": "Fucaceae",
+    "cientifico": "Pelvetia canaliculata",
+    "pistas": [
+      "Talo pardo estrecho y acanalado que vive en lo más alto de la orilla.",
+      "Aguanta horas al aire entre mareas en costas batidas del norte."
+    ],
+    "info": [
+      "Fucáceas (Fucaceae); alga parda.",
+      "Talo estrecho y acanalado, pardo verdoso, sin nervio ni vejigas.",
+      "Franja alta del intermareal en costas atlánticas; en España, Galicia y el Cantábrico.",
+      "Aguanta muchas horas al aire; se reproduce en verano.",
+      "El alga de vejigas tiene el talo más ancho, con nervio y vejigas.",
+      "Sirve de abono y pienso; abunda en costas batidas."
+    ]
+  },
+  {
+    "id": "scenedesmus-sp",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": ["img/scenedesmus-sp-1.webp", "img/scenedesmus-sp-2.webp"],
+    "nombre": "Scenedesmus sp.",
+    "alternativas": ["Escenedesmo"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Plantae",
+    "grupo": "Clorofitas",
+    "orden": "Scenedesmaceae",
+    "cientifico": "Scenedesmus sp.",
+    "pistas": [
+      "Microalga verde que forma grupitos de células alineadas en el agua.",
+      "Abunda en aguas dulces con nutrientes; se ve al microscopio."
+    ],
+    "info": [
+      "Escenedesmáceas (Scenedesmaceae); alga verde.",
+      "Microalga que forma colonias de 2 a 8 células alineadas.",
+      "Aguas dulces ricas en nutrientes, lagunas y estanques; cosmopolita.",
+      "Se multiplica por autosporas: cada célula da una colonia nueva.",
+      "Pediastrum forma colonias estrelladas; esta, filas de células.",
+      "Se estudia como indicador de contaminación y en biotecnología."
+    ]
+  }
+]

@@ -11,6 +11,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Alluvial_fan_01.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Alluvial_fan_01.JPG"
   },
+  "abies-alba-1": {
+    "autor": "Crusier",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Abies_alba_Silesian_Beskids.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Abies_alba_Silesian_Beskids.jpg"
+  },
+  "abies-alba-2": {
+    "autor": "Jerzy Opioła",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Abies_alba_P26.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Abies_alba_P26.jpg"
+  },
   "acanthocardia-aculeata-1": {
     "autor": "jujurenoult",
     "licencia": "CC BY",
@@ -1097,6 +1109,18 @@
     "enlace": "https://www.inaturalist.org/photos/772027292",
     "url": "https://www.inaturalist.org/photos/772027292"
   },
+  "boletus-pinophilus-1": {
+    "autor": "czech_mushrooms",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Boletus_pinophilus_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Boletus_pinophilus_1.jpg"
+  },
+  "boletus-pinophilus-2": {
+    "autor": "Jukka Vauras",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Boletus_pinophilus_14.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Boletus_pinophilus_14.jpg"
+  },
   "boletus-reticulatus-1": {
     "autor": "George Chernilevsky",
     "licencia": "Public domain",
@@ -1390,18 +1414,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:004_Calliteara_pudibunda_-_pale_tussock_moth_in_Poland.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:004_Calliteara_pudibunda_-_pale_tussock_moth_in_Poland.jpg"
-  },
-  "callophyllis-laciniata-1": {
-    "autor": "Luis Fernández García",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Callophyllis-laciniata-19880601a.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Callophyllis-laciniata-19880601a.jpg"
-  },
-  "callophyllis-laciniata-2": {
-    "autor": "Luis Fernández García",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Callophyllis-laciniata-19880601b.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Callophyllis-laciniata-19880601b.jpg"
   },
   "calluna-vulgaris-1": {
     "autor": "Robert Flogaus-Faust",
@@ -1727,6 +1739,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ceratiten-Platte_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ceratiten-Platte_01.jpg"
+  },
+  "ceratites-2": {
+    "autor": "Gyik Toma (Tommy the paleobear)",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Ceratites_(8012020264).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Ceratites_(8012020264).jpg"
   },
   "cercis-siliquastrum-1": {
     "autor": "Harukano",
@@ -2427,10 +2445,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Alga_(Corallina_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2023-07-28,_DD_39.jpg"
   },
   "corallina-officinalis-2": {
-    "autor": "Ryan Hodnett",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Common_Coralline_(Corallina_officinalis)_-_Gros_Morne_National_Park,_Newfoundland_2019-08-20.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Common_Coralline_(Corallina_officinalis)_-_Gros_Morne_National_Park,_Newfoundland_2019-08-20.jpg"
+    "autor": "Donald Hobern from Copenhagen, Denmark",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Corallina_officinalis_(27809582127).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Corallina_officinalis_(27809582127).jpg"
   },
   "corallium-rubrum-1": {
     "autor": "Bernard Picton",
@@ -3453,6 +3471,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:00_21231_Frankreich_-_Aven_Armand.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:00_21231_Frankreich_-_Aven_Armand.jpg"
+  },
+  "estalactita-2": {
+    "autor": "W. Bulach",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:00_1291_Cevennen,_Frankreich_-_Grotte_des_Demoiselles.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:00_1291_Cevennen,_Frankreich_-_Grotte_des_Demoiselles.jpg"
   },
   "estaurolita-1": {
     "autor": "Zbynek Burival",
@@ -6906,10 +6930,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg"
   },
   "picea-abies-2": {
-    "autor": "MrPanyGoff",
+    "autor": "H. Zell",
     "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Norway_Spruce_cones_(Picea_abies).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Norway_Spruce_cones_(Picea_abies).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Picea_abies_001.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Picea_abies_001.jpg"
   },
   "picus-viridis-1": {
     "autor": "SteveM4560",
