@@ -12,7 +12,7 @@ Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
 | podarcis-bocagei | animal | Podarcis bocagei | C | Reptiles | 3 | OK |
 | psammodromus-hispidus | animal | Psammodromus hispanicus | C | Reptiles | 3 | OK |
 | podarcis-carbonelli | animal | Podarcis carbonelli | C | Reptiles | 3 | OK |
-| clanga-heliaca | animal | Aquila heliaca | C | Aves | 3 | OK |
+| aquila-heliaca | animal | Aquila heliaca | C | Aves | 3 | OK |
 | alectoris-chukar | animal | Alectoris chukar | C | Aves | 3 | OK |
 | meleagris-gallopavo | animal | Meleagris gallopavo | C | Aves | 2 | OK |
 | bonasa-bonasia | animal | Tetrastes bonasia | C | Aves | 3 | OK |
@@ -23,12 +23,12 @@ Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
 | circus-macrourus | animal | Circus macrourus | C | Aves | 3 | OK |
 | aquila-nipalensis | animal | Aquila nipalensis | C | Aves | 3 | OK |
 | phascolarctos-cinereus | animal | Phascolarctos cinereus | B | Mamíferos | 3 | OK |
-| gorilla-gorilla | animal | Gorilla gorilla | C | Mamíferos | 2 | OK |
+| gorilla-gorilla | animal | Gorilla gorilla | B | Mamíferos | 2 | OK |
 | equus-asinus | animal | Equus africanus asinus | B | Mamíferos | 2 | OK |
 
 Notas:
 
-- `bonasa-bonasia` lleva el nombre actual *Tetrastes bonasia* con el antiguo *Bonasa bonasia* en `alternativas` y una línea que lo aclara. `psammodromus-hispidus` lleva *Psammodromus hispanicus* con el antiguo *P. hispidus* como alternativa y línea aclaratoria. `clanga-heliaca` mantiene el id de la lista con *Aquila heliaca* como nombre. `equus-asinus` entra como *Equus africanus asinus* (sinónimo *Equus asinus*).
+- `bonasa-bonasia` lleva el nombre actual *Tetrastes bonasia* con el antiguo *Bonasa bonasia* en `alternativas` y una línea que lo aclara. `psammodromus-hispidus` lleva *Psammodromus hispanicus* con el antiguo *P. hispidus* como alternativa y línea aclaratoria. `aquila-heliaca` usa el id de la lista (el lote lo traía como `clanga-heliaca`) con *Aquila heliaca* como nombre. `equus-asinus` entra como *Equus africanus asinus* (sinónimo *Equus asinus*), pero su id no coincide con el de la lista (`equus-africanus`): la clave queda pendiente de conciliar.
 - Peces: 4 muestras en vez de 6. `sprattus-sprattus` no entra: en iNaturalist solo hay tres fotos y todas llevan mano, regla o el ancla con etiqueta, y la API de Commons estaba limitando peticiones. Se revisaron además `argentina-sphyraena`, `mora-mora`, `molva-dypterygia`, `lepidion-lepidion` y `lepidorhombus-boscii`: sin fotos utilizables (mercado, hielo, manos) o sin ninguna foto con licencia válida. `scophthalmus-rhombus` no se repite: ya estaba publicado en `deck.js` con otro lote.
 - Anfibios y Reptiles: 4 muestras en vez de 4 pedidas (1 anfibio y 3 reptiles). `podarcis-hispanicus` no entra: sus dos únicas fotos de iNaturalist son el animal en la mano.
 - Aves: los 7 huecos se cubrieron con C del grupo porque el único B libre (`morus-basana`) es *Morus bassanus*, ya publicado como `morus-bassanus`.
