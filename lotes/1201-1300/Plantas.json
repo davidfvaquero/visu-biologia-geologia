@@ -2,7 +2,7 @@
   {
     "id": "athyrium-filix-femina",
     "tipo": "planta",
-    "imagenes": ["img/athyrium-filix-femina-1.webp", "img/athyrium-filix-femina-2.webp", "img/athyrium-filix-femina-3.webp"],
+    "imagenes": ["img/athyrium-filix-femina-1.webp", "img/athyrium-filix-femina-2.webp"],
     "nombre": "Athyrium filix-femina",
     "alternativas": ["Helecho hembra"],
     "prioridad": "C",
@@ -77,7 +77,7 @@
   {
     "id": "sphagnum-capillifolium",
     "tipo": "planta",
-    "imagenes": ["img/sphagnum-capillifolium-2.webp", "img/sphagnum-capillifolium-3.webp"],
+    "imagenes": ["img/sphagnum-capillifolium-2.webp"],
     "nombre": "Sphagnum capillifolium",
     "alternativas": ["Esfagno"],
     "prioridad": "C",
@@ -227,7 +227,7 @@
   {
     "id": "lithothamnion-coralioides",
     "tipo": "planta",
-    "imagenes": ["img/lithothamnion-coralioides-2.webp", "img/lithothamnion-coralioides-3.webp"],
+    "imagenes": ["img/lithothamnion-coralioides-2.webp"],
     "nombre": "Lithothamnion corallioides",
     "alternativas": ["Maerl"],
     "prioridad": "C",

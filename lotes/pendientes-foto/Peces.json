@@ -117,5 +117,31 @@
       "El gallo tiene el cuerpo más claro y sin esos cuatro puntos; el rodaballo es mucho mayor y más redondo.",
       "Se pesca con arrastre de fondo; su carne es apreciada aunque la talla es pequeña."
     ]
+  },
+  {
+    "id": "pagrus-pagrus",
+    "tipo": "animal",
+    "imagenes": [],
+    "nombre": "Pagrus pagrus",
+    "alternativas": [
+      "Pargo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "cientifico": "Pagrus pagrus",
+    "pistas": [
+      "Cuerpo ovalado de tono rosado con puntos azules brillantes en el lomo.",
+      "Tritura invertebrados con dientes robustos en fondos de roca y arena."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Sparidae (espáridos).",
+      "Cuerpo ovalado de tono rosado plateado, con motas azules en el dorso y cola ahorquillada.",
+      "Fondos rocosos y arenosos de 10 a 100 m en el Atlántico oriental y el Mediterráneo.",
+      "Hermafrodita protogínico; come invertebrados de fondo y crece despacio.",
+      "El besugo tiene una mancha oscura en el pedúnculo caudal; el pargo es rosado con motas azules.",
+      "Es muy valorado en la pesca comercial y deportiva."
+    ]
   }
 ]

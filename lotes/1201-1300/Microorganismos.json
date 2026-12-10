@@ -1,31 +1,5 @@
 [
   {
-    "id": "serratia-marcescens",
-    "tipo": "histologia",
-    "categoria": "Microorganismos",
-    "imagenes": ["img/serratia-marcescens-1.webp", "img/serratia-marcescens-2.webp"],
-    "nombre": "Serratia marcescens",
-    "alternativas": ["S. marcescens"],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Bacteria",
-    "grupo": "Bacterias",
-    "orden": "Enterobacterales",
-    "cientifico": "Serratia marcescens",
-    "pistas": [
-      "Bastón que forma colonias de color rojo anaranjado, un pigmento raro en las bacterias del intestino.",
-      "Mancha rosada en pan húmedo o en la ducha; en hospitales se pega a catéteres y sondas."
-    ],
-    "info": [
-      "Bacteria Gram negativa con forma de bacilo, familia Yersiniaceae (orden Enterobacterales).",
-      "Cultivo en placa de agar nutritivo; las colonias se ven a simple vista, sin microscopio.",
-      "Colonias redondas, convexas y de color rojo anaranjado por el pigmento prodigiosina.",
-      "Klebsiella y Enterobacter forman colonias mucosas sin ese rojo; Proteus invade toda la placa.",
-      "Oportunista: contamina heridas, vías urinarias y catéteres, sobre todo en hospitales.",
-      "En el suelo, el agua y el polvo; también crece en pan húmedo y en baños, donde deja manchas rosadas."
-    ]
-  },
-  {
     "id": "shigella-dysenteriae",
     "tipo": "histologia",
     "categoria": "Microorganismos",

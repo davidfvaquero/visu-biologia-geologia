@@ -23,7 +23,7 @@
   {
     "id": "foraminiferos",
     "tipo": "fosil",
-    "imagenes": ["img/foraminiferos-1.webp", "img/foraminiferos-2.webp"],
+    "imagenes": ["img/foraminiferos-2.webp"],
     "nombre": "Foraminíferos",
     "alternativas": ["Foraminifera", "Foraminífero"],
     "prioridad": "C",

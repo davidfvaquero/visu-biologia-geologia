@@ -2,7 +2,7 @@
   {
     "id": "dolina",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/dolina-1.webp", "img/dolina-2.webp"],
+    "imagenes": ["img/dolina-2.webp"],
     "nombre": "Dolina",
     "alternativas": ["Dolina kárstica", "Dolinas"],
     "prioridad": "C",
@@ -23,7 +23,7 @@
   {
     "id": "estalagmita",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/estalagmita-1.webp", "img/estalagmita-2.webp"],
+    "imagenes": ["img/estalagmita-2.webp"],
     "nombre": "Estalagmita",
     "alternativas": ["Estalagmitas"],
     "prioridad": "C",
@@ -44,7 +44,7 @@
   {
     "id": "tombolo",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/tombolo-1.webp", "img/tombolo-2.webp"],
+    "imagenes": ["img/tombolo-2.webp"],
     "nombre": "Tómbolo",
     "alternativas": ["Tombolo", "Tómbolos"],
     "prioridad": "C",
@@ -86,7 +86,7 @@
   {
     "id": "pico-piramidal",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/pico-piramidal-1.webp", "img/pico-piramidal-2.webp"],
+    "imagenes": ["img/pico-piramidal-2.webp"],
     "nombre": "Pico piramidal",
     "alternativas": ["Horn", "Pico glaciar"],
     "prioridad": "C",

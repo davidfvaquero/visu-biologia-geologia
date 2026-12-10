@@ -57,8 +57,7 @@
     ],
     "imagenes": [
       "img/cupido-osiris-1.webp",
-      "img/cupido-osiris-2.webp",
-      "img/cupido-osiris-3.webp"
+      "img/cupido-osiris-2.webp"
     ]
   },
   {
@@ -91,35 +90,6 @@
     "imagenes": [
       "img/fabriciana-adippe-1.webp",
       "img/fabriciana-adippe-2.webp"
-    ]
-  },
-  {
-    "id": "apamea-sordens",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "nombre": "Apamea sordens",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Noctuidae",
-    "cientifico": "Apamea sordens",
-    "pistas": [
-      "Ala pardo-rosada con una banda oscura y una mancha blanca junto al borde.",
-      "Su oruga se come las semillas de las gramíneas, a veces las espigas del cereal."
-    ],
-    "info": [
-      "Polilla de la familia Noctuidae (noctuidos).",
-      "Envergadura de 32 a 40 mm; alas pardo-rosadas con banda oscura y una mancha blanca junto al borde.",
-      "Prados, ribazos, cultivos de cereal y jardines; amplia en Europa y presente en España.",
-      "Vuela de junio a julio; la oruga come semillas de gramíneas, incluidas las espigas de trigo y cebada.",
-      "Apamea monoglypha es mayor y más oscura; esta es más clara y con mancha blanca en el ala.",
-      "Sus orugas suben a las espigas y comen los granos: plaga menor del cereal en algunos años."
-    ],
-    "imagenes": [
-      "img/apamea-sordens-1.webp",
-      "img/apamea-sordens-2.webp"
     ]
   },
   {
@@ -214,35 +184,6 @@
     ]
   },
   {
-    "id": "mesoligia-furuncula",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "nombre": "Mesoligia furuncula",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Noctuidae",
-    "cientifico": "Mesoligia furuncula",
-    "pistas": [
-      "Alas estrechas pardo-grisáceas que en reposo se pliegan como un tejado.",
-      "Vuela en verano sobre prados secos; su oruga come gramíneas."
-    ],
-    "info": [
-      "Polilla de la familia Noctuidae (noctuidos).",
-      "Envergadura de 22 a 27 mm; ala estrecha pardo-grisácea con banda oscura y mancha clara en la punta.",
-      "Prados secos, dunas y ribazos con gramíneas; en Europa y en España.",
-      "Vuela de julio a agosto; la oruga se alimenta de gramíneas y pasa el invierno en el suelo.",
-      "Es más pequeña y estrecha que las demás de su grupo; en reposo pliega las alas como un tejado.",
-      "Acude a la luz y al azúcar; su color la hace pasar fácilmente desapercibida."
-    ],
-    "imagenes": [
-      "img/mesoligia-furuncula-1.webp",
-      "img/mesoligia-furuncula-2.webp"
-    ]
-  },
-  {
     "id": "tetramorium-caespitum",
     "tipo": "animal",
     "categoria": "Insectos",
@@ -301,7 +242,6 @@
       "En julio salen machos y reinas alados en enjambres; es la hormiga negra común."
     ],
     "imagenes": [
-      "img/lasius-niger-1.webp",
       "img/lasius-niger-2.webp"
     ]
   }

@@ -2,7 +2,7 @@
   {
     "id": "serpentinita",
     "tipo": "roca",
-    "imagenes": ["img/serpentinita-1.webp", "img/serpentinita-2.webp"],
+    "imagenes": ["img/serpentinita-2.webp"],
     "nombre": "Serpentinita",
     "alternativas": ["Serpentina (roca)"],
     "prioridad": "C",
@@ -68,7 +68,7 @@
   {
     "id": "granulita",
     "tipo": "roca",
-    "imagenes": ["img/granulita-1.webp", "img/granulita-2.webp"],
+    "imagenes": ["img/granulita-1.webp"],
     "nombre": "Granulita",
     "alternativas": ["Granulita (facies)"],
     "prioridad": "C",
@@ -112,7 +112,7 @@
   {
     "id": "diatomita",
     "tipo": "roca",
-    "imagenes": ["img/diatomita-1.webp", "img/diatomita-2.webp"],
+    "imagenes": ["img/diatomita-2.webp"],
     "nombre": "Diatomita",
     "alternativas": ["Tierra de diatomeas", "Kieselguhr"],
     "prioridad": "C",

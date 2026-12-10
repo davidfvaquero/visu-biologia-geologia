@@ -23,7 +23,7 @@
   {
     "id": "io",
     "tipo": "espacio",
-    "imagenes": ["img/io-1.webp", "img/io-2.webp"],
+    "imagenes": ["img/io-1.webp"],
     "nombre": "Ío",
     "alternativas": ["Io", "Júpiter I"],
     "prioridad": "C",
@@ -60,27 +60,6 @@
       "Tiene campo magnético propio; Calisto y Europa no lo tienen.",
       "Cuerpo helado con núcleo rocoso, formado en la nebulosa que dio origen a Júpiter.",
       "Es la única luna con magnetosfera; podría esconder un océano bajo el hielo."
-    ]
-  },
-  {
-    "id": "nebulosa-helice",
-    "tipo": "espacio",
-    "imagenes": ["img/nebulosa-helice-1.webp"],
-    "nombre": "Nebulosa de la Hélice",
-    "alternativas": ["Nebulosa Helix", "NGC 7293"],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Anillo de gas de colores alrededor de una estrella moribunda, en la constelación de Acuario.",
-      "Un Sol del futuro: las capas expulsadas brillan y el núcleo queda como enana blanca."
-    ],
-    "info": [
-      "Nebulosa planetaria.",
-      "A unos 650 años luz; unos 2,5 años luz de diámetro.",
-      "Anillo de gas con tonos rojos y azul turquesa y un punto central brillante.",
-      "No es una nube de formación estelar: es el gas expulsado por una estrella moribunda.",
-      "Una estrella parecida al Sol expulsó sus capas; el núcleo quedó como enana blanca.",
-      "Es una de las nebulosas planetarias más cercanas; se observa en Acuario."
     ]
   },
   {

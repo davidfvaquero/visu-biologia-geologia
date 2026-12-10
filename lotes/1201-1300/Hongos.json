@@ -77,7 +77,7 @@
   {
     "id": "xanthoria-parietina",
     "tipo": "hongo-liquen",
-    "imagenes": ["img/xanthoria-parietina-1.webp", "img/xanthoria-parietina-2.webp", "img/xanthoria-parietina-3.webp"],
+    "imagenes": ["img/xanthoria-parietina-1.webp", "img/xanthoria-parietina-2.webp"],
     "nombre": "Xanthoria parietina",
     "alternativas": ["Liquen naranja"],
     "prioridad": "C",

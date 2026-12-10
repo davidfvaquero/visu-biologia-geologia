@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "epsomita",
+    "tipo": "mineral",
+    "imagenes": [],
+    "nombre": "Epsomita",
+    "alternativas": [
+      "Sal de Epsom"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfato de magnesio hidratado, en cristales finos como agujas que se disuelven en agua.",
+      "Se forma al evaporarse aguas magnesianas; de sabor amargo, se usa en baños y como laxante."
+    ],
+    "info": [
+      "Sulfato hidratado: MgSO4·7H2O.",
+      "Cristales aciculares y fibrosos, incoloros o blancos, en eflorescencias y costras.",
+      "Dureza 2–2,5, muy soluble en agua, sabor amargo y salino; se deshidrata al aire seco.",
+      "El yeso es menos soluble, de dureza 2 y con exfoliación; la mirabilita es sulfato de sodio.",
+      "Evaporítica: precipita al secarse aguas ricas en magnesio; también en cuevas y suelos.",
+      "Las sales de Epsom (laxante y baños); se usó para obtener magnesio; minas de Epsom (Inglaterra)."
+    ]
+  }
+]
