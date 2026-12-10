@@ -21,8 +21,8 @@
       "Sombrero pardo claro, poros finos y pie con una retícula clara y marcada.",
       "Bosques de robles, encinas y castaños del centro y sur de Europa.",
       "Micorrícico; fructifica de verano a otoño.",
-      "El boleto comestible tiene retícula fina en el pie; el negro, sombrero oscuro.",
-      "Comestible muy apreciado."
+      "El boleto comestible (B. edulis) tiene retícula fina y solo en lo alto del pie; el boleto negro, sombrero oscuro.",
+      "Buen comestible, pero exige identificación experta por su parecido con otros boletos."
     ]
   },
   {
@@ -48,7 +48,7 @@
       "Bosques de frondosas y coníferas; casi toda la Península, sobre todo en el norte.",
       "Micorrícica; fructifica de primavera a otoño.",
       "La pantera tiene verrugas blancas y volva con reborde; la oronja, sombrero anaranjado.",
-      "Se come tras cocción, pero se confunde con especies mortales."
+      "Cruda o poco hecha es tóxica; solo con identificación experta y cocción completa, y se confunde con especies mortales."
     ]
   },
   {
@@ -66,15 +66,15 @@
     "cientifico": "Russula cyanoxantha",
     "pistas": [
       "Seta de sombrero verdoso o violáceo con láminas claras que no se rompen al doblarlas.",
-      "Brota bajo robles y hayas en verano y otoño; es comestible."
+      "Brota bajo robles y hayas en verano y otoño; muy buscada por los aficionados."
     ],
     "info": [
       "Russuláceas (Russulaceae); hongos basidiomicetes.",
       "Sombrero verdoso, gris o violáceo; láminas claras, flexibles y untuosas; pie claro.",
-      "Bosques de robles y hayas; casi toda la Península, más frecuente en el norte.",
+      "Bosques de frondosas, sobre todo robles y hayas, y también coníferas; casi toda la Península, más frecuente en el norte.",
       "Micorrícica; fructifica en verano y otoño.",
       "Sus láminas no se rompen al doblarlas, a diferencia de otras especies del género.",
-      "Comestible apreciada."
+      "Comestible apreciada, siempre tras identificación experta."
     ]
   },
   {
@@ -97,10 +97,10 @@
     "info": [
       "Boletáceas (Boletaceae); hongos basidiomicetes.",
       "Sombrero pardo rojizo; poros que pasan de claros a amarillos; pie con retícula rojiza.",
-      "Pinares de montaña, sobre todo de la mitad norte peninsular.",
+      "Pinares y otros bosques de montaña, a menudo en suelos ácidos; sobre todo en la mitad norte peninsular.",
       "Micorrícico; fructifica en verano y otoño.",
-      "El boleto comestible tiene el sombrero más pardo y retícula clara en el pie.",
-      "Comestible muy apreciado."
+      "El boleto comestible (B. edulis) tiene el sombrero más pardo y retícula fina y clara; aquí el pie es rojizo.",
+      "Muy apreciado, pero exige identificación experta por su parecido con otros boletos."
     ]
   }
 ]
