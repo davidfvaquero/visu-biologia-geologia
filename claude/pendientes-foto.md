@@ -488,3 +488,20 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   `polirribosoma` y `espliciosoma` (sin micrografía limpia), `plexo-coroideo` (H&E con rótulos y flechas),
   `meninges` y `ependima` (solo figuras de artículo) y las dos de microglía marcada de Syed07 (collage de 8
   viñetas).
+
+## Lote 13 · Vertebrados (t_e7c87557)
+
+- **Entran 23 muestras** en `lotes/1201-1300/`: Peces 6, Anfibios 1, Reptiles 3, Aves 10 y Mamíferos 3.
+  Detalle, tabla y criterios en `claude/visu-total-muestras-1201-1300.md`.
+- De los cuatro peces que quedaban en `lotes/pendientes-foto/Peces.json`, **ninguno entra**; los cuatro
+  siguen pendientes con su ficha y pistas. `brosme-brosme` (C): solo hay ejemplares muertos en cubeta, caja
+  medidora o sobre la cubierta del barco, y el único vivo es un fotograma de ROV con el pez pálido, borroso y
+  con texto de temperatura y profundidad en el borde.
+- **`sprattus-sprattus`** (Peces, C): sigue pendiente. En iNaturalist y Commons solo hay ejemplares muertos
+  en la orilla, con regla o en la mano, y gaviotas comiéndoselos; no hay una toma viva y limpia.
+- **`lepidorhombus-boscii`** (Peces, C): sigue pendiente. Todas las observaciones son ejemplares muertos
+  sobre hielo, grava o cubierta; no hay ninguna foto del pez vivo en el fondo.
+- **`pollachius-virens`** (Peces, C): sigue pendiente. Las tomas con el pez vivo están dentro de una caja
+  medidora, una cubeta o una bolsa transparente; el resto son ejemplares muertos con regla o en la mano.
+- **La lista B/C de vertebrados estaba agotada** para estos grupos (ver el informe del lote), así que el
+  resto de muestras son especies ibéricas habituales de visu que no estaban en `deck.js`, todas como C.

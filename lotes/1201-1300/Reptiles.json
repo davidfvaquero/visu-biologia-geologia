@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tarentola-mauritanica",
+    "tipo": "animal",
+    "imagenes": [
+      "img/tarentola-mauritanica-1.webp",
+      "img/tarentola-mauritanica-2.webp"
+    ],
+    "nombre": "Tarentola mauritanica",
+    "alternativas": [
+      "Salamanquesa común",
+      "Salamanquesa comun"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Phyllodactylidae",
+    "cientifico": "Tarentola mauritanica",
+    "pistas": [
+      "Reptil de ojos grandes y dedos con láminas que trepa por paredes y rocas.",
+      "Caza insectos de noche cerca de las farolas y suelta la cola si la agarran."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Phyllodactylidae.",
+      "Cuerpo robusto cubierto de tubérculos, pardo grisáceo, con ojos grandes; hasta 20 cm con la cola.",
+      "Muros, rocas y edificios del Mediterráneo occidental, en la Península y Baleares.",
+      "Nocturna e insectívora; pone dos huevos y puede soltar la cola si la atrapan.",
+      "Los gecos del género Hemidactylus tienen otra forma de dedos y carecen de estos tubérculos.",
+      "No es venenosa y ayuda a controlar mosquitos en las casas."
+    ]
+  },
+  {
+    "id": "mauremys-leprosa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/mauremys-leprosa-1.webp",
+      "img/mauremys-leprosa-2.webp"
+    ],
+    "nombre": "Mauremys leprosa",
+    "alternativas": [
+      "Galápago leproso",
+      "Galapago leproso"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Geoemydidae",
+    "cientifico": "Mauremys leprosa",
+    "pistas": [
+      "Reptil de caparazón pardo con manchas y cuello verdoso punteado.",
+      "Toma el sol en las orillas de ríos y acequias; es especie autóctona."
+    ],
+    "info": [
+      "Reptil quelonio de la familia Geoemydidae.",
+      "Caparazón pardo oliváceo con manchas y cuello verdoso punteado de amarillo; hasta 20 cm.",
+      "Ríos, embalses y acequias del suroeste de Europa y del noroeste de África; común en la Península.",
+      "Omnívora; toma el sol en las orillas y pone de 3 a 5 huevos en tierra.",
+      "El galápago europeo tiene el caparazón más liso y oscuro; el de Florida, exótico, lleva manchas rojas.",
+      "Especie autóctona amenazada por la suelta de galápagos exóticos."
+    ]
+  },
+  {
+    "id": "anguis-fragilis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/anguis-fragilis-1.webp",
+      "img/anguis-fragilis-2.webp"
+    ],
+    "nombre": "Anguis fragilis",
+    "alternativas": [
+      "Lución",
+      "Lucion"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Anguidae",
+    "cientifico": "Anguis fragilis",
+    "pistas": [
+      "Lagarto sin patas, parduzco o cobrizo, que se mueve entre la hojarasca.",
+      "Tiene párpados y la cola se le rompe con facilidad; come babosas y lombrices."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Anguidae.",
+      "Lagarto sin patas, de cuerpo cilíndrico y pardo o cobrizo, con escamas lisas; hasta 40 cm.",
+      "Prados húmedos, claros de bosque y jardines de Europa y del oeste de Asia.",
+      "Come babosas y lombrices; es ovovivíparo y la cola se le rompe con facilidad.",
+      "Las culebras no tienen párpados ni cola que se rompa; él sí, y además es inofensivo.",
+      "Puede vivir décadas y pasa desapercibido entre la hojarasca."
+    ]
+  }
+]

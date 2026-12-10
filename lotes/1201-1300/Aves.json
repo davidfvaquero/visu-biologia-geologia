@@ -1,0 +1,303 @@
+[
+  {
+    "id": "phoenicopterus-roseus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/phoenicopterus-roseus-1.webp",
+      "img/phoenicopterus-roseus-2.webp"
+    ],
+    "nombre": "Phoenicopterus roseus",
+    "alternativas": [
+      "Flamenco común",
+      "Flamenco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Phoenicopteridae",
+    "cientifico": "Phoenicopterus roseus",
+    "pistas": [
+      "Ave zancuda de plumaje rosado, cuello largo y pico curvado hacia abajo.",
+      "Filtra pequeños crustáceos en lagunas saladas; cría en colonias con nidos de barro."
+    ],
+    "info": [
+      "Ave del orden Phoenicopteriformes, familia Phoenicopteridae.",
+      "Plumaje rosado y blanco, patas y cuello muy largos, pico curvado con laminillas para filtrar.",
+      "Lagunas saladas, marismas y salinas del Mediterráneo, África y Asia; cría en Fuente de Piedra y el Delta del Ebro.",
+      "Filtra algas y crustáceos; el color rosado procede de los carotenoides de su comida.",
+      "El flamenco enano es menor y de color más intenso; el morito tiene el pico curvado pero plumaje oscuro.",
+      "Nidifica en colonias con nidos de barro en forma de cono."
+    ]
+  },
+  {
+    "id": "ciconia-ciconia",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ciconia-ciconia-1.webp",
+      "img/ciconia-ciconia-2.webp"
+    ],
+    "nombre": "Ciconia ciconia",
+    "alternativas": [
+      "Cigüeña blanca",
+      "Cigueña blanca",
+      "Ciguena blanca"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Ciconiidae",
+    "cientifico": "Ciconia ciconia",
+    "pistas": [
+      "Ave grande de plumaje blanco y negro, con pico y patas rojos.",
+      "Anida en torres y campanarios y camina por los prados buscando ranas."
+    ],
+    "info": [
+      "Ave del orden Ciconiiformes, familia Ciconiidae.",
+      "Grande y blanca con las puntas de las alas negras; pico y patas rojos; unos 2 m de envergadura.",
+      "Prados, cultivos y humedales de Europa, del norte de África y del oeste de Asia.",
+      "Come insectos, anfibios y roedores; anida en torres, campanarios y postes.",
+      "La cigüeña negra es oscura y esquiva; la grulla es gris y no tiene el pico rojo.",
+      "En España muchas ya no migran: se quedan todo el año cerca de vertederos."
+    ]
+  },
+  {
+    "id": "ardea-cinerea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ardea-cinerea-1.webp",
+      "img/ardea-cinerea-2.webp"
+    ],
+    "nombre": "Ardea cinerea",
+    "alternativas": [
+      "Garza real"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Ardeidae",
+    "cientifico": "Ardea cinerea",
+    "pistas": [
+      "Ave gris de cuello largo que se queda quieta en el agua y espera.",
+      "Vuela con el cuello recogido y anida en colonias en árboles altos."
+    ],
+    "info": [
+      "Ave del orden Pelecaniformes, familia Ardeidae.",
+      "Gris azulada, con cuello largo, penacho negro y pico amarillo; unos 95 cm.",
+      "Ríos, lagunas, embalses y costas de Europa, África y Asia.",
+      "Pesca al acecho, inmóvil en el agua; nidifica en colonias en árboles altos.",
+      "La garza imperial es más pequeña y rojiza; las garcetas son blancas.",
+      "Vuela con el cuello recogido en S, a diferencia de cigüeñas y grullas."
+    ]
+  },
+  {
+    "id": "larus-michahellis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/larus-michahellis-1.webp",
+      "img/larus-michahellis-2.webp"
+    ],
+    "nombre": "Larus michahellis",
+    "alternativas": [
+      "Gaviota patiamarilla"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Laridae",
+    "cientifico": "Larus michahellis",
+    "pistas": [
+      "Ave marina blanca y gris con patas amarillas y pico amarillo.",
+      "Nidifica en tejados y acantilados y rebusca en puertos y basuras."
+    ],
+    "info": [
+      "Ave del orden Charadriiformes, familia Laridae.",
+      "Blanca con el dorso gris, patas amarillas y pico amarillo con una mancha roja.",
+      "Litoral y núcleos urbanos del Mediterráneo y del Atlántico ibérico.",
+      "Oportunista: pesca, rebusca basura y come en vertederos; cría en tejados y acantilados.",
+      "La gaviota argéntea tiene las patas rosadas; la sombría tiene el dorso mucho más oscuro.",
+      "Se separó como especie propia de la gaviota argéntea en el siglo XX."
+    ]
+  },
+  {
+    "id": "anas-platyrhynchos",
+    "tipo": "animal",
+    "imagenes": [
+      "img/anas-platyrhynchos-1.webp",
+      "img/anas-platyrhynchos-2.webp"
+    ],
+    "nombre": "Anas platyrhynchos",
+    "alternativas": [
+      "Ánade real",
+      "Anade real",
+      "Azulón",
+      "Azulon"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Anatidae",
+    "cientifico": "Anas platyrhynchos",
+    "pistas": [
+      "Ave acuática de pico ancho; el macho tiene la cabeza verde.",
+      "Nada en lagunas, ríos y estanques de parques; la hembra es parda y moteada."
+    ],
+    "info": [
+      "Ave del orden Anseriformes, familia Anatidae.",
+      "El macho tiene la cabeza verde, anillo blanco y pecho castaño; la hembra es parda y moteada.",
+      "Lagunas, ríos, marismas y estanques urbanos de todo el hemisferio norte.",
+      "Omnívoro; nidifica en el suelo cerca del agua y la hembra cría sola a los patos.",
+      "El ánade rabudo tiene la cola larga y el silbón la cabeza rojiza; el macho de esta especie es verde.",
+      "Es el antepasado de casi todas las razas de pato doméstico."
+    ]
+  },
+  {
+    "id": "alcedo-atthis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/alcedo-atthis-1.webp",
+      "img/alcedo-atthis-2.webp"
+    ],
+    "nombre": "Alcedo atthis",
+    "alternativas": [
+      "Martín pescador",
+      "Martin pescador"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Alcedinidae",
+    "cientifico": "Alcedo atthis",
+    "pistas": [
+      "Ave pequeña de dorso azul eléctrico y vientre naranja, siempre junto al agua.",
+      "Se lanza en picado desde una rama y excava un túnel en la orilla."
+    ],
+    "info": [
+      "Ave del orden Coraciiformes, familia Alcedinidae.",
+      "Pequeña y compacta, con dorso azul brillante, vientre naranja y pico largo y recto.",
+      "Ríos, arroyos y lagunas con ramas donde posarse, en Europa, África y Asia.",
+      "Pesca lanzándose en picado; excava un túnel en la orilla para el nido.",
+      "El abejaruco es mayor y multicolor y caza insectos al vuelo; esta ave es azul y naranja.",
+      "Cierra los ojos con una membrana al zambullirse y vuelve al posadero con el pez."
+    ]
+  },
+  {
+    "id": "upupa-epops",
+    "tipo": "animal",
+    "imagenes": [
+      "img/upupa-epops-1.webp",
+      "img/upupa-epops-2.webp"
+    ],
+    "nombre": "Upupa epops",
+    "alternativas": [
+      "Abubilla"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Upupidae",
+    "cientifico": "Upupa epops",
+    "pistas": [
+      "Ave de colores canela con una cresta que abre como un abanico.",
+      "Sondea el suelo con su pico largo; su nido huele mal a propósito."
+    ],
+    "info": [
+      "Ave del orden Bucerotiformes, familia Upupidae.",
+      "Plumaje canela con bandas blancas y negras en alas y cola, y una cresta eréctil.",
+      "Campiñas, dehesas, huertos y viñedos de Europa, África y Asia.",
+      "Sondea el suelo con el pico buscando insectos; anida en huecos de muros y árboles.",
+      "El pito real trepa por los troncos y tiene el pico recto; el abejaruco es verde y azul.",
+      "La hembra y los pollos impregnan el nido con una secreción fétida como defensa."
+    ]
+  },
+  {
+    "id": "merops-apiaster",
+    "tipo": "animal",
+    "imagenes": [
+      "img/merops-apiaster-1.webp",
+      "img/merops-apiaster-2.webp"
+    ],
+    "nombre": "Merops apiaster",
+    "alternativas": [
+      "Abejaruco",
+      "Abejaruco europeo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Meropidae",
+    "cientifico": "Merops apiaster",
+    "pistas": [
+      "Ave de colores vivos que caza insectos al vuelo, en bandadas.",
+      "Excava galerías en taludes arenosos y golpea a sus presas contra una rama."
+    ],
+    "info": [
+      "Ave del orden Coraciiformes, familia Meropidae.",
+      "Multicolor: verde, azul, amarillo y castaño, con pico largo curvado y dos plumas centrales alargadas.",
+      "Campiñas abiertas con taludes arenosos y ríos, en el sur de Europa y en África.",
+      "Caza abejas, avispas y libélulas en vuelo; cría en colonias en galerías excavadas.",
+      "La abubilla tiene cresta y colores tierra; esta es una de las aves más coloridas del campo.",
+      "Restriega a sus presas contra una rama para quitarles el aguijón antes de tragarlas."
+    ]
+  },
+  {
+    "id": "tyto-alba",
+    "tipo": "animal",
+    "imagenes": [
+      "img/tyto-alba-1.webp",
+      "img/tyto-alba-2.webp"
+    ],
+    "nombre": "Tyto alba",
+    "alternativas": [
+      "Lechuza",
+      "Lechuza común",
+      "Lechuza comun"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Tytonidae",
+    "cientifico": "Tyto alba",
+    "pistas": [
+      "Rapaz nocturna de cara blanca en forma de corazón y vuelo silencioso.",
+      "Anida en graneros y campanarios; se alimenta sobre todo de ratones."
+    ],
+    "info": [
+      "Ave rapaz nocturna del orden Strigiformes, familia Tytonidae.",
+      "Disco facial blanco en forma de corazón, dorso dorado y gris, y vuelo muy silencioso.",
+      "Campiñas, graneros y ruinas de casi todo el mundo salvo los polos.",
+      "Caza ratones y topillos de noche; anida en huecos de edificios y pone de 4 a 7 huevos.",
+      "Los búhos tienen la cara redonda y a menudo penachos; ella tiene el disco en forma de corazón.",
+      "Una pareja puede consumir más de mil roedores al año, por eso se instalan cajas nido."
+    ]
+  },
+  {
+    "id": "athene-noctua",
+    "tipo": "animal",
+    "imagenes": [
+      "img/athene-noctua-1.webp",
+      "img/athene-noctua-2.webp"
+    ],
+    "nombre": "Athene noctua",
+    "alternativas": [
+      "Mochuelo",
+      "Mochuelo europeo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Strigidae",
+    "cientifico": "Athene noctua",
+    "pistas": [
+      "Rapaz pequeña y rechoncha, parda con motas claras y ojos amarillos.",
+      "Se posa en postes y tejados y caza de día insectos y topillos."
+    ],
+    "info": [
+      "Ave rapaz del orden Strigiformes, familia Strigidae.",
+      "Pequeña y rechoncha, parda con motas blancas, ojos amarillos y cejas claras.",
+      "Olivares, campiñas, ruinas y jardines de Europa, África y Asia.",
+      "Crepuscular; come insectos y micromamíferos y anida en huecos de muros y árboles.",
+      "El autillo es más esbelto y gris; esta rapaz es rechoncha y de cola corta.",
+      "Era el ave de Atenea, símbolo de la sabiduría en la Grecia clásica."
+    ]
+  }
+]

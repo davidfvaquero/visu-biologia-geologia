@@ -1421,6 +1421,12 @@
     "enlace": "https://www.inaturalist.org/photos/497041287",
     "url": "https://www.inaturalist.org/photos/497041287"
   },
+  "branchiostoma-lanceolatum-1": {
+    "autor": "Parent Géry",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum_(Pallas,_1774).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum_(Pallas,_1774).jpg"
+  },
   "branta-leucopsis-1": {
     "autor": "alanawheat",
     "licencia": "CC0",
@@ -1444,6 +1450,12 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Brintesia_circe,_Giresun_2017-07-07_01-1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Brintesia_circe,_Giresun_2017-07-07_01-1.jpg"
+  },
+  "brissopsis-lyrifera-1": {
+    "autor": "bernardpicton",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/68777698",
+    "url": "https://www.inaturalist.org/observations/68777698"
   },
   "briza-media-1": {
     "autor": "Peter de Lange",
@@ -1480,12 +1492,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Bromus_sterilis_212820384.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Bromus_sterilis_212820384.jpg"
-  },
-  "brosme-brosme": {
-    "autor": "Vsevolod Rudyi",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/105675585",
-    "url": "https://www.inaturalist.org/photos/105675585"
   },
   "bryum-argenteum-1": {
     "autor": "Daniel Atha",
@@ -3279,10 +3285,10 @@
     "url": "https://www.inaturalist.org/photos/238495915"
   },
   "dicentrarchus-labrax-2": {
-    "autor": "Zoltán Stekkelpak",
+    "autor": "Francesco Cecere",
     "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/580825218",
-    "url": "https://www.inaturalist.org/photos/580825218"
+    "enlace": "https://www.inaturalist.org/photos/148922617",
+    "url": "https://www.inaturalist.org/photos/148922617"
   },
   "diceras-bubalinum-1": {
     "autor": "Ghedoghedo",
@@ -5077,6 +5083,18 @@
     "enlace": "https://www.inaturalist.org/observations/265637503",
     "url": "https://www.inaturalist.org/observations/265637503"
   },
+  "henricia-oculata-1": {
+    "autor": "rebekahbajko",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/217747534",
+    "url": "https://www.inaturalist.org/observations/217747534"
+  },
+  "henricia-oculata-2": {
+    "autor": "rorywilson",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/402140340",
+    "url": "https://www.inaturalist.org/observations/402140340"
+  },
   "hepatocito-1": {
     "autor": "Wikimedia Commons",
     "licencia": "CC BY-SA 3.0",
@@ -6730,18 +6748,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/237827741",
     "url": "https://www.inaturalist.org/observations/237827741"
-  },
-  "mullus-surmuletus-1": {
-    "autor": "Anna C",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/537921419",
-    "url": "https://www.inaturalist.org/photos/537921419"
-  },
-  "mullus-surmuletus-2": {
-    "autor": "Anna C",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/525471619",
-    "url": "https://www.inaturalist.org/photos/525471619"
   },
   "munida-rugosa-1": {
     "autor": "Rebekah Bajkó",
@@ -9298,16 +9304,16 @@
     "url": "https://www.inaturalist.org/photos/3490257"
   },
   "scorpaena-scrofa-1": {
-    "autor": "Tom Heijnen",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/59112263",
-    "url": "https://www.inaturalist.org/photos/59112263"
-  },
-  "scorpaena-scrofa-2": {
     "autor": "Julien Renoult",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/387121277",
     "url": "https://www.inaturalist.org/photos/387121277"
+  },
+  "scorpaena-scrofa-2": {
+    "autor": "Tom Heijnen",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/59114300",
+    "url": "https://www.inaturalist.org/photos/59114300"
   },
   "scyliorhinus-canicula-1": {
     "autor": "Olivier Dugornay",
@@ -9658,10 +9664,10 @@
     "url": "https://www.inaturalist.org/photos/699999205"
   },
   "sparus-aurata-2": {
-    "autor": "Andra Waagmeester",
+    "autor": "Anna C",
     "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/403784957",
-    "url": "https://www.inaturalist.org/photos/403784957"
+    "enlace": "https://www.inaturalist.org/photos/543376575",
+    "url": "https://www.inaturalist.org/photos/543376575"
   },
   "spatangus-purpureus-1": {
     "autor": "Fotios Christodoulou",

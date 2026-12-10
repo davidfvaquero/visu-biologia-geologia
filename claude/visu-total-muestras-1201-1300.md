@@ -87,3 +87,65 @@ Quedan en `lotes/pendientes-foto/` con su ficha y pistas, sin publicar: `desmoso
 TEM de Commons miden 640 px o llevan rótulos TJ/AJ/DS), `boton-gustativo` (solo dibujos, macro de lengua o
 micrografías con marca de agua) y los huecos de Microorganismos (`providencia-rettgeri` no tiene ni una foto
 libre; el resto de las C ya estaban publicadas).
+
+## Lote 13 · Vertebrados (tarjeta t_e7c87557)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **23 muestras
+y 46 fotos**: Peces 6, Anfibios 1, Reptiles 3, Aves 10, Mamíferos 3.
+
+En `lotes/pendientes-foto/` de estos grupos solo quedaban cuatro peces (C) y ninguno traía foto. Se
+revisaron sus candidatas y **ninguno entra**: `brosme-brosme`, `sprattus-sprattus`, `lepidorhombus-boscii`
+y `pollachius-virens` siguen pendientes con su motivo en `claude/pendientes-foto.md`. Las seis muestras de
+Peces salen por tanto de la lista (B agotadas → C del grupo).
+
+Las filas B de la lista para vertebrados están **casi todas ya publicadas** (varias con erratas: `morus-basana`
+= *Morus bassanus*, `lacerta-lepida` = *Timon lepidus*, `bufo-calamita` = *Epidalea calamita*,
+`talpa-talpa` = *Talpa europaea*, `scophthalmus-rhomus` = *Scophthalmus rhombus*, `hyla-arborea` =
+*Hyla molleri*). Las que quedaban libres no servían: `carcharodon-megalodon` es un tiburón fósil,
+`aspitrigla-cuculus` (= *Chelidonichthys cuculus*) y `taurulus-bubalis` ya se habían descartado en lotes
+anteriores, `triturus-vulgaris` no vive en la Península y las C de reptiles y aves eran casi todas especies
+exóticas (Aerodramus, Coilia, Podarcis de Malta y del Egeo, Lagopus…). Por eso, siguiendo la regla «B
+agotadas → C del grupo», el resto se completó con **especies ibéricas habituales de visu que no estaban en
+`deck.js`**: el listado tenía grupos enteros sin representación (ninguna gaviota, garza, cigüeña, flamenco,
+martín pescador, abubilla ni abejaruco; ningún espárido, lubina, doncella, pargo, salamanquesa, galápago,
+lución, nutria, jabalí ni ardilla). Todo entra como **prioridad C** porque ninguna de esas especies ha caído
+en los visus de la lista.
+
+Sinónimos y duplicados comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/` por id y
+por nombre científico. No hay ningún nombre que haya cambiado de género entre las elegidas.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| sparus-aurata | animal | Sparus aurata | C | Peces (Sparidae) | 2 |
+| dicentrarchus-labrax | animal | Dicentrarchus labrax | C | Peces (Moronidae) | 2 |
+| serranus-cabrilla | animal | Serranus cabrilla | C | Peces (Serranidae) | 2 |
+| scorpaena-scrofa | animal | Scorpaena scrofa | C | Peces (Scorpaenidae) | 2 |
+| coris-julis | animal | Coris julis | C | Peces (Labridae) | 2 |
+| pagrus-pagrus | animal | Pagrus pagrus | C | Peces (Sparidae) | 2 |
+| salamandra-salamandra | animal | Salamandra salamandra | C | Anfibios (Salamandridae) | 2 |
+| tarentola-mauritanica | animal | Tarentola mauritanica | C | Reptiles (Phyllodactylidae) | 2 |
+| mauremys-leprosa | animal | Mauremys leprosa | C | Reptiles (Geoemydidae) | 2 |
+| anguis-fragilis | animal | Anguis fragilis | C | Reptiles (Anguidae) | 2 |
+| phoenicopterus-roseus | animal | Phoenicopterus roseus | C | Aves (Phoenicopteridae) | 2 |
+| ciconia-ciconia | animal | Ciconia ciconia | C | Aves (Ciconiidae) | 2 |
+| ardea-cinerea | animal | Ardea cinerea | C | Aves (Ardeidae) | 2 |
+| larus-michahellis | animal | Larus michahellis | C | Aves (Laridae) | 2 |
+| anas-platyrhynchos | animal | Anas platyrhynchos | C | Aves (Anatidae) | 2 |
+| alcedo-atthis | animal | Alcedo atthis | C | Aves (Alcedinidae) | 2 |
+| upupa-epops | animal | Upupa epops | C | Aves (Upupidae) | 2 |
+| merops-apiaster | animal | Merops apiaster | C | Aves (Meropidae) | 2 |
+| tyto-alba | animal | Tyto alba | C | Aves (Tytonidae) | 2 |
+| athene-noctua | animal | Athene noctua | C | Aves (Strigidae) | 2 |
+| sus-scrofa | animal | Sus scrofa | C | Mamíferos (Suidae) | 2 |
+| lutra-lutra | animal | Lutra lutra | C | Mamíferos (Mustelidae) | 2 |
+| sciurus-vulgaris | animal | Sciurus vulgaris | C | Mamíferos (Sciuridae) | 2 |
+
+Fotos de iNaturalist (CC0 y CC BY) y de Wikimedia Commons (CC BY-SA 2.0, 3.0 y 4.0), depuradas con
+`herramientas/depurar_foto.py` en modo recorte (los seres vivos conservan su fondo natural), ~800 px de lado
+mayor y ≤90 KB, con crédito individual en `creditos.json` (clave = nombre del fichero de la foto). Se
+descartaron dibujos, ejemplares muertos en cubeta, barco, hielo o grava, manos, cajas medidoras, reglas,
+marcas de agua y fotogramas de ROV con texto. En `anguis-fragilis-1`, `sus-scrofa-1`, `sus-scrofa-2` y
+`sciurus-vulgaris-2` hubo que recortar porque el fondo vegetal no bajaba de 90 KB.
+
+Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (fotos de una foto,
+animales en mano, ejemplares atropellados, acuarios y collages).

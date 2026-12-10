@@ -1,0 +1,180 @@
+[
+  {
+    "id": "sparus-aurata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/sparus-aurata-1.webp",
+      "img/sparus-aurata-2.webp"
+    ],
+    "nombre": "Sparus aurata",
+    "alternativas": [
+      "Dorada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "cientifico": "Sparus aurata",
+    "pistas": [
+      "Pez ovalado y plateado con un destello dorado en la frente, entre los ojos.",
+      "Tiene dientes en forma de muelas para triturar conchas; vive en praderas y rocas someras."
+    ],
+    "info": [
+      "Pez actinopterigio (teleósteo) de la familia Sparidae (espáridos).",
+      "Cuerpo ovalado y comprimido, gris plateado con reflejos dorados y una banda dorada entre los ojos.",
+      "Fondos costeros de roca y praderas marinas del Atlántico oriental y el Mediterráneo, a pocos metros de profundidad.",
+      "Hermafrodita protándrico: nace macho y parte de la población cambia luego a hembra; tritura moluscos y crustáceos.",
+      "El sargo tiene bandas verticales oscuras y dientes incisivos; el pargo es más rosado y con motas azules.",
+      "Muy apreciada y criada en acuicultura; los juveniles crecen en lagunas costeras."
+    ]
+  },
+  {
+    "id": "dicentrarchus-labrax",
+    "tipo": "animal",
+    "imagenes": [
+      "img/dicentrarchus-labrax-1.webp",
+      "img/dicentrarchus-labrax-2.webp"
+    ],
+    "nombre": "Dicentrarchus labrax",
+    "alternativas": [
+      "Lubina",
+      "Robalo",
+      "Róbalo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Moronidae",
+    "cientifico": "Dicentrarchus labrax",
+    "pistas": [
+      "Pez alargado y plateado con dos aletas dorsales y boca grande; caza en la costa.",
+      "Los jóvenes entran en estuarios y puertos; los adultos desovan mar adentro en invierno."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Moronidae (morónidos).",
+      "Cuerpo alargado y plateado, con dos aletas dorsales separadas y boca grande.",
+      "Aguas costeras, desembocaduras y puertos del Atlántico nororiental y del Mediterráneo.",
+      "Depredador; los juveniles se crían en estuarios y los adultos desovan mar adentro en invierno.",
+      "La baila (D. punctatus) tiene motas oscuras en el dorso; la lubina es lisa y de tono más claro.",
+      "Es uno de los pescados más valorados y buena parte del consumo viene de piscifactoría."
+    ]
+  },
+  {
+    "id": "serranus-cabrilla",
+    "tipo": "animal",
+    "imagenes": [
+      "img/serranus-cabrilla-1.webp",
+      "img/serranus-cabrilla-2.webp"
+    ],
+    "nombre": "Serranus cabrilla",
+    "alternativas": [
+      "Cabrilla"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Serranidae",
+    "cientifico": "Serranus cabrilla",
+    "pistas": [
+      "Pez rechoncho de tonos pardos, con bandas verticales oscuras y motas azules.",
+      "Tiene los dos sexos a la vez y se esconde entre rocas y praderas marinas."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Serranidae (serránidos).",
+      "Cuerpo robusto, pardo rojizo con bandas verticales oscuras y motas azules; hasta unos 25 cm.",
+      "Fondos rocosos y praderas marinas de 5 a 100 m en el Atlántico oriental y el Mediterráneo.",
+      "Hermafrodita simultáneo: tiene ovario y testículo a la vez y puede fecundar sus propios óvulos.",
+      "El mero es mucho mayor y de tonos oscuros; la cabrilla es pequeña y rayada.",
+      "Pone huevos en primavera y verano y es común junto a los rompientes."
+    ]
+  },
+  {
+    "id": "scorpaena-scrofa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/scorpaena-scrofa-1.webp",
+      "img/scorpaena-scrofa-2.webp"
+    ],
+    "nombre": "Scorpaena scrofa",
+    "alternativas": [
+      "Rascacio",
+      "Burraco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaenidae",
+    "cientifico": "Scorpaena scrofa",
+    "pistas": [
+      "Pez de cabeza enorme con crestas y espinas, de color rojizo con manchas.",
+      "Se queda quieto en el fondo y traga presas de golpe; sus pinchos escuecen."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Scorpaenidae (escórpenos).",
+      "Cabeza grande con crestas y espinas y cuerpo rojizo con manchas; puede pasar de 40 cm.",
+      "Fondos rocosos y arenosos desde pocos metros hasta más de 200 m, en el Atlántico y el Mediterráneo.",
+      "Depredador de emboscada; las espinas dorsales llevan glándulas venenosas que provocan dolor.",
+      "El cabracho (S. porcus) es menor y tiene apéndices de piel; el rascacio carece de ellos.",
+      "Su carne es muy apreciada en caldereta; conviene manipularlo con cuidado."
+    ]
+  },
+  {
+    "id": "coris-julis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/coris-julis-1.webp",
+      "img/coris-julis-2.webp"
+    ],
+    "nombre": "Coris julis",
+    "alternativas": [
+      "Doncella",
+      "Julia"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Labridae",
+    "cientifico": "Coris julis",
+    "pistas": [
+      "Pez pequeño y alargado con una franja azul y otra naranja en el costado.",
+      "Duerme enterrado en la arena y cambia de color al hacerse adulto."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Labridae (lábridos).",
+      "Cuerpo alargado; los machos llevan una franja azul y otra anaranjada, las hembras son pardas con una línea clara.",
+      "Praderas marinas y fondos rocosos someros del Mediterráneo y del Atlántico oriental.",
+      "Hermafrodita protogínico: muchas hembras se transforman en machos; duerme enterrada en la arena.",
+      "Los tordos y otras especies parecidas no muestran esa doble franja azul y naranja.",
+      "Cambia de librea al cambiar de sexo y es muy común en el litoral."
+    ]
+  },
+  {
+    "id": "pagrus-pagrus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/pagrus-pagrus-1.webp",
+      "img/pagrus-pagrus-2.webp"
+    ],
+    "nombre": "Pagrus pagrus",
+    "alternativas": [
+      "Pargo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "cientifico": "Pagrus pagrus",
+    "pistas": [
+      "Cuerpo ovalado de tono rosado con puntos azules brillantes en el lomo.",
+      "Tritura invertebrados con dientes robustos en fondos de roca y arena."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Sparidae (espáridos).",
+      "Cuerpo ovalado de tono rosado plateado, con motas azules en el dorso y cola ahorquillada.",
+      "Fondos rocosos y arenosos de 10 a 100 m en el Atlántico oriental y el Mediterráneo.",
+      "Hermafrodita protogínico; come invertebrados de fondo y crece despacio.",
+      "El besugo tiene una mancha oscura en el pedúnculo caudal; el pargo es rosado con motas azules.",
+      "Es muy valorado en la pesca comercial y deportiva."
+    ]
+  }
+]

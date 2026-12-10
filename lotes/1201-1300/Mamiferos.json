@@ -1,0 +1,91 @@
+[
+  {
+    "id": "sus-scrofa",
+    "tipo": "animal",
+    "imagenes": [
+      "img/sus-scrofa-1.webp",
+      "img/sus-scrofa-2.webp"
+    ],
+    "nombre": "Sus scrofa",
+    "alternativas": [
+      "Jabalí",
+      "Jabali"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Suidae",
+    "cientifico": "Sus scrofa",
+    "pistas": [
+      "Mamífero robusto de pelaje oscuro, hocico largo y colmillos curvos.",
+      "Hoza el suelo de noche buscando raíces; las crías llevan rayas."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Suidae.",
+      "Cuerpo robusto y oscuro, hocico largo y móvil y colmillos curvos; pesa entre 60 y 150 kg.",
+      "Bosques, matorrales y cultivos de Europa, Asia y el norte de África; en toda España.",
+      "Omnívoro y hozador; vive en piaras y las crías llevan rayas claras.",
+      "El cerdo doméstico es la misma especie, pero de pelaje claro y hocico corto.",
+      "Se ha vuelto muy abundante y causa daños en cultivos; se caza intensamente."
+    ]
+  },
+  {
+    "id": "lutra-lutra",
+    "tipo": "animal",
+    "imagenes": [
+      "img/lutra-lutra-1.webp",
+      "img/lutra-lutra-2.webp"
+    ],
+    "nombre": "Lutra lutra",
+    "alternativas": [
+      "Nutria",
+      "Nutria europea"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Mustelidae",
+    "cientifico": "Lutra lutra",
+    "pistas": [
+      "Mamífero de río, alargado y pardo, con patas palmeadas y bigotes.",
+      "Come peces y cangrejos; su presencia indica agua limpia."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae.",
+      "Cuerpo alargado y pardo, cola gruesa, patas palmeadas y bigotes largos.",
+      "Ríos, embalses y costas con agua limpia de Europa, Asia y del norte de África.",
+      "Nada con gran agilidad y come peces, cangrejos y anfibios; descansa en madrigueras de orilla.",
+      "El visón americano, exótico, es más pequeño y oscuro y no tiene la cola gruesa.",
+      "Su presencia indica que el río está en buen estado; está protegida."
+    ]
+  },
+  {
+    "id": "sciurus-vulgaris",
+    "tipo": "animal",
+    "imagenes": [
+      "img/sciurus-vulgaris-1.webp",
+      "img/sciurus-vulgaris-2.webp"
+    ],
+    "nombre": "Sciurus vulgaris",
+    "alternativas": [
+      "Ardilla roja"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Sciuridae",
+    "cientifico": "Sciurus vulgaris",
+    "pistas": [
+      "Roedor arborícola de pelaje rojizo y largos penachos en las orejas.",
+      "Guarda semillas y setas entre las ramas; es diurna y salta de árbol en árbol."
+    ],
+    "info": [
+      "Mamífero roedor de la familia Sciuridae.",
+      "Pelaje rojizo, a veces oscuro, con largos penachos en las orejas y cola peluda.",
+      "Pinares, hayedos y robledales de Europa y Asia; en la Península, sobre todo en el norte.",
+      "Diurna y arborícola; come semillas, yemas y setas y almacena comida para el invierno.",
+      "La ardilla gris, introducida, no tiene penachos y es de color gris.",
+      "La ardilla gris americana compite con ella y ha hecho desaparecer poblaciones en Gran Bretaña."
+    ]
+  }
+]
