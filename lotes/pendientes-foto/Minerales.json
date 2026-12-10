@@ -1,29 +1,5 @@
 [
   {
-    "id": "silvana",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "imagenes": [],
-    "nombre": "Silvana (sylvanita)",
-    "alternativas": [
-      "sylvanita"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Teluro de plata y oro, blanco plateado, en cristales o masas en vetas auríferas.",
-      "Mena de oro y plata; brillo metálico y raya gris negruzca."
-    ],
-    "info": [
-      "Teluro, AgAuTe4: silvana o sylvanita, teluro de plata y oro.",
-      "Cristales ortorrómbicos o en masas, blanco plateado a gris.",
-      "Blanco plateado, brillo metálico, dureza 1-2, raya gris negruzca.",
-      "La calaverita es teluro de oro más dorada; la petzita también contiene oro y plata.",
-      "Vetas hidrotermales de oro y plata; asociada a teluroros y otros teluros.",
-      "Mena de oro y plata; yacimientos en Rumania, Estados Unidos, Canadá y España."
-    ]
-  },
-  {
     "id": "clorita",
     "tipo": "mineral",
     "imagenes": [],

@@ -26,30 +26,6 @@
     ]
   },
   {
-    "id": "playa",
-    "tipo": "estructura-geologica",
-    "categoria": "Estructuras y relieve",
-    "imagenes": [],
-    "nombre": "Playa",
-    "alternativas": [
-      "Playas"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Franja de arena suelta entre el mar y la tierra, con dunas o vegetación detrás.",
-      "La construyen el oleaje y las corrientes al depositar sedimento en una costa resguardada."
-    ],
-    "info": [
-      "Forma costera de acumulación (depósito litoral).",
-      "El oleaje, las corrientes de deriva y las mareas acumulan arena, grava y restos de conchas.",
-      "Franja tendida de sedimento suelto, con bermas y, detrás, dunas o cordones litorales.",
-      "La rasa mareal es roca erosionada; la flecha y el tómbolo son acumulaciones alargadas unidas a tierra.",
-      "Playas de Cádiz, Baleares y el litoral mediterráneo; también calas de bolsillo entre acantilados.",
-      "Dependen del aporte de sedimentos: si falta o hay tormentas, retroceden y pierden arena."
-    ]
-  },
-  {
     "id": "falla-transcurrente",
     "tipo": "estructura-geologica",
     "imagenes": [],
