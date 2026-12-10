@@ -370,3 +370,25 @@ quedan vacíos. No hay pendientes nuevos de estos grupos.
 - `shigella-dysenteriae` se publica como `shigella-sp` con micrografías de Gram de *S. sonnei* y *S. flexneri*.
 - Ninguna foto ha quedado en `img/dudosas/`: las descartadas eran claramente malas (rótulos, marca de agua,
   guantes, placas rotuladas, ilustraciones o fondo de toalla).
+
+## Lote 11 · Geología, espacio y fósiles (t_b10342f8)
+
+Wikimedia Commons respondió **429 «Too many requests»** de forma intermitente durante toda la sesión (API,
+miniaturas y `upload.wikimedia.org`), así que no se pudieron bajar fotos utilizables de estas muestras. Todas
+quedan con ficha y pistas en `lotes/pendientes-foto/`:
+
+- `clorita` (Minerales): solo aparecen láminas con regla, cortes con barra de escala, esquemas ACF/AFM o un
+  cuarzo prase con clorita accesoria.
+- `pirargirita` (Minerales): las fotos de la categoría son plata nativa en hilos o cobaltocalcita rosa; la
+  única con cristal oscuro lleva caja y etiqueta.
+- `turba` (Rocas): solo paisajes de turberas, con personas o maquinaria; ningún bloque de turba limpio.
+- `caliza-oolitica` (Rocas): solo láminas delgadas con barra de escala y algún rótulo.
+- `blastoideos` (Fósiles): calcos de museo (maquetas), grabados de Haeckel y láminas rotuladas; ningún fósil
+  real fotografiado limpio.
+- `greenschist`, `tonalita` (Rocas): siguen pendientes del lote 10; ahora solo hay afloramientos, cortes con
+  pie manuscrito o rocas con cartela de museo.
+- `falla-transcurrente` (Estructuras): la categoría de Commons tiene cuatro fotos y todas son de falla normal
+  o con personas.
+- `klippe` (Estructuras): solo dos fotos, ambas esquemas rotulados.
+- `cono-de-deyeccion` (Estructuras): las fotos disponibles son valles con derrubios, no un cono claro; una de
+  ellas es un deslizamiento.

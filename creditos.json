@@ -821,6 +821,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Armillaria-mellea-hallimasch.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Armillaria-mellea-hallimasch.jpg"
   },
+  "arqueociatos-1": {
+    "autor": "Joseph H. Hartman",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Archaeocyatha_plates_(GeoDIL_number_-_1681).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Archaeocyatha_plates_(GeoDIL_number_-_1681).jpg"
+  },
+  "arqueociatos-2": {
+    "autor": "Joseph H. Hartman",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Archaeocyatha_Plates_(GeoDIL_number_-_1679).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Archaeocyatha_Plates_(GeoDIL_number_-_1679).jpg"
+  },
   "ascidia-mentula-1": {
     "autor": "Julien Renoult",
     "licencia": "CC BY",
@@ -1469,11 +1481,41 @@
     "enlace": "https://www.inaturalist.org/observations/301918140",
     "url": "https://www.inaturalist.org/observations/301918140"
   },
+  "calcita-1": {
+    "autor": "Twyla Baker",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calcite_crystals_(GeoDIL_number_-_665).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calcite_crystals_(GeoDIL_number_-_665).jpg"
+  },
+  "calcita-2": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Calcite_crystals_(GeoDIL_number_-_672).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Calcite_crystals_(GeoDIL_number_-_672).jpg"
+  },
   "calcopirita-1": {
     "autor": "Lloyd.james0615",
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Chalcopyrite_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chalcopyrite_1.jpg"
+  },
+  "calcosina-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chalcocite-104084.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chalcocite-104084.jpg"
+  },
+  "calcosina-2": {
+    "autor": "Nessa Eull",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chalcocite_(GeoDIL_number_-_1085).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chalcocite_(GeoDIL_number_-_1085).jpg"
+  },
+  "calcosina-3": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chalcocite-139814.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chalcocite-139814.jpg"
   },
   "caliza-1": {
     "autor": "James St. John",
@@ -3250,6 +3292,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ellisolandia_elongata_(10.3897-BDJ.8.e57461)_Figure_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ellisolandia_elongata_(10.3897-BDJ.8.e57461)_Figure_4.jpg"
   },
+  "enargita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Enargite_(latest_Cretaceous_to_earliest_Tertiary,_62-66_Ma;_Leonard_Mine,_Butte,_Montana,_USA)_1_(18904731016).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Enargite_(latest_Cretaceous_to_earliest_Tertiary,_62-66_Ma;_Leonard_Mine,_Butte,_Montana,_USA)_1_(18904731016).jpg"
+  },
+  "enargita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Enargite_(Hampton_Mine,_Russel_Gulch,_Colorado,_USA)_3_(18308755804).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Enargite_(Hampton_Mine,_Russel_Gulch,_Colorado,_USA)_3_(18308755804).jpg"
+  },
   "engraulis-encrasicolus-1": {
     "autor": "Michel Langeveld",
     "licencia": "CC BY",
@@ -3676,6 +3730,18 @@
     "enlace": "https://www.inaturalist.org/observations/122556653",
     "url": "https://www.inaturalist.org/observations/122556653"
   },
+  "europa-1": {
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA16827",
+    "url": "https://images.nasa.gov/details/PIA16827"
+  },
+  "europa-2": {
+    "autor": "NASA/JPL",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA00294",
+    "url": "https://images.nasa.gov/details/PIA00294"
+  },
   "evernia-prunastri-1": {
     "autor": "Björn S...",
     "licencia": "CC BY-SA 2.0",
@@ -4097,6 +4163,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg"
+  },
+  "galaxia-sombrero-1": {
+    "autor": "NASA/ESA",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA15226",
+    "url": "https://images.nasa.gov/details/PIA15226"
+  },
+  "galaxia-sombrero-2": {
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/0700064",
+    "url": "https://images.nasa.gov/details/0700064"
   },
   "galemys-pyrenaicus-1": {
     "autor": "David Perez",
@@ -5955,6 +6033,18 @@
     "enlace": "https://www.inaturalist.org/photos/168248305",
     "url": "https://www.inaturalist.org/photos/168248305"
   },
+  "migmatita-1": {
+    "autor": "Bjoertvedt",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Barentsburg_museum_IMG_4493_migmatite_Ny-Friesland_Spitsbergen.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Barentsburg_museum_IMG_4493_migmatite_Ny-Friesland_Spitsbergen.JPG"
+  },
+  "migmatita-2": {
+    "autor": "Thomas Eliasson of Geological Survey of Sweden https://www.flickr.com/people/geologicalsurveyofsweden/",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_Dykes_in_Migmatitic_Gneiss_Kosterhavet_Sweden_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolerite_Dykes_in_Migmatitic_Gneiss_Kosterhavet_Sweden_2.jpg"
+  },
   "milvus-migrans-1": {
     "autor": "andrewbazdyrev",
     "licencia": "CC BY",
@@ -6287,6 +6377,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Hubble_image_of_the_Ring_Nebula_(Messier_57).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hubble_image_of_the_Ring_Nebula_(Messier_57).jpg"
   },
+  "nebulosa-cangrejo-1": {
+    "autor": "NASA/ESA",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA03606",
+    "url": "https://images.nasa.gov/details/PIA03606"
+  },
+  "nebulosa-cangrejo-2": {
+    "autor": "NASA/CXC",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053"
+  },
+  "nebulosa-laguna-1": {
+    "autor": "NASA/ESA",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001955"
+  },
+  "nebulosa-laguna-2": {
+    "autor": "NASA/ESA",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000671",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000671"
+  },
   "nebulosa-orion": {
     "autor": "NASA/JPL (Hubble)",
     "licencia": "Dominio publico (NASA)",
@@ -6508,6 +6622,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg"
+  },
+  "oncolitos-1": {
+    "autor": "Hannes Grobe/AWI",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Onkoide-gotland_hg.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Onkoide-gotland_hg.jpg"
   },
   "ooteca-de-1": {
     "autor": "Bernard DUPONT",
@@ -7007,6 +7127,18 @@
     "enlace": "https://www.inaturalist.org/photos/337416063",
     "url": "https://www.inaturalist.org/photos/337416063"
   },
+  "perfil-del-suelo-1": {
+    "autor": "CWALTER",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2013-morbihan-ile-berder-rankosol-granite0109.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2013-morbihan-ile-berder-rankosol-granite0109.jpg"
+  },
+  "perfil-del-suelo-2": {
+    "autor": "Anagoria",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2014-07-06_Bodenprofil_Postd%C3%BCne_mit_Finowboden_Agrarmuseum_Wandlitz_anagoria.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:2014-07-06_Bodenprofil_Postd%C3%BCne_mit_Finowboden_Agrarmuseum_Wandlitz_anagoria.JPG"
+  },
   "perforatus-perforatus-1": {
     "autor": "Sara Navarro",
     "licencia": "CC BY",
@@ -7349,6 +7481,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_-_cone.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_-_cone.jpg"
   },
+  "playa-1": {
+    "autor": "Thomas Woodtli from Zürich, Switzerland",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:-i---i-_(46683785792).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:-i---i-_(46683785792).jpg"
+  },
+  "playa-2": {
+    "autor": "Jeanet Suila",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:1245alfi.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:1245alfi.jpg"
+  },
   "plebejus-argus-1": {
     "autor": "Олеся",
     "licencia": "CC BY",
@@ -7372,6 +7516,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/99960296",
     "url": "https://www.inaturalist.org/observations/99960296"
+  },
+  "pleyades-1": {
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA09263",
+    "url": "https://images.nasa.gov/details/PIA09263"
+  },
+  "pleyades-2": {
+    "autor": "NASA/JPL-Caltech/UCLA",
+    "licencia": "dominio público (NASA)",
+    "enlace": "https://images.nasa.gov/details/PIA13121",
+    "url": "https://images.nasa.gov/details/PIA13121"
   },
   "pliegue-anticlinal-1": {
     "autor": "Rudi Winter",
@@ -7620,6 +7776,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Prehnite_-_Southbury,_Connecticut,_USA.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Prehnite_-_Southbury,_Connecticut,_USA.jpg"
+  },
+  "presa-castor-1": {
+    "autor": "U.S. Fish and Wildlife Service - Midwest Region",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(53718655489).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(53718655489).jpg"
+  },
+  "presa-castor-2": {
+    "autor": "USFWSAlaska",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg"
   },
   "profase-1": {
     "autor": "Natalierussell77",
@@ -8505,11 +8673,35 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Estonian_Museum_of_Natural_History_Specimen_No_193543_photo_(g23_g23-28_1_jpg).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Estonian_Museum_of_Natural_History_Specimen_No_193543_photo_(g23_g23-28_1_jpg).jpg"
   },
+  "silex-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Flint_(Vanport_Flint,_Middle_Pennsylvanian;_Flint_Ridge,_Ohio,_USA)_281.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Flint_(Vanport_Flint,_Middle_Pennsylvanian;_Flint_Ridge,_Ohio,_USA)_281.jpg"
+  },
+  "silex-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Flint_(Vanport_Flint,_Middle_Pennsylvanian;_Flint_Ridge,_Ohio,_USA)_289.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Flint_(Vanport_Flint,_Middle_Pennsylvanian;_Flint_Ridge,_Ohio,_USA)_289.jpg"
+  },
   "sillimanita-2": {
     "autor": "Shannon Heinle",
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sillimanite_schist_(GeoDIL_number_-_366).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sillimanite_schist_(GeoDIL_number_-_366).jpg"
+  },
+  "silvana-1": {
+    "autor": "Koreller",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9um_de_Nantes_-_508_-_Sylvanite_(Roumanie).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9um_de_Nantes_-_508_-_Sylvanite_(Roumanie).jpg"
+  },
+  "silvana-2": {
+    "autor": "jsj1771",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sylvanite_(Romania).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sylvanite_(Romania).jpg"
   },
   "silvina-1": {
     "autor": "Luis Miguel Bugallo Sánchez",

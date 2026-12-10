@@ -1,0 +1,110 @@
+[
+  {
+    "id": "silvana",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/silvana-1.webp",
+      "img/silvana-2.webp"
+    ],
+    "nombre": "Silvana (sylvanita)",
+    "alternativas": [
+      "Silvanita",
+      "sylvanita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Teluro de plata y oro, blanco plateado, en cristales o masas en vetas auríferas.",
+      "Mena de oro y plata; brillo metálico y raya gris negruzca."
+    ],
+    "info": [
+      "Telururo (clase sulfuros), fórmula (Ag,Au)Te₂; sinónimo: silvanita.",
+      "Monoclínico; cristales prismáticos y tabulares, con maclas y caras estriadas.",
+      "Gris acero a blanco plateado, brillo metálico, raya gris; muy blanda (dureza 1,5-2) y densa (unos 8 g/cm³).",
+      "La calaverita es telururo de oro, más dorada; la petzita lleva también oro y plata.",
+      "Vetas hidrotermales de baja temperatura con oro y plata; suele ser de los últimos minerales en formarse.",
+      "Mena menor de oro y plata; yacimientos clásicos en Rumanía (Sacarîmb) y Estados Unidos (Cripple Creek)."
+    ]
+  },
+  {
+    "id": "calcosina",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/calcosina-1.webp",
+      "img/calcosina-2.webp",
+      "img/calcosina-3.webp"
+    ],
+    "nombre": "Calcosina",
+    "alternativas": [
+      "Calcocita",
+      "Calcosita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfuro de cobre gris y opaco que se empaña de negro azulado; es mena muy rica del metal.",
+      "Aparece en la zona enriquecida de los yacimientos, donde el agua arrastra cobre hacia abajo."
+    ],
+    "info": [
+      "Sulfuro (clase sulfuros), fórmula Cu₂S; también llamada calcocita.",
+      "Ortorrómbica por debajo de 103 °C y hexagonal por encima; cristales tabulares o masas granudas.",
+      "Gris plomo oscuro con pátina negra o azulada, brillo metálico, raya gris oscura; dureza 2,5-3 y densidad 5,5-5,8.",
+      "La bornita es más rosada e iridiscente y la covellina tiene brillo más azul; también son sulfuros de cobre.",
+      "Se forma en la zona de enriquecimiento supergénico, al reaccionar aguas ricas en cobre con sulfuros primarios.",
+      "Mena importante de cobre (cerca del 80 % de Cu); común en las zonas ricas de los yacimientos de Huelva."
+    ]
+  },
+  {
+    "id": "enargita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/enargita-1.webp",
+      "img/enargita-2.webp"
+    ],
+    "nombre": "Enargita",
+    "alternativas": [
+      "Enantita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales alargados o masas negras de brillo metálico, con raya negra y pátina oscura.",
+      "Lleva arsénico además de cobre y azufre; aparece en vetas hidrotermales junto a otros sulfuros."
+    ],
+    "info": [
+      "Sulfuro (sulfosal), fórmula Cu₃AsS₄; es el extremo con arsénico de la serie enargita-famatinita.",
+      "Ortorrómbica; cristales alargados y estriados o masas granudas negras.",
+      "Blanco plateado con pátina negra, brillo metálico, raya negra; dureza 3 y densidad 4,4-4,5.",
+      "La tetraedrita y la tenantita son muy parecidas pero llevan antimonio; la luzonita es su polimorfo tetragonal.",
+      "Secundaria, en vetas hidrotermales de temperatura media con calcopirita, pirita y covellina.",
+      "Mena de cobre (unos 48 % de Cu) y de arsénico; clásica de Perú y de los yacimientos andinos."
+    ]
+  },
+  {
+    "id": "calcita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/calcita-1.webp",
+      "img/calcita-2.webp"
+    ],
+    "nombre": "Calcita",
+    "alternativas": [
+      "Espato calizo",
+      "Calcitas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales incoloros o blanquecinos que rompen en romboedros y burbujean con un ácido.",
+      "Forma calizas, mármoles, estalactitas y drusas de cueva; es el carbonato más común."
+    ],
+    "info": [
+      "Carbonato (clase carbonatos), fórmula CaCO₃; el mineral más común de su grupo.",
+      "Trigonal; cristales romboédricos o escalenoédricos, a menudo en drusas y geodas.",
+      "Incolora, blanca o teñida; brillo vítreo, dureza 3, exfoliación romboédrica perfecta y efervescencia con ácido.",
+      "El aragonito tiene la misma fórmula pero cristaliza en el sistema rómbico; la dolomita lleva además magnesio.",
+      "Precipita en mares, cuevas y fuentes, y la fabrican organismos con concha o esqueleto.",
+      "Cemento, cal y roca ornamental; aparece en calizas y mármoles de casi toda España."
+    ]
+  }
+]

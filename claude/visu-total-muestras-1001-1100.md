@@ -195,3 +195,54 @@ Notas:
   segunda línea de que no es un corte teñido sino una foto macro del estuche.
 - `boton-gustativo`: dos tomas de la serie de John Alan Elson (40x y 100x), recortada la franja inferior donde
   venían el pie de foto y la marca «3dham.com».
+
+## Lote 11 · Geología, espacio y fósiles (t_b10342f8)
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras geológicas 6, Espacio 5 (~27). Entran
+**16 muestras y 32 fotos** en `lotes/1001-1100/`. El resto (10 muestras) queda en `lotes/pendientes-foto/`
+con ficha y pistas porque Wikimedia Commons devolvió **429 «Too many requests»** de forma intermitente durante
+toda la sesión (también en `upload.wikimedia.org`): no se pudo descargar ninguna foto utilizable de esos
+especímenes.
+
+| id | tipo | nombre | prioridad | grupo | fotos | créditos |
+|----|------|--------|-----------|-------|-------|----------|
+| silvana | mineral | Silvana (sylvanita) | C | Minerales | 2 | OK |
+| calcosina | mineral | Calcosina | C | Minerales | 3 | OK |
+| calcita | mineral | Calcita | C | Minerales | 2 | OK |
+| enargita | mineral | Enargita | C | Minerales | 2 | OK |
+| migmatita | roca | Migmatita | C | Rocas | 2 | OK |
+| silex | roca | Sílex | C | Rocas | 2 | OK |
+| oncolitos | fosil | Oncolitos | C | Fósiles | 1 | OK |
+| arqueociatos | fosil | Arqueociatos | C | Fósiles | 2 | OK |
+| presa-castor | estructura-geologica | Presa de castor | B | Estructuras y relieve | 2 | OK |
+| playa | estructura-geologica | Playa | C | Estructuras y relieve | 2 | OK |
+| perfil-del-suelo | estructura-geologica | Perfil del suelo | C | Estructuras y relieve | 2 | OK |
+| nebulosa-cangrejo | espacio | Nebulosa del Cangrejo | C | Espacio | 2 | OK |
+| galaxia-sombrero | espacio | Galaxia del Sombrero | C | Espacio | 2 | OK |
+| nebulosa-laguna | espacio | Nebulosa de la Laguna | C | Espacio | 2 | OK |
+| europa | espacio | Europa | C | Espacio | 2 | OK |
+| pleyades | espacio | Pléyades | C | Espacio | 2 | OK |
+
+- **Fotos**: minerales, rocas y fósiles de Wikimedia Commons (CC0, CC BY 2.0 y CC BY-SA), depuradas con
+  `herramientas/depurar_foto.py` en modo `sin_fondo` (recorte limpio). Estructuras con `--modo recorte`
+  (fondo natural). Espacio con imágenes de **dominio público de la NASA** (`images.nasa.gov`), también en modo
+  recorte. Todas revisadas a tamaño completo y en hoja de contactos; descartadas las que llevaban rótulos,
+  reglas, monedas, pinzas, dedos, hojas de contactos o pie de foto (p. ej. el martillo geológico de
+  `OncolitesAlamoBreccia`, el pie de foto de las imágenes Hubble del Catálogo Messier y las láminas con
+  números de las fotografías de arqueociatos).
+- **Pistas**: 2 por muestra, ≤120 caracteres. Corregidas las que contenían palabras de la respuesta
+  («galaxia», «luna», «dique») tras el aviso de `validar_lote.py`.
+- **Fichas**: 6 líneas con los rótulos del encargo, datos cotejados en Wikipedia (minerales: clase, fórmula,
+  sistema, propiedades; rocas: composición y textura; fósiles: grupo y edad; espacio: distancia y tamaño).
+  Donde dos fuentes discrepan (p. ej. el tipo de la galaxia del Sombrero, lenticular o espiral Sa) se redacta
+  solo lo que ambas aceptan.
+- **Excepciones de lista** (no estaban en `claude/visu-total-lista.md`): `calcita` (mineral más común y aun
+  así ausente del deck), `migmatita`, `silex` y `caliza-oolitica` (el grupo Rocas había agotado sus filas B/C
+  libres), y las cinco de Espacio (la lista solo deja dos filas C, cinturón de asteroides y de Kuiper, que no
+  tienen fotos reales: solo esquemas). Se eligen objetos con foto real de NASA/ESA y peso clásico en los visus.
+- **Una sola foto**: `oncolitos` (la segunda candidata, una caliza oncolítica de Ohio, no se pudo recortar:
+  rembg borró casi todo el ejemplar) y `silvana`/`calcosina` no afectadas.
+- **Estados de los pendientes** (con ficha y pistas en `lotes/pendientes-foto/`): `clorita`, `pirargirita`,
+  `turba`, `caliza-oolitica`, `blastoideos` (nuevos) y `greenschist`, `tonalita`, `falla-transcurrente`,
+  `klippe`, `cono-de-deyeccion` (ya estaban). Motivo: 429 de Commons y, en los casos revisados, candidatas con
+  regla, etiqueta de museo, pies de foto o ejemplares mezclados.

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "nebulosa-cangrejo",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-cangrejo-1.webp",
+      "img/nebulosa-cangrejo-2.webp"
+    ],
+    "nombre": "Nebulosa del Cangrejo",
+    "alternativas": [
+      "Nebulosa del Cangrejo",
+      "M1",
+      "NGC 1952"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Restos de una estrella que estalló en 1054; filamentos anaranjados en expansión.",
+      "En su centro hay una estrella de neutrones que gira treinta veces por segundo."
+    ],
+    "info": [
+      "Resto de supernova (nebulosa de plerión): M1, NGC 1952.",
+      "A unos 6.300 años luz; unos 6 años luz de diámetro y un radio de 3 años luz.",
+      "Filamentos anaranjados y azulados enmarañados, en expansión, con el púlsar en el centro.",
+      "La nebulosa del Anillo es también un resto de supernova, pero una burbuja regular; la de Orión es una guardería de estrellas.",
+      "Nació de la supernova SN 1054, visible a plena luz del día; se expande a unos 1.500 km/s.",
+      "Su púlsar gira 30 veces por segundo; fue la primera prueba de que las supernovas dejan estrellas de neutrones."
+    ]
+  },
+  {
+    "id": "galaxia-sombrero",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/galaxia-sombrero-1.webp",
+      "img/galaxia-sombrero-2.webp"
+    ],
+    "nombre": "Galaxia del Sombrero",
+    "alternativas": [
+      "Galaxia del Sombrero",
+      "M104",
+      "NGC 4594"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Vista de canto, con un abultamiento central brillante y una banda de polvo oscura.",
+      "Está en Virgo, a unos treinta millones de años luz; se ve con prismáticos."
+    ],
+    "info": [
+      "Galaxia (M104, NGC 4594) vista casi de canto.",
+      "A unos 30 millones de años luz; el disco supera los 50.000 años luz de diámetro.",
+      "Núcleo brillante y abultado, con una banda de polvo oscura que cruza el disco como el ala de un sombrero.",
+      "Andrómeda es una espiral vista de cara; esta se ve de canto y por eso muestra la banda de polvo.",
+      "Galaxia de tipo temprano (lenticular, a veces clasificada como espiral Sa), con un bulbo enorme.",
+      "En su halo hay casi dos mil cúmulos globulares; está en la constelación de Virgo."
+    ]
+  },
+  {
+    "id": "nebulosa-laguna",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-laguna-1.webp",
+      "img/nebulosa-laguna-2.webp"
+    ],
+    "nombre": "Nebulosa de la Laguna",
+    "alternativas": [
+      "Nebulosa de la Laguna",
+      "M8",
+      "NGC 6523"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Nube rosada y difusa con una franja oscura en medio, en la constelación de Sagitario.",
+      "Región de formación estelar a unos 5.000 años luz, con estrellas muy jóvenes."
+    ],
+    "info": [
+      "Nebulosa de emisión (región H II): M8, NGC 6523.",
+      "A unos 5.000 años luz; mide unos 70 por 30 años luz.",
+      "Nube rosada y difusa con una laguna oscura en medio y el cúmulo NGC 6530 en su borde.",
+      "La nebulosa de Orión es otra región H II; la del Anillo es un resto de supernova, no una guardería de estrellas.",
+      "Nube de gas y polvo iluminada por estrellas jóvenes y masivas, que la esculpen y la ionizan.",
+      "En ella se han descubierto objetos Herbig-Haro y glóbulos de Bok: estrellas naciendo."
+    ]
+  },
+  {
+    "id": "europa",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/europa-1.webp",
+      "img/europa-2.webp"
+    ],
+    "nombre": "Europa",
+    "alternativas": [
+      "Europa (satélite)",
+      "Júpiter II"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpo helado del sistema joviano, con largas grietas oscuras y casi sin cráteres.",
+      "Bajo su corteza de hielo esconde un océano de agua salada, candidato a tener vida."
+    ],
+    "info": [
+      "Satélite natural de Júpiter; uno de los cuatro galileanos.",
+      "A unos 671.000 km de Júpiter; su diámetro es de 3.122 km, algo menor que el de la Luna.",
+      "Superficie helada, muy lisa y brillante, con largas fracturas oscuras y pocos cráteres.",
+      "Ío es amarilla y volcánica; Ganímedes es mayor y tiene campo magnético propio.",
+      "Tiene un océano salado bajo el hielo, calentado por las mareas de Júpiter, y un núcleo rocoso.",
+      "Candidata a albergar vida; las sondas Juice (ESA) y Europa Clipper (NASA) la estudiarán en la década de 2030."
+    ]
+  },
+  {
+    "id": "pleyades",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/pleyades-1.webp",
+      "img/pleyades-2.webp"
+    ],
+    "nombre": "Pléyades",
+    "alternativas": [
+      "Las Pléyades",
+      "M45",
+      "Siete hermanas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Grupo de estrellas azules muy juntas, visible a simple vista en el cielo de invierno.",
+      "Cúmulo joven de estrellas calientes envuelto en polvo azulado, en la constelación del Toro."
+    ],
+    "info": [
+      "Cúmulo abierto de estrellas (M45), un asterismo de estrellas jóvenes.",
+      "A unos 440 años luz; reúne cerca de un millar de estrellas y se extiende por más de un grado en el cielo.",
+      "Estrellas azules muy brillantes, muchas en parejas, envueltas en nebulosas de reflexión azuladas.",
+      "La nebulosa de Orión es gas iluminado; aquí son estrellas con restos de polvo que reflejan su luz.",
+      "Cúmulo joven, de unos 100 millones de años, nacido de una nube molecular; se dispersará con el tiempo.",
+      "Se ve a simple vista como seis o siete estrellas; está en Tauro y se conoce desde la Antigüedad."
+    ]
+  }
+]

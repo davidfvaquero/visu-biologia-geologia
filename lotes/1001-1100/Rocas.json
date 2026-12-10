@@ -1,0 +1,58 @@
+[
+  {
+    "id": "migmatita",
+    "tipo": "roca",
+    "imagenes": [
+      "img/migmatita-1.webp",
+      "img/migmatita-2.webp"
+    ],
+    "nombre": "Migmatita",
+    "alternativas": [
+      "Migmatitas",
+      "Migmática"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca bandeada con venas claras de grano grueso entre bandas oscuras y plegadas.",
+      "Se forma en el núcleo de las montañas, cuando la roca se calienta tanto que empieza a fundir."
+    ],
+    "info": [
+      "Roca metamórfica de alto grado, en el límite con las rocas ígneas.",
+      "Leucosoma de cuarzo y feldespato, melanosoma de biotita y anfíbol, y paleosoma del protolito.",
+      "Bandeada y heterogénea: venas claras granudas entre bandas oscuras, a menudo plegadas.",
+      "Fusión parcial (anatexia) de rocas metamórficas a más de 650-700 °C, en el núcleo de los orógenos.",
+      "El gneis está foliado pero no fundido; la migmatita muestra ya la segregación del fundido.",
+      "Marca el paso del metamorfismo al magmatismo; abunda en el Macizo Ibérico (Salamanca, Galicia)."
+    ]
+  },
+  {
+    "id": "silex",
+    "tipo": "roca",
+    "imagenes": [
+      "img/silex-1.webp",
+      "img/silex-2.webp"
+    ],
+    "nombre": "Sílex",
+    "alternativas": [
+      "Pedernal",
+      "Sílex (roca)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca muy dura, de fractura lisa y cortante, que raya el vidrio y no burbujea con ácido.",
+      "Aparece en nódulos dentro de calizas y fue la materia prima de las herramientas de piedra."
+    ],
+    "info": [
+      "Roca sedimentaria silícea; no es un mineral, aunque se le llame piedra.",
+      "Cuarzo microcristalino y criptocristalino, calcedonia, moganita y ópalo.",
+      "Criptocristalina, muy dura y de fractura concoidal, con bordes cortantes; colores variados, a menudo gris o negruzca.",
+      "Se forma por reemplazamiento y diagénesis de rocas sedimentarias, en nódulos o bandas dentro de calizas.",
+      "La caliza es blanda y efervesce con ácido; el sílex no efervesce y raya el vidrio.",
+      "Materia prima de herramientas y armas desde el Paleolítico; nódulos en calizas de toda la Península."
+    ]
+  }
+]

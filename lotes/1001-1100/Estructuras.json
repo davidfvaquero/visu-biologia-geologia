@@ -1,0 +1,84 @@
+[
+  {
+    "id": "presa-castor",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/presa-castor-1.webp",
+      "img/presa-castor-2.webp"
+    ],
+    "nombre": "Presa de castor",
+    "alternativas": [
+      "Presa de castores",
+      "Dique de castor"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Barrera de ramas y lodo que el roedor levanta para embalsar un arroyo.",
+      "Charca de agua estancada aguas arriba, con ramas atravesando el curso."
+    ],
+    "info": [
+      "Forma del relieve zoogénica: dique de ramas y lodo sobre un arroyo.",
+      "El animal acumula ramas y barro para embalsar el agua y proteger su madriguera.",
+      "Dique transversal vegetal e irregular, con una charca de agua estancada aguas arriba.",
+      "Una presa humana es de hormigón o de tierra compactada, no de ramas sueltas.",
+      "Cursos fluviales del norte de la Península, donde se ha reintroducido el castor europeo.",
+      "Crea humedales, retiene sedimentos y modifica el drenaje del río."
+    ]
+  },
+  {
+    "id": "playa",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/playa-1.webp",
+      "img/playa-2.webp"
+    ],
+    "nombre": "Playa",
+    "alternativas": [
+      "Playas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Franja de arena suelta entre el mar y la tierra, con dunas o vegetación detrás.",
+      "La construyen el oleaje y las corrientes al depositar sedimento en una costa resguardada."
+    ],
+    "info": [
+      "Forma costera de acumulación: un depósito litoral.",
+      "El oleaje, las corrientes de deriva y las mareas acumulan arena, grava y restos de conchas.",
+      "Franja tendida de sedimento suelto, con bermas y, detrás, dunas o cordones litorales.",
+      "La rasa mareal es roca erosionada; la flecha y el tómbolo son acumulaciones alargadas unidas a tierra.",
+      "Playas de Cádiz, Baleares y el litoral mediterráneo; también calas de bolsillo entre acantilados.",
+      "Dependen del aporte de sedimentos: si falta o hay temporales, retroceden y pierden arena."
+    ]
+  },
+  {
+    "id": "perfil-del-suelo",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/perfil-del-suelo-1.webp",
+      "img/perfil-del-suelo-2.webp"
+    ],
+    "nombre": "Perfil del suelo",
+    "alternativas": [
+      "Perfil edáfico",
+      "Horizontes del suelo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Corte vertical de tierra con capas de distinto color y textura, paralelas a la superficie.",
+      "Cada capa se nombra con una letra; el humus queda arriba y la roca alterada, abajo."
+    ],
+    "info": [
+      "Estructura edáfica: la sucesión de horizontes que forma un suelo.",
+      "La meteorización y la actividad de plantas y organismos diferencian capas con el paso del tiempo.",
+      "Corte vertical con capas de distinto color y textura, nombradas con letras (O, A, E, B, C, R).",
+      "El horizonte A es oscuro y rico en humus; el B, de acumulación; el C, roca alterada; el R, la roca madre.",
+      "Se ve en cortes de carretera, canteras y taludes; suelos rojos de la Meseta o rankers de montaña.",
+      "El perfil resume la historia del suelo y sirve para clasificarlo y valorar su fertilidad."
+    ]
+  }
+]
