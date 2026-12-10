@@ -428,3 +428,13 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   sesión; las miniaturas se pudieron bajar por `commons.wikimedia.org/w/thumb.php?f=<fichero>&w=<ancho>`.
 - Ninguna foto a `img/dudosas/`: las descartadas eran claramente malas (manos, reglas, etiquetas, fondos
   negros, collages de valvas).
+
+## Lote 12 — vertebrados (2026-12-10)
+
+- **Resueltas y publicadas** en `lotes/1101-1200/`: `sprattus-sprattus` (Commons, Ecomare/Oscar Bos, CC BY-SA 4.0),
+  `pollachius-virens` (iNaturalist, CC0) y `lepidorhombus-boscii` (Commons, Ifremer/Isabelle Cheret, CC BY 4.0).
+- **Sigue pendiente** `brosme-brosme`: revisadas la categoría de Commons y 10 observaciones de iNaturalist
+  con licencia válida; todas son ejemplares muertos sobre cubierta, con cartas de color, etiquetas o en mano.
+  Queda con su ficha y pistas en `lotes/pendientes-foto/Peces.json`.
+- `Anfibios.json`, `Reptiles.json`, `Aves.json` y `Mamiferos.json` estaban vacíos: no había nada que recuperar.
+

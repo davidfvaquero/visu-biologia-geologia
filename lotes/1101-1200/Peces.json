@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sprattus-sprattus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/sprattus-sprattus.webp"
+    ],
+    "nombre": "Sprattus sprattus",
+    "alternativas": [
+      "Espadín",
+      "Llapó",
+      "Esprot",
+      "Sprot"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sprattus sprattus",
+    "pistas": [
+      "Pez pequeño y plateado que nada en bancos enormes cerca de la costa.",
+      "Cuerpo fusiforme con escudos duros en el vientre; sostiene pesquerías del norte de Europa."
+    ],
+    "info": [
+      "Pez clupeiforme (orden Clupeiformes), familia Clupeidae; emparentado con la sardina y el arenque.",
+      "Cuerpo fusiforme y plateado de 10 a 16 cm, boca pequeña y una quilla de escudos duros en el vientre.",
+      "Atlántico nordeste, mar del Norte, Báltico y Mediterráneo; costero, sobre todo hasta unos 100 m.",
+      "Forma grandes cardúmenes, come plancton y desova en primavera y verano; vive de 3 a 5 años.",
+      "La sardina es mayor y lleva una fila de manchas oscuras en el flanco; el arenque es más alto y robusto.",
+      "Sostiene pesquerías del norte de Europa y es presa clave de aves marinas y de peces grandes."
+    ]
+  },
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/pollachius-virens.webp"
+    ],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Carbonero",
+      "Colín",
+      "Saithe"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "De dorso verde oscuro y vientre claro, con tres aletas en el lomo y un barbillón pequeño.",
+      "Nada en bancos en aguas frías del norte; su mandíbula inferior sobresale."
+    ],
+    "info": [
+      "Pez gadiforme (orden Gadiformes), familia Gadidae; pariente del bacalao y del abadejo.",
+      "Cuerpo alargado, dorso verde oliva y vientre claro, mandíbula inferior prominente y tres aletas dorsales; barbillón corto en el mentón.",
+      "Atlántico norte, del Cantábrico al Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+      "De joven come plancton y después peces; hace migraciones y desova en aguas profundas.",
+      "El abadejo tiene la mandíbula inferior corta y la línea lateral curvada; el bacalao lleva un barbillón en el mentón.",
+      "Pesquería importante del norte de Europa; en España se vende como carbonero o colín."
+    ]
+  },
+  {
+    "id": "lepidorhombus-boscii",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/lepidorhombus-boscii.webp"
+    ],
+    "nombre": "Lepidorhombus boscii",
+    "alternativas": [
+      "Gallo de cuatro manchas",
+      "Cardina"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Pleuronectiformes",
+    "cientifico": "Lepidorhombus boscii",
+    "pistas": [
+      "Cuerpo plano y ovalado, con los dos ojos en el mismo lado y puntos oscuros al final de las aletas.",
+      "Vive medio enterrado en fango y arena, entre 100 y 400 m, y se pesca con arrastre."
+    ],
+    "info": [
+      "Pez pleuronectiforme (orden Pleuronectiformes), familia Scophthalmidae; un pez plano con los ojos en el lado izquierdo.",
+      "Cuerpo ovalado y deprimido, pardo grisáceo, con dos puntos oscuros al final de la dorsal y de la anal, cuatro en total.",
+      "Atlántico este y Mediterráneo, entre unos 100 y 400 m, sobre fondos de fango y arena.",
+      "Depredador de crustáceos y peces pequeños; se entierra en el sedimento y desova en invierno.",
+      "El gallo tiene el cuerpo más claro y sin esos cuatro puntos; el rodaballo es mucho mayor y más redondo.",
+      "Se pesca con arrastre de fondo; su carne es apreciada aunque la talla es pequeña."
+    ]
+  }
+]

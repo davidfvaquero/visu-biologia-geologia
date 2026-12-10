@@ -1,0 +1,34 @@
+[
+  {
+    "id": "bufo-viridis",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/bufo-viridis.webp"
+    ],
+    "nombre": "Bufotes viridis",
+    "alternativas": [
+      "Bufo viridis",
+      "Sapo verde",
+      "Sapo verde europeo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Bufotes viridis",
+    "pistas": [
+      "Anfibio rechoncho de verrugas verdosas sobre fondo gris, con pupila horizontal.",
+      "En primavera pone cordones de huevos en charcas temporales y su canto es un trino."
+    ],
+    "info": [
+      "Anfibio anuro (orden Anura), familia Bufonidae; hasta hace poco se llamaba Bufo viridis.",
+      "Cuerpo rechoncho de 5 a 10 cm, verrugas verdosas sobre fondo gris claro y glándulas parótidas tras los ojos.",
+      "Zonas secas y abiertas de Europa central y oriental y Asia occidental; no es autóctono de la Península Ibérica.",
+      "Nocturno y terrestre; se reproduce en charcas temporales en primavera y pone los huevos en cordones.",
+      "El sapo común es pardo y de verrugas oscuras; el corredor lleva una raya dorsal clara.",
+      "Sus verrugas segregan una sustancia amarga que disuade a los depredadores; no contagia verrugas."
+    ]
+  }
+]

@@ -201,3 +201,46 @@ Notas de contenido y de fotos:
 - **Wikimedia Commons** respondió 429 («too many requests») durante más de media sesión, también en
   `upload.wikimedia.org`; se resolvió pidiendo las miniaturas por `commons.wikimedia.org/w/thumb.php`, que
   sí servía los ficheros.
+
+## Vertebrados (tarjeta t_3bfc06ac)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **12 muestras**.
+
+Antes de redactar se comprobó cada id contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`, también por
+sinónimos y por nombre vulgar. El resultado es que **casi todo el cupo está ya publicado**: las 3 filas A de Aves
+(`vanellus`, `troglodytes`, `fratercula`), las 10 filas A de Mamíferos y las 4 de Anfibios/Reptiles ya estaban en
+`lotes/0001-0100` y `lotes/0101-0200`; las filas B libres eran solo `morus-basana` (duplicado de `morus-bassanus`),
+`carcharodon-megalodon` (dientes fósiles), `lacerta-monticola`/`triturus-vulgaris` (duplicados de
+`iberolacerta-monticola`/`lissotriton-vulgaris`) y `felis-pardina`/`macropus-rufus`/`talpa-talpa`/`equus-africanus`
+(duplicados). Las filas C libres de Aves son casi todas exóticas (Aerodramus, Caprimulgus asiáticos, Riparia
+africanas) y las de Peces, especies abisales sin una sola foto con licencia (comprobado con el recuento de
+observaciones CC0/CC BY ≥1000 px por especie: 0 en Mora, Lepidion, Molva, Argentina, Nansenia, Microstoma…).
+Por eso el lote queda corto y se prefiere eso a fotos dudosas.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| sprattus-sprattus | animal | Sprattus sprattus | C | Peces | 1 |
+| pollachius-virens | animal | Pollachius virens | C | Peces | 1 |
+| lepidorhombus-boscii | animal | Lepidorhombus boscii | C | Peces | 1 |
+| bufo-viridis | animal | Bufotes viridis | C | Anfibios | 1 |
+| lacerta-lepida | animal | Timon lepidus | B | Reptiles | 2 |
+| lacerta-agilis | animal | Lacerta agilis | C | Reptiles | 1 |
+| podarcis-siculus | animal | Podarcis siculus | C | Reptiles | 2 |
+| cecropis-daurica | animal | Cecropis daurica | C | Aves | 2 |
+| balaena-mysticetus | animal | Balaena mysticetus | B | Mamíferos | 2 |
+| martes-cibelina | animal | Martes zibellina | B | Mamíferos | 2 |
+| talpa-occidentalis | animal | Talpa occidentalis | C | Mamíferos | 2 |
+| erinaceus-roumanicus | animal | Erinaceus roumanicus | C | Mamíferos | 2 |
+
+- **Nombres cambiados**: `lacerta-lepida` lleva el id de la lista pero la respuesta es *Timon lepidus*, con
+  *Lacerta lepida* como alternativa y una línea de la ficha que lo aclara. `bufo-viridis` responde *Bufotes
+  viridis* (antiguo *Bufo viridis*). `cecropis-daurica` responde *Cecropis daurica* (antiguo *Hirundo daurica*).
+- **Descartadas por duplicado** (misma especie ya publicada): `lacerta-viridis` (= *Lacerta bilineata*, ya en
+  `lacerta-bilineata`), `bufo-calamita` (= *Epidalea calamita*), `hieraaetus-fasciatus`, `apus-melba`,
+  `lagopus-mutus` y demás filas A ya citadas.
+- **No entran por falta de foto limpia**: `crocodylus-sp.` (los candidatos eran un cocodrilo con marca de agua y
+  un animal muerto), `sorex-araneus` (todas las fotos eran ejemplares muertos, la mayoría en guante) y las
+  especies abisales de Peces (0 fotos con licencia). `brosme-brosme` sigue en
+  `lotes/pendientes-foto/` con su motivo.
+- **Fotos**: 19 WebP (700-800 px, ≤90 KB), todas CC0/CC BY/CC BY-SA de iNaturalist y Wikimedia Commons. Ninguna
+  a `img/dudosas/`: los descartes eran claramente malos (manos, reglas, marcas de agua, animales muertos).

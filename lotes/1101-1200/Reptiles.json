@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lacerta-lepida",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-lepida-1.webp",
+      "img/lacerta-lepida-2.webp"
+    ],
+    "nombre": "Timon lepidus",
+    "alternativas": [
+      "Lacerta lepida",
+      "Lagarto ocelado"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Timon lepidus",
+    "pistas": [
+      "El reptil más grande de Europa: verde con ocelos azules en los costados y cabeza fuerte.",
+      "Vive en matorrales secos y viñedos; está protegido en la normativa española."
+    ],
+    "info": [
+      "Reptil escamoso (Squamata), familia Lacertidae; antes se llamaba Lacerta lepida.",
+      "El mayor lagarto europeo: hasta 60-70 cm con la cola, verde con ocelos azules en los flancos y cabeza robusta.",
+      "Matorral mediterráneo, viñedos y zonas secas de casi toda la Península Ibérica y del sur de Francia.",
+      "Diurno; come insectos, caracoles, huevos y pequeños reptiles; la hembra pone de 5 a 12 huevos.",
+      "El lagarto verde (Lacerta bilineata) es más esbelto y sin ocelos azules; las lagartijas son mucho menores.",
+      "Especie protegida; su tamaño y colorido lo hacen inconfundible."
+    ]
+  },
+  {
+    "id": "lacerta-agilis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-agilis.webp"
+    ],
+    "nombre": "Lacerta agilis",
+    "alternativas": [
+      "Lagarto ágil"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta agilis",
+    "pistas": [
+      "Reptil rechoncho de cola corta, pardo con ocelos y banda dorsal clara; los machos se ponen verdes.",
+      "Vive en brezales y dunas frías de Europa y hiberna de octubre a marzo."
+    ],
+    "info": [
+      "Reptil escamoso (Squamata), familia Lacertidae.",
+      "Cuerpo robusto de hasta 25 cm con la cola, pardo con ocelos y una banda dorsal clara; los machos lucen flancos verdes en celo.",
+      "Brezales, dunas y claros de bosque desde Francia hasta Rusia; no vive en la Península Ibérica.",
+      "Diurno; come insectos y arañas; hiberna de octubre a marzo y la hembra pone de 5 a 15 huevos.",
+      "Es más rechoncho y de cola más corta que los lagartos verdes; las lagartijas del género Podarcis son menores.",
+      "Debe su nombre a la rapidez con que escapa entre la vegetación."
+    ]
+  },
+  {
+    "id": "podarcis-siculus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/podarcis-siculus-1.webp",
+      "img/podarcis-siculus-2.webp"
+    ],
+    "nombre": "Podarcis siculus",
+    "alternativas": [
+      "Lagartija italiana",
+      "Lagartija de pared italiana"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis siculus",
+    "pistas": [
+      "Reptil pequeño y adaptable de muros y ruinas, verde o pardo con retícula oscura.",
+      "Originaria del sur de Europa y extendida con las ciudades; pone varias puestas al año."
+    ],
+    "info": [
+      "Reptil escamoso (Squamata), familia Lacertidae.",
+      "Lagartija de hasta 25 cm con la cola, dorso verde o pardo con retícula oscura y vientre claro.",
+      "Muros, rocas y matorral de Italia y el Adriático; introducida en varios puntos fuera de su área natural.",
+      "Muy adaptable; insectívora, con dos o tres puestas de 2 a 6 huevos y actividad casi todo el año.",
+      "Las lagartijas ibéricas son parecidas; esta es más robusta y de cabeza más alta.",
+      "Es una de las lagartijas más estudiadas del mundo y vive con facilidad en muros y ruinas."
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+[
+  {
+    "id": "balaena-mysticetus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/balaena-mysticetus-1.webp",
+      "img/balaena-mysticetus-2.webp"
+    ],
+    "nombre": "Balaena mysticetus",
+    "alternativas": [
+      "Ballena de Groenlandia",
+      "Ballena bowhead"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cetacea",
+    "cientifico": "Balaena mysticetus",
+    "pistas": [
+      "Cetáceo negro y robusto sin aleta dorsal, con la cabeza enorme y barbas muy largas.",
+      "Vive entre el hielo del Ártico y puede superar los cien años."
+    ],
+    "info": [
+      "Cetáceo misticeto (Mysticeti), familia Balaenidae.",
+      "Cuerpo negro y robusto de 14 a 18 m, sin aleta dorsal, con la cabeza enorme y barbas largas.",
+      "Aguas árticas y subárticas del Atlántico y del Pacífico; en aguas ibéricas solo hay citas accidentales.",
+      "Filtra plancton, sobre todo copépodos; se desplaza con el hielo y vive más de cien años.",
+      "La ballena franca también carece de aleta dorsal pero tiene callosidades en la cabeza; la yubarta tiene aleta dorsal y surcos.",
+      "Rompe el hielo con la cabeza para respirar y es uno de los animales más longevos."
+    ]
+  },
+  {
+    "id": "martes-cibelina",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/martes-cibelina-1.webp",
+      "img/martes-cibelina-2.webp"
+    ],
+    "nombre": "Martes zibellina",
+    "alternativas": [
+      "Marta cibelina",
+      "Cibelina",
+      "Sable"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Martes zibellina",
+    "pistas": [
+      "Carnívoro arborícola de pelaje pardo y cola espesa, propio de la taiga siberiana.",
+      "Su piel, muy cotizada, se cría en granjas; no existe en la Península."
+    ],
+    "info": [
+      "Mamífero carnívoro (Carnivora), familia Mustelidae.",
+      "De 35 a 50 cm, pelaje parduzco con la garganta gris, cola poblada y orejas redondeadas.",
+      "Taiga y bosques de coníferas de Rusia y Siberia; no vive en la Península Ibérica.",
+      "Solitario y arborícola; come roedores, aves y frutos, y cría en primavera.",
+      "La marta es algo mayor y de garganta amarilla; la garduña lleva una mancha blanca en el pecho.",
+      "Su piel se ha comerciado durante siglos y hoy se cría en granjas."
+    ]
+  },
+  {
+    "id": "talpa-occidentalis",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/talpa-occidentalis-1.webp",
+      "img/talpa-occidentalis-2.webp"
+    ],
+    "nombre": "Talpa occidentalis",
+    "alternativas": [
+      "Topo ibérico"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Talpa occidentalis",
+    "pistas": [
+      "Mamífero ciego de pelaje negro aterciopelado y patas delanteras anchas para excavar.",
+      "Endémico del oeste y centro de la Península; vive en galerías y come lombrices."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla), familia Talpidae; endémico de la Península Ibérica.",
+      "De 10 a 13 cm, pelaje negro aterciopelado, ojos diminutos, hocico rosado y patas delanteras anchas para cavar.",
+      "Suelos sueltos de prados, huertos y bosques de la mitad occidental y central de la Península.",
+      "Vive en galerías; come lombrices e insectos; casi ciego, se orienta por el olfato y el tacto.",
+      "El topo europeo es muy parecido; en la Península se distingue por la distribución y detalles del cráneo.",
+      "Es uno de los pocos mamíferos con ovotestis: las hembras tienen tejido testicular en el ovario."
+    ]
+  },
+  {
+    "id": "erinaceus-roumanicus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/erinaceus-roumanicus-1.webp",
+      "img/erinaceus-roumanicus-2.webp"
+    ],
+    "nombre": "Erinaceus roumanicus",
+    "alternativas": [
+      "Erizo de pecho blanco meridional"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Erinaceus roumanicus",
+    "pistas": [
+      "Mamífero nocturno de púas pardas con una mancha blanca bajo la garganta.",
+      "Se enrolla en bola al sentirse en peligro; es común en jardines de Europa del este."
+    ],
+    "info": [
+      "Mamífero eulipotiflo (Eulipotyphla), familia Erinaceidae.",
+      "De 20 a 30 cm, con púas pardas y una mancha blanca en el pecho; hocico móvil y orejas visibles.",
+      "Bosques, prados y jardines de Europa central y oriental; no vive en la Península Ibérica.",
+      "Nocturno; come insectos, caracoles y frutos, y hiberna en invierno.",
+      "El erizo europeo tiene el pecho oscuro y vive también en España; esta especie lo sustituye hacia el este.",
+      "Se enrolla en una bola de púas erizadas y es habitual en parques y jardines."
+    ]
+  }
+]
