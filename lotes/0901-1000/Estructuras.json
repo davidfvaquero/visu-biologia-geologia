@@ -4,7 +4,6 @@
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
     "imagenes": [
-      "img/estalactita-1.webp",
       "img/estalactita-2.webp"
     ],
     "nombre": "Estalactita",
@@ -25,35 +24,8 @@
       "El agua con bicarbonato gotea del techo, pierde dióxido de carbono y precipita calcita en anillos.",
       "Forma cónica con la punta hacia abajo y estrías o anillos de crecimiento.",
       "La estalagmita crece desde el suelo hacia arriba; la columna se forma al unirse las dos.",
-      "Cuevas kársticas de toda España: Cueva de Nerja (Málaga), Cuevas del Drach (Mallorca), Altamira (Cantabria).",
+      "Cuevas kársticas de toda España: Cueva de Nerja (Málaga), Cuevas del Drach (Mallorca), Cueva de El Soplao (Cantabria).",
       "Sus anillos permiten reconstruir climas del pasado; son el atractivo principal del turismo de cuevas."
-    ]
-  },
-  {
-    "id": "playa",
-    "tipo": "estructura-geologica",
-    "categoria": "Estructuras y relieve",
-    "imagenes": [
-      "img/playa-1.webp",
-      "img/playa-2.webp"
-    ],
-    "nombre": "Playa",
-    "alternativas": [
-      "Playas"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Franja de arena suelta entre el mar y la tierra, con dunas o vegetación detrás.",
-      "La construyen el oleaje y las corrientes al depositar sedimento en una costa resguardada."
-    ],
-    "info": [
-      "Forma costera de acumulación (depósito litoral).",
-      "El oleaje, las corrientes de deriva y las mareas acumulan arena, grava y restos de conchas.",
-      "Franja tendida de sedimento suelto, con bermas y, detrás, dunas o cordones litorales.",
-      "La rasa mareal es roca erosionada; la flecha y el tómbolo son acumulaciones alargadas unidas a tierra.",
-      "Playas de Cádiz, Baleares y el litoral mediterráneo; también calas de bolsillo entre acantilados.",
-      "Dependen del aporte de sedimentos: si falta o hay tormentas, retroceden y pierden arena."
     ]
   }
 ]

@@ -20,36 +20,9 @@
       "Pteridofita fósil del grupo de los licopodios arborescentes (Lycopsida).",
       "Carbonífero (Paleozoico superior, hace unos 300 millones de años).",
       "Tronco con cicatrices foliares hexagonales en filas verticales; tallos poco ramificados.",
-      "Lepidodendron tiene las cicatrices en espiral y en forma de rombo; Stigmaria son las raíces.",
+      "Lepidodendron tiene cicatrices romboidales, más pequeñas y en hélice; Stigmaria son las raíces de estas plantas.",
       "Formaba bosques en pantanos tropicales con sedimentación de turba que dio carbón.",
-      "Fósil guía del Carbonífero y uno de los principales productores del carbón."
-    ]
-  },
-  {
-    "id": "ceratites",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": [
-      "img/ceratites-1.webp"
-    ],
-    "nombre": "Ceratites",
-    "alternativas": [
-      "Ceratites sp.",
-      "Ceratites nodosus"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Concha enrollada con costillas marcadas y tubérculos en la parte exterior.",
-      "Cefalópodo del Triásico con suturas simples y redondeadas, abundante en calizas alemanas."
-    ],
-    "info": [
-      "Cefalópodo ammonoideo de la familia Ceratitidae.",
-      "Triásico medio (Ladiniense, hace unos 240 millones de años).",
-      "Concha evoluta y deprimida, con costillas radiales y tubérculos; sutura ceratítica, con lóbulos redondeados.",
-      "Los ammonites del Jurásico y del Cretácico tienen suturas mucho más complejas y dentadas.",
-      "Vivía en mares someros del Tetis, sobre plataformas carbonatadas.",
-      "Fósil guía del Triásico medio; muy citado en el Muschelkalk de Alemania."
+      "Fósil característico del Carbonífero; sus bosques formaron parte de las turberas que dieron carbón."
     ]
   },
   {
@@ -73,7 +46,7 @@
     ],
     "info": [
       "Equinodermo de la clase Blastoidea (blastoides).",
-      "Carbonífero (hace unos 340-320 millones de años).",
+      "Carbonífero, sobre todo Mississippiense (hace unos 350-320 millones de años).",
       "Cáliz en forma de capullo con cinco zonas ambulacrales y placas finas; a veces conserva el tallo.",
       "Los erizos tienen testa globosa con espinas; los crinoides, brazos largos y tallo.",
       "Bentónico y filtrador, fijo al sustrato en mares cálidos y someros.",
@@ -97,15 +70,15 @@
     "comunidades": [],
     "pistas": [
       "Concha cónica y alargada, con tabiques internos, conservada en la roca.",
-      "Cefalópodo paleozoico de concha recta y sifón central."
+      "Cefalópodo paleozoico de concha externa recta o algo curvada."
     ],
     "info": [
       "Cefalópodos de la subclase Nautiloidea, con concha externa recta o curvada.",
-      "Del Ordovícico a la actualidad; estos ejemplares ortoconos son paleozoicos.",
-      "Concha cónica dividida en cámaras por septos; el sifón atraviesa las cámaras por el centro.",
+      "Del Cámbrico a la actualidad; estos ejemplares ortoconos son paleozoicos.",
+      "Concha cónica dividida en cámaras por septos; un sifón las recorre, a menudo cerca del centro.",
       "Las ammonites tienen suturas complejas y el sifón en el borde; aquí la sutura es simple.",
       "Marinos y depredadores, en plataformas someras del Paleozoico.",
-      "Fósiles guía del Ordovícico y del Silúrico; el género actual Nautilus es su pariente vivo."
+      "Abundantes en el Ordovícico y el Silúrico; el género actual Nautilus es su pariente vivo."
     ]
   },
   {
@@ -132,7 +105,7 @@
       "Colonias de tubos finos con tabiques horizontales (tabulae) y sin septos radiales desarrollados.",
       "Los corales rugosos tienen septos radiales y suelen ser solitarios; los escleractinios son mesozoicos.",
       "Arrecifes de mares cálidos y someros del Paleozoico.",
-      "Fósiles guía y constructoras de arrecifes; muy usadas en bioestratigrafía del Paleozoico."
+      "Constructoras de arrecifes del Paleozoico; su presencia ayuda a datar rocas, aunque con menos precisión que otros grupos."
     ]
   }
 ]

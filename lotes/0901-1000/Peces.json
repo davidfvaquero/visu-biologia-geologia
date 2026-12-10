@@ -1,36 +1,16 @@
 [
   {
-    "id": "pollachius-virens",
-    "tipo": "animal",
-    "categoria": "Peces",
-    "imagenes": ["img/pollachius-virens-1.webp", "img/pollachius-virens-2.webp", "img/pollachius-virens-3.webp"],
-    "nombre": "Pollachius virens",
-    "alternativas": ["Carbonero", "Saithe", "Colín"],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Actinopterygii",
-    "orden": "Gadiformes",
-    "cientifico": "Pollachius virens",
-    "pistas": [
-      "Pez alargado de dorso verde oliva y vientre claro, con tres aletas dorsales.",
-      "Nada en cardúmenes en aguas frías del norte; su mandíbula inferior sobresale."
-    ],
-    "info": [
-      "Pez gadiforme de la familia Gadidae, emparentado con el bacalao y la merluza.",
-      "Cuerpo alargado, dorso verde oliva y vientre claro, mandíbula inferior prominente; tres aletas dorsales y dos anales.",
-      "Atlántico norte, desde el Cantábrico hasta el Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
-      "De joven come plancton y después peces; realiza migraciones y desova en aguas profundas.",
-      "El bacalao tiene una barbilla en la mandíbula y este pez no; su pariente del sur tiene la mandíbula inferior corta.",
-      "Muy apreciado en el norte de Europa; en España se vende fresco o congelado como carbonero o colín."
-    ]
-  },
-  {
     "id": "sardinella-maderensis",
     "tipo": "animal",
     "categoria": "Peces",
-    "imagenes": ["img/sardinella-maderensis-1.webp", "img/sardinella-maderensis-2.webp", "img/sardinella-maderensis-3.webp"],
+    "imagenes": [
+      "img/sardinella-maderensis-2.webp"
+    ],
     "nombre": "Sardinella maderensis",
-    "alternativas": ["Sardinela", "Sardinilla de Madeira"],
+    "alternativas": [
+      "Sardinela",
+      "Sardinilla de Madeira"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Actinopterygii",
@@ -53,9 +33,15 @@
     "id": "sardinella-aurita",
     "tipo": "animal",
     "categoria": "Peces",
-    "imagenes": ["img/sardinella-aurita-1.webp", "img/sardinella-aurita-2.webp", "img/sardinella-aurita-3.webp"],
+    "imagenes": [
+      "img/sardinella-aurita-2.webp"
+    ],
     "nombre": "Sardinella aurita",
-    "alternativas": ["Alacha", "Sardinela", "Sardinella"],
+    "alternativas": [
+      "Alacha",
+      "Sardinela",
+      "Sardinella"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Actinopterygii",
@@ -72,31 +58,6 @@
       "Planctófaga; desova en verano; vive pocos años y crece rápido.",
       "La sardina tiene el cuerpo más redondeado; la alacha es más alargada y muestra una línea lateral marcada.",
       "Es un recurso pesquero importante en el Mediterráneo y en la costa de África occidental."
-    ]
-  },
-  {
-    "id": "brosme-brosme",
-    "tipo": "animal",
-    "categoria": "Peces",
-    "imagenes": ["img/brosme-brosme-1.webp", "img/brosme-brosme-2.webp"],
-    "nombre": "Brosme brosme",
-    "alternativas": ["Brosme", "Brosmius"],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Actinopterygii",
-    "orden": "Gadiformes",
-    "cientifico": "Brosme brosme",
-    "pistas": [
-      "Pez de aguas profundas con un barbigón en la barbilla y una sola aleta dorsal larga.",
-      "Vive sobre fondos rocosos y fangosos del Atlántico norte, lejos de la costa."
-    ],
-    "info": [
-      "Peces óseos (Actinopterygii), familia Gadidae, pariente cercano del bacalao.",
-      "Cuerpo alargado y cónico, color pardo oscuro, barbigón en el mentón y aleta dorsal larga que llega hasta la cola.",
-      "Atlántico norte, desde Islandia y Noruega hasta el Golfo de Vizcaya; aguas profundas de 100 a 1000 m.",
-      "Come peces, crustáceos y cefalópodos del fondo; crecimiento lento y vida larga.",
-      "La merluza tiene dos aletas dorsales y este pez una sola, larga y continua con la cola; el bacalao tiene tres dorsales, pero ambos llevan barboleta en el mentón.",
-      "Pesca de arrastre de profundidad; su carne se vende fresca o salada."
     ]
   }
 ]

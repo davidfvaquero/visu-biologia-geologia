@@ -29,7 +29,7 @@
     "id": "corallina-officinalis",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/corallina-officinalis-1.webp", "img/corallina-officinalis-2.webp"],
+    "imagenes": ["img/corallina-officinalis-1.webp"],
     "nombre": "Corallina officinalis",
     "alternativas": ["Coralina"],
     "prioridad": "C",
@@ -48,7 +48,7 @@
       "Charcas y rocas del intermareal; Atlántico y Mediterráneo; frecuente en Galicia y el Cantábrico.",
       "Perenne; sus segmentos se calcifican y resisten el oleaje.",
       "Otras algas rojas no tienen el talo dividido en segmentos calcificados.",
-      "Indica aguas limpias; sus restos forman arenas calcáreas."
+      "Vive en aguas limpias y bien iluminadas; sus restos calcáreos contribuyen a las arenas de algunas costas."
     ]
   },
   {
@@ -66,13 +66,13 @@
     "cientifico": "Fucus spiralis",
     "pistas": [
       "Alga parda de talo plano y retorcido, sin vejigas, en lo alto de la orilla.",
-      "Queda al aire muchas horas en la bajamar, en costas batidas del norte."
+      "Queda al aire muchas horas en la bajamar, en costas rocosas del norte."
     ],
     "info": [
       "Fucáceas (Fucaceae); alga parda.",
       "Talo aplanado, pardo verdoso y retorcido, sin vejigas de flotación.",
       "Franja alta del intermareal en costas atlánticas; en España, Galicia y el Cantábrico.",
-      "Vive horas al aire entre mareas; se reproduce en verano.",
+      "Vive horas al aire entre mareas; su fertilidad varía con la localidad.",
       "F. vesiculosus lleva vejigas por pares; F. serratus tiene el borde aserrado.",
       "Resiste muy bien la desecación; se aprovecha como abono."
     ]
@@ -98,7 +98,7 @@
       "Funariáceas (Funariaceae); musgo.",
       "Plantas verde claro con hojas ovales y cápsulas asimétricas y colgantes sobre pedicelos largos.",
       "Suelos removidos, taludes y zonas quemadas; cosmopolita, en toda la Península.",
-      "Anual o bianual; coloniza rápido los suelos alterados y dispersa esporas con el viento.",
+      "Ciclo corto, que puede completarse en pocos meses; coloniza rápido los suelos alterados y dispersa esporas con el viento.",
       "Otros musgos no tienen cápsulas tan asimétricas y colgantes.",
       "Especie pionera tras los incendios; se usa para estudiar la sucesión."
     ]
@@ -126,7 +126,7 @@
       "Muros, tejados, grietas y suelos pobres; cosmopolita, en toda España.",
       "Forma colonias densas que retienen humedad; se propaga por esporas y fragmentos.",
       "Su brillo claro lo separa de otros musgos verdes del mismo género.",
-      "Indicador de contaminación y de suelos alterados en las ciudades."
+      "Se usa en estudios de contaminación porque acumula metales pesados; también coloniza suelos alterados."
     ]
   },
   {
@@ -149,7 +149,7 @@
     "info": [
       "Aspleniáceas (Aspleniaceae); helecho.",
       "Frondas triangulares, verde oscuro y brillantes, con pecíolo oscuro y soros alargados en el envés.",
-      "Muros, rocas y taludes, también en sitios secos; casi toda la Península y Baleares.",
+      "Muros, rocas y taludes sobre sustratos drenados, a menudo básicos y algo sombreados; casi toda la Península y Baleares.",
       "Vivaz; esporula de primavera a otoño.",
       "El culantrillo de pozo es menor y con pinnas redondeadas.",
       "Tolera el sol y la sequedad; muy común en muros viejos."
@@ -176,7 +176,7 @@
       "Cupresáceas (Cupressaceae); conífera.",
       "Arbusto rastrero o arbolillo con acículas cortas y punzantes y gálbulas azuladas.",
       "Matorrales y montañas de casi toda la Península; escaso en las tierras bajas del sur.",
-      "Dioico; las gálbulas tardan dos años en madurar.",
+      "Dioico; las gálbulas tardan uno o dos años en madurar según el clima.",
       "La sabina negral tiene hojas más largas y gálbulas rojizas.",
       "Sus gálbulas aromatizan la ginebra."
     ]
@@ -185,7 +185,7 @@
     "id": "ajuga-reptans",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/ajuga-reptans-1.webp", "img/ajuga-reptans-2.webp"],
+    "imagenes": ["img/ajuga-reptans-1.webp"],
     "nombre": "Ajuga reptans",
     "alternativas": ["Búgula"],
     "prioridad": "C",
@@ -221,12 +221,12 @@
     "orden": "Lamiaceae",
     "cientifico": "Mentha spicata",
     "pistas": [
-      "Planta aromática de hojas rugosas y dentadas, con espigas de flores lilas.",
+      "Planta aromática de hojas rugosas y dentadas, con espigas de flores blanquecinas.",
       "Crece en suelos húmedos y se usa en cocina y en infusiones."
     ],
     "info": [
       "Lamiáceas (Lamiaceae).",
-      "Hojas ovales, rugosas y dentadas; flores lilas en espigas terminales.",
+      "Hojas ovales, rugosas y dentadas; flores blancas o rosadas en espigas terminales.",
       "Suelos húmedos, huertos y riberas; cultivada y asilvestrada en casi toda España.",
       "Perenne y muy aromática; se extiende por estolones subterráneos.",
       "El mastrancho tiene hojas redondeadas y peludas.",
@@ -253,7 +253,7 @@
     "info": [
       "Pináceas (Pinaceae); conífera.",
       "Copa cónica y estrecha, acículas cortas y rígidas y piñas colgantes.",
-      "Montañas frías de Europa central y del norte; en España, cultivada y asilvestrada en el Pirineo.",
+      "Montañas frías de Europa central y del norte; en España no es autóctona y se cultiva en el Pirineo y otras montañas.",
       "Vivaz y longeva; las piñas maduran en un año y caen enteras.",
       "El abeto blanco tiene acículas planas y piñas erguidas.",
       "Madera para instrumentos musicales y pasta de papel."
@@ -279,7 +279,7 @@
     "info": [
       "Pináceas (Pinaceae); conífera.",
       "Copa cónica; acículas planas con dos bandas claras en el envés; piñas erguidas.",
-      "Montañas húmedas de Europa; en España, Pirineo, Cordillera Cantábrica y puntos del Sistema Ibérico.",
+      "Montañas húmedas de Europa; en España su área natural se limita al Pirineo, con repoblaciones en otras sierras.",
       "Vivaz y longeva; las piñas se deshacen en la rama al madurar.",
       "La picea tiene piñas colgantes y acículas cuadrangulares.",
       "Madera de calidad y árbol emblemático de los bosques de montaña."
@@ -305,7 +305,7 @@
     "info": [
       "Ericáceas (Ericaceae).",
       "Arbusto de ramas verdes y erguidas, hojas aciculares y flores pequeñas verdoso-amarillentas.",
-      "Brezales y matorrales atlánticos; oeste peninsular, sobre todo Galicia y Portugal.",
+      "Brezales y matorrales, sobre todo del oeste peninsular; presente en gran parte de la Península y en Baleares.",
       "Perenne; florece en primavera y rebrota tras el fuego.",
       "El brezo arbóreo es mayor y con flores blancas.",
       "Sus ramas se usaban para hacer escobas."
@@ -326,7 +326,7 @@
     "cientifico": "Pelvetia canaliculata",
     "pistas": [
       "Talo pardo estrecho y acanalado que vive en lo más alto de la orilla.",
-      "Aguanta horas al aire entre mareas en costas batidas del norte."
+      "Aguanta horas al aire entre mareas en costas rocosas del norte."
     ],
     "info": [
       "Fucáceas (Fucaceae); alga parda.",
@@ -334,14 +334,14 @@
       "Franja alta del intermareal en costas atlánticas; en España, Galicia y el Cantábrico.",
       "Aguanta muchas horas al aire; se reproduce en verano.",
       "El alga de vejigas tiene el talo más ancho, con nervio y vejigas.",
-      "Sirve de abono y pienso; abunda en costas batidas."
+      "Aguanta mucho la desecación; se ha usado como abono en costas protegidas o moderadamente expuestas."
     ]
   },
   {
     "id": "scenedesmus-sp",
     "tipo": "planta",
     "categoria": "Plantas",
-    "imagenes": ["img/scenedesmus-sp-1.webp", "img/scenedesmus-sp-2.webp"],
+    "imagenes": ["img/scenedesmus-sp-1.webp"],
     "nombre": "Scenedesmus sp.",
     "alternativas": ["Escenedesmo"],
     "prioridad": "B",
@@ -355,8 +355,8 @@
       "Abunda en aguas dulces con nutrientes; se ve al microscopio."
     ],
     "info": [
-      "Escenedesmáceas (Scenedesmaceae); alga verde.",
-      "Microalga que forma colonias de 2 a 8 células alineadas.",
+      "Escenedesmáceas (Scenedesmaceae); alga verde del género Scenedesmus (identificación de género).",
+      "Microalga que forma colonias de 2 a 32 células alineadas.",
       "Aguas dulces ricas en nutrientes, lagunas y estanques; cosmopolita.",
       "Se multiplica por autosporas: cada célula da una colonia nueva.",
       "Pediastrum forma colonias estrelladas; esta, filas de células.",

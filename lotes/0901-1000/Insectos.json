@@ -4,7 +4,6 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/carabus-coriaceus-1.webp",
       "img/carabus-coriaceus-2.webp"
     ],
     "nombre": "Carabus coriaceus",
@@ -66,8 +65,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/adalia-bipunctata-1.webp",
-      "img/adalia-bipunctata-2.webp"
+      "img/adalia-bipunctata-1.webp"
     ],
     "nombre": "Adalia bipunctata",
     "alternativas": [
@@ -147,7 +145,7 @@
     ],
     "info": [
       "Hespérido (Hesperiidae), de las llamadas saltadoras.",
-      "Envergadura 25-34 mm; pardo grisáceo con manchas blancas y franjas.",
+      "Envergadura 24-30 mm; pardo grisáceo con manchas blancas y franjas.",
       "Herbazales secos, cunetas y descampados con malvas; sur de Europa y Asia.",
       "Varias generaciones; la oruga se alimenta de malvas y se refugia en hojas enrolladas.",
       "Otros hespéridos pardos son parecidos; este es el más común y de manchas más contrastadas.",
@@ -252,8 +250,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/noctua-pronuba-1.webp",
-      "img/noctua-pronuba-2.webp"
+      "img/noctua-pronuba-1.webp"
     ],
     "nombre": "Noctua pronuba",
     "alternativas": [
@@ -271,7 +268,7 @@
     ],
     "info": [
       "Noctuido (Noctuidae), polilla nocturna.",
-      "Envergadura 45-60 mm; alas anteriores pardas, posteriores amarillas con banda negra.",
+      "Envergadura 45-55 mm; alas anteriores pardas, posteriores amarillas con banda negra.",
       "Prados, cultivos y jardines de Europa, Norte de África y Asia.",
       "Una generación; la oruga es polífaga y come raíces y hojas de hierbas y cultivos.",
       "Otras polillas pardas tienen las posteriores de otro color o sin banda.",
@@ -283,8 +280,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/mamestra-brassicae-1.webp",
-      "img/mamestra-brassicae-2.webp"
+      "img/mamestra-brassicae-1.webp"
     ],
     "nombre": "Mamestra brassicae",
     "alternativas": [

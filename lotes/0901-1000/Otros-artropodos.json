@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Otros artrópodos",
     "imagenes": [
-      "img/anapagurus-hyndmanni-1.webp",
-      "img/anapagurus-hyndmanni-2.webp"
+      "img/anapagurus-hyndmanni-1.webp"
     ],
     "nombre": "Anapagurus hyndmanni",
     "alternativas": [
@@ -34,7 +33,6 @@
     "tipo": "animal",
     "categoria": "Otros artrópodos",
     "imagenes": [
-      "img/galathea-intermedia-1.webp",
       "img/galathea-intermedia-2.webp"
     ],
     "nombre": "Galathea intermedia",
@@ -65,8 +63,7 @@
     "tipo": "animal",
     "categoria": "Otros artrópodos",
     "imagenes": [
-      "img/neriene-radiata-1.webp",
-      "img/neriene-radiata-2.webp"
+      "img/neriene-radiata-1.webp"
     ],
     "nombre": "Neriene radiata",
     "alternativas": [
@@ -75,7 +72,7 @@
     ],
     "prioridad": "C",
     "reino": "Animalia",
-    "grupo": "Malacostraca",
+    "grupo": "Arachnida",
     "orden": "Araneae",
     "cientifico": "Neriene radiata",
     "pistas": [
@@ -96,7 +93,6 @@
     "tipo": "animal",
     "categoria": "Otros artrópodos",
     "imagenes": [
-      "img/microlinyphia-pusilla-1.webp",
       "img/microlinyphia-pusilla-2.webp"
     ],
     "nombre": "Microlinyphia pusilla",
@@ -105,7 +101,7 @@
     ],
     "prioridad": "C",
     "reino": "Animalia",
-    "grupo": "Malacostraca",
+    "grupo": "Arachnida",
     "orden": "Araneae",
     "cientifico": "Microlinyphia pusilla",
     "pistas": [

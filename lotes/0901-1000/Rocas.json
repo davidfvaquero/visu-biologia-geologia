@@ -21,7 +21,7 @@
       "Ígnea volcánica alcalina (foidolita): más del 90 % de feldespatoides.",
       "Nefelina, clinopiroxeno y, a veces, olivino o minerales opacos.",
       "Grano fino, a veces porfirítica y con vacuolas; color gris oscuro o verdoso.",
-      "La fonolita lleva feldespato alcalino y suena al golpearla; aquí manda el feldespatoide.",
+      "La fonolita lleva feldespato alcalino y algo de feldespatoide; aquí manda el feldespatoide y no hay cuarzo.",
       "Cristaliza de magmas muy pobres en sílice, en complejos alcalinos y volcanes intraplaca.",
       "Roca de interés petrológico; aparece en el vulcanismo alcalino de Canarias y del Campo de Calatrava."
     ]
@@ -31,7 +31,6 @@
     "tipo": "roca",
     "categoria": "Rocas",
     "imagenes": [
-      "img/piroxenita-1.webp",
       "img/piroxenita-2.webp"
     ],
     "nombre": "Piroxenita",
@@ -51,7 +50,7 @@
       "Fanerítica, de grano medio a grueso; verde oscuro o negra, brillo vítreo.",
       "La peridotita es sobre todo de olivino; el gabro tiene plagioclasa abundante y es más claro.",
       "Acumulación de cristales en cámaras magmáticas profundas o fragmentos arrancados por el magma.",
-      "Sin uso ornamental; interés petrológico y como mena de cromita y níquel en macizos ultramáficos."
+      "Interés petrológico y mena de cromita y níquel en macizos ultramáficos; apenas se usa como roca ornamental."
     ]
   }
 ]

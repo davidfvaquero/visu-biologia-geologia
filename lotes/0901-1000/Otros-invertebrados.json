@@ -1,71 +1,5 @@
 [
   {
-    "id": "branchiostoma-lanceolatum",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [
-      "img/branchiostoma-lanceolatum-1.webp"
-    ],
-    "nombre": "Branchiostoma lanceolatum",
-    "alternativas": [
-      "Anfioxo"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Asturias"
-    ],
-    "reino": "Animalia",
-    "grupo": "Cephalochordata",
-    "orden": "Amphioxiformes",
-    "cientifico": "Branchiostoma lanceolatum",
-    "pistas": [
-      "Animal alargado y translúcido que vive enterrado en la arena y deja ver sus segmentos en V.",
-      "Tiene un cordón flexible en lugar de columna y carece de cráneo, mandíbulas y aletas pares."
-    ],
-    "info": [
-      "Cordado de la clase Cephalochordata, familia Branchiostomidae; no es un pez.",
-      "De 4-6 cm, alargado y translúcido, con notocorda y miómeros en forma de V a lo largo del cuerpo.",
-      "Arenas limpias y someras del Atlántico oriental y del Mediterráneo.",
-      "Filtrador; pasa el día enterrado con la boca fuera y nada rara vez.",
-      "Los peces tienen vértebras, cráneo y aletas pares; este animal carece de todo ello.",
-      "Se considera un modelo de cómo pudo ser el antecesor de los vertebrados."
-    ]
-  },
-  {
-    "id": "chaetopterus-variopedatus",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [
-      "img/chaetopterus-variopedatus-1.webp",
-      "img/chaetopterus-variopedatus-2.webp"
-    ],
-    "nombre": "Chaetopterus variopedatus",
-    "alternativas": [
-      "Gusano pergamino",
-      "Gusano de tubo de pergamino"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Polychaeta",
-    "orden": "Spionida",
-    "cientifico": "Chaetopterus variopedatus",
-    "pistas": [
-      "Vive enterrado en la arena dentro de una funda blanda, con dos extremos al descubierto.",
-      "Tiene dos brazos plumosos para filtrar y un cuerpo con ventosas y paletas."
-    ],
-    "info": [
-      "Anélido poliqueto de la familia Chaetopteridae, llamado gusano pergamino.",
-      "Cuerpo de hasta 25 cm en un tubo de 30-60 cm, blando y con tres regiones; dos brazos plumosos.",
-      "Arenas y fangos del Atlántico y del Mediterráneo, desde la orilla al submareal.",
-      "Filtra el agua con una red de mucus que mueve con las paletas del cuerpo.",
-      "Su tubo rígido y translúcido es inconfundible; otros poliquetos viven en tubos calcáreos o de arena.",
-      "Produce luz azul (bioluminiscencia) en el mucus; el tubo aparece varado en las playas."
-    ]
-  },
-  {
     "id": "psammechinus-miliaris",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
@@ -81,7 +15,7 @@
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Echinoidea",
-    "orden": "Echinoida",
+    "orden": "Camarodonta",
     "cientifico": "Psammechinus miliaris",
     "pistas": [
       "Equinodermo de caparazón globoso con púas breves que se cubre de algas.",
