@@ -1,0 +1,127 @@
+[
+  {
+    "id": "foliculos-tiroideos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/foliculos-tiroideos-1.webp", "img/foliculos-tiroideos-2.webp"],
+    "nombre": "Folículos tiroideos",
+    "alternativas": ["Tiroides", "Glándula tiroides", "Corte de tiroides"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Glándula tiroides",
+    "pistas": [
+      "Órgano del cuello formado por saquitos redondos llenos de una sustancia rosada.",
+      "Esos saquitos guardan una proteína con yodo de la que salen las hormonas que aceleran el metabolismo."
+    ],
+    "info": [
+      "Glándula tiroides: corte histológico de su parénquima, organizado en folículos.",
+      "Tinción de hematoxilina-eosina (H&E); vista de conjunto a pocos aumentos.",
+      "Folículos redondos de tamaño variable, rellenos de coloide rosado de borde festoneado y rodeados por epitelio cúbico.",
+      "En el tejido adiposo el hueco es grasa vacía; aquí está lleno de coloide, y no hay ovocito como en el ovario.",
+      "Cada folículo almacena tiroglobulina y libera las hormonas T3 y T4, que regulan el metabolismo.",
+      "En la tiroides, delante de la tráquea, en la parte anterior del cuello."
+    ]
+  },
+  {
+    "id": "glomerulo-renal",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/glomerulo-renal.webp"],
+    "nombre": "Glomérulo renal",
+    "alternativas": ["Corpúsculo renal", "Glomérulo de Malpighi", "Corpúsculo de Malpighi"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato urinario",
+    "orden": "Riñón",
+    "pistas": [
+      "Ovillo de capilares metido en una copa de epitelio, en el órgano que filtra la sangre.",
+      "El líquido filtrado cae en una cavidad clara y sigue por un tubo largo hasta el uréter."
+    ],
+    "info": [
+      "Corteza del riñón: corpúsculo renal, formado por el ovillo capilar y la cápsula de Bowman.",
+      "Tinción de hematoxilina-eosina (H&E); objetivo de 10x a 20x.",
+      "Ovillo capilar redondo y oscuro, rodeado por el espacio urinífero claro y la cápsula de Bowman.",
+      "En los túbulos contorneados no hay ovillo capilar; aquí el penacho de capilares queda dentro de la cavidad.",
+      "Filtra el plasma: retiene células y proteínas y deja pasar agua, sales y urea hacia la orina primitiva.",
+      "En la corteza renal, al inicio de cada nefrona."
+    ]
+  },
+  {
+    "id": "foliculos-ovaricos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/foliculos-ovaricos-1.webp", "img/foliculos-ovaricos-2.webp"],
+    "nombre": "Folículos ováricos",
+    "alternativas": ["Folículo ovárico", "Folículo de De Graaf", "Ovario con folículos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato genital femenino",
+    "orden": "Ovario",
+    "pistas": [
+      "Corte de una gónada con esferas donde madura una célula grande rodeada de otras pequeñas.",
+      "La esfera central crece y se llena de líquido antes de salir en la ovulación."
+    ],
+    "info": [
+      "Corteza del ovario de mamífero: folículos en distintos estadios de maduración.",
+      "Tinción de hematoxilina-eosina (H&E); 10x de conjunto y 40x de detalle.",
+      "Ovocito central con núcleo pálido, rodeado por capas de células de la granulosa y, en los maduros, por una cavidad con líquido.",
+      "En el testículo el epitelio forma tubos con espermatozoides; aquí cada ovocito lleva su propia corona de células.",
+      "Madura y libera el ovocito en la ovulación; las células de la granulosa producen estrógenos.",
+      "En la corteza del ovario de los mamíferos."
+    ]
+  },
+  {
+    "id": "corteza-cerebelosa",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/corteza-cerebelosa.webp"],
+    "nombre": "Corteza cerebelosa",
+    "alternativas": ["Corteza del cerebelo", "Cerebelo, corte"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Cerebelo",
+    "pistas": [
+      "Sección de un órgano con pliegues finos y tres capas: una clara, una fila de células grandes y una oscura.",
+      "Está detrás del tronco del encéfalo y coordina el equilibrio y los movimientos finos."
+    ],
+    "info": [
+      "Corteza del cerebelo, plegada en folia.",
+      "Tinción de hematoxilina-eosina (H&E) de cerebelo de gato; unos 100x.",
+      "Tres capas: molecular clara por fuera, una fila de células de Purkinje y capa granulosa oscura y densa por dentro.",
+      "En la corteza cerebral no hay capa granulosa tan densa ni células de Purkinje; en la médula espinal la sustancia blanca queda por fuera.",
+      "Integra el equilibrio, el tono muscular y la coordinación fina del movimiento.",
+      "En la superficie del cerebelo, en pliegues llamados folia."
+    ]
+  },
+  {
+    "id": "epididimo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/epididimo.webp"],
+    "nombre": "Epidídimo",
+    "alternativas": ["Conducto epididimario", "Corte de epidídimo"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato genital masculino",
+    "orden": "Epidídimo",
+    "pistas": [
+      "Tubo muy enrollado, cortado muchas veces, con penachos de filamentos en la luz.",
+      "Madura y guarda los gametos masculinos; está pegado al testículo."
+    ],
+    "info": [
+      "Conducto epididimario: un solo tubo muy enrollado, cortado muchas veces.",
+      "Tinción de hematoxilina-eosina (H&E); 10x a 20x.",
+      "Tubos redondos u ovalados, con epitelio pseudoestratificado alto y penachos de espermatozoides en la luz.",
+      "En el túbulo seminífero la pared es epitelio germinal con espermátidas; aquí el epitelio es liso y la luz está llena de espermatozoides ya formados.",
+      "Almacena y madura los espermatozoides y los conduce hacia el conducto deferente.",
+      "Pegado a la cara posterior del testículo, dentro del escroto."
+    ]
+  }
+]

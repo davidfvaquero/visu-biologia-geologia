@@ -1,0 +1,80 @@
+[
+  {
+    "id": "paramecium-caudatum",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/paramecium-caudatum.webp"],
+    "nombre": "Paramecium caudatum",
+    "alternativas": ["Paramecio", "Paramecium"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Ciliados",
+    "orden": "Peniculida",
+    "cientifico": "Paramecium caudatum",
+    "pistas": [
+      "Ser vivo de una sola célula, alargado, que nada con miles de pelillos y tiene un surco lateral.",
+      "Come bacterias por una boca lateral; abunda en agua de charca y en cultivos de heno."
+    ],
+    "info": [
+      "Protozoo ciliado de vida libre (reino Protoctista, filo Ciliophora).",
+      "Microscopía óptica, unos 100x a 400x; el individuo mide 0,2-0,3 mm.",
+      "Cuerpo alargado en forma de zapatilla, con cilios en toda la superficie y un surco oral lateral.",
+      "No tiene flagelos ni cloroplastos como Euglena: se mueve por cilios y no hace fotosíntesis.",
+      "Se alimenta de bacterias y detritos, y se reproduce por bipartición o por conjugación.",
+      "En agua dulce con materia orgánica: charcas, acequias y cultivos de heno."
+    ]
+  },
+  {
+    "id": "volvox",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/volvox-1.webp", "img/volvox-2.webp"],
+    "nombre": "Volvox aureus",
+    "alternativas": ["Volvox", "Alga colonial verde"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Clorofitas",
+    "orden": "Volvocales",
+    "cientifico": "Volvox aureus",
+    "pistas": [
+      "Esfera hueca de agua dulce, con puntitos en la superficie y bolitas más oscuras dentro.",
+      "Cada punto es una célula con dos flagelos; la esfera rueda y hace la fotosíntesis."
+    ],
+    "info": [
+      "Alga verde colonial (Chlorophyta) formada por cientos o miles de células flageladas.",
+      "Microscopía óptica; la colonia mide entre 0,3 y 0,5 mm.",
+      "Esfera hueca verde con células en la superficie y colonias hijas más oscuras en el interior.",
+      "No es un ciliado ni una diatomea: sus células llevan dos flagelos y cloroplastos verdes, y la colonia gira.",
+      "Cada célula hace la fotosíntesis; unas pocas se especializan en la reproducción.",
+      "En charcas y lagunas dulces ricas en nutrientes."
+    ]
+  },
+  {
+    "id": "ceratium-hirundinella",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/ceratium-hirundinella.webp"],
+    "nombre": "Ceratium hirundinella",
+    "alternativas": ["Ceratium", "Dinoflagelado con cuernos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Dinoflagelados",
+    "orden": "Gonyaulacales",
+    "cientifico": "Ceratium hirundinella",
+    "pistas": [
+      "Célula planctónica con una punta larga delante y dos o tres detrás, como un ancla.",
+      "Tiene placas duras y da vueltas mientras nada; en verano puede teñir el agua de los embalses."
+    ],
+    "info": [
+      "Dinoflagelado de agua dulce (reino Protoctista, filo Dinoflagellata).",
+      "Microscopía óptica, 200x a 400x; la célula mide unos 0,1-0,3 mm.",
+      "Cuerpo acorazado con un cuerno apical largo, dos o tres cuernos posteriores y un surco transversal.",
+      "No es una diatomea (valvas de sílice) ni un ciliado: lleva placas de celulosa y dos flagelos, uno en el surco.",
+      "Hace la fotosíntesis y en verano forma floraciones que enturbian el agua.",
+      "En el plancton de lagos y embalses de agua dulce."
+    ]
+  }
+]

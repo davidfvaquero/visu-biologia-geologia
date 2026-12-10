@@ -545,3 +545,19 @@ quedan con ficha y pistas en `lotes/pendientes-foto/`:
   con varias figuras y letras), `drumlin`, `flecha litoral`, `trombolitos` y `bisutería`/búsquedas vacías de
   `Eris`, `Haumea`, `Makemake`, `cinturón de Kuiper` y `nube de Oort` (solo recreaciones artísticas).
 - `dalmanites` se retiró por duplicado: ya estaba publicado en `deck.js`.
+
+
+## Lote 14 · Histología y microorganismos (t_b37b31c0)
+
+- **`desmosomas`** (Histología, B, Cantabria): sigue pendiente, séptimo lote seguido. En Commons las TEM
+  siguen siendo `Desmosome - epithelial cell from mammalian lung tissue - TEM.jpg` y `Two desmosomes - TEM.jpg`,
+  ambas de 640×480 (mínimo 700 px); el resto son esquemas (`Desmosome scheme.png`) o complejos de unión.
+  Queda con ficha y pistas en `lotes/pendientes-foto/Histologia.json`.
+- **`boton-gustativo`** (Histología, B, Galicia): sigue pendiente. Las búsquedas devuelven dibujos, macro de la
+  lengua y láminas antiguas; ninguna micrografía limpia del botón con su poro.
+- **`serratia-marcescens`** (Microorganismos, C): sigue pendiente. Las placas de colonias rojas disponibles
+  llevan rotulador, guante, banco de laboratorio o el borde de la placa. Ojo: el informe del lote 12 la daba por
+  publicada, pero **no está en `deck.js` ni en `lotes/*/*.json`**; se queda en pendientes con su ficha y pistas.
+- Las 8 muestras del bloque son nuevas, porque las filas B/C de estos dos grupos están ya publicadas o sin foto
+  limpia (detalle en `claude/visu-total-muestras-1301-1400.md`). Ninguna foto pasó a `img/dudosas/`: las
+  descartadas eran claramente malas (un dibujo, viñetas de ocular, letra manuscrita, asterisco sobre el tejido).
