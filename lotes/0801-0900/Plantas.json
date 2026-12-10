@@ -1,39 +1,5 @@
 [
   {
-    "id": "drosera-rotudifolia",
-    "tipo": "planta",
-    "categoria": "Plantas",
-    "imagenes": [
-      "img/drosera-rotudifolia-1.webp",
-      "img/drosera-rotudifolia-2.webp"
-    ],
-    "nombre": "Drosera rotundifolia",
-    "alternativas": [
-      "rocío del sol",
-      "Drosera rotundifolia"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Plantae",
-    "grupo": "Droseraceae",
-    "orden": "Droseraceae",
-    "cientifico": "Drosera rotundifolia",
-    "pistas": [
-      "Baja, de hojas redondas con tentáculos rojos que segregan gotas pegajosas y brillantes.",
-      "Carnívora de turberas húmedas que atrapa pequeños insectos con sus hojas pegajosas."
-    ],
-    "info": [
-      "Droseráceas, planta carnívora de hojas redondas con tentáculos pegajosos.",
-      "Hojas basales redondas, cubiertas de tentáculos rojos con gotas pegajosas; flores blancas en tallo erguido.",
-      "Turberas y pastizales húmedos ácidos del norte y centro de la Península y Europa.",
-      "Captura insectos con sus tentáculos mucilaginosos para complementar nutrientes en suelos pobres.",
-      "A diferencia de otras droseras, sus hojas son redondas y pegajosas en roseta baja.",
-      "Sus gotas brillan como rocío al sol; usada históricamente contra la tos."
-    ]
-  },
-  {
     "id": "eringium-maritimum",
     "tipo": "planta",
     "categoria": "Plantas",
@@ -187,15 +153,15 @@
     "orden": "Laminariaceae",
     "cientifico": "Saccharina latissima",
     "pistas": [
-      "Cinta parda, larga y ancha, con nervio central, fijada por disco y estipe corto en rocas batidas por el mar.",
-      "Cinta parda anual de aguas frías y ricas; crece rápido en primavera y se usa como alimento y fertilizante."
+      "Cinta parda entera, sin nervio central, superficie arrugada y bordes ondulados, fijada por disco y estipe corto.",
+      "Cinta parda de aguas frías y ricas; crece rápida en primavera, suele ser perenne y a veces anual oportunista."
     ],
     "info": [
       "Laminariaceae, alga parda de lámina larga y cinta.",
-      "Lámina parda, larga y ancha, con nervio central, fijada por disco y estipe corto.",
+      "Lámina parda, larga y ancha, entera y sin nervio central, de superficie arrugada y bordes ondulados, fijada por disco y estipe corto.",
       "Rocas del litoral norte y atlántico, desde la marea baja hasta unos 20 m.",
-      "Alga parda anual de aguas frías y ricas en nutrientes; crece rápido en primavera.",
-      "A diferencia de otras laminarias, su lámina es más ancha y la superficie es lisa.",
+      "Alga parda de aguas frías y ricas en nutrientes; suele ser perenne y vive varios años, aunque puede crecer como anual oportunista y crece rápido en primavera.",
+      "A diferencia de otras laminarias, su lámina es entera, sin nervio central, de superficie arrugada y bordes ondulados.",
       "Rica en manitol, azúcar de alga; usada como fertilizante y alimento."
     ]
   },

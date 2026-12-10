@@ -34,8 +34,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/cicindela-sylvatica-1.webp",
-      "img/cicindela-sylvatica-2.webp"
+      "img/cicindela-sylvatica-1.webp"
     ],
     "nombre": "Cicindela sylvatica",
     "alternativas": [

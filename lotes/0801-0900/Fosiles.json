@@ -26,58 +26,5 @@
       "Marinas poco profundas, fijada al fondo, filtradora de plancton.",
       "Fósil guía del Devónico; clásico de Alemania (Eifel) y de España."
     ]
-  },
-  {
-    "id": "planorbis",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": [
-      "img/planorbis-1.webp",
-      "img/planorbis-2.webp"
-    ],
-    "nombre": "Planorbis",
-    "alternativas": [
-      "psiloceras"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Andalucía"
-    ],
-    "pistas": [
-      "Cefalópodo amonitoide con concha pequeña enrollada en espiral plana.",
-      "Marino abierto del Jurásico inferior; nadador y predador de presas pequeñas."
-    ],
-    "info": [
-      "Cefalópodos amonitoides (Planorbis / Psiloceras planorbis).",
-      "Jurásico inferior (hace unos 200-195 millones de años).",
-      "Concha pequeña, enrollada en espiral plana, con costillas rectas y vértice agudo.",
-      "Los ammonites posteriores son más grandes y con suturas más complejas.",
-      "Marino abierto, nadador activo, predador de animales pequeños.",
-      "Fósil guía del Jurásico inferior; usado para datar rocas de esa edad."
-    ]
-  },
-  {
-    "id": "stigmaria",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "imagenes": [
-      "img/stigmaria-1.webp"
-    ],
-    "nombre": "Stigmaria",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Raíz fósil de árbol gigante del Carbonífero, con numerosos orificios donde nacían radicillas.",
-      "Planta fósil de pantanos carboníferos, pariente de los helechos arborescentes."
-    ],
-    "info": [
-      "Pteridofitas fósiles: Stigmaria, órgano radicular de licopodios arbóreos (Lepidodendron, Sigillaria).",
-      "Carbonífero (Paleozoico superior, hace unos 300 millones de años).",
-      "Eje horizontal cubierto de cicatrices en forma de depresión donde nacían las radicillas.",
-      "No es una raíz verdadera: es un tallo rastrero enterrado que emitía raíces adventicias.",
-      "Pantanos cálidos y húmedos del Carbonífero; bosques de licopodios de varios metros.",
-      "Parte de la materia vegetal que formó los depósitos de carbón; frecuente en esquistos."
-    ]
   }
 ]
