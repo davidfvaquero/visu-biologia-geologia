@@ -31,37 +31,5 @@
       "Reconoce sustancias disueltas (dulce, salado, ácido, amargo y umami) y envía la señal al cerebro.",
       "En la lengua y el paladar de los mamíferos, dentro de las papilas gustativas."
     ]
-  },
-  {
-    "id": "ooteca-de",
-    "tipo": "histologia",
-    "categoria": "Histología",
-    "imagenes": [
-      "img/ooteca-de-1.webp"
-    ],
-    "nombre": "Ooteca de cucaracha",
-    "alternativas": [
-      "Ooteca",
-      "Cápsula de huevos de cucaracha"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Blattodea",
-    "pistas": [
-      "Estuche rígido y pardorrojizo con dos hileras de cámaras, del tamaño de una cartera pequeña.",
-      "Lo fabrica un insecto de cocina y lo deja junto a grietas y rincones cálidos."
-    ],
-    "info": [
-      "Estructura de un insecto: la ooteca o cápsula que protege los huevos de las cucarachas (orden Blattodea).",
-      "No es un corte teñido: es una foto macro del estuche completo, a tamaño natural.",
-      "Cápsula alargada, pardorrojiza y de superficie mate, con dos hileras de cámaras y una quilla en el borde.",
-      "No es un capullo de polilla (blando y peludo) ni una pupa, que envuelve a un solo individuo.",
-      "Guarda y aísla los huevos hasta que eclosionan las ninfas.",
-      "La hembra la deposita o la transporta hasta la eclosión, según la especie; suele quedar pegada a grietas y muebles."
-    ]
   }
 ]
