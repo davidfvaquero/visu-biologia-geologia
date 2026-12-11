@@ -1,61 +1,5 @@
 [
   {
-    "id": "cuarzo-con",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "nombre": "Cuarzo con turmalina",
-    "alternativas": [
-      "Cuarzo turmalinado"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Cristal incoloro con agujas negras en su interior.",
-      "Dos minerales juntos: el transparente y la piedra oscura acicular."
-    ],
-    "info": [
-      "Silicato: SiO2 del cuarzo con inclusiones de turmalina, un borosilicato complejo.",
-      "Cristales de cuarzo hialino con acículas negras de turmalina incrustadas en su interior.",
-      "Dureza 7 (cuarzo) y 7–7,5 (turmalina); sin exfoliación, fractura concoidea y vítrea.",
-      "El turmalina sola es más oscura y prismática; el cuarzo lechoso carece de agujas negras.",
-      "Hidrotermal: precipita en grietas y cavidades de rocas ígneas y metamórficas.",
-      "Piedra ornamental y de colección; yacimientos en Brasil, Estados Unidos y Madagascar."
-    ],
-    "imagenes": [
-      "img/cuarzo-con-2.webp"
-    ]
-  },
-  {
-    "id": "espato-de",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "nombre": "Espato de Islandia",
-    "alternativas": [
-      "Calcita de Islandia"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Cristal incoloro que duplica las imágenes al mirar a través de él.",
-      "Forma romboédrica con clivaje perfecto en tres direcciones oblicuas."
-    ],
-    "info": [
-      "Carbonato de calcio: CaCO3, variedad de calcita con birrefringencia muy marcada.",
-      "Cristales incoloros transparentes con forma de romboedro y caras brillantes.",
-      "Dureza 3; raya blanca; clivaje romboédrico perfecto en tres direcciones.",
-      "La calcita común no duplica las imágenes; el yeso es más blando y se raya con la uña.",
-      "Sedimentaria e hidrotermal: se forma en cavidades de calizas y yacimientos metalíferos.",
-      "Usada en óptica antigua para microscopios; yacimientos clásicos en Islandia y México."
-    ],
-    "imagenes": [
-      "img/espato-de-1.webp"
-    ]
-  },
-  {
     "id": "quiastolita",
     "tipo": "mineral",
     "categoria": "Minerales",
@@ -81,34 +25,6 @@
     ],
     "imagenes": [
       "img/quiastolita-2.webp"
-    ]
-  },
-  {
-    "id": "yeso-rosa",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "nombre": "Rosa del desierto",
-    "alternativas": [
-      "Rosa del desierto de yeso"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Cristales tabulares agrupados que recuerdan una flor con pétalos delgados y arenosos.",
-      "Estructura rosetácea formada por cristales tabulares que se abren como pétalos."
-    ],
-    "info": [
-      "Sulfato de calcio dihidrato: CaSO4·2H2O, con granos de arena atrapados entre los cristales.",
-      "Cristales tabulares en forma de roseta, de color blanco a marrón claro, con arena incluida.",
-      "Dureza 2; muy blando, se raya con la uña; soluble en agua; exfoliación perfecta en una dirección.",
-      "El yeso común forma masas o láminas; la rosa del desierto tiene estructura radicular.",
-      "Evaporítica: precipita en suelos áridos y playas salinas por evaporación de aguas ricas en calcio y sulfato.",
-      "Objeto de colección y decoración; yacimientos en desiertos del Sahara, México y Estados Unidos."
-    ],
-    "imagenes": [
-      "img/yeso-rosa-1.webp"
     ]
   }
 ]

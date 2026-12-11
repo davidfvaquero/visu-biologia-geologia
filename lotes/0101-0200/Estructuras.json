@@ -2,11 +2,19 @@
   {
     "id": "valle-en-u",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/valle-en-u-1.webp", "img/valle-en-u-2.webp"],
+    "imagenes": [
+      "img/valle-en-u-1.webp",
+      "img/valle-en-u-2.webp"
+    ],
     "nombre": "Valle en U",
-    "alternativas": ["Valle glaciar", "Valle de artesa"],
+    "alternativas": [
+      "Valle glaciar",
+      "Valle de artesa"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "pistas": [
       "Perfil transversal con fondo ancho y plano y paredes escarpadas.",
       "Lo excavó el hielo al deslizarse; su fondo no es estrecho como el de un río."
@@ -23,11 +31,20 @@
   {
     "id": "disyuncion-columnar",
     "tipo": "estructura-geologica",
-    "imagenes": ["img/disyuncion-columnar-1.webp", "img/disyuncion-columnar-2.webp"],
+    "imagenes": [
+      "img/disyuncion-columnar-1.webp",
+      "img/disyuncion-columnar-2.webp"
+    ],
     "nombre": "Disyunción columnar",
-    "alternativas": ["Columnas de basalto", "Órganos basálticos", "Prismas basálticos"],
+    "alternativas": [
+      "Columnas de basalto",
+      "Órganos basálticos",
+      "Prismas basálticos"
+    ],
     "prioridad": "B",
-    "comunidades": ["Galicia"],
+    "comunidades": [
+      "Galicia"
+    ],
     "pistas": [
       "Bloques de tres a siete caras, casi siempre hexagonales, encajados en un acantilado de lava.",
       "Se forman al enfriarse y contraerse la lava de una colada."
@@ -39,27 +56,6 @@
       "Se distingue de la estratificación sedimentaria porque las columnas son perpendiculares a la superficie de enfriamiento y cortan la roca.",
       "Castellfollit de la Roca (Girona) y las islas Canarias muestran columnas de basalto.",
       "Explica la forma de acantilados y de los llamados órganos basálticos."
-    ]
-  },
-  {
-    "id": "lapiaz-estructural",
-    "tipo": "estructura-geologica",
-    "imagenes": ["img/lapiaz-estructural-2.webp", "img/lapiaz-estructural-3.webp"],
-    "nombre": "Lapiaz",
-    "alternativas": ["Lapiaz estructural", "Karren", "Pavimento calizo"],
-    "prioridad": "B",
-    "comunidades": ["Galicia"],
-    "pistas": [
-      "Superficie de roca clara cortada por surcos y crestas paralelas.",
-      "El agua de lluvia la ha disuelto siguiendo las grietas de la roca."
-    ],
-    "info": [
-      "Forma de relieve kárstica de disolución superficial.",
-      "El agua de lluvia disuelve la roca siguiendo diaclasas y planos de estratificación.",
-      "Surcos y crestas (lenares) separados por fisuras anchas.",
-      "Se distingue de una dolina, que es una depresión cerrada, y de una sima, que es un pozo vertical.",
-      "El Burren (Irlanda) es el ejemplo clásico; en España, el Torcal de Antequera y el karst de Larra.",
-      "Indica un macizo de roca soluble con lluvia abundante."
     ]
   }
 ]

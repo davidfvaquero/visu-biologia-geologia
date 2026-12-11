@@ -122,36 +122,6 @@
     ]
   },
   {
-    "id": "tellina-tenuis",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "imagenes": [
-      "img/tellina-tenuis-2.webp"
-    ],
-    "nombre": "Macomangulus tenuis",
-    "alternativas": [
-      "Tellina fina",
-      "Almeja fina de arena"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Cardiida",
-    "cientifico": "Macomangulus tenuis",
-    "pistas": [
-      "Valva delgada y aplanada que se entierra en el sedimento de la orilla.",
-      "Contorno ovalado y alargado, blanco rosado y brillante, con sifones largos."
-    ],
-    "info": [
-      "Molusco bivalvo de la familia Tellinidae, las almejas tellina.",
-      "Concha de 20-30 mm, fina, ovalada y algo alargada, blanco rosada y lisa.",
-      "Arenas finas y limpias del Atlántico noreste, desde la orilla hasta aguas someras.",
-      "Vive enterrada y aspira agua con sifones largos; se alimenta de materia orgánica del sedimento.",
-      "Otras tellinas son más gruesas y con estrías marcadas; esta es lisa y frágil.",
-      "Las valvas vacías aparecen en gran número tras las tormentas."
-    ]
-  },
-  {
     "id": "septifer-bilocularis",
     "tipo": "animal",
     "categoria": "Moluscos",

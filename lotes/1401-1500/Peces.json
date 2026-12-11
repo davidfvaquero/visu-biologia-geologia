@@ -1,36 +1,5 @@
 [
   {
-    "id": "scophthalmus-rhomus",
-    "tipo": "animal",
-    "categoria": "Peces",
-    "imagenes": [
-      "img/scophthalmus-rhomus-2.webp"
-    ],
-    "nombre": "Scophthalmus rhombus",
-    "alternativas": [
-      "Rémol",
-      "Rombo",
-      "Rodaballo liso"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Actinopterygii",
-    "orden": "Pleuronectiformes",
-    "cientifico": "Scophthalmus rhombus",
-    "pistas": [
-      "Pez plano y redondeado con los dos ojos en el mismo lado y piel casi lisa.",
-      "Se entierra en la arena y cambia de tono para pasar desapercibido."
-    ],
-    "info": [
-      "Pez pleuronectiforme, familia Scophthalmidae; los dos ojos en el lado izquierdo.",
-      "Cuerpo redondeado y casi sin escamas, pardo con manchas claras y oscuras.",
-      "Atlántico este y Mediterráneo, sobre arena y fango, desde la orilla hasta unos 100 m.",
-      "Depredador de fondo; se entierra en la arena y cambia de color para camuflarse.",
-      "El rodaballo es mayor, más grueso y con tubérculos óseos; el gallo es más alargado y estrecho.",
-      "Se pesca con arrastre y palangre; su carne es apreciada, aunque menos que la del rodaballo."
-    ]
-  },
-  {
     "id": "antimora-rostrata",
     "tipo": "animal",
     "categoria": "Peces",

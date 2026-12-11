@@ -12,6 +12,8 @@ Los scripts están en **`herramientas/pruebas/`**:
 | `test_session.py` | Juega una sesión completa a tamaño móvil (390x760) y recorre la colección, el resumen, las estadísticas y el módulo de guardado. |
 | `test_nuevos.py` | Prueba los tipos nuevos y lo añadido: elegir de qué se examina, los 6 rótulos de cada tipo, varias fotos por muestra con su crédito por foto, la colección por reino › grupo › orden y los filtros por grupo, prioridad y comunidad. Saca capturas de móvil **390x844** de un tipo nuevo. |
 | `shot_carta.py <id>` | Capturas a tamaño móvil de una tarjeta: inicio, pregunta, pistas, ficha y su ficha en la colección. |
+| `test_duplicados.py` | Prueba de `herramientas/validar_lote.py`: da FALLO con una muestra nueva cuyo nombre o científico ya está en `deck.js` y «lote correcto» con un lote limpio. |
+| `comprobar_fusion.py` | Comprueba que la fusión de muestras repetidas no perdió ningún id, foto, alternativa ni crédito, contra la foto fija `fusion_antes.json`. |
 
 Las respuestas, las pistas y los grupos salen del propio `deck.js`, así que al añadir muestras no hay que tocar
 los scripts.
@@ -47,6 +49,16 @@ pkill -f "http.server 8765"
 Antes de montar un lote: `python3 herramientas/validar_lote.py <lote>` (debe decir «RESULTADO: lote correcto»);
 después de montarlo: `python3 herramientas/montar_deck.py <lote>`. El formato del fragmento y las herramientas
 están en **`claude/visu-formato-lote.md`**.
+
+Desde la raíz del proyecto, las dos comprobaciones de datos (no necesitan servidor):
+
+```bash
+python3 herramientas/pruebas/test_duplicados.py    # «RESULTADO: todo bien»: el validador falla con nombres repetidos
+python3 herramientas/pruebas/comprobar_fusion.py   # «RESULTADO: fusión correcta»: la fusión no perdió nada
+```
+
+`lotes/_prueba/` es la prueba de la app (tres muestras que ya existen en el deck): el validador la rechaza por
+nombre repetido y es lo esperado; no se valida ni se monta.
 
 ## Qué comprueba `test_session.py` (las 332 muestras)
 

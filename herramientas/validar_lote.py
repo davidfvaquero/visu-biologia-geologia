@@ -5,6 +5,9 @@ Uso: python3 herramientas/validar_lote.py <lote>
 
 Comprueba por muestra:
 - id único (minúsculas, números y guiones; sin tildes ni espacios) y que no esté ya en deck.js;
+- que su nombre ni su científico normalizados (sin tildes, minúsculas) no estén ya en deck.js como
+  nombre, científico o alternativa de otra muestra (la lista blanca BLANCA recoge las excepciones
+  aceptadas a propósito, tipo «Escherichia coli» y «Conjugación de Escherichia coli»);
 - tipo válido y ficha de 6 líneas no vacías;
 - 2 pistas de 120 caracteres como máximo, sin el nombre ni palabras de su familia (reutiliza
   herramientas/pruebas/revisar_pistas.py);
@@ -32,8 +35,14 @@ from montar_deck import categoria_de  # noqa: E402
 TIPOS = {"fosil", "mineral", "roca", "ser-vivo", "estructura-geologica", "espacio", "planta", "hongo-liquen", "animal", "histologia"}
 ROCA_GRUPOS = {"ignea", "sedimentaria", "metamorfica"}
 BIO = {"planta", "hongo-liquen", "animal", "histologia", "ser-vivo"}
+# duplicados aceptados a propósito: el nombre de una muestra contiene el de otra, pero son objetos distintos
+BLANCA = {
+    ("escherichia-coli", "conjugacion-de-escherichia-coli"),
+    ("vespa-velutina", "nido-de-vespa-velutina"),
+}
 MAX_KB = 90
 MAX_PX = 800
+ETIQUETA = {"nombre": "nombre", "cientifico": "científico"}
 
 
 def norm(s):
@@ -42,11 +51,24 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
-def ids_deck():
+def deck_tarjetas():
     ruta = os.path.join(RAIZ, "deck.js")
     js = "global.window={}; require(%s); console.log(JSON.stringify(window.DECK));" % json.dumps(os.path.abspath(ruta))
     deck = json.loads(subprocess.check_output(["node", "-e", js], text=True))
-    return {t["id"] for t in deck["tarjetas"]}
+    return deck["tarjetas"]
+
+
+def nombres_deck(tarjetas):
+    """norm(nombre o científico o alternativa) -> [(id, dónde), ...] de todo el deck."""
+    indice = {}
+    for t in tarjetas:
+        for campo in ("nombre", "cientifico"):
+            if t.get(campo):
+                indice.setdefault(norm(t[campo]), []).append((t["id"], campo))
+        for a in t.get("alternativas") or []:
+            indice.setdefault(norm(a), []).append((t["id"], "alternativa"))
+    return indice
+
 
 
 def tarjetas_lote(lote):
@@ -68,7 +90,9 @@ def main():
     tarjetas = tarjetas_lote(lote)
     ruta_creditos = os.path.join(RAIZ, "creditos.json")
     creditos = json.load(open(ruta_creditos, encoding="utf-8")) if os.path.exists(ruta_creditos) else {}
-    en_deck = ids_deck()
+    tarjetas_deck = deck_tarjetas()
+    en_deck = {t["id"] for t in tarjetas_deck}
+    nombres = nombres_deck(tarjetas_deck)
     vistos = set()
     problemas = 0
 
@@ -86,6 +110,18 @@ def main():
         if tid in en_deck:
             err(tid, "el id ya está en deck.js")
         vistos.add(tid)
+
+        choques = []
+        for campo in ("nombre", "cientifico"):
+            valor = t.get(campo)
+            if not valor:
+                continue
+            for otro, donde in nombres.get(norm(valor), []):
+                if otro == tid or (tid, otro) in BLANCA or (otro, tid) in BLANCA:
+                    continue
+                choques.append("el %s «%s» ya está en deck.js en la muestra %s (como %s)" % (ETIQUETA[campo], valor, otro, donde))
+        if choques:
+            err(tid, choques[0])
 
         if t.get("tipo") not in TIPOS:
             err(tid, "tipo inválido: %r" % t.get("tipo"))

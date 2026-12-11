@@ -294,37 +294,5 @@
       "Las Hipparchia tienen ocelos mayores y otra forma de ala; esta carece de androconias.",
       "Es un endemismo europeo, limitado al suroeste y el centro del continente."
     ]
-  },
-  {
-    "id": "ooteca-de",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [
-      "img/ooteca-de-1.webp"
-    ],
-    "nombre": "Ooteca de cucaracha",
-    "alternativas": [
-      "Ooteca",
-      "Cápsula de huevos de cucaracha"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Blattodea",
-    "pistas": [
-      "Estuche rígido y pardorrojizo con dos hileras de cámaras, del tamaño de una cartera pequeña.",
-      "Lo fabrica un insecto de cocina y lo deja junto a grietas y rincones cálidos."
-    ],
-    "info": [
-      "Estructura de un insecto (orden Blattodea), no un tejido: la ooteca o cápsula que protege los huevos de las cucarachas.",
-      "Cápsula alargada, pardorrojiza y de superficie mate, con dos hileras de cámaras y una quilla en el borde.",
-      "Aparece en grietas, rincones cálidos y muebles de viviendas y cocinas.",
-      "Guarda y aísla los huevos hasta que eclosionan las ninfas.",
-      "No es un capullo de polilla (blando y peludo) ni una pupa, que envuelve a un solo individuo.",
-      "Suele quedar pegada a grietas y muebles; según la especie, la hembra la lleva consigo hasta la eclosión."
-    ]
   }
 ]

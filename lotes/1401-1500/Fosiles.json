@@ -1,33 +1,5 @@
 [
   {
-    "id": "rhynchonella-sp",
-    "tipo": "fosil",
-    "categoria": "Fósiles",
-    "nombre": "Rhynchonella sp.",
-    "alternativas": [
-      "Braquiópodo Rhynchonella"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Cantabria"
-    ],
-    "pistas": [
-      "Fósil con concha en forma de cúpula y surcos que parten del ápice hacia los bordes.",
-      "Concha fósil simétrica con dos valvas desiguales y ornamento de costillas radiales."
-    ],
-    "info": [
-      "Braquiópodos: filo Brachiopoda, concha de dos valvas distintas de las de los bivalvos.",
-      "Concha fósil en forma de cúpula con surcos radiales y umbo prominente en el ápice.",
-      "Género registrado del Jurásico superior (Oxfordiense) al Cretácico inferior (Valanginiense, quizá Barremiense).",
-      "Los bivalvos tienen valvas simétricas en plano lateral; los braquiópodos no.",
-      "Marino: vivió en fondos marinos poco profundos, fijada al sustrato por un pedículo.",
-      "Interés paleontológico y estratigráfico; el nombre se aplicó históricamente a muchos braquiópodos hoy en otros géneros."
-    ],
-    "imagenes": [
-      "img/rhynchonella-1.webp"
-    ]
-  },
-  {
     "id": "dalmanites-sociales",
     "tipo": "fosil",
     "categoria": "Fósiles",

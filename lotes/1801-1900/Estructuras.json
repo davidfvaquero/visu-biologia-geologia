@@ -27,31 +27,5 @@
       "En España, en los Picos de Europa, Larra-Belagua (Navarra) y la Sierra de las Nieves.",
       "Indica un karst activo con roca caliza desnuda; dificulta mucho el tránsito por la montaña."
     ]
-  },
-  {
-    "id": "fallas-normal",
-    "tipo": "estructura-geologica",
-    "imagenes": [
-      "img/fallas-normal-2.webp"
-    ],
-    "nombre": "Falla normal",
-    "alternativas": [
-      "Falla normal (extensión)",
-      "Falla directa"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Rompimiento del terreno con un bloque hundido y otro levantado a lo largo de un plano inclinado.",
-      "Se produce cuando la corteza se estira: un lado del plano se hunde y el otro queda alto."
-    ],
-    "info": [
-      "Tipo: estructura tectónica, ruptura de extensión.",
-      "La corteza se estira y la roca se rompe; un bloque baja respecto al otro a lo largo del plano.",
-      "Plano inclinado con estrías; el bloque hundido queda junto al bloque levantado.",
-      "En la inversa el bloque sube por compresión; en la de desgarre los bloques se desplazan de lado.",
-      "En España, fallas normales de las fosas neógenas (Tajo, Granada) y del borde del Ebro.",
-      "Controla el relieve y las cuencas sedimentarias; puede originar terremotos."
-    ]
   }
 ]

@@ -33,6 +33,13 @@ Son las mismas muestras con ids mal escritos, sinónimos o ids cortados. En una 
 **Causa raíz (arreglar a la vez):** `herramientas/validar_lote.py:80-88` solo mira que el **id** no se repita. Hay que añadir un FALLO cuando `norm(nombre)` o `norm(cientifico)` de una muestra del lote ya está en `deck.js` como nombre, científico o alternativa de otra muestra.
 **Comprobar:** un script de node que agrupe por `norm(nombre)` y por `norm(cientifico)` tiene que dar 0 grupos con más de un id. Las excepciones válidas (p. ej. `escherichia-coli` y `conjugacion-de-escherichia-coli`, `vespa-velutina` y `nido-de-vespa-velutina`) se apuntan en una lista blanca dentro del validador. Además, `validar_lote.py` debe fallar con un lote de prueba que traiga «Apis mellifera» con otro id.
 
+**Hecho (fase 1, 2026-12-11):**
+
+- Se han fusionado **42 ids** (1556 → 1514 tarjetas). En cada caso queda el id bien escrito, con las fotos y las alternativas del otro; los duplicados salen también de `lotes/*/*.json` para que no vuelvan al remontar. Ninguna foto desaparece: las 2641 siguen en el deck (lo comprueba `herramientas/pruebas/comprobar_fusion.py`, que compara ids, fotos, alternativas y créditos con la foto fija `fusion_antes.json`).
+- `herramientas/validar_lote.py` da FALLO si el nombre o el científico normalizados de una muestra nueva ya están en `deck.js` como nombre, científico o alternativa de otra. Lista blanca: `BLANCA` (Escherichia coli/Conjugación, Vespa velutina/Nido). Prueba: `herramientas/pruebas/test_duplicados.py` (falla con un duplicado, pasa con un lote limpio).
+- Se han retocado 4 pistas (turritella, saccharina-latissima, macomangulus-tenuis, gelidium-corneum) para que no repitan una alternativa recién incorporada: las marcaba `revisar_pistas.py`.
+- Los pares que no se han fusionado, con el motivo, están en «Pendiente».
+
 ### 2. 🔴 El simulacro dice que faltan muestras que sí hay: Valencia «Moluscos» 0/1 y La Rioja 2021 «Liquen» 0/4
 
 `index.html:907-946` (perfiles) y `index.html:948-956` (`coincide`): el reparto busca por subcadena en `grupo/orden/reino`, pero los datos usan otros nombres.
@@ -179,6 +186,20 @@ En 155 casos la misma respuesta vale para varias tarjetas. Además de los duplic
 27. ⚪ **Fotos pesadas.** 64 de las fotos publicadas pasan de 90 KB (la mayor, `kimberlita.webp`, pesa 351 KB). Casi todas son de las 67 originales, que el encargo pide dejar como están. No se toca.
 
 ---
+
+## Pendiente
+
+Del hallazgo 1 se han dejado sin fusionar estos pares, a propósito (son muestras distintas, no duplicados):
+
+- `halita` / `sal-gema`: halita es el mineral (categoría Minerales) y sal gema la roca que forma (Rocas).
+- `basalto` / `basalto-olivinico`: el segundo es una variedad del primero (con olivino). Los dos ids que sí eran la misma variedad (`basalto-olivino` y `basalto-olivinico`, con foto repetida) se han fusionado.
+- `diabasa` (absorbe `dolerita`) / `ofita`: diabasa y dolerita son el mismo tipo de roca; la ofita es la variedad de textura ofítica y se queda aparte.
+- `blastoideos` (absorbe `blastoides`) / `pentremites`: Pentremites es un género dentro de la clase Blastoidea.
+- `turritella` (absorbe `turritella-fosil`) / `turritella-sp`: el primero es un fósil (Fósiles) y el segundo, un gasterópodo vivo (Moluscos).
+- `calceola` / `calceola-sandalina`, `annularia` / `annularia-stellata`, `didymograptus` / `didymograptus-murchisoni`: identificados solo a género frente a la especie concreta; fusionarlos afirmaría la especie de una foto que no la dice.
+- `tricomas-de` (`Tricomas de Olea europaea`): id cortado que no venía en la lista del hallazgo 1 y que no es el mismo objeto que `tricoma-peltado` (la estructura frente a los pelos del olivo), aunque comparta la alternativa. Revisar en otra pasada.
+
+Después de la fusión, agrupar las 1514 tarjetas por nombre normalizado deja 99 grupos con más de un id, casi todos alternativas genéricas compartidas entre especies distintas (hallazgo 16), no muestras repetidas.
 
 ## Orden recomendado
 

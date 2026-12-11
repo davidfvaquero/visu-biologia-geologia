@@ -1,32 +1,5 @@
 [
   {
-    "id": "blueschist",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "imagenes": [
-      "img/blueschist-1.webp"
-    ],
-    "nombre": "Esquisto azul",
-    "alternativas": [
-      "blueschist"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "grupo": "metamorfica",
-    "pistas": [
-      "Roca de tono oscuro intenso formada a alta presión y baja temperatura, rica en glaucofana.",
-      "Textura foliara de grano fino; nace en zonas de subducción por alta presión."
-    ],
-    "info": [
-      "Metamórfica de alta presión y baja temperatura (facies esquisto azul).",
-      "Glaucofana, lawsonita, epidota y anfíboles sódicos en matriz fina.",
-      "Textura esquistosa, grano fino-medio, color azul a violáceo intenso.",
-      "Nace en la subducción de placas oceánicas bajo continentes o arcos insulares.",
-      "Cordilleras alpinas: Alpes, California (francisquito), Japón y Nueva Zelanda.",
-      "Roca indicadora de cinturones orogénicos; de interés científico y colección."
-    ]
-  },
-  {
     "id": "cuarcita-arenisca",
     "tipo": "roca",
     "categoria": "Rocas",

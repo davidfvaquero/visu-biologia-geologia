@@ -108,35 +108,6 @@
     ]
   },
   {
-    "id": "basalto-olivino",
-    "tipo": "roca",
-    "grupo": "ignea",
-    "imagenes": [
-      "img/basalto-olivino-1.webp",
-      "img/basalto-olivino-2.webp"
-    ],
-    "nombre": "Basalto con olivino",
-    "alternativas": [
-      "Basalto olivínico"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Roca oscura y densa con granos verdes y pequeñas vacuolas.",
-      "Lava básica enfriada deprisa; el mismo magma, enfriado despacio, da gabro."
-    ],
-    "info": [
-      "Roca ígnea volcánica (básica).",
-      "Plagioclasa cálcica, piroxeno y olivino, a veces en nódulos verdes.",
-      "Textura afanítica o porfídica, con vacuolas y granos de olivino.",
-      "El gabro tiene la misma composición pero textura gruesa; la andesita es más ácida.",
-      "Enfriamiento rápido de lavas máficas en erupciones fisurales o centrales.",
-      "Áridos y roca ornamental; afloramientos en Canarias, Olot (Girona) y la isla de Pascua."
-    ]
-  },
-  {
     "id": "arcosa",
     "tipo": "roca",
     "grupo": "sedimentaria",
@@ -270,34 +241,6 @@
       "Torosaurus tenía un collar aún más largo; Styracosaurus, muchos cuernos.",
       "Herbívoro de llanuras de lo que hoy es Norteamérica; sus restos suelen hallarse aislados, no en manadas.",
       "Uno de los últimos dinosaurios no avianos; fósiles en Montana y Dakota del Sur."
-    ]
-  },
-  {
-    "id": "turritella-fosil",
-    "tipo": "fosil",
-    "imagenes": [
-      "img/turritella-fosil-1.webp"
-    ],
-    "nombre": "Turritella",
-    "alternativas": [
-      "Turritella sp.",
-      "Torre de mar"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Concha marina alargada en espiral, con muchas vueltas y costillas.",
-      "Molusco gasterópodo fósil frecuente en margas y calizas del Neógeno."
-    ],
-    "info": [
-      "Gasterópodos (moluscos).",
-      "Cretácico a la actualidad; muy frecuente en el Neógeno.",
-      "Concha turriculada, alargada, con muchas vueltas y costillas espirales.",
-      "Otros gasterópodos son más globosos; los ammonites se enrollan en plano.",
-      "Vida marina en fondos arenosos y fangosos poco profundos.",
-      "Fósil común en calizas y margas neógenas de Andalucía y Cataluña."
     ]
   },
   {

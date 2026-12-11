@@ -1,34 +1,13 @@
 [
   {
-    "id": "dolerita",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "grupo": "ignea",
-    "nombre": "Dolerita",
-    "alternativas": ["Diabasa"],
-    "prioridad": "B",
-    "comunidades": ["Galicia"],
-    "pistas": [
-      "Roca oscura de grano medio que forma diques y láminas entre estratos.",
-      "Está entre el basalto fino y el gabro grueso; da adoquines y áridos."
-    ],
-    "info": [
-      "Roca ígnea intrusiva filoniana (subvolcánica).",
-      "Plagioclasa cálcica y piroxeno (augita), con algo de olivino y minerales opacos.",
-      "Grano medio y textura ofítica: cristales alargados de plagioclasa entre piroxenos.",
-      "El basalto es de grano fino y extrusivo; el gabro, de grano grueso y plutónico.",
-      "Se forma en diques y sills por enfriamiento lento a poca profundidad.",
-      "Áridos y adoquines; diques en Escocia, Irlanda y el País Vasco."
-    ],
-    "imagenes": ["img/dolerita-1.webp"]
-  },
-  {
     "id": "caliza-nummulitica",
     "tipo": "roca",
     "categoria": "Rocas",
     "grupo": "sedimentaria",
     "nombre": "Caliza nummulítica",
-    "alternativas": ["Caliza de Nummulites"],
+    "alternativas": [
+      "Caliza de Nummulites"
+    ],
     "prioridad": "C",
     "comunidades": [],
     "pistas": [
@@ -43,6 +22,9 @@
       "Acumulación de conchas en fondos marinos someros y cálidos del Eoceno.",
       "Piedra de construcción en Egipto; afloramientos en el Prepirineo y en Almería."
     ],
-    "imagenes": ["img/caliza-nummulitica-1.webp", "img/caliza-nummulitica-2.webp"]
+    "imagenes": [
+      "img/caliza-nummulitica-1.webp",
+      "img/caliza-nummulitica-2.webp"
+    ]
   }
 ]
