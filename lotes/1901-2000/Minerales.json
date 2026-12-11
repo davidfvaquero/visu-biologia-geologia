@@ -1,0 +1,133 @@
+[
+  {
+    "id": "augita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/augita-1.webp",
+      "img/augita-2.webp"
+    ],
+    "nombre": "Augita",
+    "alternativas": [
+      "Augita (piroxeno)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mineral oscuro, de brillo vítreo, en cristales cortos y prismáticos; abunda en rocas volcánicas básicas.",
+      "Sus dos exfoliaciones se cortan casi en ángulo recto: eso lo separa de los anfíboles, que las tienen a 120°."
+    ],
+    "info": [
+      "Inosilicato (piroxeno); fórmula aproximada (Ca,Na)(Mg,Fe,Al)(Al,Si)2O6.",
+      "Cristales prismáticos cortos, de sección casi octogonal; también en masas granudas.",
+      "Color verde oscuro a negro, brillo vítreo, dureza 5,5-6 y dos exfoliaciones a unos 90°.",
+      "La hornblenda es más alargada y exfolia a unos 120°; el olivino es más verdoso y sin exfoliación.",
+      "Cristaliza pronto en magmas básicos; es mineral esencial de basaltos y gabros.",
+      "En España abunda en los basaltos de Olot (Girona) y del Teide (Tenerife)."
+    ]
+  },
+  {
+    "id": "wulfenita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/wulfenita-1.webp",
+      "img/wulfenita-2.webp"
+    ],
+    "nombre": "Wulfenita",
+    "alternativas": [
+      "Wulfenita (molibdato de plomo)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales tabulares amarillos o anaranjados, muy pesados y de brillo adamantino.",
+      "Se forma en la zona oxidada de yacimientos de galena, sobre todo en climas áridos."
+    ],
+    "info": [
+      "Molibdato de plomo (PbMoO4); clase: molibdatos.",
+      "Cristales tabulares finos, cuadrados o rectangulares; también en costras.",
+      "Amarillo, naranja o rojo; brillo adamantino, dureza 3 y densidad muy alta (6,5-7).",
+      "La piromorfita es verde y lleva fósforo; la crocoíta es roja y lleva cromo.",
+      "Cristaliza en la zona de oxidación de yacimientos de galena, sobre todo en climas áridos.",
+      "Mena secundaria de plomo y molibdeno; las piezas de la mina Red Cloud (Arizona) son muy apreciadas."
+    ]
+  },
+  {
+    "id": "agata",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/agata-1.webp",
+      "img/agata-2.webp"
+    ],
+    "nombre": "Ágata",
+    "alternativas": [
+      "Agata",
+      "Ágata (calcedonia bandeada)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sílice microcristalina con bandas de colores curvadas; al romperse deja una superficie lisa y curva.",
+      "Rellena huecos redondos en rocas volcánicas; si el centro queda hueco, aparecen cristales de cuarzo."
+    ],
+    "info": [
+      "Variedad bandeada de calcedonia, que es sílice microcristalina (SiO2).",
+      "Bandas concéntricas o paralelas de distintos colores; sin cristales visibles a simple vista.",
+      "Dureza 6,5-7, brillo céreo y fractura concoidea.",
+      "El ópalo contiene agua y no es cristalino; el jaspe es opaco y no forma bandas.",
+      "Precipita en cavidades de rocas volcánicas a partir de fluidos ricos en sílice.",
+      "Se usa en joyería y en morteros de laboratorio; en España aparece en rocas volcánicas de Almería y Murcia."
+    ]
+  },
+  {
+    "id": "rutilo",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/rutilo-1.webp",
+      "img/rutilo-2.webp"
+    ],
+    "nombre": "Rutilo",
+    "alternativas": [
+      "Rutilo (óxido de titanio)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Agujas finas y brillantes, a veces doradas o rojizas, metidas dentro de cristales de cuarzo.",
+      "Es muy pesado y sus prismas suelen formar maclas en forma de codo."
+    ],
+    "info": [
+      "Óxido de titanio (TiO2); clase: óxidos.",
+      "Cristales prismáticos o aciculares, a menudo maclados en codo.",
+      "Pardo rojizo a negro, brillo adamantino-metálico, dureza 6-6,5 y densidad alta (4,2).",
+      "La casiterita es más densa, parda y es mena de estaño; el cuarzo es mucho más blando.",
+      "Es mineral accesorio de rocas ígneas y metamórficas; resiste la meteorización y pasa a las arenas.",
+      "Mena de titanio para pigmentos blancos; el cuarzo con agujas doradas se talla como gema."
+    ]
+  },
+  {
+    "id": "atacamita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/atacamita-1.webp",
+      "img/atacamita-2.webp"
+    ],
+    "nombre": "Atacamita",
+    "alternativas": [
+      "Atacamita (cloruro de cobre)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales verdes, vítreos, en costras; sal metálica de desiertos muy áridos.",
+      "Lleva cloro en su fórmula; la malaquita, en cambio, es un carbonato que burbujea con ácido."
+    ],
+    "info": [
+      "Haluro básico de cobre, Cu2Cl(OH)3.",
+      "Cristales prismáticos finos o tabulares y costras granudas.",
+      "Verde oscuro a verde esmeralda, brillo vítreo y dureza 3-3,5.",
+      "La malaquita efervesce con ácido y la crisocola es amorfa; la atacamita lleva cloro.",
+      "Se forma en la zona de oxidación de minerales de cobre en climas desérticos.",
+      "Mena secundaria de cobre; su nombre viene del desierto de Atacama (Chile)."
+    ]
+  }
+]

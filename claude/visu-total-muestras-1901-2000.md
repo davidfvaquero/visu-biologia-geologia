@@ -123,3 +123,41 @@ Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros inverteb
 - **Taxonomía actualizada**: `ruditapes-decussatus` (antes *Venerupis decussata*), con el nombre antiguo en `alternativas` y una línea que lo aclara.
 - **Fotos**: de iNaturalist con licencia CC0/CC BY/CC BY-SA y una de Commons (dominio público) en el nautilo. Todas conservan el fondo natural, sin manos, reglas, rótulos, marcas de agua ni bordes de recipiente. Cuatro muestras quedan con una sola foto (`hydroporus-memnonius`, `hyphydrus-ovatus`, `plica-gibbosa`, `branchiostoma-lanceolatum`): el resto de candidatas eran ejemplares de museo con etiqueta o escala y se descartaron.
 - `python3 herramientas/validar_lote.py 1901-2000` → «lote correcto» (validado antes de montar; el recuento incluye los fragmentos de las otras tarjetas).
+
+## Lote 20 · Geología, espacio y fósiles (t_12e2c5df, deepseek) — 2026-12-11
+
+24 muestras nuevas (prioridad C; las filas B libres de estos grupos ya estaban agotadas) y 47 fotos.
+
+| Muestra | Grupo | Prioridad | Fotos | Nombre |
+|---|---|---|---|---|
+| augita | Minerales | C | 2 | Augita |
+| wulfenita | Minerales | C | 2 | Wulfenita |
+| agata | Minerales | C | 2 | Ágata |
+| rutilo | Minerales | C | 2 | Rutilo |
+| atacamita | Minerales | C | 2 | Atacamita |
+| granito-orbicular | Rocas | C | 2 | Granito orbicular |
+| caliza-de-crinoideos | Rocas | C | 2 | Caliza de crinoideos |
+| monzonita | Rocas | C | 2 | Monzonita |
+| caliza-litografica | Rocas | C | 2 | Caliza litográfica |
+| granito-grafico | Rocas | C | 2 | Granito gráfico |
+| inoceramus | Fósiles | C | 2 | Inoceramus |
+| clypeaster | Fósiles | C | 1 | Clypeaster |
+| pecopteris | Fósiles | C | 2 | Pecopteris |
+| halysites | Fósiles | C | 2 | Halysites |
+| polje | Estructuras y relieve | C | 2 | Poljé |
+| albufera | Estructuras y relieve | C | 2 | Albufera |
+| hoz | Estructuras y relieve | C | 2 | Hoz |
+| espejo-de-falla | Estructuras y relieve | C | 2 | Espejo de falla |
+| lava-almohadillada | Estructuras y relieve | C | 2 | Lava almohadillada |
+| cumulo-m44 | Espacio | C | 2 | Cúmulo del Pesebre (M44) |
+| nebulosa-ojo-de-gato | Espacio | C | 2 | Nebulosa Ojo de Gato (NGC 6543) |
+| cassiopeia-a | Espacio | C | 2 | Cassiopeia A |
+| galaxia-de-barnard | Espacio | C | 2 | Galaxia de Barnard (NGC 6822) |
+| cumulo-doble-perseo | Espacio | C | 2 | Cúmulo Doble de Perseo |
+
+- **Pendientes de `lotes/pendientes-foto/`**: siguen `klippe` (Estructuras) y `makemake` (Espacio). De `klippe` solo hay paisajes que no son klippes tectónicos, monedas con ese nombre y esquemas rotulados; de `makemake` únicamente recreaciones artísticas y tomas del objeto como un punto. No entran.
+- **Filas B y C de la lista agotadas en los cinco grupos**: las B libres eran transcripciones gallegas o erratas (`escamas placoideas`, `sección estalactita`, `pregamento tumbado`, `manto de desizamiento`, `macla de casiderita`) o sinónimos ya publicados; las C eran marcadores sin nombre (`rocas-complementaria-1…32`) o microfósiles sin foto limpia (acritarcos, conodontos, quitinozoos…). Se completó, como en los lotes 11, 17 y 19, con muestras del temario complementario de cada grupo que faltaban en `deck.js`.
+- **Descartadas al revisar fotos**: `espinela` (las dos únicas fotos eran una calcita con espinela y una masa parda irreconocible), `aglomerado-volcanico` (solo había pórfido, no aglomerado), `pizarra-bituminosa` y `caliza-litografica` como espécimen de museo (etiquetas adhesivas con números) y `pliegue-en-cofre` / `manto-de-corrimiento` (sin ninguna foto limpia en Commons).
+- **Una sola foto**: `clypeaster`. Las demás piezas de *Clypeaster* en Commons llevan barra de escala o número escrito a tinta; se recortó la anotación de la única foto utilizable y no se añadió una segunda dudosa.
+- **Fotos**: 45 de Wikimedia Commons y 2 de colecciones NASA/NOIRLab/ESO con licencia libre. Minerales, rocas y fósiles van recortados con fondo transparente; paisajes, estructuras y objetos del espacio conservan su encuadre. Se comprobó a ojo cada foto final; se repitieron las que tenían etiquetas, reglas, textos o restos de fondo (rutilo-2, atacamita-1, cassiopeia-a-2, galaxia-de-barnard-2, lava-almohadillada-2, cumulo-doble-perseo, caliza-litografica-1, clypeaster-1).
+- `python3 herramientas/validar_lote.py 1901-2000` → «lote correcto» (validado antes de montar; el recuento incluye los fragmentos de las otras tarjetas). `guardia_publicadas.py` → «lo publicado está intacto».

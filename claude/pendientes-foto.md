@@ -801,3 +801,13 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
   es un punto en el cielo. `sprattus-sprattus`, `lepidorhombus-boscii`, `argentina-silus` y
   `sorex-coronatus`: menos de diez fotos con licencia y todas de ejemplar capturado o muerto.
 - No hay pendientes nuevos: el resto de muestras del lote son especies nuevas que sí tenían foto limpia.
+
+## Lote 20 · Geología, espacio y fósiles (t_12e2c5df, deepseek) — 2026-12-11
+
+- **Siguen pendientes `klippe` (Estructuras) y `makemake` (Espacio)**, como en los lotes anteriores.
+  De `klippe` no hay ninguna foto limpia de un klippe tectónico: los resultados de «klippe» en Commons
+  son paisajes que no lo son, monedas con ese nombre y esquemas rotulados. De `makemake` solo hay
+  recreaciones artísticas (no valen) y tomas del objeto como un punto sin detalle.
+- No hay pendientes nuevos: las muestras descartadas del lote (espinela, aglomerado-volcanico,
+  pizarra-bituminosa, pliegue-en-cofre, manto-de-corrimiento) no tenían ficha previa y no se dejan en
+  `lotes/pendientes-foto/`. El detalle va en `claude/visu-total-muestras-1901-2000.md`.

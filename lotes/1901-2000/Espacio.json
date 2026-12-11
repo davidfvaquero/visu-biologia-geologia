@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cumulo-m44",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/cumulo-m44-1.webp",
+      "img/cumulo-m44-2.webp"
+    ],
+    "nombre": "Cúmulo del Pesebre (M44)",
+    "alternativas": [
+      "Pesebre",
+      "Cúmulo del Pesebre",
+      "M44",
+      "NGC 2632"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Grupo disperso de estrellas azules en la constelación del Cangrejo, visible a simple vista.",
+      "Galileo lo deshizo en estrellas; parece una nube tenue y mide unos quince años luz."
+    ],
+    "info": [
+      "Cúmulo abierto de estrellas.",
+      "Unos 610 años luz de distancia; mide unos 15 años luz.",
+      "Grupo disperso de estrellas azules y algunas gigantes anaranjadas.",
+      "El cúmulo globular está mucho más concentrado; un asterismo es solo una alineación aparente.",
+      "Las estrellas nacieron juntas de una nube hace unos 600-700 millones de años.",
+      "Se ve a simple vista en Cáncer; Galileo lo resolvió en estrellas en 1609."
+    ]
+  },
+  {
+    "id": "nebulosa-ojo-de-gato",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-ojo-de-gato-1.webp",
+      "img/nebulosa-ojo-de-gato-2.webp"
+    ],
+    "nombre": "Nebulosa Ojo de Gato (NGC 6543)",
+    "alternativas": [
+      "Nebulosa Ojo de Gato",
+      "NGC 6543",
+      "Nebulosa del Ojo de Gato"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Anillos de gas de colores alrededor de una estrella central muy caliente.",
+      "Es el final de una estrella como el Sol, que soltó sus capas al envejecer."
+    ],
+    "info": [
+      "Nebulosa planetaria.",
+      "Unos 3.300 años luz; el gas visible mide menos de un año luz.",
+      "Anillos concéntricos y dos lóbulos azulados alrededor de una estrella central.",
+      "La nebulosa de emisión es mucho mayor y difusa; el resto de supernova es más irregular.",
+      "Una estrella parecida al Sol expulsó sus capas al final de su vida.",
+      "El Hubble muestra sus capas como un ojo; la estrella central es muy caliente."
+    ]
+  },
+  {
+    "id": "cassiopeia-a",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/cassiopeia-a-1.webp",
+      "img/cassiopeia-a-2.webp"
+    ],
+    "nombre": "Cassiopeia A",
+    "alternativas": [
+      "Cas A",
+      "Resto de supernova Cassiopeia A"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Nube de filamentos y ondas de choque que se expande desde hace unos tres siglos.",
+      "Nació de la explosión de una estrella masiva; es la fuente de radio más intensa del cielo."
+    ],
+    "info": [
+      "Resto de supernova.",
+      "Unos 11.000 años luz; el gas se extiende unos 10 años luz.",
+      "Filamentos y ondas de choque, brillantes en rayos X y en infrarrojo.",
+      "La nebulosa planetaria es más pequeña y regular; esta nace de una explosión.",
+      "Explotó hace unos 340 años y su luz llegó entonces a la Tierra.",
+      "Es la fuente de radio más brillante del cielo fuera del sistema solar."
+    ]
+  },
+  {
+    "id": "galaxia-de-barnard",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/galaxia-de-barnard-1.webp",
+      "img/galaxia-de-barnard-2.webp"
+    ],
+    "nombre": "Galaxia de Barnard (NGC 6822)",
+    "alternativas": [
+      "Galaxia de Barnard",
+      "NGC 6822",
+      "Galaxia irregular de Sagitario"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpo difuso y alargado con manchas rojizas donde nacen estrellas, dentro del Grupo Local.",
+      "Es pequeña y de forma desordenada; está ligada a la nuestra y la descubrió un astrónomo en 1884."
+    ],
+    "info": [
+      "Galaxia irregular barrada, del Grupo Local.",
+      "Unos 1,6 millones de años luz; mide unos 7.000 años luz.",
+      "Forma irregular con muchas regiones de formación de estrellas.",
+      "Andrómeda es una espiral mucho mayor; las nubes de Magallanes son satélites de la Vía Láctea.",
+      "Pequeña galaxia satélite de la Vía Láctea, con poca masa.",
+      "La descubrió E. E. Barnard en 1884; es difícil de ver por su bajo brillo."
+    ]
+  },
+  {
+    "id": "cumulo-doble-perseo",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/cumulo-doble-perseo-1.webp",
+      "img/cumulo-doble-perseo-2.webp"
+    ],
+    "nombre": "Cúmulo Doble de Perseo",
+    "alternativas": [
+      "Cúmulo doble de Perseo",
+      "h y Chi Persei",
+      "NGC 869 y NGC 884"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Dos grupos de estrellas azules muy juntos, visibles a simple vista sobre la banda lechosa del cielo.",
+      "Los antiguos lo llamaban «la espada»; sus estrellas son muy jóvenes, de hace unos trece millones de años."
+    ],
+    "info": [
+      "Dos cúmulos abiertos muy próximos entre sí.",
+      "Unos 7.500 años luz; cada cúmulo mide decenas de años luz.",
+      "Dos concentraciones de estrellas azules y brillantes sobre la Vía Láctea.",
+      "Un cúmulo abierto normal va solo; un globular es mucho más compacto.",
+      "Estrellas jóvenes (unos 12-13 millones de años) nacidas de la misma nube.",
+      "Se ve a simple vista entre Perseo y Casiopea."
+    ]
+  }
+]

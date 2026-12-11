@@ -1,0 +1,139 @@
+[
+  {
+    "id": "granito-orbicular",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/granito-orbicular-1.webp",
+      "img/granito-orbicular-2.webp"
+    ],
+    "nombre": "Granito orbicular",
+    "alternativas": [
+      "Granito orbicular (orbiculita)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca con esferas claras rodeadas de anillos oscuros, metidas en una masa de granos visibles.",
+      "Es plutónica, pero cristalizó en dos fases por culpa del agua del magma."
+    ],
+    "info": [
+      "Roca ígnea plutónica (granítica).",
+      "Feldespato potásico, plagioclasa, cuarzo y biotita.",
+      "Textura orbicular: esferas de feldespato con capas concéntricas de minerales oscuros.",
+      "Se origina por cristalización en dos fases de un magma granítico rico en agua.",
+      "El granito normal tiene granos uniformes; la pegmatita, cristales gigantes.",
+      "Muy usado como ornamental; aflora en Kangasala (Finlandia) y en Chile."
+    ]
+  },
+  {
+    "id": "caliza-de-crinoideos",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/caliza-de-crinoideos-1.webp",
+      "img/caliza-de-crinoideos-2.webp"
+    ],
+    "nombre": "Caliza de crinoideos",
+    "alternativas": [
+      "Encrinita",
+      "Caliza de crinoideos (encrinita)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca con anillos y placas fósiles de animales marinos de tallo, cementados por carbonato.",
+      "Se ve a simple vista que está hecha de restos de esqueletos, no de granos de arena."
+    ],
+    "info": [
+      "Roca sedimentaria carbonatada.",
+      "Restos de tallos y placas de crinoideos cementados por calcita.",
+      "Textura bioclástica: abundan fragmentos en forma de anillo o de estrella.",
+      "Se forma por acumulación de restos de crinoideos en fondos marinos someros.",
+      "La caliza oolítica tiene granos esféricos sin fósiles; la lumaquela, conchas enteras.",
+      "Se usa para cal y cemento; abunda en el Paleozoico de la Cordillera Cantábrica."
+    ]
+  },
+  {
+    "id": "monzonita",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/monzonita-1.webp",
+      "img/monzonita-2.webp"
+    ],
+    "nombre": "Monzonita",
+    "alternativas": [
+      "Monzonita (rocas monzoníticas)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca granuda gris con dos feldespatos a partes iguales y muy poco cuarzo.",
+      "Está entre la diorita y la sienita: ni domina la plagioclasa ni falta del todo."
+    ],
+    "info": [
+      "Roca ígnea plutónica.",
+      "Feldespato potásico y plagioclasa casi a partes iguales, poco cuarzo (<5 %) y anfíbol o piroxeno.",
+      "Textura granuda fanerítica, con granos visibles.",
+      "Cristaliza a partir de magmas de composición intermedia.",
+      "La diorita tiene casi solo plagioclasa; la sienita casi no tiene plagioclasa.",
+      "Se usa como árido y piedra ornamental; clásica en Monzoni (Italia) y Butte (Montana)."
+    ]
+  },
+  {
+    "id": "caliza-litografica",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/caliza-litografica-1.webp",
+      "img/caliza-litografica-2.webp"
+    ],
+    "nombre": "Caliza litográfica",
+    "alternativas": [
+      "Caliza litográfica (caliza de grano fino)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca beis de aspecto uniforme que se parte en lajas planas.",
+      "Su textura tan lisa sirvió para dibujar sobre piedra y estampar; famosa en Baviera."
+    ],
+    "info": [
+      "Roca sedimentaria carbonatada.",
+      "Carbonato cálcico muy fino, con poca materia orgánica.",
+      "Grano muy fino y homogéneo, color beis claro; se exfolia en lajas.",
+      "Se forma por decantación de lodo carbonatado en lagunas marinas tranquilas.",
+      "La caliza normal tiene grano grueso y fósiles visibles a simple vista.",
+      "Se usó para litografía; las calizas de Solnhofen (Alemania) son de este tipo."
+    ]
+  },
+  {
+    "id": "granito-grafico",
+    "tipo": "roca",
+    "grupo": "ignea",
+    "imagenes": [
+      "img/granito-grafico-1.webp",
+      "img/granito-grafico-2.webp"
+    ],
+    "nombre": "Granito gráfico",
+    "alternativas": [
+      "Runita",
+      "Granito gráfico (runita)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca clara con dibujos angulosos oscuros que parecen letras escritas en el feldespato.",
+      "Es pegmatítica: el cuarzo y el feldespato crecieron a la vez en la última fase del magma."
+    ],
+    "info": [
+      "Roca ígnea plutónica, variedad pegmatítica.",
+      "Feldespato potásico y cuarzo, con algo de mica.",
+      "Textura gráfica: el cuarzo forma dibujos angulosos dentro del feldespato.",
+      "Cuarzo y feldespato cristalizan simultáneamente al final del enfriamiento del magma.",
+      "La pegmatita normal tiene cristales grandes sin esos dibujos; la aplita es de grano fino.",
+      "Se usa como ornamental; aparece en pegmatitas de Brasil y Madagascar y en Galicia."
+    ]
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "polje",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/polje-1.webp",
+      "img/polje-2.webp"
+    ],
+    "nombre": "Poljé",
+    "alternativas": [
+      "Polje",
+      "Poljé kárstico"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Depresión amplia de fondo llano entre montañas calizas, con bordes escarpados.",
+      "Se inunda en época de lluvias porque no tiene salida superficial: el agua se va por abajo."
+    ],
+    "info": [
+      "Estructura kárstica: gran depresión de fondo plano.",
+      "Se forma por disolución de la caliza y por hundimiento de cavidades subterráneas.",
+      "Fondo llano y cultivable, bordes escarpados y frecuentes inundaciones.",
+      "La dolina es una depresión pequeña y cerrada; el valle fluvial lo excava un río.",
+      "En España son pequeños: llanos kársticos de Aralar y del macizo de Larra (Navarra).",
+      "Buen suelo agrícola y testigo de la karstificación; los mayores están en los Balcanes."
+    ]
+  },
+  {
+    "id": "albufera",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/albufera-1.webp",
+      "img/albufera-2.webp"
+    ],
+    "nombre": "Albufera",
+    "alternativas": [
+      "Albufera costera",
+      "Laguna litoral"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Extensión de agua salobre separada del mar por un cordón de arena.",
+      "Se formó al cerrarse una bahía; alrededor crecen carrizos y se cultiva arroz."
+    ],
+    "info": [
+      "Forma costera: laguna litoral de agua salobre.",
+      "Se forma al cerrarse una bahía por una barra o flecha de arena.",
+      "Agua somera y salobre, con carrizales y marismas en las orillas.",
+      "El delta es la desembocadura de un río; la marisma es más somera y se seca.",
+      "La Albufera de Valencia es el ejemplo clásico, rodeada de arrozales.",
+      "Humedal clave para las aves acuáticas; muy transformado por el hombre."
+    ]
+  },
+  {
+    "id": "hoz",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/hoz-1.webp",
+      "img/hoz-2.webp"
+    ],
+    "nombre": "Hoz",
+    "alternativas": [
+      "Hoz fluvial",
+      "Desfiladero",
+      "Garganta fluvial"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Tramo de río encajado entre paredes verticales, con el cauce muy estrecho.",
+      "El río se hundió en la roca dura al levantarse el terreno; suele formar meandros encajados."
+    ],
+    "info": [
+      "Forma fluvial: valle encajado o desfiladero.",
+      "El río se encaja al levantarse el terreno o al bajar su nivel de base.",
+      "Paredes verticales, cauce estrecho y meandros encajados.",
+      "El cañón es más amplio y árido; el valle en V es más abierto y menos rocoso.",
+      "Hoces del río Duratón (Segovia) y cañón de Ordesa (Huesca).",
+      "Paisaje espectacular y refugio de rapaces; las hoces del Duratón protegen buitres."
+    ]
+  },
+  {
+    "id": "espejo-de-falla",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/espejo-de-falla-1.webp",
+      "img/espejo-de-falla-2.webp"
+    ],
+    "nombre": "Espejo de falla",
+    "alternativas": [
+      "Espejo de falla (slickenside)",
+      "Superficie estriada de falla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca pulida y brillante, rayada en una sola dirección por el roce.",
+      "Se produce cuando dos bloques se desplazan uno junto a otro; las rayas marcan el sentido."
+    ],
+    "info": [
+      "Estructura tectónica: superficie de falla pulida.",
+      "El roce entre los dos bloques pule y estría la roca, y crecen fibras minerales.",
+      "Superficie lisa y brillante, con estrías paralelas a la dirección del movimiento.",
+      "La diaclasa no tiene desplazamiento; la brecha de falla son fragmentos rotos.",
+      "Frecuentes en las fallas alpinas de la Cordillera Bética y de los Pirineos.",
+      "Las estrías indican el sentido del movimiento: son una brújula del terremoto."
+    ]
+  },
+  {
+    "id": "lava-almohadillada",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/lava-almohadillada-1.webp",
+      "img/lava-almohadillada-2.webp"
+    ],
+    "nombre": "Lava almohadillada",
+    "alternativas": [
+      "Lava en almohadilla",
+      "Pillow lava"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpos redondeados y apilados como sacos, con costra dura y brillante.",
+      "Solo se forma cuando el material fundido sale debajo del agua y se enfría de golpe."
+    ],
+    "info": [
+      "Estructura volcánica: lava enfriada bajo el agua.",
+      "La lava sale bajo el mar y su superficie se enfría de golpe formando una costra.",
+      "Cuerpos elipsoidales apilados, con costra vítrea y relleno radial.",
+      "En tierra la lava forma coladas cordadas o escoriáceas, no almohadillas.",
+      "En España aparece en los materiales volcánicos submarinos del noroeste (ofiolitas de Galicia).",
+      "Delata erupciones submarinas antiguas y ayuda a reconstruir océanos desaparecidos."
+    ]
+  }
+]
