@@ -6,7 +6,7 @@ Adaptación estática de «VISU ROCAS Y MINERALES» para GitHub Pages.
 **Repositorio:** https://github.com/davidfvaquero/visu-biologia-geologia (público)
 
 Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `img/` y `.nojekyll`.
-La rama `main` (este proyecto completo, con PDFs de exámenes y fuentes) **no se publica**.
+Ojo: el repositorio es **público**, así que la rama `main` la ve cualquiera aunque no salga en Pages. Por eso los PDF de exámenes **no están en el repositorio**: viven fuera, en `/home/homelab/visu-docs-local/` (por eso `*.pdf` está en `.gitignore`).
 
 ## Qué hay en el proyecto
 
