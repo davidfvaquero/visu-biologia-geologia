@@ -1,0 +1,127 @@
+[
+  {
+    "id": "higado",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/higado-1.webp", "img/higado-2.webp"],
+    "nombre": "Hígado",
+    "alternativas": ["Tejido hepático", "Lobulillo hepático", "Parénquima hepático"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato digestivo",
+    "orden": "Hígado",
+    "pistas": [
+      "Glándula grande del abdomen que produce bilis y depura la sangre de sustancias tóxicas.",
+      "Sus células se disponen en cordones radiales alrededor de una vena central, entre sinusoides."
+    ],
+    "info": [
+      "Tejido u órgano: parénquima del hígado, organizado en lobulillos.",
+      "Tinción y aumento: hematoxilina-eosina o tricrómico; 100-400x.",
+      "Rasgos: hepatocitos en cordones radiales, sinusoides claros y vena central en el centro del lobulillo.",
+      "Diferencias: el páncreas forma acinos; aquí no hay acinos ni islotes, sino cordones de hepatocitos.",
+      "Función: metabolismo de nutrientes, síntesis de bilis y detoxificación.",
+      "Dónde se encuentra: en el hipocondrio derecho, bajo el diafragma."
+    ]
+  },
+  {
+    "id": "rinon-corteza",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/rinon-corteza-1.webp", "img/rinon-corteza-2.webp"],
+    "nombre": "Corteza renal",
+    "alternativas": ["Riñón", "Corteza del riñón"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato excretor",
+    "orden": "Riñón",
+    "pistas": [
+      "Órgano par que filtra la sangre y forma la orina; en esta capa se ven corpúsculos redondeados.",
+      "Cada corpúsculo es un ovillo de capilares metido en una cápsula de doble hoja."
+    ],
+    "info": [
+      "Tejido u órgano: corteza del riñón, con corpúsculos renales (de Malpighi) y túbulos contorneados.",
+      "Tinción y aumento: hematoxilina-eosina; 100-400x.",
+      "Rasgos: corpúsculos redondeados con ovillo capilar y cápsula de Bowman, junto a túbulos contorneados.",
+      "Diferencias: la médula renal tiene asas y conductos colectores y carece de corpúsculos.",
+      "Función: filtra el plasma y forma la orina.",
+      "Dónde se encuentra: capa externa del riñón, bajo la cápsula."
+    ]
+  },
+  {
+    "id": "bazo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/bazo-1.webp", "img/bazo-2.webp"],
+    "nombre": "Bazo",
+    "alternativas": ["Pulpa blanca", "Pulpa roja", "Tejido esplénico"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Sistema linfático",
+    "orden": "Bazo",
+    "pistas": [
+      "Órgano del abdomen que filtra la sangre y destruye los glóbulos rojos viejos.",
+      "En su interior destacan nódulos oscuros de linfocitos con una pequeña arteria en el centro."
+    ],
+    "info": [
+      "Tejido u órgano: bazo, con pulpa blanca (folículos linfoides) y pulpa roja.",
+      "Tinción y aumento: hematoxilina-eosina; 100-400x.",
+      "Rasgos: folículos redondeados de linfocitos con arteria central, rodeados de pulpa roja con sinusoides.",
+      "Diferencias: el ganglio linfático tiene cápsula y senos; el timo carece de folículos con centro germinal.",
+      "Función: filtra la sangre, destruye hematíes viejos y participa en la respuesta inmune.",
+      "Dónde se encuentra: hipocondrio izquierdo, detrás del estómago."
+    ]
+  },
+  {
+    "id": "timo",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/timo-1.webp", "img/timo-2.webp"],
+    "nombre": "Timo",
+    "alternativas": ["Lobulillo tímica", "Corpúsculo de Hassall", "Glándula tímica"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Sistema linfático",
+    "orden": "Timo",
+    "pistas": [
+      "Órgano linfoide del pecho donde maduran los linfocitos T; en el adulto queda muy reducido.",
+      "Su zona central muestra remolinos de células aplanadas y queratinizadas, como cebollas."
+    ],
+    "info": [
+      "Tejido u órgano: timo, con lobulillos divididos en corteza y médula.",
+      "Tinción y aumento: hematoxilina-eosina; 100-400x.",
+      "Rasgos: corteza oscura y densa de linfocitos; médula clara con corpúsculos de Hassall.",
+      "Diferencias: el bazo y el ganglio tienen folículos linfoides; el timo no los forma.",
+      "Función: maduración y selección de linfocitos T.",
+      "Dónde se encuentra: mediastino anterior, sobre el corazón; se atrofia con la edad."
+    ]
+  },
+  {
+    "id": "arteria-elastica",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/arteria-elastica-1.webp", "img/arteria-elastica-2.webp"],
+    "nombre": "Arteria elástica",
+    "alternativas": ["Aorta"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato circulatorio",
+    "orden": "Arteria elástica",
+    "pistas": [
+      "Conduce la sangre a presión desde el corazón; su pared gruesa rebota y suaviza el pulso.",
+      "En corte se ven capas concéntricas con bandas onduladas y oscuras entre células musculares."
+    ],
+    "info": [
+      "Tejido u órgano: pared de una arteria elástica (tipo aorta), con sus túnicas.",
+      "Tinción y aumento: hematoxilina-eosina u orceína, que resalta las fibras elásticas; 40-200x.",
+      "Rasgos: túnica media gruesa con láminas elásticas fenestradas y onduladas entre células musculares.",
+      "Diferencias: la vena tiene pared fina y válvulas; la arteria muscular muestra menos láminas elásticas.",
+      "Función: soportar la presión sistólica y mantener el flujo continuo en diástole.",
+      "Dónde se encuentra: aorta, tronco pulmonar y grandes arterias cercanas al corazón."
+    ]
+  }
+]
