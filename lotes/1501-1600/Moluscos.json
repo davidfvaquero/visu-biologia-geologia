@@ -1,0 +1,54 @@
+[
+  {
+    "id": "flexopecten-flexuosus",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/flexopecten-flexuosus-1.webp"],
+    "nombre": "Flexopecten flexuosus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinidae",
+    "cientifico": "Flexopecten flexuosus",
+    "pistas": [
+      "Concha pequeña de dos valvas con costillas radiales onduladas y color variable.",
+      "Vive libre en fondos de algas y arena y nada batiendo las valvas; sus restos llegan a la playa."
+    ],
+    "info": [
+      "Bivalvo marino de la familia Pectinidae.",
+      "Concha de 3 a 4 cm, con valvas algo desiguales y costillas radiales onduladas; color variable.",
+      "Fondos detríticos y de algas del Mediterráneo y del Atlántico próximo.",
+      "Vive libre y filtra el agua; nada batiendo las valvas.",
+      "La vieira común tiene valvas más iguales y costillas rectas.",
+      "Sus valvas aparecen con frecuencia en las playas."
+    ]
+  },
+  {
+    "id": "haliotis-lamellosa",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": ["img/haliotis-lamellosa-1.webp"],
+    "nombre": "Haliotis lamellosa",
+    "alternativas": ["Oreja de mar"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Haliotidae",
+    "cientifico": "Haliotis lamellosa",
+    "pistas": [
+      "Concha redondeada con una fila de agujeros y nácar brillante por dentro.",
+      "Se agarra a las rocas con un pie musculoso y pasta algas de noche."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Haliotidae (orejas de mar).",
+      "Concha auricular con una fila de agujeros y nácar brillante por dentro; exterior con costillas.",
+      "Rocas con algas del Mediterráneo y del Atlántico oriental.",
+      "Herbívoro nocturno; se adhiere con fuerza a la roca y pasta algas.",
+      "La especie próxima es mayor, más redonda y con costillas más suaves.",
+      "A veces se considera una forma o subespecie de la oreja de mar común."
+    ]
+  }
+]

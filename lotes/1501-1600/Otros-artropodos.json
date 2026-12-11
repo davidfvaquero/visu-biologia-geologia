@@ -1,0 +1,28 @@
+[
+  {
+    "id": "eurynome-aspera",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/eurynome-aspera-1.webp"],
+    "nombre": "Eurynome aspera",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Malacostraca",
+    "orden": "Inachidae",
+    "cientifico": "Eurynome aspera",
+    "pistas": [
+      "Cangrejo de caparazón triangular y áspero, con patas largas y delgadas.",
+      "Se cubre de algas y detritos para pasar desapercibido en fondos rocosos."
+    ],
+    "info": [
+      "Crustáceo decápodo de la familia Inachidae (arañas de mar).",
+      "Caparazón triangular cubierto de tubérculos, con patas largas y delgadas.",
+      "Fondos de algas y rocas del Atlántico y del Mediterráneo.",
+      "Omnívoro y carroñero; se camufla cubriéndose con algas y detritos.",
+      "Otras arañas de mar tienen el caparazón alargado y un rostro largo.",
+      "Su aspecto irregular lo hace pasar desapercibido entre las algas."
+    ]
+  }
+]

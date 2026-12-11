@@ -1,0 +1,132 @@
+[
+  {
+    "id": "hipparchia-fidia",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/hipparchia-fidia-1.webp", "img/hipparchia-fidia-2.webp"],
+    "nombre": "Hipparchia fidia",
+    "alternativas": ["Mariposa fidia"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Hipparchia fidia",
+    "pistas": [
+      "Se posa en rocas y troncos; el reverso de las alas muestra una banda clara ondulada.",
+      "Vuela en verano en matorrales secos mediterráneos; su oruga come gramíneas."
+    ],
+    "info": [
+      "Mariposa diurna de la familia Nymphalidae (subfamilia Satyrinae).",
+      "Alas pardas con una banda clara ondulada en el reverso y un ocelo oscuro con punto blanco en la anterior.",
+      "Matorrales y zonas rocosas secas del Mediterráneo; península ibérica, Baleares y norte de África.",
+      "Una generación al año; vuela en verano y la oruga se alimenta de gramíneas.",
+      "Se distingue de otras especies del género por la banda clara continua y los dientes de las alas posteriores.",
+      "Críptica: al posarse en rocas o troncos pasa desapercibida."
+    ]
+  },
+  {
+    "id": "xestia-triangulum",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/xestia-triangulum-1.webp"],
+    "nombre": "Xestia triangulum",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Xestia triangulum",
+    "pistas": [
+      "Polilla parda de hábitos nocturnos con dos manchas oscuras cuadradas en cada ala anterior.",
+      "Acude a las flores y a la luz; la oruga es polífaga en herbáceas y arbustos."
+    ],
+    "info": [
+      "Polilla nocturna de la familia Noctuidae.",
+      "Alas anteriores pardas con dos manchas oscuras cuadradas y una banda más clara.",
+      "Bosques, setos y jardines de Europa templada.",
+      "Vuela de noche en verano; la oruga es polífaga sobre herbáceas y arbustos.",
+      "Otras del mismo género llevan manchas redondeadas o bandas distintas.",
+      "Acude a las flores y a la luz artificial."
+    ]
+  },
+  {
+    "id": "orthosia-munda",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/orthosia-munda-2.webp"],
+    "nombre": "Orthosia munda",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Orthosia munda",
+    "pistas": [
+      "Polilla gris-parda con dos manchas oscuras redondeadas; vuela al final del invierno.",
+      "Sus orugas comen hojas de robles, sauces y chopos en bosques caducifolios."
+    ],
+    "info": [
+      "Polilla nocturna de la familia Noctuidae.",
+      "Alas gris-pardas con dos manchas oscuras redondeadas y una línea clara.",
+      "Bosques caducifolios, setos y parques de Europa.",
+      "Vuela a finales del invierno y en primavera; la oruga come hojas de robles, sauces y chopos.",
+      "Se distingue de otras del género por las dos manchas y el tono pálido.",
+      "Los adultos toman savia y néctar de flores tempranas."
+    ]
+  },
+  {
+    "id": "conistra-ligula",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/conistra-ligula-2.webp"],
+    "nombre": "Conistra ligula",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Conistra ligula",
+    "pistas": [
+      "Polilla de alas estrechas y color pardo oscuro, sin manchas claras; vuela en otoño e invierno.",
+      "La oruga se alimenta de quercíneas y sauces; los adultos invernan."
+    ],
+    "info": [
+      "Polilla nocturna de la familia Noctuidae.",
+      "Alas estrechas, de color pardo oscuro y sin manchas claras llamativas.",
+      "Encinas, setos y jardines del oeste y sur de Europa.",
+      "Vuela en otoño e invierno; la oruga se alimenta de quercíneas y sauces.",
+      "Otra especie parecida lleva puntos negros y tono rojizo.",
+      "Los adultos invernan y salen en noches suaves."
+    ]
+  },
+  {
+    "id": "conistra-rubiginosa",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": ["img/conistra-rubiginosa-1.webp", "img/conistra-rubiginosa-2.webp"],
+    "nombre": "Conistra rubiginosa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Noctuidae",
+    "cientifico": "Conistra rubiginosa",
+    "pistas": [
+      "Polilla pardorrojiza con puntos negros y una línea pálida; activa en otoño e invierno.",
+      "La oruga come hojas de árboles y arbustos caducifolios; acude a la luz."
+    ],
+    "info": [
+      "Polilla nocturna de la familia Noctuidae.",
+      "Alas pardorrojizas con puntos negros y una fina línea pálida.",
+      "Setos, bosques y jardines de Europa templada.",
+      "Vuela en otoño e invierno; la oruga come hojas de árboles y arbustos caducifolios.",
+      "La otra especie parecida es más oscura y sin puntos negros.",
+      "Acude a la luz y al azúcar en las noches frías."
+    ]
+  }
+]
