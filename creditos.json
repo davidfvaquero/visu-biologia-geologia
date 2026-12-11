@@ -2766,6 +2766,18 @@
     "enlace": "https://www.inaturalist.org/photos/72470553",
     "url": "https://www.inaturalist.org/photos/72470553"
   },
+  "cartilago-elastico-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855666011).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41855666011).jpg"
+  },
+  "cartilago-elastico-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41812804042).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Elastic_Cartilage_(41812804042).jpg"
+  },
   "casiterita-1": {
     "autor": "Lubor Ferenc",
     "licencia": "CC BY-SA 4.0",
@@ -6039,6 +6051,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris.jpg"
+  },
+  "fibrocartilago-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134344).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134344).jpg"
+  },
+  "fibrocartilago-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134544).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Connective_Tissue_Fibrocartilage_(41140134544).jpg"
   },
   "ficus-carica-1": {
     "autor": "Claude Kolwelter",
@@ -10139,6 +10163,12 @@
     "enlace": "https://www.inaturalist.org/observations/242848012",
     "url": "https://www.inaturalist.org/observations/242848012"
   },
+  "nervio-periferico-1": {
+    "autor": "Department of Histology, Jagiellonian University Medical College",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Peripheral_nerve,_cross_section.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Peripheral_nerve,_cross_section.jpg"
+  },
   "neurona": {
     "autor": "Mikael Häggström",
     "licencia": "CC0",
@@ -10351,6 +10381,12 @@
   },
   "ooteca-de-1": {
     "autor": "Bernard DUPONT",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg"
+  },
+  "ooteca-de-cucaracha-1": {
+    "autor": "Bernard DUPONT from FRANCE",
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cockroach_Ootheca_(Blattodea)_(15282986279).jpg"

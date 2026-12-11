@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ooteca-de-cucaracha",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/ooteca-de-cucaracha-1.webp"],
+    "nombre": "Ooteca de cucaracha",
+    "alternativas": ["Ooteca", "Cápsula de huevos", "Blatta"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Blattodea",
+    "pistas": [
+      "Estuche pardorrojizo con una cresta de dientes en un borde, pegado a la corteza o a una pared.",
+      "Lo fabrica la hembra para guardar sus crías en dos filas de cámaras hasta que eclosionan."
+    ],
+    "info": [
+      "Tejido u órgano: la ooteca, cápsula de puesta de la cucaracha (estructura protectora, no un tejido).",
+      "Tinción y aumento: sin tinción; macro fotográfica a tamaño natural.",
+      "Estuche alargado y pardorrojizo, con una cresta dentada en un borde y dos hileras de cámaras.",
+      "No es una puesta suelta ni una pupa: es una cápsula rígida; la de la mantis es mayor y blanquecina.",
+      "Protege y agrupa los huevos hasta la eclosión de las ninfas.",
+      "Adherida a troncos, paredes y rincones oscuros y húmedos."
+    ]
+  },
+  {
+    "id": "cartilago-elastico",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/cartilago-elastico-1.webp", "img/cartilago-elastico-2.webp"],
+    "nombre": "Cartílago elástico",
+    "alternativas": ["Cartílago elastico", "Tejido cartilaginoso elástico"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Cartílago",
+    "pistas": [
+      "Matriz con una red de fibras oscuras y ramificadas; las células van en huecos redondeados.",
+      "Aguanta la deformación y recupera su forma; está en la oreja y en la epiglotis."
+    ],
+    "info": [
+      "Tejido u órgano: cartílago elástico, variedad de tejido cartilaginoso.",
+      "Tinción y aumento: orceína o resorcina-fucsina, que oscurecen las fibras elásticas; 100-400x.",
+      "Rasgos: matriz llena de fibras elásticas oscuras y ramificadas; condrocitos en lagunas, aislados o en grupos.",
+      "Diferencias: el hialino tiene matriz homogénea y sin fibras visibles; el fibroso muestra haces gruesos de colágeno.",
+      "Función: sostén flexible y elástico, que se deforma y vuelve a su sitio.",
+      "Dónde se encuentra: pabellón de la oreja, epiglotis y trompa de Eustaquio."
+    ]
+  },
+  {
+    "id": "fibrocartilago",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/fibrocartilago-1.webp", "img/fibrocartilago-2.webp"],
+    "nombre": "Fibrocartílago",
+    "alternativas": ["Cartílago fibroso", "Fibrocartilago"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido conectivo",
+    "orden": "Cartílago",
+    "pistas": [
+      "Haces gruesos y ondulados de proteína estructural, con las células alineadas en filas entre ellos.",
+      "Resiste el tirón y la presión; forma los discos entre las vértebras y los meniscos."
+    ],
+    "info": [
+      "Tejido u órgano: fibrocartílago, variedad de tejido cartilaginoso con colágeno abundante.",
+      "Tinción y aumento: azul de toluidina o tricrómico, que tiñe de azul la matriz; 100-400x.",
+      "Rasgos: haces gruesos de colágeno, a menudo paralelos, con condrocitos alineados en filas entre ellos.",
+      "Diferencias: el hialino no muestra haces de colágeno; el elástico tiene fibras elásticas ramificadas.",
+      "Función: resiste la tracción y la compresión en zonas de roce.",
+      "Dónde se encuentra: discos intervertebrales, sínfisis del pubis, meniscos y uniones tendinosas."
+    ]
+  },
+  {
+    "id": "nervio-periferico",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/nervio-periferico-1.webp"],
+    "nombre": "Nervio periférico",
+    "alternativas": ["Nervio", "Corte transversal de nervio"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Sistema nervioso periférico",
+    "pistas": [
+      "Varios manojos redondos envueltos por una capa conjuntiva, llenos de puntos y anillos.",
+      "Lleva las señales eléctricas del centro a los órganos y de vuelta; al dañarse se pierde sensibilidad."
+    ],
+    "info": [
+      "Tejido u órgano: nervio periférico seccionado transversalmente, con sus fascículos.",
+      "Tinción y aumento: hematoxilina-eosina; 100-400x.",
+      "Rasgos: fascículos redondeados rodeados por el perineuro; dentro, axones mielínicos y núcleos de células de Schwann.",
+      "Diferencias: en el sistema nervioso central no hay perineuro ni fascículos; en el ganglio se ven los cuerpos neuronales.",
+      "Función: conduce los impulsos entre el sistema nervioso central y el resto del organismo.",
+      "Dónde se encuentra: recorriendo todo el cuerpo, agrupados en haces."
+    ]
+  }
+]

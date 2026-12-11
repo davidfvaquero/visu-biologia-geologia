@@ -85,3 +85,20 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **18 mue
 - **Fotos descartadas al revisar las hojas de contactos**: una toma de ginkgo con la placa «W 3rd» y valla de una calle (sustituida por un árbol dorado sin rótulos), un estroma de Xylaria colocado sobre una hoja verde (aspecto de montaje), un plátano de sombra con invernadero, una pitera junto a un contenedor, un sábil-dátiles con farola y un lirio en fondo gris de estudio. Se descartaron también las fotos de iNaturalist con licencia CC0 pero sin autor acreditable y un cardo con licencia GFDL (fuera de las licencias admitidas).
 - **Ninguna foto pasó a `img/dudosas/`**: las descartadas eran claramente malas.
 - `python3 herramientas/validar_lote.py 1801-1900`: las 18 muestras de esta tarjeta pasan sin fallos (el recuento global del lote incluye ficheros de otras tarjetas que aún se están escribiendo).
+
+## Lote 19 · Histología y microorganismos (t_b29f0738, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se entregan **4 muestras y 6 fotos**, todas de Histología (1 B + 3 C): 1 recuperada de la lista y 3 de prioridad C que completan el grupo con muestras clásicas de visu (como en los lotes 13, 14 y 17). **Microorganismos no suma**: sus 13 filas B ya están publicadas y las C libres (`providencia-rettgeri`) no tienen foto con licencia.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| ooteca-de-cucaracha | histologia | Histología | B | 1 | Commons: Bernard Dupont (CC BY-SA 2.0) |
+| cartilago-elastico | histologia | Histología | C | 2 | Commons: Berkshire Community College Bioscience Image Library (CC0) |
+| fibrocartilago | histologia | Histología | C | 2 | Commons: Berkshire Community College Bioscience Image Library (CC0) |
+| nervio-periferico | histologia | Histología | C | 1 | Commons: Department of Histology, Jagiellonian University Medical College (CC BY-SA 3.0) |
+
+- **Pendientes que siguen sin foto** (con ficha y pistas en `lotes/pendientes-foto/Histologia.json`): `desmosomas` (la única TEM individual de Commons mide 640×480, por debajo del mínimo de 700 px) y `botón-gustativo` (solo figuras rotuladas y la SEM de la papila circunvalada, que no muestra los botones).
+- **Filas B libres del grupo**: son ultraestructura o molécula (`anclaxe-ou`, `aparato-de`, `atp-sintetasa`, `atpasa.-atp`, `dictiosoma`, `espliciosoma`, `polirribosoma`, `ribozima`, `crispr-cas9`, `inmunoglobulina-m`, `tirosina`, `test-indol`), sin micrografía limpia y sin rótulos en Commons; las demás filas B repetían fichas ya publicadas (`sección-tubo` = `tubo-seminifero`, `fotorreceptores` = `conos-y-bastones`, `corte-de` = `celula-de-purkinje`, etc.).
+- **Filas C libres**: `plexo-coroideo` solo tiene micrografías con rótulos («Epithelium», «Stroma») o barra de escala; `meninges` y `ependima` solo tienen esquemas y figuras de artículo; `epitelio-sensorial` (epitelio olfatorio) da campos circulares con viñeta y puntero; `celula-glial`, `epitelio-plano`, `tejido-muscular-cardiaco` y `tejido-muscular-estriado-esqueletico` repetían fichas ya publicadas.
+- **Fotos descartadas en la revisión**: placa de *Serratia* con rótulo impreso (y ya marcada como dudosa en lotes anteriores), placa con rotulador, ootecas con regla y números, retina/plexo coroideo con rótulos y flechas, cortes con viñeta circular y puntero negro.
+- `python3 herramientas/validar_lote.py 1801-1900`: las 4 muestras de esta tarjeta pasan sin fallos (el recuento global del lote incluye ficheros de otras tarjetas que aún se están escribiendo).
