@@ -1,0 +1,465 @@
+[
+  {
+    "id": "hedera-helix",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/hedera-helix-4.webp",
+      "img/hedera-helix-5.webp",
+      "img/hedera-helix-6.webp"
+    ],
+    "nombre": "Hedera helix",
+    "alternativas": [
+      "Hiedra",
+      "Hiedra común",
+      "Yedra"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Araliaceae",
+    "cientifico": "Hedera helix",
+    "pistas": [
+      "Trepadora de hojas lustrosas y lobuladas que sube por troncos y muros con raíces cortas.",
+      "Florece tarde, en otoño, y luego forma racimos de bayas negras que comen los mirlos."
+    ],
+    "info": [
+      "Araliáceas (Araliaceae), la familia del ginseng.",
+      "Hojas lobuladas (3-5 lóbulos) en tallos jóvenes y enteras en los fértiles; flores verdosas en umbelas; fruto en baya negra.",
+      "Bosques, setos, muros y roquedos; Europa, norte de África y oeste de Asia; común en toda la Península.",
+      "Trepadora perenne con raíces adhesivas; florece en otoño y los frutos maduran en invierno.",
+      "Solo los tallos fértiles llevan hojas enteras; las de la parra virgen o la vid son muy distintas.",
+      "Ornamental y medicinal tradicional; sus bayas son tóxicas para las personas."
+    ]
+  },
+  {
+    "id": "vitis-vinifera",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/vitis-vinifera-1.webp",
+      "img/vitis-vinifera-2.webp"
+    ],
+    "nombre": "Vitis vinifera",
+    "alternativas": [
+      "Vid",
+      "Parra",
+      "Uva"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Vitaceae",
+    "cientifico": "Vitis vinifera",
+    "pistas": [
+      "Liana de hojas grandes lobuladas, con zarcillos y racimos de bayas dulces al final del verano.",
+      "Sus frutos se pisan y fermentan; con variedades oscuras y claras se hacen tintos y blancos."
+    ],
+    "info": [
+      "Vitáceas (Vitaceae).",
+      "Hojas palmeadas con 3-5 lóbulos y dientes; zarcillos en los tallos; flores verdosas en racimos; fruto en baya, la uva.",
+      "Cultivada en regiones templadas de todo el mundo; originaria del Cáucaso y Asia occidental; viñedos en casi toda España.",
+      "Liana caducifolia; florece en primavera, la polinizan insectos y el viento, y se vendimia en verano-otoño.",
+      "La parra virgen tiene hojas compuestas y frutos azulados que no se comen.",
+      "Vino, mosto, pasas y uva de mesa; es uno de los cultivos más antiguos."
+    ]
+  },
+  {
+    "id": "quercus-coccifera",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/quercus-coccifera-1.webp",
+      "img/quercus-coccifera-2.webp",
+      "img/quercus-coccifera-3.webp"
+    ],
+    "nombre": "Quercus coccifera",
+    "alternativas": [
+      "Coscoja",
+      "Matarrubia"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus coccifera",
+    "pistas": [
+      "Arbusto bajo y duro, con hojas brillantes de borde pinchudo, que aguanta muy bien la sequía.",
+      "Sus bellotas salen solas o por parejas; de un insecto que vive en ella se sacó un tinte rojo."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia de robles y encinas.",
+      "Hojas perennes, duras y brillantes, con dientes espinosos; bellotas con cúpula escamosa y pelosas.",
+      "Matorrales secos y soleados sobre calizas; Mediterráneo occidental; común en el este y sur de la Península y en Baleares.",
+      "Arbusto perennifolio que rebrota tras el fuego; la bellota tarda uno o dos años en madurar.",
+      "La encina tiene hojas enteras o con dientes poco punzantes; los espinos del género Rhamnus no dan bellota.",
+      "Leña y carbón; sobre ella vive la cochinilla del quermes, que dio un tinte rojo muy apreciado."
+    ]
+  },
+  {
+    "id": "lavandula-stoechas",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/lavandula-stoechas-1.webp",
+      "img/lavandula-stoechas-2.webp",
+      "img/lavandula-stoechas-3.webp"
+    ],
+    "nombre": "Lavandula stoechas",
+    "alternativas": [
+      "Cantueso",
+      "Lavanda"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Lamiaceae",
+    "cientifico": "Lavandula stoechas",
+    "pistas": [
+      "Mata de hojas estrechas y grisáceas, con flores moradas en espiga y un penacho de brácteas arriba.",
+      "Es muy aromática y vive en matorrales secos; de ella se sacan esencias y una miel oscura."
+    ],
+    "info": [
+      "Lamiáceas (Lamiaceae), la familia del romero y la salvia.",
+      "Hojas lineales y grisáceas; flores moradas en espiga rematada por un penacho de brácteas estériles; fruto en núculas.",
+      "Matorral seco y soleado, sobre suelos ácidos o básicos; península ibérica, Baleares y norte de África.",
+      "Mata perenne aromática; florece de la primavera al principio del verano y es muy visitada por las abejas.",
+      "La lavanda común (L. angustifolia) tiene espigas sin penacho y flores más azuladas.",
+      "Aceite esencial, perfumería, miel monofloral y planta ornamental."
+    ]
+  },
+  {
+    "id": "arundo-donax",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/arundo-donax-1.webp",
+      "img/arundo-donax-2.webp",
+      "img/arundo-donax-3.webp"
+    ],
+    "nombre": "Arundo donax",
+    "alternativas": [
+      "Caña",
+      "Caña común",
+      "Cañizo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Poaceae",
+    "cientifico": "Arundo donax",
+    "pistas": [
+      "Planta de tallos altos y huecos, con nudos, que forma espesuras junto al agua.",
+      "Sus varas se cortan para tutores y flautas; se propaga por rizomas y ocupa los cauces."
+    ],
+    "info": [
+      "Poáceas o gramíneas (Poaceae).",
+      "Tallos huecos y leñosos de 2-6 m, con nudos; hojas anchas y acintadas; inflorescencia en panícula terminal.",
+      "Orillas de ríos, acequias y zonas húmedas; originaria de Asia, naturalizada en todo el Mediterráneo.",
+      "Perenne y rizomatosa; crece muy deprisa y forma cañaverales densos que desplazan a la vegetación autóctona.",
+      "El carrizo (Phragmites australis) tiene tallos finos, hojas estrechas y una panícula plumosa.",
+      "Cañas para tutores, instrumentos y techumbres; está considerada invasora en muchos cauces."
+    ]
+  },
+  {
+    "id": "agave-americana",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/agave-americana-1.webp",
+      "img/agave-americana-2.webp",
+      "img/agave-americana-3.webp"
+    ],
+    "nombre": "Agave americana",
+    "alternativas": [
+      "Pita",
+      "Maguey"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asparagaceae",
+    "cientifico": "Agave americana",
+    "pistas": [
+      "Roseta enorme de hojas carnosas gris-azuladas, con pinchos en los bordes y en la punta.",
+      "Vive en secanos y florece una sola vez, con una vara altísima de flores; después se seca."
+    ],
+    "info": [
+      "Asparagáceas (Asparagaceae); antes se incluía entre las amarilidáceas.",
+      "Roseta de hojas carnosas gris-azuladas con espinas marginales y una punta dura; flores amarillas en un tallo alto; fruto en cápsula.",
+      "Zonas áridas y costeras; originaria de México y naturalizada en el Mediterráneo, Canarias y Baleares.",
+      "Monocárpica: florece una sola vez, hacia los 10-20 años, y muere después de fructificar.",
+      "Las yucas tienen hojas sin espinas en el borde; los aloes son más pequeños y con hojas verdes.",
+      "Aguamiel, mezcal y tequila; también da fibra y se usa como ornamental."
+    ]
+  },
+  {
+    "id": "morus-alba",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/morus-alba-1.webp",
+      "img/morus-alba-2.webp",
+      "img/morus-alba-3.webp"
+    ],
+    "nombre": "Morus alba",
+    "alternativas": [
+      "Morera",
+      "Morera blanca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Moraceae",
+    "cientifico": "Morus alba",
+    "pistas": [
+      "Árbol de hojas lustrosas cuyos frutos parecen zarzamoras claras y dulces, sin espinas.",
+      "Sus hojas son el alimento del gusano que hace la seda; se planta junto a casas y caminos."
+    ],
+    "info": [
+      "Moráceas (Moraceae), la familia de las higueras.",
+      "Hojas alternas, variables (enteras o lobuladas) y brillantes; flores en amentos; fruto múltiple blanco o rosado y dulce.",
+      "Originaria de China; cultivada y asilvestrada en Europa, Asia y América; común cerca de pueblos y huertas.",
+      "Árbol caducifolio, a menudo dioico; florece en primavera y los frutos maduran al inicio del verano.",
+      "La morera negra (M. nigra) tiene frutos morados oscuros y hojas más ásperas.",
+      "Sus hojas alimentan al gusano de seda; los frutos se comen frescos o en mermelada."
+    ]
+  },
+  {
+    "id": "ginkgo-biloba",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/ginkgo-biloba-1.webp",
+      "img/ginkgo-biloba-3.webp"
+    ],
+    "nombre": "Ginkgo biloba",
+    "alternativas": [
+      "Ginkgo",
+      "Árbol de los cuarenta escudos"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Ginkgoaceae",
+    "cientifico": "Ginkgo biloba",
+    "pistas": [
+      "Sus hojas en forma de abanico se vuelven doradas y caen casi de golpe en otoño.",
+      "Especie antiquísima, con pies macho y hembra; sus semillas, ya secas, se comen tostadas."
+    ],
+    "info": [
+      "Ginkgoáceas (Ginkgoaceae), único superviviente de su grupo.",
+      "Hojas en abanico con nervios que se bifurcan; árbol caducifolio; semillas con una pulpa que huele mal.",
+      "Originario de China; cultivado en calles, parques y jardines de todo el mundo; frecuente en ciudades españolas.",
+      "Dioico, con pies macho y hembra; tiene esperma móvil, es muy longevo y resiste la contaminación.",
+      "Ningún otro árbol tiene hojas en abanico con nerviación dicótoma; el grupo existe desde el Pérmico.",
+      "Ornamental, medicinal y semilla comestible; se considera un fósil vivo."
+    ]
+  },
+  {
+    "id": "phoenix-canariensis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/phoenix-canariensis-1.webp",
+      "img/phoenix-canariensis-2.webp",
+      "img/phoenix-canariensis-3.webp"
+    ],
+    "nombre": "Phoenix canariensis",
+    "alternativas": [
+      "Palmera canaria",
+      "Palmera de Canarias"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Arecaceae",
+    "cientifico": "Phoenix canariensis",
+    "pistas": [
+      "De tronco muy grueso, con cicatrices, coronado por hojas verdes arqueadas y racimos anaranjados.",
+      "Es un endemismo de unas islas atlánticas y se planta en paseos y jardines de toda la costa."
+    ],
+    "info": [
+      "Arecáceas (Arecaceae), las palmeras.",
+      "Tronco grueso con cicatrices de hojas viejas; corona de hojas pinnadas, verdes y arqueadas; dátiles pequeños anaranjados.",
+      "Endémica de Canarias; cultivada en jardines y paseos de toda la España mediterránea.",
+      "Dioica; las inflorescencias ramificadas salen entre las hojas; crece despacio y vive siglos.",
+      "La palmera datilera tiene tronco más esbelto, chupones en la base y dátiles grandes y comestibles.",
+      "Ornamental, palmas para el Domingo de Ramos y producción de dátiles."
+    ]
+  },
+  {
+    "id": "dracaena-draco",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/dracaena-draco-1.webp",
+      "img/dracaena-draco-2.webp",
+      "img/dracaena-draco-3.webp"
+    ],
+    "nombre": "Dracaena draco",
+    "alternativas": [
+      "Drago",
+      "Drago de Canarias"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asparagaceae",
+    "cientifico": "Dracaena draco",
+    "pistas": [
+      "Árbol de tronco grueso y copa en paraguas, con hojas rígidas en forma de espada.",
+      "Su resina roja sirvió de tinte y medicina; es un endemismo de islas macaronésicas."
+    ],
+    "info": [
+      "Asparagáceas (Asparagaceae); antes se incluía entre las liliáceas.",
+      "Tronco grueso que cicatriza y ramifica; copa de hojas acintadas y rígidas; flores blanquecinas en panículas; bayas anaranjadas.",
+      "Endémico de Macaronesia (Canarias, Madeira y Cabo Verde); en Canarias, en acantilados y barrancos.",
+      "Crece muy despacio y vive siglos; florece cada varios años y ramifica después de la floración.",
+      "Otras especies del género no forman un tronco tan grueso; solo esta da la resina roja.",
+      "Su resina, la «sangre», se usó como tinte y medicina; es ornamental y está protegido."
+    ]
+  },
+  {
+    "id": "silybum-marianum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/silybum-marianum-1.webp",
+      "img/silybum-marianum-3.webp"
+    ],
+    "nombre": "Silybum marianum",
+    "alternativas": [
+      "Cardo mariano",
+      "Cardo lechero"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asteraceae",
+    "cientifico": "Silybum marianum",
+    "pistas": [
+      "Planta espinosa de hojas con dibujos blancos y cabezuelas de flores moradas con pinchos.",
+      "Medra en bordes de caminos y cultivos; de sus semillas se extrae un remedio para el hígado."
+    ],
+    "info": [
+      "Asteráceas (Asteraceae), las compuestas.",
+      "Hojas verdes con manchas y venas blancas y espinas en el borde; capítulos con brácteas espinosas y flores púrpura; fruto en aquenio con vilano.",
+      "Ruderal y arvense: bordes de caminos, cunetas y cultivos; Mediterráneo y oeste de Europa; común en la Península.",
+      "Anual o bienal; florece de la primavera al verano y la polinizan abejas y abejorros.",
+      "Otros cardos no tienen las manchas blancas de las hojas ni brácteas tan espinosas.",
+      "Sus frutos dan silimarina, principio activo usado en medicina para el hígado."
+    ]
+  },
+  {
+    "id": "iris-pseudacorus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/iris-pseudacorus-1.webp",
+      "img/iris-pseudacorus-2.webp",
+      "img/iris-pseudacorus-3.webp"
+    ],
+    "nombre": "Iris pseudacorus",
+    "alternativas": [
+      "Lirio amarillo",
+      "Lirio de agua"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Iridaceae",
+    "cientifico": "Iris pseudacorus",
+    "pistas": [
+      "Planta de hojas largas y planas, con flores de tres pétalos caídos, junto a orillas y acequias.",
+      "Crece en cauces y lagunas; su rizoma es tóxico y delata la contaminación del medio."
+    ],
+    "info": [
+      "Iridáceas (Iridaceae).",
+      "Hojas acintadas y erectas; flores amarillas con manchas pardas y tres tépalos caídos; fruto en cápsula con semillas.",
+      "Bordes de ríos, lagunas y acequias; Europa, norte de África y Asia occidental; común en la Península.",
+      "Rizomatosa y perenne; florece en primavera y forma macollas densas en aguas someras.",
+      "Otros lirios tienen flores azules o violetas y viven en suelos más secos.",
+      "Ornamental en estanques; toda la planta es tóxica y se usa como bioindicador."
+    ]
+  },
+  {
+    "id": "antirrhinum-majus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/antirrhinum-majus-1.webp",
+      "img/antirrhinum-majus-2.webp",
+      "img/antirrhinum-majus-3.webp"
+    ],
+    "nombre": "Antirrhinum majus",
+    "alternativas": [
+      "Dragoncillo",
+      "Boca de dragón",
+      "Conejitos"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Plantaginaceae",
+    "cientifico": "Antirrhinum majus",
+    "pistas": [
+      "Flor de dos labios que se abre al apretarla y crece en muros, roquedos y pedrizas.",
+      "Sus flores se agrupan en espigas de colores vivos y el abejorro entra empujando la corola."
+    ],
+    "info": [
+      "Plantagináceas (Plantaginaceae); antes se incluía entre las escrofulariáceas.",
+      "Hojas lanceoladas; flores bilabiadas con el paladar cerrado, en espiga; fruto en cápsula con muchas semillas.",
+      "Roquedos, muros y pedrizas; originaria del Mediterráneo occidental y asilvestrada en toda España.",
+      "Perenne o anual; floración larga de primavera a otoño, polinizada por abejorros que abren la corola.",
+      "Las linarias tienen espolón y flores menores; aquí la corola se abre al presionar los labios.",
+      "Muy cultivada como ornamental de jardín y de maceta."
+    ]
+  },
+  {
+    "id": "echium-vulgare",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/echium-vulgare-1.webp",
+      "img/echium-vulgare-2.webp",
+      "img/echium-vulgare-3.webp"
+    ],
+    "nombre": "Echium vulgare",
+    "alternativas": [
+      "Viborera",
+      "Hierba de la víbora"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Boraginaceae",
+    "cientifico": "Echium vulgare",
+    "pistas": [
+      "Planta erizada de pelos tiesos, con flores azules y estambres rojos que sobresalen.",
+      "Crece en cunetas y pastos degradados; sus flores atraen abejas y mariposas en verano."
+    ],
+    "info": [
+      "Boragináceas (Boraginaceae).",
+      "Pelos tiesos en tallos y hojas; flores azules con estambres rojos en cimas; fruto en núculas.",
+      "Pastizales, cunetas y ambientes ruderales; Europa y Asia occidental; común en la mitad norte de la Península.",
+      "Bienal; florece en verano y es muy visitada por abejas y mariposas.",
+      "La otra especie habitual del género tiene flores mayores y hojas más anchas.",
+      "Ornamental y melífera; se usó como remedio contra la mordedura de culebra."
+    ]
+  }
+]

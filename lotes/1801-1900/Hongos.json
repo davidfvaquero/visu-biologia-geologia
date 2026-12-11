@@ -1,0 +1,133 @@
+[
+  {
+    "id": "phallus-impudicus",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/phallus-impudicus-1.webp",
+      "img/phallus-impudicus-2.webp",
+      "img/phallus-impudicus-3.webp"
+    ],
+    "nombre": "Phallus impudicus",
+    "alternativas": [
+      "Hongo hediondo",
+      "Falo hediondo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Phallaceae",
+    "cientifico": "Phallus impudicus",
+    "pistas": [
+      "Nace de una bola blanca y saca un pie esponjoso con una capa verde que huele muy mal.",
+      "El olor a carroña atrae moscas, que se llevan las esporas pegadas; sale en bosques húmedos."
+    ],
+    "info": [
+      "Basidiomiceto del orden Phallales; no es un ascomicete.",
+      "Sale de un «huevo» blanco; pie blanco y esponjoso; sombrero con una gleba verde-oliva pegajosa y maloliente.",
+      "Bosques húmedos de hoja caduca, entre la hojarasca; frecuente en el norte y centro de la Península en verano y otoño.",
+      "Saprófito; el olor atrae moscas que dispersan las esporas.",
+      "El falo de arena tiene el huevo rosado; los bejines no tienen ni pie ni sombrero.",
+      "El huevo joven se come en algunos lugares, pero el cuerpo maduro ya no es comestible."
+    ]
+  },
+  {
+    "id": "sarcoscypha-coccinea",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/sarcoscypha-coccinea-1.webp",
+      "img/sarcoscypha-coccinea-2.webp"
+    ],
+    "nombre": "Sarcoscypha coccinea",
+    "alternativas": [
+      "Peziza escarlata",
+      "Copa escarlata"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Sarcoscyphaceae",
+    "cientifico": "Sarcoscypha coccinea",
+    "pistas": [
+      "Cuerpo en forma de cuenco rojo intenso, liso por dentro, sobre ramas muertas y mojadas.",
+      "Sale al final del invierno; su rojo vivo destaca sobre la madera en descomposición."
+    ],
+    "info": [
+      "Ascomiceto del orden Pezizales; el cuerpo fructífero es un apotecio.",
+      "Cuenco abierto de rojo vivo por dentro y más pálido por fuera, con pie corto y carne frágil.",
+      "Ramas y troncos muertos y húmedos de planifolios; final del invierno y principio de la primavera.",
+      "Saprófito; las esporas se lanzan al aire desde la superficie fértil.",
+      "Otras copas rojas del género son más pálidas por fuera o tienen esporas distintas.",
+      "No es tóxica, pero es dura y sin interés culinario."
+    ]
+  },
+  {
+    "id": "hypholoma-fasciculare",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/hypholoma-fasciculare-1.webp",
+      "img/hypholoma-fasciculare-2.webp",
+      "img/hypholoma-fasciculare-3.webp"
+    ],
+    "nombre": "Hypholoma fasciculare",
+    "alternativas": [
+      "Hifoloma verde",
+      "Seta de azufre"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Strophariaceae",
+    "cientifico": "Hypholoma fasciculare",
+    "pistas": [
+      "Crece en manojos apretados sobre troncos, con sombreros amarillentos y láminas de tono oliva.",
+      "Su sabor es muy amargo y provoca trastornos digestivos; el micelio brilla en la oscuridad."
+    ],
+    "info": [
+      "Basidiomiceto del orden Agaricales, familia Strophariaceae.",
+      "Sombreros amarillo-verdosos en racimos apretados sobre la madera; láminas verdosas; pie amarillento.",
+      "Troncos y tocones de coníferas y planifolios; bosques de toda Europa; común en la Península.",
+      "Saprófito de la madera; su micelio es bioluminiscente.",
+      "La armilaria tiene anillo y color miel; otras especies del género tienen láminas grises y son comestibles.",
+      "Tóxico: es muy amargo y provoca vómitos y diarreas."
+    ]
+  },
+  {
+    "id": "xylaria-polymorpha",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/xylaria-polymorpha-1.webp",
+      "img/xylaria-polymorpha-2.webp",
+      "img/xylaria-polymorpha-3.webp"
+    ],
+    "nombre": "Xylaria polymorpha",
+    "alternativas": [
+      "Dedos de muerto",
+      "Xilaria"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetos",
+    "orden": "Xylariaceae",
+    "cientifico": "Xylaria polymorpha",
+    "pistas": [
+      "Cuerpos negros, alargados y rugosos, en grupos, que asoman de un tronco podrido.",
+      "Es duro como la madera y sale sobre tocones viejos; al principio es gris y polvoriento."
+    ],
+    "info": [
+      "Ascomiceto del orden Xylariales; forma estromas negros y leñosos.",
+      "Cuerpos negros, alargados y arrugados en grupos sobre la madera; de jóvenes, blanquecinos y polvorientos.",
+      "Tocones y troncos muertos de planifolios (haya, roble); en bosques húmedos de Europa y Norteamérica.",
+      "Saprófito de la madera; los peritecios sueltan las esporas en la época húmeda.",
+      "Otras especies del género tienen el pie largo o crecen en otras maderas.",
+      "No se come: es duro y leñoso, sin ningún interés culinario."
+    ]
+  }
+]

@@ -52,3 +52,36 @@ Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros inverteb
 - **Sin cambios de taxonomía en lo entregado**; `zygochlamys-delicatula` ya venía con el nombre actual y sus fotos y créditos del lote 18 (la muestra se cayó del montaje de ese lote, los créditos quedaron publicados; se reutilizan tal cual, sin tocar `creditos.json`).
 - **Ninguna foto pasó a `img/dudosas/`**: las descartadas eran claramente malas.
 - `python3 herramientas/validar_lote.py 1801-1900`: las 4 muestras de esta tarjeta pasan sin fallos (los avisos que salen son de ficheros de otras tarjetas del lote que aún se están escribiendo).
+
+## Lote 19 · Plantas, hongos y líquenes (t_f1819d80, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **18 muestras y 52 fotos** (Plantas 14 con 45 fotos, Hongos y líquenes 4 con 7 fotos). `lotes/pendientes-foto/Plantas.json` y `Hongos.json` estaban vacíos.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| hedera-helix | planta | Plantas | C | 3 | Commons: Achim Lammerts (CC BY-SA 4.0), kallerna (CC BY-SA 4.0); iNaturalist: Marianna Boi (CC BY) |
+| vitis-vinifera | planta | Plantas | C | 2 | iNaturalist: Gianni Del Bufalo bygdb, Attila Oláh (CC BY) |
+| quercus-coccifera | planta | Plantas | C | 3 | Commons: K. Ziarnek (CC BY-SA 4.0), Javier martin (dominio público); iNaturalist: Luca Borghesio (CC BY) |
+| lavandula-stoechas | planta | Plantas | C | 3 | iNaturalist: Marios Thoma, zebedeugalinha (CC BY) |
+| arundo-donax | planta | Plantas | C | 3 | Commons: A. Savin (CC BY-SA 3.0), J. C. Fonseca Mata, Basile Morin (CC BY-SA 4.0) |
+| agave-americana | planta | Plantas | C | 3 | Commons: Zeynel Cebeci (CC BY-SA 4.0), Marc Ryckaert, Alvesgaspar (CC BY-SA 3.0) |
+| morus-alba | planta | Plantas | C | 3 | Commons: Chiring chandan, K. Ziarnek (CC BY-SA 4.0), GerardM (CC BY-SA 2.1 es) |
+| ginkgo-biloba | planta | Plantas | C | 2 | Commons: Fernando Losada Rodríguez (CC BY-SA 4.0), Benjamin Ceci (dominio público) |
+| phoenix-canariensis | planta | Plantas | C | 3 | Commons: H. Zell, Quartl (CC BY-SA 3.0), K. Ziarnek (CC BY-SA 4.0) |
+| dracaena-draco | planta | Plantas | C | 3 | Commons: H. Zell, Quartl (CC BY-SA 3.0), K. Ziarnek (CC BY-SA 4.0) |
+| silybum-marianum | planta | Plantas | C | 2 | Commons: Jebulon (dominio público), SuperJew (CC BY-SA 3.0) |
+| iris-pseudacorus | planta | Plantas | C | 3 | Commons: Didier Descouens, JackyM59 (CC BY-SA 4.0), Jörg Hempel (CC BY-SA 3.0 de) |
+| antirrhinum-majus | planta | Plantas | C | 3 | Commons: Christian Ferrer (CC BY-SA 4.0), Ianaré Sévi (CC BY-SA 3.0) |
+| echium-vulgare | planta | Plantas | C | 3 | Commons: Bernard Ladenthin, Robert Flogaus-Faust (CC BY 4.0), JackyM59 (CC BY-SA 4.0) |
+| phallus-impudicus | hongo-liquen | Hongos y líquenes | C | 3 | Commons: Max31051980/Ak ccm (CC BY-SA 3.0), Holger Krisp (CC BY 3.0), wearethechampignons (CC BY 4.0) |
+| sarcoscypha-coccinea | hongo-liquen | Hongos y líquenes | C | 2 | Commons: Guido Gerding (CC BY-SA 3.0), Erik E (CC0) |
+| hypholoma-fasciculare | hongo-liquen | Hongos y líquenes | C | 3 | Commons: Kreuzschnabel (CC BY-SA 3.0), Ermell, Krzysztof Golik (CC BY-SA 4.0) |
+| xylaria-polymorpha | hongo-liquen | Hongos y líquenes | C | 3 | iNaturalist: aarongunnar (CC BY); Commons: Marcel Hospers, Holger Krisp (CC BY-SA 4.0 / CC BY 3.0) |
+
+- **Lista agotada en los dos grupos.** `lotes/pendientes-foto/Plantas.json` y `Hongos.json` estaban vacíos y las filas B y C libres de la lista son erratas o sinónimos ya publicados con el nombre actual: `drosera-rotudifolia` (D. rotundifolia), `gramínea:-bromus` (Bromus sterilis), `vaccinum-mytilus` (Vaccinium myrtillus), `phyllitis-scolopendrium.` (Asplenium scolopendrium), `callophyllis-laciniata` (Metacallophyllis laciniata), `convalaria-majalis`, `eringium-maritimum`, `lingulodinium-polyedra` y `oscillatoria-limosa` (no son plantas: dinoflagelado y cianobacteria), `jacinto-de` («Jacinto de Compostela» es cuarzo), `aramé/kombu/nori/wakame` y `sea-lettuce` (algas ya publicadas o sin especie comprobable), más 89 filas «plantas-complementaria-N» sin nombre. En Hongos, `caloplaca`, `emandinea-punctata`, `ramalina-delicata` y `garantiana-sp.` tampoco valían (género ya publicado, errata, especie sin confirmar y nombre inexistente). Como en los lotes 13, 14 y 17, se completó con **especies ibéricas habituales de visu que no estaban en `deck.js`**, todas como prioridad C.
+- **Hongos y líquenes ya supera el objetivo del encargo** (65 muestras antes de este lote, 50 previstas): las 4 añadidas son especies muy reconocibles de visu, no para llegar a cupo.
+- **Nombres con la taxonomía actual**: `ginkgo-biloba` va como gimnosperma; `phoenix-canariensis` y `dracaena-draco` en Asparagaceae; `antirrhinum-majus` en Plantaginaceae (antes escrofulariáceas) y `iris-pseudacorus` en Iridaceae, con la línea de la ficha que lo aclara.
+- **Conflicto con créditos ya publicados**: `hedera-helix-1` y `hedera-helix-2` existían en `creditos.json` publicado (huérfanos, sin tarjeta ni foto en la web). Para no reutilizar nombres publicados, las tres fotos de la hiedra se guardan como `hedera-helix-4`, `-5` y `-6`, y los dos créditos publicados se dejaron intactos. `python3 herramientas/guardia_publicadas.py` acaba en «lo publicado esta intacto».
+- **Fotos descartadas al revisar las hojas de contactos**: una toma de ginkgo con la placa «W 3rd» y valla de una calle (sustituida por un árbol dorado sin rótulos), un estroma de Xylaria colocado sobre una hoja verde (aspecto de montaje), un plátano de sombra con invernadero, una pitera junto a un contenedor, un sábil-dátiles con farola y un lirio en fondo gris de estudio. Se descartaron también las fotos de iNaturalist con licencia CC0 pero sin autor acreditable y un cardo con licencia GFDL (fuera de las licencias admitidas).
+- **Ninguna foto pasó a `img/dudosas/`**: las descartadas eran claramente malas.
+- `python3 herramientas/validar_lote.py 1801-1900`: las 18 muestras de esta tarjeta pasan sin fallos (el recuento global del lote incluye ficheros de otras tarjetas que aún se están escribiendo).
