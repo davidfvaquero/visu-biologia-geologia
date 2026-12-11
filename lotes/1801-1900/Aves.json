@@ -1,0 +1,328 @@
+[
+  {
+    "id": "asio-otus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/asio-otus-1.webp",
+      "img/asio-otus-2.webp",
+      "img/asio-otus-3.webp"
+    ],
+    "nombre": "Asio otus",
+    "alternativas": [
+      "Búho chico",
+      "Búho",
+      "Lechuza de orejas largas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Strigiformes",
+    "cientifico": "Asio otus",
+    "pistas": [
+      "Rapaz nocturna parda con dos penachos largos y ojos anaranjados.",
+      "Duerme en grupo en árboles y setos y caza ratones al caer la noche."
+    ],
+    "info": [
+      "Ave estrigiforme de la familia Strigidae.",
+      "Plumaje pardo grisáceo con listas, penachos largos y ojos anaranjados; alas largas.",
+      "Europa, Asia y norte de África; bosques, sotos, setos y campos abiertos.",
+      "Caza de noche micromamíferos; nidifica en nidos viejos de córvidos.",
+      "El búho campestre no tiene penachos; el cárabo es más redondo, sin penachos y de ojos negros.",
+      "En invierno forma dormideros comunales, a veces en plazas y jardines."
+    ]
+  },
+  {
+    "id": "fringilla-coelebs",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/fringilla-coelebs-1.webp",
+      "img/fringilla-coelebs-2.webp",
+      "img/fringilla-coelebs-3.webp"
+    ],
+    "nombre": "Fringilla coelebs",
+    "alternativas": [
+      "Pinzón vulgar",
+      "Pinzón",
+      "Pinzón común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Fringilla coelebs",
+    "pistas": [
+      "Pájaro del tamaño de un gorrión; el macho tiene el pecho rosado y el píleo gris azulado.",
+      "Canta en primavera con trinos y vive en bosques y jardines de toda Europa."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Fringillidae.",
+      "Macho con pecho rosado, píleo y nuca gris azulados y dos barras alares blancas; hembra parda.",
+      "Europa, norte de África y Asia occidental; bosques, parques, jardines y cultivos.",
+      "Es granívora, come semillas y brotes y alimenta a sus pollos con insectos.",
+      "El pinzón real (F. montifringilla) tiene el obispillo blanco y el pecho más claro.",
+      "Los machos del norte migran al sur en invierno; es una de las aves más abundantes de Europa."
+    ]
+  },
+  {
+    "id": "egretta-garzetta",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/egretta-garzetta-1.webp",
+      "img/egretta-garzetta-2.webp"
+    ],
+    "nombre": "Egretta garzetta",
+    "alternativas": [
+      "Garceta común",
+      "Garceta",
+      "Garza blanca pequeña"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Pelecaniformes",
+    "cientifico": "Egretta garzetta",
+    "pistas": [
+      "Ave zancuda de plumaje níveo, pico oscuro fino y dedos amarillos.",
+      "Pesca al acecho en marismas, ríos y playas y anida en colonias con otras zancudas."
+    ],
+    "info": [
+      "Ave pelecaniforme de la familia Ardeidae.",
+      "Plumaje blanco, pico negro fino, patas negras con dedos amarillos y dos plumas largas en la nuca.",
+      "Europa meridional, África, Asia y Australia; marismas, lagunas, ríos y costas.",
+      "Pesca al acecho y a veces mueve los pies para espantar a las presas; anida en colonias.",
+      "La garcilla bueyera es más pequeña y rechoncha y tiene el pico amarillo; la garza real es gris.",
+      "Se recuperó tras la persecución por su plumaje nupcial y hoy es común en muchos humedales."
+    ]
+  },
+  {
+    "id": "motacilla-alba",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/motacilla-alba-1.webp",
+      "img/motacilla-alba-2.webp"
+    ],
+    "nombre": "Motacilla alba",
+    "alternativas": [
+      "Lavandera blanca",
+      "Lavandera",
+      "Aguzanieves"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Motacilla alba",
+    "pistas": [
+      "Pájaro blanco, negro y gris de cola larga que mueve arriba y abajo al andar.",
+      "Se acerca al agua y a los caminos y anida en huecos de muros y tejados."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Motacillidae.",
+      "Blanco, negro y gris, con cola larga y pico fino; en invierno el negro se reduce a un babero.",
+      "Europa, Asia y partes de África; riberas, cultivos, caminos y núcleos urbanos.",
+      "Es insectívora, corre por el suelo moviendo la cola y anida en huecos de muros, puentes y tejados.",
+      "La lavandera cascadeña tiene partes amarillas y la boyera es amarilla con el dorso verde.",
+      "Es un migrador parcial: muchas aves del norte pasan el invierno en la Península."
+    ]
+  },
+  {
+    "id": "anas-crecca",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/anas-crecca-1.webp",
+      "img/anas-crecca-2.webp",
+      "img/anas-crecca-3.webp"
+    ],
+    "nombre": "Anas crecca",
+    "alternativas": [
+      "Cerceta común",
+      "Cerceta",
+      "Cerceta europea"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Anseriformes",
+    "cientifico": "Anas crecca",
+    "pistas": [
+      "Pato pequeño; el macho tiene la cabeza castaña y una franja verde brillante en el ojo.",
+      "Filtra el agua con el pico en lagunas y marismas y forma bandos numerosos en invierno."
+    ],
+    "info": [
+      "Ave anseriforme de la familia Anatidae.",
+      "El macho tiene cabeza castaña, antifaz verde, cuerpo gris y una franja blanca; la hembra es parda.",
+      "Europa, Asia y Norteamérica; lagunas, marismas, embalses y ríos lentos.",
+      "Se alimenta filtrando agua y fango; es migradora y forma grandes bandos invernales.",
+      "El ánade real es mucho mayor; la cerceta pardilla es más clara y sin franja verde.",
+      "Es el pato más pequeño de Europa y una especie cinegética muy apreciada."
+    ]
+  },
+  {
+    "id": "fulica-atra",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/fulica-atra-1.webp",
+      "img/fulica-atra-2.webp"
+    ],
+    "nombre": "Fulica atra",
+    "alternativas": [
+      "Focha común",
+      "Focha",
+      "Focha negra"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Gruiformes",
+    "cientifico": "Fulica atra",
+    "pistas": [
+      "Ave acuática de plumaje oscuro con un escudete frontal blanco que llega hasta el pico.",
+      "Bucea para comer plantas y es muy agresiva defendiendo su territorio."
+    ],
+    "info": [
+      "Ave gruiforme de la familia Rallidae.",
+      "Es negra, con pico y escudete frontal blancos y dedos lobulados.",
+      "Europa, Asia, África y Australia; lagunas y embalses con vegetación.",
+      "Bucea y pasta plantas acuáticas; es territorial y muy agresiva durante la cría.",
+      "La gallineta común tiene el pico rojo con punta amarilla y una línea blanca en el flanco.",
+      "Sus dedos con lóbulos, y no membranas, son una adaptación a la natación."
+    ]
+  },
+  {
+    "id": "sturnus-unicolor",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/sturnus-unicolor-1.webp",
+      "img/sturnus-unicolor-2.webp"
+    ],
+    "nombre": "Sturnus unicolor",
+    "alternativas": [
+      "Estornino negro",
+      "Estornino",
+      "Estornino mediterráneo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Sturnus unicolor",
+    "pistas": [
+      "Pájaro de plumaje oscuro con brillo metálico y pico amarillo, sin motas.",
+      "Forma bandos ruidosos e imita sonidos y cantos de otras aves."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Sturnidae.",
+      "Negro con reflejos, pico amarillo y patas rosadas; sin el moteado del estornino pinto.",
+      "Península Ibérica, Baleares, Sicilia, Cerdeña y norte de África; campos, pueblos y ciudades.",
+      "Es omnívora y muy gregaria; imita sonidos y canta en grupo.",
+      "El estornino pinto tiene moteado claro en invierno y es más común en el resto de Europa.",
+      "Es casi endémico del Mediterráneo occidental y muy abundante en España."
+    ]
+  },
+  {
+    "id": "coloeus-monedula",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/coloeus-monedula-1.webp",
+      "img/coloeus-monedula-2.webp",
+      "img/coloeus-monedula-3.webp"
+    ],
+    "nombre": "Coloeus monedula",
+    "alternativas": [
+      "Grajilla",
+      "Corvus monedula",
+      "Grajilla común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Coloeus monedula",
+    "pistas": [
+      "Ave negra con la nuca gris y los ojos claros.",
+      "Nidifica en huecos de acantilados, edificios y árboles viejos, a menudo en colonias."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae; hoy se clasifica en el género Coloeus.",
+      "Es negra con la nuca y las mejillas grises, ojos claros y pico corto y robusto.",
+      "Europa, norte de África y Asia occidental; acantilados, edificios, campos y parques.",
+      "Es gregaria y muy inteligente; come insectos, semillas, frutos y desperdicios.",
+      "La corneja es mayor y toda negra; el grajo es más grande y de pico más grueso.",
+      "Antes se llamaba Corvus monedula; los estudios genéticos la separaron en su propio género."
+    ]
+  },
+  {
+    "id": "curruca-melanocephala",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/curruca-melanocephala-1.webp",
+      "img/curruca-melanocephala-2.webp",
+      "img/curruca-melanocephala-3.webp"
+    ],
+    "nombre": "Curruca melanocephala",
+    "alternativas": [
+      "Curruca cabecinegra",
+      "Sylvia melanocephala",
+      "Curruca de cabeza negra"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Curruca melanocephala",
+    "pistas": [
+      "Pájaro gris con el capirote negro y la garganta blanca; el ojo es rojizo.",
+      "Canta un gorjeo áspero desde lo alto de los matorrales mediterráneos."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Sylviidae; antes se llamaba Sylvia melanocephala.",
+      "El macho tiene capirote negro, garganta blanca, dorso gris y ojos rojizos; la hembra es más parda.",
+      "Cuenca mediterránea; matorrales, garrigas, olivares y jardines.",
+      "Es insectívora, caza entre las ramas y suele mostrarse confiada.",
+      "Otras currucas no tienen capirote negro o llevan bigotera; esta lo tiene muy marcado.",
+      "Antes se incluía en el género Sylvia, hoy dividido en varios géneros."
+    ]
+  },
+  {
+    "id": "otis-tarda",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/otis-tarda-1.webp",
+      "img/otis-tarda-2.webp",
+      "img/otis-tarda-3.webp"
+    ],
+    "nombre": "Otis tarda",
+    "alternativas": [
+      "Avutarda",
+      "Avutarda común",
+      "Avutarda euroasiática"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Otidiformes",
+    "cientifico": "Otis tarda",
+    "pistas": [
+      "Ave esteparia muy grande, parda y barrada; los machos lucen bigotes blancos en primavera.",
+      "Camina por los sembrados y vuela con las alas muy anchas y el cuello estirado."
+    ],
+    "info": [
+      "Ave otidiforme de la familia Otididae.",
+      "El macho pesa 10-16 kg, tiene bigotes y cuello gris; la hembra es mucho menor; dorso pardo barrado.",
+      "Estepas y cultivos cerealistas de la Península Ibérica, Europa oriental y Asia.",
+      "Es omnívora; los machos se exhiben en leks y la hembra cría sola, en el suelo.",
+      "El sisón es mucho menor; la grulla tiene plumas negras en la cola y vuela en bandos.",
+      "Es una de las aves voladoras más pesadas del mundo; en España está protegida y en declive."
+    ]
+  }
+]

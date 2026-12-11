@@ -1,0 +1,101 @@
+[
+  {
+    "id": "pelophylax-perezi",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/pelophylax-perezi-1.webp",
+      "img/pelophylax-perezi-2.webp",
+      "img/pelophylax-perezi-3.webp"
+    ],
+    "nombre": "Pelophylax perezi",
+    "alternativas": [
+      "Rana verde ibérica",
+      "Rana común ibérica",
+      "Rana perezi",
+      "Rana de Pérez"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Pelophylax perezi",
+    "pistas": [
+      "Anfibio de color esmeralda con manchas oscuras y pliegues a lo largo del dorso; los machos hinchan sacos vocales.",
+      "Casi nunca se aleja del agua: vive en acequias, charcas y balsas de riego."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Ranidae; antes se llamaba Rana perezi.",
+      "Verde con manchas negras y pliegues dorsolaterales, hocico puntiagudo y patas traseras palmeadas.",
+      "Endémica de la Península Ibérica y del sur de Francia; charcas, ríos lentos, acequias y embalses.",
+      "Muy acuática y activa casi todo el año en el sur; los renacuajos pueden alcanzar gran tamaño.",
+      "Las ranas verdes centroeuropeas (P. ridibundus y sus híbridos) se introdujeron y son difíciles de distinguir.",
+      "Es la rana más común de España y está ligada a los paisajes agrarios y a las acequias de riego."
+    ]
+  },
+  {
+    "id": "pleurodeles-waltl",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/pleurodeles-waltl-1.webp",
+      "img/pleurodeles-waltl-2.webp"
+    ],
+    "nombre": "Pleurodeles waltl",
+    "alternativas": [
+      "Gallipato",
+      "Gallipato ibérico",
+      "Pleurodeles"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Urodela",
+    "cientifico": "Pleurodeles waltl",
+    "pistas": [
+      "Anfibio robusto y aplanado, de cola comprimida y con tubérculos que parecen costillas.",
+      "Vive en charcas y acequias del sur peninsular y de Marruecos; es el urodelo mayor de Iberia."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae (tritones y salamandras).",
+      "Cuerpo robusto y aplanado, pardo oliváceo con manchas, cola comprimida y tubérculos costales.",
+      "Sur de la Península Ibérica, Portugal y noroeste de Marruecos; charcas, acequias y balsas.",
+      "Es acuático; se reproduce en invierno y primavera y las larvas tienen branquias externas.",
+      "Los tritones son más esbeltos y llevan cresta nupcial; este es mayor y de cuerpo aplanado.",
+      "Sus costillas sobresalen de la piel como defensa; está protegido y pierde hábitat por la agricultura."
+    ]
+  },
+  {
+    "id": "rana-temporaria",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/rana-temporaria-1.webp",
+      "img/rana-temporaria-2.webp",
+      "img/rana-temporaria-3.webp"
+    ],
+    "nombre": "Rana temporaria",
+    "alternativas": [
+      "Rana bermeja",
+      "Rana común europea",
+      "Rana parda"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Anura",
+    "cientifico": "Rana temporaria",
+    "pistas": [
+      "Anfibio rechoncho de tonos ocres, con una mancha oscura detrás del ojo y el hocico romo.",
+      "Cría muy pronto, en charcas que se forman con el deshielo."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Ranidae.",
+      "Cuerpo robusto, pardo o rojizo con manchas oscuras, mancha oscura tras el ojo y hocico romo.",
+      "Europa, desde el norte de la Península hasta Escandinavia; bosques, prados y turberas.",
+      "Se reproduce al final del invierno con puestas en masas gelatinosas; los renacuajos metamorfosean en verano.",
+      "Las ranas verdes son más acuáticas y de color verde; esta es más terrestre y de hocico romo.",
+      "Es la rana más abundante del norte de Europa; en España se limita al Pirineo y la cornisa cantábrica."
+    ]
+  }
+]

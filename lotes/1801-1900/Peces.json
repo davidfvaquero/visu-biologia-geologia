@@ -1,0 +1,196 @@
+[
+  {
+    "id": "scomber-scombrus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/scomber-scombrus-1.webp",
+      "img/scomber-scombrus-2.webp"
+    ],
+    "nombre": "Scomber scombrus",
+    "alternativas": [
+      "Caballa",
+      "Caballa del Atlántico",
+      "Verderol"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scombriformes",
+    "cientifico": "Scomber scombrus",
+    "pistas": [
+      "Pez azul y plateado con rayas onduladas en el dorso y aletas pequeñas detrás de la dorsal.",
+      "Nada en bancos enormes y hace migraciones; es una de las capturas más comunes del Cantábrico."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Scombridae, orden Scombriformes.",
+      "Cuerpo fusiforme, dorso azul verdoso con 15-20 rayas onduladas y vientre plateado; dos dorsales separadas y pínulas.",
+      "Atlántico norte y Mediterráneo; pelágico y costero, sobre todo entre la superficie y unos 200 m.",
+      "Forma grandes cardúmenes, come plancton y peces pequeños y desova en primavera y verano.",
+      "La caballa del sur (S. colias) tiene manchas en el vientre y no tiene vejiga natatoria; el atún es mucho mayor.",
+      "Es una de las pesquerías más importantes de Europa y una fuente notable de omega-3."
+    ]
+  },
+  {
+    "id": "mullus-surmuletus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/mullus-surmuletus-1.webp",
+      "img/mullus-surmuletus-2.webp"
+    ],
+    "nombre": "Mullus surmuletus",
+    "alternativas": [
+      "Salmonete de roca",
+      "Salmonete",
+      "Salmonete de piedra"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Perciformes",
+    "cientifico": "Mullus surmuletus",
+    "pistas": [
+      "Pez rojizo con dos barbillones largos bajo la barbilla con los que remueve la arena.",
+      "Vive sobre fondos arenosos y rocosos del Atlántico y del Mediterráneo y aguanta bastante profundidad."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Mullidae, orden Perciformes.",
+      "Cuerpo alargado y rojizo con rayas amarillas y azules, cabeza muy empinada y dos barbillones bajo la mandíbula.",
+      "Atlántico oriental, desde las islas Británicas hasta Senegal, y Mediterráneo; fondos arenosos y rocosos de 5 a 400 m.",
+      "Los barbillones detectan presas enterradas; se alimenta de invertebrados y de peces pequeños.",
+      "El salmonete de fango (M. barbatus) es más pálido, con bandas y barbillones más cortos.",
+      "Es apreciado en la cocina mediterránea y se pesca con arrastre y con artes de enmalle."
+    ]
+  },
+  {
+    "id": "salmo-trutta",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/salmo-trutta-1.webp",
+      "img/salmo-trutta-2.webp",
+      "img/salmo-trutta-3.webp"
+    ],
+    "nombre": "Salmo trutta",
+    "alternativas": [
+      "Trucha común",
+      "Trucha",
+      "Reo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Salmoniformes",
+    "cientifico": "Salmo trutta",
+    "pistas": [
+      "Pez de agua fría con puntos negros y rojos, cuerpo alargado y una pequeña aleta entre la dorsal y la cola.",
+      "Remonta los ríos para desovar en la grava; en el norte hay poblaciones que bajan al mar y vuelven."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Salmonidae, orden Salmoniformes.",
+      "Cuerpo alargado con puntos negros y rojos y una pequeña aleta adiposa entre la dorsal y la caudal.",
+      "Ríos fríos y oxigenados, lagos y embalses de Europa; también en el norte de África y en Asia.",
+      "Desova en otoño e invierno enterrando los huevos en la grava; hay poblaciones migradoras que bajan al mar.",
+      "La trucha arcoíris tiene una banda rosada lateral; el salmón atlántico es más robusto y con menos puntos.",
+      "Indicador de aguas limpias; en muchas zonas está en regresión por la contaminación y las presas."
+    ]
+  },
+  {
+    "id": "anguilla-anguilla",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/anguilla-anguilla-1.webp",
+      "img/anguilla-anguilla-2.webp"
+    ],
+    "nombre": "Anguilla anguilla",
+    "alternativas": [
+      "Anguila",
+      "Anguila europea",
+      "Anguila común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Anguilliformes",
+    "cientifico": "Anguilla anguilla",
+    "pistas": [
+      "Cuerpo serpentiforme y sin aletas pélvicas, con una aleta continua que rodea la cola.",
+      "Nace en el mar, sube por los ríos y vuelve a su lugar de origen para reproducirse."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Anguillidae, orden Anguilliformes.",
+      "Cuerpo alargado y cilíndrico, piel mucosa con escamas diminutas y aletas dorsal, anal y caudal continuas.",
+      "Ríos, lagunas y marismas de Europa y del norte de África; se reproduce en el mar de los Sargazos.",
+      "Es catádroma: las larvas llegan a las costas y remontan los ríos, y puede vivir décadas.",
+      "El congrio es marino, mayor y con la dorsal más atrasada; las culebras de agua no tienen aletas.",
+      "Está en peligro crítico según la UICN y su ciclo y sus migraciones aún no se conocen del todo."
+    ]
+  },
+  {
+    "id": "chelidonichthys-lucerna",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/chelidonichthys-lucerna-1.webp",
+      "img/chelidonichthys-lucerna-2.webp",
+      "img/chelidonichthys-lucerna-3.webp"
+    ],
+    "nombre": "Chelidonichthys lucerna",
+    "alternativas": [
+      "Rubio",
+      "Rubio de mar",
+      "Golondrina de mar"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scorpaeniformes",
+    "cientifico": "Chelidonichthys lucerna",
+    "pistas": [
+      "Pez de fondo con la cabeza acorazada y aletas pectorales enormes de color azul.",
+      "Camina sobre la arena apoyado en unos radios que parecen patas."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Triglidae, orden Scorpaeniformes.",
+      "Cabeza grande y acorazada, cuerpo rojizo y pectorales muy grandes con radios libres que parecen patas.",
+      "Atlántico oriental, desde Noruega hasta Marruecos, y Mediterráneo; fondos arenosos y fangosos de 20 a 300 m.",
+      "Se desplaza por el fondo con los radios de sus pectorales, detecta presas con ellos y emite sonidos.",
+      "Otros rubios del género Trigla tienen menos radios libres y la cabeza de otra forma; el escórpano es más oscuro.",
+      "Su nombre alude a los gruñidos que emite; es apreciado en la cocina del Cantábrico."
+    ]
+  },
+  {
+    "id": "diplodus-vulgaris",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/diplodus-vulgaris-1.webp",
+      "img/diplodus-vulgaris-2.webp"
+    ],
+    "nombre": "Diplodus vulgaris",
+    "alternativas": [
+      "Mojarra",
+      "Mojarra común",
+      "Mojarra de piedra"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Perciformes",
+    "cientifico": "Diplodus vulgaris",
+    "pistas": [
+      "Pez de cuerpo alto y plateado con dos franjas negras: una en la nuca y otra junto a la cola.",
+      "Habita fondos rocosos y praderas marinas y abunda en el litoral mediterráneo."
+    ],
+    "info": [
+      "Pez actinopterigio de la familia Sparidae, orden Perciformes.",
+      "Cuerpo alto y comprimido, gris plateado, con dos bandas negras verticales y aleta caudal ahorquillada.",
+      "Atlántico oriental desde el golfo de Vizcaya y Mediterráneo; fondos rocosos y praderas hasta unos 160 m.",
+      "Es omnívora y territorial, y cambia de sexo a lo largo de su vida (hermafrodita protándrica).",
+      "El sargo común (D. sargus) no tiene las bandas negras y lleva una mancha oscura en el pedúnculo.",
+      "Es muy apreciada por los pescadores deportivos y abunda en las reservas marinas."
+    ]
+  }
+]

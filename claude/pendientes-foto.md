@@ -745,3 +745,17 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **Grupos agotados en la lista**: las filas B y C de Minerales, Rocas, Fósiles, Estructuras y Espacio ya están
   publicadas (por id o sinónimo) o no tienen foto limpia; el detalle de lo descartado está en
   `claude/visu-total-muestras-1701-1800.md`.
+
+## Lote 19 · Vertebrados (t_2b73dabd, deepseek) — 2026-12-11
+- **Siguen pendientes, sin foto limpia**: `sprattus-sprattus`, `lepidorhombus-boscii` y `argentina-silus`
+  (Peces): en iNaturalist solo hay tres observaciones de cada una y todas son ejemplares muertos en mano,
+  sobre un ancla, sobre hielo o en bandeja; `pollachius-virens` (Peces): cadáveres sobre cubierta y una foto
+  de banco sin detalle; `apus-niansae` (Aves): sin observaciones con licencia válida (la única foto de Commons
+  es un punto en el cielo); `sorex-coronatus` (Mamíferos): los cuatro ejemplares con licencia están muertos
+  sobre asfalto, arena o papel de cocina.
+- **No entran, sin añadirse a pendientes**: `esox-lucius` (Peces; una sola foto con el pez a medias),
+  `meles-meles` en cámara trampa (se resolvió con foto de Commons), varias fotos de estornino y de curruca con
+  marca de agua, y una urraca y una grajilla posadas en paneles u objetos artificiales.
+- **Grupos agotados en la lista**: las filas B/C libres de Peces, Anfibios, Reptiles, Aves y Mamíferos son
+  sinónimos ya publicados con su nombre actual o especies no ibéricas; el detalle está en
+  `claude/visu-total-muestras-1801-1900.md`.

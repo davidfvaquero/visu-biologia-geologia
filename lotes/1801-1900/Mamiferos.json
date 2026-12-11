@@ -1,0 +1,98 @@
+[
+  {
+    "id": "meles-meles",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/meles-meles-1.webp",
+      "img/meles-meles-2.webp"
+    ],
+    "nombre": "Meles meles",
+    "alternativas": [
+      "Tejón",
+      "Tejón europeo",
+      "Tasugo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Meles meles",
+    "pistas": [
+      "Mamífero bajo y robusto, con la cara rayada en blanco y negro y uñas largas.",
+      "Vive en madrigueras excavadas y sale de noche a buscar frutos, gusanos e insectos."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Mustelidae.",
+      "Cuerpo bajo y alargado, pelaje gris y cara con franjas blancas y negras; uñas largas y fuertes.",
+      "Europa y Asia occidental; bosques, dehesas, setos y cultivos.",
+      "Es nocturno y omnívoro; vive en tejoneras con varias bocas y cría una vez al año.",
+      "El mapache tiene antifaz oscuro y cola anillada; la mofeta no vive en España.",
+      "En España no está amenazado, pero sufre atropellos y persecución en algunos cotos."
+    ]
+  },
+  {
+    "id": "lepus-granatensis",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/lepus-granatensis-1.webp",
+      "img/lepus-granatensis-2.webp"
+    ],
+    "nombre": "Lepus granatensis",
+    "alternativas": [
+      "Liebre ibérica",
+      "Liebre",
+      "Liebre de Granada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Lagomorpha",
+    "cientifico": "Lepus granatensis",
+    "pistas": [
+      "Mamífero de orejas muy largas con las puntas negras y patas traseras potentes.",
+      "No excava madrigueras: vive al raso y escapa corriendo a gran velocidad."
+    ],
+    "info": [
+      "Mamífero lagomorfo de la familia Leporidae.",
+      "Orejas largas con punta negra, patas traseras grandes y pelaje pardo, sin cola blanca llamativa.",
+      "Endémica de la Península Ibérica; campos, dehesas, matorral y zonas abiertas.",
+      "Es herbívora y crepuscular; no cava madriguera y huye a la carrera.",
+      "El conejo tiene orejas más cortas, cola blanca y vive en madrigueras.",
+      "Es una de las liebres más rápidas; su población varía mucho con la sequía y la agricultura."
+    ]
+  },
+  {
+    "id": "herpestes-ichneumon",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/herpestes-ichneumon-1.webp",
+      "img/herpestes-ichneumon-2.webp"
+    ],
+    "nombre": "Herpestes ichneumon",
+    "alternativas": [
+      "Meloncillo",
+      "Mangosta egipcia",
+      "Mangosta"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Carnivora",
+    "cientifico": "Herpestes ichneumon",
+    "pistas": [
+      "Mamífero alargado y de patas cortas, gris, con la cola anillada y el hocico puntiagudo.",
+      "Caza de día en matorrales y dehesas y se le ve cruzar caminos a la carrera."
+    ],
+    "info": [
+      "Mamífero carnívoro de la familia Herpestidae.",
+      "Cuerpo alargado, patas cortas, pelaje gris con anillos claros en la cola y hocico puntiagudo.",
+      "Suroeste de la Península Ibérica y África; matorral, dehesa y riberas.",
+      "Es diurno; come conejos, reptiles, insectos y frutos y vive en pequeños grupos familiares.",
+      "La gineta es nocturna, con manchas y cola anillada; el meloncillo es diurno y de color uniforme.",
+      "Llegó a Iberia en época histórica, probablemente introducido; hoy está protegido."
+    ]
+  }
+]
