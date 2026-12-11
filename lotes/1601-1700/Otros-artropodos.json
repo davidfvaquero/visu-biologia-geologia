@@ -1,0 +1,54 @@
+[
+  {
+    "id": "balanus-sp",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/balanus-sp-1.webp", "img/balanus-sp-2.webp"],
+    "nombre": "Balanus sp.",
+    "alternativas": ["Balanus", "Bellota de mar"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Crustacea",
+    "orden": "Balanidae",
+    "cientifico": "Balanus",
+    "pistas": [
+      "Cono calcáreo pegado a las rocas del mar, con placas que se abren para filtrar.",
+      "Es un crustáceo, no un molusco: filtra el agua con patas plumosas."
+    ],
+    "info": [
+      "Crustáceo cirrípedo de la familia Balanidae.",
+      "Concha cónica de placas calcáreas con opérculo; vive fijo a rocas y conchas.",
+      "Costas rocosas y marinas de todo el mundo.",
+      "Filtra el agua con las patas plumosas; es hermafrodita y tiene larvas nadadoras.",
+      "Balanus perforatus y Balanus balanus son especies concretas; se escribe Balanus sp. cuando no se determina.",
+      "Los cirrípedos son crustáceos, no moluscos."
+    ]
+  },
+  {
+    "id": "frontinellina-frutetorum",
+    "tipo": "animal",
+    "categoria": "Otros artrópodos",
+    "imagenes": ["img/frontinellina-frutetorum-1.webp", "img/frontinellina-frutetorum-2.webp"],
+    "nombre": "Frontinellina frutetorum",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": ["Galicia"],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Linyphiidae",
+    "cientifico": "Frontinellina frutetorum",
+    "pistas": [
+      "Araña de patas largas que teje una sábana de seda entre la hierba.",
+      "Su abdomen oscuro lleva un dibujo claro; espera boca abajo a que caiga una presa."
+    ],
+    "info": [
+      "Araña de la familia Linyphiidae.",
+      "Cuerpo de 4 a 6 mm; abdomen con dibujo oscuro y patas largas y finas.",
+      "Herbazales, setos y bordes de bosque de Europa.",
+      "Caza insectos que caen en su tela de sábana; el macho tiene pedipalpos grandes.",
+      "Otras arañas de sábana son menores; el dibujo del abdomen la distingue.",
+      "Sus telas son sábanas de seda planas, sin gotas."
+    ]
+  }
+]

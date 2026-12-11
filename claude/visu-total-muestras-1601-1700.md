@@ -43,3 +43,33 @@ Ninguna fila B libre quedaba en los dos grupos: en Plantas, las 85 filas B estab
 - `crocidura-leucodon` · Mamíferos · Crocidura leucodon · prioridad C · 2 fotos · iNaturalist (CC BY) y Commons (dominio público).
 - Todas con ficha de 6 líneas, 2 pistas y crédito individual por foto en `creditos.json`. `python3 herramientas/validar_lote.py 1601-1700` sin fallos en estas 7 muestras.
 - No se añaden más por falta de fotos limpias y por agotamiento de las filas libres de estos grupos (detalle en `claude/pendientes-foto.md`, apartado 13).
+
+## Lote 17, invertebrados (t_2e16e1b3, deepseek) — 2026-12-11
+
+| Muestra | Tipo | Grupo | Prioridad | Fotos | Fuente |
+|---|---|---|---|---|---|
+| orthosia-munda | animal | Insectos | C | 2 | Ben Sale from UK (CC BY 2.0); Rainer Breitling (CC BY 4.0) |
+| graphoderus-cinereus | animal | Insectos | C | 2 | Thomas Gyselinck (CC BY 4.0); Viktor Strenada (CC BY 4.0) |
+| hydroporus-palustris | animal | Insectos | C | 2 | Dmitry Trutsko (CC BY 4.0); Dmitry Trutsko (CC BY 4.0) |
+| hydroporus-memnonius | animal | Insectos | C | 2 | Kim P.-Schmidt (CC BY 4.0); Kim P.-Schmidt (CC BY 4.0) |
+| hyphydrus-ovatus | animal | Insectos | C | 2 | Victor Heng (CC BY 4.0); Sean Hartnett (CC BY 4.0) |
+| ptilodon-capucina | animal | Insectos | C | 2 | Ben Sale from UK (CC BY 2.0); Nigel Voaden (CC BY 4.0) |
+| anatis-ocellata | animal | Insectos | C | 2 | Gino Brignoli (CC BY 4.0); Gergely Nigg (CC BY 4.0) |
+| lacanobia-oleracea | animal | Insectos | C | 2 | Ben Sale from UK (CC BY 2.0); Ben Sale from UK (CC BY 2.0) |
+| tapinoma-erraticum | animal | Insectos | C | 2 | Konstantin Grebennikov (CC BY 4.0); Luksi_457 (CC0) |
+| nido-de-vespa-velutina | animal | Insectos | B | 2 | Tsaag Valren (CC BY-SA 4.0); Tsaag Valren (CC BY-SA 4.0) |
+| balanus-sp | animal | Otros artrópodos | B | 2 | Saryu Mae 前 朝琉 (CC BY 4.0); Charla (CC BY 4.0) |
+| frontinellina-frutetorum | animal | Otros artrópodos | C | 2 | liesvanrompaey (CC BY 2.0); liesvanrompaey (CC BY 2.0) |
+| xenostrobus-pulex | animal | Moluscos | C | 2 | Avenue (CC BY-SA 3.0); Rod Lowther (CC BY 4.0) |
+| zygochlamys-delicatula | animal | Moluscos | C | 2 | Javier (CC BY 4.0); Javier (CC BY 4.0) |
+| branchiostoma-lanceolatum | animal | Otros invertebrados | B | 2 | Michal Maňas (CC BY 4.0); przese (CC BY 4.0) |
+| luidia-sarsi | animal | Otros invertebrados | C | 2 | Bernard Picton (CC BY 4.0); Vsevolod Rudyi (CC BY 4.0) |
+| stichastrella-rosea | animal | Otros invertebrados | C | 2 | Bernard Picton (CC BY 4.0); Bernard Picton (CC BY 4.0) |
+| eudendrium-ramosum | animal | Otros invertebrados | C | 1 | Parent Géry (Public domain) |
+
+- Los 10 insectos y los 2 artrópodos salen de las filas B/C libres de la lista (Galicia), comprobando sinónimos contra `deck.js` y `lotes/*/*.json`: `Graphoderus cinereus` (fila «graphephorus-cinereus»), `Ptilodon capucina` (fila «glaea-capucina», antiguos nombres como alternativas), `Anatis ocellata` (fila «anatisin-18-punctata») y `Frontinellina frutetorum` (fila «frontinellina-frivaldszkyi»).
+- En otros invertebrados, `Eudendrium ramosum` corresponde a la fila «achyra-ramosum» (hidrozoo). `Luidia sarsi` y `Stichastrella rosea` figuran como «Otros artrópodos» en la lista pero son equinodermos y se recolocan, como ya se hizo con otros.
+- **No entran** por falta de foto limpia y segura: `chaetopterus-variopedatus` (sigue en `lotes/pendientes-foto/`; las dos fotos de iNaturalist llevan marca de agua), `macropodia-tenuirostris`, `inachus-leptochirus`, `munida-tenella` y `clibanarius-misanthropus` (solo láminas o fotos sin sujeto claro), `turritopsis-nutricula` y `hydroides-norvegicus` (solo grabados antiguos), `crenella-decussata` y `mytilaster-minimus` (cajas de museo con etiquetas) y `perumytilus-purpureus` (sin fotos con licencia).
+- `haliotis-lamellosa` se **retira de pendientes**: es sinónimo de `Haliotis tuberculata`, ya publicada en `deck.js` con ese id; no se duplica la especie.
+- Fotos: iNaturalist (CC0/CC BY 4.0) y Commons (CC BY 2.0/3.0/4.0, CC BY-SA 4.0 y dominio público), 700-800 px de lado mayor y ≤90 KB, fondo natural conservado en los seres vivos. Se revisaron en hojas de contacto y a tamaño final. Las fotos de `xenostrobus-pulex` y `zygochlamys-delicatula` se guardan como `-3`/`-4` porque los nombres `-1`/`-2` ya figuran en el `creditos.json` publicado (sin foto asociada) y no se deben pisar. Ninguna pasó a `img/dudosas/`.
+- `python3 herramientas/validar_lote.py 1601-1700`: sin fallos en estas 18 muestras (los avisos del lote son de otros grupos en curso).

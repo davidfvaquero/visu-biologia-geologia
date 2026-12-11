@@ -1229,6 +1229,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Asterionella_formosa_(4675307534).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Asterionella_formosa_(4675307534).jpg"
   },
+  "asteroideos-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Promopalaeaster_fossil_starfish_(hexaradial_variant)_(Richmondian_Stage,_Upper_Ordovician;_Caesar_Creek_Lake%27s_emergency_spillway,_northeastern_Warren_County,_southwestern_Ohio,_USA)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Promopalaeaster_fossil_starfish_(hexaradial_variant)_(Richmondian_Stage,_Upper_Ordovician;_Caesar_Creek_Lake%27s_emergency_spillway,_northeastern_Warren_County,_southwestern_Ohio,_USA)_1.jpg"
+  },
   "astrocito-1": {
     "autor": "Yann Bernardinelli",
     "licencia": "CC BY-SA 3.0",
@@ -2567,12 +2573,6 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/243572411",
     "url": "https://www.inaturalist.org/observations/243572411"
-  },
-  "cataclasita-1": {
-    "autor": "euphro",
-    "licencia": "CC BY-SA 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Sally_Cove_cataclasite_gneiss.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Sally_Cove_cataclasite_gneiss.jpg"
   },
   "cecropis-abadia-1": {
     "autor": "Dwergenpaartje",
@@ -4058,6 +4058,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cuarzo_e_turmalina.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cuarzo_e_turmalina.jpg"
   },
+  "cuello-volcanico-2": {
+    "autor": "Shadychiri",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fischer%27s_Tower,_a_Volcanic_Plug_near_the_entrance_to_the_hells_gate.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fischer%27s_Tower,_a_Volcanic_Plug_near_the_entrance_to_the_hells_gate.jpg"
+  },
   "cumulo-1": {
     "autor": "ESA/Hubble & NASA",
     "licencia": "CC BY 4.0",
@@ -5271,6 +5277,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg"
+  },
+  "estratificacion-gradada-1": {
+    "autor": "Rygel, M.C.",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Currabubula_057_gradedBed.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Currabubula_057_gradedBed.jpg"
+  },
+  "estratificacion-gradada-2": {
+    "autor": "Osumi Akari",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Graded_bedding_in_Osarubatake-no-Ookirigishi.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Graded_bedding_in_Osarubatake-no-Ookirigishi.jpg"
   },
   "estromatolitos-1": {
     "autor": "Rubén (laboratorio)",
@@ -6956,6 +6974,18 @@
     "enlace": "https://www.inaturalist.org/photos/725045101",
     "url": "https://www.inaturalist.org/photos/725045101",
     "titulo_origen": null
+  },
+  "icnitas-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Caririchnium_leonardii_(dinosaur_track)_(Dakota_Sandstone,_Lower_Cretaceous;_Dinosaur_Ridge,_Colorado,_USA)_17.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Caririchnium_leonardii_(dinosaur_track)_(Dakota_Sandstone,_Lower_Cretaceous;_Dinosaur_Ridge,_Colorado,_USA)_17.jpg"
+  },
+  "icnitas-3": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Caririchnium_leonardii_(dinosaur_track)_(Dakota_Sandstone,_Lower_Cretaceous;_Dinosaur_Ridge,_Colorado,_USA)_31.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Caririchnium_leonardii_(dinosaur_track)_(Dakota_Sandstone,_Lower_Cretaceous;_Dinosaur_Ridge,_Colorado,_USA)_31.jpg"
   },
   "ignimbrita-1": {
     "autor": "Raflinoer32",
@@ -13917,6 +13947,18 @@
     "enlace": "https://www.inaturalist.org/photos/391834873",
     "url": "https://www.inaturalist.org/photos/391834873"
   },
+  "xenostrobus-pulex-3": {
+    "autor": "Avenue",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Little_black_mussels_(Xenostrobus_pulex)_at_Muriwai.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Little_black_mussels_(Xenostrobus_pulex)_at_Muriwai.jpg"
+  },
+  "xenostrobus-pulex-4": {
+    "autor": "Rod Lowther",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/observations/53446800",
+    "url": "https://www.inaturalist.org/observations/53446800"
+  },
   "xenostrobus-securis-1": {
     "autor": "Javier",
     "licencia": "CC BY",
@@ -14086,6 +14128,18 @@
     "url": "https://www.inaturalist.org/photos/40663858"
   },
   "zygochlamys-delicatula-2": {
+    "autor": "Javier",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/observations/26216122",
+    "url": "https://www.inaturalist.org/observations/26216122"
+  },
+  "zygochlamys-delicatula-3": {
+    "autor": "Javier",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/observations/26216126",
+    "url": "https://www.inaturalist.org/observations/26216126"
+  },
+  "zygochlamys-delicatula-4": {
     "autor": "Javier",
     "licencia": "CC BY 4.0",
     "enlace": "https://www.inaturalist.org/observations/26216122",
