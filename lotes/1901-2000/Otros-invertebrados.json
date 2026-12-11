@@ -1,0 +1,129 @@
+[
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/branchiostoma-lanceolatum-1.webp"
+    ],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": [
+      "Anfioxo",
+      "Anfioxo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Branchiostomidae",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido, de pocos centímetros, enterrado en arena limpia.",
+      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
+    ],
+    "info": [
+      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
+      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y músculos en forma de V.",
+      "Arenas limpias de la orilla y del submareal del Atlántico noreste y el Mediterráneo.",
+      "Se entierra en la arena con la boca fuera y filtra el agua; nada en tramos cortos.",
+      "Parece un pez, pero no tiene cráneo, mandíbulas ni aletas pares.",
+      "Es clave para estudiar el origen de los vertebrados."
+    ]
+  },
+  {
+    "id": "cotylorhiza-tuberculata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/cotylorhiza-tuberculata-1.webp",
+      "img/cotylorhiza-tuberculata-2.webp",
+      "img/cotylorhiza-tuberculata-3.webp"
+    ],
+    "nombre": "Cotylorhiza tuberculata",
+    "alternativas": [
+      "Medusa huevo frito",
+      "Medusa de huevo frito"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Scyphozoa",
+    "orden": "Rhizostomeae",
+    "cientifico": "Cotylorhiza tuberculata",
+    "pistas": [
+      "Umbrela amarilla con tentáculos cortos morados; recuerda a un plato de desayuno.",
+      "Nada cerca de la orilla en verano y su picadura es leve."
+    ],
+    "info": [
+      "Cnidario escifozoo (Scyphozoa), orden Rhizostomeae.",
+      "Umbrela de hasta 30 cm, amarilla o parda, con tentáculos cortos y morados.",
+      "Mediterráneo, sobre todo en verano y cerca de la costa.",
+      "Nada y se alimenta de plancton; su picadura es leve.",
+      "La medusa común (Aurelia aurita) es transparente y con forma de paraguas.",
+      "Su forma recuerda un huevo frito; los juveniles de peces se refugian entre sus tentáculos."
+    ]
+  },
+  {
+    "id": "serpula-vermicularis",
+    "tipo": "animal",
+    "imagenes": [
+      "img/serpula-vermicularis-1.webp",
+      "img/serpula-vermicularis-2.webp",
+      "img/serpula-vermicularis-3.webp"
+    ],
+    "nombre": "Serpula vermicularis",
+    "alternativas": [
+      "Gusano de tubo",
+      "Gusano plumero"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Sabellida",
+    "cientifico": "Serpula vermicularis",
+    "pistas": [
+      "Estructura blanca y dura con un penacho rojo en forma de abanico.",
+      "Retrae el penacho al instante si nota movimiento."
+    ],
+    "info": [
+      "Anélido poliqueto (Polychaeta), orden Sabellida.",
+      "Tubo calcáreo blanco de hasta 20 cm y un penacho rojo en forma de abanico.",
+      "Fondos duros y conchas del Atlántico y el Mediterráneo.",
+      "Filtra el agua con el penacho, que retrae si se le molesta.",
+      "Otros gusanos de tubo construyen tubos de arena o de materia orgánica, no de calcio.",
+      "Sus tubos se acumulan en conchas y estructuras sumergidas."
+    ]
+  },
+  {
+    "id": "rhizostoma-pulmo",
+    "tipo": "animal",
+    "imagenes": [
+      "img/rhizostoma-pulmo-1.webp",
+      "img/rhizostoma-pulmo-2.webp"
+    ],
+    "nombre": "Rhizostoma pulmo",
+    "alternativas": [
+      "Medusa barril"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Scyphozoa",
+    "orden": "Rhizostomeae",
+    "cientifico": "Rhizostoma pulmo",
+    "pistas": [
+      "Umbrela grande, blanquecina o azulada, con el borde violáceo.",
+      "Aparece en enjambres en verano y su picadura es leve."
+    ],
+    "info": [
+      "Cnidario escifozoo (Scyphozoa), orden Rhizostomeae.",
+      "Umbrela de hasta 60 cm, blanquecina o azulada, con borde violáceo y sin tentáculos largos.",
+      "Atlántico noreste y Mediterráneo; frecuente en verano cerca de la costa.",
+      "Filtra plancton; puede formar enjambres y su picadura es leve.",
+      "La medusa huevo frito es más pequeña, amarilla y con tentáculos cortos morados.",
+      "Es una de las medusas más grandes del Mediterráneo."
+    ]
+  }
+]

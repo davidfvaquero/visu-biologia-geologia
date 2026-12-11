@@ -1,0 +1,189 @@
+[
+  {
+    "id": "plica-gibbosa",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/plica-gibbosa-1.webp"
+    ],
+    "nombre": "Plicatula gibbosa",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Plicatulidae",
+    "cientifico": "Plicatula gibbosa",
+    "pistas": [
+      "Bivalvo triangular y pequeño, con costillas que hacen zigzag en el borde.",
+      "Vive pegado a rocas y conchas por una valva, sin poder moverse."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Plicatulidae.",
+      "Concha triangular de hasta 3 cm, con 5-7 costillas radiales que forman zigzag en el borde.",
+      "Aguas someras del Atlántico occidental, desde Carolina del Norte hasta Brasil.",
+      "Vive cementada por una valva a rocas, corales o conchas, y filtra plancton.",
+      "Se distingue de las ostras por su tamaño pequeño y sus costillas marcadas.",
+      "Las dos valvas encajan tan bien que cuesta separarlas sin romperlas."
+    ]
+  },
+  {
+    "id": "nautilus-pompilius",
+    "tipo": "animal",
+    "imagenes": [
+      "img/nautilus-pompilius-1.webp",
+      "img/nautilus-pompilius-2.webp"
+    ],
+    "nombre": "Nautilus pompilius",
+    "alternativas": [
+      "Nautilo",
+      "Nautilo común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Cephalopoda",
+    "orden": "Nautilida",
+    "cientifico": "Nautilus pompilius",
+    "pistas": [
+      "Concha espiral con cámaras internas y tentáculos sin ventosas.",
+      "Sube y baja de noche cambiando el gas de las cámaras de la concha."
+    ],
+    "info": [
+      "Molusco cefalópodo (Cephalopoda), orden Nautilida.",
+      "Concha espiral de hasta 20 cm con cámaras internas y unos 90 tentáculos sin ventosas.",
+      "Aguas profundas del Indo-Pacífico; se acerca a la superficie de noche.",
+      "Sube o baja cambiando el gas de las cámaras de la concha; es carnívoro y carroñero.",
+      "Es el único cefalópodo actual con concha externa; pulpos y calamares no la tienen.",
+      "Su concha inspiró el submarino de Julio Verne; está amenazado por el comercio de conchas."
+    ]
+  },
+  {
+    "id": "mactra-stultorum",
+    "tipo": "animal",
+    "imagenes": [
+      "img/mactra-stultorum-1.webp",
+      "img/mactra-stultorum-2.webp",
+      "img/mactra-stultorum-3.webp"
+    ],
+    "nombre": "Mactra stultorum",
+    "alternativas": [
+      "Mactra"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Veneroida",
+    "cientifico": "Mactra stultorum",
+    "pistas": [
+      "Concha ovalada y fina, blanca, con la charnela en forma de V.",
+      "Vive enterrada en la arena de la orilla y filtra con dos sifones."
+    ],
+    "info": [
+      "Molusco bivalvo, familia Mactridae.",
+      "Concha ovalada de hasta 5 cm, fina, blanca o crema, con la charnela en forma de V.",
+      "Arenas de la costa atlántica y mediterránea, en la orilla y el submareal.",
+      "Vive enterrada y filtra plancton mediante dos sifones.",
+      "Otras almejas blancas tienen la concha más gruesa o la charnela distinta.",
+      "Es comestible y se recoge con rastros en las playas."
+    ]
+  },
+  {
+    "id": "ruditapes-decussatus",
+    "tipo": "animal",
+    "imagenes": [
+      "img/ruditapes-decussatus-1.webp",
+      "img/ruditapes-decussatus-2.webp",
+      "img/ruditapes-decussatus-3.webp"
+    ],
+    "nombre": "Ruditapes decussatus",
+    "alternativas": [
+      "Almeja fina",
+      "Venerupis decussata",
+      "Almeja"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Veneroida",
+    "cientifico": "Ruditapes decussatus",
+    "pistas": [
+      "Concha alargada con costillas marcadas y manchas pardas; vive enterrada.",
+      "Muy apreciada en la cocina; se cultiva en Galicia y Portugal."
+    ],
+    "info": [
+      "Molusco bivalvo, familia Veneridae. Antes se llamaba Venerupis decussata.",
+      "Concha de hasta 6 cm, ovalada y alargada, con costillas finas y manchas pardas.",
+      "Arenas y fangos de la costa atlántica y mediterránea.",
+      "Vive enterrada a poca profundidad y filtra plancton con dos sifones.",
+      "La almeja japonesa (Ruditapes philippinarum) es más redondeada y con manchas más marcadas.",
+      "Muy apreciada en la cocina; su cultivo es importante en Galicia y Portugal."
+    ]
+  },
+  {
+    "id": "patella-vulgata",
+    "tipo": "animal",
+    "imagenes": [
+      "img/patella-vulgata-1.webp",
+      "img/patella-vulgata-2.webp"
+    ],
+    "nombre": "Patella vulgata",
+    "alternativas": [
+      "Lapa común",
+      "Lapa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Patellogastropoda",
+    "cientifico": "Patella vulgata",
+    "pistas": [
+      "Concha cónica pegada a la roca; al bajar la marea se ve su huella.",
+      "Raspa algas con una lengua áspera y vuelve siempre a su sitio."
+    ],
+    "info": [
+      "Molusco gasterópodo (Gastropoda), familia Patellidae.",
+      "Concha cónica y aplanada de 3-6 cm, gris o parda, con costillas radiales.",
+      "Rocas de la franja intermareal del Atlántico europeo.",
+      "Se pega a la roca y pasta algas raspando con la rádula; vuelve a su «huella» tras cada marea.",
+      "Otras lapas tienen la concha más lisa o más alta; la forma y las costillas las separan.",
+      "Resiste la desecación y el oleaje gracias a su concha y a su pie musculoso."
+    ]
+  },
+  {
+    "id": "helix-pomatia",
+    "tipo": "animal",
+    "imagenes": [
+      "img/helix-pomatia-1.webp",
+      "img/helix-pomatia-2.webp",
+      "img/helix-pomatia-3.webp"
+    ],
+    "nombre": "Helix pomatia",
+    "alternativas": [
+      "Caracol de Borgoña",
+      "Caracol romano",
+      "Caracol de viña"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Stylommatophora",
+    "cientifico": "Helix pomatia",
+    "pistas": [
+      "Concha globosa parda con bandas y cuerpo carnoso; sale tras la lluvia.",
+      "Es hermafrodita y pone los huevos en el suelo."
+    ],
+    "info": [
+      "Molusco gasterópodo terrestre, familia Helicidae.",
+      "Concha globosa de 3-5 cm, parda con bandas, y cuerpo claro y carnoso.",
+      "Centro y sur de Europa: bosques húmedos, setos y jardines.",
+      "Es hermafrodita; pone huevos en el suelo y se entierra para pasar el invierno.",
+      "El caracol común (Cornu aspersum) es más pequeño y con la concha más fina.",
+      "Se consume desde antiguo y su cría se llama helicicultura."
+    ]
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "tapinoma-erraticum",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/tapinoma-erraticum-1.webp",
+      "img/tapinoma-erraticum-2.webp"
+    ],
+    "nombre": "Tapinoma erraticum",
+    "alternativas": [
+      "Tapinoma erraticum"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Tapinoma erraticum",
+    "pistas": [
+      "Hormiga minúscula y nerviosa, negra o parda, que corre en filas por el suelo.",
+      "Sus nidos quedan bajo piedras y tienen varias reinas; entra en casas en verano."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae.",
+      "Muy pequeña (2-3 mm), negra o parda, con obreras de movimiento rápido.",
+      "Prados secos, matorrales y jardines del sur de Europa.",
+      "Colonias con varias reinas; anidan bajo piedras y comen insectos y líquidos azucarados.",
+      "Tapinoma nigerrimum es parecida; se separan por la mandíbula y el olor.",
+      "No es peligrosa, pero puede entrar en las casas en verano."
+    ]
+  },
+  {
+    "id": "hydroporus-memnonius",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/hydroporus-memnonius-1.webp"
+    ],
+    "nombre": "Hydroporus memnonius",
+    "alternativas": [
+      "Hydroporus memnonius"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Hydroporus memnonius",
+    "pistas": [
+      "Pequeño buceador pardo de aguas ácidas y turberas, casi esférico y muy convexo.",
+      "Muy parecido a otros de su género; se separa por la forma del pronoto."
+    ],
+    "info": [
+      "Escarabajo acuático de la familia Dytiscidae.",
+      "De 4 a 4,5 mm, ovalado, pardo oscuro y con punteado fino en los élitros.",
+      "Turberas, charcas ácidas y acequias con musgo del oeste de Europa.",
+      "Larva y adulto cazan invertebrados acuáticos.",
+      "Muy parecido a Hydroporus palustris; se distingue por el pronoto y la genitalia.",
+      "Vive en medios ácidos, cada vez más escasos."
+    ]
+  },
+  {
+    "id": "hyphydrus-ovatus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [
+      "img/hyphydrus-ovatus-1.webp"
+    ],
+    "nombre": "Hyphydrus ovatus",
+    "alternativas": [
+      "Hyphydrus ovatus"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Hyphydrus ovatus",
+    "pistas": [
+      "Escarabajo acuático redondeado como una canica, pardo rojizo y con élitros estriados.",
+      "Se posa en plantas de charcas y lagunas; nada con las patas y vuela de noche."
+    ],
+    "info": [
+      "Escarabajo acuático de la familia Dytiscidae.",
+      "Cuerpo muy convexo y redondeado (4-5 mm), pardo-rojizo con élitros estriados.",
+      "Charcas, lagunas y aguas lentas con vegetación de Europa y Asia.",
+      "Depredador de invertebrados; se posa en plantas acuáticas.",
+      "Su forma casi esférica lo distingue de otros dítiscos pequeños.",
+      "Los adultos vuelan bien y colonizan charcas nuevas."
+    ]
+  },
+  {
+    "id": "forficula-auricularia",
+    "tipo": "animal",
+    "imagenes": [
+      "img/forficula-auricularia-1.webp",
+      "img/forficula-auricularia-2.webp"
+    ],
+    "nombre": "Forficula auricularia",
+    "alternativas": [
+      "Tijereta",
+      "Cortapicos",
+      "Tijerilla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dermaptera",
+    "cientifico": "Forficula auricularia",
+    "pistas": [
+      "Insecto nocturno de cuerpo alargado y pinzas en el extremo del abdomen.",
+      "Se esconde bajo piedras y cortezas; la hembra cuida de sus huevos y crías."
+    ],
+    "info": [
+      "Insecto dermáptero (Dermaptera), familia Forficulidae.",
+      "Cuerpo alargado de 1,2-2 cm, pardo rojizo, con élitros muy cortos y pinzas (cercos) al final del abdomen.",
+      "Muy común en toda Europa: jardines, huertos, bajo piedras y cortezas, y dentro de frutas.",
+      "Omnívora y de actividad nocturna; la hembra cuida los huevos y las primeras crías.",
+      "Sus pinzas sirven para plegar las alas y como defensa; otras especies las tienen más rectas.",
+      "Mito falso que entra en los oídos: es inofensiva y come pulgones y otros insectos pequeños."
+    ]
+  },
+  {
+    "id": "cicada-orni",
+    "tipo": "animal",
+    "imagenes": [
+      "img/cicada-orni-1.webp",
+      "img/cicada-orni-2.webp"
+    ],
+    "nombre": "Cicada orni",
+    "alternativas": [
+      "Cigarra",
+      "Cigarra común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hemiptera",
+    "cientifico": "Cicada orni",
+    "pistas": [
+      "En verano, un zumbido continuo sale de los árboles y delata a este insecto.",
+      "Sus crías pasan años bajo tierra; el adulto tiene alas transparentes con nervios."
+    ],
+    "info": [
+      "Insecto hemíptero (Hemiptera), familia Cicadidae.",
+      "De 2-3 cm, cuerpo robusto con ojos saltones y alas transparentes recorridas por nervios.",
+      "Muy común en el Mediterráneo: pinares, encinares y árboles de pueblos y ciudades.",
+      "Las ninfas viven varios años bajo tierra chupando raíces; el adulto vive pocas semanas en verano.",
+      "Otras cigarras ibéricas son parecidas; esta es la más común y la de canto más potente.",
+      "El canto del macho atrae a las hembras y es uno de los sonidos típicos del verano mediterráneo."
+    ]
+  },
+  {
+    "id": "melolontha-melolontha",
+    "tipo": "animal",
+    "imagenes": [
+      "img/melolontha-melolontha-1.webp",
+      "img/melolontha-melolontha-2.webp",
+      "img/melolontha-melolontha-3.webp"
+    ],
+    "nombre": "Melolontha melolontha",
+    "alternativas": [
+      "Escarabajo sanjuanero",
+      "Sanjuanero",
+      "Melolonta"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Coleoptera",
+    "cientifico": "Melolontha melolontha",
+    "pistas": [
+      "Coleóptero pardo de vuelo ruidoso que aparece en primavera y come hojas.",
+      "Sus larvas blancas viven años bajo el suelo y dañan las raíces de los cultivos."
+    ],
+    "info": [
+      "Insecto coleóptero, familia Scarabaeidae.",
+      "De 2-3 cm, cuerpo ovalado pardo rojizo, élitros con costillas y antenas acabadas en láminas.",
+      "Prados, huertos y bosques de Europa; abunda en primavera en robledales y frutales.",
+      "Los adultos comen hojas; las larvas (gusanos blancos) pasan tres o cuatro años bajo tierra comiendo raíces.",
+      "Melolontha hippocastani es muy parecido y se separa por la forma del abdomen y los élitros.",
+      "Sus larvas dañan cultivos y los adultos son presa de aves y murciélagos."
+    ]
+  },
+  {
+    "id": "aeshna-cyanea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/aeshna-cyanea-1.webp",
+      "img/aeshna-cyanea-2.webp",
+      "img/aeshna-cyanea-3.webp"
+    ],
+    "nombre": "Aeshna cyanea",
+    "alternativas": [
+      "Libélula azul",
+      "Aeshna"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Odonata",
+    "cientifico": "Aeshna cyanea",
+    "pistas": [
+      "Grande y de vuelo rápido; abdomen oscuro con manchas claras; caza sobre la charca.",
+      "Sus crías son acuáticas y capturan renacuajos; el adulto vuela hasta el anochecer."
+    ],
+    "info": [
+      "Insecto odonato (Odonata), familia Aeshnidae.",
+      "Hasta 8 cm de envergadura; tórax verde y abdomen negro con manchas azules en el macho.",
+      "Charcas, lagunas y estanques con vegetación de Europa; también en parques y jardines.",
+      "Caza insectos en vuelo; la hembra pone los huevos en plantas acuáticas o en el barro de la orilla.",
+      "Otras libélulas azules son más pequeñas; esta es grande y sigue volando al atardecer.",
+      "Sus ninfas son acuáticas y depredadoras de renacuajos e insectos."
+    ]
+  },
+  {
+    "id": "musca-domestica",
+    "tipo": "animal",
+    "imagenes": [
+      "img/musca-domestica-1.webp",
+      "img/musca-domestica-3.webp"
+    ],
+    "nombre": "Musca domestica",
+    "alternativas": [
+      "Mosca común",
+      "Mosca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Diptera",
+    "cientifico": "Musca domestica",
+    "pistas": [
+      "De ojos rojos y una sola par de alas; se posa en la comida y en la basura.",
+      "Sus crías son gusanos blancos que crecen en materia orgánica en pocos días."
+    ],
+    "info": [
+      "Insecto díptero (Diptera), familia Muscidae.",
+      "De 6-7 mm, gris con rayas oscuras en el tórax, ojos rojos grandes y un solo par de alas.",
+      "Cosmopolita: vive junto al ser humano en casas, establos y basuras.",
+      "La hembra pone cientos de huevos en materia orgánica; la larva (cresa) se desarrolla en días.",
+      "Otras moscas parecidas se distinguen por el patrón del tórax y las venas del ala.",
+      "Puede transmitir enfermedades porque pasa de la basura a la comida."
+    ]
+  },
+  {
+    "id": "xylocopa-violacea",
+    "tipo": "animal",
+    "imagenes": [
+      "img/xylocopa-violacea-1.webp",
+      "img/xylocopa-violacea-2.webp",
+      "img/xylocopa-violacea-3.webp"
+    ],
+    "nombre": "Xylocopa violacea",
+    "alternativas": [
+      "Abejorro azul",
+      "Abeja carpintera",
+      "Xilocopa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Xylocopa violacea",
+    "pistas": [
+      "Grande, negra y brillante, zumba fuerte entre las flores de los jardines.",
+      "Hace galerías en madera muerta para guardar polen y huevos."
+    ],
+    "info": [
+      "Insecto himenóptero (Hymenoptera), familia Apidae.",
+      "De 2-3 cm, negra con reflejos azul-violáceos, muy peluda y con alas oscuras.",
+      "Sur de Europa y norte de África: jardines, huertos y matorrales con flores.",
+      "Es solitaria: la hembra perfora galerías en madera muerta y guarda allí polen y huevos.",
+      "El abejorro común es más rechoncho y con bandas claras; esta es negra y brillante.",
+      "No es agresiva: su tamaño y su zumbido asustan, pero rara vez pica."
+    ]
+  },
+  {
+    "id": "vespula-vulgaris",
+    "tipo": "animal",
+    "imagenes": [
+      "img/vespula-vulgaris-2.webp",
+      "img/vespula-vulgaris-3.webp"
+    ],
+    "nombre": "Vespula vulgaris",
+    "alternativas": [
+      "Avispa común",
+      "Avispa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Hymenoptera",
+    "cientifico": "Vespula vulgaris",
+    "pistas": [
+      "Cintura estrecha, bandas amarillas y negras, y nido de papel.",
+      "En otoño se acerca a la fruta madura y a los refrescos."
+    ],
+    "info": [
+      "Insecto himenóptero (Hymenoptera), familia Vespidae.",
+      "De 1-1,5 cm, negra y amarilla con bandas y un estrechamiento entre tórax y abdomen.",
+      "Europa y Norteamérica: bosques, jardines y pueblos; anida en huecos y bajo tierra.",
+      "Vive en colonias anuales con reina, obreras y zánganos; come insectos, fruta y azúcar.",
+      "La avispa alemana (Vespula germanica) es muy parecida y tiene puntos negros en la cara.",
+      "Ayuda a controlar plagas, pero pica si se siente atacada."
+    ]
+  }
+]

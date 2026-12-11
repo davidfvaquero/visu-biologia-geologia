@@ -1,0 +1,131 @@
+[
+  {
+    "id": "semibalanus-balanoides",
+    "tipo": "animal",
+    "imagenes": [
+      "img/semibalanus-balanoides-1.webp",
+      "img/semibalanus-balanoides-2.webp",
+      "img/semibalanus-balanoides-3.webp"
+    ],
+    "nombre": "Semibalanus balanoides",
+    "alternativas": [
+      "Bellota de mar",
+      "Balano",
+      "Balanus balanoides"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Cirripedia",
+    "orden": "Balanomorpha",
+    "cientifico": "Semibalanus balanoides",
+    "pistas": [
+      "Conchas cónicas blancas pegadas a las rocas que se ven al bajar la marea.",
+      "Filtra el agua con patas plumosas cuando la marea la cubre."
+    ],
+    "info": [
+      "Crustáceo cirrípedo (Cirripedia), no un molusco.",
+      "Concha cónica de placas blancas de hasta 1,5 cm, pegada a las rocas.",
+      "Costas del Atlántico norte y del mar del Norte, en la franja de las mareas.",
+      "Filtra el agua con las patas plumosas cuando la marea lo cubre; es hermafrodita.",
+      "Chthamalus stellatus es más pequeño y vive más alto en la roca.",
+      "Su larva nadadora (nauplio) es típica del plancton costero."
+    ],
+    "categoria": "Otros artrópodos"
+  },
+  {
+    "id": "segestria-florentina",
+    "tipo": "animal",
+    "imagenes": [
+      "img/segestria-florentina-1.webp",
+      "img/segestria-florentina-2.webp",
+      "img/segestria-florentina-3.webp"
+    ],
+    "nombre": "Segestria florentina",
+    "alternativas": [
+      "Araña de tubo",
+      "Araña florentina"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Segestria florentina",
+    "pistas": [
+      "Acecha en una galería de seda en muros y grietas, con hilos que le avisan.",
+      "Es grande, parda y brillante, con seis ojos agrupados."
+    ],
+    "info": [
+      "Arácnido (Arachnida), orden Araneae, familia Segestriidae.",
+      "De 1,5-2 cm, cuerpo alargado de color pardo oscuro y brillante, con seis ojos agrupados.",
+      "Muros, grietas y cortezas del Mediterráneo y del oeste de Europa.",
+      "Vive en un tubo de seda con hilos-radar y sale a capturar los insectos que los rozan.",
+      "Otras arañas de tubo son más pequeñas; esta destaca por su tamaño y su brillo.",
+      "Su picadura es dolorosa pero no peligrosa para el ser humano."
+    ]
+  },
+  {
+    "id": "daphnia-pulex",
+    "tipo": "animal",
+    "imagenes": [
+      "img/daphnia-pulex-1.webp",
+      "img/daphnia-pulex-2.webp"
+    ],
+    "nombre": "Daphnia pulex",
+    "alternativas": [
+      "Pulga de agua",
+      "Dafnia"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Branchiopoda",
+    "orden": "Anomopoda",
+    "cientifico": "Daphnia pulex",
+    "pistas": [
+      "Diminuta y translúcida, con un ojo grande y un caparazón de dos valvas.",
+      "Se mueve a saltos en charcas y filtra algas."
+    ],
+    "info": [
+      "Crustáceo branquiópodo (Branchiopoda), orden Anomopoda.",
+      "De 1-3 mm, cuerpo translúcido con caparazón bivalvo y un ojo compuesto grande.",
+      "Charcas, estanques y lagos de agua dulce de todo el mundo.",
+      "Filtra algas y bacterias con las patas; se reproduce por partenogénesis si las condiciones son buenas.",
+      "Otras pulgas de agua del género Daphnia son parecidas y se separan por detalles de las antenas.",
+      "Es clave en el plancton y se usa en estudios de toxicidad del agua."
+    ],
+    "categoria": "Otros artrópodos"
+  },
+  {
+    "id": "lycosa-tarantula",
+    "tipo": "animal",
+    "imagenes": [
+      "img/lycosa-tarantula-1.webp",
+      "img/lycosa-tarantula-2.webp"
+    ],
+    "nombre": "Lycosa tarantula",
+    "alternativas": [
+      "Tarántula europea",
+      "Araña loba"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Arachnida",
+    "orden": "Araneae",
+    "cientifico": "Lycosa tarantula",
+    "pistas": [
+      "Grande y peluda, se esconde en una madriguera del suelo y sale a cazar de noche.",
+      "La hembra transporta a sus crías encima del abdomen durante unos días."
+    ],
+    "info": [
+      "Arácnido (Arachnida), orden Araneae, familia Lycosidae.",
+      "Hembra de hasta 3 cm; cuerpo pardo oscuro y robusto, con patas largas y pelosas.",
+      "Matorrales secos y pedregales del centro y el sur de la península ibérica.",
+      "Caza al acecho y persiguiendo presas por el suelo, sin telaraña; la hembra lleva las crías sobre el abdomen.",
+      "Otras arañas lobo son más pequeñas; esta destaca por su tamaño y por su madriguera.",
+      "Su picadura no es peligrosa; el nombre «tarántula» viene de la ciudad italiana de Taranto."
+    ]
+  }
+]

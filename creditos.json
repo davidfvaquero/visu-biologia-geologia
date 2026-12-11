@@ -2093,6 +2093,12 @@
     "enlace": "https://www.inaturalist.org/photos/497041287",
     "url": "https://www.inaturalist.org/photos/497041287"
   },
+  "branchiostoma-lanceolatum-1": {
+    "autor": "michalmanas",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/408457762",
+    "url": "https://www.inaturalist.org/observations/408457762"
+  },
   "branta-leucopsis-1": {
     "autor": "alanawheat",
     "licencia": "CC0",
@@ -2584,24 +2590,6 @@
     "licencia": "CC BY SA 2.5",
     "enlace": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg"
-  },
-  "cancer-pagurus-1": {
-    "autor": "biocelt",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/213414455",
-    "url": "https://www.inaturalist.org/observations/213414455"
-  },
-  "cancer-pagurus-2": {
-    "autor": "kkkristensen",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/48468094",
-    "url": "https://www.inaturalist.org/observations/48468094"
-  },
-  "cancer-pagurus-3": {
-    "autor": "swimjamie",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/203723100",
-    "url": "https://www.inaturalist.org/observations/203723100"
   },
   "canis-lupus": {
     "autor": "Bernard Landgraf",
@@ -3461,12 +3449,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/392346889",
     "url": "https://www.inaturalist.org/observations/392346889"
-  },
-  "cicada-orni-3": {
-    "autor": "johannesclaudius",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/88935981",
-    "url": "https://www.inaturalist.org/observations/88935981"
   },
   "cicindela-campestris-1": {
     "autor": "exonie",
@@ -4387,6 +4369,24 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/199795506",
     "url": "https://www.inaturalist.org/observations/199795506"
+  },
+  "cotylorhiza-tuberculata-1": {
+    "autor": "hungryholobiont",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/2598756",
+    "url": "https://www.inaturalist.org/observations/2598756"
+  },
+  "cotylorhiza-tuberculata-2": {
+    "autor": "esant",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/observations/30948730",
+    "url": "https://www.inaturalist.org/observations/30948730"
+  },
+  "cotylorhiza-tuberculata-3": {
+    "autor": "ctaklis",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/15570819",
+    "url": "https://www.inaturalist.org/observations/15570819"
   },
   "covellina-2": {
     "autor": "Didier Descouens",
@@ -6550,12 +6550,6 @@
     "enlace": "https://www.inaturalist.org/observations/21550298",
     "url": "https://www.inaturalist.org/observations/21550298"
   },
-  "forficula-auricularia-3": {
-    "autor": "argonauta",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/342166526",
-    "url": "https://www.inaturalist.org/observations/342166526"
-  },
   "formacion-hierro-bandeado-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -7639,6 +7633,24 @@
     "enlace": "https://www.inaturalist.org/photos/300804181",
     "url": "https://www.inaturalist.org/photos/300804181"
   },
+  "helix-pomatia-1": {
+    "autor": "diegodgd",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/309288425",
+    "url": "https://www.inaturalist.org/observations/309288425"
+  },
+  "helix-pomatia-2": {
+    "autor": "donalddavesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/160179525",
+    "url": "https://www.inaturalist.org/observations/160179525"
+  },
+  "helix-pomatia-3": {
+    "autor": "kai_pirinha",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/314297113",
+    "url": "https://www.inaturalist.org/observations/314297113"
+  },
   "helleborus-foetidus-2": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
@@ -8022,12 +8034,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/213561069",
     "url": "https://www.inaturalist.org/observations/213561069"
-  },
-  "hyphydrus-ovatus-2": {
-    "autor": "dmitry_trutsko",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/349374212",
-    "url": "https://www.inaturalist.org/observations/349374212"
   },
   "hypogymnia-physodes-1": {
     "autor": "Norbert Nagel",
@@ -9231,6 +9237,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:2021-01_Amsterdam_Island_-_lycopodium_clavatum_16.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:2021-01_Amsterdam_Island_-_lycopodium_clavatum_16.jpg"
   },
+  "lycosa-tarantula-1": {
+    "autor": "lennarthud",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/16464849",
+    "url": "https://www.inaturalist.org/observations/16464849"
+  },
+  "lycosa-tarantula-2": {
+    "autor": "jtch",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/207277907",
+    "url": "https://www.inaturalist.org/observations/207277907"
+  },
   "lynx-pardinus-1": {
     "autor": "Diego González Dopico",
     "licencia": "CC BY",
@@ -9344,6 +9362,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/410676142",
     "url": "https://www.inaturalist.org/observations/410676142"
+  },
+  "mactra-stultorum-1": {
+    "autor": "treegrow",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/37600129",
+    "url": "https://www.inaturalist.org/observations/37600129"
+  },
+  "mactra-stultorum-2": {
+    "autor": "y_liu_math",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/119894615",
+    "url": "https://www.inaturalist.org/observations/119894615"
+  },
+  "mactra-stultorum-3": {
+    "autor": "elk652",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/201605362",
+    "url": "https://www.inaturalist.org/observations/201605362"
   },
   "madera-1": {
     "autor": "James St. John",
@@ -9742,16 +9778,16 @@
     "url": "https://www.inaturalist.org/observations/223706567"
   },
   "melolontha-melolontha-1": {
-    "autor": "codrin_bucur",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/120816107",
-    "url": "https://www.inaturalist.org/observations/120816107"
-  },
-  "melolontha-melolontha-2": {
     "autor": "alexis_orion",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/114331823",
     "url": "https://www.inaturalist.org/observations/114331823"
+  },
+  "melolontha-melolontha-2": {
+    "autor": "jn32",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/365353362",
+    "url": "https://www.inaturalist.org/observations/365353362"
   },
   "melolontha-melolontha-3": {
     "autor": "frank103",
@@ -10205,12 +10241,6 @@
     "enlace": "https://www.inaturalist.org/observations/18888126",
     "url": "https://www.inaturalist.org/observations/18888126"
   },
-  "musca-domestica-2": {
-    "autor": "edanko",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/19467128",
-    "url": "https://www.inaturalist.org/observations/19467128"
-  },
   "musca-domestica-3": {
     "autor": "gianni_del_bufalo",
     "licencia": "CC BY",
@@ -10414,6 +10444,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Cameroceras_inaequabile_fossil_nautiloid,_northern_Kentucky.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cameroceras_inaequabile_fossil_nautiloid,_northern_Kentucky.jpg"
+  },
+  "nautilus-pompilius-1": {
+    "autor": "J. Baecker",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Nautilus-JB-01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Nautilus-JB-01.jpg"
+  },
+  "nautilus-pompilius-2": {
+    "autor": "tomfeild",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/138705680",
+    "url": "https://www.inaturalist.org/observations/138705680"
   },
   "nebulosa-anillo-1": {
     "autor": "NASA, ESA, and C. Robert O’Dell (Vanderbilt University)",
@@ -11525,6 +11567,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Patella_pellucida.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Patella_pellucida.jpg"
   },
+  "patella-vulgata-1": {
+    "autor": "ruir1963",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/415437007",
+    "url": "https://www.inaturalist.org/observations/415437007"
+  },
+  "patella-vulgata-2": {
+    "autor": "steve_mcwilliam",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/182800569",
+    "url": "https://www.inaturalist.org/observations/182800569"
+  },
   "pecten-maximus-1": {
     "autor": "carabus123",
     "licencia": "CC BY",
@@ -12430,6 +12484,12 @@
     "licencia": "dominio público (NASA)",
     "enlace": "https://images.nasa.gov/details/PIA13121",
     "url": "https://images.nasa.gov/details/PIA13121"
+  },
+  "plica-gibbosa-1": {
+    "autor": "tidepooltales",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/314292942",
+    "url": "https://www.inaturalist.org/observations/314292942"
   },
   "pliegue-anticlinal-1": {
     "autor": "Rudi Winter",
@@ -13519,6 +13579,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_158137833.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Rhizocarpon_geographicum_158137833.jpg"
   },
+  "rhizostoma-pulmo-1": {
+    "autor": "gianni_del_bufalo",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/176406170",
+    "url": "https://www.inaturalist.org/observations/176406170"
+  },
+  "rhizostoma-pulmo-2": {
+    "autor": "xeniorn",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/133963122",
+    "url": "https://www.inaturalist.org/observations/133963122"
+  },
   "rhynchonella-1": {
     "autor": "porshunta",
     "licencia": "CC BY-SA 3.0",
@@ -13674,6 +13746,24 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sezione_di_Rudista.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sezione_di_Rudista.jpg"
+  },
+  "ruditapes-decussatus-1": {
+    "autor": "stroud7",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/336814618",
+    "url": "https://www.inaturalist.org/observations/336814618"
+  },
+  "ruditapes-decussatus-2": {
+    "autor": "vasileiasef",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/195832053",
+    "url": "https://www.inaturalist.org/observations/195832053"
+  },
+  "ruditapes-decussatus-3": {
+    "autor": "thomtom",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/90706698",
+    "url": "https://www.inaturalist.org/observations/90706698"
   },
   "rumina-decollata-1": {
     "autor": "rodolfosalinas",
@@ -14288,6 +14378,24 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Serpentinite_2_(45536947255).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Serpentinite_2_(45536947255).jpg"
+  },
+  "serpula-vermicularis-1": {
+    "autor": "sarahfaulwetter",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/180477754",
+    "url": "https://www.inaturalist.org/observations/180477754"
+  },
+  "serpula-vermicularis-2": {
+    "autor": "ruseva",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/188128614",
+    "url": "https://www.inaturalist.org/observations/188128614"
+  },
+  "serpula-vermicularis-3": {
+    "autor": "tonyjgilbert",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/observations/290619532",
+    "url": "https://www.inaturalist.org/observations/290619532"
   },
   "serranus-cabrilla-1": {
     "autor": "Jérémy Capelle",
@@ -16130,12 +16238,6 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/40447908",
     "url": "https://www.inaturalist.org/photos/40447908"
-  },
-  "vespula-vulgaris-1": {
-    "autor": "cf125",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/132842991",
-    "url": "https://www.inaturalist.org/observations/132842991"
   },
   "vespula-vulgaris-2": {
     "autor": "rkl",

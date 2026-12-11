@@ -85,3 +85,41 @@ Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
 - **Sustituciones durante la revisión**: `Chromis chromis` y `Perca fluviatilis` se descartaron (solo tomas de cardumen diminuto o peces muertos sobre papel), `Boops boops` (las mejores fotos eran de insectos comiendo un pez) y `Grus grus`, `Dama dama` y `Alytes cisternasii` se resolvieron con Commons porque las primeras candidatas de iNaturalist eran otra especie, un macho de otra subespecie o dos fotos del mismo sapo. `Alytes cisternasii` lleva las dos fotos de Commons porque las diez de iNaturalist con licencia eran el mismo ejemplar de la misma serie.
 - **Fotos**: dos por muestra, todas con el fondo natural conservado (seres vivos), sin manos, reglas, rótulos, marcas de agua ni bordes de recipiente. Se revisaron las hojas de contactos de candidatas y luego cada foto final a tamaño completo.
 - `python3 herramientas/validar_lote.py 1901-2000` → «lote correcto» (validado antes de montar; el recuento incluye los fragmentos de las otras tarjetas).
+
+## Lote 20 · Invertebrados (t_bbd28bee, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Se entregan **24 muestras y 54 fotos**. Primero se vaciaron las cinco fichas de `lotes/pendientes-foto/` de estos grupos que tenían foto limpia (tapinoma, los dos dytíscidos, Plicatula y el anfioxo) y el resto se completó con especies habituales de visu que no estaban en `deck.js`.
+
+| id | Grupo | Prioridad | Fotos | Nombre |
+| --- | --- | --- | --- | --- |
+| tapinoma-erraticum | Insectos | C | 2 | Tapinoma erraticum |
+| hydroporus-memnonius | Insectos | C | 1 | Hydroporus memnonius |
+| hyphydrus-ovatus | Insectos | C | 1 | Hyphydrus ovatus |
+| forficula-auricularia | Insectos | C | 2 | Forficula auricularia |
+| cicada-orni | Insectos | C | 2 | Cicada orni |
+| melolontha-melolontha | Insectos | C | 3 | Melolontha melolontha |
+| aeshna-cyanea | Insectos | C | 3 | Aeshna cyanea |
+| musca-domestica | Insectos | C | 2 | Musca domestica |
+| xylocopa-violacea | Insectos | C | 3 | Xylocopa violacea |
+| vespula-vulgaris | Insectos | C | 2 | Vespula vulgaris |
+| semibalanus-balanoides | Otros artrópodos | C | 3 | Semibalanus balanoides |
+| segestria-florentina | Otros artrópodos | C | 3 | Segestria florentina |
+| daphnia-pulex | Otros artrópodos | C | 2 | Daphnia pulex |
+| lycosa-tarantula | Otros artrópodos | C | 2 | Lycosa tarantula |
+| plica-gibbosa | Moluscos | C | 1 | Plicatula gibbosa |
+| nautilus-pompilius | Moluscos | C | 2 | Nautilus pompilius |
+| mactra-stultorum | Moluscos | C | 3 | Mactra stultorum |
+| ruditapes-decussatus | Moluscos | C | 3 | Ruditapes decussatus |
+| patella-vulgata | Moluscos | C | 2 | Patella vulgata |
+| helix-pomatia | Moluscos | C | 3 | Helix pomatia |
+| branchiostoma-lanceolatum | Otros invertebrados | B | 1 | Branchiostoma lanceolatum |
+| cotylorhiza-tuberculata | Otros invertebrados | C | 3 | Cotylorhiza tuberculata |
+| serpula-vermicularis | Otros invertebrados | C | 3 | Serpula vermicularis |
+| rhizostoma-pulmo | Otros invertebrados | C | 2 | Rhizostoma pulmo |
+
+- **Pendientes resueltas**: `tapinoma-erraticum`, `hydroporus-memnonius`, `hyphydrus-ovatus`, `plica-gibbosa` y `branchiostoma-lanceolatum` salen de `lotes/pendientes-foto/` con foto de iNaturalist; el fichero de los tres grupos queda vacío.
+- **Filas de la lista agotadas en los cuatro grupos.** Las filas B libres eran sinónimos ya publicados con su nombre actual (`nepa-cinérea` = `nepa-cinerea`, `balanus-sp.` = `balanus-sp`, `glycimeris-glycimeris`, `haliotis-lamellosa` = `haliotis-tuberculata`, `turritella-sp.`, `aporrhais-pes-pelicani`), erratas de transcripción que corresponden a especies ya en `deck.js` (`adyalia-bipunctata`, `apamea-lithoxylea`, `chazara-brises`, `myrmica-sabinleti`, `gonopteryx-rhamni`, `manjola-jurtina`, `dytsicus-marginalis`) o cosas que no son del grupo (`vibrio-cholerae` es una bacteria; `niños de vespa` es un nido; `tachyglossus`, `ornithorhynchus`, `chelonia`, `mobula`, `lampetra`, `micraster` son vertebrados o fósiles; `esclerénquima`, `tecido óseo`, `amp cíclico`, `tetartoedro` no son animales). Se completó, como en los lotes 11, 17 y 19, con especies ibéricas habituales de visu que no estaban en `deck.js`, todas prioridad C.
+- **Descartadas al revisar fotos**: `graphoderus-zonatus` (solo láminas antiguas), `haliotis-lamellosa` (todas las observaciones eran *H. tuberculata tuberculata*, ya publicada), `anemonia-sulcata` (hoy *Anemonia viridis*, ya en `deck.js`), `clibanarius-misanthropus` (las fotos de Commons eran *C. erythropus*, especie distinta y ya publicada), `macropodia-tenuirostris` (solo fotos científicas con escalas y collages), `cancer-pagurus` (ninguna foto limpia: cubierta de barco, manos, ejemplar muerto) y `eriphia-verrucosa` (una sola foto utilizable).
+- **Taxonomía actualizada**: `ruditapes-decussatus` (antes *Venerupis decussata*), con el nombre antiguo en `alternativas` y una línea que lo aclara.
+- **Fotos**: de iNaturalist con licencia CC0/CC BY/CC BY-SA y una de Commons (dominio público) en el nautilo. Todas conservan el fondo natural, sin manos, reglas, rótulos, marcas de agua ni bordes de recipiente. Tres muestras quedan con una sola foto (`hydroporus-memnonius`, `hyphydrus-ovatus`, `plica-gibbosa`, `branchiostoma-lanceolatum`): el resto de candidatas eran ejemplares de museo con etiqueta o escala y se descartaron.
+- `python3 herramientas/validar_lote.py 1901-2000` → «lote correcto» (validado antes de montar; el recuento incluye los fragmentos de las otras tarjetas).
