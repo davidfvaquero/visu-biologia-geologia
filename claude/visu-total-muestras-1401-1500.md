@@ -24,3 +24,43 @@ Todas en `img/`, ~800 px de lado mayor y ≤90 KB, con crédito individual en `c
 - Las filas B y C libres de Plantas y de Hongos y líquenes en `claude/visu-total-lista.md` se revisaron una a una; las que quedaban sin foto limpia y segura se dejaron fuera aplicando la regla "mejor menos muestras que fotos dudosas". Por eso entran 2 plantas y 0 hongos/liquenes en vez de las 14 y 4 aproximadas.
 - Sinónimos comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: `Petrosedum rupestre` (antes *Sedum reflexum* / *Sedum rupestre*) y `Laminaria hyperborea` sin cambio taxonómico. Ningún id duplicado.
 - Todas las fotos se depuraron a ~800 px de lado mayor y ≤80 KB, modo `recorte` (se conserva el fondo natural), con crédito individual en `creditos.json`. Las vistas `.vista.png` se borraron tras la revisión. Ninguna foto pasó a `img/dudosas/`.
+
+## Lote 15 · Invertebrados (tarjeta t_a01beae7, perfil gratis)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Se entregan **24 muestras y 48 fotos**.
+
+`lotes/pendientes-foto/Moluscos.json` contenía `musculus-niger` (B, con ficha y pistas ya escritas, sin foto); se ha publicado aquí con dos fotos nuevas. Los demás pendientes-foto de estos grupos estaban vacíos. El resto se recorrió por filas B y luego C de `claude/visu-total-lista.md` con mayor "Veces" libres, comprobando sinónimos contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`.
+
+Todos los ids son nuevos (no están en `deck.js`, `lotes/*/*.json` ni `lotes/pendientes-foto/`, salvo `musculus-niger` que venía de pendientes-foto). Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA, dominio público), depuradas con `herramientas/depurar_foto.py` (modo recorte para seres vivos con fondo natural; modo sin_fondo para conchas de molusco), ~700-800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`.
+
+| id | tipo | nombre | prioridad | grupo | fotos |
+|----|------|--------|-----------|-------|-------|
+| apismellifera | animal | Apis mellifera | C | Insectos | 2 |
+| carabus-arvensis | animal | Carabus arvensis | C | Insectos | 2 |
+| dytsicus-marginalis | animal | Dytiscus marginalis | C | Insectos | 2 |
+| gonopteryx-rhamni | animal | Gonepteryx rhamni | C | Insectos | 2 |
+| lucanuscervus | animal | Lucanus cervus | C | Insectos | 2 |
+| manjola-jurtina | animal | Maniola jurtina | C | Insectos | 2 |
+| vulpes-germanica | animal | Vespula germanica | C | Insectos | 2 |
+| aphantopus-hyperantus | animal | Aphantopus hyperantus | C | Insectos | 2 |
+| coenonympha-hero | animal | Coenonympha hero | C | Insectos | 2 |
+| bombus-lapidarius | animal | Bombus lapidarius | C | Insectos | 2 |
+| carcinus-aesturii | animal | Carcinus aestuarii | C | Otros artrópodos | 2 |
+| eurynome-aspera | animal | Eurynome aspera | C | Otros artrópodos | 2 |
+| balanus-perforatus | animal | Balanus perforatus | C | Otros artrópodos | 2 |
+| liocarcinus-depurator | animal | Liocarcinus depurator | C | Otros artrópodos | 2 |
+| glycimeris-glycimeris | animal | Glycymeris glycymeris | C | Moluscos | 2 |
+| musculus-niger | animal | Musculus niger | B | Moluscos | 2 |
+| ptaria-hirundo | animal | Pteria hirundo | C | Moluscos | 2 |
+| tellina-donacina | animal | Tellina donacina | C | Moluscos | 2 |
+| tellina-fabula | animal | Tellina fabula | C | Moluscos | 2 |
+| chlamys-varius | animal | Chlamys varia | C | Moluscos | 2 |
+| spirastrella-cunctatrix | animal | Spirastrella cunctatrix | C | Otros invertebrados | 2 |
+| aplysina-aerophoba | animal | Aplysina aerophoba | C | Otros invertebrados | 2 |
+| phallusia-mammillata | animal | Phallusia mammillata | C | Otros invertebrados | 2 |
+| styela-plicata | animal | Styela plicata | C | Otros invertebrados | 2 |
+
+Fichas de 6 líneas según el tipo `animal` (Clasificación · Rasgos · Hábitat · Biología · Diferencias · Curiosidad o protección), 2 pistas de ≤120 caracteres sin el nombre ni palabras de su familia, y género con mayúscula / especie con minúscula.
+
+`python3 herramientas/validar_lote.py 1401-1500` da «RESULTADO: lote correcto».
+

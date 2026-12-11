@@ -1,0 +1,118 @@
+[
+  {
+    "id": "spirastrella-cunctatrix",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Spirastrella cunctatrix",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Demospongiae",
+    "orden": "Spirastrellidae",
+    "cientifico": "Spirastrella cunctatrix",
+    "pistas": [
+      "Esponja de costra naranja o rojiza que crece pegada a rocas del fondo marino.",
+      "Filtra el agua a través de poros diminutos de su superficie."
+    ],
+    "info": [
+      "Esponja de la familia Spirastrellidae (demosponjas).",
+      "Crecimiento en costra o masa lobulada, de color naranja a rojo, con poros visibles en la superficie.",
+      "Fondos rocosos del Mediterráneo y el Atlántico, desde la orilla hasta decenas de metros.",
+      "Filtra el agua para capturar bacterias y partículas orgánicas en suspensión.",
+      "A diferencia de las esponjas con forma de jarrón, esta crece extendida sobre la roca.",
+      "Es inofensiva y forma parte del cobertura de los fondos rocosos someros."
+    ],
+    "imagenes": [
+      "img/spirastrella-cunctatrix-1.webp",
+      "img/spirastrella-cunctatrix-2.webp"
+    ]
+  },
+  {
+    "id": "aplysina-aerophoba",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Aplysina aerophoba",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Demospongiae",
+    "orden": "Aplysinidae",
+    "cientifico": "Aplysina aerophoba",
+    "pistas": [
+      "Esponja de color amarillo brillante con forma de tubos o dedos, pegada a la roca.",
+      "Al sacarla del agua desprende un olor fuerte a aceite; vive en la zona iluminada del mar."
+    ],
+    "info": [
+      "Esponja de la familia Aplysinidae (demosponja).",
+      "Cuerpo amarillo brillante en forma de tubos o dedos engrosados, de hasta 20 cm.",
+      "Rocas expuestas a la luz del Atlántico y el Mediterráneo, en la zona somera.",
+      "Filtra el agua mediante poros y ósculos en la punta de los tubos.",
+      "El color amarillo intenso y el olor a aceite al sacarla del agua la distinguen de otras esponjas.",
+      "Produce sustancias químicas que la protegen de ser comida por peces e invertebrados."
+    ],
+    "imagenes": [
+      "img/aplysina-aerophoba-1.webp",
+      "img/aplysina-aerophoba-2.webp"
+    ]
+  },
+  {
+    "id": "phallusia-mammillata",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Phallusia mammillata",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Phallusiidae",
+    "cientifico": "Phallusia mammillata",
+    "pistas": [
+      "Ascidia de forma alargada y blanca, con dos sifones en la parte superior, fijada a la roca.",
+      "Vive en fondos rocosos del mar; al tocarla puede expulsar un chorro de agua."
+    ],
+    "info": [
+      "Tunicado de la familia Phallusiidae (ascidias solitarias).",
+      "Cuerpo blanco, alargado y de consistencia firme, con dos sifones en el extremo superior.",
+      "Fondos rocosos del Atlántico y el Mediterráneo, desde la orilla hasta decenas de metros.",
+      "Filtra el agua mediante un sifón para capturar plancton y expulsa por el otro.",
+      "Es un tunicado (cordado primitivo), no un molusco; su larva tiene notocorda.",
+      "Al ser manipulada fuera del agua puede expulsar un chorro, de ahí su nombre común."
+    ],
+    "imagenes": [
+      "img/phallusia-mammillata-1.webp",
+      "img/phallusia-mammillata-2.webp"
+    ]
+  },
+  {
+    "id": "styela-plicata",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "nombre": "Styela plicata",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Ascidiacea",
+    "orden": "Styelidae",
+    "cientifico": "Styela plicata",
+    "pistas": [
+      "Ascidia de forma alargada y dura, con la superficie plicada como una piña, fijada a la roca.",
+      "Vive en fondos rocosos y muelles; al tocarla puede expulsar un chorro de agua."
+    ],
+    "info": [
+      "Tunicado de la familia Styelidae (ascidias solitarias).",
+      "Cuerpo alargado y rígido, de color pardo amarillento, con la superficie plicada y dos sifones.",
+      "Fondos rocosos, muelles y cascos de barcos del Atlántico y el Mediterráneo.",
+      "Filtra el agua para capturar plancton y partículas orgánicas en suspensión.",
+      "Es un tunicado (cordado primitivo), no un molusco; su larva tiene notocorda.",
+      "Es una especie introducida en varias zonas y puede ser invasora en puertos."
+    ],
+    "imagenes": [
+      "img/styela-plicata-1.webp",
+      "img/styela-plicata-2.webp"
+    ]
+  }
+]

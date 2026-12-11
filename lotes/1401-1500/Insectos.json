@@ -1,0 +1,292 @@
+[
+  {
+    "id": "apismellifera",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Apis mellifera",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Apidae",
+    "cientifico": "Apis mellifera",
+    "pistas": [
+      "Insecto social peludo que hace miel y vive en colmena con reina y obreras.",
+      "Poliniza flores y es clave para la agricultura de muchos cultivos."
+    ],
+    "info": [
+      "Himenóptero de la familia Apidae (abejas).",
+      "Cuerpo de 12 a 15 mm, marrón dorado con rayas oscuras y pelo fino; alas membranosas.",
+      "Jardines, prados, campiña y colmenares; casi todo el mundo, incluida España.",
+      "Colonias con una reina fecunda, obreras estériles y zánganos; se alimenta de néctar y polen.",
+      "Se distingue de las avispas por el cuerpo peludo y las patas traseras adaptadas para cargar polen.",
+      "Polinizadora esencial; algunas subespecies están protegidas por su utilidad agrícola."
+    ],
+    "imagenes": [
+      "img/apismellifera-1.webp",
+      "img/apismellifera-2.webp"
+    ]
+  },
+  {
+    "id": "carabus-arvensis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Carabus arvensis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Carabidae",
+    "cientifico": "Carabus arvensis",
+    "pistas": [
+      "Escarabajo grande y brillante de alas metálicas verdes o cobrizas que no vuela.",
+      "Cazador nocturno que vive entre la hierba y bajo piedras de campos abiertos."
+    ],
+    "info": [
+      "Coleóptero de la familia Carabidae (carábidos).",
+      "Cuerpo de 14 a 20 mm, elitreas metálicas verde o bronce con estrías y patas fuertes.",
+      "Campos de cultivo, prados y bordes de bosque de Europa y la península ibérica.",
+      "Activo de noche; acecha y devora otros insectos, caracoles y gusanos.",
+      "Carece de alas funcionales y no vuela; otros carábidos sí vuelan y son más pequeños.",
+      "Insecto beneficioso para la agricultura al controlar plagas de invertebrados."
+    ],
+    "imagenes": [
+      "img/carabus-arvensis-1.webp",
+      "img/carabus-arvensis-2.webp"
+    ]
+  },
+  {
+    "id": "dytsicus-marginalis",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Dytiscus marginalis",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Dytiscus marginalis",
+    "pistas": [
+      "Escarabajo acuático grande, oscuro y brillante, con el borde del cuerpo amarillo claro.",
+      "Nada en charcas y balsas con las patas traseras aplanadas como remos."
+    ],
+    "info": [
+      "Coleóptero de la familia Dytiscidae (ditísidos).",
+      "Cuerpo de 27 a 35 mm, ovalado y abombado, oscuro con borde amarillo y patas natatorias.",
+      "Carcas, charcas y charcos con vegetación acuática; Europa y norte de África.",
+      "Nada bajo el agua y caza renacuajos, peces pequeños e insectos acuáticos.",
+      "El borde amarillo del cuerpo lo diferencia de otros ditísidos más oscuros.",
+      "Puede volar de noche para cambiar de charca; su larva se llama cola de caballo."
+    ],
+    "imagenes": [
+      "img/dytsicus-marginalis-1.webp",
+      "img/dytsicus-marginalis-2.webp"
+    ]
+  },
+  {
+    "id": "gonopteryx-rhamni",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Gonepteryx rhamni",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Pieridae",
+    "cientifico": "Gonepteryx rhamni",
+    "pistas": [
+      "Mariposa amarilla pálida con alas en forma de hoja y un punto naranja en cada ala.",
+      "Es de las primeras del año y su oruga se cría en aladiernos y madroños."
+    ],
+    "info": [
+      "Lepidóptero de la familia Pieridae (blancos y amarillos).",
+      "Envergadura de 50 a 60 mm; alas amarillas pálidas con ángulos puntiagudos y un punto naranja.",
+      "Bosques, setos, jardines y prados de Europa, incluida la península ibérica.",
+      "Vuela de primavera a finales del verano; la oruga se alimenta de aladierno y madroño.",
+      "La forma de hoja de sus alas y el punto naranja la distinguen de otras amarillas.",
+      "Invierna como adulta escondida entre la vegetación; es de las primeras en volar."
+    ],
+    "imagenes": [
+      "img/gonopteryx-rhamni-1.webp",
+      "img/gonopteryx-rhamni-2.webp"
+    ]
+  },
+  {
+    "id": "lucanuscervus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Lucanus cervus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Lucanidae",
+    "cientifico": "Lucanus cervus",
+    "pistas": [
+      "Escarabajo grande y brillante; el macho tiene mandíbulas grandes como astas.",
+      "Vuela al atardecer en verano y su larva crece años dentro de madera podrida."
+    ],
+    "info": [
+      "Coleóptero de la familia Lucanidae (lúcánidos).",
+      "Macho de hasta 40 mm sin mandíbulas grandes; hembra más pequeña; cuerpo pardo oscuro y brillante.",
+      "Bosques de hoja caduca, parques y jardines con árboles viejos de Europa.",
+      "Los adultos beben savia de heridas de los árboles; la larva come madera en descomposición.",
+      "Las mandíbulas grandes del macho sirven para luchar, no para comer; la hembra las tiene pequeñas.",
+      "Especie protegida en varios países por la pérdida de árboles viejos y bosque maduro."
+    ],
+    "imagenes": [
+      "img/lucanuscervus-1.webp",
+      "img/lucanuscervus-2.webp"
+    ]
+  },
+  {
+    "id": "manjola-jurtina",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Maniola jurtina",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Maniola jurtina",
+    "pistas": [
+      "Mariposa parda con un ocelo oscuro en cada ala anterior que vuela en prados soleados.",
+      "Su oruga se cría entre hierbas y la adulta aparece en pleno verano."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae (ninfálidos).",
+      "Envergadura de 40 a 50 mm; alas pardas con un ocelo blanco y negro en cada ala anterior.",
+      "Prados, pastos y bordes de camino de Europa, norte de África y la península ibérica.",
+      "Una generación al año; la oruga come hierbas y la adulta visita flores para néctar.",
+      "Se distingue de otras marrones por el ocelo de las alas anteriores y el tamaño.",
+      "Común y extendida; no está amenazada."
+    ],
+    "imagenes": [
+      "img/manjola-jurtina-1.webp",
+      "img/manjola-jurtina-2.webp"
+    ]
+  },
+  {
+    "id": "vulpes-germanica",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Vespula germanica",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Vespidae",
+    "cientifico": "Vespula germanica",
+    "pistas": [
+      "Insecto social amarillo y negro con cuerpo poco peludo y alas plegadas en reposo.",
+      "Hace nidos de papel en el suelo o en huecos y pica si se siente amenazada."
+    ],
+    "info": [
+      "Himenóptero de la familia Vespidae (avispas).",
+      "Obrera de 12 a 17 mm, amarilla y negra con dibujos en el abdomen y alas plegadas en reposo.",
+      "Jardines, campos, bosques y ciudades de Europa, incluida la península ibérica.",
+      "Colonias anuales con una reina; cazan insectos y comen néctar y fruta madura.",
+      "Se distingue de las abejas por el cuerpo casi sin pelo y la cintura más estrecha.",
+      "Puede ser plaga en colmenas y molesta en picnics por su atracción al azúcar."
+    ],
+    "imagenes": [
+      "img/vulpes-germanica-1.webp",
+      "img/vulpes-germanica-2.webp"
+    ]
+  },
+  {
+    "id": "aphantopus-hyperantus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Aphantopus hyperantus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Aphantopus hyperantus",
+    "pistas": [
+      "Mariposa parda oscura con ocelos en todas las alas; vuela en prados y bordes de bosque.",
+      "Su oruga se cría entre hierbas; la adulta aparece en pleno verano."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae (ninfálidos).",
+      "Envergadura de 40 a 46 mm; alas pardo oscuras con ocelos claros en todas las alas.",
+      "Prados, bordes de bosque y claros de Europa y la península ibérica.",
+      "Una generación al año; la oruga come hierbas y la adulta visita flores para néctar.",
+      "Los ocelos de las alas posteriores la distinguen de otras marrones más lisas.",
+      "Común y extendida; no está amenazada."
+    ],
+    "imagenes": [
+      "img/aphantopus-hyperantus-1.webp",
+      "img/aphantopus-hyperantus-2.webp"
+    ]
+  },
+  {
+    "id": "coenonympha-hero",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Coenonympha hero",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Nymphalidae",
+    "cientifico": "Coenonympha hero",
+    "pistas": [
+      "Mariposa parda ocre con un ocelo en cada ala anterior; vuela bajo entre hierbas.",
+      "Su oruga se cría entre gramíneas de prados y claros de bosque."
+    ],
+    "info": [
+      "Lepidóptero de la familia Nymphalidae (ninfálidos).",
+      "Envergadura de 32 a 38 mm; alas pardo-ocres con un ocelo blanco y negro en cada ala anterior.",
+      "Prados, claros y bordes de bosque de Europa, incluida la península ibérica.",
+      "Una generación al año; la oruga come gramíneas y la adulta visita flores.",
+      "Se distingue de Coenonympha pamphilus por ser más grande y ocre.",
+      "Está en regresión en varias regiones por la pérdida de prados."
+    ],
+    "imagenes": [
+      "img/coenonympha-hero-1.webp",
+      "img/coenonympha-hero-2.webp"
+    ]
+  },
+  {
+    "id": "bombus-lapidarius",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "nombre": "Bombus lapidarius",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Apidae",
+    "cientifico": "Bombus lapidarius",
+    "pistas": [
+      "Abejorro grande y negro con el abdomen rojo brillante en la punta; vive en colonia y hace miel.",
+      "Su reina funda el nido en primavera y las obreras recogen néctar y polen."
+    ],
+    "info": [
+      "Himenóptero de la familia Apidae (abejas y abejorros).",
+      "Obrera de 11 a 17 mm, cuerpo negro peludo con el extremo del abdomen rojo brillante.",
+      "Prados, jardines y bordes de camino de Europa, incluida la península ibérica.",
+      "Colonia anual con una reina; se alimenta de néctar y polen de muchas flores.",
+      "Se distingue de otras abejas por su tamaño, pelaje negro y el abdomen rojo al final.",
+      "Polinizador importante; sus nidos suelen estar bajo tierra, en madrigueras de roedores."
+    ],
+    "imagenes": [
+      "img/bombus-lapidarius-1.webp",
+      "img/bombus-lapidarius-2.webp"
+    ]
+  }
+]

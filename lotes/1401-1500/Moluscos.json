@@ -1,0 +1,176 @@
+[
+  {
+    "id": "glycimeris-glycimeris",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Glycymeris glycymeris",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Glycymerididae",
+    "cientifico": "Glycymeris glycymeris",
+    "pistas": [
+      "Bivalvo de concha redonda y gruesa, con estrías radiales y color crema claro.",
+      "Vive semienterrado en arenas y fangos del fondo marino, filtrando el agua."
+    ],
+    "info": [
+      "Bivalvo de la familia Glycymerididae (birayas).",
+      "Concha redonda, gruesa y sólida, de color crema o café claro, con estrías concéntricas marcadas.",
+      "Fondos de arena y fango del Atlántico y el Mediterráneo, desde la orilla hasta varios metros de profundidad.",
+      "Se entierra parcialmente en el sedimento y filtra el agua para alimentarse de partículas orgánicas.",
+      "Su concha es más redonda y gruesa que la de las almejas comunes, sin sifones largos visibles.",
+      "Concha apreciada antiguamente para hacer collares y objetos decorativos."
+    ],
+    "imagenes": [
+      "img/glycimeris-glycimeris-1.webp",
+      "img/glycimeris-glycimeris-2.webp"
+    ]
+  },
+  {
+    "id": "musculus-niger",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Musculus niger",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Mytilidae",
+    "cientifico": "Musculus niger",
+    "pistas": [
+      "Bivalvo diminuto y oscuro, de concha fina y ovalada, que vive semienterrado en el fango.",
+      "Es propio de aguas frías del norte del Atlántico; se fija al sedimento con hilos."
+    ],
+    "info": [
+      "Bivalvo de la familia Mytilidae (mítilos).",
+      "Concha ovalada, fina y pardo-negruzca, de 1-2 cm, con estrías finas de crecimiento.",
+      "Fondos de arena y fango de aguas frías del Atlántico norte y el Ártico.",
+      "Vive semienterrado en el sedimento y filtra el agua; se sujeta con hilos de biso al sustrato.",
+      "Es más pequeño y oscuro que el mejillón común, y no forma grandes agregados.",
+      "Especie de aguas frías, propia del norte de Europa y las costas atlánticas."
+    ],
+    "imagenes": [
+      "img/musculus-niger-1.webp",
+      "img/musculus-niger-2.webp"
+    ]
+  },
+  {
+    "id": "ptaria-hirundo",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Pteria hirundo",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pteriidae",
+    "cientifico": "Pteria hirundo",
+    "pistas": [
+      "Bivalvo de concha alargada y desigual, con una ala extendida hacia un lado.",
+      "Vive fijado a rocas y otros sustratos del fondo marino mediante hilos de biso."
+    ],
+    "info": [
+      "Bivalvo de la familia Pteriidae (pernas y ostras de ala).",
+      "Concha alargada e inequivalva, con una expansión alada en el extremo anterior; color pardo claro.",
+      "Fondos rocosos y detriticos del Mediterráneo y el Atlántico oriental, hasta decenas de metros.",
+      "Vive fijado al sustrato con hilos de biso y filtra el agua para alimentarse.",
+      "El ala característica de su concha lo distingue de las ostras y los mejillones.",
+      "Puede producir perlas pequeñas, aunque no es la ostra perlera comercial."
+    ],
+    "imagenes": [
+      "img/ptaria-hirundo-1.webp",
+      "img/ptaria-hirundo-2.webp"
+    ]
+  },
+  {
+    "id": "tellina-donacina",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Tellina donacina",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Tellinidae",
+    "cientifico": "Tellina donacina",
+    "pistas": [
+      "Bivalvo de concha delgada y alargada, de color rosado o amarillento pálido.",
+      "Vive enterrada en la arena de las playas, cerca de la orilla del mar."
+    ],
+    "info": [
+      "Bivalvo de la familia Tellinidae (tellinas).",
+      "Concha delgada, alargada y algo ovalada, de color rosado, amarillo pálido o crema.",
+      "Arenas de playas y fondos someros del Atlántico y el Mediterráneo, cerca de la orilla.",
+      "Se entierra en la arena y filtra el agua mediante dos sifones cortos para alimentarse.",
+      "Es más delgada y alargada que la almeja común, con el color más pálido y rosado.",
+      "Su concha es frágil y se rompe con facilidad si se pisa sobre la arena."
+    ],
+    "imagenes": [
+      "img/tellina-donacina-1.webp",
+      "img/tellina-donacina-2.webp"
+    ]
+  },
+  {
+    "id": "tellina-fabula",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Tellina fabula",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Tellinidae",
+    "cientifico": "Tellina fabula",
+    "pistas": [
+      "Bivalvo de concha delgada y alargada, de color crema con rayas rosadas o violetas.",
+      "Vive enterrado en arenas limpias de playas y fondos someros del mar."
+    ],
+    "info": [
+      "Bivalvo de la familia Tellinidae (tellinas).",
+      "Concha delgada, alargada y algo triangular, de color crema con rayas rosadas o violetas.",
+      "Arenas limpias de playas y fondos someros del Atlántico y el Mediterráneo.",
+      "Se entierra en la arena y filtra el agua mediante dos sifones para alimentarse de partículas.",
+      "Es más delgada y alargada que la almeja común, con el umbo más centrado y rayas de color.",
+      "Su concha es frágil y se rompe fácilmente si se pisa o se expone al aire."
+    ],
+    "imagenes": [
+      "img/tellina-fabula-1.webp",
+      "img/tellina-fabula-2.webp"
+    ]
+  },
+  {
+    "id": "chlamys-varius",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "nombre": "Chlamys varia",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinidae",
+    "cientifico": "Chlamys varia",
+    "pistas": [
+      "Bivalvo de concha abanicada y acanalada, de color a menudo naranja o violeta.",
+      "Vive fijado o semienterrado en fondos marinos y nada batiendo las valvas."
+    ],
+    "info": [
+      "Bivalvo de la familia Pectinidae (viejas y vieiras).",
+      "Concha abanicada con acanelados radiales, de color variable (blanco, naranja, violeta, marrón).",
+      "Fondos rocosos y arenosos del Atlántico y el Mediterráneo, hasta varios metros de profundidad.",
+      "Vive sobre el fondo y puede nadar brevemente batiendo sus valvas para escapar de depredadores.",
+      "Se distingue de la vieira grande por ser más pequeña y de concha menos simétrica.",
+      "Es comestible y de interés pesquero en varias zonas costeras."
+    ],
+    "imagenes": [
+      "img/chlamys-varius-1.webp",
+      "img/chlamys-varius-2.webp"
+    ]
+  }
+]
