@@ -185,8 +185,6 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 /* ---------- estadísticas ---------- */
 .sync { display: flex; gap: 8px; align-items: baseline; }
 .sync::before { content: ""; flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: var(--texto-suave); transform: translateY(-1px); }
-.sync.cuenta::before { background: var(--bien); }
-.sync.sin-respuesta::before { background: var(--mal); }
 .tabla-est { list-style: none; margin: 0; padding: 0; display: grid; }
 .fila { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid rgba(232, 227, 216, .1); }
 .fila .mini { width: 64px; aspect-ratio: 1; padding: 6px; }
@@ -405,7 +403,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     <div class="reinicio">
       <button type="button" class="boton-peligro" id="e-reiniciar">Reiniciar estadísticas</button>
       <div class="confirmar" id="e-confirmar" hidden>
-        <p>Se borrarán el nivel y los aciertos de todas las muestras, también en tus otros dispositivos.</p>
+        <p>Se borrarán el nivel y los aciertos de todas las muestras de este navegador.</p>
         <div class="acciones">
           <button type="button" class="boton-peligro" id="e-si">Sí, reiniciar</button>
           <button type="button" class="boton-borde" id="e-no">Cancelar</button>
@@ -484,17 +482,20 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       .replace(/[^a-z0-9]+/g, " ").trim()
       .replace(/^(el|la|los|las|un|una|unos|unas|lo)\s+/, "").replace(/\s+/g, " ");
   }
+  // Una sola tabla por tipo: de aquí salen la colección, los rótulos de la ficha, el artículo de las
+  // pistas genéricas, los botones de tipo, los nombres del recuento y el título de La colección.
+  const ORDEN_TIPOS = ["roca", "mineral", "fosil", "estructura-geologica", "espacio", "planta", "hongo-liquen", "animal", "histologia", "ser-vivo"];
   const TIPOS = {
-    "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"] },
-    "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"] },
-    "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"] },
-    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] },
-    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"] },
-    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"] },
-    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"] },
-    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"] },
-    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"] },
-    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"] }
+    "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"], articulo: "un fósil", filtro: "Fósiles", uno: "fósil", varios: "fósiles", geotitulo: "Fósiles" },
+    "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"], articulo: "un mineral", filtro: "Minerales", uno: "mineral", varios: "minerales", geotitulo: "Minerales" },
+    "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"], articulo: "una roca", filtro: "Rocas", uno: "roca", varios: "rocas", geotitulo: "Otras rocas" },
+    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"], articulo: "un ser vivo", filtro: "Seres vivos", uno: "ser vivo", varios: "seres vivos", geotitulo: "Seres vivos" },
+    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"], articulo: "una estructura geológica", filtro: "Estructuras", uno: "estructura geológica", varios: "estructuras geológicas", geotitulo: "Estructuras geológicas" },
+    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"], articulo: "un objeto del espacio", filtro: "Espacio", uno: "objeto del espacio", varios: "objetos del espacio", geotitulo: "Espacio" },
+    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"], articulo: "una planta", filtro: "Plantas", uno: "planta", varios: "plantas", geotitulo: "Plantas" },
+    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"], articulo: "un hongo o un liquen", filtro: "Hongos y líquenes", uno: "hongo o liquen", varios: "hongos y líquenes", geotitulo: "Hongos y líquenes" },
+    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"], articulo: "un animal", filtro: "Animales", uno: "animal", varios: "animales", geotitulo: "Animales" },
+    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"], articulo: "un corte histológico", filtro: "Histología", uno: "corte histológico", varios: "cortes histológicos", geotitulo: "Histología" }
   };
   // Los 18 grupos del encargo (claude/encargo.md): el menú del inicio y sus recuentos. El detalle
   // reino › grupo › orden/familia se queda en La colección.
@@ -503,47 +504,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     "Hongos y líquenes", "Insectos", "Otros artrópodos", "Moluscos", "Otros invertebrados",
     "Peces", "Anfibios", "Reptiles", "Aves", "Mamíferos", "Histología", "Microorganismos"
   ];
-  const CAT_POR_TIPO = {
-    "mineral": "Minerales", "roca": "Rocas", "estructura-geologica": "Estructuras y relieve",
-    "espacio": "Espacio", "fosil": "Fósiles", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes"
-  };
-  const CAT_POR_GRUPO = [
-    [["insecta", "insectos", "hexapoda"], "Insectos"],
-    [["arthropoda", "arachnida", "aracnidos", "crustacea", "crustaceos", "malacostraca", "chilopoda",
-      "diplopoda", "myriapoda", "miriapodos", "merostomata", "pycnogonida"], "Otros artrópodos"],
-    [["mollusca", "bivalvia", "gastropoda", "cephalopoda", "scaphopoda", "polyplacophora",
-      "cefalopodos", "moluscos"], "Moluscos"],
-    [["porifera", "cnidaria", "anthozoa", "scyphozoa", "hydrozoa", "ctenophora", "annelida",
-      "polychaeta", "oligochaeta", "hirudinea", "echinodermata", "asteroidea", "echinoidea",
-      "holothuroidea", "ophiuroidea", "crinoidea", "bryozoa", "brachiopoda", "platyhelminthes",
-      "nematoda", "nematelmintos", "rotifera", "invertebrados"], "Otros invertebrados"],
-    [["actinopterygii", "chondrichthyes", "osteichthyes", "sarcopterygii", "elasmobranchii", "peces"], "Peces"],
-    [["amphibia", "anfibios", "anura", "caudata", "gymnophiona"], "Anfibios"],
-    [["reptilia", "reptiles", "squamata", "testudines", "crocodilia", "rhynchocephalia"], "Reptiles"],
-    [["aves"], "Aves"],
-    [["mammalia", "mamiferos"], "Mamíferos"]
-  ];
-  const CAT_MICRO = ["bacteria", "bacterias", "cianobacteria", "cianobacterias", "ciliado", "ciliados",
-    "protoctista", "protista", "protozoo", "protozoos", "arquea", "arqueas", "microorganismo",
-    "microorganismos", "virus", "viricete", "viricetes", "viridae", "heunggongvirae"];
-  // Categoría de una muestra: manda el campo `categoria` (lo rellenan montar_deck.py y el formato);
-  // si falta (p. ej. una tarjeta de prueba), se deriva del tipo y del grupo con la misma regla.
+  // Categoría de una muestra: la pone montar_deck.py (dueño único de la regla) y la trae cada tarjeta;
+  // aquí solo se comprueba que es uno de los 18 grupos.
   function categoriaDe(c) {
-    if (c.categoria) {
-      const dada = CATEGORIAS.filter((x) => norm(x) === norm(c.categoria))[0];
-      if (dada) return dada;
-    }
-    if (CAT_POR_TIPO[c.tipo]) return CAT_POR_TIPO[c.tipo];
-    if (c.tipo === "histologia" || c.tipo === "ser-vivo" || c.tipo === "animal") {
-      const texto = norm([c.reino, c.filo, c.orden].join(" "));
-      if (c.tipo !== "animal" && CAT_MICRO.some((p) => texto.includes(p))) return "Microorganismos";
-      if (c.tipo === "animal") {
-        for (const [claves, cat] of CAT_POR_GRUPO) if (claves.some((k) => texto.includes(k))) return cat;
-        return "Otros invertebrados";
-      }
-      return "Histología";
-    }
-    return "Otras muestras";
+    return CATEGORIAS.filter((x) => norm(x) === norm(c.categoria))[0] || "Otras muestras";
   }
   const tarjetas = [];
   const porId = new Map();
@@ -612,40 +576,38 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       }
       return { ok: false };
     }
-    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(/\s+/g, " ");
-    const en = norm(esperado);
-    if (dn === en) {
+    // Muestras identificadas solo a género («Vorticella sp.»): basta el género, con «sp.» o sin él.
+    const ESP = /\s+spp?\.?$/i;
+    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(ESP, "").replace(/\s+/g, " ");
+    const escrito = bruto.replace(ESP, "").trim();
+    const en = norm(esperado), nb = norm(escrito);
+    if (nb === en) {
       if (esTodoMayusculas(bruto)) return { ok: false, aviso: "En el examen, escribir todo en mayúsculas vale 0." };
-      if (vivo && limpiarMayus(bruto) !== limpiarMayus(esperado)) {
+      if (vivo && limpiarMayus(escrito) !== limpiarMayus(esperado)) {
         return { ok: false, aviso: "Ojo a la ortografía: el género con mayúscula inicial y la especie en minúscula." };
       }
       return { ok: true };
     }
-    if (distancia(dn, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
+    if (distancia(nb, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
     if (aceptados(c).includes(dn)) return { ok: false, aviso: "En el examen hay que poner el nombre científico." };
-    if (vivo) {
-      const gp = en.split(" ")[0], gd = dn.split(" ")[0];
+    if (vivo && en.includes(" ")) {
+      const gp = en.split(" ")[0], gd = nb.split(" ")[0];
       if (gp && gd === gp) return { ok: false, aviso: "Género correcto, pero la especie no." };
     }
     return { ok: false };
   }
   // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
   function pistasDe(c) {
-    const articulo = {
-      "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo",
-      "estructura-geologica": "una estructura geológica", "espacio": "un objeto del espacio",
-      "planta": "una planta", "hongo-liquen": "un hongo o un liquen", "animal": "un animal", "histologia": "un corte histológico"
-    };
     const nombre = c.nombre.trim(), palabras = nombre.split(/\s+/);
     const inicial = "Su nombre empieza por «" + nombre.charAt(0).toUpperCase() + "»";
     const extra = [];
-    if (c.tipo) extra.push("Es " + articulo[c.tipo] + " de la " + TIPOS[c.tipo].coleccion.charAt(0).toLowerCase() + TIPOS[c.tipo].coleccion.slice(1) + ".");
+    if (c.tipo) extra.push("Es " + TIPOS[c.tipo].articulo + " de la " + TIPOS[c.tipo].coleccion.charAt(0).toLowerCase() + TIPOS[c.tipo].coleccion.slice(1) + ".");
     extra.push(inicial + ".");
     extra.push(inicial + (palabras.length > 1 ? " y tiene " + palabras.length + " palabras." : " y tiene " + nombre.length + " letras."));
     return c.pistas.slice(0, MAX_PISTAS).concat(extra).slice(0, MAX_PISTAS);
   }
 
-  // ---------- estadísticas (este navegador y, si se puede, la cuenta) ----------
+  // ---------- estadísticas (solo este navegador: no hay cuenta) ----------
   const CLAVE = "visu-machine:estadisticas:v1";
   const vacio = () => ({ v: 1, reinicio: 0, muestras: {} });
   const num = (x) => (Number.isFinite(+x) && +x > 0 ? Math.floor(+x) : 0);
@@ -677,10 +639,8 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     });
     return r;
   }
-  // Frontera de almacenamiento: un único módulo con cargar()/guardar(). Hoy usa localStorage;
-  // para conectar una cuenta en el futuro basta con cambiar solo estas dos funciones (y llamar a
-  // fusionar() al recibir datos remotos), sin tocar el resto de la app. Mantiene la clave y la
-  // estructura por muestra originales ({nivel, vistas, primera, luego, falladas, t}).
+  // Frontera de almacenamiento: un único módulo con cargar()/guardar() sobre localStorage.
+  // Mantiene la clave y la estructura por muestra originales ({nivel, vistas, primera, luego, falladas, t}).
   const Almacen = {
     CLAVE,
     cargar() {
@@ -899,11 +859,11 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   // ---------- simulacro de examen ----------
   // Un objeto editable por comunidad: `n` es el número de muestras y `reparto`, el número por grupo.
   // Cada entrada del reparto lleva un `tipo` (uno o varios de: mineral, roca, fosil, estructura-geologica,
-  // espacio, planta, hongo-liquen, animal, histologia, ser-vivo) y/o un `grupo` (filo, clase, orden o reino;
-  // una o varias formas). Una muestra entra si cumple lo que se pida. Si un grupo no tiene muestras
-  // suficientes todavía, se avisa en pantalla y se completa con lo disponible. Para añadir una comunidad, se
-  // copia una entrada con su nombre. Los datos salen de `claude/visu-total-frecuencias.md` (reparto por
-  // comunidad); no se inventan cifras.
+  // espacio, planta, hongo-liquen, animal, histologia, ser-vivo) y/o una `categoria` (los 18 grupos del
+  // encargo: los mismos valores del campo `categoria` de cada tarjeta, que se leen con `categoriaDe`). Una
+  // muestra entra si cumple lo que se pida. Si una categoría todavía no tiene muestras suficientes, se avisa
+  // en pantalla y se completa con lo disponible. Para añadir una comunidad, se copia una entrada con su
+  // nombre. Los datos salen de `claude/visu-total-frecuencias.md` (reparto por comunidad); no se inventan cifras.
   const PERFILES_SIMULACRO = {
     "Madrid": { n: 60, reparto: null },
     "Castilla y León": { n: 50, reparto: null },
@@ -911,11 +871,11 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       { etiqueta: "Minerales", tipo: "mineral", n: 3 },
       { etiqueta: "Rocas", tipo: "roca", n: 3 },
       { etiqueta: "Plantas", tipo: "planta", n: 6 },
-      { etiqueta: "Artrópodos", grupo: ["Arthropoda", "Insecta", "Arachnida", "Crustacea", "Malacostraca", "Myriapoda", "Chilopoda", "Diplopoda"], n: 3 },
-      { etiqueta: "Moluscos", grupo: ["Mollusca"], n: 1 },
-      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes", "Osteichthyes"], n: 1 },
-      { etiqueta: "Aves", grupo: ["Aves"], n: 1 },
-      { etiqueta: "Reptiles y anfibios", grupo: ["Reptilia", "Amphibia", "Reptiles", "Anfibios"], n: 2 }
+      { etiqueta: "Artrópodos", categoria: ["Insectos", "Otros artrópodos"], n: 3 },
+      { etiqueta: "Moluscos", categoria: ["Moluscos"], n: 1 },
+      { etiqueta: "Peces", categoria: ["Peces"], n: 1 },
+      { etiqueta: "Aves", categoria: ["Aves"], n: 1 },
+      { etiqueta: "Reptiles y anfibios", categoria: ["Reptiles", "Anfibios"], n: 2 }
     ] },
     "La Rioja 2021": { n: 60, reparto: [
       { etiqueta: "Minerales", tipo: "mineral", n: 4 },
@@ -923,16 +883,14 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       { etiqueta: "Fósiles", tipo: "fosil", n: 4 },
       { etiqueta: "Geomorfología", tipo: "estructura-geologica", n: 4 },
       { etiqueta: "Citología e histología", tipo: "histologia", n: 4 },
-      { etiqueta: "Flores", tipo: "planta", grupo: ["Herbáceas", "Angiospermas"], n: 4 },
-      { etiqueta: "Árboles y arbustos", tipo: "planta", grupo: ["Árboles/arbustos", "Árboles", "Arbustos", "Gimnospermas"], n: 4 },
-      { etiqueta: "Helechos", tipo: "planta", grupo: ["Helechos", "Pteridófitos", "Pteridophyta"], n: 4 },
-      { etiqueta: "Liquen", tipo: "hongo-liquen", grupo: ["Líquenes"], n: 4 },
-      { etiqueta: "Aves", grupo: ["Aves"], n: 4 },
-      { etiqueta: "Mamíferos", grupo: ["Mammalia", "Mamíferos"], n: 4 },
-      { etiqueta: "Peces", grupo: ["Peces", "Actinopterygii", "Chondrichthyes"], n: 4 },
-      { etiqueta: "Anfibios y reptiles", grupo: ["Amphibia", "Reptilia", "Anfibios", "Reptiles"], n: 4 },
-      { etiqueta: "Crustáceos", grupo: ["Crustacea", "Crustáceos", "Malacostraca"], n: 4 },
-      { etiqueta: "Organismos microscópicos", grupo: ["Protoctista", "Protista", "Microorganismos"], n: 4 }
+      { etiqueta: "Plantas", categoria: ["Plantas"], n: 12 },
+      { etiqueta: "Hongos y líquenes", categoria: ["Hongos y líquenes"], n: 4 },
+      { etiqueta: "Aves", categoria: ["Aves"], n: 4 },
+      { etiqueta: "Mamíferos", categoria: ["Mamíferos"], n: 4 },
+      { etiqueta: "Peces", categoria: ["Peces"], n: 4 },
+      { etiqueta: "Anfibios y reptiles", categoria: ["Anfibios", "Reptiles"], n: 4 },
+      { etiqueta: "Otros artrópodos", categoria: ["Otros artrópodos"], n: 4 },
+      { etiqueta: "Microorganismos", categoria: ["Microorganismos"], n: 4 }
     ] },
     "La Rioja 2025": { n: 50, reparto: [
       { etiqueta: "Minerales y rocas", tipo: ["mineral", "roca"], n: 19 },
@@ -944,14 +902,9 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       { etiqueta: "Hongos", tipo: "hongo-liquen", n: 2 }
     ] }
   };
-  window.PERFILES_SIMULACRO = PERFILES_SIMULACRO;
   function coincide(c, ent) {
     if (ent.tipo) { const ts = [].concat(ent.tipo); if (!ts.includes(c.tipo)) return false; }
-    if (ent.grupo) {
-      const gs = [].concat(ent.grupo).map(norm);
-      const hay = [c.filo, c.grupo, c.orden, c.reino].map(norm).join(" ");
-      if (!gs.some((g) => g && hay.includes(g))) return false;
-    }
+    if (ent.categoria && ![].concat(ent.categoria).includes(categoriaDe(c))) return false;
     return true;
   }
   // Arma la lista del simulacro: coge n muestras por grupo (sin repetir); si a un grupo le faltan, lo apunta
@@ -1322,10 +1275,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   // ---------- la colección: todas las muestras, por grupos, con su ficha ----------
   // Sección de la colección: los tipos con reino/grupo/orden se agrupan por «reino · grupo · orden/familia»
   // (en orden alfabético); los geológicos, por su tipo (las rocas, por su origen).
-  const GEO_TITULO = {
-    "mineral": "Minerales", "fosil": "Fósiles", "estructura-geologica": "Estructuras geológicas", "espacio": "Espacio",
-    "ser-vivo": "Seres vivos", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes", "animal": "Animales", "histologia": "Histología"
-  };
+  const GEO_TITULO = Object.fromEntries(ORDEN_TIPOS.map((t) => [t, TIPOS[t].geotitulo]));
   const ROCA_TITULO = { ignea: "Rocas ígneas", sedimentaria: "Rocas sedimentarias", metamorfica: "Rocas metamórficas", roca: "Otras rocas" };
   function seccionDe(c) {
     const niveles = [c.reino, c.filo, c.orden].filter(Boolean);
@@ -1333,17 +1283,8 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (c.tipo === "roca") return ROCA_TITULO[c.grupo] || "Otras rocas";
     return GEO_TITULO[c.tipo] || "Otras muestras";
   }
-  const FILTROS = [
-    ["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"],
-    ["estructura-geologica", "Estructuras"], ["espacio", "Espacio"], ["planta", "Plantas"],
-    ["hongo-liquen", "Hongos y líquenes"], ["animal", "Animales"], ["histologia", "Histología"], ["ser-vivo", "Seres vivos"]
-  ];
-  const NOMBRES_TIPO = [
-    ["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"],
-    ["estructura-geologica", "estructura geológica", "estructuras geológicas"], ["espacio", "objeto del espacio", "objetos del espacio"],
-    ["planta", "planta", "plantas"], ["hongo-liquen", "hongo o liquen", "hongos y líquenes"],
-    ["animal", "animal", "animales"], ["histologia", "corte histológico", "cortes histológicos"], ["ser-vivo", "ser vivo", "seres vivos"]
-  ];
+  const FILTROS = [["", "Todas"]].concat(ORDEN_TIPOS.map((t) => [t, TIPOS[t].filtro]));
+  const NOMBRES_TIPO = ORDEN_TIPOS.map((t) => [t, TIPOS[t].uno, TIPOS[t].varios]);
   const col = { tipo: "", prioridad: "", filo: "", comunidad: "", q: "", lista: [], pos: 0, scroll: 0 };
   const cuantas = (tipo) => tarjetas.filter((c) => c.tipo === tipo).length;
   function nuevaFila(caja, etiqueta) {
@@ -1680,12 +1621,14 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   });
 
   // ---------- exportar / importar estadísticas ----------
+  let urlDescarga = "";
   function refrescarDescarga() {
     const codigo = exportarEstadisticas();
     $("e-exportar-texto").value = codigo;
     try {
-      const url = URL.createObjectURL(new Blob([codigo], { type: "application/json" }));
-      $("e-descargar").href = url;
+      if (urlDescarga) URL.revokeObjectURL(urlDescarga);
+      urlDescarga = URL.createObjectURL(new Blob([codigo], { type: "application/json" }));
+      $("e-descargar").href = urlDescarga;
     } catch (e) {}
   }
   $("e-exportar").addEventListener("click", () => {
@@ -1747,7 +1690,6 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   });
 
   pintarInicio();
-  pintarSync();
   mostrar("inicio");
 })();
 </script>
