@@ -36,16 +36,16 @@
     "url": "https://www.inaturalist.org/photos/636201459"
   },
   "acanthodactylus-erythrurus-1": {
-    "autor": "Daniel Heras González",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/395509561",
-    "url": "https://www.inaturalist.org/observations/395509561"
+    "autor": "Benny Trapp",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Acanthodactylus_erythrurus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny_Trapp_Acanthodactylus_erythrurus.jpg"
   },
   "acanthodactylus-erythrurus-2": {
-    "autor": "Daniel Heras González",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/395453049",
-    "url": "https://www.inaturalist.org/observations/395453049"
+    "autor": "Luis Fernández García",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Acanthodactylus_erythrurus_20190529a.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Acanthodactylus_erythrurus_20190529a.jpg"
   },
   "acantilado-2": {
     "autor": "Dietmar Rabich",
@@ -2292,10 +2292,11 @@
     "url": "https://commons.wikimedia.org/wiki/File:Caprimulgus_ruficollis_-Portugal-8.jpg"
   },
   "capros-aper-1": {
-    "autor": "Vsevolod Rudyi",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/301148764",
-    "url": "https://www.inaturalist.org/observations/301148764"
+    "autor": "tunicatedreamz",
+    "licencia": "CC-BY",
+    "enlace": "https://www.inaturalist.org/photos/686775498",
+    "url": "https://www.inaturalist.org/photos/686775498",
+    "titulo_origen": null
   },
   "capros-aper-2": {
     "autor": "Daniel Benák",
@@ -3548,16 +3549,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_in_France.jpg"
   },
   "corema-album-1": {
-    "autor": "Krzysztof Ziarnek, Kenraiz",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Corema_album_kz01.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Corema_album_kz01.jpg"
+    "autor": "walkalgarve_com",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/758831649",
+    "url": "https://www.inaturalist.org/photos/758831649"
   },
   "corema-album-2": {
-    "autor": "Balles2601",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Corema_album_2601.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Corema_album_2601.JPG"
+    "autor": "donalddavesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/761267849",
+    "url": "https://www.inaturalist.org/photos/761267849"
   },
   "corema-album-3": {
     "autor": "Júlio Reis (Tintazul)",
@@ -4600,16 +4601,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Enterobacter_cloacae_in_wet_mount.jpg"
   },
   "epidalea-calamita-1": {
-    "autor": "Gonzalo Ganda Álvarez",
+    "autor": "Diego González Dopico",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/418685648",
-    "url": "https://www.inaturalist.org/observations/418685648"
+    "enlace": "https://www.inaturalist.org/observations/324499936",
+    "url": "https://www.inaturalist.org/observations/324499936"
   },
   "epidalea-calamita-2": {
-    "autor": "Gonzalo Ganda Álvarez",
+    "autor": "Juan C. Espinosa",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/418683454",
-    "url": "https://www.inaturalist.org/observations/418683454"
+    "enlace": "https://www.inaturalist.org/observations/188909387",
+    "url": "https://www.inaturalist.org/observations/188909387"
   },
   "epididimo": {
     "autor": "Nephron",
@@ -6649,10 +6650,10 @@
     "url": "https://www.inaturalist.org/observations/53351306"
   },
   "hylotelephium-telephium-1": {
-    "autor": "Didier Descouens",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hylotelephium_telephium_-_flowers.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hylotelephium_telephium_-_flowers.jpg"
+    "autor": "Rubén (laboratorio)",
+    "licencia": "Foto propia del proyecto",
+    "enlace": "",
+    "url": ""
   },
   "hylotelephium-telephium-2": {
     "autor": "Diego Delso",
@@ -6963,10 +6964,10 @@
     "url": "https://www.inaturalist.org/photos/21991368"
   },
   "lacerta-viridis-1": {
-    "autor": "Daniel K",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/417759878",
-    "url": "https://www.inaturalist.org/observations/417759878"
+    "autor": "Zoltán Stekkelpak",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/photos/78525948",
+    "url": "https://www.inaturalist.org/photos/78525948"
   },
   "lacerta-viridis-2": {
     "autor": "Skjold Søndergaard",
@@ -7275,16 +7276,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg"
   },
   "lepidorhombus-whiffiagonis-1": {
-    "autor": "Sin autor (CC0)",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/389172605",
-    "url": "https://www.inaturalist.org/observations/389172605"
-  },
-  "lepidorhombus-whiffiagonis-2": {
     "autor": "Viktor V. Grøtan",
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/7728045",
     "url": "https://www.inaturalist.org/observations/7728045"
+  },
+  "lepidorhombus-whiffiagonis-2": {
+    "autor": "morten66",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/389172605",
+    "url": "https://www.inaturalist.org/observations/389172605"
   },
   "lepista-nuda-1": {
     "autor": "francescocecere",
@@ -7671,10 +7672,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:2021-01_Amsterdam_Island_-_lycopodium_clavatum_16.jpg"
   },
   "lynx-pardinus-2": {
-    "autor": "Tracy Gould",
+    "autor": "antoterryn",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/359787729",
-    "url": "https://www.inaturalist.org/observations/359787729"
+    "enlace": "https://www.inaturalist.org/observations/373877593",
+    "url": "https://www.inaturalist.org/observations/373877593"
   },
   "lyrurus-tetrix-1": {
     "autor": "Nigel Voaden",
@@ -7845,16 +7846,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg"
   },
   "malpolon-monspessulanus-1": {
-    "autor": "Naturalista",
+    "autor": "Sara Navarro",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/412193348",
-    "url": "https://www.inaturalist.org/observations/412193348"
+    "enlace": "https://www.inaturalist.org/observations/85968234",
+    "url": "https://www.inaturalist.org/observations/85968234"
   },
   "malpolon-monspessulanus-2": {
-    "autor": "Diego González Dopico",
+    "autor": "Samuel GUIRAUDOU",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/412155663",
-    "url": "https://www.inaturalist.org/observations/412155663"
+    "enlace": "https://www.inaturalist.org/observations/415278906",
+    "url": "https://www.inaturalist.org/observations/415278906"
   },
   "mamestra-brassicae-1": {
     "autor": "SteveM4560",
@@ -8109,10 +8110,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg"
   },
   "merluccius-merluccius-1": {
-    "autor": "Karim Haddad",
+    "autor": "jujurenoult",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/409980129",
-    "url": "https://www.inaturalist.org/observations/409980129"
+    "enlace": "https://www.inaturalist.org/photos/207798547",
+    "url": "https://www.inaturalist.org/photos/207798547"
   },
   "merluccius-merluccius-2": {
     "autor": "leahmv",
@@ -9167,16 +9168,16 @@
     "url": "https://www.inaturalist.org/observations/151142371"
   },
   "ortosa-1": {
-    "autor": "Shannon Heinle",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Orthoclase_(GeoDIL_number_-_2912).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Orthoclase_(GeoDIL_number_-_2912).jpg"
-  },
-  "ortosa-2": {
     "autor": "Didier Descouens",
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:OrthoclaseBresil.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:OrthoclaseBresil.jpg"
+  },
+  "ortosa-2": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:AdulaireSuisse2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:AdulaireSuisse2.jpg"
   },
   "oryctolagus-cuniculus-1": {
     "autor": "Vi Murphy",
@@ -9209,10 +9210,10 @@
     "url": "https://www.inaturalist.org/photos/26434743"
   },
   "osphranter-rufus-2": {
-    "autor": "dhobern",
+    "autor": "Patrick Connolly",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/342150268",
-    "url": "https://www.inaturalist.org/photos/342150268"
+    "enlace": "https://www.inaturalist.org/observations/417824745",
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769677392/original.jpg"
   },
   "ostrea-1": {
     "autor": "H. Zell",
@@ -10421,16 +10422,18 @@
     "url": "https://www.inaturalist.org/observations/250180799"
   },
   "pollachius-pollachius-1": {
-    "autor": "Mike King",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/414119180",
-    "url": "https://www.inaturalist.org/observations/414119180"
+    "autor": "Arturo Nikolai",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Abadejo_(632486471).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Abadejo_(632486471).jpg",
+    "titulo_origen": "File:Abadejo (632486471).jpg"
   },
   "pollachius-pollachius-2": {
-    "autor": "Zac Peterson",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/412880037",
-    "url": "https://www.inaturalist.org/observations/412880037"
+    "autor": "Olivier Dugornay (Ifremer)",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lieu_jaune_(Pollachius_pollachius)_(Ifremer_00575-68677).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lieu_jaune_(Pollachius_pollachius)_(Ifremer_00575-68677).jpg",
+    "titulo_origen": "File:Lieu jaune (Pollachius pollachius) (Ifremer 00575-68677).jpg"
   },
   "polybius-depurator-1": {
     "autor": "Bernard Picton",
@@ -10679,16 +10682,16 @@
     "url": "https://www.inaturalist.org/photos/160799587"
   },
   "psammodromus-algirus-1": {
-    "autor": "Daniel Tomas-López",
+    "autor": "Diego González Dopico",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/416926349",
-    "url": "https://www.inaturalist.org/observations/416926349"
+    "enlace": "https://www.inaturalist.org/photos/502698929",
+    "url": "https://www.inaturalist.org/photos/502698929"
   },
   "psammodromus-algirus-2": {
-    "autor": "Roy Lowry",
+    "autor": "Diego González Dopico",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/418225731",
-    "url": "https://www.inaturalist.org/observations/418225731"
+    "enlace": "https://www.inaturalist.org/photos/502251770",
+    "url": "https://www.inaturalist.org/photos/502251770"
   },
   "psammodromus-edwarsianus-1": {
     "autor": "Donald Davesne",
@@ -11513,16 +11516,18 @@
     "url": "https://www.inaturalist.org/observations/112536520"
   },
   "scophthalmus-maximus-1": {
-    "autor": "Yves Bas",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/320001699",
-    "url": "https://www.inaturalist.org/observations/320001699"
+    "autor": "biology_student_belgium",
+    "licencia": "CC-BY",
+    "enlace": "https://www.inaturalist.org/photos/763418662",
+    "url": "https://www.inaturalist.org/photos/763418662",
+    "titulo_origen": null
   },
   "scophthalmus-maximus-2": {
-    "autor": "Geoff Morgan",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/376930613",
-    "url": "https://www.inaturalist.org/observations/376930613"
+    "autor": "geoffmorgan",
+    "licencia": "CC-BY",
+    "enlace": "https://www.inaturalist.org/photos/689224134",
+    "url": "https://www.inaturalist.org/photos/689224134",
+    "titulo_origen": null
   },
   "scophthalmus-rhombus-1": {
     "autor": "jujurenoult",
@@ -13027,8 +13032,8 @@
   "ulva-lactuca-1": {
     "autor": "W.carter",
     "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1_-_cropped.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1_-_cropped.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_1.jpg"
   },
   "ulva-lactuca-2": {
     "autor": "Tigerente",
@@ -13477,8 +13482,8 @@
   "yeso-fibroso-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_3.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_3.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Satin_spar_gypsum_(Cropwell_Bishop_Formation,_Lower_Triassic;_near_Derby,_England)_1.jpg"
   },
   "yeso-rosa-1": {
     "autor": "Daderot",
