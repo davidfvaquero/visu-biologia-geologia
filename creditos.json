@@ -1506,10 +1506,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_%28Pentremites_godoni%29,_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg"
   },
   "blastoides-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
+    "autor": "Diego Delso",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_(Pentremites_godoni),_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_(Pentremites_godoni),_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg"
   },
   "blenda-1": {
     "autor": "James St. John",
@@ -13569,5 +13569,11 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/44914319",
     "url": "https://www.inaturalist.org/photos/44914319"
+  },
+  "blastoides-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
   }
 }

@@ -38406,7 +38406,7 @@ window.DECK = {
         "Fósiles abundantes en calizas del Carbonífero de EE. UU. y Reino Unido."
       ],
       "imagenes": [
-        "img/blastoides-1.webp"
+        "img/blastoides-2.webp"
       ]
     },
     {
