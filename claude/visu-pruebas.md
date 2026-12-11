@@ -12,6 +12,7 @@ Los scripts están en **`herramientas/pruebas/`**:
 | `test_session.py` | Juega una sesión completa a tamaño móvil (390x760) y recorre la colección, el resumen, las estadísticas y el módulo de guardado. |
 | `test_nuevos.py` | Prueba los tipos nuevos y lo añadido: elegir de qué se examina, los 6 rótulos de cada tipo, varias fotos por muestra con su crédito por foto, la colección por reino › grupo › orden y los filtros por grupo, prioridad y comunidad. Saca capturas de móvil **390x844** de un tipo nuevo. |
 | `shot_carta.py <id>` | Capturas a tamaño móvil de una tarjeta: inicio, pregunta, pistas, ficha y su ficha en la colección. |
+| `test_categorias.py` | Comprueba que la regla de categorías tiene una sola dueña (`montar_deck.py`): la lista `CATEGORIAS` de `index.html` coincide y todas las tarjetas de `deck.js` traen la categoría que da la regla. |
 | `test_duplicados.py` | Prueba de `herramientas/validar_lote.py`: da FALLO con una muestra nueva cuyo nombre o científico ya está en `deck.js` y «lote correcto» con un lote limpio. |
 | `comprobar_fusion.py` | Comprueba que la fusión de muestras repetidas no perdió ningún id, foto, alternativa ni crédito, contra la foto fija `fusion_antes.json`. |
 
@@ -55,6 +56,7 @@ Desde la raíz del proyecto, las dos comprobaciones de datos (no necesitan servi
 ```bash
 python3 herramientas/pruebas/test_duplicados.py    # «RESULTADO: todo bien»: el validador falla con nombres repetidos
 python3 herramientas/pruebas/comprobar_fusion.py   # «RESULTADO: fusión correcta»: la fusión no perdió nada
+python3 herramientas/pruebas/test_categorias.py    # «RESULTADO: categorias bien»: una sola regla de categorías
 ```
 
 `lotes/_prueba/` es la prueba de la app (tres muestras que ya existen en el deck): el validador la rechaza por
@@ -112,7 +114,8 @@ Saca capturas de móvil 390x844; en el proyecto quedan copias reducidas en `clau
   tipo-nuevo-coleccion.png).
 
 El lote `lotes/_prueba/` (3 tarjetas, con fotos de muestras que ya existen) **no se monta** en el deck final:
-`montar_deck.py` salta los lotes que empiezan por `_`. `test_nuevos.py` lo añade solo para probar.
+`montar_deck.py` solo monta los lotes que se le nombran, y este no se nombra. `test_nuevos.py` lo añade solo
+para probar.
 
 ## root/fonts.css
 

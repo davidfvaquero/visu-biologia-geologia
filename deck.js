@@ -7,7 +7,7 @@
 //                Fósiles, Plantas, Hongos y líquenes, Insectos, Otros artrópodos, Moluscos, Otros
 //                invertebrados, Peces, Anfibios, Reptiles, Aves, Mamíferos, Histología, Microorganismos).
 //                Es lo que ofrece el menú del inicio; el detalle reino › grupo › orden se queda en La colección.
-//                Lo rellena herramientas/montar_deck.py (si falta, se deriva de tipo y grupo).
+//                Lo rellena herramientas/montar_deck.py; la app lo lee tal cual (no lo deduce).
 //   imagen       foto depurada en img/ (WebP); o varias con `imagenes: [..]` (sale una al azar en cada diapositiva)
 //   nombre       respuesta principal; alternativas: otras respuestas válidas
 //   pistas       2 pistas que el usuario puede pedir (cada una gasta un intento): la 1, general

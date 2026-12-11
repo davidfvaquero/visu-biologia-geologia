@@ -114,6 +114,8 @@ Los datos no cumplen lo que pide el encargo: «reino, grupo (filo o clase) y ord
 **Arreglo:** que el lote sea obligatorio: `if not lotes: raise SystemExit("Uso: montar_deck.py <lote> [<lote>…]")`, y borrar la rama que lista todos los lotes.
 **Comprobar:** `python3 herramientas/montar_deck.py` tiene que terminar con el mensaje de uso y sin tocar `deck.js` (`git diff --quiet deck.js`).
 
+**Hecho (fase 2, 2026-12-11):** el lote es obligatorio: sin argumentos sale con «Uso: montar_deck.py [deck.js] <lote> [<lote>…]» (código 1) antes de leer `deck.js`, y se borró la rama que listaba todos los lotes. El docstring ya dice la verdad (también monta los lotes con «_» si se nombran). `claude/visu-formato-lote.md` ya no anuncia el «sin lote».
+
 ---
 
 ## 🟡 Media
