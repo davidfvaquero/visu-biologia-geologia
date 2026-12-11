@@ -26,5 +26,33 @@
       "El vencejo común es más oscuro y de alas más estrechas; este es pardo y de cola más profunda.",
       "Cría en colonias en paredes de edificios y cortados."
     ]
+  },
+  {
+    "id": "aerodramus-fuciphagus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [],
+    "nombre": "Aerodramus fuciphagus",
+    "alternativas": [
+      "Salangana nidificante",
+      "Vencejo de nido comestible"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Aerodramus fuciphagus",
+    "pistas": [
+      "Ave pequeña parda de alas finas que cría dentro de cuevas y se guía por chasquidos.",
+      "Construye con saliva un cuenco diminuto que se recoge para hacer sopa."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae; salangana del sureste asiático.",
+      "Parda oscura, pequeña, con alas muy estrechas, cola cuadrada y patas diminutas.",
+      "Sureste asiático, Indonesia y algunas islas del Índico y el Pacífico; cuevas y acantilados.",
+      "Ecolocaliza para orientarse en la oscuridad de las cuevas y caza insectos en vuelo.",
+      "Otras salanganas hacen el nido con musgo o plumas; esta lo construye con saliva.",
+      "Sus nidos son muy explotados para la sopa de nido, aunque la especie no está amenazada."
+    ]
   }
 ]

@@ -3,7 +3,7 @@
     "id": "pulmon-alveolos",
     "tipo": "histologia",
     "categoria": "Histología",
-    "imagenes": ["img/pulmon-alveolos-1.webp", "img/pulmon-alveolos-2.webp", "img/pulmon-alveolos-3.webp"],
+    "imagenes": ["img/pulmon-alveolos-1.webp", "img/pulmon-alveolos-3.webp"],
     "nombre": "Pulmón",
     "alternativas": ["Alvéolos pulmonares", "Tejido pulmonar", "Parénquima pulmonar"],
     "prioridad": "C",

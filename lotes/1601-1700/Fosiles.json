@@ -30,10 +30,7 @@
     "id": "diente-de-megalodon",
     "tipo": "fosil",
     "categoria": "Fósiles",
-    "imagenes": [
-      "img/megalodon-1.webp",
-      "img/megalodon-2.webp"
-    ],
+    "imagenes": ["img/megalodon-1.webp"],
     "nombre": "Diente de megalodón",
     "alternativas": [
       "Otodus megalodon",

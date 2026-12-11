@@ -1,1 +1,183 @@
-[]
+[
+  {
+    "id": "hydroporus-palustris",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Hydroporus palustris",
+    "alternativas": [
+      "Hydroporus palustris"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Hydroporus palustris",
+    "pistas": [
+      "Escarabajo diminuto y convexo que bucea entre la hojarasca de charcas y turberas.",
+      "Sus élitros pardos están punteados; las patas traseras reman y el adulto vuela."
+    ],
+    "info": [
+      "Escarabajo acuático de la familia Dytiscidae.",
+      "Pequeño (4-5 mm), ovalado y convexo, pardo oscuro con élitros punteados.",
+      "Charcas, turberas y aguas someras con hojarasca de Europa.",
+      "Depredador de larvas de mosquito y pequeños invertebrados.",
+      "El género tiene muchas especies parecidas; se separan por el pronoto y los élitros.",
+      "Los dítiscos pequeños nadan con las patas y pasan el invierno como adultos."
+    ]
+  },
+  {
+    "id": "graphoderus-cinereus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Graphoderus cinereus",
+    "alternativas": [
+      "Graphoderus cinereus"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Graphoderus cinereus",
+    "pistas": [
+      "Escarabajo ovalado que nada en charcas; sus élitros pardos llevan puntos y bandas claras.",
+      "Caza renacuajos e insectos bajo el agua y sube a la superficie a tomar aire."
+    ],
+    "info": [
+      "Escarabajo acuático (coleóptero) de la familia Dytiscidae.",
+      "Cuerpo ovalado de unos 14-16 mm; élitros pardos con puntos y bandas amarillentas.",
+      "Aguas quietas con vegetación: lagunas, charcas y remansos de Europa y Asia.",
+      "Adulto y larva son depredadores; respiran aire de la superficie.",
+      "Graphoderus zonatus es parecido pero con otro patrón de manchas.",
+      "Indicador de aguas limpias; vuela de noche para colonizar charcas nuevas."
+    ]
+  },
+  {
+    "id": "hydroporus-memnonius",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Hydroporus memnonius",
+    "alternativas": [
+      "Hydroporus memnonius"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Hydroporus memnonius",
+    "pistas": [
+      "Pequeño buceador pardo de aguas ácidas y turberas, casi esférico y muy convexo.",
+      "Muy parecido a otros de su género; se separa por la forma del pronoto."
+    ],
+    "info": [
+      "Escarabajo acuático de la familia Dytiscidae.",
+      "De 4 a 4,5 mm, ovalado, pardo oscuro y con punteado fino en los élitros.",
+      "Turberas, charcas ácidas y acequias con musgo del oeste de Europa.",
+      "Larva y adulto cazan invertebrados acuáticos.",
+      "Muy parecido a Hydroporus palustris; se distingue por el pronoto y la genitalia.",
+      "Vive en medios ácidos, cada vez más escasos."
+    ]
+  },
+  {
+    "id": "hyphydrus-ovatus",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Hyphydrus ovatus",
+    "alternativas": [
+      "Hyphydrus ovatus"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Dytiscidae",
+    "cientifico": "Hyphydrus ovatus",
+    "pistas": [
+      "Escarabajo acuático redondeado como una canica, pardo rojizo y con élitros estriados.",
+      "Se posa en plantas de charcas y lagunas; nada con las patas y vuela de noche."
+    ],
+    "info": [
+      "Escarabajo acuático de la familia Dytiscidae.",
+      "Cuerpo muy convexo y redondeado (4-5 mm), pardo-rojizo con élitros estriados.",
+      "Charcas, lagunas y aguas lentas con vegetación de Europa y Asia.",
+      "Depredador de invertebrados; se posa en plantas acuáticas.",
+      "Su forma casi esférica lo distingue de otros dítiscos pequeños.",
+      "Los adultos vuelan bien y colonizan charcas nuevas."
+    ]
+  },
+  {
+    "id": "tapinoma-erraticum",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Tapinoma erraticum",
+    "alternativas": [
+      "Tapinoma erraticum"
+    ],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Formicidae",
+    "cientifico": "Tapinoma erraticum",
+    "pistas": [
+      "Hormiga minúscula y nerviosa, negra o parda, que corre en filas por el suelo.",
+      "Sus nidos quedan bajo piedras y tienen varias reinas; entra en casas en verano."
+    ],
+    "info": [
+      "Hormiga de la familia Formicidae.",
+      "Muy pequeña (2-3 mm), negra o parda, con obreras de movimiento rápido.",
+      "Prados secos, matorrales y jardines del sur de Europa.",
+      "Colonias con varias reinas; anidan bajo piedras y comen insectos y líquidos azucarados.",
+      "Tapinoma nigerrimum es parecida; se separan por la mandíbula y el olor.",
+      "No es peligrosa, pero puede entrar en las casas en verano."
+    ]
+  },
+  {
+    "id": "nido-de-vespa-velutina",
+    "tipo": "animal",
+    "categoria": "Insectos",
+    "imagenes": [],
+    "nombre": "Nido de Vespa velutina",
+    "alternativas": [
+      "Nido de avispa asiática",
+      "Nido de velutina"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Insecta",
+    "orden": "Vespidae",
+    "cientifico": "Vespa velutina",
+    "pistas": [
+      "Bola de papel gris colgada de una rama o un alero, con un agujero lateral.",
+      "Lo construye un insecto invasor llegado de Asia; sus obreras cazan abejas."
+    ],
+    "info": [
+      "Nido de la avispa asiática (Vespa velutina), himenóptero de la familia Vespidae.",
+      "Nido de papel gris, esférico y con entrada lateral; puede medir más de 60 cm.",
+      "Ambientes urbanos y rurales del norte de la Península; especie invasora en Europa.",
+      "Colonia anual fundada por una reina; las obreras cazan abejas y otros insectos.",
+      "Los nidos de otras avispas son más pequeños o subterráneos.",
+      "Especie exótica invasora; su picadura es dolorosa pero no más grave que la de la avispa común."
+    ]
+  }
+]

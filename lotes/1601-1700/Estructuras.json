@@ -31,10 +31,7 @@
     "id": "cuello-volcanico",
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
-    "imagenes": [
-      "img/cuello-volcanico-1.webp",
-      "img/cuello-volcanico-2.webp"
-    ],
+    "imagenes": ["img/cuello-volcanico-2.webp"],
     "nombre": "Cuello volcánico",
     "alternativas": [
       "Chimenea volcánica",
@@ -60,10 +57,7 @@
     "id": "dique-volcanico",
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
-    "imagenes": [
-      "img/dique-volcanico-1.webp",
-      "img/dique-volcanico-2.webp"
-    ],
+    "imagenes": ["img/dique-volcanico-1.webp"],
     "nombre": "Dique volcánico",
     "alternativas": [
       "Dique de magma",
@@ -145,10 +139,7 @@
     "id": "pliegue-chevron",
     "tipo": "estructura-geologica",
     "categoria": "Estructuras y relieve",
-    "imagenes": [
-      "img/pliegue-chevron-1.webp",
-      "img/pliegue-chevron-2.webp"
-    ],
+    "imagenes": ["img/pliegue-chevron-1.webp"],
     "nombre": "Pliegue en chevrón",
     "alternativas": [
       "Pliegue en zigzag",

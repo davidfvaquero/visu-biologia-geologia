@@ -3,10 +3,7 @@
     "id": "crocidura-leucodon",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": [
-      "img/crocidura-leucodon-1.webp",
-      "img/crocidura-leucodon-2.webp"
-    ],
+    "imagenes": ["img/crocidura-leucodon-1.webp"],
     "nombre": "Crocidura leucodon",
     "alternativas": [
       "Musaraña bicolor",

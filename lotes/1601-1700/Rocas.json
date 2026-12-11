@@ -31,10 +31,7 @@
     "id": "sal-gema",
     "tipo": "roca",
     "categoria": "Rocas",
-    "imagenes": [
-      "img/sal-gema-1.webp",
-      "img/sal-gema-2.webp"
-    ],
+    "imagenes": ["img/sal-gema-2.webp"],
     "nombre": "Sal gema",
     "alternativas": [
       "Halitita",
