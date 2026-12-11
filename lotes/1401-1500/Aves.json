@@ -1,0 +1,252 @@
+[
+  {
+    "id": "pica-pica",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/pica-pica-1.webp", "img/pica-pica-2.webp"],
+    "nombre": "Pica pica",
+    "alternativas": ["Urraca", "Picaza"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Pica pica",
+    "pistas": [
+      "Ave blanquinegra de cola muy larga que brilla en azul y verde al sol.",
+      "Construye un nido con cúpula de ramas y esconde objetos brillantes."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Corvidae.",
+      "Blanco y negro con irisaciones azules y verdes en alas y cola; cola escalonada muy larga.",
+      "Campos, dehesas, parques y pueblos de casi toda Europa y Asia; común en España.",
+      "Omnívora y oportunista; nido con cúpula de ramas y territorial todo el año.",
+      "El rabilargo tiene el cuerpo azul y la cabeza negra; el arrendajo es pardo rosado con obispillo blanco.",
+      "Es una de las pocas aves que se reconoce en un espejo."
+    ]
+  },
+  {
+    "id": "apus-affinis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/apus-affinis-1.webp", "img/apus-affinis-2.webp"],
+    "nombre": "Apus affinis",
+    "alternativas": ["Vencejo moro", "Vencejo pequeño"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Apus affinis",
+    "pistas": [
+      "Ave aérea diminuta y parda con una mancha blanca en el obispillo y cola cuadrada.",
+      "Caza insectos sin parar en el aire y anida en colonias bajo aleros y puentes."
+    ],
+    "info": [
+      "Ave apodiforme de la familia Apodidae; un vencejo pequeño y rechoncho.",
+      "Pardo negruzco con obispillo blanco y cola cuadrada; alas cortas y anchas.",
+      "África y Asia suroccidental; en Europa es raro y aparece como divagante.",
+      "Insectívoro aéreo; caza en vuelo y cría en colonias bajo aleros, puentes y edificios.",
+      "El vencejo común es mayor y sin obispillo blanco; el vencejo pálido es más claro.",
+      "No está amenazado; sus colonias dependen de edificios y puentes."
+    ]
+  },
+  {
+    "id": "coturnix-delegorguei",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/coturnix-delegorguei-1.webp", "img/coturnix-delegorguei-2.webp"],
+    "nombre": "Coturnix delegorguei",
+    "alternativas": ["Codorniz arlequín", "Codorniz de Delegorgue"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Coturnix delegorguei",
+    "pistas": [
+      "Ave pequeña y rechoncha de pradera; el macho tiene la cara rayada en blanco y negro.",
+      "Vive en sabanas africanas y anida en el suelo entre la hierba."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae; una codorniz africana.",
+      "Macho con la cara rayada en blanco y negro y pecho castaño; hembra parda y rayada.",
+      "África subsahariana y sur de la península arábiga; praderas y sabanas con hierba alta.",
+      "Nidifica en el suelo; come semillas e insectos.",
+      "La codorniz común es más apagada y sin un dibujo tan marcado en la cara.",
+      "Abundante y no amenazada; se caza en algunos países."
+    ]
+  },
+  {
+    "id": "riparia-paludicola",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/riparia-paludicola-1.webp", "img/riparia-paludicola-2.webp"],
+    "nombre": "Riparia paludicola",
+    "alternativas": ["Avión paludícola", "Avión de garganta parda"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Riparia paludicola",
+    "pistas": [
+      "Pájaro parduzco que vuela rasante sobre el agua y excava un túnel para anidar.",
+      "Sin cola ahorquillada ni dorso azul, a diferencia de sus parientes del norte."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Hirundinidae; un avión de río africano.",
+      "Pequeño, pardo por arriba y blanquecino por abajo, sin collar oscuro.",
+      "Ríos, lagunas y humedales del África subsahariana.",
+      "Caza insectos en vuelo bajo sobre el agua; anida en túneles en taludes de arena.",
+      "La golondrina común tiene cola ahorquillada y dorso azul; esta es parda y de cola corta.",
+      "Común y no amenazada; sus colonias dependen de taludes arenosos."
+    ]
+  },
+  {
+    "id": "columba-guinea",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/columba-guinea-1.webp", "img/columba-guinea-2.webp"],
+    "nombre": "Columba guinea",
+    "alternativas": ["Paloma de Guinea", "Paloma moteada"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Columba guinea",
+    "pistas": [
+      "Ave gris con el ala salpicada de blanco y un anillo rojo en torno al ojo.",
+      "Vive en roquedos y ciudades del África subsahariana, en bandos."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae; una paloma africana.",
+      "Gris con manchas blancas en las alas y anillo rojo alrededor del ojo.",
+      "África subsahariana, en acantilados, roquedos y ciudades.",
+      "Gregaria; come semillas y granos en el suelo.",
+      "La paloma bravía es más clara y sin manchas blancas en el ala.",
+      "Muy abundante en África; no está amenazada."
+    ]
+  },
+  {
+    "id": "columba-arquatrix",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/columba-arquatrix-1.webp", "img/columba-arquatrix-2.webp"],
+    "nombre": "Columba arquatrix",
+    "alternativas": ["Paloma oliva", "Paloma de Ramerón"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Columbiformes",
+    "cientifico": "Columba arquatrix",
+    "pistas": [
+      "Ave grande y oscura, moteada de blanco, con pico y anillo del ojo amarillos.",
+      "Vive en bosques de montaña del este y el sur de África y come frutos."
+    ],
+    "info": [
+      "Ave columbiforme de la familia Columbidae; una paloma de bosque africana.",
+      "Grande y oscura, con manchas blancas en el ala, pico amarillo y anillo ocular amarillo.",
+      "Este y sur de África, de Etiopía al Cabo; bosques de montaña y plantaciones.",
+      "Come frutos y bayas en los árboles; es gregaria fuera de la cría.",
+      "La paloma de Guinea es gris y de ojo rojo; esta es oscura y de ojo amarillo.",
+      "Localmente común, aunque depende del bosque; no está amenazada."
+    ]
+  },
+  {
+    "id": "phasianus-versicolor",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/phasianus-versicolor-1.webp", "img/phasianus-versicolor-2.webp"],
+    "nombre": "Phasianus versicolor",
+    "alternativas": ["Faisán verde", "Faisán verde japonés"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Phasianus versicolor",
+    "pistas": [
+      "Gallo de monte de plumaje esmeralda oscuro, sin collar blanco, originario de Japón.",
+      "La hembra es parda y pasa desapercibida; vive en bosques y campos nipones."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae; el faisán verde de Japón.",
+      "Macho verde oscuro con reflejos metálicos y sin collar blanco; hembra parda y críptica.",
+      "Endémico de Japón; introducido en Hawái y en Norteamérica.",
+      "Come semillas, brotes e insectos; nidifica en el suelo.",
+      "El faisán común es cobrizo y con collar blanco; algunos autores consideran al verde una subespecie suya.",
+      "No está amenazado; es un ave cinegética en Japón."
+    ]
+  },
+  {
+    "id": "caprimulgus-macrurus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/caprimulgus-macrurus-1.webp", "img/caprimulgus-macrurus-2.webp"],
+    "nombre": "Caprimulgus macrurus",
+    "alternativas": ["Chotacabras colilargo", "Chotacabras de cola larga"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus macrurus",
+    "pistas": [
+      "Ave nocturna parda y mimética, con boca enorme que abre en vuelo y un apéndice caudal muy largo.",
+      "Descansa de día sobre la hojarasca y caza insectos al anochecer en Asia."
+    ],
+    "info": [
+      "Ave caprimulgiforme de la familia Caprimulgidae; un chotacabras asiático.",
+      "Plumaje pardo moteado y mimético, cola larga y boca muy ancha rodeada de cerdas.",
+      "Sur y sureste de Asia y Australia; bosques abiertos, sotos y bordes de camino.",
+      "Nocturno; caza insectos al vuelo al anochecer y descansa de día en el suelo.",
+      "Los demás chotacabras asiáticos tienen la cola más corta o el dibujo del ala distinto.",
+      "Su canto monótono, un «chock-chock» repetido, delata su presencia de noche."
+    ]
+  },
+  {
+    "id": "caprimulgus-asiaticus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/caprimulgus-asiaticus-1.webp", "img/caprimulgus-asiaticus-2.webp"],
+    "nombre": "Caprimulgus asiaticus",
+    "alternativas": ["Chotacabras de la India", "Chotacabras índico"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus asiaticus",
+    "pistas": [
+      "Ave nocturna de plumaje pardo listado que pasa el día inmóvil en el suelo.",
+      "En el sur de Asia su silbido repetido se oye al anochecer en matorrales secos."
+    ],
+    "info": [
+      "Ave caprimulgiforme de la familia Caprimulgidae; un chotacabras del sur de Asia.",
+      "Pardo grisáceo con manchas y listas, cola corta y alas puntiagudas.",
+      "India y sur de Asia; matorral seco, cultivos y claros de bosque.",
+      "Nocturno; caza insectos en vuelo y nidifica en el suelo, sin construir nido.",
+      "El chotacabras colilargo es mayor y tiene la cola mucho más larga.",
+      "Su silbido repetido en la oscuridad es lo que más se oye de él."
+    ]
+  },
+  {
+    "id": "lagopus-leucura",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": ["img/lagopus-leucura-1.webp", "img/lagopus-leucura-2.webp"],
+    "nombre": "Lagopus leucura",
+    "alternativas": ["Perdiz nival de cola blanca", "Lagópodo coliblanco"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Galliformes",
+    "cientifico": "Lagopus leucura",
+    "pistas": [
+      "Ave alpina cuyo plumaje invernal es inmaculado; mantiene claras las plumas del extremo trasero.",
+      "Vive por encima del bosque en las Rocosas y escarba en la nieve para dormir."
+    ],
+    "info": [
+      "Ave galliforme de la familia Phasianidae; una perdiz nival de Norteamérica.",
+      "Cambia de plumaje: blanco en invierno y pardo moteado en verano; cola blanca todo el año.",
+      "Montañas rocosas del oeste de Norteamérica, por encima del límite del bosque.",
+      "Come brotes, hojas y semillas; escarba en la nieve para refugiarse del frío.",
+      "La perdiz nival euroasiática es algo mayor y vive en la tundra y montañas del norte.",
+      "Es una de las aves que cría a mayor altitud en Norteamérica; no está amenazada."
+    ]
+  }
+]

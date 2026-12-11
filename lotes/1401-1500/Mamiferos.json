@@ -1,0 +1,77 @@
+[
+  {
+    "id": "rhinolophus-ferrumequinum",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/rhinolophus-ferrumequinum-1.webp", "img/rhinolophus-ferrumequinum-2.webp"],
+    "nombre": "Rhinolophus ferrumequinum",
+    "alternativas": ["Murciélago de herradura grande", "Murciélago grande de herradura"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Chiroptera",
+    "cientifico": "Rhinolophus ferrumequinum",
+    "pistas": [
+      "Quiróptero de talla considerable, con una hoja nasal ancha en forma de U sobre el hocico.",
+      "Duerme colgado en cuevas y desvanes y caza de noche guiándose por ultrasonidos."
+    ],
+    "info": [
+      "Quiróptero de la familia Rhinolophidae; el mayor de los murciélagos de herradura europeos.",
+      "Hocico con hoja nasal en herradura; pelaje pardo grisáceo y orejas grandes.",
+      "Europa, norte de África y Asia central y oriental; cuevas, minas y desvanes.",
+      "Insectívoro; caza de noche y emite ultrasonidos de unos 81 kHz.",
+      "El de herradura pequeño es mucho menor; los murciélagos de orejas largas no tienen hoja nasal.",
+      "En España está protegido y ha perdido refugios por molestias en cuevas y obras."
+    ]
+  },
+  {
+    "id": "rhinolophus-hipposideros",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/rhinolophus-hipposideros-1.webp", "img/rhinolophus-hipposideros-2.webp"],
+    "nombre": "Rhinolophus hipposideros",
+    "alternativas": ["Murciélago de herradura pequeño", "Murciélago pequeño de herradura"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Chiroptera",
+    "cientifico": "Rhinolophus hipposideros",
+    "pistas": [
+      "Quiróptero diminuto, pardo rojizo, con una hoja nasal ancha en forma de U.",
+      "Se refugia en cuevas y desvanes y apenas se aleja de su colonia."
+    ],
+    "info": [
+      "Quiróptero de la familia Rhinolophidae; el menor de los murciélagos de herradura europeos.",
+      "Muy pequeño, pardo rojizo, con hoja nasal en herradura y orejas anchas.",
+      "Europa occidental y central, norte de África y Asia occidental; cuevas y edificios.",
+      "Caza insectos entre la vegetación; vuela bajo y es muy sedentario.",
+      "El de herradura grande casi le dobla el tamaño y tiene el pelaje grisáceo.",
+      "Especie protegida; muy sensible a las molestias en los refugios."
+    ]
+  },
+  {
+    "id": "neomys-fodiens",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": ["img/neomys-fodiens-1.webp", "img/neomys-fodiens-2.webp"],
+    "nombre": "Neomys fodiens",
+    "alternativas": ["Musgaño de agua", "Musgaño patiblanco"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Neomys fodiens",
+    "pistas": [
+      "Pequeño mamífero de dorso negro y vientre blanco que bucea en arroyos.",
+      "Su hocico largo y su saliva venenosa le ayudan a inmovilizar presas acuáticas."
+    ],
+    "info": [
+      "Eulipotiflo de la familia Soricidae; un musgaño de hábitos acuáticos.",
+      "Dorso negro y vientre blanco, hocico largo y cola con quilla de pelos.",
+      "Europa y Asia templadas, junto a arroyos limpios, turberas y acequias.",
+      "Nada y bucea para cazar insectos, crustáceos y peces pequeños; su saliva es venenosa.",
+      "El musgaño de Cabrera es pardo y sin el contraste blanco y negro.",
+      "Indicador de aguas limpias; escaso y en regresión en el sur de su área."
+    ]
+  }
+]

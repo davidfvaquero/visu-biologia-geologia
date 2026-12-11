@@ -108,3 +108,42 @@ Fichas de 6 líneas según el tipo (mineral: Clase y fórmula · Cristales · Pr
 
 Sinónimos comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ningún id duplicado. `greenschist` sustituye a `conglomerado` (ya en `deck.js`).
 
+## Lote 15 · Vertebrados (tarjeta t_1284f0fb, perfil deepseek)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **23 muestras y 46 fotos** en `lotes/1401-1500/`.
+
+Salen de `lotes/pendientes-foto/` (ficha y pistas ya escritas): `brosme-brosme`, `sprattus-sprattus`, `pollachius-virens` y `lepidorhombus-boscii` (Peces) y `pica-pica` (Aves); esos ficheros de pendientes quedan vacíos. El resto son filas C libres de `claude/visu-total-lista.md` (todas «No ha caído · completar grupo»), comprobadas contra `deck.js`, `lotes/*/*.json`, `lotes/pendientes-foto/` y la lista de nombres y sinónimos.
+
+| id | Grupo | Prioridad | Fotos |
+|----|-------|-----------|-------|
+| brosme-brosme | Peces | C | 2 |
+| sprattus-sprattus | Peces | C | 2 |
+| pollachius-virens | Peces | C | 2 |
+| lepidorhombus-boscii | Peces | C | 2 |
+| scophthalmus-rhomus | Peces | C | 2 |
+| antimora-rostrata | Peces | C | 2 |
+| psammodromus-manuelae | Reptiles | C | 2 |
+| podarcis-filfolensis | Reptiles | C | 2 |
+| podarcis-tiliguerta | Reptiles | C | 2 |
+| lacerta-trilineata | Reptiles | C | 2 |
+| pica-pica | Aves | C | 2 |
+| apus-affinis | Aves | C | 2 |
+| coturnix-delegorguei | Aves | C | 2 |
+| riparia-paludicola | Aves | C | 2 |
+| columba-guinea | Aves | C | 2 |
+| columba-arquatrix | Aves | C | 2 |
+| phasianus-versicolor | Aves | C | 2 |
+| caprimulgus-macrurus | Aves | C | 2 |
+| caprimulgus-asiaticus | Aves | C | 2 |
+| lagopus-leucura | Aves | C | 2 |
+| rhinolophus-ferrumequinum | Mamíferos | C | 2 |
+| rhinolophus-hipposideros | Mamíferos | C | 2 |
+| neomys-fodiens | Mamíferos | C | 2 |
+
+- **Sinónimos y duplicados descartados en la selección**: `lacerta-lepida` (`timon-lepidus`, ya en `deck.js`), `hyla-arborea` (`hyla-molleri`, ya publicado), `bufo-calamita` (`epidalea-calamita`, ya en `deck.js`), `triturus-vulgaris` (`lissotriton-vulgaris`), `lacerta-viridis` (aparece ya como sinónimo en la ficha de `lacerta-bilineata`), `psammodromus-jeanneae` y `acanthodactylus-lineomaculatus` (GBIF los da como sinónimos de `P. algirus` y `A. erythrurus`, ya publicados). `tetrax-tetrao`, `circus-pygarus` y `bureo-lagopus` de la lista eran erratas de `tetrax-tetrax`, `circus-pygargus` y `buteo-lagopus`, **ya publicados en lotes 0601-0700 y 1001-1100**: se descartaron y se sustituyeron por `caprimulgus-macrurus`, `caprimulgus-asiaticus` y `lagopus-leucura`.
+- **Anfibios**: no queda ninguna fila B/C libre y con foto en el grupo; las 4 muestras del cupo «Anfibios y Reptiles» son reptiles.
+- **Cambio de nombre taxonómico**: `psammodromus-manuelae` se describe como especie separada de *Psammodromus algirus* en 2006 (antes *P. algirus manuelae*), y así consta en la ficha y en las alternativas.
+- Fotos de Wikimedia Commons e iNaturalist (CC0, CC BY, CC BY-SA, dominio público), depuradas con `herramientas/depurar_foto.py` en modo `recorte` (fondo natural conservado en todos los seres vivos), ~800 px de lado mayor y ≤90 KB, con crédito individual en `creditos.json`. Ninguna foto pasó a `img/dudosas/`.
+- Las parejas de fotos se revisaron a ojo en hojas de contactos (≤8 por hoja) y se descartaron todas las que llevaban manos, reglas, barras de color, etiquetas, dibujos, taxidermia, fondo negro o ejemplar diminuto. Las preexistentes `img/tetrax-tetrax-*.webp`, `img/circus-pygargus-1.webp` y `img/buteo-lagopus-1.webp` se restauraron a su versión publicada (`git checkout`).
+- `python3 herramientas/validar_lote.py 1401-1500`: sin fallos en estas 23 muestras (los fallos que quedan son de fragmentos de otras tarjetas, con ids ya montados en `deck.js`).
+

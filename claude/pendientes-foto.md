@@ -630,3 +630,8 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **Sigue pendiente `klippe`** (Estructuras): no hay ninguna foto limpia de un klippe real en Commons (los resultados de «klippe» son monedas con ese nombre, paisajes o rocas que no son klippes). Se queda con ficha y pistas.
 - **Se añade a pendientes `asteroideos`** (Fósiles): las fotos de Commons son estrellas de mar rotas o placas de crinoideos donde no se reconoce la estrella, o ejemplares de museo con etiqueta.
 - Wikimedia devolvió HTTP 429 a las descargas durante más de una hora a mitad del lote; se siguió bajando por `en.wikipedia.org/wiki/Special:FilePath` con esperas largas.
+
+## 10. Lote 15, vertebrados (t_1284f0fb, deepseek) — 2026-12-11
+- **Resueltas y publicadas en `lotes/1401-1500/`**: `brosme-brosme`, `sprattus-sprattus`, `pollachius-virens` y `lepidorhombus-boscii` (Peces) y `pica-pica` (Aves). Los ficheros `lotes/pendientes-foto/Peces.json` y `Aves.json` quedan vacíos.
+- Motivo de que llevaran varios lotes pendientes: las fotos de captura de estas especies suelen tener manos, reglas, hielo o etiquetas. Se resolvieron con tomas de iNaturalist y de Commons sin manos ni escalas (brosme sobre cubierta, espadín sobre grava, carbonero en acuario, gallo de cuatro manchas en mesa).
+- No queda ninguna muestra de estos grupos en `lotes/pendientes-foto/`.

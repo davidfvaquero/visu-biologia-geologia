@@ -1,0 +1,102 @@
+[
+  {
+    "id": "psammodromus-manuelae",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/psammodromus-manuelae-1.webp", "img/psammodromus-manuelae-2.webp"],
+    "nombre": "Psammodromus manuelae",
+    "alternativas": ["Lagartija colilarga occidental", "Psammodromus algirus manuelae"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Psammodromus manuelae",
+    "pistas": [
+      "Reptil pardo de cola larguísima, con dos líneas claras a lo largo del dorso.",
+      "Endémica del oeste peninsular; se esconde entre hojarasca y matorral mediterráneo."
+    ],
+    "info": [
+      "Saurio de la familia Lacertidae; antes se incluía en Psammodromus algirus.",
+      "Lagartija parda con dos líneas claras en el dorso y cola muy larga, casi el doble del cuerpo.",
+      "Endemismo del oeste y centro de la península ibérica; matorral y bosque mediterráneo.",
+      "Insectívora y muy activa al sol; se refugia entre hojarasca y maleza y pone de 3 a 8 huevos.",
+      "La lagartija colilarga oriental es casi idéntica; los estudios de ADN las separaron en 2006.",
+      "Especie descrita en 2006; abundante y no amenazada."
+    ]
+  },
+  {
+    "id": "podarcis-filfolensis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/podarcis-filfolensis-1.webp", "img/podarcis-filfolensis-2.webp"],
+    "nombre": "Podarcis filfolensis",
+    "alternativas": ["Lagartija de Malta", "Lagartija filfola"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis filfolensis",
+    "pistas": [
+      "Reptil verde con puntos negros que vive en muros y rocas de unas islas mediterráneas.",
+      "Los machos lucen la garganta azulada; solo existe en el archipiélago maltés."
+    ],
+    "info": [
+      "Saurio de la familia Lacertidae; endémico del archipiélago de Malta y de islotes cercanos.",
+      "Lagartija robusta, verde con puntos negros; los machos, con garganta azulada.",
+      "Muros, rocas costeras y matorral bajo de las islas maltesas.",
+      "Insectívora y heliófila; pone de 2 a 4 huevos en primavera.",
+      "Otras lagartijas verdes del Mediterráneo viven en el continente o tienen el dibujo del dorso distinto.",
+      "La población de la isla de Filfla es la mayor; la especie no está amenazada."
+    ]
+  },
+  {
+    "id": "podarcis-tiliguerta",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/podarcis-tiliguerta-1.webp", "img/podarcis-tiliguerta-2.webp"],
+    "nombre": "Podarcis tiliguerta",
+    "alternativas": ["Lagartija tirrena", "Lagartija de Cerdeña"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis tiliguerta",
+    "pistas": [
+      "Reptil esbelto de tonos pardos y verdosos con retícula oscura, de islas mediterráneas.",
+      "Solo vive en dos islas del Mediterráneo, desde la costa hasta unos 1.800 m."
+    ],
+    "info": [
+      "Saurio de la familia Lacertidae; endémico de Córcega y Cerdeña.",
+      "Lagartija esbelta, parda o verdosa con retícula oscura; unos 20 a 25 cm con la cola.",
+      "Terrenos secos y pedregosos de las dos islas, desde la costa hasta unos 1.800 m.",
+      "Insectívora y ovípara; la hembra pone entre 6 y 12 huevos.",
+      "La lagartija siciliana y la italiana viven en el continente; esta solo ocupa las islas tirrenas.",
+      "Muy abundante en las islas; no está amenazada."
+    ]
+  },
+  {
+    "id": "lacerta-trilineata",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": ["img/lacerta-trilineata-1.webp", "img/lacerta-trilineata-2.webp"],
+    "nombre": "Lacerta trilineata",
+    "alternativas": ["Lagarto verde de los Balcanes", "Lagarto verdinegro balcánico"],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta trilineata",
+    "pistas": [
+      "Reptil grande, de tonos esmeralda, con garganta azul en los machos y vientre amarillento.",
+      "El más común de los reptiles esmeralda del sureste europeo; frecuenta matorrales y dunas."
+    ],
+    "info": [
+      "Saurio de la familia Lacertidae; el lagarto verde más extendido de los Balcanes.",
+      "Grande y robusto, verde vivo; el macho tiene la garganta azul y el vientre amarillento.",
+      "Balcanes, de Croacia y Rumanía a Grecia y Turquía; matorral, bordes de cultivo y dunas.",
+      "Insectívoro y ovíparo; la hembra pone de 6 a 15 huevos.",
+      "El lagarto verde occidental es menor y vive en Europa occidental; este es mayor y balcánico.",
+      "Especie abundante, aunque pierde hábitat por la agricultura intensiva."
+    ]
+  }
+]
