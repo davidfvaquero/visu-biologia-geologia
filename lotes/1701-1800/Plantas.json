@@ -181,7 +181,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Salicaceae",
+    "orden": "Malpighiales",
     "cientifico": "Populus nigra",
     "pistas": [
       "Árbol de ribera con hojas romboidales de punta alargada y corteza que se agrieta en surcos oscuros.",
@@ -214,7 +214,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Juglandaceae",
+    "orden": "Fagales",
     "cientifico": "Juglans regia",
     "pistas": [
       "Árbol de hojas compuestas grandes y olorosas; sus frutos verdes guardan una cáscara rugosa.",
@@ -246,7 +246,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Ulmaceae",
+    "orden": "Rosales",
     "cientifico": "Ulmus minor",
     "pistas": [
       "Árbol de hojas ovales con dientes dobles y base desigual, y frutos alados redondos en primavera.",
@@ -280,7 +280,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Moraceae",
+    "orden": "Rosales",
     "cientifico": "Ficus carica",
     "pistas": [
       "Arbusto o arbolillo de hojas grandes lobuladas y ásperas que sueltan un jugo blanco al cortarlas.",
@@ -313,7 +313,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Malvaceae",
+    "orden": "Malvales",
     "cientifico": "Malva sylvestris",
     "pistas": [
       "Hierba de flores rosadas con venas más oscuras y hojas redondeadas; el fruto parece una rueda de quesitos.",
