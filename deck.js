@@ -39267,6 +39267,1868 @@ window.DECK = {
         "img/caliza-nummulitica-1.webp",
         "img/caliza-nummulitica-2.webp"
       ]
+    },
+    {
+      "id": "aerodramus-salangane",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/aerodramus-salangane-1.webp"
+      ],
+      "nombre": "Aerodramus salangana",
+      "alternativas": [
+        "Salangana de nido musgoso",
+        "Collocalia salangana"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Apodiformes",
+      "cientifico": "Aerodramus salangana",
+      "pistas": [
+        "Ave parda de alas muy estrechas que cría en cuevas y caza insectos sin parar.",
+        "Con musgo y fibras vegetales hace una copa pegada a la roca, en plena oscuridad."
+      ],
+      "info": [
+        "Ave apodiforme, familia Apodidae; salangana del sudeste asiático.",
+        "Parda, pequeña, de alas muy estrechas y cola cuadrada; patas diminutas.",
+        "Norte de Borneo, islas Natuna y Derawan y Nias, frente a Sumatra; bosques húmedos y cuevas.",
+        "Caza insectos al vuelo y, como otras salanganas, se orienta en la oscuridad con chasquidos.",
+        "Otras salanganas hacen el nido con saliva; esta lo construye con musgo y fibras.",
+        "No está amenazada; algunos autores la consideran una subespecie del vencejo uniforme."
+      ]
+    },
+    {
+      "id": "cecropis-abadia",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/cecropis-abadia-1.webp",
+        "img/cecropis-abadia-2.webp"
+      ],
+      "nombre": "Cecropis abyssinica",
+      "alternativas": [
+        "Hirundo abyssinica",
+        "Golondrina abisinia"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Passeriformes",
+      "cientifico": "Cecropis abyssinica",
+      "pistas": [
+        "Ave de dorso azul oscuro, obispillo rojo y pecho blanco rayado; cola con dos filamentos.",
+        "Construye un nido de barro con entrada en tubo bajo aleros, puentes y tejados."
+      ],
+      "info": [
+        "Ave paseriforme, familia Hirundinidae: las golondrinas y los aviones.",
+        "Dorso azul oscuro, obispillo rojo y cabeza castaño-rojiza; partes bajas blancas con listas oscuras.",
+        "África subsahariana, de Sierra Leona y Sudán a Sudáfrica; sabanas arboladas y cerca de edificios.",
+        "Caza insectos al vuelo; cría en un nido de barro en cuenco con entrada tubular.",
+        "La golondrina dáurica es más clara y con listas más finas; el avión común es de color uniforme.",
+        "Abundante y no amenazada; se beneficia de puentes y construcciones para nidificar."
+      ]
+    },
+    {
+      "id": "galaxia-de-bode",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/galaxia-de-bode-1.webp",
+        "img/galaxia-de-bode-2.webp"
+      ],
+      "nombre": "Galaxia de Bode",
+      "alternativas": [
+        "M81",
+        "NGC 3031",
+        "Galaxia NGC 3031"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Gran espiral vista casi de frente, con brazos azules y un núcleo amarillento.",
+        "Está en la Osa Mayor y se ve con prismáticos en cielos oscuros; es un objeto clásico de aficionados."
+      ],
+      "info": [
+        "Galaxia espiral (tipo Sb), también llamada M81 o NGC 3031.",
+        "A unos 12 millones de años luz; su disco abarca decenas de miles de años luz.",
+        "Espiral abierta y bien definida, con brazos azulados de estrellas jóvenes y centro amarillento.",
+        "Andrómeda está mucho más cerca y es mayor; la galaxia del Cigarro (M82) es irregular y más pequeña.",
+        "Interacciona gravitatoriamente con M82 y con NGC 3077, que deforman sus brazos.",
+        "Es un laboratorio para estudiar las ondas de densidad que forman los brazos espirales."
+      ]
+    },
+    {
+      "id": "nebulosa-trifida",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/nebulosa-trifida-1.webp",
+        "img/nebulosa-trifida-2.webp"
+      ],
+      "nombre": "Nebulosa Trífida",
+      "alternativas": [
+        "M20",
+        "NGC 6514"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Mancha rosada dividida en tres lóbulos por una banda oscura de polvo.",
+        "En Sagitario; mezcla zonas de emisión rojiza y de reflexión azulada."
+      ],
+      "info": [
+        "Nebulosa de emisión y reflexión, con una banda oscura; también llamada M20.",
+        "A unos 5.200 años luz; mide unos 40 años luz.",
+        "Tres lóbulos rosados separados por una franja oscura, con una parte azul de luz reflejada.",
+        "Orión es mayor y está más cerca; la Laguna también es de emisión, pero sin la triple división.",
+        "Región de formación estelar: el gas brilla por la radiación de estrellas jóvenes y masivas.",
+        "El nombre «trífida» alude a sus tres lóbulos; es un objeto clásico para telescopios de aficionado."
+      ]
+    },
+    {
+      "id": "nebulosa-de-carina",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/nebulosa-de-carina-1.webp",
+        "img/nebulosa-de-carina-2.webp"
+      ],
+      "nombre": "Nebulosa de Carina",
+      "alternativas": [
+        "NGC 3372",
+        "Nebulosa de Eta Carinae"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Enorme nube de gas y polvo con una estrella central inestable y una zona oscura en forma de ojo de cerradura.",
+        "Está en el hemisferio sur y es mucho mayor que la de Orión."
+      ],
+      "info": [
+        "Nebulosa de emisión (región HII) en la constelación de Carina.",
+        "A unos 7.500 años luz; se extiende unos 300 años luz.",
+        "Nubes rojizas y anaranjadas con filamentos oscuros; destaca la «Nebulosa de la Cerradura».",
+        "Orión está mucho más cerca (unos 1.300 años luz) y es menor; esta es una de las mayores de la Vía Láctea.",
+        "Formación estelar intensa, esculpida por los vientos de estrellas masivas.",
+        "Alberga Eta Carinae, una estrella muy luminosa e inestable que sufrió una gran erupción en el siglo XIX."
+      ]
+    },
+    {
+      "id": "galaxia-del-escultor",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/galaxia-del-escultor-1.webp",
+        "img/galaxia-del-escultor-2.webp"
+      ],
+      "nombre": "Galaxia del Escultor",
+      "alternativas": [
+        "NGC 253",
+        "Galaxia NGC 253"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Espiral vista casi de canto, con una gran banda de polvo y brotes de estrellas.",
+        "Brilla mucho en el cielo austral, en la constelación homónima."
+      ],
+      "info": [
+        "Galaxia espiral barrada con brotes intensos de formación estelar (starburst).",
+        "A unos 11 millones de años luz; su disco mide unos 70.000 años luz.",
+        "Disco alargado con mucho polvo oscuro y zonas azules y rosadas de estrellas jóvenes.",
+        "Andrómeda es mayor y está algo más cerca; esta tiene una formación estelar mucho más intensa.",
+        "El gas y el polvo chocan y desencadenan la formación de estrellas a gran ritmo.",
+        "Su gran cantidad de polvo la hace muy brillante en infrarrojo."
+      ]
+    },
+    {
+      "id": "nebulosa-omega",
+      "tipo": "espacio",
+      "categoria": "Espacio",
+      "imagenes": [
+        "img/nebulosa-omega-1.webp",
+        "img/nebulosa-omega-2.webp"
+      ],
+      "nombre": "Nebulosa Omega",
+      "alternativas": [
+        "M17",
+        "Nebulosa del Cisne",
+        "NGC 6618"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Nube de gas brillante con una banda oscura que le da forma de ave o de herradura.",
+        "En Sagitario; una de las regiones de formación de estrellas más activas de la Vía Láctea."
+      ],
+      "info": [
+        "Nebulosa de emisión (región HII), también llamada M17 o nebulosa del Cisne.",
+        "A unos 5.000–6.000 años luz; mide unas decenas de años luz.",
+        "Gas rojizo y anaranjado atravesado por una banda oscura, con cúmulo de estrellas jóvenes.",
+        "La Trífida también es de emisión, pero se divide en tres lóbulos y está algo más cerca.",
+        "Es un vivero de estrellas masivas: la radiación y los vientos esculpen el gas.",
+        "El nombre «omega» viene de su parecido con la letra griega; se ve con prismáticos en cielos oscuros."
+      ]
+    },
+    {
+      "id": "caldera-volcanica",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/caldera-volcanica-1.webp",
+        "img/caldera-volcanica-2.webp"
+      ],
+      "nombre": "Caldera volcánica",
+      "alternativas": [
+        "Caldera de colapso",
+        "Depresión volcánica"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Gran hoyo circular de paredes altas, a veces con el mar o un lago dentro.",
+        "No es el cráter del cono: se hunde todo el techo de la cámara de magma."
+      ],
+      "info": [
+        "Estructura volcánica: depresión de colapso.",
+        "Tras una gran erupción, la cámara magmática se vacía y el techo se hunde por gravedad.",
+        "Depresión circular u ovalada de varios kilómetros, con paredes escarpadas y fondo plano.",
+        "El cráter es mucho menor y se forma por explosión; el circo glaciar, por el hielo, y tiene forma de anfiteatro.",
+        "En España, la Caldera de Taburiente (La Palma) y la de Tejeda (Gran Canaria).",
+        "Se asocian a volcanes peligrosos: su estudio ayuda a evaluar el riesgo y la geotermia."
+      ]
+    },
+    {
+      "id": "cuello-volcanico",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/cuello-volcanico-2.webp"
+      ],
+      "nombre": "Cuello volcánico",
+      "alternativas": [
+        "Chimenea volcánica",
+        "Pitón volcánico",
+        "Volcanic neck"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Torre de roca dura que sobresale del terreno que la rodea.",
+        "Es lo que queda del conducto de un edificio eruptivo cuando la erosión borra el cono."
+      ],
+      "info": [
+        "Estructura volcánica: conducto de alimentación exhumado.",
+        "La lava se enfría y solidifica dentro de la chimenea; después la erosión elimina el cono y deja el relleno.",
+        "Pitón o torre de roca resistente, de paredes verticales, que destaca sobre rocas más blandas.",
+        "El dique es tabular y corta los estratos; el sill se dispone paralelo a las capas.",
+        "En España, el Roque Nublo (Gran Canaria) es un pitón de origen volcánico.",
+        "Demuestra la profundidad a la que llegaba el conducto y cómo actúa la erosión diferencial."
+      ]
+    },
+    {
+      "id": "dique-volcanico",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/dique-volcanico-1.webp"
+      ],
+      "nombre": "Dique volcánico",
+      "alternativas": [
+        "Dique de magma",
+        "Filón de basalto"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Muro de roca oscura que atraviesa las capas como un tabique.",
+        "La roca fundida se enfrió dentro de una grieta vertical sin llegar a la superficie."
+      ],
+      "info": [
+        "Estructura volcánica: intrusión tabular de magma.",
+        "El magma rellena una fractura y cristaliza en profundidad, antes de llegar a la superficie.",
+        "Pared o tabique de roca que corta perpendicularmente la estratificación; aspecto de muro.",
+        "El sill es paralelo a las capas; el cuello volcánico es un conducto cilíndrico.",
+        "En España abundan en las islas Canarias, donde cortan los apilamientos de lavas.",
+        "Guían la circulación de agua y minerales y revelan la dinámica interna de los volcanes."
+      ]
+    },
+    {
+      "id": "estratificacion-cruzada",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/estratificacion-cruzada-1.webp",
+        "img/estratificacion-cruzada-2.webp"
+      ],
+      "nombre": "Estratificación cruzada",
+      "alternativas": [
+        "Estratificación entrecruzada",
+        "Cross-bedding"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Láminas inclinadas dentro de una capa, cortadas por la capa siguiente.",
+        "Se produce por el avance de dunas y rizaduras en arenas y limos."
+      ],
+      "info": [
+        "Estructura sedimentaria: estratificación interna inclinada.",
+        "Las corrientes de agua o aire desplazan dunas y rizaduras que dejan láminas inclinadas.",
+        "Conjuntos de láminas oblicuas, truncados por la base de la capa superior.",
+        "La estratificación paralela es horizontal; la gradada cambia el tamaño del grano, no la inclinación.",
+        "En España, las areniscas rojas del Triásico (Buntsandstein) de la Cordillera Ibérica.",
+        "Indica la dirección de las corrientes antiguas y el ambiente: dunas, ríos o playas."
+      ]
+    },
+    {
+      "id": "grietas-desecacion",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/grietas-desecacion-1.webp",
+        "img/grietas-desecacion-2.webp"
+      ],
+      "nombre": "Grietas de desecación",
+      "alternativas": [
+        "Grietas de retracción",
+        "Mudcracks",
+        "Policedros de desecación"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Red poligonal sobre barro seco, como las baldosas de un suelo.",
+        "Se forman cuando el lodo húmedo pierde agua y se contrae."
+      ],
+      "info": [
+        "Estructura sedimentaria de superficie (de retracción).",
+        "El barro húmedo se seca, se contrae y se agrieta formando polígonos.",
+        "Red de grietas que se cortan en ángulo, a menudo en forma de V y con bordes levantados.",
+        "La estratificación cruzada marca láminas inclinadas; estas grietas solo afectan a la superficie del sedimento.",
+        "En España aparecen en llanuras de inundación, saladares y orillas de lagunas temporales.",
+        "Indican exposición subaérea: el sedimento quedó al aire y se secó antes de cubrirse."
+      ]
+    },
+    {
+      "id": "pliegue-chevron",
+      "tipo": "estructura-geologica",
+      "categoria": "Estructuras y relieve",
+      "imagenes": [
+        "img/pliegue-chevron-1.webp"
+      ],
+      "nombre": "Pliegue en chevrón",
+      "alternativas": [
+        "Pliegue en zigzag",
+        "Chevron fold"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Capas que se doblan en ángulos agudos, con flancos rectos, como un acordeón.",
+        "Aparecen en capas finas y competentes sometidas a una fuerte compresión."
+      ],
+      "info": [
+        "Estructura tectónica: pliegue de charnela angulosa.",
+        "La compresión lateral de capas finas y duras, alternadas con otras blandas, produce estos quiebros.",
+        "Flancos rectos y largos que se cortan en charnelas agudas, formando un zigzag.",
+        "El pliegue redondeado tiene charnelas curvas; el isoclinal, flancos casi paralelos.",
+        "En España, pliegues en chevrón en las calizas y margas de la Sierra de Tramuntana (Mallorca).",
+        "Indican una deformación intensa y permiten medir la dirección de los esfuerzos tectónicos."
+      ]
+    },
+    {
+      "id": "asteroideos",
+      "tipo": "fosil",
+      "categoria": "Fósiles",
+      "imagenes": [
+        "img/asteroideos-1.webp"
+      ],
+      "nombre": "Asteroideos",
+      "alternativas": [
+        "Estrellas de mar fósiles",
+        "Asteroidea"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Fósil de cinco brazos sobre la roca, a veces más, y a menudo deshecho en placas sueltas.",
+        "Vivía en el fondo del mar; se conserva entero solo en yacimientos excepcionales."
+      ],
+      "info": [
+        "Equinodermos: estrellas de mar (clase Asteroidea); el fósil de la foto es Promopalaeaster, de variante hexarradial.",
+        "Desde el Ordovícico hasta hoy, hace más de 450 millones de años.",
+        "Cuerpo en estrella, generalmente con cinco brazos y a veces más, y surco ambulacral con pies; se fosiliza en placas calcáreas.",
+        "Los ofiuroideos tienen brazos finos y muy móviles; los crinoideos, un tallo y brazos plumosos.",
+        "Depredadores y carroñeros del fondo marino; su esqueleto se desarticula pronto tras morir.",
+        "Los ejemplares completos son raros y aparecen en yacimientos de conservación excepcional, como Solnhofen."
+      ]
+    },
+    {
+      "id": "diente-de-megalodon",
+      "tipo": "fosil",
+      "categoria": "Fósiles",
+      "imagenes": [
+        "img/megalodon-1.webp"
+      ],
+      "nombre": "Diente de megalodón",
+      "alternativas": [
+        "Otodus megalodon",
+        "Carcharocles megalodon",
+        "Diente de tiburón fósil"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Pieza triangular de esmalte, grande y con el borde aserrado, sin hueso alrededor.",
+        "Perteneció a un gran pez cartilaginoso; solo se conservan piezas duras de la boca."
+      ],
+      "info": [
+        "Tiburón extinto: Otodus megalodon (antes Carcharocles megalodon).",
+        "Mioceno a Plioceno, hace unos 23 a 3,6 millones de años.",
+        "Diente triangular y robusto, de hasta 18 cm, con esmalte liso y bordes aserrados; a veces con dentículos laterales.",
+        "Los tiburones tienen esqueleto de cartílago, que casi nunca fosiliza: quedan sobre todo dientes y vértebras.",
+        "Vivió en mares cálidos y costeros, donde cazaba ballenas y otros grandes animales.",
+        "Las estimaciones de tamaño varían, pero era mucho mayor que el tiburón blanco actual."
+      ]
+    },
+    {
+      "id": "rudistas",
+      "tipo": "fosil",
+      "categoria": "Fósiles",
+      "imagenes": [
+        "img/rudista-1.webp",
+        "img/rudista-2.webp"
+      ],
+      "nombre": "Rudistas",
+      "alternativas": [
+        "Hippurites",
+        "Bivalvos rudistas",
+        "Conchas de rudista"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Estructuras cónicas y gruesas, a menudo pegadas unas a otras formando un arrecife.",
+        "Moluscos marinos del Cretácico con una valva en forma de tubo."
+      ],
+      "info": [
+        "Moluscos bivalvos del orden Rudistida.",
+        "Cretácico, sobre todo hace unos 130 a 66 millones de años.",
+        "Concha gruesa y cónica: una valva alargada y fija al fondo, con la otra como tapa; a veces con canales y poros.",
+        "Se distinguen de las ostras por su forma cónica y sus dos valvas muy desiguales.",
+        "Vivían en mares cálidos y someros, formando arrecifes en el Cretácico.",
+        "Dominaron los arrecifes antes de las esponjas y corales actuales; se extinguieron al final del Cretácico."
+      ]
+    },
+    {
+      "id": "icnitas-dinosaurio",
+      "tipo": "fosil",
+      "categoria": "Fósiles",
+      "imagenes": [
+        "img/icnitas-3.webp",
+        "img/icnitas-1.webp"
+      ],
+      "nombre": "Icnitas de dinosaurio",
+      "alternativas": [
+        "Huellas de dinosaurio",
+        "Caririchnium leonardii",
+        "Pisadas fósiles"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Marcas de tres dedos hundidas en la roca, sin ningún hueso.",
+        "No es el cuerpo del animal, sino la marca que dejó al caminar sobre un barro que luego se endureció."
+      ],
+      "info": [
+        "Icnofósiles: huellas de dinosaurios ornitópodos (Caririchnium leonardii).",
+        "Cretácico, hace unos 100 millones de años.",
+        "Huellas tridáctilas, con tres dedos anchos y almohadillas; a veces se ve la marca de la mano.",
+        "No son huesos: son moldes del sedimento, y por eso informan del comportamiento, no de la anatomía interna.",
+        "Se formaron en llanuras fangosas costeras y orillas de lagos, luego cubiertas por sedimento.",
+        "Permiten calcular tamaño, velocidad y hábitos de manada; hay yacimientos famosos en La Rioja y Teruel."
+      ]
+    },
+    {
+      "id": "pulmon-alveolos",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/pulmon-alveolos-1.webp",
+        "img/pulmon-alveolos-3.webp"
+      ],
+      "nombre": "Pulmón",
+      "alternativas": [
+        "Alvéolos pulmonares",
+        "Tejido pulmonar",
+        "Parénquima pulmonar"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Aparato respiratorio",
+      "orden": "Pulmón",
+      "pistas": [
+        "Órgano esponjoso lleno de huecos separados por tabiques finísimos; por ellos entra y sale el aire.",
+        "Un conducto de pared fina con músculo liso aparece rodeado de esos huecos, y en sus paredes se cambia el oxígeno."
+      ],
+      "info": [
+        "Tejido pulmonar: parénquima alveolar con un bronquiolo.",
+        "Corte teñido con hematoxilina-eosina; vista de conjunto y detalles a mayor aumento.",
+        "Alvéolos como espacios huecos separados por tabiques finos; el bronquiolo tiene epitelio y músculo liso.",
+        "La tráquea y los bronquios tienen cartílago; aquí no lo hay y los tabiques son muy finos.",
+        "En los tabiques alveolares se hace el intercambio de gases entre el aire y la sangre.",
+        "En los pulmones, dentro de la caja torácica."
+      ]
+    },
+    {
+      "id": "ganglio-espinal",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/ganglio-espinal-1.webp",
+        "img/ganglio-espinal-2.webp"
+      ],
+      "nombre": "Ganglio espinal",
+      "alternativas": [
+        "Ganglio sensitivo",
+        "Ganglio raquídeo",
+        "Ganglio de la raíz dorsal"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Tejido nervioso",
+      "orden": "Ganglio sensitivo",
+      "pistas": [
+        "Racimo redondeado de células grandes de núcleo pálido y un punto oscuro, junto a un nervio.",
+        "Cada una recoge un estímulo de la piel o del músculo y lo lleva hacia la parte central del sistema nervioso."
+      ],
+      "info": [
+        "Ganglio nervioso sensitivo (ganglio espinal) de un perro.",
+        "Corte teñido con hematoxilina-eosina; vista de conjunto y detalle.",
+        "Neuronas redondas y grandes, con núcleo pálido y nucléolo oscuro, agrupadas y rodeadas de células satélite.",
+        "En el ganglio simpático las neuronas son multipolares y más pequeñas; aquí son redondas y en racimos.",
+        "Recoge la sensibilidad de la piel y de los músculos y lleva la señal hacia la médula espinal.",
+        "En la raíz dorsal de cada nervio espinal."
+      ]
+    },
+    {
+      "id": "intestino-delgado",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/intestino-delgado-1.webp",
+        "img/intestino-delgado-2.webp"
+      ],
+      "nombre": "Intestino delgado",
+      "alternativas": [
+        "Yeyuno",
+        "Corte de intestino delgado",
+        "Vellosidades intestinales"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Aparato digestivo",
+      "orden": "Intestino delgado",
+      "pistas": [
+        "Tubo con proyecciones en dedo hacia la luz y glándulas en la base, rodeado de capas de músculo.",
+        "En esas proyecciones se absorben los alimentos; el azul de la tinción delata el colágeno."
+      ],
+      "info": [
+        "Intestino delgado (yeyuno) de un gato.",
+        "Tinción tricrómica de Masson; vista de conjunto.",
+        "Vellosidades en dedo hacia la luz, criptas en la base y capas de músculo; el colágeno se tiñe de azul.",
+        "El colon carece de vellosidades y el estómago tiene glándulas; aquí hay proyecciones digitiformes.",
+        "Digiere y absorbe los nutrientes de los alimentos.",
+        "En el abdomen, entre el duodeno y el íleon."
+      ]
+    },
+    {
+      "id": "medula-espinal-neuronas",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/medula-espinal-neuronas.webp"
+      ],
+      "nombre": "Médula espinal",
+      "alternativas": [
+        "Neuronas multipolares de la médula espinal",
+        "Asta anterior de la médula espinal",
+        "Corte de médula espinal"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Tejido nervioso",
+      "orden": "Médula espinal",
+      "pistas": [
+        "Células grandes en forma de estrella con varias prolongaciones, dentro de un tejido rosado lleno de puntos.",
+        "Están en la parte central del cordón nervioso; reciben señales y ordenan el movimiento de los músculos."
+      ],
+      "info": [
+        "Médula espinal: sustancia gris del asta anterior.",
+        "Corte teñido con hematoxilina-eosina; aumento alto.",
+        "Neuronas multipolares grandes con núcleo claro y nucléolo, sobre un neuropilo rosado con células gliales.",
+        "En la sustancia blanca no hay cuerpos neuronales; en el ganglio las neuronas son redondas y en racimos.",
+        "Integra reflejos y transmite las órdenes motoras hacia los músculos.",
+        "Dentro del canal vertebral."
+      ]
+    },
+    {
+      "id": "sustancia-gris-blanca",
+      "tipo": "histologia",
+      "categoria": "Histología",
+      "imagenes": [
+        "img/sustancia-gris-blanca.webp"
+      ],
+      "nombre": "Sustancia gris y blanca del cerebro",
+      "alternativas": [
+        "Sustancia gris y sustancia blanca",
+        "Corte de cerebro"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Tejido nervioso",
+      "orden": "Cerebro",
+      "pistas": [
+        "Dos zonas contiguas: una con células provistas de núcleo y otra pálida, con pocos núcleos y muchas fibras.",
+        "La primera procesa la información; la segunda, más clara, conduce los impulsos entre zonas del encéfalo."
+      ],
+      "info": [
+        "Cerebro: sustancia gris de la corteza y sustancia blanca contigua.",
+        "Corte teñido con HPS (hematoxilina, floxina y azafrán); aumento muy alto.",
+        "Zona gris con cuerpos neuronales de núcleo y nucléolo; zona blanca pálida, con pocos núcleos y fibras.",
+        "La gris contiene los somas; la blanca, axones con mielina y oligodendrocitos.",
+        "La gris procesa la información; la blanca conduce los impulsos entre regiones.",
+        "La gris está en la corteza y los núcleos; la blanca, en el interior del encéfalo."
+      ]
+    },
+    {
+      "id": "pseudevernia-furfuracea",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/pseudevernia-furfuracea-1.webp",
+        "img/pseudevernia-furfuracea-2.webp"
+      ],
+      "nombre": "Pseudevernia furfuracea",
+      "alternativas": [
+        "Musgo de árbol",
+        "Parmelia de los pinos"
+      ],
+      "prioridad": "C",
+      "reino": "Fungi",
+      "grupo": "Ascomicetes",
+      "orden": "Parmeliaceae",
+      "cientifico": "Pseudevernia furfuracea",
+      "pistas": [
+        "Gris-verdoso en matas colgantes sobre ramas, cubierto de pequeñas verrugas cilíndricas.",
+        "Vive en bosques húmedos de montaña; delata aire poco contaminado y se usa en perfumería."
+      ],
+      "info": [
+        "Liquen (hongo ascomicete + alga verde), familia Parmeliaceae.",
+        "Talo foliáceo en matas, gris-verdoso, con isidios cilíndricos; cara inferior negra en el centro y clara en los bordes.",
+        "Cortezas de coníferas y planifolios en montañas húmedas; Pirineos, Cordillera Cantábrica y sistemas del este.",
+        "Simbiosis: el hongo aporta estructura y agua y el alga fabrica alimento; crece muy despacio.",
+        "Otra especie parecida tiene el talo blando y verdoso por las dos caras; esta muestra isidios duros.",
+        "Bioindicador de aire limpio; se recolecta como fijador de perfumes."
+      ]
+    },
+    {
+      "id": "cetraria-islandica",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/cetraria-islandica-3.webp",
+        "img/cetraria-islandica-4.webp"
+      ],
+      "nombre": "Cetraria islandica",
+      "alternativas": [
+        "Musgo de Islandia",
+        "Liquen de Islandia"
+      ],
+      "prioridad": "C",
+      "reino": "Fungi",
+      "grupo": "Ascomicetes",
+      "orden": "Parmeliaceae",
+      "cientifico": "Cetraria islandica",
+      "pistas": [
+        "Mata pardo-oliva de lóbulos acintados y erguidos que cubre suelos ácidos de brezal y de alta montaña.",
+        "Sus lóbulos se retuercen en seco y se ablandan con la lluvia; se ha usado contra la tos."
+      ],
+      "info": [
+        "Liquen (hongo ascomicete + alga verde), familia Parmeliaceae.",
+        "Talo fruticuloso de lóbulos acintados, pardo-oliva, con cilios en los bordes y apotecios pardos.",
+        "Suelos ácidos, brezales y pastos de montaña del norte; también en turberas.",
+        "Simbiosis liquénica; tolera el frío y la sequía y revive con la humedad.",
+        "Los musgos que forman manchas parecidas son verdes y con hojas; aquí los lóbulos son acintados y rígidos.",
+        "Comestible pero amargo; se ha usado en cocina de subsistencia y como remedio para la tos."
+      ]
+    },
+    {
+      "id": "peltigera-canina",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/peltigera-canina-1.webp",
+        "img/peltigera-canina-2.webp"
+      ],
+      "nombre": "Peltigera canina",
+      "alternativas": [
+        "Peltigera de perro"
+      ],
+      "prioridad": "C",
+      "reino": "Fungi",
+      "grupo": "Ascomicetes",
+      "orden": "Peltigeraceae",
+      "cientifico": "Peltigera canina",
+      "pistas": [
+        "Foliáceo de lóbulos anchos y pardo-grisáceos que crece sobre musgo en suelos húmedos.",
+        "Levanta unas estructuras pardas en forma de silla de montar; su nombre alude a una vieja creencia sobre la rabia."
+      ],
+      "info": [
+        "Liquen (hongo ascomicete + cianobacteria), familia Peltigeraceae.",
+        "Talo foliáceo de lóbulos anchos, gris-pardusco; cara inferior con venas y rizinas; apotecios pardos en silla de montar.",
+        "Suelos, taludes y praderas musgosas húmedas; zonas templadas y de montaña.",
+        "La cianobacteria fija nitrógeno atmosférico; el conjunto crece pegado al sustrato.",
+        "Otras especies del género son muy parecidas; la cara inferior con venas bien marcadas ayuda a separarlas.",
+        "Bioindicador de bosques maduros; el nombre viene de la creencia de que curaba la rabia."
+      ]
+    },
+    {
+      "id": "tremella-mesenterica",
+      "tipo": "hongo-liquen",
+      "categoria": "Hongos y líquenes",
+      "imagenes": [
+        "img/tremella-mesenterica-1.webp",
+        "img/tremella-mesenterica-2.webp"
+      ],
+      "nombre": "Tremella mesenterica",
+      "alternativas": [
+        "Hongo de yema",
+        "Tremella amarilla"
+      ],
+      "prioridad": "C",
+      "reino": "Fungi",
+      "grupo": "Basidiomicetes",
+      "orden": "Tremellaceae",
+      "cientifico": "Tremella mesenterica",
+      "pistas": [
+        "Masa anaranjada de aspecto blando, con lóbulos como sesos, sobre ramas muertas en días húmedos.",
+        "No es el que pudre la madera: vive encima de otro que sí la descompone. Solo sale en días húmedos."
+      ],
+      "info": [
+        "Hongo basidiomicete (Tremellomycetes), no un liquen.",
+        "Cuerpo fructífero blando y lobulado, amarillo-anaranjado; se hincha con la lluvia y se seca hasta casi desaparecer.",
+        "Ramas muertas de planifolios, sobre todo en invierno y en bosques húmedos.",
+        "Parásito de hongos corticioides que degradan la madera; se alimenta de ellos.",
+        "Otras masas parecidas son pardas o transparentes; las amarillas del género Dacrymyces son más pequeñas y en forma de gota.",
+        "No es tóxica pero carece de valor culinario; señala humedad y madera en descomposición."
+      ]
+    },
+    {
+      "id": "orthosia-munda",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/orthosia-munda-2.webp"
+      ],
+      "nombre": "Orthosia munda",
+      "alternativas": [],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Noctuidae",
+      "cientifico": "Orthosia munda",
+      "pistas": [
+        "Polilla gris-parda con dos manchas oscuras redondeadas; vuela al final del invierno.",
+        "Sus orugas comen hojas de robles, sauces y chopos en bosques caducifolios."
+      ],
+      "info": [
+        "Polilla nocturna de la familia Noctuidae.",
+        "Alas gris-pardas con dos manchas oscuras redondeadas y una línea clara.",
+        "Bosques caducifolios, setos y parques de Europa.",
+        "Vuela a finales del invierno y en primavera; la oruga come hojas de robles, sauces y chopos.",
+        "Se distingue de otras del género por las dos manchas y el tono pálido.",
+        "Los adultos toman savia y néctar de flores tempranas."
+      ]
+    },
+    {
+      "id": "ptilodon-capucina",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/ptilodon-capucina-1.webp",
+        "img/ptilodon-capucina-2.webp"
+      ],
+      "nombre": "Ptilodon capucina",
+      "alternativas": [
+        "Phalaena capucina",
+        "Glaea capucina"
+      ],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Notodontidae",
+      "cientifico": "Ptilodon capucina",
+      "pistas": [
+        "Polilla parda que en reposo imita una hoja seca y lleva una cresta de pelos en el tórax.",
+        "Su oruga verde con joroba come hojas de abedul, roble y sauce."
+      ],
+      "info": [
+        "Polilla de la familia Notodontidae.",
+        "Alas pardas con una cresta de pelos en el tórax; 35-45 mm de envergadura.",
+        "Bosques caducifolios y parques con abedules, robles y sauces de Europa.",
+        "Una generación al año; la oruga verde con joroba come hojas y crisalida en el suelo.",
+        "La cresta del tórax la distingue de otras notodóntidas.",
+        "Sus nombres antiguos, Phalaena capucina y Glaea capucina, ya no se usan."
+      ]
+    },
+    {
+      "id": "anatis-ocellata",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/anatis-ocellata-1.webp",
+        "img/anatis-ocellata-2.webp"
+      ],
+      "nombre": "Anatis ocellata",
+      "alternativas": [
+        "Coccinella ocellata"
+      ],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Coccinellidae",
+      "cientifico": "Anatis ocellata",
+      "pistas": [
+        "Escarabajo redondo y rojo con puntos negros rodeados de un halo claro.",
+        "Mayor que otras de su tipo, caza pulgones en bosques y pasa el invierno entre hojas."
+      ],
+      "info": [
+        "Escarabajo (coleóptero) de la familia Coccinellidae.",
+        "De 7 a 9 mm, roja con puntos negros a menudo rodeados de amarillo.",
+        "Bosques de coníferas y caducifolios de Europa y Norteamérica.",
+        "Depredadora de pulgones; inverna en la hojarasca y bajo cortezas.",
+        "Es mayor que la de siete puntos y tiene más manchas.",
+        "Su nombre, ocellata, alude a los puntos en forma de ojo."
+      ]
+    },
+    {
+      "id": "lacanobia-oleracea",
+      "tipo": "animal",
+      "categoria": "Insectos",
+      "imagenes": [
+        "img/lacanobia-oleracea-1.webp",
+        "img/lacanobia-oleracea-2.webp"
+      ],
+      "nombre": "Lacanobia oleracea",
+      "alternativas": [
+        "Mamestra oleracea"
+      ],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Insecta",
+      "orden": "Noctuidae",
+      "cientifico": "Lacanobia oleracea",
+      "pistas": [
+        "Polilla parda con una fina línea clara en las alas; vuela de noche en huertos y jardines.",
+        "Su oruga verde o parda come hojas de col y tomate y se entierra para crisalidar."
+      ],
+      "info": [
+        "Polilla de la familia Noctuidae.",
+        "Alas pardas con manchas y una línea clara; 35-45 mm de envergadura.",
+        "Huertos, cultivos y jardines de Europa y Asia.",
+        "La oruga polífaga come hojas de col, tomate y otras plantas; dos generaciones al año.",
+        "Se distingue por el patrón alar y las patas claras.",
+        "Antes se llamaba Mamestra oleracea."
+      ]
+    },
+    {
+      "id": "crocidura-leucodon",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/crocidura-leucodon-1.webp"
+      ],
+      "nombre": "Crocidura leucodon",
+      "alternativas": [
+        "Musaraña bicolor",
+        "Musaraña de vientre blanco"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Eulipotyphla",
+      "cientifico": "Crocidura leucodon",
+      "pistas": [
+        "Animal menudo de dorso pardo oscuro y zona ventral clara, con hocico largo y bigotes.",
+        "Caza de noche entre la hierba; el pelo oscuro y el claro se separan en línea recta."
+      ],
+      "info": [
+        "Mamífero eulipotiflo, familia Soricidae: las musarañas.",
+        "Dorso pardo oscuro y vientre blanco con línea de separación neta; hocico largo y rosado; 7-13 g.",
+        "Europa central, oriental y meridional y oeste de Asia; prados, cultivos y setos; falta en la Península Ibérica.",
+        "Nocturna; come insectos, arañas y otros invertebrados pequeños; cría entre abril y septiembre.",
+        "La musaraña común tiene el vientre grisáceo y sí vive en la Península; las de dientes rojos tienen el hocico más corto.",
+        "Reservorio natural del virus de la enfermedad de Borna; no está amenazada."
+      ]
+    },
+    {
+      "id": "euglena-sp",
+      "tipo": "histologia",
+      "categoria": "Microorganismos",
+      "imagenes": [
+        "img/euglena-1.webp",
+        "img/euglena-2.webp"
+      ],
+      "nombre": "Euglena sp.",
+      "alternativas": [
+        "Euglena"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Protoctista",
+      "grupo": "Euglenozoos",
+      "orden": "Euglenales",
+      "cientifico": "Euglena sp.",
+      "pistas": [
+        "Célula alargada y verde que nada con un solo pelo largo y lleva una mancha roja junto a su base.",
+        "En aguas ricas en materia orgánica hace fotosíntesis con luz y, sin ella, absorbe lo que hay disuelto."
+      ],
+      "info": [
+        "Protozoo flagelado fotosintético (reino Protoctista, filo Euglenozoa).",
+        "Microscopía óptica con contraste de interferencia; el individuo mide unos 0,05-0,1 mm.",
+        "Cuerpo alargado y flexible, verde por los cloroplastos, con un flagelo visible y una mancha ocular roja.",
+        "No es un ciliado como el paramecio ni una diatomea: nada con un flagelo, tiene cloroplastos y cambia de forma.",
+        "Hace fotosíntesis con luz y, en la oscuridad, absorbe materia orgánica disuelta.",
+        "En aguas dulces ricas en materia orgánica, sobre todo en charcas y acequias con detritus."
+      ]
+    },
+    {
+      "id": "stentor-coeruleus",
+      "tipo": "histologia",
+      "categoria": "Microorganismos",
+      "imagenes": [
+        "img/stentor-coeruleus.webp"
+      ],
+      "nombre": "Stentor coeruleus",
+      "alternativas": [
+        "Stentor azul",
+        "Stentor"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Protoctista",
+      "grupo": "Ciliados",
+      "orden": "Heterotrichea",
+      "cientifico": "Stentor coeruleus",
+      "pistas": [
+        "Microorganismo con forma de trompeta o cuerno, de tono verdoso, con una corona de pelillos en el extremo ancho.",
+        "Se fija a plantas acuáticas y se contrae en espiral al tocarlo; el tono verdoso oscuro es propio, no del agua."
+      ],
+      "info": [
+        "Ciliado de gran tamaño y vida libre (reino Protoctista, filo Ciliophora).",
+        "Microscopía óptica con el objetivo de 20 aumentos; extendido mide hasta 1-2 mm.",
+        "Cuerpo en trompeta, con una corona de cilios en el extremo oral y el resto cubierto de estrías.",
+        "El paramecio es ovalado y nada libre; este se ancla, se contrae en espiral y es azulado.",
+        "Filtra bacterias y algas con los cilios de la corona; se reproduce por bipartición y por conjugación.",
+        "En agua dulce limpia, fijo a plantas y restos sumergidos."
+      ]
+    },
+    {
+      "id": "chlamydomonas-sp",
+      "tipo": "histologia",
+      "categoria": "Microorganismos",
+      "imagenes": [
+        "img/chlamydomonas-sp.webp"
+      ],
+      "nombre": "Chlamydomonas sp.",
+      "alternativas": [
+        "Chlamydomonas"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "reino": "Protoctista",
+      "grupo": "Clorofitas",
+      "orden": "Volvocales",
+      "cientifico": "Chlamydomonas sp.",
+      "pistas": [
+        "Célula redonda u ovalada, verde, con dos pelos largos que salen del mismo polo y la mueven como remos.",
+        "En la foto de barrido se ve su superficie rugosa; vive en suelo húmedo y aguas dulces y hace fotosíntesis."
+      ],
+      "info": [
+        "Alga verde unicelular (reino Protoctista, filo Chlorophyta).",
+        "Microscopía electrónica de barrido, 10.000 aumentos; la célula mide unas 10 µm.",
+        "Célula ovalada con dos flagelos apicales y superficie rugosa; al microscopio óptico se ve verde.",
+        "Volvox es una colonia esférica y Euglena tiene un solo flagelo; esta es una célula suelta con dos.",
+        "Nada con los dos flagelos y hace fotosíntesis; en condiciones duras puede reproducirse sexualmente.",
+        "En suelos húmedos, charcas y aguas con muchos nutrientes."
+      ]
+    },
+    {
+      "id": "cuarzo",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/cuarzo-1.webp",
+        "img/cuarzo-2.webp"
+      ],
+      "nombre": "Cuarzo",
+      "alternativas": [
+        "Cristal de roca",
+        "Sílice cristalina"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Formas hexagonales, incoloras o blancas, con caras brillantes y puntas en pirámide.",
+        "El mineral más común de la corteza terrestre: no se exfolia y raya el vidrio."
+      ],
+      "info": [
+        "Silicato (tectosilicato): óxido de silicio, SiO2; grupo del cuarzo.",
+        "Cristales prismáticos hexagonales terminados en pirámides, a menudo en drusas o geodas.",
+        "Dureza 7; sin exfoliación, fractura concoidea y brillo vítreo; incoloro o de muchos colores.",
+        "Se distingue de la calcita porque raya el vidrio y no forma romboedros; de la halita, porque no es salado ni soluble.",
+        "Cristaliza de magmas ácidos y fluidos hidrotermales; también en pegmatitas y venas.",
+        "Base del vidrio, la cerámica y la electrónica; los cristales de roca se usan en óptica y relojería."
+      ]
+    },
+    {
+      "id": "grafito",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/grafito-1.webp",
+        "img/grafito-2.webp"
+      ],
+      "nombre": "Grafito",
+      "alternativas": [
+        "Plombagina",
+        "Carbón grafítico"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Láminas y escamas gris-negras de brillo metálico que se manchan al tocarlas.",
+        "Está hecho del mismo elemento que el diamante, pero es blando y deja raya negra."
+      ],
+      "info": [
+        "Elemento nativo: carbono casi puro, con estructura en capas de hexágonos.",
+        "Cristales hexagonales tabulares y escamas; rara vez en formas bien definidas.",
+        "Dureza 1–2; raya negra sobre porcelana, brillo metálico y tacto graso; buen conductor del calor y la electricidad.",
+        "Se distingue de la molibdenita por la raya negra (la molibdenita la da verde grisácea) y por ser más blanda.",
+        "Se forma en rocas metamórficas (esquistos, mármoles) y en venas, a partir de materia orgánica o fluidos carbonosos.",
+        "Lápices, lubricante seco, crisoles y ánodos de baterías; se extrae en China, India, Brasil y México."
+      ]
+    },
+    {
+      "id": "calcedonia",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/calcedonia-1.webp",
+        "img/calcedonia-2.webp"
+      ],
+      "nombre": "Calcedonia",
+      "alternativas": [
+        "Calcedonia (variedad de cuarzo)",
+        "Ágata"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Masa compacta de sílice, translúcida y de brillo céreo, sin caras de cristal visibles.",
+        "Rellena cavidades de rocas volcánicas y puede mostrar bandas de colores."
+      ],
+      "info": [
+        "Variedad microcristalina del cuarzo: SiO2 en fibras microscópicas; el ágata y el ónice son variedades bandeadas.",
+        "No forma cristales visibles: aparece en masas, nódulos y costras con estructura fibrosa.",
+        "Dureza 6,5–7; brillo céreo o mate, fractura concoidea y translucidez; colores muy variados.",
+        "Se distingue del cuarzo cristalino porque no tiene caras ni puntas, y del ópalo porque este es amorfo y más blando.",
+        "Precipita de fluidos ricos en sílice en cavidades de basaltos y lavas, y en venas hidrotermales.",
+        "Gema y piedra ornamental; el ágata se usa en morteros, y el sílex es una calcedonia con usos históricos."
+      ]
+    },
+    {
+      "id": "calcantita",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/calcantita-1.webp"
+      ],
+      "nombre": "Calcantita",
+      "alternativas": [
+        "Sulfato de cobre",
+        "Vitriolo azul"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Costras de tono intenso, a veces en agregados, que se disuelven con facilidad en agua.",
+        "Aparece donde se alteran menas metálicas en zonas áridas y minas."
+      ],
+      "info": [
+        "Sulfato hidratado de cobre: CuSO4·5H2O.",
+        "Cristales triclínicos, normalmente en costras y agregados granulares azul celeste.",
+        "Dureza 2,5; muy soluble en agua, sabor metálico y color azul intenso; pierde agua y se vuelve pálido.",
+        "Se distingue de la azurita (carbonato, efervesce con ácido) y de la malaquita (verde).",
+        "Mineral secundario: se forma por oxidación de sulfuros de cobre en zonas áridas y minas.",
+        "Mena menor de cobre, fungicida (caldo bordelés) y reactivo de laboratorio; es tóxica."
+      ]
+    },
+    {
+      "id": "borax",
+      "tipo": "mineral",
+      "categoria": "Minerales",
+      "imagenes": [
+        "img/borax-2.webp"
+      ],
+      "nombre": "Bórax",
+      "alternativas": [
+        "Borato de sodio",
+        "Tincal"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "pistas": [
+        "Cristales blancos y blandos que se rayan con la uña y se disuelven en agua.",
+        "Evaporita que se forma en lagos salados y se usa como fundente y detergente."
+      ],
+      "info": [
+        "Borato hidratado de sodio: Na2B4O7·10H2O.",
+        "Cristales monoclínicos prismáticos, incoloros o blancos; también en masas y eflorescencias.",
+        "Dureza 2–2,5; soluble en agua, sabor alcalino y pérdida de agua al aire (se vuelve polvo blanco).",
+        "Se distingue de la halita por el sabor alcalino y por no ser cúbico, y del yeso por su solubilidad y composición.",
+        "Evaporita: precipita al secarse lagos salados ricos en boro, como los de Turquía y California.",
+        "Detergentes, fundente de soldadura, vidrio borosilicato y conservante; Turquía concentra buena parte de la producción mundial."
+      ]
+    },
+    {
+      "id": "xenostrobus-pulex",
+      "tipo": "animal",
+      "categoria": "Moluscos",
+      "imagenes": [
+        "img/xenostrobus-pulex-3.webp",
+        "img/xenostrobus-pulex-4.webp"
+      ],
+      "nombre": "Xenostrobus pulex",
+      "alternativas": [],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Bivalvia",
+      "orden": "Mytilidae",
+      "cientifico": "Xenostrobus pulex",
+      "pistas": [
+        "Bivalvo negro y alargado de pocos centímetros que forma bancos apretados en la roca.",
+        "Filtra el agua entre las mareas; su concha es lustrosa y con el extremo curvado."
+      ],
+      "info": [
+        "Molusco bivalvo de la familia Mytilidae.",
+        "Concha de 1-2 cm, negra y alargada, con el umbo curvo.",
+        "Costas rocosas de Australia y Nueva Zelanda.",
+        "Forma densos bancos en la zona intermareal y filtra plancton.",
+        "Xenostrobus securis, invasora en Galicia, es parecida pero más alargada.",
+        "Figura en listas de visu y colecciones, aunque no vive en el litoral ibérico."
+      ]
+    },
+    {
+      "id": "frontinellina-frutetorum",
+      "tipo": "animal",
+      "categoria": "Otros artrópodos",
+      "imagenes": [
+        "img/frontinellina-frutetorum-1.webp",
+        "img/frontinellina-frutetorum-2.webp"
+      ],
+      "nombre": "Frontinellina frutetorum",
+      "alternativas": [],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Arachnida",
+      "orden": "Linyphiidae",
+      "cientifico": "Frontinellina frutetorum",
+      "pistas": [
+        "Araña de patas largas que teje una sábana de seda entre la hierba.",
+        "Su abdomen oscuro lleva un dibujo claro; espera boca abajo a que caiga una presa."
+      ],
+      "info": [
+        "Araña de la familia Linyphiidae.",
+        "Cuerpo de 4 a 6 mm; abdomen con dibujo oscuro y patas largas y finas.",
+        "Herbazales, setos y bordes de bosque de Europa.",
+        "Caza insectos que caen en su tela de sábana; el macho tiene pedipalpos grandes.",
+        "Otras arañas de sábana son menores; el dibujo del abdomen la distingue.",
+        "Sus telas son sábanas de seda planas, sin gotas."
+      ]
+    },
+    {
+      "id": "luidia-sarsi",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/luidia-sarsi-1.webp",
+        "img/luidia-sarsi-2.webp"
+      ],
+      "nombre": "Luidia sarsii",
+      "alternativas": [],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Asteroidea",
+      "orden": "Luidiidae",
+      "cientifico": "Luidia sarsii",
+      "pistas": [
+        "Estrella de mar de cinco brazos largos y estrechos que se entierra en la arena.",
+        "Es depredadora y carroñera; si pierde un brazo, le vuelve a crecer."
+      ],
+      "info": [
+        "Estrella de mar de la familia Luidiidae (orden Paxillosida).",
+        "Hasta 13 cm de diámetro; cinco brazos largos y estrechos, rojizos con puntas blancas y espinas claras.",
+        "Fondos de arena con algo de fango, desde unos 10 m de profundidad, en el Atlántico noreste.",
+        "Se entierra de día y caza de noche ofiuros, gusanos y moluscos; regenera los brazos perdidos.",
+        "Luidia ciliaris es mayor (hasta 40 cm), más rojiza y tiene siete brazos.",
+        "El nombre aceptado es Luidia sarsii; «Luidia sarsi», muy usado, es una falta de ortografía."
+      ]
+    },
+    {
+      "id": "stichastrella-rosea",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/stichastrella-rosea-1.webp",
+        "img/stichastrella-rosea-2.webp"
+      ],
+      "nombre": "Stichastrella rosea",
+      "alternativas": [
+        "Stichastrella rosea"
+      ],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Asteroidea",
+      "orden": "Stichasteridae",
+      "cientifico": "Stichastrella rosea",
+      "pistas": [
+        "Estrella de mar rosada o anaranjada con cinco brazos gruesos y superficie áspera.",
+        "Vive sobre rocas y grava del Atlántico; se alimenta de moluscos y gusanos."
+      ],
+      "info": [
+        "Estrella de mar de la familia Stichasteridae.",
+        "Cinco brazos (a veces más) de color rosado o anaranjado, con placas y espinas.",
+        "Fondos rocosos y de grava del Atlántico noreste, del intermareal al submareal.",
+        "Depredadora de moluscos y otros invertebrados.",
+        "Otras estrellas rosadas tienen brazos más largos o textura distinta.",
+        "Puede regenerar brazos; es común en las costas atlánticas."
+      ]
+    },
+    {
+      "id": "eudendrium-ramosum",
+      "tipo": "animal",
+      "categoria": "Otros invertebrados",
+      "imagenes": [
+        "img/eudendrium-ramosum-1.webp"
+      ],
+      "nombre": "Eudendrium ramosum",
+      "alternativas": [
+        "Eudendrium ramosum"
+      ],
+      "prioridad": "C",
+      "comunidades": [
+        "Galicia"
+      ],
+      "reino": "Animalia",
+      "grupo": "Hydrozoa",
+      "orden": "Eudendriidae",
+      "cientifico": "Eudendrium ramosum",
+      "pistas": [
+        "Colonia ramificada y dorada que crece sobre rocas bajo el mar, como un arbustito.",
+        "Sus pólipos capturan plancton con tentáculos; no es un alga."
+      ],
+      "info": [
+        "Hidrozoo colonial de la familia Eudendriidae.",
+        "Colonia arbustiva de hasta 18 cm, con hidrantes anaranjados y perisarco pardo.",
+        "Sustratos duros desde la orilla hasta unos 200 m; mares fríos y templados, del Ártico al Mediterráneo.",
+        "Los hidrantes capturan plancton con tentáculos; se reproduce por gonóforos, sin fase de medusa.",
+        "Eudendrium glomeratum se distingue por sus gonóforos y sus 15-27 tentáculos, no por la forma de la colonia.",
+        "Los hidrozoos son cnidarios, no plantas ni musgos."
+      ]
+    },
+    {
+      "id": "olea-europaea",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/olea-europaea-1.webp",
+        "img/olea-europaea-2.webp"
+      ],
+      "nombre": "Olea europaea",
+      "alternativas": [
+        "Olivo",
+        "Acebuche",
+        "Olivo común"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Oleaceae",
+      "cientifico": "Olea europaea",
+      "pistas": [
+        "Árbol longevo de tronco retorcido y copa de hojas grisáceas; aguanta bien la sequía y el calor.",
+        "Sus frutos ovalados pasan de verde a negro y de ellos se extrae un aceite muy apreciado."
+      ],
+      "info": [
+        "Oleáceas (Oleaceae); es el árbol mediterráneo por excelencia.",
+        "Hojas opuestas, lanceoladas y coriáceas, verdes por el haz y plateadas por el envés; flores blancas pequeñas; fruto en drupa.",
+        "Clima mediterráneo, suelos secos y calcáreos; cultivado en toda la Península y Baleares y asilvestrado en matorrales.",
+        "Perennifolio y muy longevo (hay ejemplares milenarios); polinización por el viento y floración en primavera.",
+        "El acebuche es su forma silvestre: más arbustivo, con ramas espinosas y frutos pequeños.",
+        "Da aceite y aceitunas de mesa; el olivar es uno de los paisajes más extendidos de España."
+      ]
+    },
+    {
+      "id": "chamaerops-humilis",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/chamaerops-humilis-1.webp",
+        "img/chamaerops-humilis-2.webp"
+      ],
+      "nombre": "Chamaerops humilis",
+      "alternativas": [
+        "Palmito",
+        "Palma enana"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Arecaceae",
+      "cientifico": "Chamaerops humilis",
+      "pistas": [
+        "Mata de hojas en abanico con pecíolos armados de espinas, en matorrales secos y rocosos.",
+        "La única de su familia autóctona en Europa; sus frutos redondos pasan de verdes a color canela."
+      ],
+      "info": [
+        "Arecáceas (Arecaceae); la única palmera autóctona de Europa.",
+        "Hojas palmadas en abanico con pecíolos espinosos; tallos cortos que forman matas densas; flores amarillas y frutos anaranjados.",
+        "Matorrales secos, roquedos y arenales del Mediterráneo occidental; litoral levantino, Andalucía y Baleares.",
+        "Dioica (pies macho y hembra separados); resistente a la sequía y al fuego; florece en primavera.",
+        "Las palmeras ornamentales introducidas tienen hojas pinnadas y tronco alto; esta nunca levanta tronco y se ramifica desde la base.",
+        "Ornamental y productora de fibra; sus frutos apenas se comen."
+      ]
+    },
+    {
+      "id": "nerium-oleander",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/nerium-oleander-1.webp",
+        "img/nerium-oleander-2.webp"
+      ],
+      "nombre": "Nerium oleander",
+      "alternativas": [
+        "Adelfa",
+        "Laurel de flor"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Apocynaceae",
+      "cientifico": "Nerium oleander",
+      "pistas": [
+        "Arbusto de hojas estrechas y correosas con ramilletes rosas o blancos, en ramblas y cunetas.",
+        "Toda la planta es venenosa; sus hojas se agrupan de tres en tres alrededor del tallo."
+      ],
+      "info": [
+        "Apocináceas (Apocynaceae), familia de plantas muy tóxicas.",
+        "Hojas lanceoladas y coriáceas en verticilos de tres; flores rosas o blancas de cinco pétalos; fruto en cápsula alargada con semillas plumosas.",
+        "Ramblas, barrancos y cursos de agua estacionales del Mediterráneo; cultivada y asilvestrada en casi toda España.",
+        "Perennifolia, resistente a la sequía y al calor; contiene glucósidos cardíacos que la hacen muy tóxica.",
+        "Sus hojas recuerdan a las del laurel, pero son más estrechas y las flores son llamativas y rosadas.",
+        "Muy usada en jardinería y medianas de carretera; también medicinal, siempre bajo control."
+      ]
+    },
+    {
+      "id": "papaver-rhoeas",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/papaver-rhoeas-3.webp",
+        "img/papaver-rhoeas-4.webp"
+      ],
+      "nombre": "Papaver rhoeas",
+      "alternativas": [
+        "Amapola",
+        "Amapola silvestre",
+        "Ababol"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Papaveraceae",
+      "cientifico": "Papaver rhoeas",
+      "pistas": [
+        "Hierba anual de flores rojas con cuatro pétalos y el centro negro; invade cultivos, cunetas y escombreras.",
+        "Su fruto es una cápsula que se abre por agujeros al agitarse; una sola planta suelta miles de semillas."
+      ],
+      "info": [
+        "Papaveráceas (Papaveraceae).",
+        "Hojas pinnadas y lobuladas, pelosas; flores rojas de cuatro pétalos con mancha negra en la base; fruto en cápsula.",
+        "Cultivos, barbechos, cunetas y terrenos removidos; común en toda Europa y en toda la Península.",
+        "Anual; florece de primavera a verano y sus semillas pueden quedar dormidas muchos años en el suelo.",
+        "La adormidera cultivada tiene hojas glaucas, flores mayores y una cápsula enorme; esta es más pequeña y silvestre.",
+        "Maleza clásica de los cereales; también ornamental y símbolo de recuerdo en varios países."
+      ]
+    },
+    {
+      "id": "digitalis-purpurea",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/digitalis-purpurea-3.webp",
+        "img/digitalis-purpurea-4.webp"
+      ],
+      "nombre": "Digitalis purpurea",
+      "alternativas": [
+        "Dedalera",
+        "Guante de Nuestra Señora"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Plantaginaceae",
+      "cientifico": "Digitalis purpurea",
+      "pistas": [
+        "Planta bienal de tallo alto con flores tubulares colgantes en racimo, en claros y taludes húmedos.",
+        "Sus hojas forman una roseta basal y son muy tóxicas; de ella se obtiene un fármaco para el corazón."
+      ],
+      "info": [
+        "Plantagináceas (Plantaginaceae), antes incluidas entre las escrofulariáceas.",
+        "Hojas grandes en roseta, ovales y pelosas; flores púrpuras acampanadas con manchas en la garganta; fruto en cápsula.",
+        "Suelos ácidos y húmedos, claros de bosque y taludes; oeste y norte de la Península, sobre todo Galicia y la Cordillera Cantábrica.",
+        "Bienal: el primer año forma la roseta y el segundo el tallo floral; la polinizan los abejorros.",
+        "Otras especies del género tienen flores amarillas o más pequeñas; esta es la de flores púrpuras en racimo largo.",
+        "Fuente de digitoxina y digoxina, medicamentos para la insuficiencia cardíaca; es venenosa."
+      ]
+    },
+    {
+      "id": "posidonia-oceanica",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/posidonia-oceanica-1.webp",
+        "img/posidonia-oceanica-2.webp"
+      ],
+      "nombre": "Posidonia oceanica",
+      "alternativas": [
+        "Alga de Neptuno",
+        "Posidonia"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Posidoniaceae",
+      "cientifico": "Posidonia oceanica",
+      "pistas": [
+        "Planta marina sumergida con hojas largas y acintadas que forma extensas praderas en fondos someros.",
+        "Endémica del Mediterráneo; sus restos secos forman montones en la playa y frenan la erosión."
+      ],
+      "info": [
+        "Posidoniáceas (Posidoniaceae); es una planta con flores, no un alga.",
+        "Hojas acintadas de hasta un metro, agrupadas en haces sobre rizomas; flores e infrutescencias poco visibles.",
+        "Fondos arenosos y rocosos hasta unos 40 m en el Mediterráneo; praderas extensas en Baleares, Levante y Almería.",
+        "Endémica del Mediterráneo; crece muy despacio y forma manchas de miles de años; oxigena el agua y refugia fauna.",
+        "Las algas no tienen raíces ni flores; otras fanerógamas marinas, como Cymodocea, tienen hojas más cortas y estrechas.",
+        "Especie protegida: sus praderas frenan la erosión de las playas y sostienen la pesca; sus arribazones forman banquetas."
+      ]
+    },
+    {
+      "id": "typha-latifolia",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/typha-latifolia-1.webp",
+        "img/typha-latifolia-2.webp"
+      ],
+      "nombre": "Typha latifolia",
+      "alternativas": [
+        "Espadaña",
+        "Anea",
+        "Enea"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Typhaceae",
+      "cientifico": "Typha latifolia",
+      "pistas": [
+        "Planta de lagunas y acequias con hojas acintadas y una espiga parda cilíndrica en lo alto.",
+        "Su inflorescencia parece un cigarro; las hojas se han usado para hacer cestos y asientos."
+      ],
+      "info": [
+        "Tifáceas (Typhaceae); planta acuática emergente.",
+        "Hojas largas, planas y erectas; inflorescencia en espiga cilíndrica parda, con la parte masculina arriba y la femenina debajo.",
+        "Aguas dulces someras, charcas, cunetas inundadas y bordes de ríos; común en toda Europa y en España.",
+        "Perenne y rizomatosa; polinización por el viento; los frutos se dispersan con el agua y el viento.",
+        "La especie de hojas estrechas muestra una separación visible entre las dos partes de la espiga.",
+        "Se usa en cestería y como filtro verde en balsas; también es ornamental."
+      ]
+    },
+    {
+      "id": "urtica-dioica",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/urtica-dioica-1.webp",
+        "img/urtica-dioica-2.webp"
+      ],
+      "nombre": "Urtica dioica",
+      "alternativas": [
+        "Ortiga",
+        "Ortiga mayor"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Urticaceae",
+      "cientifico": "Urtica dioica",
+      "pistas": [
+        "Hierba de hojas opuestas, acorazonadas y aserradas, con pelos que irritan la piel al tocarla.",
+        "Crece en suelos ricos en nitrógeno, junto a corrales, escombreras y setos; sus flores son verdosas."
+      ],
+      "info": [
+        "Urticáceas (Urticaceae).",
+        "Hojas opuestas, acorazonadas y dentadas; flores verdes en racimos colgantes; fruto en aquenio.",
+        "Suelos nitrogenados: corrales, escombreras, orlas de bosque y orillas; cosmopolita y presente en toda España.",
+        "Perenne y rizomatosa; dioica; los pelos urticantes contienen histamina y ácido fórmico.",
+        "Otras plantas de hoja parecida (lamiáceas) no pican; los pelos urticantes son la clave.",
+        "Se usa como abono verde, en sopas e infusiones y para fabricar fibra; también es medicinal."
+      ]
+    },
+    {
+      "id": "ulex-europaeus",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/ulex-europaeus-1.webp",
+        "img/ulex-europaeus-2.webp"
+      ],
+      "nombre": "Ulex europaeus",
+      "alternativas": [
+        "Tojo",
+        "Árgoma",
+        "Retama espinosa"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Fabaceae",
+      "cientifico": "Ulex europaeus",
+      "pistas": [
+        "Arbusto denso y pinchudo, sin hojas, con ramas convertidas en pinchos y abundantes flores amarillas.",
+        "Típico de brezales atlánticos; fija nitrógeno y arde con facilidad, por lo que se desbroza en verano."
+      ],
+      "info": [
+        "Leguminosas (Fabaceae).",
+        "Arbusto erecto de hasta 2 m; pinchos verdes y rígidos en lugar de hojas; flores amarillas papilionáceas; legumbre peluda.",
+        "Brezales, matorrales y bordes de bosque sobre suelos ácidos; noroeste de la Península (Galicia, Asturias, Cantabria, País Vasco).",
+        "Perenne; fija nitrógeno gracias a nódulos en las raíces; florece casi todo el año, con máximo en primavera.",
+        "Las retamas no tienen pinchos y sus ramas son verdes y angulosas; aquí todo son pinchos.",
+        "Se usó para setos, cama del ganado y combustible; en otros continentes se comporta como invasora."
+      ]
+    },
+    {
+      "id": "cytisus-scoparius",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/cytisus-scoparius-1.webp",
+        "img/cytisus-scoparius-2.webp"
+      ],
+      "nombre": "Cytisus scoparius",
+      "alternativas": [
+        "Retama negra",
+        "Escoba",
+        "Escobón"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Fabaceae",
+      "cientifico": "Cytisus scoparius",
+      "pistas": [
+        "Arbusto de ramas verdes y angulosas, con flores amarillas en forma de mariposa y legumbres peludas.",
+        "Coloniza claros y taludes despejados; se ha usado para barrer y para sujetar taludes."
+      ],
+      "info": [
+        "Leguminosas (Fabaceae).",
+        "Ramas verdes, angulosas y sin pinchos; hojas pequeñas trifoliadas; flores amarillas papilionáceas; fruto en legumbre.",
+        "Matorrales, claros y bordes de bosque atlánticos; oeste y norte de la Península.",
+        "Perenne; fija nitrógeno; florece en primavera y sus semillas se dispersan de forma explosiva.",
+        "Los tojos tienen pinchos; las genistas, flores más pequeñas y ramas menos angulosas.",
+        "Sus ramas servían para hacer escobas; fuera de Europa se ha vuelto invasora."
+      ]
+    },
+    {
+      "id": "castanea-sativa",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/castanea-sativa-3.webp",
+        "img/castanea-sativa-4.webp"
+      ],
+      "nombre": "Castanea sativa",
+      "alternativas": [
+        "Castaño común",
+        "Castañal"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Fagaceae",
+      "cientifico": "Castanea sativa",
+      "pistas": [
+        "Árbol de hojas grandes y aserradas y frutos envueltos en una cúpula de pinchos que se abre en otoño.",
+        "En primavera cubre sus ramas de amentos amarillos; su madera y su fruto han sido clave en las sierras del norte."
+      ],
+      "info": [
+        "Fagáceas (Fagaceae), la familia de las encinas y los robles.",
+        "Hojas caducas, oblongas y muy aserradas; amentos amarillos; fruto en cúpula espinosa con una a tres semillas.",
+        "Suelos ácidos y húmedos de montaña; sierras del norte y oeste peninsular, Gredos y sierras andaluzas.",
+        "Caducifolio y longevo; florece en junio y julio; polinizado por el viento y por insectos.",
+        "Sus hojas recuerdan a las de un roble, pero son mayores y con dientes muy marcados; la cúpula espinosa es inconfundible.",
+        "Da madera y fruto; la tinta y el chancro han diezmado muchos de sus bosques."
+      ]
+    },
+    {
+      "id": "pistacia-lentiscus",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/pistacia-lentiscus-1.webp",
+        "img/pistacia-lentiscus-2.webp"
+      ],
+      "nombre": "Pistacia lentiscus",
+      "alternativas": [
+        "Lentisco",
+        "Matapiojos"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Anacardiaceae",
+      "cientifico": "Pistacia lentiscus",
+      "pistas": [
+        "Arbusto siempreverde de olor resinoso, con hojas compuestas y bayas que pasan de rojas a negras.",
+        "Forma la maquia baja del litoral mediterráneo; de su resina se hacían barnices y gomas de mascar."
+      ],
+      "info": [
+        "Anacardiáceas (Anacardiaceae).",
+        "Hojas paripinnadas, coriáceas y brillantes; flores pequeñas rojizas; drupa redonda roja que acaba negra.",
+        "Maquia y matorral mediterráneo, sobre todo en el litoral y el interior cálido; Baleares, Levante y Andalucía.",
+        "Dioico y perennifolio; muy resistente al calor y a la sequía; florece en primavera.",
+        "El terebinto es caducifolio y con hojas mayores; este mantiene las hojas todo el año.",
+        "Su resina (almáciga) se usó en barnices y como goma de mascar; protege el suelo de la erosión."
+      ]
+    },
+    {
+      "id": "quercus-faginea",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/quercus-faginea-1.webp",
+        "img/quercus-faginea-2.webp"
+      ],
+      "nombre": "Quercus faginea",
+      "alternativas": [
+        "Quejigo",
+        "Roble quejigo"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Fagaceae",
+      "cientifico": "Quercus faginea",
+      "pistas": [
+        "Árbol de hoja lobulada y correosa que conserva parte del follaje seco hasta bien entrada la primavera.",
+        "Sus bellotas maduran en otoño y alimentan al ganado; forma bosques en tierras calizas del interior."
+      ],
+      "info": [
+        "Fagáceas (Fagaceae).",
+        "Hojas lobuladas, coriáceas y dentadas; bellotas con cúpula de escamas.",
+        "Suelos calizos y clima continental; casi toda la Península salvo el noroeste más húmedo.",
+        "Semicaducifolio: mantiene hojas secas en invierno y las cambia en primavera; bellotas anuales.",
+        "El rebollo tiene hojas más lobuladas y sin dientes rígidos; la encina es perennifolia y de hoja más dura.",
+        "Da leña y carbón; sus bosques albergan gran biodiversidad."
+      ]
+    },
+    {
+      "id": "opuntia-ficus-indica",
+      "tipo": "planta",
+      "categoria": "Plantas",
+      "imagenes": [
+        "img/opuntia-ficus-indica-1.webp",
+        "img/opuntia-ficus-indica-2.webp"
+      ],
+      "nombre": "Opuntia ficus-indica",
+      "alternativas": [
+        "Chumbera",
+        "Higo chumbo",
+        "Chumbo"
+      ],
+      "prioridad": "C",
+      "reino": "Plantae",
+      "grupo": "Angiospermas",
+      "orden": "Cactaceae",
+      "cientifico": "Opuntia ficus-indica",
+      "pistas": [
+        "Cacto de tallos aplanados en forma de pala, cubiertos de areolas con espinas, con flores amarillas.",
+        "Sus frutos anaranjados son comestibles; se asilvestra en terrenos secos del litoral y de las islas."
+      ],
+      "info": [
+        "Cactáceas (Cactaceae); originaria de México.",
+        "Cladodios aplanados y carnosos con areolas espinosas; flores amarillas solitarias; fruto carnoso anaranjado.",
+        "Terrenos secos y pedregosos del litoral mediterráneo y de Canarias; cultivada y asilvestrada.",
+        "Suculenta con metabolismo CAM: abre los estomas de noche para ahorrar agua.",
+        "Otras especies del género tienen muchas más espinas y flores mayores; esta es la de palas anchas y frutos comestibles.",
+        "Sus frutos se comen; el cultivo de la cochinilla sobre ella dio un tinte muy cotizado."
+      ]
+    },
+    {
+      "id": "corneana",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/corneana-1.webp"
+      ],
+      "nombre": "Corneana",
+      "alternativas": [
+        "Cornubianita",
+        "Hornfels"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "metamorfica",
+      "pistas": [
+        "Roca dura, de grano muy fino y sin foliación, con aspecto de piedra de afilar.",
+        "Se forma en el contacto entre una intrusión de magma y las rocas que la rodean."
+      ],
+      "info": [
+        "Roca metamórfica de contacto (térmica).",
+        "Composición variable según la roca original: arcillas, areniscas o calizas transformadas.",
+        "Textura corneana: grano muy fino, dura y compacta, sin esquistosidad; puede conservar bandas de la roca original.",
+        "Se distingue de los esquistos y pizarras porque no tiene foliación; de la cuarcita, por su origen y su fractura irregular.",
+        "Se forma por el calor de una intrusión ígnea sobre las rocas encajantes, en una aureola de contacto.",
+        "Aflora en aureolas alrededor de granitos, como en el Sistema Central; se usa como piedra de afilar."
+      ]
+    },
+    {
+      "id": "sal-gema",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/sal-gema-2.webp"
+      ],
+      "nombre": "Sal gema",
+      "alternativas": [
+        "Halitita",
+        "Roca de sal"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "sedimentaria",
+      "pistas": [
+        "Roca blanca o incolora, formada por cristales cúbicos que saben a sal.",
+        "Se forma al evaporarse el agua de lagos salados y mares cerrados."
+      ],
+      "info": [
+        "Roca sedimentaria evaporítica.",
+        "Casi toda es halita (NaCl), con arcillas, anhidrita y otros sulfatos.",
+        "Textura cristalina gruesa, translúcida o blanca; se disuelve en agua y fluye bajo presión.",
+        "La halita es el mineral; la sal gema es la roca formada por muchos cristales de halita.",
+        "Precipita al evaporarse salmueras en cuencas cerradas y lagunas costeras.",
+        "Sal de mesa, industria química y almacenes de gas; en España, minas de Cardona, Remolinos y Cabezón de la Sal."
+      ]
+    },
+    {
+      "id": "toba-volcanica",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/toba-volcanica-1.webp",
+        "img/toba-volcanica-2.webp"
+      ],
+      "nombre": "Toba volcánica",
+      "alternativas": [
+        "Tuf volcánico",
+        "Toba piroclástica"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "ignea",
+      "pistas": [
+        "Roca ligera y porosa formada por ceniza consolidada.",
+        "Se deposita tras una erupción explosiva y se corta fácilmente en bloques."
+      ],
+      "info": [
+        "Roca ígnea piroclástica (volcaniclástica).",
+        "Ceniza, lapilli y fragmentos de vidrio volcánico consolidados; a veces con cristales y rocas sueltas.",
+        "Textura porosa y granulada, color claro y peso bajo; muy blanda para cortar.",
+        "Se distingue de la toba caliza (carbonatada, de fuentes) y de la pumita (más vítrea y ligera).",
+        "Se forma al acumularse y compactarse los productos de erupciones explosivas.",
+        "Cantería y construcción (toba de Lipari, toba de Canarias); algunas se usan como aislante."
+      ]
+    },
+    {
+      "id": "fosforita",
+      "tipo": "roca",
+      "categoria": "Rocas",
+      "imagenes": [
+        "img/fosforita-1.webp"
+      ],
+      "nombre": "Fosforita",
+      "alternativas": [
+        "Roca fosfática",
+        "Fosforita sedimentaria"
+      ],
+      "prioridad": "C",
+      "comunidades": [],
+      "grupo": "sedimentaria",
+      "pistas": [
+        "Roca oscura y algo porosa, rica en nutrientes minerales, que se forma en el fondo del mar.",
+        "Materia prima de los fertilizantes; puede contener restos de conchas y huesos."
+      ],
+      "info": [
+        "Roca sedimentaria organógena y química.",
+        "Fosfatos cálcicos del grupo del apatito, con carbonatos, sílice y materia orgánica.",
+        "Textura peloidal o nodular, color gris, pardo o negro, y grano fino.",
+        "Se distingue de la caliza por la prueba de fosfato; no burbujea con fuerza, aunque con carbonatos puede reaccionar algo, y ni el peso ni el color bastan.",
+        "Se forma por acumulación de restos orgánicos y precipitación de fosfato en plataformas marinas.",
+        "Fertilizantes y ácido fosfórico; los grandes yacimientos están en Marruecos y Florida."
+      ]
     }
   ]
 };
