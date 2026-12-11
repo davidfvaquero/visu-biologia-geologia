@@ -31,7 +31,6 @@
     "tipo": "roca",
     "grupo": "sedimentaria",
     "imagenes": [
-      "img/caliza-de-crinoideos-1.webp",
       "img/caliza-de-crinoideos-2.webp"
     ],
     "nombre": "Caliza de crinoideos",
@@ -86,7 +85,6 @@
     "tipo": "roca",
     "grupo": "sedimentaria",
     "imagenes": [
-      "img/caliza-litografica-1.webp",
       "img/caliza-litografica-2.webp"
     ],
     "nombre": "Caliza litográfica",

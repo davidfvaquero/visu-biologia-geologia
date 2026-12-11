@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "id": "clypeaster",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Clypeaster",
+    "alternativas": [
+      "Clypeaster sp.",
+      "Erizo fósil acorazonado"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Caparazón aplanado y redondeado con cinco pétalos dibujados en la cara de arriba.",
+      "Vivía semienterrado en arena; es un equinoideo de forma baja y ovalada."
+    ],
+    "info": [
+      "Equinoideo (erizo irregular).",
+      "Del Eoceno a la actualidad; los ejemplares de visu suelen ser del Neógeno.",
+      "Caparazón aplanado, con cinco pétalos ambulacrales y contorno pentagonal redondeado.",
+      "Los erizos regulares tienen simetría radial marcada; Echinolampas es más abombado.",
+      "Vivía semienterrado en arenas y fangos de fondos someros.",
+      "Muy común en calizas y areniscas del Neógeno mediterráneo."
+    ],
+    "nota_verificacion": "Foto única quitada por dudosa (img/dudosas/clypeaster-1.webp: matriz parda y borde de recorte irregular). Buscar foto nueva de Clypeaster."
+  },
+  {
+    "id": "halysites",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Halysites",
+    "alternativas": [
+      "Halysites sp.",
+      "Coral en cadena"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Colonia de tubos unidos en hileras, como eslabones.",
+      "Animal colonial de mares cálidos del Silúrico, frecuente en calizas del norte de Europa."
+    ],
+    "info": [
+      "Coral tabulado (Cnidaria, Anthozoa).",
+      "Silúrico, unos 443-419 millones de años.",
+      "Colonia con coralitos tubulares unidos en cadenas, como una cadena de eslabones.",
+      "Favosites forma un panal de celdas hexagonales; Syringopora tiene tubos separados.",
+      "Vivía en mares someros y cálidos, formando pequeños arrecifes.",
+      "Fósil guía del Silúrico, muy frecuente en las calizas de Gotland (Suecia)."
+    ],
+    "nota_verificacion": "Fotos quitadas: halysites-2 (cantera con llave inglesa, no muestra coral) y halysites-1 (patrón en red que podría ser Favosites). Buscar foto nueva de Halysites."
+  }
+]

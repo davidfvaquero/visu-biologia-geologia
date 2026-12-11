@@ -3,7 +3,6 @@
     "id": "cumulo-m44",
     "tipo": "espacio",
     "imagenes": [
-      "img/cumulo-m44-1.webp",
       "img/cumulo-m44-2.webp"
     ],
     "nombre": "Cúmulo del Pesebre (M44)",
@@ -59,8 +58,7 @@
     "id": "cassiopeia-a",
     "tipo": "espacio",
     "imagenes": [
-      "img/cassiopeia-a-1.webp",
-      "img/cassiopeia-a-2.webp"
+      "img/cassiopeia-a-1.webp"
     ],
     "nombre": "Cassiopeia A",
     "alternativas": [

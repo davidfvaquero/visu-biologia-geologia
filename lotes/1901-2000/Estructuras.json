@@ -30,8 +30,7 @@
     "id": "albufera",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/albufera-1.webp",
-      "img/albufera-2.webp"
+      "img/albufera-1.webp"
     ],
     "nombre": "Albufera",
     "alternativas": [
@@ -79,33 +78,6 @@
       "El cañón es más amplio y árido; el valle en V es más abierto y menos rocoso.",
       "Hoces del río Duratón (Segovia) y cañón de Ordesa (Huesca).",
       "Paisaje espectacular y refugio de rapaces; las hoces del Duratón protegen buitres."
-    ]
-  },
-  {
-    "id": "espejo-de-falla",
-    "tipo": "estructura-geologica",
-    "imagenes": [
-      "img/espejo-de-falla-1.webp",
-      "img/espejo-de-falla-2.webp"
-    ],
-    "nombre": "Espejo de falla",
-    "alternativas": [
-      "Espejo de falla (slickenside)",
-      "Superficie estriada de falla"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Roca pulida y brillante, rayada en una sola dirección por el roce.",
-      "Se produce cuando dos bloques se desplazan uno junto a otro; las rayas marcan el sentido."
-    ],
-    "info": [
-      "Estructura tectónica: superficie de falla pulida.",
-      "El roce entre los dos bloques pule y estría la roca, y crecen fibras minerales.",
-      "Superficie lisa y brillante, con estrías paralelas a la dirección del movimiento.",
-      "La diaclasa no tiene desplazamiento; la brecha de falla son fragmentos rotos.",
-      "Frecuentes en las fallas alpinas de la Cordillera Bética y de los Pirineos.",
-      "Las estrías indican el sentido del movimiento: son una brújula del terremoto."
     ]
   },
   {

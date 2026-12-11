@@ -82,8 +82,7 @@
     "id": "rutilo",
     "tipo": "mineral",
     "imagenes": [
-      "img/rutilo-1.webp",
-      "img/rutilo-2.webp"
+      "img/rutilo-1.webp"
     ],
     "nombre": "Rutilo",
     "alternativas": [

@@ -4,7 +4,6 @@
     "tipo": "animal",
     "categoria": "Anfibios",
     "imagenes": [
-      "img/triturus-pygmaeus-1.webp",
       "img/triturus-pygmaeus-2.webp"
     ],
     "nombre": "Triturus pygmaeus",
@@ -35,8 +34,7 @@
     "tipo": "animal",
     "categoria": "Anfibios",
     "imagenes": [
-      "img/alytes-cisternasii-1.webp",
-      "img/alytes-cisternasii-2.webp"
+      "img/alytes-cisternasii-1.webp"
     ],
     "nombre": "Alytes cisternasii",
     "alternativas": [

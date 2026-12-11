@@ -219,8 +219,7 @@
     "tipo": "planta",
     "imagenes": [
       "img/nymphaea-alba-1.webp",
-      "img/nymphaea-alba-2.webp",
-      "img/nymphaea-alba-3.webp"
+      "img/nymphaea-alba-2.webp"
     ],
     "nombre": "Nymphaea alba",
     "alternativas": [
@@ -310,8 +309,7 @@
     "tipo": "planta",
     "imagenes": [
       "img/salix-alba-1.webp",
-      "img/salix-alba-2.webp",
-      "img/salix-alba-3.webp"
+      "img/salix-alba-2.webp"
     ],
     "nombre": "Salix alba",
     "alternativas": [
@@ -341,8 +339,7 @@
     "tipo": "planta",
     "imagenes": [
       "img/prunus-dulcis-1.webp",
-      "img/prunus-dulcis-2.webp",
-      "img/prunus-dulcis-3.webp"
+      "img/prunus-dulcis-2.webp"
     ],
     "nombre": "Prunus dulcis",
     "alternativas": [
@@ -403,7 +400,6 @@
     "tipo": "planta",
     "imagenes": [
       "img/juniperus-sabina-1.webp",
-      "img/juniperus-sabina-2.webp",
       "img/juniperus-sabina-3.webp"
     ],
     "nombre": "Juniperus sabina",

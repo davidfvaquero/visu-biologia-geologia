@@ -3,8 +3,7 @@
     "id": "inoceramus",
     "tipo": "fosil",
     "imagenes": [
-      "img/inoceramus-1.webp",
-      "img/inoceramus-2.webp"
+      "img/inoceramus-1.webp"
     ],
     "nombre": "Inoceramus",
     "alternativas": [
@@ -27,37 +26,10 @@
     ]
   },
   {
-    "id": "clypeaster",
-    "tipo": "fosil",
-    "imagenes": [
-      "img/clypeaster-1.webp"
-    ],
-    "nombre": "Clypeaster",
-    "alternativas": [
-      "Clypeaster sp.",
-      "Erizo fósil acorazonado"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Caparazón aplanado y redondeado con cinco pétalos dibujados en la cara de arriba.",
-      "Vivía semienterrado en arena; es un equinoideo de forma baja y ovalada."
-    ],
-    "info": [
-      "Equinoideo (erizo irregular).",
-      "Del Eoceno a la actualidad; los ejemplares de visu suelen ser del Neógeno.",
-      "Caparazón aplanado, con cinco pétalos ambulacrales y contorno pentagonal redondeado.",
-      "Los erizos regulares tienen simetría radial marcada; Echinolampas es más abombado.",
-      "Vivía semienterrado en arenas y fangos de fondos someros.",
-      "Muy común en calizas y areniscas del Neógeno mediterráneo."
-    ]
-  },
-  {
     "id": "pecopteris",
     "tipo": "fosil",
     "imagenes": [
-      "img/pecopteris-1.webp",
-      "img/pecopteris-2.webp"
+      "img/pecopteris-1.webp"
     ],
     "nombre": "Pecopteris",
     "alternativas": [
@@ -77,33 +49,6 @@
       "Neuropteris tiene pínnulas más anchas y nervios curvos; Annularia son hojas en verticilo.",
       "Crecía en bosques pantanosos húmedos que dieron el carbón.",
       "Fósil guía del Carbonífero y testigo de los bosques que formaron la hulla."
-    ]
-  },
-  {
-    "id": "halysites",
-    "tipo": "fosil",
-    "imagenes": [
-      "img/halysites-1.webp",
-      "img/halysites-2.webp"
-    ],
-    "nombre": "Halysites",
-    "alternativas": [
-      "Halysites sp.",
-      "Coral en cadena"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Colonia de tubos unidos en hileras, como eslabones.",
-      "Animal colonial de mares cálidos del Silúrico, frecuente en calizas del norte de Europa."
-    ],
-    "info": [
-      "Coral tabulado (Cnidaria, Anthozoa).",
-      "Silúrico, unos 443-419 millones de años.",
-      "Colonia con coralitos tubulares unidos en cadenas, como una cadena de eslabones.",
-      "Favosites forma un panal de celdas hexagonales; Syringopora tiene tubos separados.",
-      "Vivía en mares someros y cálidos, formando pequeños arrecifes.",
-      "Fósil guía del Silúrico, muy frecuente en las calizas de Gotland (Suecia)."
     ]
   }
 ]

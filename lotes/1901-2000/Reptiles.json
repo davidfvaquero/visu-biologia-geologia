@@ -35,7 +35,6 @@
     "tipo": "animal",
     "categoria": "Reptiles",
     "imagenes": [
-      "img/coronella-austriaca-1.webp",
       "img/coronella-austriaca-2.webp"
     ],
     "nombre": "Coronella austriaca",

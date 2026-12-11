@@ -94,8 +94,7 @@
     "id": "forficula-auricularia",
     "tipo": "animal",
     "imagenes": [
-      "img/forficula-auricularia-1.webp",
-      "img/forficula-auricularia-2.webp"
+      "img/forficula-auricularia-1.webp"
     ],
     "nombre": "Forficula auricularia",
     "alternativas": [
@@ -126,8 +125,7 @@
     "id": "cicada-orni",
     "tipo": "animal",
     "imagenes": [
-      "img/cicada-orni-1.webp",
-      "img/cicada-orni-2.webp"
+      "img/cicada-orni-1.webp"
     ],
     "nombre": "Cicada orni",
     "alternativas": [
@@ -157,8 +155,6 @@
     "id": "melolontha-melolontha",
     "tipo": "animal",
     "imagenes": [
-      "img/melolontha-melolontha-1.webp",
-      "img/melolontha-melolontha-2.webp",
       "img/melolontha-melolontha-3.webp"
     ],
     "nombre": "Melolontha melolontha",

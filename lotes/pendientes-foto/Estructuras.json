@@ -22,5 +22,30 @@
       "Picacho de la Sierra de Cabra, en las Sierras Subbéticas (Córdoba).",
       "Demuestra el transporte horizontal de grandes masas de roca en los orógenos."
     ]
+  },
+  {
+    "id": "espejo-de-falla",
+    "tipo": "estructura-geologica",
+    "imagenes": [],
+    "nombre": "Espejo de falla",
+    "alternativas": [
+      "Espejo de falla (slickenside)",
+      "Superficie estriada de falla"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca pulida y brillante, rayada en una sola dirección por el roce.",
+      "Se produce cuando dos bloques se desplazan uno junto a otro; las rayas marcan el sentido."
+    ],
+    "info": [
+      "Estructura tectónica: superficie de falla pulida.",
+      "El roce entre los dos bloques pule y estría la roca, y crecen fibras minerales.",
+      "Superficie lisa y brillante, con estrías paralelas a la dirección del movimiento.",
+      "La diaclasa no tiene desplazamiento; la brecha de falla son fragmentos rotos.",
+      "Frecuentes en las fallas alpinas de la Cordillera Bética y de los Pirineos.",
+      "Las estrías indican el sentido del movimiento: son una brújula del terremoto."
+    ],
+    "nota_verificacion": "Fotos quitadas por dudosas (img/dudosas/espejo-de-falla-1.webp y -2.webp: no se aprecian estrías ni superficie pulida). Buscar foto nueva."
   }
 ]
