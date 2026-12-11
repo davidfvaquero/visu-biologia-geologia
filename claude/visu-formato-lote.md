@@ -87,9 +87,8 @@ No hay que escribirla: `herramientas/montar_deck.py` la pone en la tarjeta nueva
 | `animal` con grupo `Amphibia` / `Reptilia` / `Aves` / `Mammalia` | Anfibios / Reptiles / Aves / Mamíferos |
 
 Si un animal trae un grupo que no está en la tabla, `montar_deck.py` se para con un aviso: se añade
-`categoria` a mano en el fragmento (o se amplía `POR_GRUPO` en la herramienta). Las tarjetas ya publicadas
-tienen su `categoria` puesta con la misma regla; `python3 herramientas/normalizar_categorias.py` la rellena en
-`deck.js` si alguna vez falta (es idempotente).
+`categoria` a mano en el fragmento (o se amplía `POR_GRUPO` en la herramienta). Todas las tarjetas de
+`deck.js` tienen ya su `categoria`, puesta con esa regla; la app la lee tal cual y no la deduce.
 
 ### Las 6 líneas, según el tipo
 

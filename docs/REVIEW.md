@@ -139,6 +139,8 @@ Todas las tarjetas tienen `categoria`, y el script trabaja con expresiones regul
 **Arreglo:** borrar `herramientas/normalizar_categorias.py`.
 **Comprobar:** `grep -rn normalizar_categorias` solo debe salir en el historial de git.
 
+**Hecho (fase 2, 2026-12-11):** borrado `herramientas/normalizar_categorias.py` (nadie lo importaba). `grep -rn normalizar_categorias` solo sale en este documento. `claude/visu-formato-lote.md` ya no lo menciona.
+
 ### 13. 🟡 Cinco tablas distintas por `tipo` en `index.html`
 
 `TIPOS` (`:487-498`), `articulo` dentro de `pistasDe` (`:634-638`), `GEO_TITULO` (`:1325-1328`), `FILTROS` (`:1336-1340`) y `NOMBRES_TIPO` (`:1341-1346`) llevan la misma clave y repiten nombres. Añadir un tipo obliga a tocar cinco sitios.
