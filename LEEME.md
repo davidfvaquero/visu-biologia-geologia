@@ -5,7 +5,7 @@ Adaptación estática de «VISU ROCAS Y MINERALES» para GitHub Pages.
 **Web publicada:** https://davidfvaquero.github.io/visu-biologia-geologia/
 **Repositorio:** https://github.com/davidfvaquero/visu-biologia-geologia (público)
 
-Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `img/` y `.nojekyll`.
+Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `img/` (solo las fotos que usa el deck), `revision/` y `.nojekyll`.
 Ojo: el repositorio es **público**, así que la rama `main` la ve cualquiera aunque no salga en Pages. Por eso los PDF de exámenes **no están en el repositorio**: viven fuera, en `/home/homelab/visu-docs-local/` (por eso `*.pdf` está en `.gitignore`).
 
 ## Qué hay en el proyecto
@@ -35,10 +35,11 @@ Los archivos de la app se copian a una copia de `gh-pages` y se suben a esa rama
 
 ```bash
 git clone --branch gh-pages https://github.com/davidfvaquero/visu-biologia-geologia.git /tmp/publicar-visu
-cp index.html deck.js creditos.json /tmp/publicar-visu/
-cp -r img/. /tmp/publicar-visu/img/
+python3 herramientas/publicar.py /tmp/publicar-visu
 cd /tmp/publicar-visu && git add -A && git commit -m "Lote: <descripción>" && git push origin gh-pages
 ```
+
+`herramientas/publicar.py` copia `index.html`, `deck.js`, `creditos.json` y **solo** las fotos que usa `deck.js` (no copia `img/dudosas/` ni las fotos que ningún deck referencia). No hace commit ni push: eso va a mano en el clon, como arriba. Si falta alguna foto, la lista y termina con error (no publica a medias).
 
 Después, `gh run list` o `gh api repos/davidfvaquero/visu-biologia-geologia/pages` debe dar `built`. Luego comprobar la URL con el navegador en móvil. Borrar la copia temporal cuando termine.
 
