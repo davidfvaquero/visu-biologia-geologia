@@ -13,9 +13,11 @@ La función `problemas(t)` devuelve la lista de fallos de una tarjeta; la reutil
 import json
 import os
 import re
-import subprocess
 import sys
-import unicodedata
+
+# dueña única de la carga de deck.js y de norm(): herramientas/deck.py
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from deck import cargar as cargar_deck, norm  # noqa: E402
 
 # palabras de las alternativas que describen pero no identifican la muestra
 GENERICAS = {
@@ -23,17 +25,6 @@ GENERICAS = {
     "hornblenda", "granate", "granatifera", "olivinico", "sacaroideo", "bioclastica", "organogena",
     "gasteropodos",
 }
-
-
-def norm(s):
-    s = unicodedata.normalize("NFD", str(s))
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
-
-
-def cargar_deck(ruta):
-    js = "global.window={}; require(%s); console.log(JSON.stringify(window.DECK));" % json.dumps(os.path.abspath(ruta))
-    return json.loads(subprocess.check_output(["node", "-e", js], text=True))
 
 
 def raices(t):

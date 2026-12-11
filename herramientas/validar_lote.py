@@ -22,7 +22,6 @@ import os
 import re
 import subprocess
 import sys
-import unicodedata
 
 from PIL import Image
 
@@ -30,6 +29,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "pruebas"))
 import revisar_pistas  # noqa: E402
+from deck import norm, tarjetas as deck_tarjetas  # noqa: E402
 from montar_deck import categoria_de  # noqa: E402
 
 TIPOS = {"fosil", "mineral", "roca", "ser-vivo", "estructura-geologica", "espacio", "planta", "hongo-liquen", "animal", "histologia"}
@@ -43,19 +43,15 @@ BLANCA = {
 MAX_KB = 90
 MAX_PX = 800
 ETIQUETA = {"nombre": "nombre", "cientifico": "científico"}
-
-
-def norm(s):
-    s = unicodedata.normalize("NFD", str(s))
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
-
-
-def deck_tarjetas():
-    ruta = os.path.join(RAIZ, "deck.js")
-    js = "global.window={}; require(%s); console.log(JSON.stringify(window.DECK));" % json.dumps(os.path.abspath(ruta))
-    deck = json.loads(subprocess.check_output(["node", "-e", js], text=True))
-    return deck["tarjetas"]
+# Formas canónicas de licencia que hay en creditos.json (27). Para una nueva, añádela aquí.
+LICENCIAS = {
+    "Attribution", "CC BY", "CC BY 2.0", "CC BY 2.5", "CC BY 3.0", "CC BY 4.0", "CC BY 3.0 de",
+    "CC BY-SA", "CC BY-SA 2.0", "CC BY-SA 2.0 de", "CC BY-SA 2.0 fr", "CC BY-SA 2.1 es",
+    "CC BY-SA 2.5", "CC BY-SA 3.0", "CC BY-SA 3.0 de", "CC BY-SA 3.0 ee", "CC BY-SA 3.0 fr",
+    "CC BY-SA 3.0 igo", "CC BY-SA 4.0", "CC0", "Dominio público", "Dominio público (NASA)",
+    "Dominio público (NOAA)", "Dominio público (US Gov)", "Foto propia del proyecto", "PD-author",
+    "Public domain",
+}
 
 
 def nombres_deck(tarjetas):
@@ -149,6 +145,8 @@ def main():
             c = creditos.get(clave) or creditos.get(tid)
             if not isinstance(c, dict) or not c.get("autor") or not c.get("licencia") or not (c.get("enlace") or c.get("url")):
                 err(tid, "falta el crédito (autor, licencia y enlace) de %s en creditos.json" % src)
+            elif c.get("licencia") not in LICENCIAS:
+                err(tid, "licencia no normalizada en %s: %r (usa una de LICENCIAS en validar_lote.py)" % (src, c.get("licencia")))
 
         pr = str(t.get("prioridad") or "").upper()
         if pr not in ("A", "B", "C"):
@@ -166,7 +164,7 @@ def main():
             err(tid, str(e))
 
     print("%d muestras del lote %s revisadas." % (len(tarjetas), lote))
-    g = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "guardia_publicadas.py")], capture_output=True, text=True)
+    g = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "guardia_publicadas.py"), "--sin-red"], capture_output=True, text=True)
     if g.returncode:  # solo aviso: una retirada deliberada de foto publicada tambien aparece aqui
         print("AVISO guardia (lo ya publicado ha cambiado; si no es una retirada decidida, usa guardia_publicadas.py --arreglar):")
         print(g.stdout.strip())

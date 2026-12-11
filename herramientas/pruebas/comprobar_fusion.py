@@ -13,8 +13,10 @@ Uso: python3 herramientas/pruebas/comprobar_fusion.py
 """
 import json
 import os
-import subprocess
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from deck import tarjetas as cargar_deck  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ANTES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fusion_antes.json")
@@ -68,8 +70,7 @@ FUSION = {
 
 
 def cargar(ruta):
-    js = "global.window={}; require(%s); console.log(JSON.stringify(window.DECK));" % json.dumps(os.path.abspath(ruta))
-    return json.loads(subprocess.check_output(["node", "-e", js], text=True))["tarjetas"]
+    return cargar_deck(ruta)
 
 
 def fotos(t):
