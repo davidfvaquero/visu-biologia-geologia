@@ -1,34 +1,5 @@
 [
   {
-    "id": "glycimeris-glycimeris",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "nombre": "Glycymeris glycymeris",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Glycymerididae",
-    "cientifico": "Glycymeris glycymeris",
-    "pistas": [
-      "Bivalvo de concha redonda y gruesa, con estrías radiales y color crema claro.",
-      "Vive semienterrado en arenas y fangos del fondo marino, filtrando el agua."
-    ],
-    "info": [
-      "Bivalvo de la familia Glycymerididae (birayas).",
-      "Concha redonda, gruesa y sólida, de color crema o café claro, con estrías concéntricas marcadas.",
-      "Fondos de arena y fango del Atlántico y el Mediterráneo, desde la orilla hasta varios metros de profundidad.",
-      "Se entierra parcialmente en el sedimento y filtra el agua para alimentarse de partículas orgánicas.",
-      "Su concha es más redonda y gruesa que la de las almejas comunes, sin sifones largos visibles.",
-      "Concha apreciada antiguamente para hacer collares y objetos decorativos."
-    ],
-    "imagenes": [
-      "img/glycimeris-glycimeris-1.webp",
-      "img/glycimeris-glycimeris-2.webp"
-    ]
-  },
-  {
     "id": "musculus-niger",
     "tipo": "animal",
     "categoria": "Moluscos",
@@ -53,37 +24,7 @@
       "Especie de aguas frías, propia del norte de Europa y las costas atlánticas."
     ],
     "imagenes": [
-      "img/musculus-niger-1.webp",
-      "img/musculus-niger-2.webp"
-    ]
-  },
-  {
-    "id": "ptaria-hirundo",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "nombre": "Pteria hirundo",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Pteriidae",
-    "cientifico": "Pteria hirundo",
-    "pistas": [
-      "Bivalvo de concha alargada y desigual, con una ala extendida hacia un lado.",
-      "Vive fijado a rocas y otros sustratos del fondo marino mediante hilos de biso."
-    ],
-    "info": [
-      "Bivalvo de la familia Pteriidae (pernas y ostras de ala).",
-      "Concha alargada e inequivalva, con una expansión alada en el extremo anterior; color pardo claro.",
-      "Fondos rocosos y detriticos del Mediterráneo y el Atlántico oriental, hasta decenas de metros.",
-      "Vive fijado al sustrato con hilos de biso y filtra el agua para alimentarse.",
-      "El ala característica de su concha lo distingue de las ostras y los mejillones.",
-      "Puede producir perlas pequeñas, aunque no es la ostra perlera comercial."
-    ],
-    "imagenes": [
-      "img/ptaria-hirundo-1.webp",
-      "img/ptaria-hirundo-2.webp"
+      "img/musculus-niger-1.webp"
     ]
   },
   {
@@ -111,8 +52,7 @@
       "Su concha es frágil y se rompe con facilidad si se pisa sobre la arena."
     ],
     "imagenes": [
-      "img/tellina-donacina-1.webp",
-      "img/tellina-donacina-2.webp"
+      "img/tellina-donacina-1.webp"
     ]
   },
   {
@@ -169,8 +109,7 @@
       "Es comestible y de interés pesquero en varias zonas costeras."
     ],
     "imagenes": [
-      "img/chlamys-varius-1.webp",
-      "img/chlamys-varius-2.webp"
+      "img/chlamys-varius-1.webp"
     ]
   }
 ]

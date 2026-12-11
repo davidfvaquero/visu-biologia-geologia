@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "cinturon-kuiper",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Cinturón de Kuiper",
+    "alternativas": [
+      "Cinturón Kuiper"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Región del Sistema Solar más allá de Neptuno con miles de objetos helados y rocosos.",
+      "Zona de restos del sistema solar primitivo donde se encuentra Arrokoth y otros objetos."
+    ],
+    "info": [
+      "Región del Sistema Solar más allá de la órbita de Neptuno, poblada de objetos helados.",
+      "Disco de miles de cuerpos pequeños de hielo y roca que orbitan el Sol más allá de Neptuno.",
+      "Región distante del Sistema Solar; Arrokoth mide unos 36 km y está a unos 44 unidades astronómicas.",
+      "El cinturón de asteroides está entre Marte y Júpiter; el de Kuiper está mucho más allá, tras Neptuno.",
+      "Restos de la nebulosa protoplanetaria que no se convirtieron en planetas durante la formación del Sistema Solar.",
+      "Región de cuerpos helados primitivos; reserva de cometas de periodo corto y objetos transneptunianos."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "makemake",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Makemake",
+    "alternativas": [
+      "Planeta enano Makemake"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cuerpo esférico del cinturón de Kuiper que no ha despejado su órbita de otros objetos.",
+      "Mundo helado y distante descubierto en 2005, con una luna pequeña en órbita a su alrededor."
+    ],
+    "info": [
+      "Planeta enano: cuerpo esférico del cinturón de Kuiper que no ha limpiado su órbita.",
+      "Objeto helado y distante del Sistema Solar exterior, con una pequeña luna descubierta en 2016.",
+      "Unos 1.430 km de diámetro; orbita el Sol a unos 45–50 unidades astronómicas, tardando unos 300 años.",
+      "Plutón es más grande y mejor conocido; Eris es más masiva; Makemake es el tercero en tamaño del cinturón de Kuiper.",
+      "Objeto primitivo del Sistema Solar exterior, formado en la nebulosa protoplanetaria hace 4.600 millones de años.",
+      "Su superficie está cubierta de metano, etano y nitrógeno helados; color rojizo por compuestos orgánicos."
+    ],
+    "imagenes": []
+  }
+]

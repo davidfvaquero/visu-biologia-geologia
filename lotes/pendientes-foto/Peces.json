@@ -1,1 +1,119 @@
-[]
+[
+  {
+    "id": "brosme-brosme",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Brosme brosme",
+    "alternativas": [
+      "Brosmio",
+      "Brosme",
+      "Cusco europeo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Brosme brosme",
+    "pistas": [
+      "Pez pardo y alargado, con una sola aleta dorsal que corre hasta la cola y un filamento bajo la boca.",
+      "Vive muy profundo sobre rocas del Atlántico frío y sube a cubierta con el palangre."
+    ],
+    "info": [
+      "Pez gadiforme, familia Lotidae; es la única especie de su género y pariente del bacalao.",
+      "Cuerpo alargado y parduzco, con un barbillón en el mentón y una sola dorsal larga unida a la cola.",
+      "Atlántico norte, de Islandia y Noruega al golfo de Vizcaya; fondos rocosos entre 100 y 1.000 m.",
+      "Come peces, crustáceos y cefalópodos del fondo; crece despacio y vive muchos años.",
+      "La maruca tiene dos dorsales y el bacalao tres; el brosmio, una sola que llega hasta la cola.",
+      "Se pesca con palangre y arrastre; su carne firme se vende fresca o salada."
+    ]
+  },
+  {
+    "id": "sprattus-sprattus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Sprattus sprattus",
+    "alternativas": [
+      "Espadín",
+      "Llapó",
+      "Esprot",
+      "Sprot"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Clupeiformes",
+    "cientifico": "Sprattus sprattus",
+    "pistas": [
+      "Pez pequeño y plateado que nada en bancos enormes cerca de la costa.",
+      "Cuerpo fusiforme con escudos duros en el vientre; sostiene pesquerías del norte de Europa."
+    ],
+    "info": [
+      "Pez clupeiforme, familia Clupeidae; emparentado con la sardina y el arenque.",
+      "Cuerpo fusiforme y plateado de 10 a 16 cm, boca pequeña y una quilla de escudos duros en el vientre.",
+      "Atlántico nordeste, mar del Norte, Báltico, Mediterráneo y mar Negro; costero, sobre todo hasta unos 100 m.",
+      "Forma grandes cardúmenes, come plancton y desova en primavera y verano; vive de 3 a 5 años.",
+      "La sardina es mayor y lleva una fila de manchas oscuras en el flanco; el arenque es más alto y robusto.",
+      "Sostiene pesquerías del norte de Europa y es presa clave de aves marinas y de peces grandes."
+    ]
+  },
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Carbonero",
+      "Colín",
+      "Saithe",
+      "Fogonero"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "De dorso verde oliva y vientre plateado, con tres aletas dorsales y dos anales.",
+      "Nada en bancos en aguas frías del norte; su línea lateral es recta y clara."
+    ],
+    "info": [
+      "Pez gadiforme, familia Gadidae; pariente del bacalao y del abadejo.",
+      "Dorso verde oliva y vientre plateado, línea lateral recta y clara, tres dorsales y dos anales.",
+      "Atlántico norte, del Cantábrico al Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+      "De joven come plancton y después peces; hace migraciones y desova en aguas profundas.",
+      "El abadejo tiene la mandíbula inferior más larga y la línea lateral arqueada; el bacalao es más corpulento.",
+      "Pesquería importante del norte de Europa; en España se vende como carbonero o colín."
+    ]
+  },
+  {
+    "id": "lepidorhombus-boscii",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [],
+    "nombre": "Lepidorhombus boscii",
+    "alternativas": [
+      "Gallo de cuatro manchas",
+      "Cardina"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Pleuronectiformes",
+    "cientifico": "Lepidorhombus boscii",
+    "pistas": [
+      "Cuerpo plano y ovalado, con los dos ojos en el mismo lado y puntos oscuros al final de las aletas.",
+      "Vive medio enterrado en fango y arena, entre 100 y 400 m, y se pesca con arrastre."
+    ],
+    "info": [
+      "Pez pleuronectiforme, familia Scophthalmidae; un pez plano con los ojos en el lado izquierdo.",
+      "Cuerpo ovalado y deprimido, pardo grisáceo, con dos puntos oscuros al final de la dorsal y de la anal.",
+      "Atlántico este y Mediterráneo, entre unos 100 y 400 m, sobre fondos de fango y arena.",
+      "Depredador de crustáceos y peces pequeños; se entierra en el sedimento y desova en invierno.",
+      "El gallo del norte tiene el cuerpo más claro y sin esos cuatro puntos; el rodaballo es mucho mayor y más redondo.",
+      "Se pesca con arrastre de fondo; su carne es apreciada aunque la talla es pequeña."
+    ]
+  }
+]

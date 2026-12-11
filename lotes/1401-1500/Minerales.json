@@ -24,7 +24,6 @@
       "Piedra ornamental y de colección; yacimientos en Brasil, Estados Unidos y Madagascar."
     ],
     "imagenes": [
-      "img/cuarzo-con-1.webp",
       "img/cuarzo-con-2.webp"
     ]
   },
@@ -53,8 +52,7 @@
       "Usada en óptica antigua para microscopios; yacimientos clásicos en Islandia y México."
     ],
     "imagenes": [
-      "img/espato-de-1.webp",
-      "img/espato-de-2.webp"
+      "img/espato-de-1.webp"
     ]
   },
   {
@@ -82,7 +80,6 @@
       "Piedra de colección y amuleto tradicional; yacimientos en Castilla y León y Asturias."
     ],
     "imagenes": [
-      "img/quiastolita-1.webp",
       "img/quiastolita-2.webp"
     ]
   },
@@ -111,66 +108,7 @@
       "Objeto de colección y decoración; yacimientos en desiertos del Sahara, México y Estados Unidos."
     ],
     "imagenes": [
-      "img/yeso-rosa-1.webp",
-      "img/yeso-rosa-2.webp"
-    ]
-  },
-  {
-    "id": "aragonito-en",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "nombre": "Aragonito en piña",
-    "alternativas": [
-      "Flor de hierro"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Agregado de cristales aciculares radiados que forman una estructura espiral.",
-      "Cristales delgados y aciculares que emergen de un punto común."
-    ],
-    "info": [
-      "Carbonato de calcio: CaCO3, polimorfo de la calcita con sistema ortorrómbico.",
-      "Cristales aciculares delgados y rígidos dispuestos en espiral desde un centro común.",
-      "Dureza 3,5–4; raya blanca; fractura concoidea; más densa y dura que la calcita.",
-      "La calcita forma romboedros; esta variedad tiene cristales aciculares radiados.",
-      "Hidrotermal y sedimentaria: precipita en manantiales, cuevas y yacimientos de hierro.",
-      "Mineral de colección y curiosidad geológica; asociado a yacimientos de hierro oolítico."
-    ],
-    "imagenes": [
-      "img/aragonito-en-1.webp",
-      "img/aragonito-en-2.webp"
-    ]
-  },
-  {
-    "id": "marcasita-cresta",
-    "tipo": "mineral",
-    "categoria": "Minerales",
-    "nombre": "Marcasita cresta de gallo",
-    "alternativas": [
-      "Marcasita"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Cristales metálicos con forma de aguja en disposición acicular.",
-      "Mineral de hierro y sulfuro con brillo metálico y estructura fibrosa característica."
-    ],
-    "info": [
-      "Sulfuro de hierro: FeS2, polimorfo de la pirita con sistema ortorrómbico y hábito acicular.",
-      "Cristales metálicos amarillentos en forma de agujas que recuerdan una cresta de gallo.",
-      "Dureza 6–6,5; raya negra o verde oscuro; quebradura concoidea y quebradiza.",
-      "La pirita forma cubos; la marcasita tiene cristales aciculares en cresta de gallo.",
-      "Sedimentaria e hidrotermal: se forma en yacimientos de hierro y carbón.",
-      "Mineral de colección; yacimientos en Francia, Estados Unidos y España."
-    ],
-    "imagenes": [
-      "img/marcasita-cresta-1.webp",
-      "img/marcasita-cresta-2.webp"
+      "img/yeso-rosa-1.webp"
     ]
   }
 ]

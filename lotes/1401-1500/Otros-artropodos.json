@@ -29,35 +29,6 @@
     ]
   },
   {
-    "id": "eurynome-aspera",
-    "tipo": "animal",
-    "categoria": "Otros artrópodos",
-    "nombre": "Eurynome aspera",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Inachidae",
-    "cientifico": "Eurynome aspera",
-    "pistas": [
-      "Cangrejo araña pequeño, de cuerpo áspero y patas largas y delgadas.",
-      "Vive entre rocas y algas del fondo marino, camuflado por su aspecto irregular."
-    ],
-    "info": [
-      "Crustáceo decápodo de la familia Inachidae (cangrejos araña).",
-      "Cuerpo triangular y áspero, de pocos centímetros, con patas largas y delgadas.",
-      "Fondos rocosos y de algas del Atlántico y del Mediterráneo, hasta decenas de metros.",
-      "Omnívoro y carroñero; se alimenta de pequeños invertebrados y detritos.",
-      "Su superficie áspera y su color lo camuflan entre rocas y algas.",
-      "Es inofensivo y pasa desapercibido gracias a su mimetismo."
-    ],
-    "imagenes": [
-      "img/eurynome-aspera-1.webp",
-      "img/eurynome-aspera-2.webp"
-    ]
-  },
-  {
     "id": "balanus-perforatus",
     "tipo": "animal",
     "categoria": "Otros artrópodos",
@@ -84,35 +55,6 @@
     "imagenes": [
       "img/balanus-perforatus-1.webp",
       "img/balanus-perforatus-2.webp"
-    ]
-  },
-  {
-    "id": "liocarcinus-depurator",
-    "tipo": "animal",
-    "categoria": "Otros artrópodos",
-    "nombre": "Liocarcinus depurator",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Malacostraca",
-    "orden": "Portunidae",
-    "cientifico": "Liocarcinus depurator",
-    "pistas": [
-      "Cangrejo nadador de caparazón azulado y patas traseras aplanadas como remos.",
-      "Vive en fondos arenosos y fangos del mar poco profundo."
-    ],
-    "info": [
-      "Crustáceo decápodo de la familia Portunidae (cangrejos nadadores).",
-      "Caparazón de hasta 5 cm, azulado o verde grisáceo, con patas traseras aplanadas para nadar.",
-      "Fondos de arena y fango del Atlántico y el Mediterráneo, hasta decenas de metros.",
-      "Omnívoro y carroñero; se alimenta de pequeños animales y restos del fondo.",
-      "Las patas traseras aplanadas le permiten nadar, a diferencia de los cangrejos de roca.",
-      "Es frecuente en captura accidental de redes de arrastre costero."
-    ],
-    "imagenes": [
-      "img/liocarcinus-depurator-1.webp",
-      "img/liocarcinus-depurator-2.webp"
     ]
   }
 ]

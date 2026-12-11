@@ -2,9 +2,16 @@
   {
     "id": "petrosedum-rupestre",
     "tipo": "planta",
-    "imagenes": ["img/petrosedum-rupestre-1.webp", "img/petrosedum-rupestre-2.webp"],
+    "imagenes": [
+      "img/petrosedum-rupestre-1.webp",
+      "img/petrosedum-rupestre-2.webp"
+    ],
     "nombre": "Petrosedum rupestre",
-    "alternativas": ["Sedum reflexum", "Sedum rupestre", "Umbilico rupestre"],
+    "alternativas": [
+      "Sedum reflexum",
+      "Sedum rupestre",
+      "Umbilico rupestre"
+    ],
     "prioridad": "C",
     "reino": "Plantae",
     "grupo": "Angiospermas",
@@ -26,9 +33,14 @@
   {
     "id": "laminaria-hyperborea",
     "tipo": "planta",
-    "imagenes": ["img/laminaria-hyperborea-1.webp", "img/laminaria-hyperborea-2.webp"],
+    "imagenes": [
+      "img/laminaria-hyperborea-1.webp"
+    ],
     "nombre": "Laminaria hyperborea",
-    "alternativas": ["Laminaria de estipe rígido", "Kelp del Atlántico norte"],
+    "alternativas": [
+      "Laminaria de estipe rígido",
+      "Kelp del Atlántico norte"
+    ],
     "prioridad": "C",
     "reino": "Chromista",
     "grupo": "Algas pardas",

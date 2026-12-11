@@ -3,9 +3,15 @@
     "id": "pica-pica",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/pica-pica-1.webp", "img/pica-pica-2.webp"],
+    "imagenes": [
+      "img/pica-pica-1.webp",
+      "img/pica-pica-2.webp"
+    ],
     "nombre": "Pica pica",
-    "alternativas": ["Urraca", "Picaza"],
+    "alternativas": [
+      "Urraca",
+      "Picaza"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -28,9 +34,15 @@
     "id": "apus-affinis",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/apus-affinis-1.webp", "img/apus-affinis-2.webp"],
+    "imagenes": [
+      "img/apus-affinis-1.webp",
+      "img/apus-affinis-2.webp"
+    ],
     "nombre": "Apus affinis",
-    "alternativas": ["Vencejo moro", "Vencejo pequeño"],
+    "alternativas": [
+      "Vencejo moro",
+      "Vencejo pequeño"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -53,9 +65,15 @@
     "id": "coturnix-delegorguei",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/coturnix-delegorguei-1.webp", "img/coturnix-delegorguei-2.webp"],
+    "imagenes": [
+      "img/coturnix-delegorguei-1.webp",
+      "img/coturnix-delegorguei-2.webp"
+    ],
     "nombre": "Coturnix delegorguei",
-    "alternativas": ["Codorniz arlequín", "Codorniz de Delegorgue"],
+    "alternativas": [
+      "Codorniz arlequín",
+      "Codorniz de Delegorgue"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -78,9 +96,14 @@
     "id": "riparia-paludicola",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/riparia-paludicola-1.webp", "img/riparia-paludicola-2.webp"],
+    "imagenes": [
+      "img/riparia-paludicola-2.webp"
+    ],
     "nombre": "Riparia paludicola",
-    "alternativas": ["Avión paludícola", "Avión de garganta parda"],
+    "alternativas": [
+      "Avión paludícola",
+      "Avión de garganta parda"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -103,9 +126,15 @@
     "id": "columba-guinea",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/columba-guinea-1.webp", "img/columba-guinea-2.webp"],
+    "imagenes": [
+      "img/columba-guinea-1.webp",
+      "img/columba-guinea-2.webp"
+    ],
     "nombre": "Columba guinea",
-    "alternativas": ["Paloma de Guinea", "Paloma moteada"],
+    "alternativas": [
+      "Paloma de Guinea",
+      "Paloma moteada"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -128,9 +157,14 @@
     "id": "columba-arquatrix",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/columba-arquatrix-1.webp", "img/columba-arquatrix-2.webp"],
+    "imagenes": [
+      "img/columba-arquatrix-1.webp"
+    ],
     "nombre": "Columba arquatrix",
-    "alternativas": ["Paloma oliva", "Paloma de Ramerón"],
+    "alternativas": [
+      "Paloma oliva",
+      "Paloma de Ramerón"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -153,9 +187,14 @@
     "id": "phasianus-versicolor",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/phasianus-versicolor-1.webp", "img/phasianus-versicolor-2.webp"],
+    "imagenes": [
+      "img/phasianus-versicolor-2.webp"
+    ],
     "nombre": "Phasianus versicolor",
-    "alternativas": ["Faisán verde", "Faisán verde japonés"],
+    "alternativas": [
+      "Faisán verde",
+      "Faisán verde japonés"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -178,9 +217,15 @@
     "id": "caprimulgus-macrurus",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/caprimulgus-macrurus-1.webp", "img/caprimulgus-macrurus-2.webp"],
+    "imagenes": [
+      "img/caprimulgus-macrurus-1.webp",
+      "img/caprimulgus-macrurus-2.webp"
+    ],
     "nombre": "Caprimulgus macrurus",
-    "alternativas": ["Chotacabras colilargo", "Chotacabras de cola larga"],
+    "alternativas": [
+      "Chotacabras colilargo",
+      "Chotacabras de cola larga"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -203,9 +248,15 @@
     "id": "caprimulgus-asiaticus",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/caprimulgus-asiaticus-1.webp", "img/caprimulgus-asiaticus-2.webp"],
+    "imagenes": [
+      "img/caprimulgus-asiaticus-1.webp",
+      "img/caprimulgus-asiaticus-2.webp"
+    ],
     "nombre": "Caprimulgus asiaticus",
-    "alternativas": ["Chotacabras de la India", "Chotacabras índico"],
+    "alternativas": [
+      "Chotacabras de la India",
+      "Chotacabras índico"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",
@@ -228,9 +279,15 @@
     "id": "lagopus-leucura",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": ["img/lagopus-leucura-1.webp", "img/lagopus-leucura-2.webp"],
+    "imagenes": [
+      "img/lagopus-leucura-1.webp",
+      "img/lagopus-leucura-2.webp"
+    ],
     "nombre": "Lagopus leucura",
-    "alternativas": ["Perdiz nival de cola blanca", "Lagópodo coliblanco"],
+    "alternativas": [
+      "Perdiz nival de cola blanca",
+      "Lagópodo coliblanco"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Aves",

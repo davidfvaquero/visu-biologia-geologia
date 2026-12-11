@@ -22,5 +22,57 @@
       "Las sales de Epsom (laxante y baños); se usó para obtener magnesio; minas de Epsom (Inglaterra)."
     ],
     "imagenes": []
+  },
+  {
+    "id": "aragonito-en",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Aragonito en piña",
+    "alternativas": [
+      "Flor de hierro"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Agregado de cristales aciculares radiados que forman una estructura espiral.",
+      "Cristales delgados y aciculares que emergen de un punto común."
+    ],
+    "info": [
+      "Carbonato de calcio: CaCO3, polimorfo de la calcita con sistema ortorrómbico.",
+      "Cristales aciculares delgados y rígidos dispuestos en espiral desde un centro común.",
+      "Dureza 3,5–4; raya blanca; fractura concoidea; más densa y dura que la calcita.",
+      "La calcita forma romboedros; esta variedad tiene cristales aciculares radiados.",
+      "Hidrotermal y sedimentaria: precipita en manantiales, cuevas y yacimientos de hierro.",
+      "Mineral de colección y curiosidad geológica; asociado a yacimientos de hierro oolítico."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "marcasita-cresta",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Marcasita cresta de gallo",
+    "alternativas": [
+      "Marcasita"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Cristales metálicos con forma de aguja en disposición acicular.",
+      "Mineral de hierro y sulfuro con brillo metálico y estructura fibrosa característica."
+    ],
+    "info": [
+      "Sulfuro de hierro: FeS2, polimorfo de la pirita con sistema ortorrómbico y hábito acicular.",
+      "Cristales metálicos amarillentos en forma de agujas que recuerdan una cresta de gallo.",
+      "Dureza 6–6,5; raya negra o verde oscuro; quebradura concoidea y quebradiza.",
+      "La pirita forma cubos; la marcasita tiene cristales aciculares en cresta de gallo.",
+      "Sedimentaria e hidrotermal: se forma en yacimientos de hierro y carbón.",
+      "Mineral de colección; yacimientos en Francia, Estados Unidos y España."
+    ],
+    "imagenes": []
   }
 ]

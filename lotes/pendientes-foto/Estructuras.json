@@ -47,5 +47,135 @@
       "Genera terremotos y cuencas de pull-apart; la de San Andrés es el ejemplo mundial."
     ],
     "imagenes": []
+  },
+  {
+    "id": "disyunion-columnar",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Disyunción columnar",
+    "alternativas": [
+      "Columna basal"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca fracturada en formas poligonales, generalmente de seis lados, separadas por juntas.",
+      "Estructura de fractura que divide una roca ígnea en piezas verticales alargadas."
+    ],
+    "info": [
+      "Estructura tectónica de fractura: división de roca en columnas poligonales por juntas.",
+      "Roca ígnea fracturada en columnas hexagonales o poligonales separadas por fracturas regulares.",
+      "Columnas poligonales (a menudo hexagonales) con caras planas y juntas bien marcadas.",
+      "El pliegue curva los estratos; en la disyunción la roca se fractura sin doblarse.",
+      "Los organos de Lanzarote y la Caldera de Taburiente (La Palma, Canarias).",
+      "Interés geomorfológico y paisajístico; forma espectaculares paredes de columnas rocosas."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "chimeneas-de",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Chimeneas de hadas",
+    "alternativas": [
+      "Chimenea de hadas"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Formación cónica de roca blanda con una capa protectora más dura en la cima.",
+      "Estructura de erosión diferencial con un sombrero de roca dura sobre un cono más blando."
+    ],
+    "info": [
+      "Forma del relieve por erosión: cono de toba con un bloque de roca más dura en la cima.",
+      "Cono de roca sedimentaria blanda con una losa protectora de roca dura en la parte superior.",
+      "Cono alargado con una capa superior más resistente que protege el material blando de abajo.",
+      "La meseta es una elevación grande y plana; la chimenea de hadas es un cono aislado y pequeño.",
+      "Estructuras similares en zonas volcánicas de Canarias (España).",
+      "Interés paisajístico y geomorfológico; muestra la erosión diferencial en roca volcánica."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "flysch-plataforma",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Flysch",
+    "alternativas": [
+      "Flysch de plataforma"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Secuencia de capas alternadas de arena y lutita en mar profundo.",
+      "Roca sedimentaria con capas repetidas de grano alternante."
+    ],
+    "info": [
+      "Sedimentaria: secuencia de turbiditas con capas de arenisca y lutita en mar profundo.",
+      "Roca de capas delgadas alternantes de arenisca y lutita, depositada por corrientes de turbidez.",
+      "Capas alternantes de arenisca (más gruesa) y lutita (más fina) en sucesión repetitiva.",
+      "El molasse es sedimentario continental; el flysch se deposita en mar profundo junto a orógenos.",
+      "Flysch en la costa vasca (Playa de Sakoneta) y en los Pirineos (España).",
+      "Interés sedimentológico y estratigráfico; registra el hundimiento de cuencas oceánicas."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "valle-en",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Valle en U",
+    "alternativas": [
+      "Valle glaciar en U"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Depresión con sección en forma de U, excavada por el hielo antiguo.",
+      "Depresión de fondo amplio y paredes empinadas con forma de U, modelada por el hielo antiguo."
+    ],
+    "info": [
+      "Forma del relieve glaciar: valle con perfil transversal en forma de U excavado por un glaciar.",
+      "Valle de fondo amplio y paredes casi verticales con forma de U en sección transversal.",
+      "Perfil en U con fondo ancho y llano y paredes empinadas, modelado por la erosión glacial.",
+      "El valle en V es fluvial y estrecho; el valle en U es glaciar y ancho.",
+      "Valles en U de los Pirineos, la Cordillera Cantábrica y Sierra Nevada (España).",
+      "Interés geomorfológico; evidencia de la presencia de antiguos glaciares de montaña."
+    ],
+    "imagenes": []
+  },
+  {
+    "id": "presa-de",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Presa de castor",
+    "alternativas": [
+      "Presa de castor canadiense"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Estructura de ramas y lodo construida por roedores para detener un arroyo.",
+      "Estructura natural de ramas y lodo que crea un estanque para el refugio de los roedores."
+    ],
+    "info": [
+      "Estructura animal: presa construida por castores con ramas, lodo y piedras.",
+      "Estructura de ramas entrelazadas y lodo que bloquea el curso de un arroyo.",
+      "Estructura alargada de ramas y lodo que crea un embalse detrás de ella.",
+      "Una presa humana es de hormigón o tierra; la de castor es de ramas y lodo naturales.",
+      "Presas de castor en ríos de América del Norte y Europa (castor europeo reintroducido).",
+      "Interés ecológico y geomorfológico; modifica el curso del agua y crea humedales."
+    ],
+    "imagenes": []
   }
 ]

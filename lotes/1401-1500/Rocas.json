@@ -1,35 +1,5 @@
 [
   {
-    "id": "basalto-con",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "nombre": "Basalto con olivino",
-    "alternativas": [
-      "Basalto olivínico"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Roca ígnea oscura con pequeños granos verdes incrustados en la masa oscura.",
-      "Textura porfídica con cristales verdes visibles en una base negra de grano fino."
-    ],
-    "info": [
-      "Ígnea extrusiva: silicato rico en hierro y magnesio, con olivino y piroxeno.",
-      "Roca negra de grano fino con fenocristales verdes de olivino en una matriz basáltica.",
-      "Textura porfídica a vidriosa; grano fino por enfriamiento rápido en superficie.",
-      "La peridotita tiene mucho más olivino y es ultramáfica; el basalto común carece de fenocristales visibles.",
-      "Ígnea extrusiva: se forma por enfriamiento rápido de lava basáltica en erupciones volcánicas.",
-      "Piedra de construcción y agregados; afloramientos en zonas volcánicas de Canarias y España."
-    ],
-    "imagenes": [
-      "img/basalto-con-1.webp",
-      "img/basalto-con-2.webp"
-    ],
-    "grupo": "ignea"
-  },
-  {
     "id": "areisca-pedra",
     "tipo": "roca",
     "categoria": "Rocas",
@@ -54,7 +24,6 @@
       "Piedra de construcción; afloramientos en el Paleozoico y cuencas sedimentarias de Europa."
     ],
     "imagenes": [
-      "img/areisca-pedra-1.webp",
       "img/areisca-pedra-2.webp"
     ],
     "grupo": "sedimentaria"
@@ -82,7 +51,6 @@
       "Roca del manto terrestre; afloramientos en ofiolitas de los Pirineos y zones hercinianas."
     ],
     "imagenes": [
-      "img/dunite-1.webp",
       "img/dunite-2.webp"
     ],
     "grupo": "ignea"
@@ -110,8 +78,7 @@
       "Afloramientos en ofiolitas y zonas hercinianas de Galicia y los Pirineos."
     ],
     "imagenes": [
-      "img/greenschist-1.webp",
-      "img/greenschist-2.webp"
+      "img/greenschist-1.webp"
     ],
     "grupo": "metamorfica"
   },
@@ -140,39 +107,8 @@
       "Piedra de construcción y ornamental; afloramientos en Galicia y el Macizo Hercínico."
     ],
     "imagenes": [
-      "img/gneis-neis-1.webp",
-      "img/gneis-neis-2.webp"
+      "img/gneis-neis-1.webp"
     ],
     "grupo": "metamorfica"
-  },
-  {
-    "id": "dolerita",
-    "tipo": "roca",
-    "categoria": "Rocas",
-    "nombre": "Dolerita",
-    "alternativas": [
-      "Diabasa"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "pistas": [
-      "Roca ígnea oscura de grano medio con cristales visibles de piroxeno y feldespato.",
-      "Roca filoniana oscura con textura de grano medio, más gruesa que el basalto."
-    ],
-    "info": [
-      "Ígnea intrusiva: silicato básico rico en piroxeno y feldespato, equivalente del basalto.",
-      "Roca oscura de grano medio con textura de cristales alargados entrelazados.",
-      "Grano medio; textura de cristales entrelazados; más gruesa que el basalto pero más fina que el gabro.",
-      "El gabro es más grueso y granular; el basalto es de grano fino y extrusivo.",
-      "Ígnea intrusiva: se forma en filones y diques por enfriamiento lento bajo la superficie.",
-      "Piedra de construcción y agregados; comunes en zonas volcánicas y filones diabásicos."
-    ],
-    "imagenes": [
-      "img/dolerita-1.webp",
-      "img/dolerita-2.webp"
-    ],
-    "grupo": "ignea"
   }
 ]

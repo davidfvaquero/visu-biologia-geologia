@@ -3,9 +3,15 @@
     "id": "rhinolophus-ferrumequinum",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/rhinolophus-ferrumequinum-1.webp", "img/rhinolophus-ferrumequinum-2.webp"],
+    "imagenes": [
+      "img/rhinolophus-ferrumequinum-1.webp",
+      "img/rhinolophus-ferrumequinum-2.webp"
+    ],
     "nombre": "Rhinolophus ferrumequinum",
-    "alternativas": ["Murciélago de herradura grande", "Murciélago grande de herradura"],
+    "alternativas": [
+      "Murciélago de herradura grande",
+      "Murciélago grande de herradura"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Mammalia",
@@ -28,9 +34,14 @@
     "id": "rhinolophus-hipposideros",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/rhinolophus-hipposideros-1.webp", "img/rhinolophus-hipposideros-2.webp"],
+    "imagenes": [
+      "img/rhinolophus-hipposideros-1.webp"
+    ],
     "nombre": "Rhinolophus hipposideros",
-    "alternativas": ["Murciélago de herradura pequeño", "Murciélago pequeño de herradura"],
+    "alternativas": [
+      "Murciélago de herradura pequeño",
+      "Murciélago pequeño de herradura"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Mammalia",
@@ -53,9 +64,15 @@
     "id": "neomys-fodiens",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": ["img/neomys-fodiens-1.webp", "img/neomys-fodiens-2.webp"],
+    "imagenes": [
+      "img/neomys-fodiens-1.webp",
+      "img/neomys-fodiens-2.webp"
+    ],
     "nombre": "Neomys fodiens",
-    "alternativas": ["Musgaño de agua", "Musgaño patiblanco"],
+    "alternativas": [
+      "Musgaño de agua",
+      "Musgaño patiblanco"
+    ],
     "prioridad": "C",
     "reino": "Animalia",
     "grupo": "Mammalia",

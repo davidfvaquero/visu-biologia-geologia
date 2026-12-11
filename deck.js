@@ -36131,199 +36131,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "cinturon-kuiper",
-      "tipo": "espacio",
-      "categoria": "Espacio",
-      "nombre": "Cinturón de Kuiper",
-      "alternativas": [
-        "Cinturón Kuiper"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "pistas": [
-        "Región del Sistema Solar más allá de Neptuno con miles de objetos helados y rocosos.",
-        "Zona de restos del sistema solar primitivo donde se encuentra Arrokoth y otros objetos."
-      ],
-      "info": [
-        "Región del Sistema Solar más allá de la órbita de Neptuno, poblada de objetos helados.",
-        "Disco de miles de cuerpos pequeños de hielo y roca que orbitan el Sol más allá de Neptuno.",
-        "Región distante del Sistema Solar; Arrokoth mide unos 36 km y está a unos 44 unidades astronómicas.",
-        "El cinturón de asteroides está entre Marte y Júpiter; el de Kuiper está mucho más allá, tras Neptuno.",
-        "Restos de la nebulosa protoplanetaria que no se convirtieron en planetas durante la formación del Sistema Solar.",
-        "Región de cuerpos helados primitivos; reserva de cometas de periodo corto y objetos transneptunianos."
-      ],
-      "imagen": "img/cinturon-kuiper.webp"
-    },
-    {
-      "id": "makemake",
-      "tipo": "espacio",
-      "categoria": "Espacio",
-      "nombre": "Makemake",
-      "alternativas": [
-        "Planeta enano Makemake"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "pistas": [
-        "Cuerpo esférico del cinturón de Kuiper que no ha despejado su órbita de otros objetos.",
-        "Mundo helado y distante descubierto en 2005, con una luna pequeña en órbita a su alrededor."
-      ],
-      "info": [
-        "Planeta enano: cuerpo esférico del cinturón de Kuiper que no ha limpiado su órbita.",
-        "Objeto helado y distante del Sistema Solar exterior, con una pequeña luna descubierta en 2016.",
-        "Unos 1.430 km de diámetro; orbita el Sol a unos 45–50 unidades astronómicas, tardando unos 300 años.",
-        "Plutón es más grande y mejor conocido; Eris es más masiva; Makemake es el tercero en tamaño del cinturón de Kuiper.",
-        "Objeto primitivo del Sistema Solar exterior, formado en la nebulosa protoplanetaria hace 4.600 millones de años.",
-        "Su superficie está cubierta de metano, etano y nitrógeno helados; color rojizo por compuestos orgánicos."
-      ],
-      "imagen": "img/makemake.webp"
-    },
-    {
-      "id": "disyunion-columnar",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Disyunción columnar",
-      "alternativas": [
-        "Columna basal"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Roca fracturada en formas poligonales, generalmente de seis lados, separadas por juntas.",
-        "Estructura de fractura que divide una roca ígnea en piezas verticales alargadas."
-      ],
-      "info": [
-        "Estructura tectónica de fractura: división de roca en columnas poligonales por juntas.",
-        "Roca ígnea fracturada en columnas hexagonales o poligonales separadas por fracturas regulares.",
-        "Columnas poligonales (a menudo hexagonales) con caras planas y juntas bien marcadas.",
-        "El pliegue curva los estratos; en la disyunción la roca se fractura sin doblarse.",
-        "Los organos de Lanzarote y la Caldera de Taburiente (La Palma, Canarias).",
-        "Interés geomorfológico y paisajístico; forma espectaculares paredes de columnas rocosas."
-      ],
-      "imagenes": [
-        "img/disyunion-columnar-1.webp",
-        "img/disyunion-columnar-2.webp"
-      ]
-    },
-    {
-      "id": "chimeneas-de",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Chimeneas de hadas",
-      "alternativas": [
-        "Chimenea de hadas"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Formación cónica de roca blanda con una capa protectora más dura en la cima.",
-        "Estructura de erosión diferencial con un sombrero de roca dura sobre un cono más blando."
-      ],
-      "info": [
-        "Forma del relieve por erosión: cono de toba con un bloque de roca más dura en la cima.",
-        "Cono de roca sedimentaria blanda con una losa protectora de roca dura en la parte superior.",
-        "Cono alargado con una capa superior más resistente que protege el material blando de abajo.",
-        "La meseta es una elevación grande y plana; la chimenea de hadas es un cono aislado y pequeño.",
-        "Estructuras similares en zonas volcánicas de Canarias (España).",
-        "Interés paisajístico y geomorfológico; muestra la erosión diferencial en roca volcánica."
-      ],
-      "imagenes": [
-        "img/chimeneas-de-1.webp",
-        "img/chimeneas-de-2.webp"
-      ]
-    },
-    {
-      "id": "flysch-plataforma",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Flysch",
-      "alternativas": [
-        "Flysch de plataforma"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Secuencia de capas alternadas de arena y lutita en mar profundo.",
-        "Roca sedimentaria con capas repetidas de grano alternante."
-      ],
-      "info": [
-        "Sedimentaria: secuencia de turbiditas con capas de arenisca y lutita en mar profundo.",
-        "Roca de capas delgadas alternantes de arenisca y lutita, depositada por corrientes de turbidez.",
-        "Capas alternantes de arenisca (más gruesa) y lutita (más fina) en sucesión repetitiva.",
-        "El molasse es sedimentario continental; el flysch se deposita en mar profundo junto a orógenos.",
-        "Flysch en la costa vasca (Playa de Sakoneta) y en los Pirineos (España).",
-        "Interés sedimentológico y estratigráfico; registra el hundimiento de cuencas oceánicas."
-      ],
-      "imagenes": [
-        "img/flysch-plataforma-1.webp",
-        "img/flysch-plataforma-2.webp"
-      ]
-    },
-    {
-      "id": "valle-en",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Valle en U",
-      "alternativas": [
-        "Valle glaciar en U"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Depresión con sección en forma de U, excavada por el hielo antiguo.",
-        "Depresión de fondo amplio y paredes empinadas con forma de U, modelada por el hielo antiguo."
-      ],
-      "info": [
-        "Forma del relieve glaciar: valle con perfil transversal en forma de U excavado por un glaciar.",
-        "Valle de fondo amplio y paredes casi verticales con forma de U en sección transversal.",
-        "Perfil en U con fondo ancho y llano y paredes empinadas, modelado por la erosión glacial.",
-        "El valle en V es fluvial y estrecho; el valle en U es glaciar y ancho.",
-        "Valles en U de los Pirineos, la Cordillera Cantábrica y Sierra Nevada (España).",
-        "Interés geomorfológico; evidencia de la presencia de antiguos glaciares de montaña."
-      ],
-      "imagenes": [
-        "img/valle-en-1.webp",
-        "img/valle-en-2.webp"
-      ]
-    },
-    {
-      "id": "presa-de",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Presa de castor",
-      "alternativas": [
-        "Presa de castor canadiense"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Estructura de ramas y lodo construida por roedores para detener un arroyo.",
-        "Estructura natural de ramas y lodo que crea un estanque para el refugio de los roedores."
-      ],
-      "info": [
-        "Estructura animal: presa construida por castores con ramas, lodo y piedras.",
-        "Estructura de ramas entrelazadas y lodo que bloquea el curso de un arroyo.",
-        "Estructura alargada de ramas y lodo que crea un embalse detrás de ella.",
-        "Una presa humana es de hormigón o tierra; la de castor es de ramas y lodo naturales.",
-        "Presas de castor en ríos de América del Norte y Europa (castor europeo reintroducido).",
-        "Interés ecológico y geomorfológico; modifica el curso del agua y crea humedales."
-      ],
-      "imagenes": [
-        "img/presa-de-1.webp",
-        "img/presa-de-2.webp"
-      ]
-    },
-    {
       "id": "filon-de",
       "tipo": "estructura-geologica",
       "categoria": "Estructuras y relieve",
@@ -36348,8 +36155,7 @@ window.DECK = {
         "Interés estructural: indica fracturas antiguas y ayuda a interpretar la historia geológica."
       ],
       "imagenes": [
-        "img/filon-de-cuarzo-1.webp",
-        "img/filon-de-2.webp"
+        "img/filon-de-cuarzo-1.webp"
       ]
     },
     {
@@ -36377,8 +36183,7 @@ window.DECK = {
         "Interés paleontológico y estratigráfico; el nombre se aplicó históricamente a muchos braquiópodos hoy en otros géneros."
       ],
       "imagenes": [
-        "img/rhynchonella-1.webp",
-        "img/rhynchonella-sp-2.webp"
+        "img/rhynchonella-1.webp"
       ]
     },
     {
@@ -36435,7 +36240,6 @@ window.DECK = {
         "Fósil guía del Carbonífero; restos de bosques que formaron depósitos de carbón."
       ],
       "imagenes": [
-        "img/annularia-1.webp",
         "img/annularia-2.webp"
       ]
     },
@@ -36464,7 +36268,6 @@ window.DECK = {
         "Fósil guía esencial para datar rocas del Ordovícico en todo el mundo."
       ],
       "imagenes": [
-        "img/didymograptus-murchisoni-1.webp",
         "img/didymograptus-2.webp"
       ]
     },
@@ -36587,8 +36390,7 @@ window.DECK = {
         "Insecto beneficioso para la agricultura al controlar plagas de invertebrados."
       ],
       "imagenes": [
-        "img/carabus-arvensis-1.webp",
-        "img/carabus-arvensis-2.webp"
+        "img/carabus-arvensis-1.webp"
       ]
     },
     {
@@ -36645,8 +36447,7 @@ window.DECK = {
         "Invierna como adulta escondida entre la vegetación; es de las primeras en volar."
       ],
       "imagenes": [
-        "img/gonopteryx-rhamni-1.webp",
-        "img/gonopteryx-rhamni-2.webp"
+        "img/gonopteryx-rhamni-1.webp"
       ]
     },
     {
@@ -36674,8 +36475,7 @@ window.DECK = {
         "Especie protegida en varios países por la pérdida de árboles viejos y bosque maduro."
       ],
       "imagenes": [
-        "img/lucanuscervus-1.webp",
-        "img/lucanuscervus-2.webp"
+        "img/lucanuscervus-1.webp"
       ]
     },
     {
@@ -36848,7 +36648,6 @@ window.DECK = {
         "Piedra ornamental y de colección; yacimientos en Brasil, Estados Unidos y Madagascar."
       ],
       "imagenes": [
-        "img/cuarzo-con-1.webp",
         "img/cuarzo-con-2.webp"
       ]
     },
@@ -36877,8 +36676,7 @@ window.DECK = {
         "Usada en óptica antigua para microscopios; yacimientos clásicos en Islandia y México."
       ],
       "imagenes": [
-        "img/espato-de-1.webp",
-        "img/espato-de-2.webp"
+        "img/espato-de-1.webp"
       ]
     },
     {
@@ -36906,7 +36704,6 @@ window.DECK = {
         "Piedra de colección y amuleto tradicional; yacimientos en Castilla y León y Asturias."
       ],
       "imagenes": [
-        "img/quiastolita-1.webp",
         "img/quiastolita-2.webp"
       ]
     },
@@ -36935,95 +36732,7 @@ window.DECK = {
         "Objeto de colección y decoración; yacimientos en desiertos del Sahara, México y Estados Unidos."
       ],
       "imagenes": [
-        "img/yeso-rosa-1.webp",
-        "img/yeso-rosa-2.webp"
-      ]
-    },
-    {
-      "id": "aragonito-en",
-      "tipo": "mineral",
-      "categoria": "Minerales",
-      "nombre": "Aragonito en piña",
-      "alternativas": [
-        "Flor de hierro"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Agregado de cristales aciculares radiados que forman una estructura espiral.",
-        "Cristales delgados y aciculares que emergen de un punto común."
-      ],
-      "info": [
-        "Carbonato de calcio: CaCO3, polimorfo de la calcita con sistema ortorrómbico.",
-        "Cristales aciculares delgados y rígidos dispuestos en espiral desde un centro común.",
-        "Dureza 3,5–4; raya blanca; fractura concoidea; más densa y dura que la calcita.",
-        "La calcita forma romboedros; esta variedad tiene cristales aciculares radiados.",
-        "Hidrotermal y sedimentaria: precipita en manantiales, cuevas y yacimientos de hierro.",
-        "Mineral de colección y curiosidad geológica; asociado a yacimientos de hierro oolítico."
-      ],
-      "imagenes": [
-        "img/aragonito-en-1.webp",
-        "img/aragonito-en-2.webp"
-      ]
-    },
-    {
-      "id": "marcasita-cresta",
-      "tipo": "mineral",
-      "categoria": "Minerales",
-      "nombre": "Marcasita cresta de gallo",
-      "alternativas": [
-        "Marcasita"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Cristales metálicos con forma de aguja en disposición acicular.",
-        "Mineral de hierro y sulfuro con brillo metálico y estructura fibrosa característica."
-      ],
-      "info": [
-        "Sulfuro de hierro: FeS2, polimorfo de la pirita con sistema ortorrómbico y hábito acicular.",
-        "Cristales metálicos amarillentos en forma de agujas que recuerdan una cresta de gallo.",
-        "Dureza 6–6,5; raya negra o verde oscuro; quebradura concoidea y quebradiza.",
-        "La pirita forma cubos; la marcasita tiene cristales aciculares en cresta de gallo.",
-        "Sedimentaria e hidrotermal: se forma en yacimientos de hierro y carbón.",
-        "Mineral de colección; yacimientos en Francia, Estados Unidos y España."
-      ],
-      "imagenes": [
-        "img/marcasita-cresta-1.webp",
-        "img/marcasita-cresta-2.webp"
-      ]
-    },
-    {
-      "id": "glycimeris-glycimeris",
-      "tipo": "animal",
-      "categoria": "Moluscos",
-      "nombre": "Glycymeris glycymeris",
-      "alternativas": [],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Bivalvia",
-      "orden": "Glycymerididae",
-      "cientifico": "Glycymeris glycymeris",
-      "pistas": [
-        "Bivalvo de concha redonda y gruesa, con estrías radiales y color crema claro.",
-        "Vive semienterrado en arenas y fangos del fondo marino, filtrando el agua."
-      ],
-      "info": [
-        "Bivalvo de la familia Glycymerididae (birayas).",
-        "Concha redonda, gruesa y sólida, de color crema o café claro, con estrías concéntricas marcadas.",
-        "Fondos de arena y fango del Atlántico y el Mediterráneo, desde la orilla hasta varios metros de profundidad.",
-        "Se entierra parcialmente en el sedimento y filtra el agua para alimentarse de partículas orgánicas.",
-        "Su concha es más redonda y gruesa que la de las almejas comunes, sin sifones largos visibles.",
-        "Concha apreciada antiguamente para hacer collares y objetos decorativos."
-      ],
-      "imagenes": [
-        "img/glycimeris-glycimeris-1.webp",
-        "img/glycimeris-glycimeris-2.webp"
+        "img/yeso-rosa-1.webp"
       ]
     },
     {
@@ -37051,37 +36760,7 @@ window.DECK = {
         "Especie de aguas frías, propia del norte de Europa y las costas atlánticas."
       ],
       "imagenes": [
-        "img/musculus-niger-1.webp",
-        "img/musculus-niger-2.webp"
-      ]
-    },
-    {
-      "id": "ptaria-hirundo",
-      "tipo": "animal",
-      "categoria": "Moluscos",
-      "nombre": "Pteria hirundo",
-      "alternativas": [],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Bivalvia",
-      "orden": "Pteriidae",
-      "cientifico": "Pteria hirundo",
-      "pistas": [
-        "Bivalvo de concha alargada y desigual, con una ala extendida hacia un lado.",
-        "Vive fijado a rocas y otros sustratos del fondo marino mediante hilos de biso."
-      ],
-      "info": [
-        "Bivalvo de la familia Pteriidae (pernas y ostras de ala).",
-        "Concha alargada e inequivalva, con una expansión alada en el extremo anterior; color pardo claro.",
-        "Fondos rocosos y detriticos del Mediterráneo y el Atlántico oriental, hasta decenas de metros.",
-        "Vive fijado al sustrato con hilos de biso y filtra el agua para alimentarse.",
-        "El ala característica de su concha lo distingue de las ostras y los mejillones.",
-        "Puede producir perlas pequeñas, aunque no es la ostra perlera comercial."
-      ],
-      "imagenes": [
-        "img/ptaria-hirundo-1.webp",
-        "img/ptaria-hirundo-2.webp"
+        "img/musculus-niger-1.webp"
       ]
     },
     {
@@ -37109,8 +36788,7 @@ window.DECK = {
         "Su concha es frágil y se rompe con facilidad si se pisa sobre la arena."
       ],
       "imagenes": [
-        "img/tellina-donacina-1.webp",
-        "img/tellina-donacina-2.webp"
+        "img/tellina-donacina-1.webp"
       ]
     },
     {
@@ -37167,8 +36845,7 @@ window.DECK = {
         "Es comestible y de interés pesquero en varias zonas costeras."
       ],
       "imagenes": [
-        "img/chlamys-varius-1.webp",
-        "img/chlamys-varius-2.webp"
+        "img/chlamys-varius-1.webp"
       ]
     },
     {
@@ -37201,35 +36878,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "eurynome-aspera",
-      "tipo": "animal",
-      "categoria": "Otros artrópodos",
-      "nombre": "Eurynome aspera",
-      "alternativas": [],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Malacostraca",
-      "orden": "Inachidae",
-      "cientifico": "Eurynome aspera",
-      "pistas": [
-        "Cangrejo araña pequeño, de cuerpo áspero y patas largas y delgadas.",
-        "Vive entre rocas y algas del fondo marino, camuflado por su aspecto irregular."
-      ],
-      "info": [
-        "Crustáceo decápodo de la familia Inachidae (cangrejos araña).",
-        "Cuerpo triangular y áspero, de pocos centímetros, con patas largas y delgadas.",
-        "Fondos rocosos y de algas del Atlántico y del Mediterráneo, hasta decenas de metros.",
-        "Omnívoro y carroñero; se alimenta de pequeños invertebrados y detritos.",
-        "Su superficie áspera y su color lo camuflan entre rocas y algas.",
-        "Es inofensivo y pasa desapercibido gracias a su mimetismo."
-      ],
-      "imagenes": [
-        "img/eurynome-aspera-1.webp",
-        "img/eurynome-aspera-2.webp"
-      ]
-    },
-    {
       "id": "balanus-perforatus",
       "tipo": "animal",
       "categoria": "Otros artrópodos",
@@ -37256,35 +36904,6 @@ window.DECK = {
       "imagenes": [
         "img/balanus-perforatus-1.webp",
         "img/balanus-perforatus-2.webp"
-      ]
-    },
-    {
-      "id": "liocarcinus-depurator",
-      "tipo": "animal",
-      "categoria": "Otros artrópodos",
-      "nombre": "Liocarcinus depurator",
-      "alternativas": [],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Malacostraca",
-      "orden": "Portunidae",
-      "cientifico": "Liocarcinus depurator",
-      "pistas": [
-        "Cangrejo nadador de caparazón azulado y patas traseras aplanadas como remos.",
-        "Vive en fondos arenosos y fangos del mar poco profundo."
-      ],
-      "info": [
-        "Crustáceo decápodo de la familia Portunidae (cangrejos nadadores).",
-        "Caparazón de hasta 5 cm, azulado o verde grisáceo, con patas traseras aplanadas para nadar.",
-        "Fondos de arena y fango del Atlántico y el Mediterráneo, hasta decenas de metros.",
-        "Omnívoro y carroñero; se alimenta de pequeños animales y restos del fondo.",
-        "Las patas traseras aplanadas le permiten nadar, a diferencia de los cangrejos de roca.",
-        "Es frecuente en captura accidental de redes de arrastre costero."
-      ],
-      "imagenes": [
-        "img/liocarcinus-depurator-1.webp",
-        "img/liocarcinus-depurator-2.webp"
       ]
     },
     {
@@ -37440,8 +37059,7 @@ window.DECK = {
       "tipo": "planta",
       "categoria": "Plantas",
       "imagenes": [
-        "img/laminaria-hyperborea-1.webp",
-        "img/laminaria-hyperborea-2.webp"
+        "img/laminaria-hyperborea-1.webp"
       ],
       "nombre": "Laminaria hyperborea",
       "alternativas": [
@@ -37465,36 +37083,6 @@ window.DECK = {
         "Laminaria digitata tiene el estipe flexible y liso; el de L. hyperborea es áspero y rígido por anillos de crecimiento.",
         "Se recoge para abono y alginatos; sus bosques son hábitats marinos protegidos."
       ]
-    },
-    {
-      "id": "basalto-con",
-      "tipo": "roca",
-      "categoria": "Rocas",
-      "nombre": "Basalto con olivino",
-      "alternativas": [
-        "Basalto olivínico"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Roca ígnea oscura con pequeños granos verdes incrustados en la masa oscura.",
-        "Textura porfídica con cristales verdes visibles en una base negra de grano fino."
-      ],
-      "info": [
-        "Ígnea extrusiva: silicato rico en hierro y magnesio, con olivino y piroxeno.",
-        "Roca negra de grano fino con fenocristales verdes de olivino en una matriz basáltica.",
-        "Textura porfídica a vidriosa; grano fino por enfriamiento rápido en superficie.",
-        "La peridotita tiene mucho más olivino y es ultramáfica; el basalto común carece de fenocristales visibles.",
-        "Ígnea extrusiva: se forma por enfriamiento rápido de lava basáltica en erupciones volcánicas.",
-        "Piedra de construcción y agregados; afloramientos en zonas volcánicas de Canarias y España."
-      ],
-      "imagenes": [
-        "img/basalto-con-1.webp",
-        "img/basalto-con-2.webp"
-      ],
-      "grupo": "ignea"
     },
     {
       "id": "areisca-pedra",
@@ -37521,7 +37109,6 @@ window.DECK = {
         "Piedra de construcción; afloramientos en el Paleozoico y cuencas sedimentarias de Europa."
       ],
       "imagenes": [
-        "img/areisca-pedra-1.webp",
         "img/areisca-pedra-2.webp"
       ],
       "grupo": "sedimentaria"
@@ -37549,7 +37136,6 @@ window.DECK = {
         "Roca del manto terrestre; afloramientos en ofiolitas de los Pirineos y zones hercinianas."
       ],
       "imagenes": [
-        "img/dunite-1.webp",
         "img/dunite-2.webp"
       ],
       "grupo": "ignea"
@@ -37577,8 +37163,7 @@ window.DECK = {
         "Afloramientos en ofiolitas y zonas hercinianas de Galicia y los Pirineos."
       ],
       "imagenes": [
-        "img/greenschist-1.webp",
-        "img/greenschist-2.webp"
+        "img/greenschist-1.webp"
       ],
       "grupo": "metamorfica"
     },
@@ -37607,40 +37192,9 @@ window.DECK = {
         "Piedra de construcción y ornamental; afloramientos en Galicia y el Macizo Hercínico."
       ],
       "imagenes": [
-        "img/gneis-neis-1.webp",
-        "img/gneis-neis-2.webp"
+        "img/gneis-neis-1.webp"
       ],
       "grupo": "metamorfica"
-    },
-    {
-      "id": "dolerita",
-      "tipo": "roca",
-      "categoria": "Rocas",
-      "nombre": "Dolerita",
-      "alternativas": [
-        "Diabasa"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Roca ígnea oscura de grano medio con cristales visibles de piroxeno y feldespato.",
-        "Roca filoniana oscura con textura de grano medio, más gruesa que el basalto."
-      ],
-      "info": [
-        "Ígnea intrusiva: silicato básico rico en piroxeno y feldespato, equivalente del basalto.",
-        "Roca oscura de grano medio con textura de cristales alargados entrelazados.",
-        "Grano medio; textura de cristales entrelazados; más gruesa que el basalto pero más fina que el gabro.",
-        "El gabro es más grueso y granular; el basalto es de grano fino y extrusivo.",
-        "Ígnea intrusiva: se forma en filones y diques por enfriamiento lento bajo la superficie.",
-        "Piedra de construcción y agregados; comunes en zonas volcánicas y filones diabásicos."
-      ],
-      "imagenes": [
-        "img/dolerita-1.webp",
-        "img/dolerita-2.webp"
-      ],
-      "grupo": "ignea"
     }
   ]
 };
