@@ -1,6 +1,6 @@
 # Lote 1 — muestras y fotos pendientes (2026-12-08)
 
-Decisiones aplicadas de la verificación visual (`claude/verificacion-fotos-lote1-haiku.md`).
+Decisiones aplicadas de la verificación visual (`claude/informes/verificacion-fotos-lote1-haiku.md`).
 Las fichas y pistas se conservan; sólo se han retirado fotos.
 
 ## 1. Muestras sin ninguna foto válida → `lotes/pendientes-foto/` (no se publican en el lote 1)

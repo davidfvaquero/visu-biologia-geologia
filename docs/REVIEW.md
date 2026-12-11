@@ -2,19 +2,52 @@
 
 Fecha: 2026-12-11 · Revisor: opus (solo revisa; no se ha cambiado nada salvo este fichero)
 Estado revisado: `main` en `6b41c8c` (1556 muestras), `origin/gh-pages` en `3909aa9`, más lo que hay sin commit en la carpeta de trabajo.
+Actualizado el 2026-12-12 tras las fases 0 a 3: 1514 muestras, 2641 fotos y `creditos.json` con 27 formas de licencia.
 
 **Leyenda:** 🔴 = arreglar **antes de la próxima publicación** · 🟠 alta · 🟡 media · ⚪ baja.
 «Antes de publicar» quiere decir antes de volver a subir `gh-pages`: la web ya está publicada.
 
 ## Qué se ha comprobado de verdad
 
-- `herramientas/pruebas/revisar_pistas.py deck.js`: «RESULTADO: pistas bien» (1556 tarjetas).
+- `herramientas/pruebas/revisar_pistas.py deck.js`: «RESULTADO: pistas bien» (1514 tarjetas).
 - `herramientas/guardia_publicadas.py`: «lo publicado esta intacto».
-- `test_session.py` y `test_nuevos.py` (copias en un directorio aparte, servidor en 8765): los dos dan «RESULTADO: todo bien».
+- `test_session.py` y `test_nuevos.py`: los dos dan «RESULTADO: todo bien» (desde la fase 3 se ejecutan solos, sin copias ni servidor aparte).
 - Scripts de node propios (en scratch, no en el proyecto) sobre `deck.js`, `creditos.json` e `img/`: duplicados, simulacros, grupos, créditos y fotos sin usar. Las cifras de abajo salen de ahí.
 - `gh-pages` tiene 2641 fotos, justo las que usa el deck (212 MB), y ninguna de `img/dudosas/`.
 
 Resumen: la app funciona y las pruebas pasan. Los problemas gordos están en **los datos** (muestras repetidas, taxonomía incoherente), en **un simulacro que cuenta mal** y en que **la misma regla está copiada en varios sitios** (categorías en JS y en Python, carga de `deck.js` en tres scripts, fragmentos de `lotes/` y `deck.js` como dos fuentes de verdad).
+
+## Estado de los 27 hallazgos (2026-12-12)
+
+| # | Hallazgo | Estado |
+| --- | --- | --- |
+| 1 | Muestras repetidas en `deck.js` + validador | **hecho** (fase 1: 42 ids fusionados, 1556 → 1514) |
+| 2 | Simulacro por categoría | **hecho** (fase 1) |
+| 3 | Texto falso «otros dispositivos» | **hecho** (fase 1) |
+| 4 | `publicar.py` y `LEEME` | **hecho** (fase 1) |
+| 5 | PDF de exámenes en repo público | **hecho** (fase 0: 22 PDF fuera, `*.pdf` ignorado); **pendiente** la decisión sobre `img/dudosas/` en el repo público |
+| 6 | Modo examen «Género sp.» | **hecho** (fase 2) |
+| 7 | Taxonomía incoherente (~500 secciones) | **pendiente** (necesita tabla taxonómica curada; ver «Pendiente») |
+| 8 | Regla de categorías copiada en JS y Python | **hecho** (fase 2) |
+| 9 | `lotes/` y `deck.js` como dos fuentes | **hecho** (fase 3: lotes montados archivados en `lotes/montados/`; `deck.js` es la única fuente) |
+| 10 | `montar_deck.py` sin argumentos | **hecho** (fase 2) |
+| 11 | `deck.js` leído de tres formas y `norm()` copiada | **hecho** (fase 3: `herramientas/deck.py` es la única dueña de `cargar()` y `norm()`); `deck.js` sigue sin ser JSON estricto |
+| 12 | `normalizar_categorias.py` inservible | **hecho** (fase 2) |
+| 13 | Cinco tablas por `tipo` en `index.html` | **hecho** (fase 3: una sola tabla `TIPOS`; `FILTROS`, `NOMBRES_TIPO` y `GEO_TITULO` se derivan) |
+| 14 | `c.grupo` ambiguo y origen de rocas por texto | **pendiente** (hay que escribir el `grupo` de 30 rocas; ver «Pendiente») |
+| 15 | 40 formas de licencia y créditos sin foto | **hecho parcial** (fase 3: 41 → 27 formas de licencia; fotos huérfanas movidas a `img/dudosas/`); **pendiente** borrar los 153 créditos huérfanos |
+| 16 | Respuestas aceptadas demasiado genéricas | **pendiente** (es contenido científico; ver «Pendiente») |
+| 17 | `lanzar_lote.py`, `estado.py` y plantillas en el repo | **hecho** (fase 3: movidos a `~/.hermes/scripts/visu/`, con los lanzadores del cron actualizados) |
+| 18 | Pruebas que solo funcionan en esta máquina | **hecho** (fase 3: raíz por `Path(__file__)`, fuentes en `herramientas/pruebas/` y servidor propio en un hilo) |
+| 19 | Carpeta de trabajo sucia (scripts de una vez) | **hecho** (fase 3: 15 scripts de la raíz fuera y `.gitignore` para `.qa-*`, `.audit*`, `.vision-test`, `_scratch*`, `.inspect_*`) |
+| 20 | `base/` repite las 67 fotos | **hecho** (fase 3: `base/img/` borrado; quedan `base/deck.js` y `base/LEEME.md`) |
+| 21 | `index.html` de 1750 líneas | **pendiente** (no urgente; no se toca) |
+| 22 | Restos en `index.html` | **hecho parcial** (fase 3: fuera `window.PERFILES_SIMULACRO` y `revokeObjectURL`); `pintarSimNota()` sigue armando el simulacro para contar (no urgente) |
+| 23 | Simulacro con 3 intentos | **pendiente** (decisión de David) |
+| 24 | `lista_a_json.py` exige 1500 filas | **hecho** (fase 3: solo avisa si hay menos de 1500; sale con 0) |
+| 25 | `guardia_publicadas.py` hace `fetch` siempre | **hecho** (fase 3: `--sin-red`; `validar_lote.py` lo usa) |
+| 26 | 79 `.md` en `claude/` | **hecho** (fase 3: 48 informes de lote movidos a `claude/informes/`) |
+| 27 | Fotos pesadas | **pendiente** (no se toca: el encargo pide dejar las 67 originales como están) |
 
 ---
 
@@ -195,7 +228,103 @@ En 155 casos la misma respuesta vale para varias tarjetas. Además de los duplic
 
 ---
 
+## Fase 3 (2026-12-12): lo que se hizo y cómo se comprobó
+
+- **9. Una sola fuente (`deck.js`).** Los 20 lotes ya montados se movieron con `git mv` a
+  `lotes/montados/` (1448 ids, ficheros intactos). En `lotes/` solo quedan `pendientes-foto/` (14 muestras
+  sin foto) y `_prueba/` (3), cuyos ids no están en el deck: ningún fragmento montado sigue en `lotes/`.
+  `claude/visu-formato-lote.md` y el docstring de `montar_deck.py` dicen que los arreglos se hacen en
+  `deck.js`. No se perdió ninguna muestra, foto ni crédito (solo se movieron carpetas).
+- **11. Carga y `norm()` en un solo sitio.** Nuevo `herramientas/deck.py` (`cargar()`, `tarjetas()`,
+  `norm()`); lo usan `montar_deck.py`, `validar_lote.py`, `pruebas/revisar_pistas.py` y
+  `pruebas/comprobar_fusion.py`. En `herramientas/` ya solo queda un `node -e` (dentro de `deck.py`).
+  `deck.js` no se ha convertido a JSON estricto: sería un diff de 1,5 MB y se deja para cuando se haga la
+  taxonomía (hallazgo 7/14).
+- **13. Una tabla `TIPOS`.** `coleccion`, `campos`, `articulo`, `filtro`, `uno`, `varios` y `geotitulo` viven
+  en la misma tabla; `FILTROS`, `NOMBRES_TIPO` y `GEO_TITULO` se derivan con `ORDEN_TIPOS`. La nota de La
+  colección y los botones no cambian (`test_nuevos.py` y `test_session.py` en verde).
+- **15. Licencias y fotos huérfanas.** `creditos.json`: 41 formas → **27** (solo se normaliza mayúsculas,
+  guiones y tildes; no se inventa ninguna versión: «CC BY» sigue sin versión). `validar_lote.py` acepta solo
+  esas 27. Las **109 fotos** que no usaba nadie se movieron a `img/dudosas/` (10 con nombre repetido, como
+  `<nombre>-variante.webp`); `img/` solo tiene ahora fotos del deck más las 10 que usan fragmentos pendientes.
+  Ninguna foto se borró.
+- **17. Herramientas del kanban fuera del repo.** `lanzar_lote.py`, `estado.py` y `plantillas/` viven en
+  `~/.hermes/scripts/visu/`; `lanzar_lote.py` ya no lee `OPENROUTER_API_KEY` y comprueba que `hermes kanban
+  create` devolvió un id antes de seguir. Los tres lanzadores del cron (`lanzar_siguiente_lote.py`,
+  `lanzar_lote_17.py`, `lanzar_lote_20.py`) apuntan a la ruta nueva.
+- **18. Pruebas autocontenidas.** `test_session.py`, `test_nuevos.py` y `shot_carta.py` resuelven la raíz con
+  `Path(__file__).parents[2]`, leen `herramientas/pruebas/fonts.css` y arrancan `http.server` en un puerto
+  libre (`pruebas/servidor.py`). Las capturas van a `herramientas/pruebas/shots/` (ignorada). Ya no hace
+  falta copiar nada a `~/visu-test`.
+- **19 y 20. Limpieza.** Fuera 15 scripts de una sola vez de la raíz y `base/img/` (67 fotos idénticas a
+  `img/`); `.gitignore` ignora las carpetas de QA/auditoría/scratch.
+- **22, 24, 25 y 26.** Fuera `window.PERFILES_SIMULACRO`; `revokeObjectURL` al reexportar;
+  `lista_a_json.py` ya no falla por no tener 1500 filas exactas; `guardia_publicadas.py --sin-red` (lo usa
+  `validar_lote.py`); los 48 informes de lote están en `claude/informes/`.
+
+Comprobación de la fase: `revisar_pistas.py` «pistas bien» (1514 tarjetas), `test_session.py` y
+`test_nuevos.py` «todo bien» (autocontenidos), `test_categorias.py` «categorias bien», `test_duplicados.py`
+«todo bien», `comprobar_fusion.py` «fusión correcta» (1514 tarjetas, 2641 fotos antes y después),
+`guardia_publicadas.py` con solo los 63 créditos de licencia normalizada (esperado hasta publicar).
+
+---
+
 ## Pendiente
+
+### 7. Taxonomía (no se hizo el cambio de datos)
+
+El problema no es solo de ortografía: `deck.js` tiene **104 grupos** y **501 órdenes** distintos, y salen
+**539 secciones** «reino · grupo · orden». Un script puede demostrar que un renombrado no pierde ninguna
+muestra, foto ni crédito (comparando ids, fotos y `creditos.json` antes/después), pero **no puede demostrar
+que la clasificación nueva sea correcta**. Eso exige contenido científico y no se inventa.
+
+Lo que hace falta para hacerlo:
+
+1. Una tabla cerrada de `grupo` válidos por `tipo` (unos 40 valores) revisada por David, distinguiendo filo y
+   clase y sin mezclar reinos (p. ej. `Clorofitas` en Plantae y en Protoctista).
+2. Un diccionario de equivalencias aprobado (Ascomicetes/Ascomicetos, Pteridofitas/Helechos,
+   Bryophyta/Briofitas/Briófitos/Musgos, Algas pardas/Feofitas…), incluidas las familias que hoy están como
+   grupo (`Apiaceae`, `Cistaceae`, `Lamiaceae`, `Cupressaceae`, `Cantharellaceae`…).
+3. Decidir qué es `orden` (hoy mezcla órdenes y familias: `Lepidoptera`, `Noctuidae`, `Lepidoptera
+   (Nymphalidae)`) y si la familia va a otro campo.
+4. Migración de una vez sobre `deck.js` (y los fragmentos archivados, solo consulta) con un script que compare
+   antes/después ids, fotos, alternativas y créditos.
+5. Entonces sí, la tabla cerrada en `validar_lote.py`.
+
+Mientras no exista esa tabla, `validar_lote.py` solo comprueba que el grupo no esté vacío.
+
+### 14. Rocas sin `grupo` explícito
+
+30 de las 96 rocas no traen `grupo` y `grupoDe()` (`index.html`) lo adivina por la primera línea de la ficha
+(`ignea`/`sedimentaria`/`metamorfica`, o `roca` si no hay pista). Escribir el grupo de esas 30 obliga a
+reescribir `deck.js` (sigue con las 67 tarjetas originales sin comillas en las claves) y a decidir las que hoy
+quedan en «Otras rocas». Se deja para la migración a JSON del hallazgo 11. La colección sigue mostrando
+«Rocas ígneas 44 · Rocas metamórficas 24 · Rocas sedimentarias 35», así que hoy no se ve roto.
+
+### 15. Créditos huérfanos
+
+Quedan **153 claves de `creditos.json` sin foto en el deck**. No se borran: el encargo prohíbe que
+desaparezca ningún crédito y algunas fotos viven en `img/dudosas/` o en `lotes/pendientes-foto/`, por si se
+recuperan. Borrarlos necesita una decisión de David y comprobar antes que ninguna foto recuperable los use.
+
+### 16. Alternativas genéricas
+
+Hay unas 155 respuestas que valen para varias tarjetas («alga parda», «hepática», «mariposa de la col»,
+«cangrejo verde»…). Quitar alternativas es cambiar contenido científico y hay que revisar una a una cuáles
+identifican y cuáles no; no se hace en una limpieza mecánica.
+
+### 22 (resto), 21, 23, 27
+
+- `pintarSimNota()` arma un simulacro entero solo para contar; se puede sustituir por un recuento, pero no es
+  urgente y no se toca.
+- `index.html` sigue en unas 1700 líneas; separar `app.css`/`app.js` es una tarea aparte.
+- El simulacro deja 3 intentos y la nota solo cuenta «a la primera»; decide David si debe haber 1 intento.
+- Las 64 fotos de más de 90 KB son casi todas las 67 originales, que el encargo pide no tocar.
+
+### 5. `img/dudosas/` en el repositorio público
+
+Los 22 PDF ya no están en el repo (fase 0), pero `img/dudosas/` (663 ficheros) sigue en `main`, que es
+público. Hacer privado el repositorio o sacar esa carpeta es decisión de David; no se ha tocado.
 
 Del hallazgo 1 se han dejado sin fusionar estos pares, a propósito (son muestras distintas, no duplicados):
 
@@ -211,9 +340,13 @@ Después de la fusión, agrupar las 1514 tarjetas por nombre normalizado deja 99
 
 ## Orden recomendado
 
-1. Antes de publicar: n.º 1 (duplicados y la comprobación en el validador), 2 (simulacro por categoría), 3 (texto), 4 (`publicar.py` y `LEEME`), y que David decida el n.º 5.
-2. Luego: 6, 8, 10 y 12, que son cambios pequeños y además borran código.
-3. Cuando haya tiempo: 7 y 9 (datos), y 11 y 13 (simplificar la estructura).
+Los hallazgos 1 a 6, 8 a 13 y 15 (licencias y fotos) y 17 a 20 y 24 a 26 están hechos. Queda, por este orden:
+
+1. Que David decida el n.º 5 (`img/dudosas/` en el repositorio público) y el n.º 23 (intentos del simulacro).
+2. El n.º 7 (taxonomía) con la tabla cerrada y el diccionario de equivalencias; de paso, el 14 (grupo de las
+   rocas) y la migración de `deck.js` a JSON estricto que pide el 11.
+3. El n.º 16 (alternativas genéricas), revisando una a una.
+4. Lo de baja prioridad que queda: 15 (créditos huérfanos), 21, 22 (resto) y 27.
 
 ## Lo que no se ha revisado
 

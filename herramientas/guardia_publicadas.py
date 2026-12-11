@@ -3,6 +3,7 @@
 Comprueba que cada foto de img/ y cada credito de creditos.json que esta en gh-pages siga IGUAL en la carpeta de trabajo.
 
 Uso: python3 herramientas/guardia_publicadas.py            -> informa (salida 1 si hay diferencias)
+     python3 herramientas/guardia_publicadas.py --sin-red  -> igual, sin `git fetch` (usa origin/gh-pages ya descargado)
      python3 herramientas/guardia_publicadas.py --arreglar -> restaura fotos (git checkout de esos ficheros) y creditos a su valor publicado
 No toca ningun otro fichero. No ejecutar mientras haya un escritor guardando una foto con el mismo nombre que una publicada:
 si un lote nuevo necesita OTRA foto, debe usar un nombre nuevo (-2, -3...), nunca el de una publicada."""
@@ -13,7 +14,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def git(*a):
     return subprocess.run(["git", "-C", RAIZ, *a], capture_output=True, text=True).stdout
 
-git("fetch", "-q", "origin")
+if "--sin-red" not in sys.argv:
+    git("fetch", "-q", "origin")
 pub = {l.split()[3]: l.split()[2] for l in git("ls-tree", "-r", "origin/gh-pages", "img").splitlines() if l.endswith(".webp")}
 fotos = []
 for ruta, blob in pub.items():

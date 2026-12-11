@@ -8,6 +8,14 @@ claude/visus-fuentes/
 
 # caches de Python de las herramientas
 __pycache__/
+/herramientas/pruebas/shots/
+
+# carpetas y scripts de una sola vez (QA, auditoria, vision, scratch)
+/.qa-*/
+/.audit*/
+/.vision-test/
+/_scratch*
+/.inspect_*
 
 # PDF de examenes: el repo es publico y no pueden ir dentro (viven en /home/homelab/visu-docs-local/)
 *.pdf
