@@ -1,0 +1,130 @@
+[
+  {
+    "id": "suillus-luteus",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/suillus-luteus-1.webp",
+      "img/suillus-luteus-2.webp",
+      "img/suillus-luteus-3.webp"
+    ],
+    "nombre": "Suillus luteus",
+    "alternativas": [
+      "Boleto mantecoso"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Suillaceae",
+    "cientifico": "Suillus luteus",
+    "pistas": [
+      "Sombrero pegajoso y parduzco, con poros amarillos debajo y un anillo en el pie.",
+      "Sale en otoño bajo los pinos, con los que vive asociada; se pela la piel del sombrero antes de cocinarla."
+    ],
+    "info": [
+      "Basidiomicetos, familia Suillaceae.",
+      "Sombrero viscoso pardo-chocolate; himenio de tubos amarillos; pie con anillo membranoso; esporada olivácea.",
+      "Pinares de toda la Península, sobre todo con pino silvestre y negral; otoño.",
+      "Hongo ectomicorrícico: forma simbiosis con las raíces de los pinos.",
+      "El boleto granulado no tiene anillo; el boleto bovino tiene poros grandes y angulosos.",
+      "Comestible apreciado tras quitar la cutícula; en crudo puede provocar molestias digestivas."
+    ]
+  },
+  {
+    "id": "tricholoma-terreum",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/tricholoma-terreum-1.webp",
+      "img/tricholoma-terreum-2.webp",
+      "img/tricholoma-terreum-3.webp"
+    ],
+    "nombre": "Tricholoma terreum",
+    "alternativas": [
+      "Negrilla",
+      "Ratón"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Tricholomataceae",
+    "cientifico": "Tricholoma terreum",
+    "pistas": [
+      "Sombrero gris ceniza y escamoso, láminas claras y pie blanco sin anillo.",
+      "Aparece en pinares al final del otoño, en grupos; es una de las grises más buscadas."
+    ],
+    "info": [
+      "Basidiomicetos, familia Tricholomataceae.",
+      "Sombrero gris ratón con escamitas; láminas blancas o grisáceas, escotadas; pie blanco y sin anillo; esporada blanca.",
+      "Pinares de montaña y de llanura; otoño e invierno en casi toda la Península.",
+      "Hongo ectomicorrícico asociado a pinos; fructifica en grupos numerosos.",
+      "El capirotazo tiene láminas amarillentas y el tricoloma de corteza es pardo; otras grises son tóxicas.",
+      "Comestible muy apreciado; conviene no confundirlo con tricolomas grises de sabor amargo o tóxicos."
+    ]
+  },
+  {
+    "id": "marasmius-oreades",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/marasmius-oreades-1.webp",
+      "img/marasmius-oreades-2.webp",
+      "img/marasmius-oreades-3.webp"
+    ],
+    "nombre": "Marasmius oreades",
+    "alternativas": [
+      "Senderuela"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Basidiomicetos",
+    "orden": "Marasmiaceae",
+    "cientifico": "Marasmius oreades",
+    "pistas": [
+      "Setitas de sombrero pardo claro con un bultito central y pie duro y flexible, en anillos sobre el césped.",
+      "Reviven al mojarse tras secarse; se recogen en prados y su pie resiste aunque se retuerza."
+    ],
+    "info": [
+      "Basidiomicetos, familia Marasmiaceae.",
+      "Sombrero acampanado pardo claro con mamelón central; láminas separadas y claras; pie tenaz y fibroso; esporada blanca.",
+      "Praderas, céspedes y pastos de toda Europa; muy común en parques y prados de España.",
+      "Saprófito marcescente: se seca y reviviye con la humedad; forma anillos o corros en el césped.",
+      "Otras setas de prado tienen láminas oscuras o anillo; las setitas blancas de los corros pueden ser mortales.",
+      "Comestible bueno pero de pie duro; no confundirla con las pequeñas blancas tóxicas de los prados."
+    ]
+  },
+  {
+    "id": "cladonia-pyxidata",
+    "tipo": "hongo-liquen",
+    "categoria": "Hongos y líquenes",
+    "imagenes": [
+      "img/cladonia-pyxidata-1.webp",
+      "img/cladonia-pyxidata-2.webp"
+    ],
+    "nombre": "Cladonia pyxidata",
+    "alternativas": [
+      "Liquen de embudo"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Cladoniaceae",
+    "cientifico": "Cladonia pyxidata",
+    "pistas": [
+      "Costra verde grisácea con forma de copas o embuditos sobre el suelo y la madera muerta.",
+      "Vive en simbiosis con un alga verde; los puntitos pardos de sus bordes son los cuerpos fructíferos."
+    ],
+    "info": [
+      "Liquen: hongo ascomicete (familia Cladoniaceae) asociado a un alga verde.",
+      "Podetios en forma de copa, gris-verdosos, con escuámulas en la base; apotecios pardos en el borde de la copa.",
+      "Suelos ácidos, taludes, turberas y madera en descomposición; Europa y zonas templadas de España.",
+      "El hongo aporta agua y sales y el alga fabrica el alimento por fotosíntesis.",
+      "La cladonia fimbriada tiene copas más acampanadas y soredios; la de Chlorophaea los tiene dentro.",
+      "Bioindicador de suelos y de humedad; no es comestible."
+    ]
+  }
+]

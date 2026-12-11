@@ -1,0 +1,495 @@
+[
+  {
+    "id": "asphodelus-aestivus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/asphodelus-aestivus-1.webp",
+      "img/asphodelus-aestivus-2.webp",
+      "img/asphodelus-aestivus-3.webp"
+    ],
+    "nombre": "Asphodelus aestivus",
+    "alternativas": [
+      "Gamón",
+      "Asfódelo",
+      "Gamón común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Asphodelaceae",
+    "cientifico": "Asphodelus aestivus",
+    "pistas": [
+      "Matas de hojas largas y acintadas en el suelo y varas altas, sin hojas, con flores blancas en estrella.",
+      "Florece en primavera en pastos secos; sus raíces engrosadas guardan reservas y es tóxica."
+    ],
+    "info": [
+      "Asfodeláceas (Asphodelaceae); antes se incluía entre las liliáceas.",
+      "Hojas basales acintadas y acanaladas; tallo floral sin hojas; flores blancas con venas rosadas; fruto en cápsula.",
+      "Pastizales secos, matorrales y bordes de cultivo, sobre suelos pobres; mitad sur y este de la Península y Baleares.",
+      "Geófito con tubérculos ricos en almidón; florece en primavera y polinizan los insectos.",
+      "El gamón blanco (A. albus) es más pequeño y con flores menores; el ajo de lobo (A. fistulosus) tiene tallos huecos.",
+      "Se usó como ornamental y sus tubérculos se comían asados, aunque la planta es tóxica."
+    ]
+  },
+  {
+    "id": "foeniculum-vulgare",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/foeniculum-vulgare-1.webp",
+      "img/foeniculum-vulgare-2.webp",
+      "img/foeniculum-vulgare-3.webp"
+    ],
+    "nombre": "Foeniculum vulgare",
+    "alternativas": [
+      "Hinojo",
+      "Hinojo común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Apiaceae",
+    "cientifico": "Foeniculum vulgare",
+    "pistas": [
+      "Hierba aromática de hojas finísimas, casi plumosas, y sombrillas amarillas de flores minúsculas.",
+      "Sus semillas de sabor anisado se usan en cocina; crece en cunetas y suelos removidos."
+    ],
+    "info": [
+      "Apiáceas (Apiaceae), la familia de la zanahoria y el perejil.",
+      "Hojas 3-4 veces divididas con segmentos capilares; umbelas amarillas; fruto seco aromático en dos partes.",
+      "Herbazales, cunetas, escombreras y cultivos abandonados; común en toda la Península y Baleares.",
+      "Herbácea perenne o bienal, muy aromática por el anetol de sus aceites; florece de mayo a septiembre.",
+      "Otras umbelíferas amarillas tienen hojas muy distintas; el hinojo se reconoce por sus segmentos en hilo.",
+      "Culinaria y medicinal: granos para aliños y digestivos; el bulbo se come como verdura."
+    ]
+  },
+  {
+    "id": "dipsacus-fullonum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/dipsacus-fullonum-1.webp",
+      "img/dipsacus-fullonum-2.webp"
+    ],
+    "nombre": "Dipsacus fullonum",
+    "alternativas": [
+      "Cardencha",
+      "Cardo de cardar",
+      "Baño de Venus"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Caprifoliaceae",
+    "cientifico": "Dipsacus fullonum",
+    "pistas": [
+      "Planta alta de tallo espinoso y cabezas ovaladas erizadas de puntas, secas en invierno.",
+      "Sus hojas se unen por la base formando una copa que retiene agua; las flores lilas salen en anillo."
+    ],
+    "info": [
+      "Caprifoliáceas (Caprifoliaceae); antes formaba su propia familia, las dipsacáceas.",
+      "Tallo espinoso; hojas opuestas soldadas por la base; cabezuela oval con brácteas rígidas y flores lilas.",
+      "Bordes de caminos, herbazales húmedos y cunetas; Europa y buena parte de la Península.",
+      "Bienal: el primer año forma una roseta y el segundo la vara floral; las cabezas secas duran todo el invierno.",
+      "La cardencha cultivada (D. sativus) tiene escamas ganchudas; los cardos del género Cirsium no tienen hojas soldadas.",
+      "Sus cabezas sirvieron para cardar la lana; hoy se usa seca en adornos."
+    ]
+  },
+  {
+    "id": "buxus-sempervirens",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/buxus-sempervirens-1.webp",
+      "img/buxus-sempervirens-2.webp",
+      "img/buxus-sempervirens-3.webp"
+    ],
+    "nombre": "Buxus sempervirens",
+    "alternativas": [
+      "Boj",
+      "Boj común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Buxaceae",
+    "cientifico": "Buxus sempervirens",
+    "pistas": [
+      "Arbusto denso de hoja menuda, verde todo el año, con hojas ovales de punta escotada.",
+      "Madera durísima y crecimiento lentísimo; vive en umbrías calizas y se poda para setos."
+    ],
+    "info": [
+      "Buxáceas (Buxaceae).",
+      "Hojas opuestas, ovales, coriáceas y brillantes, con el ápice escotado; flores verdosas pequeñas; fruto en cápsula.",
+      "Bosques, roquedos y matorrales de sombra sobre caliza; Pirineos, Cordillera Cantábrica, este peninsular y Baleares.",
+      "Perennifolio y muy longevo, de crecimiento muy lento; florece a finales de invierno.",
+      "El rusco tiene falsas hojas acabadas en punta y frutos rojos; el acebo tiene hojas espinosas.",
+      "Madera durísima para grabado e instrumentos; planta tóxica y muy usada en jardinería."
+    ]
+  },
+  {
+    "id": "spartium-junceum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/spartium-junceum-1.webp",
+      "img/spartium-junceum-2.webp"
+    ],
+    "nombre": "Spartium junceum",
+    "alternativas": [
+      "Retama de olor",
+      "Gayomba"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Spartium junceum",
+    "pistas": [
+      "Arbusto de ramas verdes como juncos, casi sin hojas, con flores amarillas de cinco pétalos.",
+      "Sus flores huelen muy bien y salen en racimos en la punta; los frutos son vainas largas y peludas."
+    ],
+    "info": [
+      "Fabáceas (Fabaceae), la familia de las leguminosas.",
+      "Ramas cilíndricas y verdes, con pocas hojas lanceoladas; flores amarillas papilionáceas en racimos; legumbre alargada.",
+      "Matorrales secos, taludes y claros sobre caliza; Mediterráneo occidental, Península y Baleares.",
+      "Arbusto de 1-3 m que florece en primavera y verano; sus semillas son tóxicas.",
+      "Otras retamas tienen ramas estriadas o hojas trifoliadas; los piornos son de alta montaña.",
+      "Se usaron sus fibras para cuerdas y esteras; hoy es planta ornamental y colonizadora de taludes."
+    ]
+  },
+  {
+    "id": "populus-nigra",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/populus-nigra-1.webp",
+      "img/populus-nigra-2.webp",
+      "img/populus-nigra-3.webp"
+    ],
+    "nombre": "Populus nigra",
+    "alternativas": [
+      "Chopo",
+      "Chopo negro"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Salicaceae",
+    "cientifico": "Populus nigra",
+    "pistas": [
+      "Árbol de ribera con hojas romboidales de punta alargada y corteza que se agrieta en surcos oscuros.",
+      "Sus amentos cuelgan en primavera y sus semillas vuelan con pelusa blanca; crece muy deprisa."
+    ],
+    "info": [
+      "Salicáceas (Salicaceae), junto a los sauces.",
+      "Hojas romboidales o triangulares, acuminadas y de borde aserrado; amentos colgantes; cápsulas con semillas algodonosas.",
+      "Riberas y sotos de los grandes ríos; Europa, norte de África y toda la Península.",
+      "Dioico y de polinización anemófila; crece rápido y rebrota con facilidad de estaquilla.",
+      "El álamo blanco tiene hojas lobuladas y blanquecinas; la variedad «italica» es de copa estrecha y erguida.",
+      "Madera blanda para pasta de papel y embalajes; se planta en hileras como cortavientos."
+    ]
+  },
+  {
+    "id": "juglans-regia",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/juglans-regia-1.webp",
+      "img/juglans-regia-2.webp",
+      "img/juglans-regia-3.webp"
+    ],
+    "nombre": "Juglans regia",
+    "alternativas": [
+      "Nogal",
+      "Nogal común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Juglandaceae",
+    "cientifico": "Juglans regia",
+    "pistas": [
+      "Árbol de hojas compuestas grandes y olorosas; sus frutos verdes guardan una cáscara rugosa.",
+      "Madera y frutos muy apreciados; sus raíces sueltan una sustancia que impide crecer a otras plantas."
+    ],
+    "info": [
+      "Juglandáceas (Juglandaceae).",
+      "Hojas pinnadas con 5-9 foliolos y uno terminal mayor; flores en amentos; nuez con involucro verde y hueso rugoso.",
+      "Cultivado y asilvestrado en suelos profundos y frescos; Europa y Asia templadas, en toda la Península.",
+      "Monoico y de floración primaveral; la juglona de sus hojas y raíces inhibe a otras plantas.",
+      "El nogal negro americano tiene más foliolos y madera más oscura; el castaño tiene hojas simples.",
+      "Nuez comestible y madera de ebanistería; sus hojas se han usado como insecticida casero."
+    ]
+  },
+  {
+    "id": "ulmus-minor",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/ulmus-minor-1.webp",
+      "img/ulmus-minor-2.webp"
+    ],
+    "nombre": "Ulmus minor",
+    "alternativas": [
+      "Olmo",
+      "Olmo común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ulmaceae",
+    "cientifico": "Ulmus minor",
+    "pistas": [
+      "Árbol de hojas ovales con dientes dobles y base desigual, y frutos alados redondos en primavera.",
+      "Su corteza forma costras de corcho; rebrota de raíz y sufre una enfermedad que lo seca."
+    ],
+    "info": [
+      "Ulmáceas (Ulmaceae).",
+      "Hojas ovales, doblemente aserradas y de base asimétrica; sámaras redondeadas; corteza con costras suberosas.",
+      "Riberas, sotos y bosques frescos; Europa y casi toda la Península, salvo el extremo norte.",
+      "Flores precoces y polinización por el viento; rebrota de raíz y de cepa con facilidad.",
+      "El olmo de montaña tiene hojas mayores y dientes simples; el olmo siberiano se usa como ornamental.",
+      "Su madera se usó para aperos y ruedas; la grafiosis ha matado buena parte de los ejemplares adultos."
+    ]
+  },
+  {
+    "id": "ficus-carica",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/ficus-carica-1.webp",
+      "img/ficus-carica-2.webp",
+      "img/ficus-carica-3.webp"
+    ],
+    "nombre": "Ficus carica",
+    "alternativas": [
+      "Higuera",
+      "Higuera común",
+      "Breva"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Moraceae",
+    "cientifico": "Ficus carica",
+    "pistas": [
+      "Arbusto o arbolillo de hojas grandes lobuladas y ásperas que sueltan un jugo blanco al cortarlas.",
+      "Sus frutos carnosos, verdes y luego morados, esconden las flores dentro; se comen frescos o secos."
+    ],
+    "info": [
+      "Moráceas (Moraceae), la familia de las moreras.",
+      "Hojas palmeadas con 3-5 lóbulos, ásperas, con látex blanco; fruto compuesto (sicono) verde y luego morado.",
+      "Cultivada desde antiguo y asilvestrada en roquedos, muros y ribazos cálidos; todo el Mediterráneo.",
+      "Sus flores crecen dentro del receptáculo y las poliniza una pequeña avispa; muchas variedades dan fruto sin ella.",
+      "La higuera de higos chumbos o el moral tienen hojas distintas; la breva es la primera cosecha del año.",
+      "Fruto muy dulce, rico en azúcares y fibra; los higos secos fueron alimento básico de caminantes."
+    ]
+  },
+  {
+    "id": "malva-sylvestris",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/malva-sylvestris-1.webp",
+      "img/malva-sylvestris-2.webp",
+      "img/malva-sylvestris-3.webp"
+    ],
+    "nombre": "Malva sylvestris",
+    "alternativas": [
+      "Malva",
+      "Malva común"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Malvaceae",
+    "cientifico": "Malva sylvestris",
+    "pistas": [
+      "Hierba de flores rosadas con venas más oscuras y hojas redondeadas; el fruto parece una rueda de quesitos.",
+      "Crece en bordes de caminos y escombreras; se ha usado en infusiones por su mucílago suavizante."
+    ],
+    "info": [
+      "Malváceas (Malvaceae).",
+      "Hojas redondeadas y lobuladas, dentadas; flores rosadas con venas oscuras; fruto en esquizocarpo de varias partes.",
+      "Cunetas, escombreras, huertos y ribazos; Europa, norte de África y toda la Península.",
+      "Perenne de floración larga, de primavera a otoño; polinizada por abejas y abejorros.",
+      "La malva enana tiene flores más pálidas y tallos tendidos; la malvarrosa es mucho más alta.",
+      "Medicinal por sus mucílagos (tos e irritaciones); sus hojas tiernas se comen en ensalada."
+    ]
+  },
+  {
+    "id": "helleborus-foetidus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/helleborus-foetidus-1.webp",
+      "img/helleborus-foetidus-2.webp",
+      "img/helleborus-foetidus-3.webp"
+    ],
+    "nombre": "Helleborus foetidus",
+    "alternativas": [
+      "Rosa de Navidad silvestre",
+      "Eléboro fétido",
+      "Hierba de las moscas"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Ranunculaceae",
+    "cientifico": "Helleborus foetidus",
+    "pistas": [
+      "Planta de hoja perenne dividida en dedos y flores verdosas colgantes; huele mal al rozarla.",
+      "Florece en pleno invierno en bosques calizos; es muy tóxica y se cultiva en jardines de sombra."
+    ],
+    "info": [
+      "Ranunculáceas (Ranunculaceae).",
+      "Hojas palmeadas, siempre verdes y de olor desagradable; flores acampanadas verdeamarillentas con sépalos persistentes.",
+      "Bosques, matorrales y ribazos calizos de sombra; oeste de Europa, Pirineos y mitad norte peninsular.",
+      "Perenne que florece en invierno y primavera; polinizada por abejas y a veces por caracoles.",
+      "El eléboro verde tiene flores más abiertas y el negro, flores blancas; el resto son de floración estival.",
+      "Ornamental de sombra y muy tóxica: contiene glucósidos cardíacos."
+    ]
+  },
+  {
+    "id": "polystichum-setiferum",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/polystichum-setiferum-1.webp",
+      "img/polystichum-setiferum-2.webp",
+      "img/polystichum-setiferum-3.webp"
+    ],
+    "nombre": "Polystichum setiferum",
+    "alternativas": [
+      "Helecho setífero",
+      "Helecho de escamas",
+      "Polystichum"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Helechos",
+    "orden": "Dryopteridaceae",
+    "cientifico": "Polystichum setiferum",
+    "pistas": [
+      "Planta de sombra con frondes muy divididas, en roseta, y el raquis cubierto de escamitas.",
+      "Sus esporangios forman ruedecitas redondas en el envés de las hojas; vive en barrancos húmedos."
+    ],
+    "info": [
+      "Dryopteridáceas (Dryopteridaceae).",
+      "Frondes 2-3 veces divididas, de textura blanda, en roseta; raquis con escamas pardas; soros redondos con indusio.",
+      "Bosques húmedos y umbríos, hayedos, barrancos y taludes; oeste de Europa, norte y oeste peninsular.",
+      "Helecho siempre verde; libera las esporas en verano y se reproduce también por yemas en el raquis.",
+      "El helecho aculeado tiene frondes más rígidas y brillantes; los Dryopteris tienen soros arriñonados.",
+      "Muy usado en jardinería de sombra por su follaje denso y resistente."
+    ]
+  },
+  {
+    "id": "tortula-muralis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/tortula-muralis-1.webp",
+      "img/tortula-muralis-2.webp",
+      "img/tortula-muralis-3.webp"
+    ],
+    "nombre": "Tortula muralis",
+    "alternativas": [
+      "Musgo de pared"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Briófitos",
+    "orden": "Pottiaceae",
+    "cientifico": "Tortula muralis",
+    "pistas": [
+      "Cojincitos verdes sobre muros y baldosas, con hojas rematadas en un pelo blanco y cápsulas erguidas.",
+      "Se seca y revive con la lluvia; coloniza cemento, tejas y piedras de ciudades y pueblos."
+    ],
+    "info": [
+      "Potiáceas (Pottiaceae), dentro de los briófitos.",
+      "Cojines pequeños de hojas con nervio que sale en un pelo hialino; cápsulas cilíndricas sobre seta rojiza.",
+      "Muros, tejados, pavimentos y rocas; cosmopolita y muy común en toda España.",
+      "Briófito acrocárpico poiquilohídrico: se deseca y revive; dispersa esporas por el viento.",
+      "La Grimmia de los tejados tiene cápsulas globosas; los Bryum tienen cápsulas péndulas.",
+      "Coloniza sustratos duros y se usa como bioindicador de la calidad del aire."
+    ]
+  },
+  {
+    "id": "fucus-serratus",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/fucus-serratus-1.webp",
+      "img/fucus-serratus-2.webp",
+      "img/fucus-serratus-3.webp"
+    ],
+    "nombre": "Fucus serratus",
+    "alternativas": [
+      "Fuco"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Algas pardas",
+    "orden": "Fucaceae",
+    "cientifico": "Fucus serratus",
+    "pistas": [
+      "Alga parda de la orilla, con cintas planas de borde dentado y sin vejigas de flotación.",
+      "Se cubre en cada marea y vive sobre las rocas del Cantábrico y Galicia; se ha usado como abono."
+    ],
+    "info": [
+      "Fucáceas (Fucaceae), algas pardas.",
+      "Talo plano y dicótomo con margen aserrado y sin vesículas; receptáculos en los extremos de las ramas.",
+      "Zona intermareal baja sobre rocas; Atlántico norte, costas del norte de España y Galicia.",
+      "Alga parda con fecundación externa en el agua; crece rápido y forma bandas en el intermareal.",
+      "El fuco vesiculoso tiene vejigas y borde liso; el fuco espiral tiene el talo retorcido.",
+      "Fuente de alginatos y fertilizante agrícola; indicadora de la zona de mareas."
+    ]
+  },
+  {
+    "id": "nitella-flexilis",
+    "tipo": "planta",
+    "categoria": "Plantas",
+    "imagenes": [
+      "img/nitella-flexilis-1.webp",
+      "img/nitella-flexilis-2.webp"
+    ],
+    "nombre": "Nitella flexilis",
+    "alternativas": [
+      "Nitella"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Plantae",
+    "grupo": "Carófitos",
+    "orden": "Characeae",
+    "cientifico": "Nitella flexilis",
+    "pistas": [
+      "Alga verde casi transparente, de agua dulce, con ramitas finas agrupadas en verticilos.",
+      "Sus ramas terminan en dos puntas y no tienen corteza; el tallo deja ver el citoplasma girando."
+    ],
+    "info": [
+      "Algas verdes, carófitos, familia Characeae.",
+      "Talo verde y translúcido, sin corteza, con verticilos de ramas bifurcadas.",
+      "Charcas y lagunas de agua dulce, a menudo entre vegetación; Europa y Norteamérica.",
+      "Se reproduce por oosporas; hay poblaciones monoicas y dioicas.",
+      "Chara tiene la superficie cortezada y ramas sin bifurcar; aquí cada rama acaba en dos puntas.",
+      "Sus tallos transparentes permiten ver la ciclosis, el movimiento del citoplasma."
+    ]
+  }
+]
