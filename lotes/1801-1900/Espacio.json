@@ -1,0 +1,140 @@
+[
+  {
+    "id": "nebulosa-roseta",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-roseta-1.webp",
+      "img/nebulosa-roseta-2.webp"
+    ],
+    "nombre": "Nebulosa Roseta",
+    "alternativas": [
+      "Roseta",
+      "NGC 2237",
+      "Nebulosa de la Roseta"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Anillo de gas luminoso con un hueco en el centro y estrellas jóvenes dentro.",
+      "Nube donde nacen estrellas, a unos 5.000 años luz; su forma recuerda a una flor."
+    ],
+    "info": [
+      "Tipo de objeto: nebulosa de emisión, región de formación de estrellas.",
+      "A unos 5.200 años luz del Sol; mide unos 130 años luz de diámetro.",
+      "Anillo de gas rojo y rosado con un hueco central ocupado por un cúmulo de estrellas jóvenes.",
+      "No es un planeta (no tiene superficie) ni una galaxia (es una nube dentro de la Vía Láctea).",
+      "Las estrellas del centro (NGC 2244) han excavado el hueco con su viento y su radiación.",
+      "Su forma recuerda a una flor; se ve con prismáticos en la constelación del Unicornio."
+    ]
+  },
+  {
+    "id": "nebulosa-norteamerica",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-norteamerica-1.webp",
+      "img/nebulosa-norteamerica-2.webp"
+    ],
+    "nombre": "Nebulosa Norteamérica",
+    "alternativas": [
+      "NGC 7000",
+      "Nebulosa de Norteamérica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Nube de gas cuya silueta recuerda a un continente, con una franja oscura en medio.",
+      "Está en el Cisne, junto a una estrella muy brillante; en su pared se forman estrellas."
+    ],
+    "info": [
+      "Tipo de objeto: nebulosa de emisión (NGC 7000).",
+      "A unos 2.600 años luz del Sol; se extiende unos 100 años luz.",
+      "Nube rojiza cuya silueta recuerda al mapa de Norteamérica; una banda oscura la cruza.",
+      "No es un cúmulo (no son estrellas sueltas) ni una galaxia (está dentro de la nuestra).",
+      "El gas brilla porque las estrellas cercanas lo ionizan; en la «pared del Cisne» nacen estrellas.",
+      "Se fotografía bien con telescopios pequeños; está en la constelación del Cisne."
+    ]
+  },
+  {
+    "id": "galaxia-cigarro",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/galaxia-cigarro-1.webp",
+      "img/galaxia-cigarro-2.webp"
+    ],
+    "nombre": "Galaxia del Cigarro",
+    "alternativas": [
+      "M82",
+      "NGC 3034",
+      "Galaxia Cigarro"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sistema de miles de millones de estrellas, alargado y visto de canto, con una franja de polvo.",
+      "Chocó con otra y eso encendió la formación de estrellas; está en la Osa Mayor."
+    ],
+    "info": [
+      "Tipo de objeto: galaxia irregular con un gran brote de formación estelar.",
+      "A unos 12 millones de años luz; mide unos 40.000 años luz.",
+      "Vista de canto, alargada, con una banda de polvo oscuro que cruza el disco.",
+      "Una nebulosa es una nube dentro de una galaxia; una elíptica no tiene disco ni polvo.",
+      "Su encuentro con la galaxia M81 desató una explosión de nacimientos de estrellas.",
+      "Es la galaxia con brote estelar más brillante del cielo en infrarrojo; expulsa chorros de gas."
+    ]
+  },
+  {
+    "id": "galaxia-m87",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/galaxia-m87-1.webp",
+      "img/galaxia-m87-2.webp"
+    ],
+    "nombre": "Galaxia M87",
+    "alternativas": [
+      "Virgo A",
+      "NGC 4486",
+      "Messier 87"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sistema difuso y redondeado de estrellas, sin brazos, con un chorro de materia que sale del centro.",
+      "Está en la constelación de la Virgen y en su centro vive el primer agujero negro que se fotografió."
+    ],
+    "info": [
+      "Tipo de objeto: galaxia elíptica gigante.",
+      "A unos 53 millones de años luz; una de las mayores del cúmulo de Virgo.",
+      "Mancha elíptica difusa y amarillenta, con núcleo brillante y un chorro azul que sale de él.",
+      "Una espiral tiene brazos; una nebulosa es una nube de gas, no un sistema de estrellas.",
+      "Se formó por la fusión de muchas galaxias; su agujero negro central es enorme.",
+      "En 2019 se publicó la primera imagen de un agujero negro, el de esta galaxia."
+    ]
+  },
+  {
+    "id": "nebulosa-cono",
+    "tipo": "espacio",
+    "imagenes": [
+      "img/nebulosa-cono-1.webp",
+      "img/nebulosa-cono-2.webp"
+    ],
+    "nombre": "Nebulosa del Cono",
+    "alternativas": [
+      "NGC 2264",
+      "Cono (nebulosa)"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Pilar oscuro de punta afilada que se recorta sobre una nube roja brillante.",
+      "Nube de polvo y gas donde nacen estrellas; está junto al cúmulo del Árbol de Navidad."
+    ],
+    "info": [
+      "Tipo de objeto: nebulosa de emisión con una nebulosa oscura (NGC 2264).",
+      "A unos 2.700 años luz del Sol; el pilar mide unos 7 años luz.",
+      "Pilar oscuro y alargado en forma de cono, recortado sobre un fondo rojo luminoso.",
+      "No es una galaxia (es una nube de la Vía Láctea) ni un cúmulo (no es un grupo de estrellas).",
+      "El gas brilla iluminado por estrellas jóvenes; el polvo del cono bloquea la luz.",
+      "Forma parte del cúmulo del Árbol de Navidad, en la constelación del Unicornio."
+    ]
+  }
+]

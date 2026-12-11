@@ -1,0 +1,62 @@
+[
+  {
+    "id": "esquisto-granate",
+    "tipo": "roca",
+    "imagenes": [
+      "img/esquisto-granate-1.webp",
+      "img/esquisto-granate-2.webp"
+    ],
+    "nombre": "Esquisto granatífero",
+    "alternativas": [
+      "Esquisto con granates",
+      "Micaesquisto granatífero"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Cantabria"
+    ],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca laminada, gris y brillante, con puntos rojos redondos incrustados como semillas.",
+      "Se formó al metamorfizar arcillas en profundidad; sus cristales rojizos son un silicato duro."
+    ],
+    "info": [
+      "Metamórfica: esquisto, roca metamórfica foliada de grado medio.",
+      "Cuarzo, micas (moscovita y biotita) y granate almandino en cristales redondeados.",
+      "Textura esquistosa: foliación marcada por las micas y grandes cristales (porfiroblastos) de granate.",
+      "La cuarcita no tiene foliación y es casi todo cuarzo; el gneis tiene bandas gruesas.",
+      "Metamorfismo regional de rocas pelíticas (arcillas y lutitas) a presión y temperatura medias.",
+      "Indica condiciones del metamorfismo; en España, en el Macizo Ibérico (Galicia, Guadarrama)."
+    ]
+  },
+  {
+    "id": "basalto-olivinico",
+    "tipo": "roca",
+    "imagenes": [
+      "img/basalto-olivinico-1.webp",
+      "img/basalto-olivinico-2.webp"
+    ],
+    "nombre": "Basalto olivínico",
+    "alternativas": [
+      "Basalto con olivino",
+      "Basalto olivínico (nódulos)"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca oscura y densa con granitos verdes brillantes incrustados.",
+      "Lava solidificada: formó coladas y conos; sus cristales verdes son un silicato de hierro y magnesio."
+    ],
+    "info": [
+      "Ígnea volcánica: basalto, roca máfica de grano fino.",
+      "Plagioclasa cálcica, piroxeno y olivino, a veces en nódulos verdes.",
+      "Textura afanítica o porfídica, con fenocristales verdes de olivino y vacuolas.",
+      "El basalto común no muestra cristales verdes; la peridotita es de grano grueso.",
+      "Se forma al enfriarse rápido un magma basáltico en coladas y conos volcánicos.",
+      "En España, coladas de Canarias y del Campo de Calatrava; se explota como árido."
+    ]
+  }
+]

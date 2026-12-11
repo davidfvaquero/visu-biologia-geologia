@@ -102,3 +102,32 @@ Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se entregan **4 muest
 - **Filas C libres**: `plexo-coroideo` solo tiene micrografías con rótulos («Epithelium», «Stroma») o barra de escala; `meninges` y `ependima` solo tienen esquemas y figuras de artículo; `epitelio-sensorial` (epitelio olfatorio) da campos circulares con viñeta y puntero; `celula-glial`, `epitelio-plano`, `tejido-muscular-cardiaco` y `tejido-muscular-estriado-esqueletico` repetían fichas ya publicadas.
 - **Fotos descartadas en la revisión**: placa de *Serratia* con rótulo impreso (y ya marcada como dudosa en lotes anteriores), placa con rotulador, ootecas con regla y números, retina/plexo coroideo con rótulos y flechas, cortes con viñeta circular y puntero negro.
 - `python3 herramientas/validar_lote.py 1801-1900`: las 4 muestras de esta tarjeta pasan sin fallos (el recuento global del lote incluye ficheros de otras tarjetas que aún se están escribiendo).
+
+## Lote 19 · Geología, espacio y fósiles (t_fd45a073, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras 6, Espacio 5 (~27). Se entregan **14 muestras y 25 fotos**: Minerales 1, Rocas 2, Fósiles 4, Estructuras 2, Espacio 5.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| enantita | mineral | Minerales | C | 1 | Commons: Darla Sondrol (CC0) |
+| esquisto-granate | roca | Rocas | B | 2 | Commons: James St. John (CC BY 2.0); James St. John (CC BY 2.0) |
+| basalto-olivinico | roca | Rocas | B | 2 | Commons: Shannon Heinle (CC0); Nessa Eull (CC0) |
+| turritella | fosil | Fósiles | B | 1 | Commons: Diego Delso (CC BY-SA 4.0) |
+| madera | fosil | Fósiles | C | 2 | Commons: James St. John (CC BY 2.0); James St. John (CC BY 2.0) |
+| ofiuroideos | fosil | Fósiles | C | 1 | Commons: Eleassar (CC BY-SA 3.0) |
+| conulariidos | fosil | Fósiles | C | 1 | Commons: James St. John (CC BY 2.0) |
+| lapiaz | estructura-geologica | Estructuras y relieve | B | 2 | Commons: an Arx (CC0); Hermann Hammer (CC0) |
+| fallas-normal | estructura-geologica | Estructuras y relieve | C | 1 | Commons: Mikenorton (CC BY-SA 4.0) |
+| nebulosa-roseta | espacio | Espacio | B | 2 | Commons: CTIO/NOIRLab/DOE/NSF/AURA (CC BY 4.0); N.A.Sharp/NOIRLab/NSF/AURA (CC BY 4.0) |
+| nebulosa-norteamerica | espacio | Espacio | C | 2 | Commons: T.A. Rector (CC BY 4.0); T.A. Rector (CC BY 4.0) |
+| galaxia-cigarro | espacio | Espacio | C | 2 | Commons: NASA, ESA, (Public domain); ESA/Hubble &amp; NASA (CC BY 4.0) |
+| galaxia-m87 | espacio | Espacio | C | 2 | Commons: Tod R. Lauer/NOAO y F. Duccio Macchetto/NASA-ESA (dominio público) |
+| nebulosa-cono | espacio | Espacio | C | 2 | Commons: ESO (CC BY 4.0); T.A. Rector (CC BY 4.0) |
+
+- **13 filas de la lista ya estaban publicadas** con el mismo id en lotes 01–07 (`estibina`, `marcasita`, `quiastolita`, `ortosa`, `casiterita`, `molibdenita`, `esquisto-micaceo`, `arcosa`, `anfibolita`, `bloque-erratico`, `disyuncion-columnar`, `chimeneas-de-hadas`, `valle-en-u`) y `flysch` en el lote 03: no se duplican. Sus fotos y créditos no se tocan.
+- **El resto de filas libres no valía**: sinónimos de muestras ya publicadas (`blenda` = esfalerita, `asbesto` = amianto, `gypsum` = yeso, `distena` = cianita, `molybdenita`, `macla-casiterita`, `aragonito en piña`, `pirolusita dendrítica`, `galena argentífera`), erratas que no son minerales (`esfenoides`, `escamas placoideas`, `petrophora-chlorosata` —una polilla—, `sorosilicato`) o microfósiles sin foto limpia (esporas, polen, conodontos, fusulínidos). Rocas y Minerales quedan por eso muy cortos: no hay más material nuevo fiable en la lista.
+- **Espacio**: `eris`, `haumea` y `makemake` solo tienen tomas del objeto como un punto sin detalle, y `nube-oort`, `cinturon-kuiper` y `sol-sistema` son recreaciones; se quedan fuera. Se completó con nebulosas y galaxias de prioridad C, como en los lotes 08–18.
+- **`klippe`** (Estructuras) sigue en `lotes/pendientes-foto/`: no hay ninguna foto clara de un klippe tectónico (los resultados son paisajes, monedas o esquemas). `nebulosa-roseta` sale de pendientes porque ya tiene fotos.
+- **Descartadas al revisar las hojas de contactos**: tres GeoDIL con la etiqueta numérica pegada a la roca (anfibolita, arcosa, esquisto micáceo), un bloque errático que en realidad era la placa conmemorativa «Granitfindung» con texto, casiterita y estibina en masas oscuras irreconocibles, una falla normal con carretera, un `archaeocyatha` que el quitafondos dejó en una franja de 199×124 px y un flysch con pelo de una persona en el borde. Ninguna pasó a `img/dudosas/`: eran claramente malas.
+- **Créditos**: todos de Wikimedia Commons (CC0, CC BY, CC BY-SA, dominio público, NASA/ESA/NOIRLab), fusionados en `creditos.json` sin tocar los de otras tarjetas.
+- `python3 herramientas/validar_lote.py 1801-1900` → «lote correcto» (validado antes de montar).

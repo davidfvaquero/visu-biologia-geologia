@@ -1,0 +1,111 @@
+[
+  {
+    "id": "turritella",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/turritella-1.webp"
+    ],
+    "nombre": "Turritella",
+    "alternativas": [
+      "Turritella fósil",
+      "Turritela"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Concha alargada en forma de torre, con muchas vueltas apretadas y estrías.",
+      "Molusco marino que vivía enterrado en el fango; su concha aparece en calizas jóvenes."
+    ],
+    "info": [
+      "Grupo: molusco gasterópodo marino, familia Turritellidae.",
+      "Edad: desde el Cretácico hasta la actualidad; muy abundante en el Neógeno.",
+      "Concha cónica y alargada, de muchas vueltas de espira con costillas transversales.",
+      "Los ammonites se enrollan en espiral plana; los belemnites tienen rostro interno recto.",
+      "Vivía semienterrada en arena o fango de mares someros, filtrando alimento.",
+      "Fósil frecuente en calizas y margas; sirve para datar el Neógeno."
+    ]
+  },
+  {
+    "id": "madera",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/madera-1.webp",
+      "img/madera-2.webp"
+    ],
+    "nombre": "Madera fósil",
+    "alternativas": [
+      "Madera petrificada",
+      "Tronco silicificado",
+      "Madera silicificada"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Leño de aspecto pétreo que aún muestra anillos y fibras de crecimiento.",
+      "Se forma cuando el agua con sílice sustituye poco a poco la materia de un árbol enterrado."
+    ],
+    "info": [
+      "Grupo: fósil vegetal, tejido leñoso de plantas vasculares.",
+      "Edad: desde el Devónico hasta épocas recientes; abundante en el Carbonífero y el Triásico.",
+      "Conserva anillos y fibras; la sílice ha reemplazado la materia orgánica célula a célula.",
+      "Se distingue de un mineral por los anillos y de una roca por su forma de tronco o rama.",
+      "Se petrifica cuando el tronco queda enterrado y el agua rica en sílice rellena sus tejidos.",
+      "Muy apreciada en museos y joyería; en España aparece en cuencas continentales terciarias."
+    ]
+  },
+  {
+    "id": "ofiuroideos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/ofiuroideos-2.webp"
+    ],
+    "nombre": "Ofiuroideos",
+    "alternativas": [
+      "Ofiuroideos fósiles",
+      "Estrellas quebradizas",
+      "Ophiuroidea"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil de cinco brazos muy finos y sinuosos unidos a un disco pequeño.",
+      "Vive en fondos de fango; sus brazos son delgados como alambres y se separan del disco."
+    ],
+    "info": [
+      "Grupo: equinodermo de la clase Ophiuroidea (estrellas quebradizas).",
+      "Edad: del Ordovícico a la actualidad.",
+      "Disco central pequeño y brazos delgados y largos, a menudo conservados en placas.",
+      "Las estrellas de mar tienen brazos gruesos unidos al disco sin separación neta.",
+      "Vivían en fondos marinos, a veces entre algas; muchas se entierran en la arena.",
+      "Sus placas se conservan en margas y calizas finas (por ejemplo, Solnhofen); fósiles muy buscados."
+    ]
+  },
+  {
+    "id": "conulariidos",
+    "tipo": "fosil",
+    "imagenes": [
+      "img/conulariidos-1.webp"
+    ],
+    "nombre": "Conuláridos",
+    "alternativas": [
+      "Conulariida",
+      "Conulariidos fósiles"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concha cónica alargada con estrías en anillos, como un cucurucho de piedra.",
+      "Animal marino del Paleozoico; su esqueleto tenía cuatro lóbulos y afinidad aún debatida."
+    ],
+    "info": [
+      "Grupo: animal marino extinguido de afinidad discutida (Conulariida), quizá cnidario.",
+      "Edad: del Cámbrico al Triásico.",
+      "Concha cónica y alargada, de pared fina con estrías transversales y a veces cuatro lóbulos.",
+      "Los belemnites tienen un rostro calcáreo macizo; los tentaculitos son mucho más pequeños.",
+      "Vivían en el fondo marino, adheridos o semienterrados; la concha era orgánica y mineralizada.",
+      "Fósiles escasos pero útiles para datar el Paleozoico; en España aparecen en materiales ordovícicos."
+    ]
+  }
+]

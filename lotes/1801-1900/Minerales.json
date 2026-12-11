@@ -1,0 +1,27 @@
+[
+  {
+    "id": "enantita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/enantita-1.webp"
+    ],
+    "nombre": "Enantita",
+    "alternativas": [
+      "Enargita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales grises oscuros y estriados, en rosetas sobre cuarzo blanco.",
+      "Sulfuro de cobre y arsénico, de brillo metálico; se busca como mena de cobre."
+    ],
+    "info": [
+      "Sulfuro: sulfoarseniuro de cobre, Cu₃AsS₄.",
+      "Cristales tabulares y estriados, en rosetas o en masas granudas.",
+      "Color gris acero a negro, brillo metálico; dureza 3; raya gris oscura.",
+      "La tetraedrita es más clara y lleva antimonio; la calcopirita es amarilla y más blanda.",
+      "Filones hidrotermales de temperatura media, junto a pirita, cuarzo y tenantita.",
+      "Mena secundaria de cobre y arsénico; yacimientos clásicos de Perú y Chile."
+    ]
+  }
+]

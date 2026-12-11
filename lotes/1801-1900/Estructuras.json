@@ -1,0 +1,57 @@
+[
+  {
+    "id": "lapiaz",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/lapiaz-1.webp",
+      "img/lapiaz-2.webp"
+    ],
+    "nombre": "Lapiaz",
+    "alternativas": [
+      "Karren",
+      "Lapiaz kárstico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca caliza acanalada por el agua, con surcos y crestas como un panal de piedra.",
+      "El agua de lluvia disuelve la roca y deja canales: típico de un terreno calcáreo sin suelo."
+    ],
+    "info": [
+      "Tipo: forma kárstica de disolución (lapiaz o karren).",
+      "El agua de lluvia, cargada de CO₂, disuelve la caliza y abre surcos siguiendo las fracturas.",
+      "Superficie de caliza con surcos, crestas y canales, a veces con acanaladuras redondeadas.",
+      "Una falla desplaza bloques; una duna es arena, no roca disuelta.",
+      "En España, en los Picos de Europa, Larra-Belagua (Navarra) y la Sierra de las Nieves.",
+      "Indica un karst activo con roca caliza desnuda; dificulta mucho el tránsito por la montaña."
+    ]
+  },
+  {
+    "id": "fallas-normal",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/fallas-normal-2.webp"
+    ],
+    "nombre": "Falla normal",
+    "alternativas": [
+      "Falla normal (extensión)",
+      "Falla directa"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Rompimiento del terreno con un bloque hundido y otro levantado a lo largo de un plano inclinado.",
+      "Se produce cuando la corteza se estira: un lado del plano se hunde y el otro queda alto."
+    ],
+    "info": [
+      "Tipo: estructura tectónica, ruptura de extensión.",
+      "La corteza se estira y la roca se rompe; un bloque baja respecto al otro a lo largo del plano.",
+      "Plano inclinado con estrías; el bloque hundido queda junto al bloque levantado.",
+      "En la inversa el bloque sube por compresión; en la de desgarre los bloques se desplazan de lado.",
+      "En España, fallas normales de las fosas neógenas (Tajo, Granada) y del borde del Ebro.",
+      "Controla el relieve y las cuencas sedimentarias; puede originar terremotos."
+    ]
+  }
+]
