@@ -1,0 +1,86 @@
+[
+  {
+    "id": "spirifer",
+    "tipo": "fosil",
+    "imagenes": ["img/spirifer-1.webp"],
+    "nombre": "Spirifer",
+    "alternativas": ["Espirífero"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Concha fósil con costillas en abanico y un saliente triangular en el borde recto.",
+      "Vivió en mares del Paleozoico, agarrada al fondo y filtrando agua; es fósil guía."
+    ],
+    "info": [
+      "Braquiópodo articulado, orden Spiriferida.",
+      "Devónico al Pérmico (unos 400-250 millones de años).",
+      "Concha ancha con costillas radiales y una gran área triangular en la charnela.",
+      "Se distingue de Productus por tener costillas finas y charnela recta alargada.",
+      "Vivía fijo al fondo marino somero, filtrando alimento con el lofóforo.",
+      "Fósil guía del Paleozoico; muy usado en colecciones y exámenes."
+    ]
+  },
+  {
+    "id": "phacops",
+    "tipo": "fosil",
+    "imagenes": ["img/phacops-1.webp", "img/phacops-2.webp"],
+    "nombre": "Phacops",
+    "alternativas": [],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Invertebrado marino fósil con ojos saltones de muchas lentes y cuerpo ovalado articulado.",
+      "Se enrollaba como una cochinilla para protegerse; abunda en rocas del Devónico."
+    ],
+    "info": [
+      "Trilobite del orden Phacopida.",
+      "Devónico (unos 420-360 millones de años).",
+      "Cuerpo ovalado con ojos grandes y globosos formados por muchas lentes; tórax con 11 segmentos.",
+      "Se distingue de Calymene porque sus ojos son enormes y su glabela es bulbosa.",
+      "Vivía en fondos marinos someros, a menudo enrollado para defenderse.",
+      "Fósil guía del Devónico; abundante en Marruecos y en el Eifel."
+    ]
+  },
+  {
+    "id": "productus",
+    "tipo": "fosil",
+    "imagenes": ["img/productus-1.webp"],
+    "nombre": "Productus",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Concha fósil ancha y plana, con costillas marcadas y espinas largas y huecas.",
+      "Vivía en mares cálidos del Paleozoico, medio enterrada en el fango."
+    ],
+    "info": [
+      "Braquiópodo articulado, orden Productida.",
+      "Carbonífero al Pérmico (unos 360-250 millones de años).",
+      "Concha ancha y cóncava, con costillas fuertes y espinas largas.",
+      "Spirifer tiene costillas finas y sin espinas; este es más plano y con espinas.",
+      "Vivía semienterrado o apoyado en fondos de mares cálidos y someros.",
+      "Fósil característico de las calizas del Carbonífero."
+    ]
+  },
+  {
+    "id": "tentaculitos",
+    "tipo": "fosil",
+    "imagenes": ["img/tentaculitos-2.webp"],
+    "nombre": "Tentaculitos",
+    "alternativas": ["Tentaculítidos"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Conchas fósiles diminutas con forma de cono estriado, amontonadas sobre la roca.",
+      "Ayudan a saber la edad de rocas del Paleozoico por su abundancia."
+    ],
+    "info": [
+      "Fósil de grupo incierto: los tentaculítidos, quizá moluscos o lofoforados.",
+      "Silúrico al Devónico (unos 440-360 millones de años).",
+      "Conchas cónicas y alargadas, con anillos transversales, de pocos milímetros.",
+      "Se distingue de los crinoideos porque no tiene brazos ni placa; es un cono cerrado.",
+      "Vivían en el fondo de mares profundos, acumulándose en gran número.",
+      "Su abundancia sirve para datar rocas del Paleozoico."
+    ]
+  }
+]

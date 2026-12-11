@@ -736,3 +736,12 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
   el resto son dibujos, macro de lengua o cortes con viñeta de ocular. Permanece con ficha y pistas.
 - Las demás filas B/C de estos dos grupos están publicadas (con su id o sinónimo) o no tienen micrografía
   limpia; el detalle está en `claude/visu-total-muestras-1701-1800.md`.
+
+## Lote 18 · Geología, espacio y fósiles (t_ae8879c2, deepseek) — 2026-12-11
+- **Siguen pendientes**: `klippe` (Estructuras) y `makemake` (Espacio); en el noveno lote no aparecen fotos
+  limpias (klippe: paisajes, monedas o esquemas; Makemake: recreaciones artísticas y puntos sin detalle).
+- **Entrada obsoleta retirada**: `pirolusita-dendritica` ya se publicó en `lotes/1601-1700/`;
+  `lotes/pendientes-foto/Minerales.json` queda vacío.
+- **Grupos agotados en la lista**: las filas B y C de Minerales, Rocas, Fósiles, Estructuras y Espacio ya están
+  publicadas (por id o sinónimo) o no tienen foto limpia; el detalle de lo descartado está en
+  `claude/visu-total-muestras-1701-1800.md`.

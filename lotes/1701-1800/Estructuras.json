@@ -1,0 +1,81 @@
+[
+  {
+    "id": "arco-natural",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/arco-natural-1.webp",
+      "img/arco-natural-2.webp"
+    ],
+    "nombre": "Arco natural",
+    "alternativas": [
+      "Arco de roca"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Piedra perforada de lado a lado que el mar y el viento han excavado en un promontorio.",
+      "Su hueco pasa de lado a lado; si solo fuera una cueva, no lo sería."
+    ],
+    "info": [
+      "Estructura de modelado kárstico y costero: arco de roca.",
+      "La erosión del agua y del viento excava un hueco que atraviesa un promontorio rocoso.",
+      "Un puente de roca con un vano abierto; suele haber pilares y un techo curvado.",
+      "La cueva no atraviesa la roca por completo y la torre no tiene vano.",
+      "En España, Es Pontàs (Mallorca) y el arco de la playa de las Catedrales (Lugo).",
+      "Atracción turística y ejemplo de erosión diferencial."
+    ]
+  },
+  {
+    "id": "seta-de-roca",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/seta-de-roca-1.webp"
+    ],
+    "nombre": "Seta de roca",
+    "alternativas": [
+      "Roca en equilibrio",
+      "Roca seta"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Bloque enorme de piedra que se sostiene sobre un pie estrecho, como un hongo.",
+      "El pie es blando y se desgasta antes que la parte alta, que es dura."
+    ],
+    "info": [
+      "Forma de relieve: roca en equilibrio o pedestal.",
+      "La base blanda se erosiona más rápido que el bloque duro de arriba.",
+      "Bloque grande sobre un pie estrecho; aspecto de hongo o seta.",
+      "Las piedras caballeras son bloques sobre otras rocas, sin pie de erosión.",
+      "En España, las piedras de Bolnuevo (Murcia) y las chimeneas de la Ciudad Encantada (Cuenca).",
+      "Muestra la erosión diferencial y atrae turismo."
+    ]
+  },
+  {
+    "id": "diaclasa",
+    "tipo": "estructura-geologica",
+    "imagenes": [
+      "img/diaclasa-1.webp",
+      "img/diaclasa-2.webp"
+    ],
+    "nombre": "Diaclasa",
+    "alternativas": [
+      "Junta tectónica",
+      "Fractura sin desplazamiento"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Grietas rectas y paralelas en la roca, sin que un lado se haya movido respecto al otro.",
+      "El agua entra por ellas y disuelve la caliza; a veces se rellenan de cristales blancos."
+    ],
+    "info": [
+      "Estructura tectónica: fractura sin desplazamiento de los bloques.",
+      "Se abre por tensiones y por pérdida de volumen al enfriarse o descomprimirse la roca.",
+      "Fracturas paralelas y planas que cortan el estrato sin moverlo; a veces rellenas de calcita.",
+      "En la falla sí hay desplazamiento de un bloque respecto al otro.",
+      "En España, las diaclasas de las calizas de la Ciudad Encantada (Cuenca) y de los Mallos de Riglos (Huesca).",
+      "Guían la circulación del agua y el modelado kárstico."
+    ]
+  }
+]

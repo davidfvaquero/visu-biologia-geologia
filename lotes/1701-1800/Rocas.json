@@ -1,0 +1,85 @@
+[
+  {
+    "id": "formacion-hierro-bandeado",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/formacion-hierro-bandeado-1.webp",
+      "img/formacion-hierro-bandeado-2.webp"
+    ],
+    "nombre": "Formación de hierro bandeado",
+    "alternativas": [
+      "BIF",
+      "Itabirita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca de colores rojo y gris en capas finas y paralelas, como un jaspe.",
+      "Se depositó en mares antiguos sin oxígeno y hoy es la gran mena de metal para el acero."
+    ],
+    "info": [
+      "Roca sedimentaria química (formación de hierro bandeado).",
+      "Alternancia de capas ricas en óxidos de hierro (hematites, magnetita) y capas de sílex.",
+      "Bandeado fino y paralelo; aspecto de jaspe rojo y gris.",
+      "Precipitación de hierro y sílice en mares antiguos, sin oxígeno, hace más de 1.800 millones de años.",
+      "No es una roca ígnea ni una mena hidrotermal: el bandeado es sedimentario.",
+      "Principal mena de hierro del mundo; afloramientos en Australia, Canadá y Brasil."
+    ]
+  },
+  {
+    "id": "lumaquela",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/lumaquela-1.webp",
+      "img/lumaquela-2.webp"
+    ],
+    "nombre": "Lumaquela",
+    "alternativas": [
+      "Coquina"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca clara llena de conchas y trozos de valvas pegados, como una playa petrificada.",
+      "Se formó al cementarse montones de conchas en fondos marinos poco profundos."
+    ],
+    "info": [
+      "Roca sedimentaria carbonática (caliza de conchas).",
+      "Restos de conchas y valvas enteras o rotas, cementadas por carbonato cálcico.",
+      "Textura gruesa y heterogénea; se ven las conchas a simple vista; color claro.",
+      "La caliza oolítica está hecha de granos esféricos y no de conchas.",
+      "Acumulación de conchas en playas y fondos marinos someros, luego cementadas.",
+      "Se usa como piedra de construcción; afloramientos en las costas de Florida y del Mediterráneo."
+    ]
+  },
+  {
+    "id": "calcarenita",
+    "tipo": "roca",
+    "grupo": "sedimentaria",
+    "imagenes": [
+      "img/calcarenita-1.webp",
+      "img/calcarenita-2.webp"
+    ],
+    "nombre": "Calcarenita",
+    "alternativas": [
+      "Caliza arenosa",
+      "Caliza oolítica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca clara y porosa que parece arena petrificada; los granos se ven de cerca.",
+      "Al echarle un ácido burbujea, porque sus granos son de carbonato y no de cuarzo."
+    ],
+    "info": [
+      "Roca sedimentaria carbonática (arenisca calcárea).",
+      "Granos de arena de carbonato (oolitos, bioclastos) cementados por calcita.",
+      "Textura arenosa, granos redondeados visibles; porosa y ligera.",
+      "Se distingue de la arenisca por efervescer con ácido y de la caliza micrítica por sus granos.",
+      "Acumulación de arena carbonatada en playas y dunas sumergidas, luego cementada.",
+      "Piedra de construcción y de filtros; la caliza de Salem (Indiana) es el ejemplo clásico."
+    ]
+  }
+]

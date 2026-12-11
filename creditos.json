@@ -137,6 +137,18 @@
     "enlace": "https://www.inaturalist.org/observations/414193046",
     "url": "https://www.inaturalist.org/observations/414193046"
   },
+  "actinolita-1": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Byssolite_France.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Byssolite_France.jpg"
+  },
+  "actinolita-2": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Actinolite_(GeoDIL_number_-_1706).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Actinolite_(GeoDIL_number_-_1706).jpg"
+  },
   "actitis-hypoleucos-1": {
     "autor": "Liliana Ramírez-Freire",
     "licencia": "CC BY",
@@ -964,6 +976,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/13442005",
     "url": "https://www.inaturalist.org/photos/13442005"
+  },
+  "arco-natural-1": {
+    "autor": "Cacophony",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:LandscapeArchPano.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:LandscapeArchPano.jpg"
+  },
+  "arco-natural-2": {
+    "autor": "Jakub Hałun",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Natural_arch_at_Dyrhólaey,_Iceland,_20240720_1026_2894.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Natural_arch_at_Dyrhólaey,_Iceland,_20240720_1026_2894.jpg"
   },
   "arcosa-1": {
     "autor": "James St. John",
@@ -2141,6 +2165,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Chalcanthite-202061.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chalcanthite-202061.jpg"
   },
+  "calcarenita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_(Salem_Limestone,_Middle_Mississippian;_Bedford,_Indiana,_USA)_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_(Salem_Limestone,_Middle_Mississippian;_Bedford,_Indiana,_USA)_2.jpg"
+  },
+  "calcarenita-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_(Salem_Limestone,_Middle_Mississippian;_southern_Indiana,_USA)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oolitic_limestone_(Salem_Limestone,_Middle_Mississippian;_southern_Indiana,_USA)_1.jpg"
+  },
   "calcedonia-1": {
     "autor": "Shannon Heinle",
     "licencia": "CC0",
@@ -2368,6 +2404,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_2009_G4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cantharellus_cibarius_2009_G4.jpg"
+  },
+  "caolinita-1": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Kaolinite_(GeoDIL_number_-_2357).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaolinite_(GeoDIL_number_-_2357).jpg"
+  },
+  "caolinita-2": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Kaolinite_(GeoDIL_number_-_2356).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaolinite_(GeoDIL_number_-_2356).jpg"
   },
   "capra-pyrenaica-1": {
     "autor": "Santiago Martín-Bravo",
@@ -2621,6 +2669,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:NHGRI_human_male_karyotype.png",
     "url": "https://commons.wikimedia.org/wiki/File:NHGRI_human_male_karyotype.png"
+  },
+  "carnalita-1": {
+    "autor": "Miguelsierra",
+    "licencia": "CC BY-SA",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Carnalita.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carnalita.jpg"
   },
   "carterocephalus-palaemon-1": {
     "autor": "Joey Bom",
@@ -4448,6 +4502,18 @@
     "enlace": "",
     "url": ""
   },
+  "diaclasa-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jointed_limestone_(Main_Cave,_Mammoth_Cave,_Kentucky,_USA)_19_(24277169768).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jointed_limestone_(Main_Cave,_Mammoth_Cave,_Kentucky,_USA)_19_(24277169768).jpg"
+  },
+  "diaclasa-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jointed_limestone_(Main_Cave,_Mammoth_Cave,_Kentucky,_USA)_18_(38074969236).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jointed_limestone_(Main_Cave,_Mammoth_Cave,_Kentucky,_USA)_18_(38074969236).jpg"
+  },
   "diatomea-1": {
     "autor": "Djpmapfer",
     "licencia": "CC BY-SA 4.0",
@@ -4665,6 +4731,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolostone_(Paleozoic;_Ohio,_USA).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolostone_(Paleozoic;_Ohio,_USA).jpg"
+  },
+  "dolomita-1": {
+    "autor": "Rob Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolomite-36949.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolomite-36949.jpg"
+  },
+  "dolomita-2": {
+    "autor": "Rob Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dolomite-es124c.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dolomite-es124c.jpg"
   },
   "donax-semistriatus-1": {
     "autor": "Julien Renoult",
@@ -5932,6 +6010,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg"
   },
+  "formacion-hierro-bandeado-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_Sherman_Iron_Mine,_Temagami,_southeastern_Ontario,_Canada)_(15058951652).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_Sherman_Iron_Mine,_Temagami,_southeastern_Ontario,_Canada)_(15058951652).jpg"
+  },
+  "formacion-hierro-bandeado-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_iron_mine_at_or_near_Temagami,_southeastern_Ontario,_Canada)_2_(14872602219).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Jaspilite_banded_iron_formation_(BIF)_(Temagami_Iron-Formation,_Neoarchean,_2.736_Ga;_iron_mine_at_or_near_Temagami,_southeastern_Ontario,_Canada)_2_(14872602219).jpg"
+  },
   "formica-rufa-1": {
     "autor": "EstebanMH",
     "licencia": "CC BY",
@@ -6209,6 +6299,18 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Triangulum_Galaxy_(Messier_33_or_NGC598).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Triangulum_Galaxy_(Messier_33_or_NGC598).jpg"
+  },
+  "galaxia-molinete-1": {
+    "autor": "European Space Agency & NASA",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://esahubble.org/images/heic0602a/",
+    "url": "https://esahubble.org/images/heic0602a/"
+  },
+  "galaxia-molinete-2": {
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "Dominio público",
+    "enlace": "https://images.nasa.gov/details/PIA15630",
+    "url": "https://images.nasa.gov/details/PIA15630"
   },
   "galaxia-remolino-1": {
     "autor": "NASA and European Space Agency",
@@ -8265,6 +8367,18 @@
     "enlace": "https://www.inaturalist.org/observations/320684995",
     "url": "https://www.inaturalist.org/observations/320684995"
   },
+  "lumaquela-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coquina_(Quaternary;_Cayo_Costa_Island,_Florida,_USA)_3_(38332058154).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coquina_(Quaternary;_Cayo_Costa_Island,_Florida,_USA)_3_(38332058154).jpg"
+  },
+  "lumaquela-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Coquina_(Quaternary;_Cayo_Costa_Island,_Florida,_USA)_4_(25177006498).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Coquina_(Quaternary;_Cayo_Costa_Island,_Florida,_USA)_4_(25177006498).jpg"
+  },
   "luna-1": {
     "autor": "Luc Viatour",
     "licencia": "CC BY-SA 3.0",
@@ -9455,6 +9569,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg"
   },
+  "nebulosa-de-la-burbuja-1": {
+    "autor": "NASA, ESA, Hubble Heritage Team",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://esahubble.org/images/heic1608a/",
+    "url": "https://esahubble.org/images/heic1608a/"
+  },
+  "nebulosa-del-velo-1": {
+    "autor": "NASA, ESA, Hubble Heritage Team",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://esahubble.org/images/heic1520a/",
+    "url": "https://esahubble.org/images/heic1520a/"
+  },
   "nebulosa-helice-2": {
     "autor": "NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO)",
     "licencia": "CC BY 4.0",
@@ -9514,6 +9640,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Spitzer%27s_Orion.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Spitzer%27s_Orion.jpg"
+  },
+  "nebulosa-roseta-1": {
+    "autor": "NASA/JPL-Caltech",
+    "licencia": "Dominio público",
+    "enlace": "https://images.nasa.gov/details/PIA13028",
+    "url": "https://images.nasa.gov/details/PIA13028"
   },
   "nebulosa-tarantula-1": {
     "autor": "NASA",
@@ -10667,6 +10799,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Coloradoite,_Petzite-784592.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Coloradoite,_Petzite-784592.jpg"
   },
+  "phacops-1": {
+    "autor": "Daderot",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Phacops_sp.,_Middle_Devonian,_Morocco_-_Houston_Museum_of_Natural_Science_-_DSC01515.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Phacops_sp.,_Middle_Devonian,_Morocco_-_Houston_Museum_of_Natural_Science_-_DSC01515.JPG"
+  },
+  "phacops-2": {
+    "autor": "desconocido",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Museo_storia_naturale_Gagliole_-_Trilobite_phacops_Devoniano.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Museo_storia_naturale_Gagliole_-_Trilobite_phacops_Devoniano.jpg"
+  },
   "phallusia-mammillata-1": {
     "autor": "Olivier Dugornay",
     "licencia": "CC BY 4.0",
@@ -11038,6 +11182,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
+  },
+  "piromorfita-1": {
+    "autor": "Rob Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Pyromorphite-gh2b.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyromorphite-gh2b.jpg"
   },
   "piroxenita-2": {
     "autor": "James St. John",
@@ -11592,6 +11742,12 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg"
+  },
+  "productus-1": {
+    "autor": "desconocido",
+    "licencia": "Dominio público (US Gov)",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Brachiopod_Productus_crawfordsvillensis_1333_(2eb2a5a5-bf8e-4573-a8f2-f9515d126a80).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Brachiopod_Productus_crawfordsvillensis_1333_(2eb2a5a5-bf8e-4573-a8f2-f9515d126a80).jpg"
   },
   "profase-1": {
     "autor": "Natalierussell77",
@@ -12807,6 +12963,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_pigment_cropped_and_balanced.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Serratia_marcescens_pigment_cropped_and_balanced.jpg"
   },
+  "seta-de-roca-1": {
+    "autor": "JosephAmodio",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Mushroom_Rock,_Gozo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Mushroom_Rock,_Gozo.jpg"
+  },
   "shigella-dysenteriae-1": {
     "autor": "Armed Forces Institute of Pathology (AFIP)",
     "licencia": "Dominio público",
@@ -13136,6 +13298,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Spirastrella_cunctatrix_Linosa_Archi_058.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Spirastrella_cunctatrix_Linosa_Archi_058.jpg"
+  },
+  "spirifer-1": {
+    "autor": "Ghedoghedo",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Spirifer_striatus_fossil.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Spirifer_striatus_fossil.JPG"
   },
   "spirograptus-1": {
     "autor": "Wlodzimierz",
@@ -13676,6 +13844,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Tentaculites_among_the_bryozoans.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Tentaculites_among_the_bryozoans.jpg"
+  },
+  "tentaculitos-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tentaculites_in_limestone_1_-_54079423190.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tentaculites_in_limestone_1_-_54079423190.jpg"
   },
   "tephrita-1": {
     "autor": "Marek Novotňák",

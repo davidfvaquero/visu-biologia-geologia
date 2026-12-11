@@ -103,3 +103,36 @@ Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se entregan **5 de hi
 - **Sinónimos comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ningún id ni nombre de las 8 muestras estaba publicado. `diatomita` (roca) y `traqueidas` no se confunden con `diatomea` ni `traquea`.
 - **Fotos**: revisadas en hojas de contactos y después a tamaño final. Descartadas: esófago (etiquetas 1.1/2.1/8 y logo 20x; viñeta de ocular; puntero negro), estómago con puntero, bazo y timo de Reischig (barra de escala con texto), bazo/timo de Bhuvana Syama y Veeresh (dibujos rotulados), placenta (Reischig con barra; Wellcome es un grabado), cordón umbilical (viñeta), apéndice y endometrio (viñeta), amígdala (corte roto y plegado), hígado de oveja (foto de órgano con números), tráquea Wellcome (grabado), radiolaria de Grobe (SEM con barra y texto) y de Berkshire (campo de restos sin forma reconocible), ameba Fritzmann (viñeta azul). A la tráquea de Magscope se le recortó la barra «500 µm»; a la ameba de Cymothoa, un resto en el borde derecho. Ninguna foto pasó a `img/dudosas/`: las descartadas eran claramente malas.
 - `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto».
+
+## Lote 18 · Geología, espacio y fósiles (t_ae8879c2, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras 6, Espacio 5 (~27). Se entregan **19 muestras y 29 fotos**: Minerales 5, Rocas 3, Fósiles 4, Estructuras 3, Espacio 4. Las filas B/C de la lista para estos cinco grupos ya estaban publicadas casi todas (por id o por sinónimo) o no tenían foto limpia, así que la mayoría entra como prioridad C eligiendo tipos de visu que faltaban en el `deck`.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| caolinita | mineral | Minerales | C | 2 | Commons: Shannon Heinle, GeoDIL 2357 y 2356 (CC0) |
+| actinolita | mineral | Minerales | C | 2 | Commons: Didier Descouens (CC BY-SA 3.0) y Shannon Heinle, GeoDIL 1706 (CC0) |
+| piromorfita | mineral | Minerales | C | 1 | Commons: Rob Lavinsky, Pyromorphite-gh2b (CC BY-SA 3.0) |
+| carnalita | mineral | Minerales | C | 1 | Commons: Miguelsierra (CC BY-SA) |
+| dolomita | mineral | Minerales | B | 2 | Commons: Rob Lavinsky, Dolomite-36949 y Dolomite-es124c (CC BY-SA 3.0) |
+| formacion-hierro-bandeado | roca | Rocas | C | 2 | Commons: James St. John, jaspilitas de Temagami (CC BY 2.0) |
+| lumaquela | roca | Rocas | C | 2 | Commons: James St. John, coquina de Cayo Costa (CC BY 2.0) |
+| calcarenita | roca | Rocas | C | 2 | Commons: James St. John, caliza oolítica de Salem (CC BY-SA 4.0) |
+| spirifer | fosil | Fósiles | B | 1 | Commons: Ghedoghedo, Spirifer striatus (CC BY-SA 3.0) |
+| phacops | fosil | Fósiles | B | 2 | Commons: Daderot (CC0) y Museo de Gagliole (CC0) |
+| productus | fosil | Fósiles | C | 1 | Commons: USGS, Productus crawfordsvillensis (dominio público) |
+| tentaculitos | fosil | Fósiles | C | 1 | Commons: James St. John, Tentaculites en caliza (CC BY 2.0) |
+| arco-natural | estructura-geologica | Estructuras y relieve | C | 2 | Commons: Cacophony, Landscape Arch (CC BY-SA 3.0) y Jakub Hałun, Dyrhólaey (CC BY 4.0) |
+| seta-de-roca | estructura-geologica | Estructuras y relieve | C | 1 | Commons: JosephAmodio, Mushroom Rock de Gozo (CC BY-SA 4.0) |
+| diaclasa | estructura-geologica | Estructuras y relieve | C | 2 | Commons: James St. John, calizas diaclasadas de Mammoth Cave (CC BY 2.0) |
+| galaxia-molinete | espacio | Espacio | B | 2 | ESA/Hubble heic0602a (CC BY 4.0) y NASA/JPL PIA15630 (dominio público) |
+| nebulosa-del-velo | espacio | Espacio | B | 1 | ESA/Hubble heic1520a (CC BY 4.0) |
+| nebulosa-de-la-burbuja | espacio | Espacio | B | 1 | ESA/Hubble heic1608a (CC BY 4.0) |
+| nebulosa-roseta | espacio | Espacio | B | 1 | NASA/JPL PIA13028 (dominio público) |
+
+- **Pendientes de estos grupos**: siguen en `lotes/pendientes-foto/` `klippe` (Estructuras) y `makemake` (Espacio); no hay fotos limpias de un klippe real ni de Makemake (solo recreaciones artísticas o puntos sin detalle). La entrada `pirolusita-dendritica` era obsoleta (ya publicada en `lotes/1601-1700/`) y se retira.
+- **Sinónimos comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: `dolomita` (mineral) es distinta de `dolomia` (roca); `actinolita` no es `hornblenda`; `galaxia-molinete` no es `galaxia-remolino`; y `tentaculitos` no es `tentaculitos-1` (ese nombre de fichero estaba huérfano en `img/`, sin tarjeta, así que la foto nueva se guarda como `tentaculitos-2.webp`). Ningún id estaba publicado.
+- **Fotos descartadas** al revisar las hojas de contactos: caliza litográfica (grabado de cantera y paisaje con edificios), basalto almohadillado (fotos azuladas bajo el agua y afloramiento con hierba, sin recorte limpio), pliegue isoclinal (muestra sobre acículas de pino y roca oscura ilegible), ofiuroideos (losas de museo con alfileres), fusulínidos y flecha litoral (ninguna candidata con licencia válida llegó a 700 px), conodontos (láminas con letras y barras de escala), margocaliza (solo concreciones), espilita (mapa y vitrina), horst y graben (esquemas y paisajes sin falla clara) y molybdenita/rutilo (fotos ambiguas con otros minerales). También se descartaron la segunda foto de piromorfita (matriz negra), la de carnalita sobre fondo negro sin recortar, la de spirifer con ruido de compresión, la de tentaculitos sin fósiles visibles y la segunda del Velo (casi idéntica a la primera).
+- Wikimedia Commons devolvió HTTP 429 en `api.php`, `Special:FilePath` y `upload.wikimedia.org` durante casi todo el lote; las fotos se bajaron con `commons.wikimedia.org/w/thumb.php` (sin CDN), que sí funcionó.
+- **Ninguna foto pasó a `img/dudosas/`**: las descartadas eran claramente malas.
+- `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto».

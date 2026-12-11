@@ -1,0 +1,124 @@
+[
+  {
+    "id": "caolinita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/caolinita-1.webp",
+      "img/caolinita-2.webp"
+    ],
+    "nombre": "Caolinita",
+    "alternativas": [
+      "Caolín"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Polvo blanco y grasiento que se pega a los dedos; al mojarlo forma una pasta moldeable.",
+      "Nace de la descomposición de feldespatos; sirve para hacer tazas, platos y papel satinado."
+    ],
+    "info": [
+      "Filosilicato (arcilla); fórmula Al2Si2O5(OH)4.",
+      "Masiva o terrosa; sus cristales laminares son microscópicos y no se ven a simple vista.",
+      "Blanca, mate y de tacto untuoso; dureza 2-2,5; refractaria; con agua forma una pasta plástica.",
+      "Otras arcillas hinchan al mojarse (montmorillonita) o llevan potasio (illita); esta no hincha.",
+      "Se forma al alterarse feldespatos y feldespatoides por meteorización o por fluidos hidrotermales.",
+      "Materia prima de cerámica, porcelana y papel; yacimientos en Cornualles, Brasil y Galicia."
+    ]
+  },
+  {
+    "id": "actinolita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/actinolita-1.webp",
+      "img/actinolita-2.webp"
+    ],
+    "nombre": "Actinolita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales verdes en agujas o en haces sedosos, a veces sobre una matriz blanca.",
+      "Se forma al metamorfizarse rocas básicas y calizas impuras; es el amianto de tipo anfibólico."
+    ],
+    "info": [
+      "Inosilicato del grupo de los anfíboles; Ca2(Mg,Fe)5Si8O22(OH)2.",
+      "Cristales prismáticos o aciculares, a menudo en haces fibrosos.",
+      "Verde claro a verde oscuro; dureza 5-6; dos exfoliaciones; brillo vítreo o sedoso.",
+      "La hornblenda es más oscura y lleva aluminio; la tremolita es casi blanca y pobre en hierro.",
+      "Se forma por metamorfismo de rocas básicas y de calizas impuras (esquistos verdes).",
+      "Es el amianto de tipo anfibólico; aparece en esquistos y en yacimientos de talco."
+    ]
+  },
+  {
+    "id": "piromorfita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/piromorfita-1.webp"
+    ],
+    "nombre": "Piromorfita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Racimos de cristales verdes en forma de barril, brillantes y pesados para su tamaño.",
+      "Aparece en la zona oxidada de los filones de plomo, junto a cerusita y galena."
+    ],
+    "info": [
+      "Fosfato del grupo de la apatita; Pb5(PO4)3Cl.",
+      "Cristales hexagonales en barril, a veces huecos, reunidos en racimos.",
+      "Verde, amarilla o parda; dureza 3,5-4; muy densa (6,5-7,1) por el plomo; raya blanca.",
+      "La apatita es mucho más ligera y sin plomo; la mimetita lleva arseniato en vez de fosfato.",
+      "Se forma en la zona de oxidación de los filones de galena, con plomo y fósforo.",
+      "Mena secundaria de plomo y pieza de colección; célebre en Broken Hill y en El Horcajo."
+    ]
+  },
+  {
+    "id": "carnalita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/carnalita-1.webp"
+    ],
+    "nombre": "Carnalita",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Masa salina rojiza o blanquecina que se deshace con los dedos y absorbe humedad del aire.",
+      "Sale al final de la evaporación de salmueras ricas en magnesio y potasio."
+    ],
+    "info": [
+      "Haluro hidratado (cloruro doble); KMgCl3·6H2O.",
+      "Masiva y terrosa; rara vez en cristales pseudohexagonales; muy deleznable.",
+      "Incolora, blanca, rosada o amarillenta; sabor amargo; muy higroscópica; dureza 2,5.",
+      "La silvina es cloruro de potasio sin magnesio y la halita es cloruro sódico cúbico.",
+      "Precipita al final de la evaporación de salmueras ricas en magnesio y potasio.",
+      "Mena de potasa y magnesio para fertilizantes; yacimientos en Stassfurt (Alemania) y en las potasas de Navarra y Barcelona."
+    ]
+  },
+  {
+    "id": "dolomita",
+    "tipo": "mineral",
+    "imagenes": [
+      "img/dolomita-1.webp",
+      "img/dolomita-2.webp"
+    ],
+    "nombre": "Dolomita",
+    "alternativas": [
+      "Espato perlado"
+    ],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Cristales en forma de romboedro, a menudo con caras curvas como una silla de montar.",
+      "Burbujea poco con ácido frío y lleva magnesio; forma grandes masas de roca en los Picos de Europa."
+    ],
+    "info": [
+      "Carbonato doble de calcio y magnesio; CaMg(CO3)2.",
+      "Cristales romboédricos, a menudo con caras curvas y en silla de montar.",
+      "Blanca, gris o rosada; dureza 3,5-4; efervesce débilmente con ácido diluido en frío.",
+      "La calcita efervesce con fuerza y no lleva magnesio; la ankerita tiene hierro.",
+      "Se forma por reemplazamiento de calizas ricas en magnesio (dolomitización) y en lagos salados.",
+      "Mena de magnesio y roca industrial; aflora en la Cordillera Cantábrica y en los Picos de Europa."
+    ]
+  }
+]

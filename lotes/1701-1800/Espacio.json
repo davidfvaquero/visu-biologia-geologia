@@ -1,0 +1,86 @@
+[
+  {
+    "id": "galaxia-molinete",
+    "tipo": "espacio",
+    "imagenes": ["img/galaxia-molinete-1.webp", "img/galaxia-molinete-2.webp"],
+    "nombre": "Galaxia del Molinete",
+    "alternativas": ["M101", "Galaxia Pinwheel"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Espiral enorme y algo torcida, con brazos abiertos y manchas rosadas de estrellas nuevas.",
+      "Está en el Carro Mayor, a 21 millones de años luz, y es casi el doble de ancha que la nuestra."
+    ],
+    "info": [
+      "Galaxia espiral (tipo Sc), vista de frente.",
+      "A unos 21 millones de años luz; mide unos 170.000 años luz, casi el doble que la Vía Láctea.",
+      "Brazos espirales abiertos y estriados, con muchas regiones rosadas de formación estelar.",
+      "No es una elíptica (sin brazos) ni una irregular; su centro es pequeño y poco marcado.",
+      "Chocó con galaxias enanas, lo que deformó y estiró sus brazos.",
+      "Es una de las galaxias grandes más asimétricas; se ve con prismáticos en el Carro Mayor."
+    ]
+  },
+  {
+    "id": "nebulosa-del-velo",
+    "tipo": "espacio",
+    "imagenes": ["img/nebulosa-del-velo-1.webp"],
+    "nombre": "Nebulosa del Velo",
+    "alternativas": ["Bucle del Cisne", "NGC 6960"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Jirones de gas de colores, finos y enredados, que quedan de una estrella que estalló.",
+      "Ocupa en el cielo el ancho de seis lunas llenas y sigue creciendo."
+    ],
+    "info": [
+      "Resto de supernova (nebulosa de emisión filamentosa).",
+      "A unos 2.100 años luz; el conjunto mide unos 110 años luz, como seis lunas llenas en el cielo.",
+      "Filamentos curvos y entrelazados en rojo, azul y verde; bordes muy definidos.",
+      "Una nebulosa planetaria es mucho más pequeña y redonda; esta es enorme y de origen explosivo.",
+      "Estalló una estrella masiva hace unos 8.000 años; el gas sigue expandiéndose.",
+      "Forma parte del llamado «Bucle del Cisne»; se ve con prismáticos desde cielos oscuros."
+    ]
+  },
+  {
+    "id": "nebulosa-de-la-burbuja",
+    "tipo": "espacio",
+    "imagenes": ["img/nebulosa-de-la-burbuja-1.webp"],
+    "nombre": "Nebulosa de la Burbuja",
+    "alternativas": ["NGC 7635"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Globo de gas luminoso y casi perfecto, soplado desde dentro por una estrella muy caliente.",
+      "Está dentro de una nube mayor y sigue creciendo; su estrella es enorme y sopla muy fuerte."
+    ],
+    "info": [
+      "Nebulosa de emisión (región H II) con forma de burbuja.",
+      "A más de 8.000 años luz; la burbuja mide unos 10 años luz de diámetro.",
+      "Esfera de gas brillante con una estrella central muy caliente que la infla.",
+      "No es una nebulosa planetaria (no la formó una estrella moribunda) ni un resto de supernova.",
+      "El viento de una estrella masiva empuja el gas y forma la burbuja dentro de una nube mayor.",
+      "La estrella central es unas 40 veces más masiva que el Sol y sopla a miles de km/s."
+    ]
+  },
+  {
+    "id": "nebulosa-roseta",
+    "tipo": "espacio",
+    "imagenes": ["img/nebulosa-roseta-1.webp"],
+    "nombre": "Nebulosa Roseta",
+    "alternativas": ["NGC 2237", "Rosette Nebula"],
+    "prioridad": "B",
+    "comunidades": [],
+    "pistas": [
+      "Anillo de gas rosado con un hueco en medio y estrellas jóvenes brillando dentro.",
+      "Los vientos de esas estrellas han vaciado el centro y empujado el gas hacia fuera."
+    ],
+    "info": [
+      "Nebulosa de emisión (región H II) con cúmulo abierto en el centro.",
+      "A unos 5.000 años luz; mide unos 130 años luz de ancho.",
+      "Anillo rosado con una cavidad central vacía y estrellas jóvenes en el centro.",
+      "No es un resto de supernova ni una planetaria: es una guardería de estrellas.",
+      "Los vientos del cúmulo central NGC 2244 han excavado el hueco y empujado el gas.",
+      "Se ve con prismáticos en la constelación del Unicornio; emite sobre todo en H-alfa."
+    ]
+  }
+]
