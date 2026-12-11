@@ -677,7 +677,16 @@ def main():
         page.wait_for_timeout(150)
         nota_ini = page.inner_text("#sim-nota")
         check("20 muestras" in nota_ini, "la nota del simulacro no dice cuántas muestras: %s" % nota_ini)
-        check("se completa con lo disponible" in nota_ini, "no avisa de los grupos sin muestras: %s" % nota_ini)
+        # el reparto usa la categoría (hallazgo 2): ninguna comunidad debe decir que le faltan muestras
+        for comunidad in comunidades:
+            page.select_option("#sim-comunidad", comunidad)
+            page.wait_for_timeout(80)
+            nota_c = page.inner_text("#sim-nota")
+            check("Todavía no hay muestras suficientes" not in nota_c,
+                  "el simulacro de %s dice que faltan muestras que sí hay: %s" % (comunidad, nota_c))
+            check(page.is_enabled("#sim-empezar"), "el simulacro de %s no se puede empezar" % comunidad)
+        page.select_option("#sim-comunidad", "Comunidad Valenciana")
+        page.wait_for_timeout(150)
         page.screenshot(path="shots/s2-simulacro-inicio.png")
         page.tap("#sim-empezar")
         page.wait_for_timeout(400)
