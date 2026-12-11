@@ -658,6 +658,24 @@ def main():
         check(page.inner_text("#f-sello") == "A la primera", "el nombre científico bien escrito no se acepta en modo examen")
         ctx.close()
 
+        # modo examen: muestra identificada solo a género («Vorticella sp.») → basta el género
+        for respuesta, primeriza in (("Vorticella", True), ("Vorticella sp.", True), ("Vorticella vulgaris", False)):
+            ctx, page, errores = nuevo(browser, 390, 844, deck_extra=recorte_js(["vorticella-sp"]))
+            page.check("#modo-examen")
+            page.tap("#tanda-20")
+            page.wait_for_timeout(300)
+            check(actual(page) == "vorticella-sp", "la prueba de «Género sp.» no empieza por vorticella-sp: %s" % actual(page))
+            escribe(page, respuesta)
+            if primeriza:
+                esperar_ficha(page)
+                check(page.inner_text("#f-sello") == "A la primera", "en «Vorticella sp.» no vale «%s»" % respuesta)
+            else:
+                # la muestra no tiene especie: no debe decir «Género correcto, pero la especie no»
+                check("Género correcto" not in page.inner_text("#mensaje"), "en «Vorticella sp.» avisa de una especie que no tiene")
+                check(usados(page) == 1, "la especie inventada no gasta intento")
+            check(not errores, "errores en la consola («Género sp.»): " + "; ".join(errores))
+            ctx.close()
+
         # modo normal: el nombre común se acepta, pero la ficha recuerda el científico
         ctx, page, errores = contexto_examen(False)
         escribe(page, "Macaón")

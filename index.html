@@ -610,19 +610,22 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       }
       return { ok: false };
     }
-    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(/\s+/g, " ");
-    const en = norm(esperado);
-    if (dn === en) {
+    // Muestras identificadas solo a género («Vorticella sp.»): basta el género, con «sp.» o sin él.
+    const ESP = /\s+spp?\.?$/i;
+    const esperado = String((vivo ? c.cientifico : c.nombre) || "").trim().replace(ESP, "").replace(/\s+/g, " ");
+    const escrito = bruto.replace(ESP, "").trim();
+    const en = norm(esperado), nb = norm(escrito);
+    if (nb === en) {
       if (esTodoMayusculas(bruto)) return { ok: false, aviso: "En el examen, escribir todo en mayúsculas vale 0." };
-      if (vivo && limpiarMayus(bruto) !== limpiarMayus(esperado)) {
+      if (vivo && limpiarMayus(escrito) !== limpiarMayus(esperado)) {
         return { ok: false, aviso: "Ojo a la ortografía: el género con mayúscula inicial y la especie en minúscula." };
       }
       return { ok: true };
     }
-    if (distancia(dn, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
+    if (distancia(nb, en) === 1) return { ok: false, aviso: "Ojo a la ortografía. Cuenta como intento fallado." };
     if (aceptados(c).includes(dn)) return { ok: false, aviso: "En el examen hay que poner el nombre científico." };
-    if (vivo) {
-      const gp = en.split(" ")[0], gd = dn.split(" ")[0];
+    if (vivo && en.includes(" ")) {
+      const gp = en.split(" ")[0], gd = nb.split(" ")[0];
       if (gp && gd === gp) return { ok: false, aviso: "Género correcto, pero la especie no." };
     }
     return { ok: false };

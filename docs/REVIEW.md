@@ -80,6 +80,8 @@ El aviso en pantalla («Todavía no hay muestras suficientes de: Moluscos (0/1)�
 **Arreglo:** en `evaluar`, `const esperado = (...).replace(/\s+spp?\.?$/i, "")`. Es una sola línea, y vale aceptar «Vorticella» y «Vorticella sp.» (el segundo se normaliza a «vorticella sp»; también se puede quitar « sp» de `dn`).
 **Comprobar:** en modo examen, con `vorticella-sp` en pantalla, escribir «Vorticella» tiene que dar «A la primera». Conviene añadir este caso a `test_nuevos.py`.
 
+**Hecho (fase 2, 2026-12-11):** en `evaluar`, el « sp.»/« spp.» del final no cuenta ni en el esperado ni en lo escrito: «Vorticella» y «Vorticella sp.» dan «A la primera». Una especie inventada ya no recibe el aviso «Género correcto, pero la especie no» (solo se da si el esperado tiene especie). El caso está en `test_session.py` (S2, con `recorte_js(["vorticella-sp"])`).
+
 ### 7. 🟠 Taxonomía incoherente: la colección sale en unas 500 secciones y el filtro «Grupo» tiene unos 100 botones
 
 Los campos `grupo` y `orden` no siguen una regla (lo ha sacado la salida de `test_session.py`):

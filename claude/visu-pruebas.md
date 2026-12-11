@@ -83,7 +83,9 @@ nombre repetido y es lo esperado; no se valida ni se monta.
   científico, el modo examen avisa «Género correcto» si el género está bien y la especie no; «Ojo a la
   ortografía» si solo falla una letra; no admite todo en mayúsculas ni el nombre común (y pide el científico);
   el nombre científico bien escrito se acepta a la primera. En modo normal el nombre común se acepta y la ficha
-  recuerda que en el examen hay que poner el científico.
+  recuerda que en el examen hay que poner el científico. En las muestras identificadas solo a género
+  (`vorticella-sp`, «Vorticella sp.») basta el género, con `sp.` o sin él, y una especie inventada no dice
+  «Género correcto, pero la especie no».
 - **S2 — simulacro de examen:** el inicio ofrece las comunidades de `PERFILES_SIMULACRO`, avisa de los grupos
   de los que aún no hay muestras suficientes (y completa con lo disponible), arranca con el número de la
   comunidad sin pistas (`#pedir-pista` oculto) y, al terminar, da la nota («Nota del simulacro: X,X / 10») y la
