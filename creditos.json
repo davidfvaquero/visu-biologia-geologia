@@ -1538,8 +1538,8 @@
   "blastoides-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Pentremites_godonii_(fossil_blastoid)_(Indian_Springs_Formation,_Upper_Mississippian;_near_Sulphur,_Indiana,_USA)_2_(30203850835).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Pentremites_godonii_(fossil_blastoid)_(Indian_Springs_Formation,_Upper_Mississippian;_near_Sulphur,_Indiana,_USA)_2_(30203850835).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
   },
   "blastoides-2": {
     "autor": "James St. John",
@@ -2098,6 +2098,18 @@
     "licencia": "Foto propia del proyecto",
     "enlace": "",
     "url": ""
+  },
+  "caliza-nummulitica-1": {
+    "autor": "Hannes Grobe/AWI",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Numulitenkalk_hg.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Numulitenkalk_hg.jpg"
+  },
+  "caliza-nummulitica-2": {
+    "autor": "Parent Géry",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Nummulites_(France)_2.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Nummulites_(France)_2.JPG"
   },
   "caliza-oolitica-1": {
     "autor": "James St. John",
@@ -4432,10 +4444,10 @@
     "url": "https://www.inaturalist.org/photos/592984484"
   },
   "drumlin-1": {
-    "autor": "Brodocz",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Drumlin_at_Hirschberg.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Drumlin_at_Hirschberg.jpg"
+    "autor": "Martin Groll",
+    "licencia": "CC BY 3.0 de",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Drumlin_1789.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Drumlin_1789.jpg"
   },
   "drumlin-2": {
     "autor": "Nicholas",
@@ -5416,16 +5428,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_the_Lowellville_Limestone_(Lower_Pennsylvanian;_Beach_City_Dam_outcrop,_northeastern_Ohio,_USA)_1_(25151074416).jpg"
   },
   "falla-transcurrente-1": {
-    "autor": "Mike McBey",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:The_San_Andreas_Fault_(50196979931).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:The_San_Andreas_Fault_(50196979931).jpg"
+    "autor": "Nelson Saarni",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Carrizo_Plain_birds_eye_view_showing_the_San_Andreas_Fault.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carrizo_Plain_birds_eye_view_showing_the_San_Andreas_Fault.jpg"
   },
   "falla-transcurrente-2": {
-    "autor": "Wikiylm",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:San_Andreas_Fault_San_Mateo.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:San_Andreas_Fault_San_Mateo.jpg"
+    "autor": "mypubliclands",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Carrizo_Plain_NM_(8789750542).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carrizo_Plain_NM_(8789750542).jpg"
   },
   "felimare-cantabrica-1": {
     "autor": "Diego Delso",
@@ -10265,10 +10277,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
   },
   "pirolusita-dendritica-1": {
-    "autor": "Parent Géry",
+    "autor": "Géry PARENT",
     "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_(Solnhofen_Bavi%C3%A8re_-_Allemagne).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_(Solnhofen_Bavi%C3%A8re_-_Allemagne).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Manganese_dendrites.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Manganese_dendrites.jpg"
   },
   "piroxenita-2": {
     "autor": "James St. John",
@@ -12725,10 +12737,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Fudeshi_Coastal_Terrace_2021-02_ac.jpg"
   },
   "terraza-marina-2": {
-    "autor": "ACTA314",
+    "autor": "Alessio Rovere",
     "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Maribojoc_uplifted_marine_terrace.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Maribojoc_uplifted_marine_terrace.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fossil_reef_terraces.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fossil_reef_terraces.jpg"
   },
   "testudo-graeca-1": {
     "autor": "Charles J. Sharp",

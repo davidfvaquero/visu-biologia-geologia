@@ -1,0 +1,140 @@
+[
+  {
+    "id": "falla-transcurrente",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Falla transcurrente",
+    "alternativas": [
+      "Falla de desgarre",
+      "Falla de rumbo",
+      "Falla direccional"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Los estratos aparecen cortados y desplazados de lado, sin que un bloque suba o baje apenas.",
+      "El movimiento es horizontal y paralelo al plano, por esfuerzos de cizalla; produce terremotos."
+    ],
+    "info": [
+      "Falla de rumbo, también llamada direccional o de desgarre.",
+      "Se forma cuando dos bloques se desplazan horizontalmente por esfuerzos de cizalla.",
+      "Plano vertical o casi vertical y desplazamiento horizontal: los estratos y los cauces quedan cortados y desplazados.",
+      "En la falla normal un bloque cae y en la inversa sube; en la transcurrente casi solo hay movimiento horizontal.",
+      "Fallas de Alhama de Murcia (sinistral-inversa) y de Carboneras (sinistral), en la Cordillera Bética.",
+      "Genera terremotos y cuencas de pull-apart; la de San Andrés es el ejemplo mundial."
+    ],
+    "imagenes": [
+      "img/falla-transcurrente-1.webp"
+    ]
+  },
+  {
+    "id": "karst",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Karst",
+    "alternativas": [
+      "Relieve kárstico",
+      "Carst"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Paisaje de torres y dolinas en roca caliza, modelado por disolución.",
+      "El agua cargada de dióxido de carbono excava cuevas y simas en la roca."
+    ],
+    "info": [
+      "Modelado kárstico: relieve de disolución en rocas carbonatadas.",
+      "El agua con CO2 disuelve la calcita a lo largo de fracturas y estratos.",
+      "Torres y mogotes, dolinas, lapiaces, cuevas y ríos subterráneos.",
+      "El relieve granítico forma bolos y domos; el glaciar excava valles en U.",
+      "Torcal de Antequera (Málaga) y Ciudad Encantada de Cuenca.",
+      "Alberga acuíferos y cavidades; riesgo de colapsos y de contaminación del agua."
+    ],
+    "imagenes": [
+      "img/karst-1.webp",
+      "img/karst-2.webp"
+    ]
+  },
+  {
+    "id": "marmita-de-gigante",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Marmita de gigante",
+    "alternativas": [
+      "Pila de gigante",
+      "Marmita fluvial"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Oquedad cilíndrica y de paredes pulidas excavada en el lecho de un río.",
+      "Los remolinos hacen girar cantos que taladran la roca poco a poco."
+    ],
+    "info": [
+      "Forma de erosión fluvial: cavidad circular excavada por remolinos.",
+      "El agua en remolino hace girar cantos que desgastan y perforan el lecho rocoso.",
+      "Cavidad cilíndrica de paredes pulidas, a veces con el canto aún dentro.",
+      "La dolina se forma por disolución; la cueva, por circulación subterránea.",
+      "En cauces de montaña de los Pirineos y la Cordillera Cantábrica.",
+      "Indican corrientes fuertes y antiguos niveles del río."
+    ],
+    "imagenes": [
+      "img/marmita-de-gigante-1.webp",
+      "img/marmita-de-gigante-2.webp"
+    ]
+  },
+  {
+    "id": "canon",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Cañón",
+    "alternativas": [
+      "Cañón fluvial"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Valle profundo de paredes verticales cortado por un río en rocas estratificadas.",
+      "Muy típico de regiones áridas; muestra los estratos como las capas de un pastel."
+    ],
+    "info": [
+      "Forma del relieve fluvial: valle encajado o cañón.",
+      "El río excava hacia abajo al levantarse el terreno y conservar su cauce.",
+      "Paredes casi verticales, estratos horizontales visibles y fondo estrecho.",
+      "La foca o garganta es más estrecha y húmeda; el valle en V, más abierto.",
+      "Cañón del Río Lobos (Soria) y desfiladero de los Gaitanes (Málaga).",
+      "Registra la historia geológica en sus paredes y atrae al turismo."
+    ],
+    "imagenes": [
+      "img/canon-1.webp",
+      "img/canon-2.webp"
+    ]
+  },
+  {
+    "id": "terraza-marina",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "nombre": "Terraza marina",
+    "alternativas": [
+      "Terraza costera"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Superficie plana escalonada sobre el acantilado, antigua playa elevada.",
+      "El terreno subió o el mar bajó y dejó los sedimentos marinos en seco."
+    ],
+    "info": [
+      "Forma del relieve costero: terraza marina elevada.",
+      "Un fondo marino somero queda emergido por levantamiento tectónico o descenso del nivel del mar.",
+      "Superficies planas y escalonadas con arenas y cantos marinos sobre el acantilado.",
+      "La rasa mareal es roca erosionada por las olas; la playa actual sigue en la orilla.",
+      "Terrazas de la costa cantábrica y de Almería.",
+      "Permiten reconstruir antiguos niveles del mar y movimientos tectónicos."
+    ],
+    "imagenes": [
+      "img/terraza-marina-1.webp",
+      "img/terraza-marina-2.webp"
+    ]
+  }
+]

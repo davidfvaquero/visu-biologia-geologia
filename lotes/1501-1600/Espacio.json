@@ -1,0 +1,112 @@
+[
+  {
+    "id": "galaxia-del-triangulo",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Galaxia del Triángulo",
+    "alternativas": ["M33", "NGC 598"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mancha espiral difusa visible a ojo desnudo entre las constelaciones de Andrómeda y Aries.",
+      "Tercer miembro del Grupo Local, tras la Vía Láctea y la gran espiral de Andrómeda."
+    ],
+    "info": [
+      "Galaxia espiral sin barra (tipo Sc).",
+      "Unos 2,7 millones de años luz; mide unos 60.000 años luz de diámetro.",
+      "Espiral abierta con brazos azules de estrellas jóvenes y regiones rosadas de formación estelar.",
+      "Andrómeda es mayor y más masiva; la Vía Láctea tiene barra central.",
+      "Miembro del Grupo Local; interactúa con Andrómeda y podría acabar fusionándose con ella.",
+      "Una de las galaxias más lejanas visibles a simple vista en cielos oscuros."
+    ],
+    "imagenes": ["img/galaxia-del-triangulo-1.webp", "img/galaxia-del-triangulo-2.webp"]
+  },
+  {
+    "id": "nebulosa-tarantula",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Nebulosa de la Tarántula",
+    "alternativas": ["30 Doradus", "NGC 2070"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Enorme nube de gas en la Gran Nube de Magallanes, con un cúmulo central muy masivo.",
+      "Es la guardería de estrellas más activa del entorno de la Vía Láctea."
+    ],
+    "info": [
+      "Región HII (nebulosa de emisión) en la Gran Nube de Magallanes.",
+      "A unos 160.000 años luz; mide más de 1.000 años luz.",
+      "Filamentos rojos y azules, con el cúmulo R136 en el centro.",
+      "La nebulosa de Orión está mucho más cerca y es menor; esta es la mayor del Grupo Local.",
+      "Formación estelar intensa por la presión del gas y las explosiones de supernovas.",
+      "En sus proximidades explotó la supernova 1987A, la más cercana en siglos."
+    ],
+    "imagenes": ["img/nebulosa-tarantula-1.webp", "img/nebulosa-tarantula-2.webp"]
+  },
+  {
+    "id": "centauro-a",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Centauro A",
+    "alternativas": ["NGC 5128", "Centaurus A"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Galaxia elíptica deforme con una llamativa banda oscura de polvo que la cruza.",
+      "Es una potente fuente de radio; su núcleo esconde un gran agujero negro."
+    ],
+    "info": [
+      "Galaxia elíptica peculiar, también llamada NGC 5128.",
+      "Unos 12–13 millones de años luz; se ve en la constelación del Centauro.",
+      "Cuerpo elíptico atravesado por una banda oscura de polvo, con tonos azules y rojizos.",
+      "Las espirales tienen brazos; esta es elíptica y está deformada por una fusión.",
+      "Probable resultado de la colisión con una galaxia espiral; emite chorros de radio.",
+      "Su agujero negro central tiene unas 55 millones de masas solares."
+    ],
+    "imagenes": ["img/centauro-a-1.webp", "img/centauro-a-2.webp"]
+  },
+  {
+    "id": "nebulosa-mariposa",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Nebulosa de la Mariposa",
+    "alternativas": ["NGC 6302"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Dos lóbulos de gas que recuerdan las alas de un insecto, unidos por una cintura oscura.",
+      "Restos de una estrella moribunda, una de las más calientes que se conocen."
+    ],
+    "info": [
+      "Nebulosa planetaria (envoltura de una estrella moribunda).",
+      "A unos 3.400–4.000 años luz; se extiende unos 2 años luz.",
+      "Dos lóbulos asimétricos, con una cintura oscura de polvo y tonos rojizos y azules.",
+      "No es una nebulosa de formación estelar: procede de una estrella al final de su vida.",
+      "Una estrella similar al Sol expulsó sus capas y la radiación las ilumina.",
+      "Su estrella central ronda los 200.000 °C, una de las más calientes conocidas."
+    ],
+    "imagenes": ["img/nebulosa-mariposa-1.webp", "img/nebulosa-mariposa-2.webp"]
+  },
+  {
+    "id": "encelado",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "nombre": "Encélado",
+    "alternativas": ["Encelado", "Saturno II"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Luna helada que lanza géiseres de vapor por su polo sur, junto a un planeta con anillos.",
+      "Bajo su corteza de hielo esconde un océano de agua líquida."
+    ],
+    "info": [
+      "Satélite natural de Saturno.",
+      "Unos 504 km de diámetro; orbita a unos 238.000 km de Saturno.",
+      "Superficie de hielo blanco, muy reflectante, con grietas y penachos en el polo sur.",
+      "Titán tiene atmósfera densa y es mayor; esta luna carece de atmósfera apreciable.",
+      "El océano interno alimenta los géiseres a través de fisuras del hielo.",
+      "La sonda Cassini atravesó sus penachos y detectó agua, sales y moléculas orgánicas."
+    ],
+    "imagenes": ["img/encelado-1.webp", "img/encelado-2.webp"]
+  }
+]

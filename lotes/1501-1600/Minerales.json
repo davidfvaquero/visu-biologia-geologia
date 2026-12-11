@@ -1,0 +1,68 @@
+[
+  {
+    "id": "epsomita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Epsomita",
+    "alternativas": ["Sal de Epsom"],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Sulfato de magnesio hidratado, en cristales finos como agujas que se disuelven en agua.",
+      "Se forma al evaporarse aguas magnesianas; de sabor amargo, se usa en baños y como laxante."
+    ],
+    "info": [
+      "Sulfato hidratado: MgSO4·7H2O.",
+      "Cristales aciculares y fibrosos, incoloros o blancos, en eflorescencias y costras.",
+      "Dureza 2–2,5, muy soluble en agua, sabor amargo y salino; se deshidrata al aire seco.",
+      "El yeso es menos soluble, de dureza 2 y con exfoliación; la mirabilita es sulfato de sodio.",
+      "Evaporítica: precipita al secarse aguas ricas en magnesio; también en cuevas y suelos.",
+      "Las sales de Epsom (laxante y baños); se usó para obtener magnesio; minas de Epsom (Inglaterra)."
+    ],
+    "imagenes": ["img/epsomita-1.webp", "img/epsomita-2.webp"]
+  },
+  {
+    "id": "blenda",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Blenda",
+    "alternativas": ["Esfalerita"],
+    "prioridad": "B",
+    "comunidades": ["Cantabria"],
+    "pistas": [
+      "Sulfuro metálico de brillo resinoso y color miel o pardo, que se exfolia en rombos.",
+      "Es la mena principal del cinc; a veces se confunde con la galena, gris y más pesada."
+    ],
+    "info": [
+      "Sulfuro de cinc; ZnS, con hierro que le da el color.",
+      "Cristales cúbicos o tetraédricos, a menudo en masas granudas de color miel, pardo o negro.",
+      "Dureza 3,5–4, exfoliación perfecta en seis direcciones; brillo resinoso a adamantino.",
+      "La galena es gris, muy densa y de brillo metálico; esta es más ligera y de tonos miel.",
+      "Hidrotermal, en filones con galena, pirita y calcita.",
+      "Mena principal de cinc y de cadmio; minas de Reocín (Cantabria) y Tennessee."
+    ],
+    "imagenes": ["img/blenda-1.webp"]
+  },
+  {
+    "id": "pirolusita-dendritica",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Pirolusita dendrítica",
+    "alternativas": ["Dendritas de manganeso"],
+    "prioridad": "B",
+    "comunidades": ["Galicia"],
+    "pistas": [
+      "Óxido negro que dibuja ramificaciones de árbol sobre la roca.",
+      "Se forma al filtrarse aguas ricas en ese metal por las grietas; sirve para pilas."
+    ],
+    "info": [
+      "Óxido de manganeso; MnO2.",
+      "Masas terrosas y negras; cristales aciculares raros; dibuja dendritas sobre calizas y areniscas.",
+      "Dureza variable (2–6), raya negra y brillo mate; mancha los dedos.",
+      "La manganita y la limonita también son negras; solo esta forma los árboles de manganeso.",
+      "Precipita de aguas ricas en manganeso en fracturas y superficies de roca.",
+      "Mena de manganeso para acero y pilas; dendritas famosas en Solnhofen (Alemania)."
+    ],
+    "imagenes": ["img/pirolusita-dendritica-1.webp"]
+  }
+]

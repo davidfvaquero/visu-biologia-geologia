@@ -1,29 +1,5 @@
 [
   {
-    "id": "cinturon-kuiper",
-    "tipo": "espacio",
-    "categoria": "Espacio",
-    "nombre": "Cinturón de Kuiper",
-    "alternativas": [
-      "Cinturón Kuiper"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "pistas": [
-      "Región del Sistema Solar más allá de Neptuno con miles de objetos helados y rocosos.",
-      "Zona de restos del sistema solar primitivo donde se encuentra Arrokoth y otros objetos."
-    ],
-    "info": [
-      "Región del Sistema Solar más allá de la órbita de Neptuno, poblada de objetos helados.",
-      "Disco de miles de cuerpos pequeños de hielo y roca que orbitan el Sol más allá de Neptuno.",
-      "Región distante del Sistema Solar; Arrokoth mide unos 36 km y está a unos 44 unidades astronómicas.",
-      "El cinturón de asteroides está entre Marte y Júpiter; el de Kuiper está mucho más allá, tras Neptuno.",
-      "Restos de la nebulosa protoplanetaria que no se convirtieron en planetas durante la formación del Sistema Solar.",
-      "Región de cuerpos helados primitivos; reserva de cometas de periodo corto y objetos transneptunianos."
-    ],
-    "imagenes": []
-  },
-  {
     "id": "makemake",
     "tipo": "espacio",
     "categoria": "Espacio",
