@@ -31,20 +31,18 @@
     "categoria": "Microorganismos",
     "imagenes": ["img/diatomea-1.webp", "img/diatomea-2.webp"],
     "nombre": "Diatomea",
-    "alternativas": ["Diatomeas", "Alga diatomea", "Bacillariophyta"],
+    "alternativas": ["Diatomeas", "Alga diatomea"],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Protoctista",
     "grupo": "Bacillariophyta",
-    "orden": "Diatomeas",
-    "cientifico": "Bacillariophyta",
     "pistas": [
       "Organismo de una sola célula con estuche rígido de sílice lleno de poros y surcos.",
       "Hace la fotosíntesis en mares y aguas dulces; al morir su estuche queda en el sedimento."
     ],
     "info": [
-      "Alga unicelular con frústulo de sílice (reino Protoctista, filo Bacillariophyta).",
-      "Microscopía óptica; las células miden entre 0,01 y 0,1 mm.",
+      "Alga unicelular del grupo de las diatomeas (Bacillariophyta, grupo de rango alto; clase Bacillariophyceae en GBIF): la muestra representa el grupo, no una especie.",
+      "Microscopía óptica de dos formas: una pennada de simetría bilateral con rafe y una céntrica circular (Coscinodiscus granii); células de 0,01-0,1 mm.",
       "Estuche rígido de sílice con poros y surcos; simetría radial en las céntricas y bilateral en las pennadas.",
       "No es un ciliado ni un flagelado: su cubierta de sílice no se deforma y persiste tras morir.",
       "Hace fotosíntesis y produce buena parte del oxígeno marino.",
@@ -56,24 +54,22 @@
     "tipo": "histologia",
     "categoria": "Microorganismos",
     "imagenes": ["img/radiolaria-1.webp"],
-    "nombre": "Radiolaria",
-    "alternativas": ["Radiolarios"],
+    "nombre": "Radiolarios",
+    "alternativas": ["Radiolario", "Radiolaria"],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Protoctista",
-    "grupo": "Radiolaria",
-    "orden": "Polycystinea",
-    "cientifico": "Radiolaria",
+    "grupo": "Radiozoa",
     "pistas": [
       "Célula marina con esqueleto calado de sílice, esférico o cónico, y espinas radiales.",
       "Vive flotando en el plancton; sus restos forman sedimentos finos en el fondo del océano."
     ],
     "info": [
-      "Protozoo marino con esqueleto de sílice (reino Protoctista, filo Radiolaria).",
+      "Protozoo marino planctónico del filo Radiozoa (clase Polycystina en la muestra): la muestra representa el grupo, no una especie; «Radiolaria» es un sinónimo no aceptado.",
       "Microscopía óptica de esqueletos sin materia orgánica; miden décimas de milímetro.",
-      "Cápsula esférica o cónica calada, con poros y espinas; simetría radial.",
+      "Esqueleto calado de sílice, cónico o esférico, con poros y espinas; simetría radial.",
       "Los foraminíferos tienen concha de carbonato y las diatomeas, estuche en caja; aquí el esqueleto es una red de sílice.",
-      "El esqueleto protege la célula; al morir se acumula y forma sedimentos.",
+      "El esqueleto sostiene y protege la célula; al morir se acumula y forma sedimentos silíceos.",
       "En el plancton marino, sobre todo en aguas tropicales y oceánicas."
     ]
   }
