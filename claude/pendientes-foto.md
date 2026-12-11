@@ -655,3 +655,8 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **Siguen pendientes**, con ficha y pistas: `klippe` (Estructuras; solo hay paisajes, monedas o esquemas) y `makemake` (Espacio; solo recreaciones artísticas). `asteroideos` (Fósiles) sigue pendiente: las fotos de Commons son estrellas rotas, placas de crinoideos o ejemplares de museo con etiqueta.
 - **No entran por falta de foto limpia o por carecer de fotos**: en Minerales se descartaron `quiastolita` (las miniaturas de Commons devolvían ficheros rotos) y `marcasita`/`peridotita` (ya publicadas); en Rocas, `sienita` y `pegmatita` ya están publicadas y las candidatas nuevas (`brecha` sedimentaria) solo tenían primeros planos sin espécimen entero.
 - Ninguna foto pasó a `img/dudosas/`: las descartadas eran claramente malas (placas con texto, pies, reglas, números pintados, personas en primer plano o fondos sin quitar).
+
+## 12. Lote 17, plantas, hongos y líquenes (t_c3786572, deepseek) — 2026-12-11
+- **`nitella-flexilis` sigue pendiente** (Plantas, C). Nuevo intento en iNaturalist: solo 4 observaciones con foto, y todas salen con la planta en la mano o sobre una bandeja blanca; en Commons las únicas toman llevan barras de escala con texto. Permanece en `lotes/pendientes-foto/Plantas.json` con su ficha y pistas.
+- **`lotes/pendientes-foto/Hongos.json`** estaba vacío y sigue vacío.
+- **No entran a `lotes/pendientes-foto/`** (no tenían ficha): `ramalina-delicata` y `garantiana-sp.` de Hongos y líquenes, y `drosera-rotudifolia`, `vaccinum-mytilus`, `gramínea:-bromus`, `phyllitis-scolopendrium.`, `jacinto-de`, `lingulodinium-polyedra` y `oscillatoria-limosa` de Plantas, porque son erratas de especies ya publicadas, no son plantas o no son identificables.

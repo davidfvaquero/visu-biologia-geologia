@@ -1,0 +1,34 @@
+# Muestras del lote 1601-1700
+
+## Lote 17 · Plantas, hongos y líquenes (tarjeta t_c3786572, perfil deepseek)
+
+Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **18 muestras y 36 fotos**: Plantas 14, Hongos y líquenes 4.
+
+Ninguna fila B libre quedaba en los dos grupos: en Plantas, las 85 filas B estaban ya en `deck.js` (por id o por sinónimo) o eran erratas de especies publicadas (`drosera-rotudifolia`, `vaccinum-mytilus`, `gramínea:-bromus`, `phyllitis-scolopendrium.`) o no eran plantas (`jacinto-de` es el cuarzo jacinto de Compostela; `lingulodinium-polyedra` y `oscillatoria-limosa` son microorganismos). En Hongos y líquenes, las 29 filas B estaban publicadas (`amandinea-punctata`, `ramalina-sp`) salvo `ramalina-delicata` y `garantiana-sp.` (esta es un ammonites, no un hongo). Por eso las 18 muestras entran como prioridad C, completando grupos con especies comunes de visu que faltaban en el `deck`.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| olea-europaea | planta | Plantas | C | 2 | iNaturalist: obs. 230803947 (CC0, viridian) y obs. 244036462 (CC0, madmagpie) |
+| chamaerops-humilis | planta | Plantas | C | 2 | iNaturalist: obs. 212293511 (CC0, yamiljr) y obs. 402211554 (CC0, concannonjm) |
+| nerium-oleander | planta | Plantas | C | 2 | iNaturalist: obs. 36936976 y 242848012 (CC0, giardino61 / ricofish) |
+| papaver-rhoeas | planta | Plantas | C | 2 | iNaturalist: obs. 360139007 (CC0, tadpole1tail) y obs. 278531253 (CC0, dominiquebayne) |
+| digitalis-purpurea | planta | Plantas | C | 2 | iNaturalist: obs. 123103190 y 185531249 (CC0, pobblebonk / even_kei) |
+| posidonia-oceanica | planta | Plantas | C | 2 | iNaturalist: obs. 300120419 y 80947252 (CC BY, vasileiasef / donalddavesne) |
+| typha-latifolia | planta | Plantas | C | 2 | iNaturalist: obs. 397319584 y 168416470 (CC0, jacmoy123 / gillydilly) |
+| urtica-dioica | planta | Plantas | C | 2 | iNaturalist: obs. 2931575 y 349799114 (CC0, pjd1 / steve_mcwilliam) |
+| ulex-europaeus | planta | Plantas | C | 2 | iNaturalist: obs. 358069914 y 159441639 (CC0, cuihenggang / steve_mcwilliam) |
+| cytisus-scoparius | planta | Plantas | C | 2 | iNaturalist: obs. 194891568 y 160737234 (CC0, ingolfaskevold / quillipede) |
+| castanea-sativa | planta | Plantas | C | 2 | iNaturalist: obs. 35645852 y 243572411 (CC0, steve_mcwilliam / radoslawpuchalka) |
+| pistacia-lentiscus | planta | Plantas | C | 2 | iNaturalist: obs. 104402258 y 4853534 (CC0, andrawaag / francescocecere) |
+| quercus-faginea | planta | Plantas | C | 2 | iNaturalist: obs. 82065616 y 24993509 (CC0, qgroom / peresol) |
+| opuntia-ficus-indica | planta | Plantas | C | 2 | iNaturalist: obs. 261461072 y 312842337 (CC0, stekkelpak / dune_ninja) |
+| pseudevernia-furfuracea | hongo-liquen | Hongos y líquenes | C | 2 | iNaturalist: obs. 308511650 y 68047565 (CC0, vesaoikonen / jensu) |
+| cetraria-islandica | hongo-liquen | Hongos y líquenes | C | 2 | iNaturalist: obs. 295792533 y 39291620 (CC0, vesaoikonen / reosarevok) |
+| peltigera-canina | hongo-liquen | Hongos y líquenes | C | 2 | iNaturalist: obs. 189234755 y 363431994 (CC0, mangoblatt / valentinkempf) |
+| tremella-mesenterica | hongo-liquen | Hongos y líquenes | C | 2 | iNaturalist: obs. 102005191 y 201477778 (CC0, ben_deed / westerbraenature) |
+
+- **Pendientes**: `lotes/pendientes-foto/Plantas.json` contenía solo `nitella-flexilis`; se revisaron sus fotos otra vez y todas las disponibles llevan manos, bandejas o barras de escala, así que sigue pendiente. `lotes/pendientes-foto/Hongos.json` estaba vacío.
+- **Sinónimos y duplicados comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ninguna de las 18 especies ni sus géneros estaban publicadas con otro nombre (`Salvia rosmarinus` ya cubre el romero, `Phyllitis scolopendrium` = `asplenium-scolopendrium` ya publicado, etc.). Ningún id repetido.
+- **Nombres**: todos con el nombre aceptado actual; no hay cambios taxonómicos recientes entre las 18.
+- **Fotos**: 36 imágenes de iNaturalist (CC0 y CC BY), ~700-800 px de lado mayor y ≤90 KB, con el fondo natural conservado (no se recorta el sujeto en seres vivos). Se revisaron a ojo en hojas de contacto de 12 y a tamaño final; se descartaron las tomas con manos, las duplicadas de la misma observación y las de especie dudosa. Las fotos de `castanea-sativa`, `digitalis-purpurea`, `papaver-rhoeas` y `cetraria-islandica` se guardan como `-3`/`-4` porque los nombres `-1`/`-2` ya figuran en `creditos.json` publicado (sin foto ni tarjeta asociada) y no se deben pisar. Ninguna pasó a `img/dudosas/`.
+- `python3 herramientas/validar_lote.py 1601-1700`: sin fallos en estas 18 muestras.

@@ -1511,6 +1511,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_(Pentremites_godoni),_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:F%C3%B3sil_de_erizo_de_mar_(Pentremites_godoni),_Waterloo,_Illinois,_Estados_Unidos,_2021-01-18,_DD_081-136_FS.jpg"
   },
+  "blastoides-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
+  },
   "blenda-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -2466,18 +2472,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cassiterite4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cassiterite4.jpg"
   },
-  "castanea-sativa-1": {
-    "autor": "Fischer.H",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Edelkastanie_IMG_5671.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Edelkastanie_IMG_5671.jpg"
-  },
-  "castanea-sativa-2": {
-    "autor": "Blackerking",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_frucht3.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_frucht3.jpg"
-  },
   "cecropis-daurica-2": {
     "autor": "Jean-Paul Boerekamps",
     "licencia": "CC0",
@@ -2712,17 +2706,11 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ceterach_officinarum_Zingaro_128.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ceterach_officinarum_Zingaro_128.jpg"
   },
-  "cetraria-islandica-1": {
-    "autor": "jensu",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Cetraria_islandica_105670174.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Cetraria_islandica_105670174.jpg"
-  },
-  "cetraria-islandica-2": {
-    "autor": "Doc. RNDr. Josef Reischig, CSc.",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg"
+  "chaetopterus-variopedatus-3": {
+    "autor": "katrin_simon",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/348805137",
+    "url": "https://www.inaturalist.org/observations/348805137"
   },
   "chalcides-bedriagai-1": {
     "autor": "Nanosanchez",
@@ -2735,6 +2723,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/233758712",
     "url": "https://www.inaturalist.org/observations/233758712"
+  },
+  "chamaerops-humilis-1": {
+    "autor": "yamiljr",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/212293511",
+    "url": "https://www.inaturalist.org/observations/212293511"
+  },
+  "chamaerops-humilis-2": {
+    "autor": "concannonjm",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/402211554",
+    "url": "https://www.inaturalist.org/observations/402211554"
   },
   "chamelea-gallina-1": {
     "autor": "katya",
@@ -4022,6 +4022,18 @@
     "enlace": "https://www.inaturalist.org/photos/231897821",
     "url": "https://www.inaturalist.org/photos/231897821"
   },
+  "cytisus-scoparius-1": {
+    "autor": "ingolfaskevold",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/194891568",
+    "url": "https://www.inaturalist.org/observations/194891568"
+  },
+  "cytisus-scoparius-2": {
+    "autor": "quillipede",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/160737234",
+    "url": "https://www.inaturalist.org/observations/160737234"
+  },
   "dacita-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -4177,18 +4189,6 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Didymograptus_fossil_graptolites_in_black_shale_(Ledbetter_Shale,_Ordovician;_Oreille_County,_Washington_State,_USA)_(16769139434).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Didymograptus_fossil_graptolites_in_black_shale_(Ledbetter_Shale,_Ordovician;_Oreille_County,_Washington_State,_USA)_(16769139434).jpg"
-  },
-  "digitalis-purpurea-1": {
-    "autor": "Dominicus Johannes Bergsma",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Bloemen_en_knoppen_van_Vingerhoedskruid_(Digitalis_purpurea)._Locatie,_Tuinreservaat_Jonkervallei_01.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Bloemen_en_knoppen_van_Vingerhoedskruid_(Digitalis_purpurea)._Locatie,_Tuinreservaat_Jonkervallei_01.jpg"
-  },
-  "digitalis-purpurea-2": {
-    "autor": "Robert Flogaus-Faust",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_RF.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_RF.jpg"
   },
   "diogenes-pugilator-2": {
     "autor": "Gilles San Martin",
@@ -6283,6 +6283,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Halimium_halimifolium_00.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Halimium_halimifolium_00.jpg"
   },
+  "haliotis-lamellosa-1": {
+    "autor": "Mario Garofano",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/419362126",
+    "url": "https://www.inaturalist.org/observations/419362126"
+  },
+  "haliotis-lamellosa-2": {
+    "autor": "Mathijs Zonneveld",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/400010978",
+    "url": "https://www.inaturalist.org/observations/400010978"
+  },
   "haliotis-tuberculata-1": {
     "autor": "Holger Krisp",
     "licencia": "CC BY 4.0",
@@ -7671,6 +7683,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:2021-01_Amsterdam_Island_-_lycopodium_clavatum_16.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:2021-01_Amsterdam_Island_-_lycopodium_clavatum_16.jpg"
   },
+  "lynx-pardinus-1": {
+    "autor": "Diego González Dopico",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/358364995",
+    "url": "https://www.inaturalist.org/observations/358364995"
+  },
   "lynx-pardinus-2": {
     "autor": "antoterryn",
     "licencia": "CC BY",
@@ -8855,6 +8873,18 @@
     "enlace": "https://www.inaturalist.org/photos/29183540",
     "url": "https://www.inaturalist.org/photos/29183540"
   },
+  "nerium-oleander-1": {
+    "autor": "giardino61",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/36936976",
+    "url": "https://www.inaturalist.org/observations/36936976"
+  },
+  "nerium-oleander-2": {
+    "autor": "ricofish",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/242848012",
+    "url": "https://www.inaturalist.org/observations/242848012"
+  },
   "neurona": {
     "autor": "Mikael Häggström",
     "licencia": "CC0",
@@ -9017,6 +9047,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dolerite_ventifact_(Antarctica)_1.jpg"
   },
+  "olea-europaea-1": {
+    "autor": "viridian",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/230803947",
+    "url": "https://www.inaturalist.org/observations/230803947"
+  },
+  "olea-europaea-2": {
+    "autor": "madmagpie",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/244036462",
+    "url": "https://www.inaturalist.org/observations/244036462"
+  },
   "oligodendrocito-1": {
     "autor": "Jensflorian",
     "licencia": "CC BY-SA 4.0",
@@ -9124,6 +9166,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Ophrys_bombyliflora_Crete_2024.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ophrys_bombyliflora_Crete_2024.jpg"
+  },
+  "opuntia-ficus-indica-1": {
+    "autor": "stekkelpak",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/261461072",
+    "url": "https://www.inaturalist.org/observations/261461072"
+  },
+  "opuntia-ficus-indica-2": {
+    "autor": "dune_ninja",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/312842337",
+    "url": "https://www.inaturalist.org/observations/312842337"
   },
   "orcinus-orca-1": {
     "autor": "stevestevens",
@@ -9419,18 +9473,6 @@
     "enlace": "https://www.inaturalist.org/observations/83584842",
     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137293692/large.jpg"
   },
-  "papaver-rhoeas-1": {
-    "autor": "Robert Flogaus-Faust",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg"
-  },
-  "papaver-rhoeas-2": {
-    "autor": "George Chernilevsky",
-    "licencia": "CC BY 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_2026_G1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_2026_G1.jpg"
-  },
   "papilio-machaon": {
     "autor": "Fyodor Pudovikov",
     "licencia": "CC BY",
@@ -9670,6 +9712,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/772044079",
     "url": "https://www.inaturalist.org/photos/772044079"
+  },
+  "peltigera-canina-1": {
+    "autor": "mangoblatt",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/189234755",
+    "url": "https://www.inaturalist.org/observations/189234755"
+  },
+  "peltigera-canina-2": {
+    "autor": "valentinkempf",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/363431994",
+    "url": "https://www.inaturalist.org/observations/363431994"
   },
   "pelvetia-canaliculata-1": {
     "autor": "User:Stemonitis",
@@ -10157,6 +10211,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pyrrhotite_crystal_(Dalnegorsk,_Russia)_3_(18263429053).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pyrrhotite_crystal_(Dalnegorsk,_Russia)_3_(18263429053).jpg"
   },
+  "pistacia-lentiscus-1": {
+    "autor": "andrawaag",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/104402258",
+    "url": "https://www.inaturalist.org/observations/104402258"
+  },
+  "pistacia-lentiscus-2": {
+    "autor": "francescocecere",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/4853534",
+    "url": "https://www.inaturalist.org/observations/4853534"
+  },
   "pizarra": {
     "autor": "Rubén (laboratorio)",
     "licencia": "Foto propia del proyecto",
@@ -10561,6 +10627,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Purple_Laver_(Porphyra_umbilicalis)_-_Oslo,_Norway_2020-08-12_(01).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Purple_Laver_(Porphyra_umbilicalis)_-_Oslo,_Norway_2020-08-12_(01).jpg"
   },
+  "posidonia-oceanica-1": {
+    "autor": "vasileiasef",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/300120419",
+    "url": "https://www.inaturalist.org/observations/300120419"
+  },
+  "posidonia-oceanica-2": {
+    "autor": "donalddavesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/80947252",
+    "url": "https://www.inaturalist.org/observations/80947252"
+  },
   "posta-de-aplysia-1": {
     "autor": "Nick Longrich",
     "licencia": "CC BY-SA 4.0",
@@ -10747,6 +10825,18 @@
     "enlace": "https://www.inaturalist.org/observations/233758687",
     "url": "https://www.inaturalist.org/observations/233758687"
   },
+  "pseudevernia-furfuracea-1": {
+    "autor": "vesaoikonen",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/308511650",
+    "url": "https://www.inaturalist.org/observations/308511650"
+  },
+  "pseudevernia-furfuracea-2": {
+    "autor": "jensu",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/68047565",
+    "url": "https://www.inaturalist.org/observations/68047565"
+  },
   "pseudophilotes-panoptes-1": {
     "autor": "Jason Berger",
     "licencia": "CC BY",
@@ -10914,6 +11004,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/418930128",
     "url": "https://www.inaturalist.org/observations/418930128"
+  },
+  "quercus-faginea-1": {
+    "autor": "qgroom",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/82065616",
+    "url": "https://www.inaturalist.org/observations/82065616"
+  },
+  "quercus-faginea-2": {
+    "autor": "peresol",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/24993509",
+    "url": "https://www.inaturalist.org/observations/24993509"
   },
   "quercus-ilex-1": {
     "autor": "Meneerke bloem",
@@ -12837,6 +12939,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Travertine_hot_spring_deposit.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Travertine_hot_spring_deposit.jpg"
   },
+  "tremella-mesenterica-1": {
+    "autor": "ben_deed",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/102005191",
+    "url": "https://www.inaturalist.org/observations/102005191"
+  },
+  "tremella-mesenterica-2": {
+    "autor": "westerbraenature",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/201477778",
+    "url": "https://www.inaturalist.org/observations/201477778"
+  },
   "triceratops-sp-1": {
     "autor": "CryolophosaurusEllioti",
     "licencia": "CC BY 4.0",
@@ -13005,6 +13119,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Turritella_communis.001_-_MPM_San_Cibrao.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Turritella_communis.001_-_MPM_San_Cibrao.jpg"
   },
+  "typha-latifolia-1": {
+    "autor": "jacmoy123",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/397319584",
+    "url": "https://www.inaturalist.org/observations/397319584"
+  },
+  "typha-latifolia-2": {
+    "autor": "gillydilly",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/168416470",
+    "url": "https://www.inaturalist.org/observations/168416470"
+  },
   "tyto-alba-1": {
     "autor": "Nuno Fialho",
     "licencia": "CC BY",
@@ -13016,6 +13142,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/282020906",
     "url": "https://www.inaturalist.org/observations/282020906"
+  },
+  "ulex-europaeus-1": {
+    "autor": "cuihenggang",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/358069914",
+    "url": "https://www.inaturalist.org/observations/358069914"
+  },
+  "ulex-europaeus-2": {
+    "autor": "steve_mcwilliam",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/159441639",
+    "url": "https://www.inaturalist.org/observations/159441639"
   },
   "ulva-intestinalis-1": {
     "autor": "Анна Митрошенкова",
@@ -13082,6 +13220,18 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png",
     "url": "https://commons.wikimedia.org/wiki/File:Uranus_Voyager2_color_calibrated.png"
+  },
+  "urtica-dioica-1": {
+    "autor": "pjd1",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/2931575",
+    "url": "https://www.inaturalist.org/observations/2931575"
+  },
+  "urtica-dioica-2": {
+    "autor": "steve_mcwilliam",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/349799114",
+    "url": "https://www.inaturalist.org/observations/349799114"
   },
   "usnea-florida-1": {
     "autor": "Patricia W. Lloyd",
@@ -13575,34 +13725,100 @@
     "enlace": "https://www.inaturalist.org/photos/44914319",
     "url": "https://www.inaturalist.org/photos/44914319"
   },
-  "blastoides-2": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
+  "castanea-sativa-3": {
+    "autor": "steve_mcwilliam",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/35645852",
+    "url": "https://www.inaturalist.org/observations/35645852"
   },
-  "chaetopterus-variopedatus-3": {
-    "autor": "katrin_simon",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/348805137",
-    "url": "https://www.inaturalist.org/observations/348805137"
+  "castanea-sativa-4": {
+    "autor": "radoslawpuchalka",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/243572411",
+    "url": "https://www.inaturalist.org/observations/243572411"
   },
-  "haliotis-lamellosa-1": {
-    "autor": "Mario Garofano",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/419362126",
-    "url": "https://www.inaturalist.org/observations/419362126"
+  "digitalis-purpurea-3": {
+    "autor": "pobblebonk",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/123103190",
+    "url": "https://www.inaturalist.org/observations/123103190"
   },
-  "haliotis-lamellosa-2": {
-    "autor": "Mathijs Zonneveld",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/400010978",
-    "url": "https://www.inaturalist.org/observations/400010978"
+  "digitalis-purpurea-4": {
+    "autor": "even_kei",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/185531249",
+    "url": "https://www.inaturalist.org/observations/185531249"
   },
-  "lynx-pardinus-1": {
-    "autor": "Diego González Dopico",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/358364995",
-    "url": "https://www.inaturalist.org/observations/358364995"
+  "papaver-rhoeas-3": {
+    "autor": "tadpole1tail",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/360139007",
+    "url": "https://www.inaturalist.org/observations/360139007"
+  },
+  "papaver-rhoeas-4": {
+    "autor": "dominiquebayne",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/278531253",
+    "url": "https://www.inaturalist.org/observations/278531253"
+  },
+  "cetraria-islandica-3": {
+    "autor": "vesaoikonen",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/295792533",
+    "url": "https://www.inaturalist.org/observations/295792533"
+  },
+  "cetraria-islandica-4": {
+    "autor": "reosarevok",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/39291620",
+    "url": "https://www.inaturalist.org/observations/39291620"
+  },
+  "castanea-sativa-1": {
+    "autor": "Fischer.H",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Edelkastanie_IMG_5671.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edelkastanie_IMG_5671.jpg"
+  },
+  "castanea-sativa-2": {
+    "autor": "Blackerking",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_frucht3.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_frucht3.jpg"
+  },
+  "cetraria-islandica-1": {
+    "autor": "jensu",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cetraria_islandica_105670174.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cetraria_islandica_105670174.jpg"
+  },
+  "cetraria-islandica-2": {
+    "autor": "Doc. RNDr. Josef Reischig, CSc.",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg"
+  },
+  "digitalis-purpurea-1": {
+    "autor": "Dominicus Johannes Bergsma",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Bloemen_en_knoppen_van_Vingerhoedskruid_(Digitalis_purpurea)._Locatie,_Tuinreservaat_Jonkervallei_01.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bloemen_en_knoppen_van_Vingerhoedskruid_(Digitalis_purpurea)._Locatie,_Tuinreservaat_Jonkervallei_01.jpg"
+  },
+  "digitalis-purpurea-2": {
+    "autor": "Robert Flogaus-Faust",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_RF.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_RF.jpg"
+  },
+  "papaver-rhoeas-1": {
+    "autor": "Robert Flogaus-Faust",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_RF.jpg"
+  },
+  "papaver-rhoeas-2": {
+    "autor": "George Chernilevsky",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_2026_G1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_2026_G1.jpg"
   }
 }

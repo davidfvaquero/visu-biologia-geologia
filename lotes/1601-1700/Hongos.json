@@ -1,0 +1,121 @@
+[
+  {
+    "id": "pseudevernia-furfuracea",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/pseudevernia-furfuracea-1.webp",
+      "img/pseudevernia-furfuracea-2.webp"
+    ],
+    "nombre": "Pseudevernia furfuracea",
+    "alternativas": [
+      "Musgo de árbol",
+      "Parmelia de los pinos"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Parmeliaceae",
+    "cientifico": "Pseudevernia furfuracea",
+    "pistas": [
+      "Gris-verdoso en matas colgantes sobre ramas, cubierto de pequeñas verrugas cilíndricas.",
+      "Vive en bosques húmedos de montaña; delata aire poco contaminado y se usa en perfumería."
+    ],
+    "info": [
+      "Liquen (hongo ascomicete + alga verde), familia Parmeliaceae.",
+      "Talo foliáceo en matas, gris-verdoso, con isidios cilíndricos; cara inferior negra en el centro y clara en los bordes.",
+      "Cortezas de coníferas y planifolios en montañas húmedas; Pirineos, Cordillera Cantábrica y sistemas del este.",
+      "Simbiosis: el hongo aporta estructura y agua y el alga fabrica alimento; crece muy despacio.",
+      "Otra especie parecida tiene el talo blando y verdoso por las dos caras; esta muestra isidios duros.",
+      "Bioindicador de aire limpio; se recolecta como fijador de perfumes."
+    ]
+  },
+  {
+    "id": "cetraria-islandica",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/cetraria-islandica-3.webp",
+      "img/cetraria-islandica-4.webp"
+    ],
+    "nombre": "Cetraria islandica",
+    "alternativas": [
+      "Musgo de Islandia",
+      "Liquen de Islandia"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Parmeliaceae",
+    "cientifico": "Cetraria islandica",
+    "pistas": [
+      "Mata pardo-oliva de lóbulos acintados y erguidos que cubre suelos ácidos de brezal y de alta montaña.",
+      "Sus lóbulos se retuercen en seco y se ablandan con la lluvia; se ha usado contra la tos."
+    ],
+    "info": [
+      "Liquen (hongo ascomicete + alga verde), familia Parmeliaceae.",
+      "Talo fruticuloso de lóbulos acintados, pardo-oliva, con cilios en los bordes y apotecios pardos.",
+      "Suelos ácidos, brezales y pastos de montaña del norte; también en turberas.",
+      "Simbiosis liquénica; tolera el frío y la sequía y revive con la humedad.",
+      "Los musgos que forman manchas parecidas son verdes y con hojas; aquí los lóbulos son acintados y rígidos.",
+      "Comestible pero amargo; se ha usado en cocina de subsistencia y como remedio para la tos."
+    ]
+  },
+  {
+    "id": "peltigera-canina",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/peltigera-canina-1.webp",
+      "img/peltigera-canina-2.webp"
+    ],
+    "nombre": "Peltigera canina",
+    "alternativas": [
+      "Peltigera de perro"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Peltigeraceae",
+    "cientifico": "Peltigera canina",
+    "pistas": [
+      "Foliáceo de lóbulos anchos y pardo-grisáceos que crece sobre musgo en suelos húmedos.",
+      "Levanta unas estructuras pardas en forma de silla de montar; su nombre alude a una vieja creencia sobre la rabia."
+    ],
+    "info": [
+      "Liquen (hongo ascomicete + cianobacteria), familia Peltigeraceae.",
+      "Talo foliáceo de lóbulos anchos, gris-pardusco; cara inferior con venas y rizinas; apotecios pardos en silla de montar.",
+      "Suelos, taludes y praderas musgosas húmedas; zonas templadas y de montaña.",
+      "La cianobacteria fija nitrógeno atmosférico; el conjunto crece pegado al sustrato.",
+      "Otras especies del género son muy parecidas; la cara inferior con venas bien marcadas ayuda a separarlas.",
+      "Bioindicador de bosques maduros; el nombre viene de la creencia de que curaba la rabia."
+    ]
+  },
+  {
+    "id": "tremella-mesenterica",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/tremella-mesenterica-1.webp",
+      "img/tremella-mesenterica-2.webp"
+    ],
+    "nombre": "Tremella mesenterica",
+    "alternativas": [
+      "Hongo de yema",
+      "Tremella amarilla"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Tremellaceae",
+    "cientifico": "Tremella mesenterica",
+    "pistas": [
+      "Masa anaranjada de aspecto blando, con lóbulos como sesos, sobre ramas muertas en días húmedos.",
+      "No es el que pudre la madera: vive encima de otro que sí la descompone. Solo sale en días húmedos."
+    ],
+    "info": [
+      "Hongo basidiomicete (Tremellomycetes), no un liquen.",
+      "Cuerpo fructífero blando y lobulado, amarillo-anaranjado; se hincha con la lluvia y se seca hasta casi desaparecer.",
+      "Ramas muertas de planifolios, sobre todo en invierno y en bosques húmedos.",
+      "Parásito de hongos corticioides que degradan la madera; se alimenta de ellos.",
+      "Otras masas parecidas son pardas o transparentes; las amarillas del género Dacrymyces son más pequeñas y en forma de gota.",
+      "No es tóxica pero carece de valor culinario; señala humedad y madera en descomposición."
+    ]
+  }
+]

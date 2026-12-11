@@ -1,0 +1,428 @@
+[
+  {
+    "id": "olea-europaea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/olea-europaea-1.webp",
+      "img/olea-europaea-2.webp"
+    ],
+    "nombre": "Olea europaea",
+    "alternativas": [
+      "Olivo",
+      "Acebuche",
+      "Olivo común"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Oleaceae",
+    "cientifico": "Olea europaea",
+    "pistas": [
+      "Árbol longevo de tronco retorcido y copa de hojas grisáceas; aguanta bien la sequía y el calor.",
+      "Sus frutos ovalados pasan de verde a negro y de ellos se extrae un aceite muy apreciado."
+    ],
+    "info": [
+      "Oleáceas (Oleaceae); es el árbol mediterráneo por excelencia.",
+      "Hojas opuestas, lanceoladas y coriáceas, verdes por el haz y plateadas por el envés; flores blancas pequeñas; fruto en drupa.",
+      "Clima mediterráneo, suelos secos y calcáreos; cultivado en toda la Península y Baleares y asilvestrado en matorrales.",
+      "Perennifolio y muy longevo (hay ejemplares milenarios); polinización por el viento y floración en primavera.",
+      "El acebuche es su forma silvestre: más arbustivo, con ramas espinosas y frutos pequeños.",
+      "Da aceite y aceitunas de mesa; el olivar es uno de los paisajes más extendidos de España."
+    ]
+  },
+  {
+    "id": "chamaerops-humilis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/chamaerops-humilis-1.webp",
+      "img/chamaerops-humilis-2.webp"
+    ],
+    "nombre": "Chamaerops humilis",
+    "alternativas": [
+      "Palmito",
+      "Palma enana"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Arecaceae",
+    "cientifico": "Chamaerops humilis",
+    "pistas": [
+      "Mata de hojas en abanico con pecíolos armados de espinas, en matorrales secos y rocosos.",
+      "La única de su familia autóctona en Europa; sus frutos redondos pasan de verdes a color canela."
+    ],
+    "info": [
+      "Arecáceas (Arecaceae); la única palmera autóctona de Europa.",
+      "Hojas palmadas en abanico con pecíolos espinosos; tallos cortos que forman matas densas; flores amarillas y frutos anaranjados.",
+      "Matorrales secos, roquedos y arenales del Mediterráneo occidental; litoral levantino, Andalucía y Baleares.",
+      "Dioica (pies macho y hembra separados); resistente a la sequía y al fuego; florece en primavera.",
+      "Las palmeras ornamentales introducidas tienen hojas pinnadas y tronco alto; esta nunca levanta tronco y se ramifica desde la base.",
+      "Ornamental y productora de fibra; sus frutos apenas se comen."
+    ]
+  },
+  {
+    "id": "nerium-oleander",
+    "tipo": "planta",
+    "imagenes": [
+      "img/nerium-oleander-1.webp",
+      "img/nerium-oleander-2.webp"
+    ],
+    "nombre": "Nerium oleander",
+    "alternativas": [
+      "Adelfa",
+      "Laurel de flor"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Apocynaceae",
+    "cientifico": "Nerium oleander",
+    "pistas": [
+      "Arbusto de hojas estrechas y correosas con ramilletes rosas o blancos, en ramblas y cunetas.",
+      "Toda la planta es venenosa; sus hojas se agrupan de tres en tres alrededor del tallo."
+    ],
+    "info": [
+      "Apocináceas (Apocynaceae), familia de plantas muy tóxicas.",
+      "Hojas lanceoladas y coriáceas en verticilos de tres; flores rosas o blancas de cinco pétalos; fruto en cápsula alargada con semillas plumosas.",
+      "Ramblas, barrancos y cursos de agua estacionales del Mediterráneo; cultivada y asilvestrada en casi toda España.",
+      "Perennifolia, resistente a la sequía y al calor; contiene glucósidos cardíacos que la hacen muy tóxica.",
+      "Sus hojas recuerdan a las del laurel, pero son más estrechas y las flores son llamativas y rosadas.",
+      "Muy usada en jardinería y medianas de carretera; también medicinal, siempre bajo control."
+    ]
+  },
+  {
+    "id": "papaver-rhoeas",
+    "tipo": "planta",
+    "imagenes": [
+      "img/papaver-rhoeas-3.webp",
+      "img/papaver-rhoeas-4.webp"
+    ],
+    "nombre": "Papaver rhoeas",
+    "alternativas": [
+      "Amapola",
+      "Amapola silvestre",
+      "Ababol"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Papaveraceae",
+    "cientifico": "Papaver rhoeas",
+    "pistas": [
+      "Hierba anual de flores rojas con cuatro pétalos y el centro negro; invade cultivos, cunetas y escombreras.",
+      "Su fruto es una cápsula que se abre por agujeros al agitarse; una sola planta suelta miles de semillas."
+    ],
+    "info": [
+      "Papaveráceas (Papaveraceae).",
+      "Hojas pinnadas y lobuladas, pelosas; flores rojas de cuatro pétalos con mancha negra en la base; fruto en cápsula.",
+      "Cultivos, barbechos, cunetas y terrenos removidos; común en toda Europa y en toda la Península.",
+      "Anual; florece de primavera a verano y sus semillas pueden quedar dormidas muchos años en el suelo.",
+      "La adormidera cultivada tiene hojas glaucas, flores mayores y una cápsula enorme; esta es más pequeña y silvestre.",
+      "Maleza clásica de los cereales; también ornamental y símbolo de recuerdo en varios países."
+    ]
+  },
+  {
+    "id": "digitalis-purpurea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/digitalis-purpurea-3.webp",
+      "img/digitalis-purpurea-4.webp"
+    ],
+    "nombre": "Digitalis purpurea",
+    "alternativas": [
+      "Dedalera",
+      "Guante de Nuestra Señora"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Plantaginaceae",
+    "cientifico": "Digitalis purpurea",
+    "pistas": [
+      "Planta bienal de tallo alto con flores tubulares colgantes en racimo, en claros y taludes húmedos.",
+      "Sus hojas forman una roseta basal y son muy tóxicas; de ella se obtiene un fármaco para el corazón."
+    ],
+    "info": [
+      "Plantagináceas (Plantaginaceae), antes incluidas entre las escrofulariáceas.",
+      "Hojas grandes en roseta, ovales y pelosas; flores púrpuras acampanadas con manchas en la garganta; fruto en cápsula.",
+      "Suelos ácidos y húmedos, claros de bosque y taludes; oeste y norte de la Península, sobre todo Galicia y la Cordillera Cantábrica.",
+      "Bienal: el primer año forma la roseta y el segundo el tallo floral; la polinizan los abejorros.",
+      "Otras especies del género tienen flores amarillas o más pequeñas; esta es la de flores púrpuras en racimo largo.",
+      "Fuente de digitoxina y digoxina, medicamentos para la insuficiencia cardíaca; es venenosa."
+    ]
+  },
+  {
+    "id": "posidonia-oceanica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/posidonia-oceanica-1.webp",
+      "img/posidonia-oceanica-2.webp"
+    ],
+    "nombre": "Posidonia oceanica",
+    "alternativas": [
+      "Alga de Neptuno",
+      "Posidonia"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Posidoniaceae",
+    "cientifico": "Posidonia oceanica",
+    "pistas": [
+      "Planta marina sumergida con hojas largas y acintadas que forma extensas praderas en fondos someros.",
+      "Endémica del Mediterráneo; sus restos secos forman montones en la playa y frenan la erosión."
+    ],
+    "info": [
+      "Posidoniáceas (Posidoniaceae); es una planta con flores, no un alga.",
+      "Hojas acintadas de hasta un metro, agrupadas en haces sobre rizomas; flores e infrutescencias poco visibles.",
+      "Fondos arenosos y rocosos hasta unos 40 m en el Mediterráneo; praderas extensas en Baleares, Levante y Almería.",
+      "Endémica del Mediterráneo; crece muy despacio y forma manchas de miles de años; oxigena el agua y refugia fauna.",
+      "Las algas no tienen raíces ni flores; otras fanerógamas marinas, como Cymodocea, tienen hojas más cortas y estrechas.",
+      "Especie protegida: sus praderas frenan la erosión de las playas y sostienen la pesca; sus arribazones forman banquetas."
+    ]
+  },
+  {
+    "id": "typha-latifolia",
+    "tipo": "planta",
+    "imagenes": [
+      "img/typha-latifolia-1.webp",
+      "img/typha-latifolia-2.webp"
+    ],
+    "nombre": "Typha latifolia",
+    "alternativas": [
+      "Espadaña",
+      "Anea",
+      "Enea"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Typhaceae",
+    "cientifico": "Typha latifolia",
+    "pistas": [
+      "Planta de lagunas y acequias con hojas acintadas y una espiga parda cilíndrica en lo alto.",
+      "Su inflorescencia parece un cigarro; las hojas se han usado para hacer cestos y asientos."
+    ],
+    "info": [
+      "Tifáceas (Typhaceae); planta acuática emergente.",
+      "Hojas largas, planas y erectas; inflorescencia en espiga cilíndrica parda, con la parte masculina arriba y la femenina debajo.",
+      "Aguas dulces someras, charcas, cunetas inundadas y bordes de ríos; común en toda Europa y en España.",
+      "Perenne y rizomatosa; polinización por el viento; los frutos se dispersan con el agua y el viento.",
+      "La especie de hojas estrechas muestra una separación visible entre las dos partes de la espiga.",
+      "Se usa en cestería y como filtro verde en balsas; también es ornamental."
+    ]
+  },
+  {
+    "id": "urtica-dioica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/urtica-dioica-1.webp",
+      "img/urtica-dioica-2.webp"
+    ],
+    "nombre": "Urtica dioica",
+    "alternativas": [
+      "Ortiga",
+      "Ortiga mayor"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Urticaceae",
+    "cientifico": "Urtica dioica",
+    "pistas": [
+      "Hierba de hojas opuestas, acorazonadas y aserradas, con pelos que irritan la piel al tocarla.",
+      "Crece en suelos ricos en nitrógeno, junto a corrales, escombreras y setos; sus flores son verdosas."
+    ],
+    "info": [
+      "Urticáceas (Urticaceae).",
+      "Hojas opuestas, acorazonadas y dentadas; flores verdes en racimos colgantes; fruto en aquenio.",
+      "Suelos nitrogenados: corrales, escombreras, orlas de bosque y orillas; cosmopolita y presente en toda España.",
+      "Perenne y rizomatosa; dioica; los pelos urticantes contienen histamina y ácido fórmico.",
+      "Otras plantas de hoja parecida (lamiáceas) no pican; los pelos urticantes son la clave.",
+      "Se usa como abono verde, en sopas e infusiones y para fabricar fibra; también es medicinal."
+    ]
+  },
+  {
+    "id": "ulex-europaeus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ulex-europaeus-1.webp",
+      "img/ulex-europaeus-2.webp"
+    ],
+    "nombre": "Ulex europaeus",
+    "alternativas": [
+      "Tojo",
+      "Árgoma",
+      "Retama espinosa"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Ulex europaeus",
+    "pistas": [
+      "Arbusto denso y pinchudo, sin hojas, con ramas convertidas en pinchos y abundantes flores amarillas.",
+      "Típico de brezales atlánticos; fija nitrógeno y arde con facilidad, por lo que se desbroza en verano."
+    ],
+    "info": [
+      "Leguminosas (Fabaceae).",
+      "Arbusto erecto de hasta 2 m; pinchos verdes y rígidos en lugar de hojas; flores amarillas papilionáceas; legumbre peluda.",
+      "Brezales, matorrales y bordes de bosque sobre suelos ácidos; noroeste de la Península (Galicia, Asturias, Cantabria, País Vasco).",
+      "Perenne; fija nitrógeno gracias a nódulos en las raíces; florece casi todo el año, con máximo en primavera.",
+      "Las retamas no tienen pinchos y sus ramas son verdes y angulosas; aquí todo son pinchos.",
+      "Se usó para setos, cama del ganado y combustible; en otros continentes se comporta como invasora."
+    ]
+  },
+  {
+    "id": "cytisus-scoparius",
+    "tipo": "planta",
+    "imagenes": [
+      "img/cytisus-scoparius-1.webp",
+      "img/cytisus-scoparius-2.webp"
+    ],
+    "nombre": "Cytisus scoparius",
+    "alternativas": [
+      "Retama negra",
+      "Escoba",
+      "Escobón"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Cytisus scoparius",
+    "pistas": [
+      "Arbusto de ramas verdes y angulosas, con flores amarillas en forma de mariposa y legumbres peludas.",
+      "Coloniza claros y taludes despejados; se ha usado para barrer y para sujetar taludes."
+    ],
+    "info": [
+      "Leguminosas (Fabaceae).",
+      "Ramas verdes, angulosas y sin pinchos; hojas pequeñas trifoliadas; flores amarillas papilionáceas; fruto en legumbre.",
+      "Matorrales, claros y bordes de bosque atlánticos; oeste y norte de la Península.",
+      "Perenne; fija nitrógeno; florece en primavera y sus semillas se dispersan de forma explosiva.",
+      "Los tojos tienen pinchos; las genistas, flores más pequeñas y ramas menos angulosas.",
+      "Sus ramas servían para hacer escobas; fuera de Europa se ha vuelto invasora."
+    ]
+  },
+  {
+    "id": "castanea-sativa",
+    "tipo": "planta",
+    "imagenes": [
+      "img/castanea-sativa-3.webp",
+      "img/castanea-sativa-4.webp"
+    ],
+    "nombre": "Castanea sativa",
+    "alternativas": [
+      "Castaño común",
+      "Castañal"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Castanea sativa",
+    "pistas": [
+      "Árbol de hojas grandes y aserradas y frutos envueltos en una cúpula de pinchos que se abre en otoño.",
+      "En primavera cubre sus ramas de amentos amarillos; su madera y su fruto han sido clave en las sierras del norte."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae), la familia de las encinas y los robles.",
+      "Hojas caducas, oblongas y muy aserradas; amentos amarillos; fruto en cúpula espinosa con una a tres semillas.",
+      "Suelos ácidos y húmedos de montaña; sierras del norte y oeste peninsular, Gredos y sierras andaluzas.",
+      "Caducifolio y longevo; florece en junio y julio; polinizado por el viento y por insectos.",
+      "Sus hojas recuerdan a las de un roble, pero son mayores y con dientes muy marcados; la cúpula espinosa es inconfundible.",
+      "Da madera y fruto; la tinta y el chancro han diezmado muchos de sus bosques."
+    ]
+  },
+  {
+    "id": "pistacia-lentiscus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pistacia-lentiscus-1.webp",
+      "img/pistacia-lentiscus-2.webp"
+    ],
+    "nombre": "Pistacia lentiscus",
+    "alternativas": [
+      "Lentisco",
+      "Matapiojos"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Anacardiaceae",
+    "cientifico": "Pistacia lentiscus",
+    "pistas": [
+      "Arbusto siempreverde de olor resinoso, con hojas compuestas y bayas que pasan de rojas a negras.",
+      "Forma la maquia baja del litoral mediterráneo; de su resina se hacían barnices y gomas de mascar."
+    ],
+    "info": [
+      "Anacardiáceas (Anacardiaceae).",
+      "Hojas paripinnadas, coriáceas y brillantes; flores pequeñas rojizas; drupa redonda roja que acaba negra.",
+      "Maquia y matorral mediterráneo, sobre todo en el litoral y el interior cálido; Baleares, Levante y Andalucía.",
+      "Dioico y perennifolio; muy resistente al calor y a la sequía; florece en primavera.",
+      "El terebinto es caducifolio y con hojas mayores; este mantiene las hojas todo el año.",
+      "Su resina (almáciga) se usó en barnices y como goma de mascar; protege el suelo de la erosión."
+    ]
+  },
+  {
+    "id": "quercus-faginea",
+    "tipo": "planta",
+    "imagenes": [
+      "img/quercus-faginea-1.webp",
+      "img/quercus-faginea-2.webp"
+    ],
+    "nombre": "Quercus faginea",
+    "alternativas": [
+      "Quejigo",
+      "Roble quejigo"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fagaceae",
+    "cientifico": "Quercus faginea",
+    "pistas": [
+      "Árbol de hoja lobulada y correosa que conserva parte del follaje seco hasta bien entrada la primavera.",
+      "Sus bellotas maduran en otoño y alimentan al ganado; forma bosques en tierras calizas del interior."
+    ],
+    "info": [
+      "Fagáceas (Fagaceae).",
+      "Hojas lobuladas, coriáceas y dentadas; bellotas con cúpula de escamas.",
+      "Suelos calizos y clima continental; casi toda la Península salvo el noroeste más húmedo.",
+      "Semicaducifolio: mantiene hojas secas en invierno y las cambia en primavera; bellotas anuales.",
+      "El rebollo tiene hojas más lobuladas y sin dientes rígidos; la encina es perennifolia y de hoja más dura.",
+      "Da leña y carbón; sus bosques albergan gran biodiversidad."
+    ]
+  },
+  {
+    "id": "opuntia-ficus-indica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/opuntia-ficus-indica-1.webp",
+      "img/opuntia-ficus-indica-2.webp"
+    ],
+    "nombre": "Opuntia ficus-indica",
+    "alternativas": [
+      "Chumbera",
+      "Higo chumbo",
+      "Chumbo"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Cactaceae",
+    "cientifico": "Opuntia ficus-indica",
+    "pistas": [
+      "Cacto de tallos aplanados en forma de pala, cubiertos de areolas con espinas, con flores amarillas.",
+      "Sus frutos anaranjados son comestibles; se asilvestra en terrenos secos del litoral y de las islas."
+    ],
+    "info": [
+      "Cactáceas (Cactaceae); originaria de México.",
+      "Cladodios aplanados y carnosos con areolas espinosas; flores amarillas solitarias; fruto carnoso anaranjado.",
+      "Terrenos secos y pedregosos del litoral mediterráneo y de Canarias; cultivada y asilvestrada.",
+      "Suculenta con metabolismo CAM: abre los estomas de noche para ahorrar agua.",
+      "Otras especies del género tienen muchas más espinas y flores mayores; esta es la de palas anchas y frutos comestibles.",
+      "Sus frutos se comen; el cultivo de la cochinilla sobre ella dio un tinte muy cotizado."
+    ]
+  }
+]
