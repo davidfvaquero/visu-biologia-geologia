@@ -81,3 +81,25 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **15 pla
 - **Sinónimos comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ninguno de los 19 ids ni de sus nombres estaba publicado (`Sorbus aria` = `Aria edulis`, ya en el deck, por eso no se usa). Nombres con la grafía aceptada actual.
 - **Fotos**: 52 webp de ~800 px y ≤86 KB, fondo natural conservado (seres vivos), revisadas en hojas de contactos de 6 y después a tamaño final. Descartadas por manos, fondos negros o de estudio, ejemplares diminutos, dibujos o tomas casi iguales: `eucalyptus-globulus` (todas eran corteza o hojas sobre fondo negro), `foeniculum-vulgare` (las primeras candidatas solo tenían hojas; se sustituyeron por umbelas, mata y roseta), `asphodelus-aestivus` (4 de 10), `dipsacus-fullonum` (6), `buxus-sempervirens` (2), `spartium-junceum` (5), `ficus-carica` (4), `tortula-muralis` (4), `fucus-serratus` (5), `tricholoma-terreum` (3), `marasmius-oreades` (4), `cladonia-pyxidata` (7, casi todas mostraban otro liquen foliáceo). Ninguna pasó a `img/dudosas/`: las descartadas eran claramente malas.
 - `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto» en las 19 muestras.
+
+
+## Lote 18 · Histología y microorganismos (t_2d0abf17, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Histología 5, Microorganismos 3 (~8). Se entregan **5 de histología y 3 de microorganismos** (8 muestras, 10 fotos) en `lotes/1701-1800/Histologia.json` y `lotes/1701-1800/Microorganismos.json`. Todas de prioridad C: las filas B y C de la lista para estos dos grupos ya están publicadas (con su id o sinónimo) o no tienen micrografía limpia.
+
+| id | Grupo | Fotos | Origen de las fotos |
+| --- | --- | --- | --- |
+| estomago | Histología | 2 | Commons: CoRus13 (CC BY-SA 4.0) y Nephron (CC BY-SA 3.0) |
+| piel | Histología | 1 | Commons: Mikael Häggström (CC0) |
+| traquea | Histología | 2 | Commons: Magscope (CC BY-SA 4.0), detalle y conjunto |
+| glandula-submaxilar | Histología | 1 | Commons: Wbensmith (CC BY 3.0) |
+| intestino-grueso | Histología | 1 | Commons: Ed Uthman (CC BY-SA 2.0) |
+| amoeba-proteus | Microorganismos | 2 | Commons: Cymothoa exigua (CC BY-SA 3.0) y SmallRex (CC BY-SA 4.0) |
+| diatomea | Microorganismos | 2 | Commons: Djpmapfer (CC BY-SA 4.0) y Kristian Peters (CC BY-SA 3.0) |
+| radiolaria | Microorganismos | 1 | Commons: Frank Fox (CC BY-SA 3.0 de) |
+
+- **Pendientes de estos grupos**: `desmosomas` (Histología, B, Cantabria) sigue en `lotes/pendientes-foto/Histologia.json`, octavo lote. Las dos TEM de Commons siguen midiendo 640×480 (mínimo 700 px) y el resto son esquemas rotulados. `boton-gustativo` (Histología, B, Galicia) también sigue pendiente: las micrografías de botones gustativos de perro (John Alan Elson) llevan la marca de agua «Dog taste buds · 3dham.com» incrustada y las demás son dibujos, macro de lengua o cortes con viñeta.
+- **Lista agotada en ambos grupos**: las filas B de Histología libres son ultraestructura o moléculas (`anclaxe-ou`, `aparato-de`, `atp-sintetasa`, `atpasa.-atp`, `axonema`, `espliciosoma.-maduración`, `inmunoglobulina-m`, `polirribosoma`, `ribozima`, `crispr-cas9.`, `tirosina`, `test-indol`) sin micrografía limpia; el resto son duplicados de fichas ya publicadas (`sección-tubo`, `tejido-pancreático`, `musculo-estriado`, `glóbulos-vermellos`, `fotorreceptores.-conos`, `corte-de`, `tecido-muscular`). En Microorganismos, `ebolavirus-sp`, `virus-bacteriófago`, `giardia-sp`, `blepharisma-sp`, `spirulina-sp`, `vorticella-sp` y `conjugación-de` ya están publicados con otro id, y `providencia-rettgeri` y `serratia-marcescens` no tienen foto limpia.
+- **Sinónimos comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ningún id ni nombre de las 8 muestras estaba publicado. `diatomita` (roca) y `traqueidas` no se confunden con `diatomea` ni `traquea`.
+- **Fotos**: revisadas en hojas de contactos y después a tamaño final. Descartadas: esófago (etiquetas 1.1/2.1/8 y logo 20x; viñeta de ocular; puntero negro), estómago con puntero, bazo y timo de Reischig (barra de escala con texto), bazo/timo de Bhuvana Syama y Veeresh (dibujos rotulados), placenta (Reischig con barra; Wellcome es un grabado), cordón umbilical (viñeta), apéndice y endometrio (viñeta), amígdala (corte roto y plegado), hígado de oveja (foto de órgano con números), tráquea Wellcome (grabado), radiolaria de Grobe (SEM con barra y texto) y de Berkshire (campo de restos sin forma reconocible), ameba Fritzmann (viñeta azul). A la tráquea de Magscope se le recortó la barra «500 µm»; a la ameba de Cymothoa, un resto en el borde derecho. Ninguna foto pasó a `img/dudosas/`: las descartadas eran claramente malas.
+- `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto».

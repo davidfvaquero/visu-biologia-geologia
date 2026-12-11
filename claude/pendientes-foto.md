@@ -724,3 +724,15 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **`nitella-flexilis`** (Plantas, C): **resuelta**. Sale de `lotes/pendientes-foto/Plantas.json` (que queda vacío) y entra en `lotes/1701-1800/Plantas.json` con dos fotos subacuáticas del alga sobre arena (iNaturalist, CC BY, Ane Hos).
 - **No entran y no tenían ficha**: `eucalyptus-globulus` (descartado en este lote: solo corteza y hojas sobre fondo negro), y las filas B libres de la lista, que siguen siendo erratas o microalgas sin foto limpia (`drosera-rotudifolia`, `gramínea:-bromus`, `phyllitis-scolopendrium.`, `vaccinum-mytilus`, `jacinto-de`, `lingulodinium-polyedra`, `oscillatoria-limosa`, `emandinea-punctata`, `garantiana-sp.`, `ramalina-delicata`).
 - `lotes/pendientes-foto/Hongos.json` estaba y sigue vacío. Ninguna foto pasó a `img/dudosas/`.
+
+
+## 14. Lote 18, histología y microorganismos (t_2d0abf17, deepseek) — 2026-12-11
+
+- **`desmosomas`** (Histología, B, Cantabria): sigue pendiente, octavo lote seguido. En Commons las dos TEM
+  siguen midiendo 640×480 (mínimo 700 px) y el resto son esquemas con rótulos TJ/AJ/DS. Permanece con ficha y
+  pistas en `lotes/pendientes-foto/Histologia.json`.
+- **`boton-gustativo`** (Histología, B, Galicia): sigue pendiente. Las micrografías de botones gustativos de
+  perro de John Alan Elson llevan la marca de agua «Dog taste buds · 3dham.com» incrustada en la propia foto y
+  el resto son dibujos, macro de lengua o cortes con viñeta de ocular. Permanece con ficha y pistas.
+- Las demás filas B/C de estos dos grupos están publicadas (con su id o sinónimo) o no tienen micrografía
+  limpia; el detalle está en `claude/visu-total-muestras-1701-1800.md`.

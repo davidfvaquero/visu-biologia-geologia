@@ -1,0 +1,127 @@
+[
+  {
+    "id": "estomago",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/estomago-1.webp", "img/estomago-2.webp"],
+    "nombre": "Estómago",
+    "alternativas": ["Mucosa gástrica", "Pared del estómago", "Fondo gástrico"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato digestivo",
+    "orden": "Estómago",
+    "pistas": [
+      "Saco muscular con fositas y glándulas rectas que vierten ácido y enzimas para digerir.",
+      "Su interior está revestido por una sola capa de células cilíndricas; el tubo que llega, por varias."
+    ],
+    "info": [
+      "Estómago: pared con mucosa oxíntica y glándulas tubulares rectas.",
+      "Corte teñido con hematoxilina-eosina; vista de conjunto de la pared.",
+      "Epitelio cilíndrico simple con fositas; glándulas apretadas en la mucosa y submucosa laxa debajo.",
+      "El esófago tiene epitelio plano estratificado y el intestino, vellosidades; aquí hay fositas y glándulas rectas.",
+      "Segrega ácido clorhídrico y pepsinógeno para digerir las proteínas y se protege con moco.",
+      "En la pared del estómago, entre el esófago y el duodeno."
+    ]
+  },
+  {
+    "id": "piel",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/piel-1.webp"],
+    "nombre": "Piel",
+    "alternativas": ["Tejido cutáneo", "Epidermis y dermis", "Piel gruesa"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Piel",
+    "pistas": [
+      "Cubierta externa con muchas capas de células y una capa córnea muerta en la superficie.",
+      "Debajo hay colágeno denso, vasos y glándulas; en palmas y plantas la cubierta es más espesa."
+    ],
+    "info": [
+      "Piel: epidermis y dermis en un corte vertical.",
+      "Tinción con hematoxilina-eosina; vista de conjunto y detalle de la dermis.",
+      "Epitelio plano estratificado queratinizado sobre una dermis de colágeno denso, con vasos y anejos.",
+      "El epitelio plano simple tiene una sola capa; aquí hay muchas y queratina en la superficie.",
+      "Protege de la desecación, los roces y los microbios, y aloja receptores y glándulas.",
+      "En la superficie del cuerpo; la piel gruesa, en palmas y plantas."
+    ]
+  },
+  {
+    "id": "traquea",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/traquea-1.webp", "img/traquea-2.webp"],
+    "nombre": "Tráquea",
+    "alternativas": ["Corte de tráquea", "Epitelio respiratorio"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato respiratorio",
+    "orden": "Tráquea",
+    "pistas": [
+      "Tubo del cuello con células ciliadas que barren moco y piezas de cartílago en su contorno.",
+      "Conduce el aire hacia los pulmones; por delante queda el conducto que lleva la comida."
+    ],
+    "info": [
+      "Tráquea: pared con epitelio respiratorio, glándulas y cartílago hialino.",
+      "Corte teñido con hematoxilina-eosina; detalle de la pared y vista de conjunto.",
+      "Epitelio pseudoestratificado cilíndrico ciliado con células caliciformes; debajo, glándulas y cartílago hialino.",
+      "Los bronquiolos no tienen cartílago y el esófago tiene epitelio plano estratificado; aquí hay cartílago en la pared.",
+      "Conduce el aire y lo limpia: el moco atrapa partículas y los cilios las expulsan.",
+      "Desde la laringe hasta los bronquios, por delante del esófago."
+    ]
+  },
+  {
+    "id": "glandula-submaxilar",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/glandula-submaxilar-1.webp"],
+    "nombre": "Glándula submaxilar",
+    "alternativas": ["Glándula submandibular", "Glándula salival submaxilar", "Glándula salival"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato digestivo",
+    "orden": "Glándula salival",
+    "pistas": [
+      "Órgano con racimos de células secretoras y conductos ramificados que vierten líquido a la boca.",
+      "Queda en el suelo de la boca, junto al hueso de la mandíbula, y lubrica el bolo al comer."
+    ],
+    "info": [
+      "Glándula salival submaxilar (submandibular).",
+      "Tinción con hematoxilina-eosina; vista de conjunto.",
+      "Acinos serosos y mucosos agrupados en lóbulos, con conductos de pared epitelial y tabiques de conectivo.",
+      "La parótida es solo serosa; aquí hay acinos mixtos, con células mucosas pálidas.",
+      "Fabrica saliva con enzimas y moco que lubrica la boca y empieza la digestión.",
+      "En el suelo de la boca, por dentro de la mandíbula."
+    ]
+  },
+  {
+    "id": "intestino-grueso",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/intestino-grueso-1.webp"],
+    "nombre": "Intestino grueso",
+    "alternativas": ["Colon", "Corte de colon", "Mucosa del colon"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato digestivo",
+    "orden": "Intestino grueso",
+    "pistas": [
+      "Tubo con glándulas rectas hundidas y sin proyecciones en dedo hacia la luz.",
+      "Absorbe agua y sales de los restos no digeridos y compacta las heces."
+    ],
+    "info": [
+      "Intestino grueso (colon): mucosa con criptas de Lieberkühn.",
+      "Corte teñido con hematoxilina-eosina; vista de conjunto de la mucosa.",
+      "Glándulas tubulares rectas y apretadas, sin vellosidades, con abundantes células caliciformes.",
+      "El intestino delgado tiene vellosidades en dedo; aquí la superficie es plana y las glándulas quedan hundidas.",
+      "Absorbe agua y sales y forma las heces; el moco de sus células lubrica el paso.",
+      "En el abdomen, desde el ciego hasta el recto."
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "amoeba-proteus",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/amoeba-proteus-1.webp", "img/amoeba-proteus-2.webp"],
+    "nombre": "Amoeba proteus",
+    "alternativas": ["Ameba", "Ameba común"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Amebozoos",
+    "orden": "Amoebida",
+    "cientifico": "Amoeba proteus",
+    "pistas": [
+      "Masa gelatinosa que cambia de forma estirando brazos de citoplasma para desplazarse.",
+      "Engloba bacterias y algas con esos brazos; vive en charcas tranquilas y en el fondo."
+    ],
+    "info": [
+      "Protozoo ameboide (reino Protoctista, filo Amoebozoa).",
+      "Microscopía óptica de un ejemplar vivo; mide unos 0,3-0,5 mm.",
+      "Masa irregular con pseudópodos anchos y redondeados; en el interior, vacuolas y gránulos.",
+      "No tiene cilios, flagelos ni cubierta rígida: se desplaza estirando el citoplasma.",
+      "Se mueve y captura alimento (bacterias y algas) englobándolo por fagocitosis.",
+      "En aguas dulces tranquilas, sobre el fondo y entre la vegetación en descomposición."
+    ]
+  },
+  {
+    "id": "diatomea",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/diatomea-1.webp", "img/diatomea-2.webp"],
+    "nombre": "Diatomea",
+    "alternativas": ["Diatomeas", "Alga diatomea", "Bacillariophyta"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Bacillariophyta",
+    "orden": "Diatomeas",
+    "cientifico": "Bacillariophyta",
+    "pistas": [
+      "Organismo de una sola célula con estuche rígido de sílice lleno de poros y surcos.",
+      "Hace la fotosíntesis en mares y aguas dulces; al morir su estuche queda en el sedimento."
+    ],
+    "info": [
+      "Alga unicelular con frústulo de sílice (reino Protoctista, filo Bacillariophyta).",
+      "Microscopía óptica; las células miden entre 0,01 y 0,1 mm.",
+      "Estuche rígido de sílice con poros y surcos; simetría radial en las céntricas y bilateral en las pennadas.",
+      "No es un ciliado ni un flagelado: su cubierta de sílice no se deforma y persiste tras morir.",
+      "Hace fotosíntesis y produce buena parte del oxígeno marino.",
+      "En aguas dulces y marinas, en el plancton y sobre el fondo."
+    ]
+  },
+  {
+    "id": "radiolaria",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/radiolaria-1.webp"],
+    "nombre": "Radiolaria",
+    "alternativas": ["Radiolarios"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Radiolaria",
+    "orden": "Polycystinea",
+    "cientifico": "Radiolaria",
+    "pistas": [
+      "Célula marina con esqueleto calado de sílice, esférico o cónico, y espinas radiales.",
+      "Vive flotando en el plancton; sus restos forman sedimentos finos en el fondo del océano."
+    ],
+    "info": [
+      "Protozoo marino con esqueleto de sílice (reino Protoctista, filo Radiolaria).",
+      "Microscopía óptica de esqueletos sin materia orgánica; miden décimas de milímetro.",
+      "Cápsula esférica o cónica calada, con poros y espinas; simetría radial.",
+      "Los foraminíferos tienen concha de carbonato y las diatomeas, estuche en caja; aquí el esqueleto es una red de sílice.",
+      "El esqueleto protege la célula; al morir se acumula y forma sedimentos.",
+      "En el plancton marino, sobre todo en aguas tropicales y oceánicas."
+    ]
+  }
+]
