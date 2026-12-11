@@ -130,6 +130,10 @@ def main():
             err(tid, str(e))
 
     print("%d muestras del lote %s revisadas." % (len(tarjetas), lote))
+    g = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "guardia_publicadas.py")], capture_output=True, text=True)
+    if g.returncode:  # solo aviso: una retirada deliberada de foto publicada tambien aparece aqui
+        print("AVISO guardia (lo ya publicado ha cambiado; si no es una retirada decidida, usa guardia_publicadas.py --arreglar):")
+        print(g.stdout.strip())
     print("RESULTADO:", "lote correcto" if not problemas else "%d problemas" % problemas)
     sys.exit(1 if problemas else 0)
 

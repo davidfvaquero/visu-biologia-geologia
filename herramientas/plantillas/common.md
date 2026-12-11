@@ -31,3 +31,7 @@ Trabaja SOLO sobre los ids de tu bloque; antes de escribir comprueba que el id n
 - Puede haber OTRO lote en verificacion o publicacion a la vez que el tuyo: no toques fragmentos de otras carpetas de lotes/ ni deck.js; solo lotes/{RANGO}/ y tus fotos.
 
 - Tras montar el deck, NO ejecutes validar_lote.py sobre ese lote: dara "el id ya esta en deck.js" en todas las fichas y es esperado (valida ANTES de montar). Despues del montaje comprueba solo el recuento del deck y que lo ya publicado no cambio.
+
+## Guardia de lo ya publicado (obligatoria al terminar cualquier tarjeta que toque img/ o creditos.json)
+- NUNCA guardes una foto con el nombre de una ya publicada (p. ej. `nepa-cinerea-1.webp`) ni cambies su credito. Si una muestra publicada necesita otra foto, usa un nombre nuevo (-2, -3...).
+- Antes de completar tu tarjeta ejecuta `python3 herramientas/guardia_publicadas.py`. Si imprime fotos o creditos PUBLICADOS cambiados que no has cambiado a proposito, ejecuta `python3 herramientas/guardia_publicadas.py --arreglar` (restaura solo eso) y vuelve a comprobar.
