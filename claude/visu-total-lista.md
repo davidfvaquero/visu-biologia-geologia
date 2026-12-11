@@ -1070,7 +1070,7 @@
 | covellina | Minerales | Covellina | C | No ha caído (completar grupo) | 0 | temario-complementario |
 | cromita | Minerales | Cromita | C | No ha caído (completar grupo) | 0 | temario-complementario |
 | distena | Minerales | Distena | C | No ha caído (completar grupo) | 0 | temario-complementario |
-| enantita | Minerales | Enantita | C | No ha caído (completar grupo) | 0 | temario-complementario |
+| enantita | Minerales | Enargita | C | No ha caído (completar grupo) | 0 | temario-complementario |
 | epidota | Minerales | Epidota | C | No ha caído (completar grupo) | 0 | temario-complementario |
 | granate | Minerales | Granate | C | No ha caído (completar grupo) | 0 | temario-complementario |
 | gypsum | Minerales | Gypsum | C | No ha caído (completar grupo) | 0 | temario-complementario |
