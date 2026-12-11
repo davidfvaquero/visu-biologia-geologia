@@ -289,7 +289,7 @@ python3 herramientas/validar_lote.py 0001-0100        # debe decir «RESULTADO: 
 
 # 2) Montar los fragmentos en deck.js (añade las nuevas al final, no toca las que ya están; idempotente)
 python3 herramientas/montar_deck.py 0001-0100
-python3 herramientas/montar_deck.py                    # (sin lote: monta todos los lotes que no empiecen por «_»)
+# no hay «sin lote»: sin argumentos sale con el uso y no toca deck.js
 ```
 
 `montar_deck.py` **no reordena** los ids ni toca las muestras que ya están: las nuevas se añaden al final, en

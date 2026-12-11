@@ -6,11 +6,12 @@
 - A cada tarjeta nueva le pone `categoria` (uno de los 18 grupos del encargo) después de `tipo`: si el
   fragmento la trae, se respeta; si no, se deriva del tipo y del grupo (ver `categoria_de`).
 - Idempotente: si un id ya está en deck.js, se salta.
-- Los lotes que empiezan por «_» (p. ej. `_prueba`) no se montan.
+- El lote es obligatorio: monta exactamente los que le pides, también si empiezan por «_» (por eso se
+  nombran uno a uno: los lotes sin verificar no se montan).
 
 Uso:
-  python3 herramientas/montar_deck.py                 # monta todos los lotes que no empiecen por «_»
-  python3 herramientas/montar_deck.py 0001-0100        # solo ese lote
+  python3 herramientas/montar_deck.py 0001-0100               # solo ese lote
+  python3 herramientas/montar_deck.py 0001-0100 0101-0200     # varios
   python3 herramientas/montar_deck.py deck.js 0001-0100
 """
 import json
@@ -128,14 +129,8 @@ def ids_deck(ruta):
 
 
 def fragmentos(lotes):
-    """[(ruta, [tarjeta, ...])] en orden (lote, fichero)."""
-    if lotes:
-        dirs = [os.path.join(LOTES, l) for l in lotes]
-    elif os.path.isdir(LOTES):
-        # solo lotes publicables (0001-0100, 0101-0200…): fuera «_prueba» y «pendientes-foto»
-        dirs = [os.path.join(LOTES, d) for d in sorted(os.listdir(LOTES)) if re.match(r"^\d{4}-\d{4}$", d)]
-    else:
-        dirs = []
+    """[(ruta, [tarjeta, ...])] en orden (lote, fichero) de los lotes que se piden."""
+    dirs = [os.path.join(LOTES, l) for l in lotes]
     out = []
     for d in dirs:
         if not os.path.isdir(d):
@@ -158,6 +153,10 @@ def main():
     args = sys.argv[1:]
     deck_path = args[0] if args and args[0].endswith(".js") else os.path.join(RAIZ, "deck.js")
     lotes = [a for a in args if not a.endswith(".js")]
+    if not lotes:
+        raise SystemExit("Uso: montar_deck.py [deck.js] <lote> [<lote>...]\n"
+                         "  El lote es obligatorio: monta solo los que le pides (p. ej. 0001-0100).\n"
+                         "  No hay «todos»: los fragmentos de lotes sin verificar no se montan.")
     ids = ids_deck(deck_path)
     nuevas = []
     for _ruta, tarjetas in fragmentos(lotes):

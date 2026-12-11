@@ -102,6 +102,8 @@ Los datos no cumplen lo que pide el encargo: «reino, grupo (filo o clase) y ord
 **Arreglo:** que `categoriaDe(c)` quede en `return CATEGORIAS.includes(c.categoria) ? c.categoria : "Otras muestras";` y borrar `CAT_POR_TIPO`, `CAT_POR_GRUPO` y `CAT_MICRO`. Quitar también «(si falta, se deriva de tipo y grupo)» de `deck.js:10`. La única dueña de la regla pasa a ser `montar_deck.py`.
 **Comprobar:** `test_nuevos.py` y `test_session.py` siguen dando «todo bien». Los recuentos del menú del inicio (Minerales 114, Rocas 103…) no cambian.
 
+**Hecho (fase 2, 2026-12-11):** `categoriaDe` quedó en una línea (`CATEGORIAS.filter(...)[0] || "Otras muestras"`) y se borraron `CAT_POR_TIPO`, `CAT_POR_GRUPO` y `CAT_MICRO` (unas 45 líneas). La única dueña de la regla es `montar_deck.py`. Prueba nueva: `herramientas/pruebas/test_categorias.py` («categorias bien»): la lista `CATEGORIAS` de `index.html` y la de `montar_deck.py` coinciden, y las 1514 tarjetas traen justo la categoría que da `categoria_de()`.
+
 ### 9. 🟠 Dos fuentes de verdad: `lotes/*/*.json` y `deck.js` ya no coinciden (39 tarjetas)
 
 `montar_deck.py:163-168` se salta los ids que ya están, así que los arreglos que se hacen en un fragmento ya montado no llegan nunca al deck. Y los arreglos que se hacen en `deck.js` no vuelven al fragmento. Hoy hay 39 tarjetas distintas entre las dos copias, por ejemplo `helvella-crispa` (pistas, info y comunidades) y `goethita`, `porfido` y `felis-silvestris` (imágenes).
