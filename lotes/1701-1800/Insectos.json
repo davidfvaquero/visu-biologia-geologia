@@ -16,7 +16,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Insecta",
-    "orden": "Dytiscidae",
+    "orden": "Coleoptera",
     "cientifico": "Hydroporus palustris",
     "pistas": [
       "Escarabajo diminuto y convexo que bucea entre la hojarasca de charcas y turberas.",
@@ -24,7 +24,7 @@
     ],
     "info": [
       "Escarabajo acuático de la familia Dytiscidae.",
-      "Pequeño (4-5 mm), ovalado y convexo, pardo oscuro con élitros punteados.",
+      "Pequeño (3,3-4 mm), ovalado y convexo, con élitros oscuros de marcas amarillas variables y frente de la cabeza rojiza.",
       "Charcas, turberas y aguas someras con hojarasca de Europa.",
       "Depredador de larvas de mosquito y pequeños invertebrados.",
       "El género tiene muchas especies parecidas; se separan por el pronoto y los élitros.",
@@ -49,7 +49,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Insecta",
-    "orden": "Vespidae",
+    "orden": "Hymenoptera",
     "cientifico": "Vespa velutina",
     "pistas": [
       "Bola de papel gris: pequeña y esférica con entrada por abajo al principio; luego piriforme y con entrada a media altura.",
@@ -79,14 +79,14 @@
     "comunidades": [],
     "reino": "Animalia",
     "grupo": "Insecta",
-    "orden": "Blattellidae",
+    "orden": "Blattodea",
     "cientifico": "Blattella germanica",
     "pistas": [
       "Insecto nocturno de cocinas, pardo claro con dos rayas oscuras en el tórax.",
       "Su hembra transporta un estuche con huevos y corre muy rápido por las paredes."
     ],
     "info": [
-      "Insecto del orden Blattodea, familia Blattellidae.",
+      "Insecto del orden Blattodea, familia Ectobiidae.",
       "Mide 10-15 mm; es pardo claro, con dos bandas oscuras paralelas en el pronoto.",
       "Vive en edificios, cocinas y alcantarillas; es cosmopolita y depende del ser humano.",
       "Nocturna y omnívora; la hembra lleva la ooteca hasta poco antes de la eclosión.",
@@ -110,7 +110,7 @@
     ],
     "reino": "Animalia",
     "grupo": "Insecta",
-    "orden": "Perlidae",
+    "orden": "Plecoptera",
     "cientifico": "Perla marginata",
     "pistas": [
       "Insecto de arroyo frío con dos pares de alas plegadas planas sobre el dorso.",
