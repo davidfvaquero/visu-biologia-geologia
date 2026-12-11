@@ -346,7 +346,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Angiospermas",
-    "orden": "Ranunculaceae",
+    "orden": "Ranunculales",
     "cientifico": "Helleborus foetidus",
     "pistas": [
       "Planta de hoja perenne dividida en dedos y flores verdosas colgantes; huele mal al rozarla.",
@@ -380,7 +380,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Helechos",
-    "orden": "Dryopteridaceae",
+    "orden": "Polypodiales",
     "cientifico": "Polystichum setiferum",
     "pistas": [
       "Planta de sombra con frondes muy divididas, en roseta, y el raquis cubierto de escamitas.",
@@ -412,7 +412,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Briófitos",
-    "orden": "Pottiaceae",
+    "orden": "Pottiales",
     "cientifico": "Tortula muralis",
     "pistas": [
       "Cojincitos verdes sobre muros y baldosas, con hojas rematadas en un pelo blanco y cápsulas erguidas.",
@@ -444,7 +444,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Algas pardas",
-    "orden": "Fucaceae",
+    "orden": "Fucales",
     "cientifico": "Fucus serratus",
     "pistas": [
       "Alga parda de la orilla, con cintas planas de borde dentado y sin vejigas de flotación.",
@@ -474,7 +474,7 @@
     "comunidades": [],
     "reino": "Plantae",
     "grupo": "Carófitos",
-    "orden": "Characeae",
+    "orden": "Charales",
     "cientifico": "Nitella flexilis",
     "pistas": [
       "Alga verde casi transparente, de agua dulce, con ramitas finas agrupadas en verticilos.",
