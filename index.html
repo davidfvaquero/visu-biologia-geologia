@@ -482,17 +482,20 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       .replace(/[^a-z0-9]+/g, " ").trim()
       .replace(/^(el|la|los|las|un|una|unos|unas|lo)\s+/, "").replace(/\s+/g, " ");
   }
+  // Una sola tabla por tipo: de aquí salen la colección, los rótulos de la ficha, el artículo de las
+  // pistas genéricas, los botones de tipo, los nombres del recuento y el título de La colección.
+  const ORDEN_TIPOS = ["roca", "mineral", "fosil", "estructura-geologica", "espacio", "planta", "hongo-liquen", "animal", "histologia", "ser-vivo"];
   const TIPOS = {
-    "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"] },
-    "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"] },
-    "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"] },
-    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"] },
-    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"] },
-    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"] },
-    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"] },
-    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"] },
-    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"] },
-    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"] }
+    "fosil": { coleccion: "Colección de Paleontología", campos: ["Grupo", "Edad", "Rasgos", "Diferencias", "Vida y ambiente", "Interés"], articulo: "un fósil", filtro: "Fósiles", uno: "fósil", varios: "fósiles", geotitulo: "Fósiles" },
+    "mineral": { coleccion: "Colección de Mineralogía", campos: ["Clase y fórmula", "Cristales", "Propiedades", "Diferencias", "Génesis", "Usos y yacimientos"], articulo: "un mineral", filtro: "Minerales", uno: "mineral", varios: "minerales", geotitulo: "Minerales" },
+    "roca": { coleccion: "Colección de Petrología", campos: ["Tipo", "Composición", "Textura", "Origen", "Diferencias", "Usos y afloramientos"], articulo: "una roca", filtro: "Rocas", uno: "roca", varios: "rocas", geotitulo: "Otras rocas" },
+    "ser-vivo": { coleccion: "Colección de Biología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad"], articulo: "un ser vivo", filtro: "Seres vivos", uno: "ser vivo", varios: "seres vivos", geotitulo: "Seres vivos" },
+    "estructura-geologica": { coleccion: "Colección de Geología", campos: ["Tipo", "Cómo se forma", "Rasgos para reconocerla", "Diferencias", "Ejemplo en España", "Interés"], articulo: "una estructura geológica", filtro: "Estructuras", uno: "estructura geológica", varios: "estructuras geológicas", geotitulo: "Estructuras geológicas" },
+    "espacio": { coleccion: "Colección de Astronomía", campos: ["Tipo de objeto", "Distancia y tamaño", "Rasgos en la imagen", "Diferencias", "Origen y evolución", "Curiosidad"], articulo: "un objeto del espacio", filtro: "Espacio", uno: "objeto del espacio", varios: "objetos del espacio", geotitulo: "Espacio" },
+    "planta": { coleccion: "Colección de Botánica", campos: ["Familia", "Rasgos (hoja, flor, fruto)", "Hábitat y distribución", "Biología", "Diferencias", "Usos o curiosidad"], articulo: "una planta", filtro: "Plantas", uno: "planta", varios: "plantas", geotitulo: "Plantas" },
+    "hongo-liquen": { coleccion: "Colección de Micología", campos: ["Grupo", "Rasgos", "Hábitat", "Biología", "Diferencias", "Comestible o tóxico, o interés"], articulo: "un hongo o un liquen", filtro: "Hongos y líquenes", uno: "hongo o liquen", varios: "hongos y líquenes", geotitulo: "Hongos y líquenes" },
+    "animal": { coleccion: "Colección de Zoología", campos: ["Clasificación", "Rasgos", "Hábitat", "Biología", "Diferencias", "Curiosidad o protección"], articulo: "un animal", filtro: "Animales", uno: "animal", varios: "animales", geotitulo: "Animales" },
+    "histologia": { coleccion: "Colección de Histología", campos: ["Tejido u órgano", "Tinción y aumento", "Rasgos que lo identifican", "Diferencias", "Función", "Dónde se encuentra"], articulo: "un corte histológico", filtro: "Histología", uno: "corte histológico", varios: "cortes histológicos", geotitulo: "Histología" }
   };
   // Los 18 grupos del encargo (claude/encargo.md): el menú del inicio y sus recuentos. El detalle
   // reino › grupo › orden/familia se queda en La colección.
@@ -595,15 +598,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   }
   // Las dos pistas de la tarjeta; si le faltan, se completan con unas genéricas (tipo de muestra e inicial).
   function pistasDe(c) {
-    const articulo = {
-      "fosil": "un fósil", "mineral": "un mineral", "roca": "una roca", "ser-vivo": "un ser vivo",
-      "estructura-geologica": "una estructura geológica", "espacio": "un objeto del espacio",
-      "planta": "una planta", "hongo-liquen": "un hongo o un liquen", "animal": "un animal", "histologia": "un corte histológico"
-    };
     const nombre = c.nombre.trim(), palabras = nombre.split(/\s+/);
     const inicial = "Su nombre empieza por «" + nombre.charAt(0).toUpperCase() + "»";
     const extra = [];
-    if (c.tipo) extra.push("Es " + articulo[c.tipo] + " de la " + TIPOS[c.tipo].coleccion.charAt(0).toLowerCase() + TIPOS[c.tipo].coleccion.slice(1) + ".");
+    if (c.tipo) extra.push("Es " + TIPOS[c.tipo].articulo + " de la " + TIPOS[c.tipo].coleccion.charAt(0).toLowerCase() + TIPOS[c.tipo].coleccion.slice(1) + ".");
     extra.push(inicial + ".");
     extra.push(inicial + (palabras.length > 1 ? " y tiene " + palabras.length + " palabras." : " y tiene " + nombre.length + " letras."));
     return c.pistas.slice(0, MAX_PISTAS).concat(extra).slice(0, MAX_PISTAS);
@@ -904,7 +902,6 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
       { etiqueta: "Hongos", tipo: "hongo-liquen", n: 2 }
     ] }
   };
-  window.PERFILES_SIMULACRO = PERFILES_SIMULACRO;
   function coincide(c, ent) {
     if (ent.tipo) { const ts = [].concat(ent.tipo); if (!ts.includes(c.tipo)) return false; }
     if (ent.categoria && ![].concat(ent.categoria).includes(categoriaDe(c))) return false;
@@ -1278,10 +1275,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   // ---------- la colección: todas las muestras, por grupos, con su ficha ----------
   // Sección de la colección: los tipos con reino/grupo/orden se agrupan por «reino · grupo · orden/familia»
   // (en orden alfabético); los geológicos, por su tipo (las rocas, por su origen).
-  const GEO_TITULO = {
-    "mineral": "Minerales", "fosil": "Fósiles", "estructura-geologica": "Estructuras geológicas", "espacio": "Espacio",
-    "ser-vivo": "Seres vivos", "planta": "Plantas", "hongo-liquen": "Hongos y líquenes", "animal": "Animales", "histologia": "Histología"
-  };
+  const GEO_TITULO = Object.fromEntries(ORDEN_TIPOS.map((t) => [t, TIPOS[t].geotitulo]));
   const ROCA_TITULO = { ignea: "Rocas ígneas", sedimentaria: "Rocas sedimentarias", metamorfica: "Rocas metamórficas", roca: "Otras rocas" };
   function seccionDe(c) {
     const niveles = [c.reino, c.filo, c.orden].filter(Boolean);
@@ -1289,17 +1283,8 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     if (c.tipo === "roca") return ROCA_TITULO[c.grupo] || "Otras rocas";
     return GEO_TITULO[c.tipo] || "Otras muestras";
   }
-  const FILTROS = [
-    ["", "Todas"], ["roca", "Rocas"], ["mineral", "Minerales"], ["fosil", "Fósiles"],
-    ["estructura-geologica", "Estructuras"], ["espacio", "Espacio"], ["planta", "Plantas"],
-    ["hongo-liquen", "Hongos y líquenes"], ["animal", "Animales"], ["histologia", "Histología"], ["ser-vivo", "Seres vivos"]
-  ];
-  const NOMBRES_TIPO = [
-    ["roca", "roca", "rocas"], ["mineral", "mineral", "minerales"], ["fosil", "fósil", "fósiles"],
-    ["estructura-geologica", "estructura geológica", "estructuras geológicas"], ["espacio", "objeto del espacio", "objetos del espacio"],
-    ["planta", "planta", "plantas"], ["hongo-liquen", "hongo o liquen", "hongos y líquenes"],
-    ["animal", "animal", "animales"], ["histologia", "corte histológico", "cortes histológicos"], ["ser-vivo", "ser vivo", "seres vivos"]
-  ];
+  const FILTROS = [["", "Todas"]].concat(ORDEN_TIPOS.map((t) => [t, TIPOS[t].filtro]));
+  const NOMBRES_TIPO = ORDEN_TIPOS.map((t) => [t, TIPOS[t].uno, TIPOS[t].varios]);
   const col = { tipo: "", prioridad: "", filo: "", comunidad: "", q: "", lista: [], pos: 0, scroll: 0 };
   const cuantas = (tipo) => tarjetas.filter((c) => c.tipo === tipo).length;
   function nuevaFila(caja, etiqueta) {
@@ -1636,12 +1621,14 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   });
 
   // ---------- exportar / importar estadísticas ----------
+  let urlDescarga = "";
   function refrescarDescarga() {
     const codigo = exportarEstadisticas();
     $("e-exportar-texto").value = codigo;
     try {
-      const url = URL.createObjectURL(new Blob([codigo], { type: "application/json" }));
-      $("e-descargar").href = url;
+      if (urlDescarga) URL.revokeObjectURL(urlDescarga);
+      urlDescarga = URL.createObjectURL(new Blob([codigo], { type: "application/json" }));
+      $("e-descargar").href = urlDescarga;
     } catch (e) {}
   }
   $("e-exportar").addEventListener("click", () => {
