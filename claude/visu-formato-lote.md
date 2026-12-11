@@ -4,7 +4,10 @@ Cómo se escribe una muestra nueva para la app (la de la raíz del proyecto: `in
 `creditos.json`). Un **lote** es una carpeta `lotes/<lote>/` con uno o varios ficheros `.json`; cada fichero es
 una **lista** de muestras. `herramientas/montar_deck.py` los une en `deck.js`.
 
-Los lotes cuyo nombre empieza por `_` (p. ej. `lotes/_prueba/`) **no se montan**: son pruebas.
+`deck.js` es la **única fuente de verdad**: después de montar un lote, su carpeta se mueve a
+`lotes/montados/<lote>/`, que queda solo para consulta. Los arreglos de una muestra ya montada se hacen en
+`deck.js` (no en el fragmento). Los lotes cuyo nombre empieza por `_` (p. ej. `lotes/_prueba/`) **no se montan**:
+son pruebas.
 
 Antes de escribir una muestra, leer `claude/visu-depurar-foto.md` (cómo se consigue y se depura la foto) y
 `claude/encargo.md` (apartado 5, las 6 líneas de cada tipo y las normas de las pistas).

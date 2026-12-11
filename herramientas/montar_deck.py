@@ -5,7 +5,8 @@
   nuevas se añaden al final, en orden (lote, fichero, posición dentro del array).
 - A cada tarjeta nueva le pone `categoria` (uno de los 18 grupos del encargo) después de `tipo`: si el
   fragmento la trae, se respeta; si no, se deriva del tipo y del grupo (ver `categoria_de`).
-- Idempotente: si un id ya está en deck.js, se salta.
+- Idempotente: si un id ya está en deck.js, se salta. deck.js es la única fuente de verdad: los lotes ya
+  montados viven en lotes/montados/ (solo consulta) y los arreglos se hacen en deck.js, no en el fragmento.
 - El lote es obligatorio: monta exactamente los que le pides, también si empiezan por «_» (por eso se
   nombran uno a uno: los lotes sin verificar no se montan).
 
@@ -16,10 +17,10 @@ Uso:
 """
 import json
 import os
-import re
-import subprocess
 import sys
-import unicodedata
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from deck import norm, tarjetas as deck_tarjetas  # noqa: E402
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOTES = os.path.join(RAIZ, "lotes")
@@ -69,12 +70,6 @@ MICRO = ("bacteria", "bacterias", "cianobacteria", "cianobacterias", "ciliado", 
          "heunggongvirae")
 
 
-def norm(s):
-    s = unicodedata.normalize("NFD", str(s or ""))
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
-
-
 def categoria_de(t):
     """Devuelve la categoría (uno de los 18 grupos) de una tarjeta.
 
@@ -122,12 +117,6 @@ def con_categoria(t):
     return out
 
 
-def ids_deck(ruta):
-    js = "global.window={}; require(%s); console.log(JSON.stringify(window.DECK));" % json.dumps(os.path.abspath(ruta))
-    deck = json.loads(subprocess.check_output(["node", "-e", js], text=True))
-    return [t["id"] for t in deck["tarjetas"]]
-
-
 def fragmentos(lotes):
     """[(ruta, [tarjeta, ...])] en orden (lote, fichero) de los lotes que se piden."""
     dirs = [os.path.join(LOTES, l) for l in lotes]
@@ -157,7 +146,7 @@ def main():
         raise SystemExit("Uso: montar_deck.py [deck.js] <lote> [<lote>...]\n"
                          "  El lote es obligatorio: monta solo los que le pides (p. ej. 0001-0100).\n"
                          "  No hay «todos»: los fragmentos de lotes sin verificar no se montan.")
-    ids = ids_deck(deck_path)
+    ids = [t["id"] for t in deck_tarjetas(deck_path)]
     nuevas = []
     for _ruta, tarjetas in fragmentos(lotes):
         for t in tarjetas:
