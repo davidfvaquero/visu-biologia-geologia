@@ -265,7 +265,7 @@ En 155 casos la misma respuesta vale para varias tarjetas. Además de los duplic
 Comprobación de la fase: `revisar_pistas.py` «pistas bien» (1514 tarjetas), `test_session.py` y
 `test_nuevos.py` «todo bien» (autocontenidos), `test_categorias.py` «categorias bien», `test_duplicados.py`
 «todo bien», `comprobar_fusion.py` «fusión correcta» (1514 tarjetas, 2641 fotos antes y después),
-`guardia_publicadas.py` con solo los 63 créditos de licencia normalizada (esperado hasta publicar).
+`guardia_publicadas.py` «lo publicado esta intacto» (tras publicar en `gh-pages`).
 
 ---
 
