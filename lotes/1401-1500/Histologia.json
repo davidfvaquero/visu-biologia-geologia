@@ -1,0 +1,67 @@
+[
+  {
+    "id": "tecidos-vasculares",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tecidos-vasculares-1.webp",
+      "img/tecidos-vasculares-2.webp"
+    ],
+    "nombre": "Tejidos vasculares vegetales",
+    "alternativas": [
+      "Xilema y floema",
+      "Haces vasculares"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Tallos y hojas",
+    "pistas": [
+      "Dos conductores: uno sube agua y savia bruta, el otro baja comida elaborada.",
+      "Un lado tiene tubos anchos para subir; el otro, tubos perforados para bajar el alimento."
+    ],
+    "info": [
+      "Tejido conductor de las plantas vasculares.",
+      "Tinción de safranina y astra azul; aumento de 100 a 400x.",
+      "Haces con xilema (vasos y traqueidas) y floema (tubos cribosos y células compañeras).",
+      "El tejido meristemático se divide y crece; el tejido vascular solo conduce la savia.",
+      "Conduce agua y sales minerales (xilema) y alimentos elaborados por la fotosíntesis (floema).",
+      "Presente en tallo, raíz y hojas de las plantas superiores."
+    ]
+  },
+  {
+    "id": "tricomas-de",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [
+      "img/tricomas-de-1.webp"
+    ],
+    "nombre": "Tricomas de Olea europaea",
+    "alternativas": [
+      "Tricoma peltado",
+      "Pelos del olivo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Plantae",
+    "grupo": "Tejido vegetal",
+    "orden": "Oleaceae",
+    "pistas": [
+      "Pielos diminutos de la hoja que reducen la pérdida de agua y reflejan el sol.",
+      "Tienen forma de paraguas: una cabeza redonda sobre un corto tallo."
+    ],
+    "info": [
+      "Pielos epidérmicos de la hoja del olivo (Olea europaea).",
+      "Tinción de safranina; aumento de 400 a 1000x.",
+      "Tricomas peltados, con una cabeza redonda sobre un corto pedicelo.",
+      "Los pelos simples son filamentos largos; los peltados tienen una cabeza redonda sobre tallo.",
+      "Reducen la pérdida de agua y reflejan la radiación solar intensa.",
+      "Hojas de olivo y otras oleáceas de clima mediterráneo."
+    ]
+  }
+]

@@ -6777,6 +6777,18 @@
     "enlace": "https://www.inaturalist.org/observations/386021621",
     "url": "https://www.inaturalist.org/observations/386021621"
   },
+  "manjola-jurtina-1": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Meadow_brown_butterfly_(Maniola_jurtina)_female.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Meadow_brown_butterfly_(Maniola_jurtina)_female.jpg"
+  },
+  "manjola-jurtina-2": {
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Meadow_brown_(Maniola_jurtina)_male_underside.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Meadow_brown_(Maniola_jurtina)_male_underside.jpg"
+  },
   "mantis-religiosa-1": {
     "autor": "msieges",
     "licencia": "CC0",
@@ -7602,16 +7614,16 @@
     "url": "https://www.inaturalist.org/observations/412629947"
   },
   "nepa-cinerea-1": {
-    "autor": "attilaolah",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/31907350",
-    "url": "https://www.inaturalist.org/observations/31907350"
+    "autor": "Holger Krisp",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Wasserskorpion_Nepa_cinerea.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Wasserskorpion_Nepa_cinerea.jpg"
   },
   "nepa-cinerea-2": {
-    "autor": "aminoa",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/130967599",
-    "url": "https://www.inaturalist.org/observations/130967599"
+    "autor": "Charles J. Sharp",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Water_scorpion_(Nepa_cinerea).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_scorpion_(Nepa_cinerea).jpg"
   },
   "neptunea-contraria-1": {
     "autor": "Naturalis Biodiversity Center",
@@ -10737,6 +10749,18 @@
     "enlace": "https://www.inaturalist.org/observations/203606580",
     "url": "https://www.inaturalist.org/observations/203606580"
   },
+  "tecidos-vasculares-1": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Primary_Phloem_and_Xylem_in_One_Year_Tilia_(35120342926).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Woody_Dicot_Stem_Primary_Phloem_and_Xylem_in_One_Year_Tilia_(35120342926).jpg"
+  },
+  "tecidos-vasculares-2": {
+    "autor": "Berkshire Community College Bioscience Image Library",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Cambium_and_Phloem_in_Cucurbita_(37411755521).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Herbaceous_Dicot_Stem_Cambium_and_Phloem_in_Cucurbita_(37411755521).jpg"
+  },
   "tejido-adiposo-1": {
     "autor": "Berkshire Community College Bioscience Image Library",
     "licencia": "CC0",
@@ -11192,6 +11216,12 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Peltate_Trichome_in_Abaxial_Epidermis_of_Ligustrum_%2836198189074%29.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Angiosperm_Morphology_Peltate_Trichome_in_Abaxial_Epidermis_of_Ligustrum_%2836198189074%29.jpg"
+  },
+  "tricomas-de-1": {
+    "autor": "Thisisunmesh",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Plant_leaf_margin_glandular_trichomes_macro.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Plant_leaf_margin_glandular_trichomes_macro.jpg"
   },
   "tritia-reticulata-1": {
     "autor": "rebekahbajko",
