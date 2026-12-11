@@ -68,7 +68,6 @@
     "tipo": "animal",
     "categoria": "Mamíferos",
     "imagenes": [
-      "img/herpestes-ichneumon-1.webp",
       "img/herpestes-ichneumon-2.webp"
     ],
     "nombre": "Herpestes ichneumon",
@@ -83,15 +82,15 @@
     "orden": "Carnivora",
     "cientifico": "Herpestes ichneumon",
     "pistas": [
-      "Mamífero alargado y de patas cortas, gris, con la cola anillada y el hocico puntiagudo.",
+      "Mamífero alargado y de patas cortas, gris, con la cola larga que acaba en borla negra y el hocico puntiagudo.",
       "Caza de día en matorrales y dehesas y se le ve cruzar caminos a la carrera."
     ],
     "info": [
       "Mamífero carnívoro de la familia Herpestidae.",
-      "Cuerpo alargado, patas cortas, pelaje gris con anillos claros en la cola y hocico puntiagudo.",
+      "Cuerpo alargado, patas cortas, pelaje gris con motas parduscas, cola larga con borla negra y hocico puntiagudo.",
       "Suroeste de la Península Ibérica y África; matorral, dehesa y riberas.",
       "Es diurno; come conejos, reptiles, insectos y frutos y vive en pequeños grupos familiares.",
-      "La gineta es nocturna, con manchas y cola anillada; el meloncillo es diurno y de color uniforme.",
+      "La gineta es nocturna y con manchas y cola anillada; el meloncillo es diurno y de pelaje gris con motas.",
       "Llegó a Iberia en época histórica, probablemente introducido; hoy está protegido."
     ]
   }
