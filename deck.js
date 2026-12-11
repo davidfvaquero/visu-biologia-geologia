@@ -37195,6 +37195,591 @@ window.DECK = {
         "img/gneis-neis-1.webp"
       ],
       "grupo": "metamorfica"
+    },
+    {
+      "id": "pica-pica",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/pica-pica-1.webp",
+        "img/pica-pica-2.webp"
+      ],
+      "nombre": "Pica pica",
+      "alternativas": [
+        "Urraca",
+        "Picaza"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Passeriformes",
+      "cientifico": "Pica pica",
+      "pistas": [
+        "Ave blanquinegra de cola muy larga que brilla en azul y verde al sol.",
+        "Construye un nido con cúpula de ramas y esconde objetos brillantes."
+      ],
+      "info": [
+        "Ave paseriforme de la familia Corvidae.",
+        "Blanco y negro con irisaciones azules y verdes en alas y cola; cola escalonada muy larga.",
+        "Campos, dehesas, parques y pueblos de casi toda Europa y Asia; común en España.",
+        "Omnívora y oportunista; nido con cúpula de ramas y territorial todo el año.",
+        "El rabilargo tiene el cuerpo azul y la cabeza negra; el arrendajo es pardo rosado con obispillo blanco.",
+        "Es una de las pocas aves que se reconoce en un espejo."
+      ]
+    },
+    {
+      "id": "apus-affinis",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/apus-affinis-1.webp",
+        "img/apus-affinis-2.webp"
+      ],
+      "nombre": "Apus affinis",
+      "alternativas": [
+        "Vencejo moro",
+        "Vencejo pequeño"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Apodiformes",
+      "cientifico": "Apus affinis",
+      "pistas": [
+        "Ave aérea diminuta y parda con una mancha blanca en el obispillo y cola cuadrada.",
+        "Caza insectos sin parar en el aire y anida en colonias bajo aleros y puentes."
+      ],
+      "info": [
+        "Ave apodiforme de la familia Apodidae; un vencejo pequeño y rechoncho.",
+        "Pardo negruzco con obispillo blanco y cola cuadrada; alas cortas y anchas.",
+        "África y Asia suroccidental; en Europa es raro y aparece como divagante.",
+        "Insectívoro aéreo; caza en vuelo y cría en colonias bajo aleros, puentes y edificios.",
+        "El vencejo común es mayor y sin obispillo blanco; el vencejo pálido es más claro.",
+        "No está amenazado; sus colonias dependen de edificios y puentes."
+      ]
+    },
+    {
+      "id": "coturnix-delegorguei",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/coturnix-delegorguei-1.webp",
+        "img/coturnix-delegorguei-2.webp"
+      ],
+      "nombre": "Coturnix delegorguei",
+      "alternativas": [
+        "Codorniz arlequín",
+        "Codorniz de Delegorgue"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Coturnix delegorguei",
+      "pistas": [
+        "Ave pequeña y rechoncha de pradera; el macho tiene la cara rayada en blanco y negro.",
+        "Vive en sabanas africanas y anida en el suelo entre la hierba."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae; una codorniz africana.",
+        "Macho con la cara rayada en blanco y negro y pecho castaño; hembra parda y rayada.",
+        "África subsahariana y sur de la península arábiga; praderas y sabanas con hierba alta.",
+        "Nidifica en el suelo; come semillas e insectos.",
+        "La codorniz común es más apagada y sin un dibujo tan marcado en la cara.",
+        "Abundante y no amenazada; se caza en algunos países."
+      ]
+    },
+    {
+      "id": "riparia-paludicola",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/riparia-paludicola-2.webp"
+      ],
+      "nombre": "Riparia paludicola",
+      "alternativas": [
+        "Avión paludícola",
+        "Avión de garganta parda"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Passeriformes",
+      "cientifico": "Riparia paludicola",
+      "pistas": [
+        "Pájaro parduzco que vuela rasante sobre el agua y excava un túnel para anidar.",
+        "Sin cola ahorquillada ni dorso azul, a diferencia de sus parientes del norte."
+      ],
+      "info": [
+        "Ave paseriforme de la familia Hirundinidae; un avión de río africano.",
+        "Pequeño, pardo por arriba y blanquecino por abajo, sin collar oscuro.",
+        "Ríos, lagunas y humedales del África subsahariana.",
+        "Caza insectos en vuelo bajo sobre el agua; anida en túneles en taludes de arena.",
+        "La golondrina común tiene cola ahorquillada y dorso azul; esta es parda y de cola corta.",
+        "Común y no amenazada; sus colonias dependen de taludes arenosos."
+      ]
+    },
+    {
+      "id": "columba-guinea",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/columba-guinea-1.webp",
+        "img/columba-guinea-2.webp"
+      ],
+      "nombre": "Columba guinea",
+      "alternativas": [
+        "Paloma de Guinea",
+        "Paloma moteada"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Columbiformes",
+      "cientifico": "Columba guinea",
+      "pistas": [
+        "Ave gris con el ala salpicada de blanco y un anillo rojo en torno al ojo.",
+        "Vive en roquedos y ciudades del África subsahariana, en bandos."
+      ],
+      "info": [
+        "Ave columbiforme de la familia Columbidae; una paloma africana.",
+        "Gris con manchas blancas en las alas y anillo rojo alrededor del ojo.",
+        "África subsahariana, en acantilados, roquedos y ciudades.",
+        "Gregaria; come semillas y granos en el suelo.",
+        "La paloma bravía es más clara y sin manchas blancas en el ala.",
+        "Muy abundante en África; no está amenazada."
+      ]
+    },
+    {
+      "id": "columba-arquatrix",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/columba-arquatrix-1.webp"
+      ],
+      "nombre": "Columba arquatrix",
+      "alternativas": [
+        "Paloma oliva",
+        "Paloma de Ramerón"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Columbiformes",
+      "cientifico": "Columba arquatrix",
+      "pistas": [
+        "Ave grande y oscura, moteada de blanco, con pico y anillo del ojo amarillos.",
+        "Vive en bosques de montaña del este y el sur de África y come frutos."
+      ],
+      "info": [
+        "Ave columbiforme de la familia Columbidae; una paloma de bosque africana.",
+        "Grande y oscura, con manchas blancas en el ala, pico amarillo y anillo ocular amarillo.",
+        "Este y sur de África, de Etiopía al Cabo; bosques de montaña y plantaciones.",
+        "Come frutos y bayas en los árboles; es gregaria fuera de la cría.",
+        "La paloma de Guinea es gris y de ojo rojo; esta es oscura y de ojo amarillo.",
+        "Localmente común, aunque depende del bosque; no está amenazada."
+      ]
+    },
+    {
+      "id": "phasianus-versicolor",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/phasianus-versicolor-2.webp"
+      ],
+      "nombre": "Phasianus versicolor",
+      "alternativas": [
+        "Faisán verde",
+        "Faisán verde japonés"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Phasianus versicolor",
+      "pistas": [
+        "Gallo de monte de plumaje esmeralda oscuro, sin collar blanco, originario de Japón.",
+        "La hembra es parda y pasa desapercibida; vive en bosques y campos nipones."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae; el faisán verde de Japón.",
+        "Macho verde oscuro con reflejos metálicos y sin collar blanco; hembra parda y críptica.",
+        "Endémico de Japón; introducido en Hawái y en Norteamérica.",
+        "Come semillas, brotes e insectos; nidifica en el suelo.",
+        "El faisán común es cobrizo y con collar blanco; algunos autores consideran al verde una subespecie suya.",
+        "No está amenazado; es un ave cinegética en Japón."
+      ]
+    },
+    {
+      "id": "caprimulgus-macrurus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/caprimulgus-macrurus-1.webp",
+        "img/caprimulgus-macrurus-2.webp"
+      ],
+      "nombre": "Caprimulgus macrurus",
+      "alternativas": [
+        "Chotacabras colilargo",
+        "Chotacabras de cola larga"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Caprimulgiformes",
+      "cientifico": "Caprimulgus macrurus",
+      "pistas": [
+        "Ave nocturna parda y mimética, con boca enorme que abre en vuelo y un apéndice caudal muy largo.",
+        "Descansa de día sobre la hojarasca y caza insectos al anochecer en Asia."
+      ],
+      "info": [
+        "Ave caprimulgiforme de la familia Caprimulgidae; un chotacabras asiático.",
+        "Plumaje pardo moteado y mimético, cola larga y boca muy ancha rodeada de cerdas.",
+        "Sur y sureste de Asia y Australia; bosques abiertos, sotos y bordes de camino.",
+        "Nocturno; caza insectos al vuelo al anochecer y descansa de día en el suelo.",
+        "Los demás chotacabras asiáticos tienen la cola más corta o el dibujo del ala distinto.",
+        "Su canto monótono, un «chock-chock» repetido, delata su presencia de noche."
+      ]
+    },
+    {
+      "id": "caprimulgus-asiaticus",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/caprimulgus-asiaticus-1.webp",
+        "img/caprimulgus-asiaticus-2.webp"
+      ],
+      "nombre": "Caprimulgus asiaticus",
+      "alternativas": [
+        "Chotacabras de la India",
+        "Chotacabras índico"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Caprimulgiformes",
+      "cientifico": "Caprimulgus asiaticus",
+      "pistas": [
+        "Ave nocturna de plumaje pardo listado que pasa el día inmóvil en el suelo.",
+        "En el sur de Asia su silbido repetido se oye al anochecer en matorrales secos."
+      ],
+      "info": [
+        "Ave caprimulgiforme de la familia Caprimulgidae; un chotacabras del sur de Asia.",
+        "Pardo grisáceo con manchas y listas, cola corta y alas puntiagudas.",
+        "India y sur de Asia; matorral seco, cultivos y claros de bosque.",
+        "Nocturno; caza insectos en vuelo y nidifica en el suelo, sin construir nido.",
+        "El chotacabras colilargo es mayor y tiene la cola mucho más larga.",
+        "Su silbido repetido en la oscuridad es lo que más se oye de él."
+      ]
+    },
+    {
+      "id": "lagopus-leucura",
+      "tipo": "animal",
+      "categoria": "Aves",
+      "imagenes": [
+        "img/lagopus-leucura-1.webp",
+        "img/lagopus-leucura-2.webp"
+      ],
+      "nombre": "Lagopus leucura",
+      "alternativas": [
+        "Perdiz nival de cola blanca",
+        "Lagópodo coliblanco"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Aves",
+      "orden": "Galliformes",
+      "cientifico": "Lagopus leucura",
+      "pistas": [
+        "Ave alpina cuyo plumaje invernal es inmaculado; mantiene claras las plumas del extremo trasero.",
+        "Vive por encima del bosque en las Rocosas y escarba en la nieve para dormir."
+      ],
+      "info": [
+        "Ave galliforme de la familia Phasianidae; una perdiz nival de Norteamérica.",
+        "Cambia de plumaje: blanco en invierno y pardo moteado en verano; cola blanca todo el año.",
+        "Montañas rocosas del oeste de Norteamérica, por encima del límite del bosque.",
+        "Come brotes, hojas y semillas; escarba en la nieve para refugiarse del frío.",
+        "La perdiz nival euroasiática es algo mayor y vive en la tundra y montañas del norte.",
+        "Es una de las aves que cría a mayor altitud en Norteamérica; no está amenazada."
+      ]
+    },
+    {
+      "id": "rhinolophus-ferrumequinum",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/rhinolophus-ferrumequinum-1.webp",
+        "img/rhinolophus-ferrumequinum-2.webp"
+      ],
+      "nombre": "Rhinolophus ferrumequinum",
+      "alternativas": [
+        "Murciélago de herradura grande",
+        "Murciélago grande de herradura"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Chiroptera",
+      "cientifico": "Rhinolophus ferrumequinum",
+      "pistas": [
+        "Quiróptero de talla considerable, con una hoja nasal ancha en forma de U sobre el hocico.",
+        "Duerme colgado en cuevas y desvanes y caza de noche guiándose por ultrasonidos."
+      ],
+      "info": [
+        "Quiróptero de la familia Rhinolophidae; el mayor de los murciélagos de herradura europeos.",
+        "Hocico con hoja nasal en herradura; pelaje pardo grisáceo y orejas grandes.",
+        "Europa, norte de África y Asia central y oriental; cuevas, minas y desvanes.",
+        "Insectívoro; caza de noche y emite ultrasonidos de unos 81 kHz.",
+        "El de herradura pequeño es mucho menor; los murciélagos de orejas largas no tienen hoja nasal.",
+        "En España está protegido y ha perdido refugios por molestias en cuevas y obras."
+      ]
+    },
+    {
+      "id": "rhinolophus-hipposideros",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/rhinolophus-hipposideros-1.webp"
+      ],
+      "nombre": "Rhinolophus hipposideros",
+      "alternativas": [
+        "Murciélago de herradura pequeño",
+        "Murciélago pequeño de herradura"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Chiroptera",
+      "cientifico": "Rhinolophus hipposideros",
+      "pistas": [
+        "Quiróptero diminuto, pardo rojizo, con una hoja nasal ancha en forma de U.",
+        "Se refugia en cuevas y desvanes y apenas se aleja de su colonia."
+      ],
+      "info": [
+        "Quiróptero de la familia Rhinolophidae; el menor de los murciélagos de herradura europeos.",
+        "Muy pequeño, pardo rojizo, con hoja nasal en herradura y orejas anchas.",
+        "Europa occidental y central, norte de África y Asia occidental; cuevas y edificios.",
+        "Caza insectos entre la vegetación; vuela bajo y es muy sedentario.",
+        "El de herradura grande casi le dobla el tamaño y tiene el pelaje grisáceo.",
+        "Especie protegida; muy sensible a las molestias en los refugios."
+      ]
+    },
+    {
+      "id": "neomys-fodiens",
+      "tipo": "animal",
+      "categoria": "Mamíferos",
+      "imagenes": [
+        "img/neomys-fodiens-1.webp",
+        "img/neomys-fodiens-2.webp"
+      ],
+      "nombre": "Neomys fodiens",
+      "alternativas": [
+        "Musgaño de agua",
+        "Musgaño patiblanco"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Mammalia",
+      "orden": "Eulipotyphla",
+      "cientifico": "Neomys fodiens",
+      "pistas": [
+        "Pequeño mamífero de dorso negro y vientre blanco que bucea en arroyos.",
+        "Su hocico largo y su saliva venenosa le ayudan a inmovilizar presas acuáticas."
+      ],
+      "info": [
+        "Del orden Eulipotyphla, familia Soricidae; un musgaño de hábitos acuáticos.",
+        "Dorso negro y vientre blanco, hocico largo y cola con quilla de pelos.",
+        "Europa y Asia templadas, junto a arroyos limpios, turberas y acequias.",
+        "Nada y bucea para cazar insectos, crustáceos y peces pequeños; su saliva es venenosa.",
+        "El musgaño de Cabrera es pardo y sin el contraste blanco y negro.",
+        "Indicador de aguas limpias; escaso y en regresión en el sur de su área."
+      ]
+    },
+    {
+      "id": "scophthalmus-rhomus",
+      "tipo": "animal",
+      "categoria": "Peces",
+      "imagenes": [
+        "img/scophthalmus-rhomus-2.webp"
+      ],
+      "nombre": "Scophthalmus rhombus",
+      "alternativas": [
+        "Rémol",
+        "Rombo",
+        "Rodaballo liso"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Actinopterygii",
+      "orden": "Pleuronectiformes",
+      "cientifico": "Scophthalmus rhombus",
+      "pistas": [
+        "Pez plano y redondeado con los dos ojos en el mismo lado y piel casi lisa.",
+        "Se entierra en la arena y cambia de tono para pasar desapercibido."
+      ],
+      "info": [
+        "Pez pleuronectiforme, familia Scophthalmidae; los dos ojos en el lado izquierdo.",
+        "Cuerpo redondeado y casi sin escamas, pardo con manchas claras y oscuras.",
+        "Atlántico este y Mediterráneo, sobre arena y fango, desde la orilla hasta unos 100 m.",
+        "Depredador de fondo; se entierra en la arena y cambia de color para camuflarse.",
+        "El rodaballo es mayor, más grueso y con tubérculos óseos; el gallo es más alargado y estrecho.",
+        "Se pesca con arrastre y palangre; su carne es apreciada, aunque menos que la del rodaballo."
+      ]
+    },
+    {
+      "id": "antimora-rostrata",
+      "tipo": "animal",
+      "categoria": "Peces",
+      "imagenes": [
+        "img/antimora-rostrata-2.webp"
+      ],
+      "nombre": "Antimora rostrata",
+      "alternativas": [
+        "Antimora azul",
+        "Bacaladilla azul",
+        "Violet cod"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Actinopterygii",
+      "orden": "Gadiformes",
+      "cientifico": "Antimora rostrata",
+      "pistas": [
+        "Pez negruzco de aguas muy profundas, con hocico corto y redondeado.",
+        "Se pesca por accidente a cientos de metros de hondura en casi todos los océanos."
+      ],
+      "info": [
+        "Pez gadiforme, familia Moridae; un pariente profundo del bacalao.",
+        "Cuerpo alargado y azul negruzco casi uniforme, con hocico corto y redondeado y dorsal larga.",
+        "Fondos batiales de casi todos los océanos, entre 350 y 3.000 m; lo habitual, entre 800 y 1.800 m.",
+        "Vive cerca del fondo y come invertebrados y carroña; crece despacio y es longevo.",
+        "Los granaderos tienen el hocico más afilado; las merluzas viven en aguas mucho menos profundas.",
+        "Tiene poco valor comercial; aparece en arrastres profundos y en estudios de aguas abisales."
+      ]
+    },
+    {
+      "id": "psammodromus-manuelae",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/psammodromus-manuelae-1.webp",
+        "img/psammodromus-manuelae-2.webp"
+      ],
+      "nombre": "Psammodromus manuelae",
+      "alternativas": [
+        "Lagartija colilarga occidental",
+        "Psammodromus algirus manuelae"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Psammodromus manuelae",
+      "pistas": [
+        "Reptil pardo de cola larguísima, con dos líneas claras a lo largo del dorso.",
+        "Endémica del oeste peninsular; se esconde entre hojarasca y matorral mediterráneo."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae; antes se incluía en Psammodromus algirus.",
+        "Lagartija parda con dos líneas claras en el dorso y cola muy larga, casi el doble del cuerpo.",
+        "Endemismo del oeste y centro de la península ibérica; matorral y bosque mediterráneo.",
+        "Insectívora y muy activa al sol; se refugia entre hojarasca y maleza y pone de 3 a 8 huevos.",
+        "La lagartija colilarga oriental es casi idéntica; los estudios de ADN las separaron en 2006.",
+        "Especie descrita en 2006; abundante y no amenazada."
+      ]
+    },
+    {
+      "id": "podarcis-filfolensis",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/podarcis-filfolensis-1.webp",
+        "img/podarcis-filfolensis-2.webp"
+      ],
+      "nombre": "Podarcis filfolensis",
+      "alternativas": [
+        "Lagartija de Malta",
+        "Lagartija filfola"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Podarcis filfolensis",
+      "pistas": [
+        "Reptil verde con puntos negros que vive en muros y rocas de unas islas mediterráneas.",
+        "Los machos lucen la garganta azulada; solo existe en el archipiélago maltés."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae; endémico del archipiélago de Malta y de islotes cercanos.",
+        "Lagartija robusta, verde con puntos negros; los machos, con garganta azulada.",
+        "Muros, rocas costeras y matorral bajo de las islas maltesas.",
+        "Insectívora y heliófila; pone de 2 a 4 huevos en primavera.",
+        "Otras lagartijas verdes del Mediterráneo viven en el continente o tienen el dibujo del dorso distinto.",
+        "La población de la isla de Filfla es la mayor; la especie no está amenazada."
+      ]
+    },
+    {
+      "id": "podarcis-tiliguerta",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/podarcis-tiliguerta-1.webp",
+        "img/podarcis-tiliguerta-2.webp"
+      ],
+      "nombre": "Podarcis tiliguerta",
+      "alternativas": [
+        "Lagartija tirrena",
+        "Lagartija de Cerdeña"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Podarcis tiliguerta",
+      "pistas": [
+        "Reptil esbelto de tonos pardos y verdosos con retícula oscura, de islas mediterráneas.",
+        "Solo vive en dos islas del Mediterráneo, desde la costa hasta unos 1.800 m."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae; endémico de Córcega y Cerdeña.",
+        "Lagartija esbelta, parda o verdosa con retícula oscura; unos 20 a 25 cm con la cola.",
+        "Terrenos secos y pedregosos de las dos islas, desde la costa hasta unos 1.800 m.",
+        "Insectívora y ovípara; la hembra pone entre 6 y 12 huevos.",
+        "La lagartija siciliana y la italiana viven en el continente; esta solo ocupa las islas tirrenas.",
+        "Muy abundante en las islas; no está amenazada."
+      ]
+    },
+    {
+      "id": "lacerta-trilineata",
+      "tipo": "animal",
+      "categoria": "Reptiles",
+      "imagenes": [
+        "img/lacerta-trilineata-1.webp",
+        "img/lacerta-trilineata-2.webp"
+      ],
+      "nombre": "Lacerta trilineata",
+      "alternativas": [
+        "Lagarto verde de los Balcanes",
+        "Lagarto verdinegro balcánico"
+      ],
+      "prioridad": "C",
+      "reino": "Animalia",
+      "grupo": "Reptilia",
+      "orden": "Squamata",
+      "cientifico": "Lacerta trilineata",
+      "pistas": [
+        "Reptil grande, de tonos esmeralda, con garganta azul en los machos y vientre amarillento.",
+        "El más común de los reptiles esmeralda del sureste europeo; frecuenta matorrales y dunas."
+      ],
+      "info": [
+        "Saurio de la familia Lacertidae; el lagarto verde más extendido de los Balcanes.",
+        "Grande y robusto, verde vivo; el macho tiene la garganta azul y el vientre amarillento.",
+        "Balcanes, de Croacia y Rumanía a Grecia y Turquía; matorral, bordes de cultivo y dunas.",
+        "Insectívoro y ovíparo; la hembra pone de 6 a 15 huevos.",
+        "El lagarto verde occidental es menor y vive en Europa occidental; este es mayor y balcánico.",
+        "Especie abundante, aunque pierde hábitat por la agricultura intensiva."
+      ]
     }
   ]
 };
