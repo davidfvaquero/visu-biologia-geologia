@@ -23,3 +23,61 @@ Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23).
 - **Nombres**: todos con el nombre aceptado actual (`Acanthodactylus maculatus`, `Rhinolophus mehelyi`, `Sorex coronatus`, `Sorex minutus`); sin cambios taxonómicos recientes.
 - **Fotos**: 13 webp de ~800 px y ≤84 KB, fondo natural conservado; revisadas en hoja de contactos y a tamaño final. Descartadas por manos, ejemplar muerto, ave demasiado pequeña o fondo artificial: `sprattus-sprattus` (3), `lepidorhombus-boscii` (6), `argentina-silus` (3), `gaidropsarus-argentatus` (2), `molva-dypterygia` (1), `coilia-dussumieri` (4), `crocidura-suaveolens` (8), `sorex-minutus` (7 de 10), `sorex-coronatus` (6 de 7), `aerodramus-maximus`, `riparia-congica`, `caprimulgus-badius`, `apus-niansae`, `rhinolophus-mehelyi` (la segunda toma de la misma obs., casi igual). Ninguna pasó a `img/dudosas/`: las descartadas eran claramente malas.
 - `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto» en estas 8 muestras.
+
+## Lote 18 · Invertebrados (t_9515f554)
+
+| Muestra | Tipo | Grupo | Prioridad | Fotos | Fuente y crédito |
+| --- | --- | --- | --- | --- | --- |
+| hydroporus-palustris | animal | Insectos | C | 2 | iNaturalist: obs. 358028593 (CC0, f_biguzzi) y obs. 385540645 (CC BY, zoobiolog) |
+| graphoderus-cinereus | animal | Insectos | C | 2 | iNaturalist: obs. 363344534 y 358684604 (CC BY, Viktor Strenada) |
+| hydroporus-memnonius | animal | Insectos | C | 2 | iNaturalist: obs. 310721836 (CC BY, Kim P.-Schmidt), dorsal y ventral |
+| hyphydrus-ovatus | animal | Insectos | C | 2 | iNaturalist: obs. de Sean Hartnett y Johan Kjær Prehn (CC BY) |
+| nido-de-vespa-velutina | animal | Insectos | B | 2 | iNaturalist: obs. 127053973 y 124904986 (CC0, vespawatch) |
+| blattella-germanica | animal | Insectos | C | 2 | iNaturalist: obs. 259235450 (CC0, a0959kedi) |
+| perla-marginata | animal | Insectos | B | 2 | iNaturalist: obs. 312851313 (CC BY, Jannis Ackermann) y obs. de luluchouette (CC BY) |
+| balanus-sp | animal | Otros artrópodos | B | 2 | iNaturalist: obs. de LJ Moore-McClelland y Dmitry Ivanov (CC BY) |
+| cribraria-cribraria | animal | Moluscos | C | 2 | iNaturalist: obs. 237425746 (CC BY, Debra Baker), dorso y base |
+| perumytilus-purpureus | animal | Moluscos | C | 2 | iNaturalist: obs. 32852597 (CC BY, Sandy Rae) y obs. de Boris Valderrama (CC BY); marca de agua recortada |
+| plica-gibbosa | animal | Moluscos | C | 1 | iNaturalist: obs. 10618241 (CC BY, Even Dankowicz) |
+| zygochlamys-delicatula | animal | Moluscos | C | 1 | iNaturalist: obs. 26216122 (CC BY, Javier) |
+| branchiostoma-lanceolatum | animal | Otros invertebrados | B | 1 | iNaturalist: foto 630426340 (CC BY 4.0, Adi Peter); regla recortada |
+| solaster-endeca | animal | Otros invertebrados | C | 2 | iNaturalist: fotos 609672912 (Vsevolod Rudyi) y 637483633 (Sean Vanderluit), CC BY 4.0 |
+
+- **Grupos y cupo**: Insectos 7, Otros artrópodos 1, Moluscos 4, Otros invertebrados 2 (14 muestras). El cupo de la tarjeta era ~10/4/6/4; el resto de filas B y C de esos cuatro grupos ya estaba publicado (a veces con otro id o con errata: `chazara-briseis`, `apamea-lithoxylaea`, `adalia-bipunctata`, `polybius-depurator`, `turritella-sp`, `ascidia-sp`, `nepa-cinerea`…) o no tiene foto con licencia válida y limpia.
+- **Sinónimos y duplicados**: comprobados contra `deck.js` y `lotes/*/*.json` por id **y por nombre** (la primera pasada por id falló con `chazara-briseis` y `hipparchia-fidia`, ya publicadas; sus fotos se restauraron con `guardia_publicadas.py --arreglar`). `glycimeris-glycimeris` = `Glycymeris glycymeris` y `haliotis-lamellosa` = `Haliotis tuberculata`, ya publicadas: no se repiten.
+- **Nombres**: `Liocarcinus depurator` se publicó como `Polybius depurator`, no se repite. `Perla marginata` (Plecoptera) venía clasificada en Moluscos en la lista y `Solaster endeca` en Otros artrópodos: se colocan en su grupo correcto (Insectos y Otros invertebrados).
+- **Fotos descartadas por no ser limpias**: `tapinoma-erraticum` (dedos, etiquetas, hormigas diminutas), `chaetopterus-variopedatus` (tubo irreconocible, marca de agua), `macropodia-tenuirostris`, `inachus-leptochirus` y `turritopsis-nutricula` (solo CC BY-NC o especímenes en frasco con etiqueta), `mytilaster-minimus` y `crenella-decussata` (fotos de lote del museo con etiquetas y tubos), `hydroides-norvegicus` y `lanterna-de-aristoteles` (Commons bloqueado por límite de peticiones al terminar el lote; quedan para otro lote).
+- **Fotos dudosas**: ninguna pasó a `img/dudosas/` ni a `claude/fotos-dudosas.json`.
+- `python3 herramientas/validar_lote.py 1701-1800`: sin fallos en estas 14 muestras (los avisos que quedan son de otros grupos del mismo lote).
+
+## 14. Lote 18, plantas, hongos y líquenes (t_82debe43, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **15 plantas y 4 hongos/líquenes** (19 muestras, 52 fotos) en `lotes/1701-1800/Plantas.json` y `lotes/1701-1800/Hongos.json`, todas de prioridad C, con ficha de 6 líneas y 2 pistas.
+
+| id | Grupo | Fotos | Origen de las fotos |
+| --- | --- | --- | --- |
+| asphodelus-aestivus | Plantas | 3 | iNaturalist (CC BY) |
+| foeniculum-vulgare | Plantas | 3 | iNaturalist (CC0 y CC BY, zebedeugalinha) |
+| dipsacus-fullonum | Plantas | 2 | iNaturalist (CC BY) |
+| buxus-sempervirens | Plantas | 3 | iNaturalist (CC BY y CC0) |
+| spartium-junceum | Plantas | 2 | iNaturalist (CC BY y CC0) |
+| populus-nigra | Plantas | 3 | iNaturalist (CC0) |
+| juglans-regia | Plantas | 3 | iNaturalist (CC0 y CC BY) |
+| ulmus-minor | Plantas | 2 | iNaturalist (CC0 y CC BY) |
+| ficus-carica | Plantas | 3 | iNaturalist (CC BY y CC0) |
+| malva-sylvestris | Plantas | 3 | iNaturalist (CC BY y CC0) |
+| helleborus-foetidus | Plantas | 3 | iNaturalist (CC BY y CC0) |
+| polystichum-setiferum | Plantas | 3 | iNaturalist (CC BY) |
+| tortula-muralis | Plantas | 3 | iNaturalist (CC BY y CC0) |
+| fucus-serratus | Plantas | 3 | iNaturalist (CC0) |
+| nitella-flexilis | Plantas | 2 | iNaturalist (CC BY, Ane Hos) |
+| suillus-luteus | Hongos y líquenes | 3 | iNaturalist (CC0 y CC BY) |
+| tricholoma-terreum | Hongos y líquenes | 3 | iNaturalist (CC BY) |
+| marasmius-oreades | Hongos y líquenes | 3 | iNaturalist (CC0 y CC BY) |
+| cladonia-pyxidata | Hongos y líquenes | 2 | iNaturalist (CC BY) |
+
+- **Pendiente resuelto**: `nitella-flexilis` (Plantas, C) estaba en `lotes/pendientes-foto/Plantas.json` desde el lote 17. Entra con dos fotos subacuáticas del alga sobre fondo de arena, sin manos ni bandejas (iNaturalist, CC BY). El fichero `lotes/pendientes-foto/Plantas.json` queda **vacío**. `lotes/pendientes-foto/Hongos.json` ya estaba vacío y sigue vacío.
+- **Lista agotada en ambos grupos**: las filas B libres de Plantas son siete y todas inservibles (`jacinto-de` es una variedad de cuarzo; `drosera-rotudifolia`, `gramínea:-bromus`, `phyllitis-scolopendrium.` y `vaccinum-mytilus` son erratas de especies ya publicadas; `lingulodinium-polyedra` y `oscillatoria-limosa` son microalgas sin micrografía limpia). En Hongos y líquenes las tres B libres son erratas o nombres no identificables (`emandinea-punctata`, `garantiana-sp.`, `ramalina-delicata`) y no hay ninguna C libre. Por eso las 19 muestras son taxones C del grupo que faltaban en el `deck`, elegidos entre los más habituales en los visus.
+- **Sinónimos comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ninguno de los 19 ids ni de sus nombres estaba publicado (`Sorbus aria` = `Aria edulis`, ya en el deck, por eso no se usa). Nombres con la grafía aceptada actual.
+- **Fotos**: 52 webp de ~800 px y ≤86 KB, fondo natural conservado (seres vivos), revisadas en hojas de contactos de 6 y después a tamaño final. Descartadas por manos, fondos negros o de estudio, ejemplares diminutos, dibujos o tomas casi iguales: `eucalyptus-globulus` (todas eran corteza o hojas sobre fondo negro), `foeniculum-vulgare` (las primeras candidatas solo tenían hojas; se sustituyeron por umbelas, mata y roseta), `asphodelus-aestivus` (4 de 10), `dipsacus-fullonum` (6), `buxus-sempervirens` (2), `spartium-junceum` (5), `ficus-carica` (4), `tortula-muralis` (4), `fucus-serratus` (5), `tricholoma-terreum` (3), `marasmius-oreades` (4), `cladonia-pyxidata` (7, casi todas mostraban otro liquen foliáceo). Ninguna pasó a `img/dudosas/`: las descartadas eran claramente malas.
+- `python3 herramientas/validar_lote.py 1701-1800`: «lote correcto» en las 19 muestras.

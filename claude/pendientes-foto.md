@@ -712,3 +712,15 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **No entran, sin ficha y sin pasar a pendientes**: `gaidropsarus-argentatus` y `molva-dypterygia` (Peces; 1-3 fotos de ejemplar en cubierta), `coilia-dussumieri` (Peces; ejemplares muertos sobre barco), `crocidura-suaveolens` (Mamíferos; todas las fotos son de animal muerto o en mano), `aerodramus-maximus` (Aves; solo colonia en cueva con vigas), `riparia-congica` (Aves; aves diminutas en un talud de arena) y `caprimulgus-badius` (Aves; nombre no válido en iNaturalist, no se pudo comprobar especie).
 - **Grupos agotados**: Anfibios no tiene ninguna fila B/C libre (las cuatro son sinónimos ya publicados o no son anfibios) y Aves tiene 116 de 120 especies publicadas; el resto de filas B/C son erratas de especies ya presentes. Cobertura y causas en `claude/visu-total-muestras-1701-1800.md`.
 - Ninguna foto pasó a `img/dudosas/`: las descartadas eran claramente malas (manos, ejemplar muerto, ave diminuta).
+
+## 6. Lote 18 (invertebrados) — 2026-12-11
+
+- **Resueltas y pasadas a `lotes/1701-1800/`** (ya con fotos): `hydroporus-palustris`, `graphoderus-cinereus`, `hydroporus-memnonius`, `hyphydrus-ovatus` y `nido-de-vespa-velutina` (Insectos); `balanus-sp` (Otros artrópodos); `zygochlamys-delicatula` (Moluscos); `branchiostoma-lanceolatum` (Otros invertebrados). Se borran de los ficheros de pendientes.
+- **Siguen pendientes**:
+  - `tapinoma-erraticum` (Insectos): las fotos con licencia válida son de hormigas sobre dedos, con etiqueta de museo o tan pequeñas que no se reconocen; ninguna limpia a 700 px.
+  - `chaetopterus-variopedatus` (Otros invertebrados): solo hay dos fotos de iNaturalist y el tubo no se distingue (algas, agua turbia y una marca de agua); en Commons solo láminas antiguas.
+
+## 15. Lote 18, plantas, hongos y líquenes (t_82debe43, deepseek) — 2026-12-11
+- **`nitella-flexilis`** (Plantas, C): **resuelta**. Sale de `lotes/pendientes-foto/Plantas.json` (que queda vacío) y entra en `lotes/1701-1800/Plantas.json` con dos fotos subacuáticas del alga sobre arena (iNaturalist, CC BY, Ane Hos).
+- **No entran y no tenían ficha**: `eucalyptus-globulus` (descartado en este lote: solo corteza y hojas sobre fondo negro), y las filas B libres de la lista, que siguen siendo erratas o microalgas sin foto limpia (`drosera-rotudifolia`, `gramínea:-bromus`, `phyllitis-scolopendrium.`, `vaccinum-mytilus`, `jacinto-de`, `lingulodinium-polyedra`, `oscillatoria-limosa`, `emandinea-punctata`, `garantiana-sp.`, `ramalina-delicata`).
+- `lotes/pendientes-foto/Hongos.json` estaba y sigue vacío. Ninguna foto pasó a `img/dudosas/`.

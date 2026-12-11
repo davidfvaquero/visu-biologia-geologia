@@ -683,12 +683,6 @@
     "enlace": "https://www.inaturalist.org/observations/222106384",
     "url": "https://www.inaturalist.org/observations/222106384"
   },
-  "apamea-lithoxylea-1": {
-    "autor": "Ian Kimber",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/0",
-    "url": "https://www.inaturalist.org/observations/0"
-  },
   "apamea-monoglypha-1": {
     "autor": "SteveM4560",
     "licencia": "CC BY",
@@ -1397,6 +1391,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Balanus_perforatus.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Balanus_perforatus.jpg"
   },
+  "balanus-sp-1": {
+    "autor": "(c) LJ Moore-McClelland, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/197841368",
+    "url": "https://www.inaturalist.org/observations/197841368"
+  },
+  "balanus-sp-2": {
+    "autor": "(c) Dmitry Ivanov, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/257729373",
+    "url": "https://www.inaturalist.org/observations/257729373"
+  },
   "balistes-capriscus-1": {
     "autor": "Ben Jobson",
     "licencia": "CC BY",
@@ -1600,6 +1606,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
+  },
+  "blattella-germanica-1": {
+    "autor": "a0959kedi",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/259235450",
+    "url": "https://www.inaturalist.org/observations/259235450"
+  },
+  "blattella-germanica-2": {
+    "autor": "a0959kedi",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/259235450",
+    "url": "https://www.inaturalist.org/observations/259235450"
   },
   "blenda-1": {
     "autor": "James St. John",
@@ -1816,6 +1834,12 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/497041287",
     "url": "https://www.inaturalist.org/photos/497041287"
+  },
+  "branchiostoma-lanceolatum-1": {
+    "autor": "Adi Peter",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/630426340",
+    "url": "https://www.inaturalist.org/photos/630426340"
   },
   "branta-leucopsis-1": {
     "autor": "alanawheat",
@@ -4016,6 +4040,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Cyrano_lunar_crater.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cyrano_lunar_crater.jpg"
   },
+  "cribraria-cribraria-1": {
+    "autor": "(c) Debra Baker, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237425746",
+    "url": "https://www.inaturalist.org/observations/237425746"
+  },
+  "cribraria-cribraria-2": {
+    "autor": "(c) Debra Baker, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/237425746",
+    "url": "https://www.inaturalist.org/observations/237425746"
+  },
   "crinoides-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -5791,14 +5827,14 @@
   "foeniculum-vulgare-2": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/694643730",
-    "url": "https://www.inaturalist.org/photos/694643730"
+    "enlace": "https://www.inaturalist.org/photos/708916416",
+    "url": "https://www.inaturalist.org/photos/708916416"
   },
   "foeniculum-vulgare-3": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/755662011",
-    "url": "https://www.inaturalist.org/photos/755662011"
+    "enlace": "https://www.inaturalist.org/photos/737202448",
+    "url": "https://www.inaturalist.org/photos/737202448"
   },
   "foliculo-piloso-1": {
     "autor": "Mikael Häggström",
@@ -6535,6 +6571,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Granulito.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Granulito.jpg"
   },
+  "graphoderus-cinereus-1": {
+    "autor": "(c) Viktor Strenada, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/363344534",
+    "url": "https://www.inaturalist.org/observations/363344534"
+  },
+  "graphoderus-cinereus-2": {
+    "autor": "(c) Viktor Strenada, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/358684604",
+    "url": "https://www.inaturalist.org/observations/358684604"
+  },
   "graphosoma-lineatum-1": {
     "autor": "Quartl",
     "licencia": "CC BY-SA 3.0",
@@ -6818,10 +6866,10 @@
     "url": "https://www.inaturalist.org/photos/740760250"
   },
   "helleborus-foetidus-2": {
-    "autor": "Thomas Koffel",
+    "autor": "zebedeugalinha",
     "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/254822368",
-    "url": "https://www.inaturalist.org/photos/254822368"
+    "enlace": "https://www.inaturalist.org/photos/465376619",
+    "url": "https://www.inaturalist.org/photos/465376619"
   },
   "helleborus-foetidus-3": {
     "autor": "zebedeugalinha",
@@ -7105,6 +7153,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Hydnum_repandum_semmelstoppelpilz.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hydnum_repandum_semmelstoppelpilz.jpg"
   },
+  "hydroporus-memnonius-1": {
+    "autor": "(c) Kim P.-Schmidt, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/310721836",
+    "url": "https://www.inaturalist.org/observations/310721836"
+  },
+  "hydroporus-memnonius-2": {
+    "autor": "(c) Kim P.-Schmidt, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/310721836",
+    "url": "https://www.inaturalist.org/observations/310721836"
+  },
+  "hydroporus-palustris-1": {
+    "autor": "f_biguzzi",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/358028593",
+    "url": "https://www.inaturalist.org/observations/358028593"
+  },
+  "hydroporus-palustris-2": {
+    "autor": "(c) Винер Фаритович Хабибуллин, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/385540645",
+    "url": "https://www.inaturalist.org/observations/385540645"
+  },
   "hygrobia-hermanni-1": {
     "autor": "helen867",
     "licencia": "CC BY",
@@ -7146,6 +7218,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/556031087",
     "url": "https://www.inaturalist.org/photos/556031087"
+  },
+  "hyphydrus-ovatus-1": {
+    "autor": "(c) Sean Hartnett, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/213530146",
+    "url": "https://www.inaturalist.org/observations/213530146"
+  },
+  "hyphydrus-ovatus-2": {
+    "autor": "(c) Johan Kjær Prehn, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/213561069",
+    "url": "https://www.inaturalist.org/observations/213561069"
   },
   "hypogymnia-physodes-1": {
     "autor": "Norbert Nagel",
@@ -9539,6 +9623,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg"
   },
+  "nido-de-vespa-velutina-1": {
+    "autor": "vespawatch",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/127053973",
+    "url": "https://www.inaturalist.org/observations/127053973"
+  },
+  "nido-de-vespa-velutina-2": {
+    "autor": "vespawatch",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/124904986",
+    "url": "https://www.inaturalist.org/observations/124904986"
+  },
+  "nitella-flexilis-1": {
+    "autor": "Ane Hos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/307382804",
+    "url": "https://www.inaturalist.org/photos/307382804"
+  },
+  "nitella-flexilis-2": {
+    "autor": "Ane Hos",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/307384879",
+    "url": "https://www.inaturalist.org/photos/307384879"
+  },
   "nitella-opaca-1": {
     "autor": "Andre Hosper",
     "licencia": "cc by 4.0",
@@ -10451,11 +10559,35 @@
     "enlace": "",
     "url": ""
   },
+  "perla-marginata-1": {
+    "autor": "(c) Jannis Ackermann, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/312851313",
+    "url": "https://www.inaturalist.org/observations/312851313"
+  },
+  "perla-marginata-2": {
+    "autor": "(c) luluchouette, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/183331047",
+    "url": "https://www.inaturalist.org/observations/183331047"
+  },
   "permafrost-1": {
     "autor": "Western Arctic National Parklands",
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Permafrost_Polygons_(8434155572).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Permafrost_Polygons_(8434155572).jpg"
+  },
+  "perumytilus-purpureus-1": {
+    "autor": "(c) Sandy Rae, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/32852597",
+    "url": "https://www.inaturalist.org/observations/32852597"
+  },
+  "perumytilus-purpureus-2": {
+    "autor": "(c) Boris Valderrama, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/337949801",
+    "url": "https://www.inaturalist.org/observations/337949801"
   },
   "petromyzon-marinus-1": {
     "autor": "Ian Manning",
@@ -10984,6 +11116,12 @@
     "licencia": "dominio público (NASA)",
     "enlace": "https://images.nasa.gov/details/PIA13121",
     "url": "https://images.nasa.gov/details/PIA13121"
+  },
+  "plica-tuberculosa-1": {
+    "autor": "(c) Even Dankowicz, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/10618241",
+    "url": "https://www.inaturalist.org/observations/10618241"
   },
   "pliegue-anticlinal-1": {
     "autor": "Rudi Winter",
@@ -12752,6 +12890,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/418542304",
     "url": "https://www.inaturalist.org/observations/418542304"
+  },
+  "solaster-endeca-1": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/609672912",
+    "url": "https://www.inaturalist.org/photos/609672912"
+  },
+  "solaster-endeca-2": {
+    "autor": "Sean Vanderluit",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/637483633",
+    "url": "https://www.inaturalist.org/photos/637483633"
   },
   "solea-solea-1": {
     "autor": "Julien Renoult",

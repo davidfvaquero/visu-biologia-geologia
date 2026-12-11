@@ -1,0 +1,66 @@
+[
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/branchiostoma-lanceolatum-1.webp"
+    ],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": [
+      "Anfioxo",
+      "Anfioxo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Branchiostomidae",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido, de pocos centímetros, enterrado en arena limpia.",
+      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
+    ],
+    "info": [
+      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
+      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y músculos en forma de V.",
+      "Arenas limpias de la orilla y del submareal del Atlántico noreste y el Mediterráneo.",
+      "Se entierra en la arena con la boca fuera y filtra el agua; nada en tramos cortos.",
+      "Parece un pez, pero no tiene cráneo, mandíbulas ni aletas pares.",
+      "Es clave para estudiar el origen de los vertebrados."
+    ]
+  },
+  {
+    "id": "solaster-endeca",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [
+      "img/solaster-endeca-1.webp",
+      "img/solaster-endeca-2.webp"
+    ],
+    "nombre": "Solaster endeca",
+    "alternativas": [
+      "Solaster endecaocto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Asteroidea",
+    "orden": "Solasteridae",
+    "cientifico": "Solaster endeca",
+    "pistas": [
+      "Estrella de mar de brazos numerosos, rosada o anaranjada, en fondos fríos.",
+      "Es voraz: devora otras estrellas y erizos casi de su tamaño."
+    ],
+    "info": [
+      "Equinodermo de la familia Solasteridae (estrellas de mar).",
+      "De 8 a 11 brazos y hasta 20 cm; rojiza, rosada o anaranjada, con la superficie rugosa.",
+      "Fondos de arena, fango y roca, desde la orilla hasta varios cientos de metros, en el Atlántico norte.",
+      "Depredador voraz: come otras estrellas, erizos y moluscos, y evagina el estómago.",
+      "Sus muchos brazos la separan de las estrellas de cinco; otras Solaster tienen menos.",
+      "Se reproduce en primavera y soporta aguas muy frías."
+    ]
+  }
+]
