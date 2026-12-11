@@ -33,9 +33,7 @@
     "categoria": "Moluscos",
     "imagenes": [],
     "nombre": "Plicatula gibbosa",
-    "alternativas": [
-      "Plicatula tuberculosa"
-    ],
+    "alternativas": [],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
@@ -50,7 +48,7 @@
       "Molusco bivalvo de la familia Plicatulidae.",
       "Concha triangular de hasta 3 cm, con 5-7 costillas radiales que forman zigzag en el borde.",
       "Aguas someras del Atlántico occidental, desde Carolina del Norte hasta Brasil.",
-      "Vive cementada por la valva izquierda a rocas, corales o conchas, y filtra plancton.",
+      "Vive cementada por una valva a rocas, corales o conchas, y filtra plancton.",
       "Se distingue de las ostras por su tamaño pequeño y sus costillas marcadas.",
       "Las dos valvas encajan tan bien que cuesta separarlas sin romperlas."
     ]

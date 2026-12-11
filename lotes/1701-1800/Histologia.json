@@ -17,7 +17,7 @@
     ],
     "info": [
       "Estómago: pared con mucosa oxíntica y glándulas tubulares rectas.",
-      "Corte teñido con hematoxilina-eosina; vista de conjunto de la pared.",
+      "Corte teñido con hematoxilina-eosina; micrografías de la mucosa gástrica a bajo aumento.",
       "Epitelio cilíndrico simple con fositas; glándulas apretadas en la mucosa y submucosa laxa debajo.",
       "El esófago tiene epitelio plano estratificado y el intestino, vellosidades; aquí hay fositas y glándulas rectas.",
       "Segrega ácido clorhídrico y pepsinógeno para digerir las proteínas y se protege con moco.",
@@ -30,7 +30,7 @@
     "categoria": "Histología",
     "imagenes": ["img/piel-1.webp"],
     "nombre": "Piel",
-    "alternativas": ["Tejido cutáneo", "Epidermis y dermis", "Piel gruesa"],
+    "alternativas": ["Tejido cutáneo", "Epidermis y dermis"],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
