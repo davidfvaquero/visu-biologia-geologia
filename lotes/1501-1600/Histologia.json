@@ -1,0 +1,27 @@
+[
+  {
+    "id": "epitelio-plano-simple",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/epitelio-plano-simple-1.webp", "img/epitelio-plano-simple-2.webp"],
+    "nombre": "Epitelio plano simple",
+    "alternativas": ["Epitelio escamoso simple", "Epitelio pavimentoso simple"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido epitelial",
+    "orden": "Epitelio simple",
+    "pistas": [
+      "Una sola capa de células aplanadas, como losas, tapiza cavidades y vasos.",
+      "Al microscopio parece un mosaico de piezas planas con un núcleo central; por ella difunden gases y líquidos."
+    ],
+    "info": [
+      "Tejido epitelial simple: una sola capa de células aplanadas sobre una lámina basal.",
+      "Extendido (whole mount) de epitelio humano, teñido; 100× y 200×.",
+      "Células poligonales y muy aplanadas, de bordes marcados y núcleo central; encajan como un mosaico.",
+      "El epitelio estratificado tiene varias capas y el cilíndrico, células altas; aquí es una sola capa plana.",
+      "Reviste superficies y cavidades y permite el intercambio rápido de gases y líquidos por difusión.",
+      "En el mesotelio (pleura y peritoneo), el endotelio de los vasos y la pared de los alvéolos."
+    ]
+  }
+]
