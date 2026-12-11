@@ -27,3 +27,49 @@ Ninguna fila quedaba en `lotes/pendientes-foto/Plantas.json` ni `lotes/pendiente
 - **Nombres**: `Isoetes velata` se publica así (la lista traía «Isoetes Setacea/Velata» en femenino); en `alternativas` va `Isoetes velatum`. `Caloplaca cerina` lleva `Caloplaca` como alternativa porque la fila de la lista era solo el género. Ningún id duplicado.
 - **Fotos**: 27 imágenes de Wikimedia Commons e iNaturalist (CC0, CC BY, CC BY-SA, dominio público), ~700-800 px de lado mayor y ≤90 KB, con fondo natural conservado. Se revisaron a ojo en hojas de contacto (≤8 por hoja) y a tamaño final; se descartaron las que tenían manos, etiquetas, dibujos o ejemplar diminuto, y se recortaron las barras de escala con texto de `nitella-flexilis` y `zygnema-sp`. Ninguna pasó a `img/dudosas/`. Crédito individual en `creditos.json`.
 - `python3 herramientas/validar_lote.py 1501-1600`: sin fallos en estas 12 muestras (los fallos que quedan son de fragmentos de otras tarjetas de la misma carpeta, con ids ya montados en `deck.js`).
+
+## Lote 16 · Vertebrados (tarjeta t_29df5e25, perfil deepseek)
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **21 muestras y 35 fotos**: Peces 5, Reptiles 3, Aves 10, Mamíferos 3.
+
+- **Pendientes**: los 4 peces que quedaban en `lotes/pendientes-foto/Peces.json` (brosme, espadín, carbonero, gallo de cuatro manchas) entran con su ficha y sus pistas; el fichero queda vacío.
+- **Sinónimos y erratas comprobados** contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: `cottus-bubalis` (= *Taurulus bubalis*), `triturus-vulgaris` (= *Lissotriton vulgaris*), `bufo-calamita` (= *Epidalea calamita*), `lacerta-lepida` (= *Timon lepidus*), `lacerta-monticola` (= *Iberolacerta monticola*), `lacerta-viridis`, `morus-basana`, `bureo-lagopus`, `circus-pygarus`, `hieraaetus-fasciatus`, `tetrax-tetrao`, `lagopus-mutus`, `apus-melba`, `percnopterus-*`, `talpa-talpa`, `felis-pardina`, `equus-africanus` ya estaban publicados, así que todas las filas B de los cuatro grupos estaban agotadas y lo que entra es prioridad C del grupo.
+- **Nombres y descartes de especie**: `falco-biroides` (errata de la lista) se publica como **Falco biarmicus**; `caprimulgus-enarratus` como **Gactornis enarratus** (nombre actual, el antiguo queda en `alternativas`). El canguro rojo (`macropus-rufus`, `osphranter-rufus` en la nomenclatura más reciente) se descarta: ya está publicado como `osphranter-rufus` desde el lote 0901-1000, así que la fila está cubierta; en su lugar entra la musaraña común como tercera muestra de Mamíferos. Ningún id duplicado.
+- **Fuera por falta de foto limpia y segura**: `Podarcis melissellensis` y `Podarcis plicatus` (sin fotos con licencia válida; las de Commons con ese nombre son de *P. melisellensis*, otra especie), `Psammodromus microdactylus` (su única foto lleva dedos sobre la roca), `Psammodromus jeanneae` (taxonomía discutida), `Acanthodactylus maculatus` (sinónimo de *A. erythrurus*, ya publicado) y los peces `argentina-sphyraena`, `mora-moro`, `molva-dypterygia`, `lepidion-lepidion`, `coilia-dussumieri` (solo otolitos, dibujos, ejemplares con regla o montones de captura). Grupos que quedan por debajo del cupo: Peces 5 de 6 y Reptiles 3 de 4.
+- **Fotos**: 35 imágenes de iNaturalist y Wikimedia Commons (CC0, CC BY, CC BY-SA), ~700-800 px de lado mayor y ≤90 KB, con el fondo natural conservado. Revisadas a ojo en hojas de contacto (≤8) y a tamaño final: se descartaron las que tenían manos, reglas, etiquetas, texto o ejemplar diminuto, y se recortaron los dedos de una foto de espadín y el borde de una de carbonero. Varias muestras llevan una sola foto porque no había una segunda toma limpia y distinta.
+- `python3 herramientas/validar_lote.py 1501-1600`: sin fallos en estas 21 muestras (los que quedan son de fragmentos de otras tarjetas de la misma carpeta).
+
+| id | Grupo | Prioridad | Fotos |
+| --- | --- | --- | --- |
+| brosme-brosme | Peces | C | 2 |
+| sprattus-sprattus | Peces | C | 1 |
+| pollachius-virens | Peces | C | 2 |
+| lepidorhombus-boscii | Peces | C | 1 |
+| argentina-silus | Peces | C | 1 |
+| lacerta-strigata | Reptiles | C | 2 |
+| podarcis-raffonei | Reptiles | C | 1 |
+| podarcis-gaigeae | Reptiles | C | 1 |
+| falco-biarmicus | Aves | C | 2 |
+| cypsiurus-parvus | Aves | C | 2 |
+| aerodramus-fuciphagus | Aves | C | 2 |
+| caprimulgus-jotaka | Aves | C | 2 |
+| gactornis-enarratus | Aves | C | 2 |
+| caprimulgus-madagascariensis | Aves | C | 2 |
+| caprimulgus-affinis | Aves | C | 2 |
+| riparia-chinensis | Aves | C | 2 |
+| apus-niansae | Aves | C | 1 |
+| hirundo-tahitica | Aves | C | 1 |
+| sorex-araneus | Mamíferos | C | 2 |
+| erinaceus-concolor | Mamíferos | C | 2 |
+| rhinolophus-euryale | Mamíferos | C | 2 |
+
+## Lote 16 · Invertebrados (tarjeta t_b6500bd3, perfil deepseek)
+
+Cupo de la tarjeta: Insectos 10, Otros artrópodos 4, Moluscos 6, Otros invertebrados 4 (~24). Se entregan **10 muestras y 12 fotos**: Insectos 5, Moluscos 2, Otros artrópodos 1, Otros invertebrados 2.
+
+- **Pendientes**: `eurynome-aspera`, `branchiostoma-lanceolatum` y `chaetopterus-variopedatus` salen de `lotes/pendientes-foto/` con su ficha y sus pistas ya escritas (se les añaden fotos). Quedan en el fichero, ya publicados en `deck.js` y por tanto sin sentido como pendientes, `glycymeris-glycymeris`, `pteria-hirundo` y `liocarcinus-depurator`: los tres están ya montados (este último como `polybius-depurator`, su nombre actual). No se tocan esos ficheros para no pisar el trabajo de otras tarjetas.
+- **Filas B/C libres**: con los grupos ya casi llenos (Insectos 135, Moluscos 72, Otros artrópodos 52, Otros invertebrados 46 en `deck.js`), lo que queda en `claude/visu-total-lista.md` son las filas C de cola. Se comprobaron sinónimos y erratas: `nepa-cinérea` (= `nepa-cinerea`), `apamea-lithoxylea` (= `apamea-lithoxylaea`), `chazara-brises` (= `chazara-briseis`), `myrmica-sabinleti` (= `myrmica-sabuleti`), `dytsicus-marginalis`, `adyalia-bipunctata` (= `adalia-bipunctata`), `vulpes-germanica` (Vespula), `lima-hians` (= `limaria-hians`), `septifer-forskal` (= `septifer-bilocularis`) y `arcanoa` (= `arca-noae`): todas ya montadas. También se descartaron las filas que no son del grupo (`Perla marginata` es un plecóptero, `Vibrio cholerae` una bacteria, `Chelonia mydas` un reptil).
+- **Fuera por falta de foto limpia y segura** (mejor menos muestras que fotos dudosas): `hydroporus-palustris`, `hyphydrus-ovatus`, `hydroporus-memnonius`, `graphoderus-zonatus` y `tapinoma-erraticum` (Insectos): en Commons solo hay láminas antiguas y en iNaturalist ejemplares sobre papel blanco, con regla o con etiqueta manuscrita; `crenella-decussata`, `mytilaster-minimus`, `lithophaga-arabica` y `haliotis-lamellosa` como segunda foto (Moluscos): las únicas imágenes son cajas de museo con etiquetas, montajes de varias valvas sobre fondo negro con escala o conchas en la mano; `inachus-leptochirus`, `macropodia-tenuirostris`, `munida-tenella`, `clibanarius-misanthropus` y `balanus-sp.` (Otros artrópodos) y `turritopsis-nutricula`, `hydroides-norvegicus`, `ascidia-sp.`, `cerianthus-sp.` (Otros invertebrados): sin fotos con licencia válida salvo láminas o duplicados de especies ya publicadas. Grupos que quedan por debajo del cupo: Insectos 5 de 10, Otros artrópodos 1 de 4, Moluscos 2 de 6, Otros invertebrados 2 de 4.
+- **Nombres**: `hipparchia-fidia` corrige la errata `hipparchia-fidipennis` de la lista. `Haliotis lamellosa` se publica como especie (a veces tratada como forma de *H. tuberculata*) y así se aclara en la ficha. Ningún id duplicado.
+- **Fotos**: 12 imágenes de iNaturalist y Wikimedia Commons (CC0, CC BY, CC BY-SA), 800 px de lado mayor y ≤90 KB, fondo natural conservado. Revisadas a ojo en hojas de contacto (≤6) y a tamaño final; se descartaron manos, reglas, etiquetas de museo, montajes, fondos blancos de estudio, marcas de agua y ejemplares diminutos, y se recortó el ejemplar diminuto de `branchiostoma-lanceolatum`. Varias muestras llevan una sola foto porque no había una segunda toma limpia. Ninguna pasó a `img/dudosas/`. Crédito individual en `creditos.json`.
+- `python3 herramientas/validar_lote.py 1501-1600`: sin fallos en estas 10 muestras (los que quedan son de fragmentos de otras tarjetas de la misma carpeta).

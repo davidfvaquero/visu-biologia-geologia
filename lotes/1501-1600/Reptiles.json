@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lacerta-strigata",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-strigata-1.webp",
+      "img/lacerta-strigata-2.webp"
+    ],
+    "nombre": "Lacerta strigata",
+    "alternativas": [
+      "Lagarto verde del Cáucaso",
+      "Lagarto de cinco rayas"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta strigata",
+    "pistas": [
+      "Reptil grande y robusto, esmeralda, con varias líneas claras a lo largo del dorso.",
+      "Habita matorrales y riberas entre el mar Negro y el Caspio; los machos lucen la garganta azulada."
+    ],
+    "info": [
+      "Saurio de la familia Lacertidae (lagartos verdaderos), género Lacerta.",
+      "Lagarto grande y robusto, verde esmeralda con cinco estrías claras; macho con garganta azulada.",
+      "Cáucaso y Próximo Oriente: Georgia, Armenia, Azerbaiyán, Turquía, Irán y Turkmenistán; matorral y riberas.",
+      "Insectívoro y ovíparo; se asolea en piedras y troncos y está activo de primavera a otoño.",
+      "El lagarto verde europeo y el occidental son parientes próximos; este se distingue por sus cinco rayas.",
+      "Especie abundante (preocupación menor en la UICN); no vive en la península ibérica."
+    ]
+  },
+  {
+    "id": "podarcis-raffonei",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/podarcis-raffonei.webp"
+    ],
+    "nombre": "Podarcis raffonei",
+    "alternativas": [
+      "Lagartija de las Eolias",
+      "Lagartija eolia"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis raffonei",
+    "pistas": [
+      "Reptil escamoso pequeño y robusto que toma el sol sobre rocas volcánicas de islotes del Tirreno.",
+      "Tiene la cabeza corta y la cola gruesa; su población es muy reducida y está amenazada."
+    ],
+    "info": [
+      "Saurio lacértido del género Podarcis, emparentado con las lagartijas ibéricas.",
+      "Pequeña y robusta, parda o verdosa, con cabeza corta, cola gruesa y escamas granulosas.",
+      "Endémica de las islas Eolias (Italia): islotes de Vulcano y Strombolicchio, entre rocas y matorral bajo.",
+      "Insectívora y ovípara; se asolea entre las rocas volcánicas y se refugia en grietas.",
+      "Otras lagartijas del género viven en el continente y tienen la cabeza más alargada; esta solo ocupa islotes.",
+      "En peligro (UICN): área de distribución mínima y amenaza por especies introducidas."
+    ]
+  },
+  {
+    "id": "podarcis-gaigeae",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/podarcis-gaigeae.webp"
+    ],
+    "nombre": "Podarcis gaigeae",
+    "alternativas": [
+      "Lagartija de Skyros"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Podarcis gaigeae",
+    "pistas": [
+      "Reptil escamoso verde con retícula oscura, endémico de dos islas del Egeo.",
+      "En los islotes pequeños crece más de lo normal; la garganta puede ser de varios colores."
+    ],
+    "info": [
+      "Saurio lacértido del género Podarcis, propio de islas del Egeo.",
+      "Robusta, de dorso verde con retícula oscura; la garganta presenta varias coloraciones distintas.",
+      "Endémica de Skyros y de la isla de Piperi (Grecia), entre rocas, matorral y muros.",
+      "Insectívora y ovípara; en islotes pequeños alcanza mayor tamaño (gigantismo insular).",
+      "Las lagartijas del continente son menores y de garganta de un solo color; esta muestra polimorfismo.",
+      "Vulnerable (UICN): distribución muy pequeña y presión del turismo."
+    ]
+  }
+]

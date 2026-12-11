@@ -1,0 +1,95 @@
+[
+  {
+    "id": "erinaceus-concolor",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/erinaceus-concolor-1.webp",
+      "img/erinaceus-concolor-2.webp"
+    ],
+    "nombre": "Erinaceus concolor",
+    "alternativas": [
+      "Erizo oriental",
+      "Erizo de pecho blanco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Erinaceomorpha",
+    "cientifico": "Erinaceus concolor",
+    "pistas": [
+      "Mamífero pequeño cubierto de espinas pardas, con vientre claro y hocico corto.",
+      "Nocturno; se enrolla en bola al sentirse en peligro y vive en jardines del sureste europeo."
+    ],
+    "info": [
+      "Mamífero insectívoro, familia Erinaceidae (erizos).",
+      "Cuerpo cubierto de espinas pardas y vientre claro, de hasta 30 cm; orejas y hocico cortos.",
+      "Sureste de Europa y Oriente Próximo: Balcanes, Turquía e Israel; jardines, matorral y bosque.",
+      "Nocturno; come insectos, caracoles y fruta, y pasa el invierno aletargado.",
+      "El erizo europeo tiene el pecho oscuro y el hocico más largo; este tiene el vientre blanquecino.",
+      "Se enrolla en bola para defenderse y es común en parques y jardines."
+    ]
+  },
+  {
+    "id": "rhinolophus-euryale",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/rhinolophus-euryale-1.webp",
+      "img/rhinolophus-euryale-2.webp"
+    ],
+    "nombre": "Rhinolophus euryale",
+    "alternativas": [
+      "Murciélago de herradura mediterráneo",
+      "Murciélago mediano de herradura"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Chiroptera",
+    "cientifico": "Rhinolophus euryale",
+    "pistas": [
+      "Mamífero volador pardo grisáceo con una hoja nasal característica sobre el hocico.",
+      "Caza insectos entre la vegetación y se refugia en cuevas y minas del sur de Europa."
+    ],
+    "info": [
+      "Mamífero quiróptero, familia Rhinolophidae (murciélagos de herradura).",
+      "Mediano, de pelaje pardo grisáceo y hoja nasal en herradura; orejas grandes.",
+      "Cuenca mediterránea: sur de Europa, norte de África y Oriente Próximo; cuevas, minas y desvanes.",
+      "Caza insectos en vuelo entre la vegetación y ecolocaliza con pulsos largos.",
+      "Otros murciélagos de herradura son mayores o tienen la hoja nasal más ancha; este es de tamaño medio.",
+      "Especie vulnerable, muy sensible a la pérdida de refugios y al uso de insecticidas."
+    ]
+  },
+  {
+    "id": "sorex-araneus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/sorex-araneus-1.webp",
+      "img/sorex-araneus-2.webp"
+    ],
+    "nombre": "Sorex araneus",
+    "alternativas": [
+      "Musaraña común",
+      "Musaraña bicolor"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Sorex araneus",
+    "pistas": [
+      "Mamífero diminuto de hocico afilado que corre entre la hojarasca y apenas se deja ver.",
+      "Come insectos casi sin descanso: necesita más comida que su propio peso cada día."
+    ],
+    "info": [
+      "Mamífero eulipotiflo, familia Soricidae (musarañas).",
+      "Pequeño, de hocico puntiagudo, pelaje pardo oscuro y puntas de los dientes rojizas; cola corta.",
+      "Europa y norte de Asia; bosques, setos, prados y jardines con hojarasca.",
+      "Insectívoro; come casi sin parar (hasta su propio peso al día) y no hiberna.",
+      "El ratón de campo tiene la cola larga y los ojos mayores; esta es menor, de hocico afilado y dientes rojizos.",
+      "Tiene uno de los metabolismos más rápidos entre los mamíferos y vive poco más de un año."
+    ]
+  }
+]

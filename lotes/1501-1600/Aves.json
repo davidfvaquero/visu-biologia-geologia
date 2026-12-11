@@ -1,0 +1,310 @@
+[
+  {
+    "id": "falco-biarmicus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/falco-biarmicus-1.webp",
+      "img/falco-biarmicus-2.webp"
+    ],
+    "nombre": "Falco biarmicus",
+    "alternativas": [
+      "Halcón borní",
+      "Borní",
+      "Alcotán borní"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Falconiformes",
+    "cientifico": "Falco biarmicus",
+    "pistas": [
+      "Rapaz diurna de alas largas y apuntadas, dorso pardo rojizo y partes inferiores pálidas con barras.",
+      "Cría en cortados rocosos del sureste ibérico y caza otras aves al vuelo."
+    ],
+    "info": [
+      "Ave falconiforme, familia Falconidae; halcón de alas y cola largas.",
+      "Hembra mayor que el macho; dorso pardo rojizo y partes inferiores claras con barras finas.",
+      "África, sur de Europa y Oriente Próximo; en España cría en cortados de Murcia, Almería, Aragón y Cataluña.",
+      "Caza al vuelo aves pequeñas y murciélagos; anida en repisas de roquedos.",
+      "El halcón peregrino es más oscuro y con «bigotes» marcados; el borní tiene el dorso rojizo y alas apuntadas.",
+      "En España es escaso y está catalogado en peligro; en África es mucho más común."
+    ]
+  },
+  {
+    "id": "cypsiurus-parvus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/cypsiurus-parvus-1.webp",
+      "img/cypsiurus-parvus-2.webp"
+    ],
+    "nombre": "Cypsiurus parvus",
+    "alternativas": [
+      "Vencejo palmero",
+      "Vencejo de palmeras"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Cypsiurus parvus",
+    "pistas": [
+      "Ave gris parda de alas muy largas y cola en tijera que pasa el día casi entera volando.",
+      "Pega su nido diminuto bajo una hoja de una palma, en África y Arabia."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae; pequeño pariente de los vencejos.",
+      "Plumaje pardo grisáceo uniforme, alas largas y estrechas y cola muy larga y ahorquillada.",
+      "África subsahariana y Arabia; siempre cerca de palmeras, donde construye el nido.",
+      "Captura insectos en vuelo y se posa solo para criar; el nido va pegado a una hoja de palmera.",
+      "El vencejo común tiene la cola más corta y el plumaje más oscuro; este es pálido y de cola extrema.",
+      "Su nido, hecho de plumas y saliva, apenas mide unos centímetros."
+    ]
+  },
+  {
+    "id": "aerodramus-fuciphagus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aerodramus-fuciphagus-1.webp",
+      "img/aerodramus-fuciphagus-2.webp"
+    ],
+    "nombre": "Aerodramus fuciphagus",
+    "alternativas": [
+      "Salangana nidificante",
+      "Vencejo de nido comestible"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Aerodramus fuciphagus",
+    "pistas": [
+      "Ave pequeña parda de alas finas que cría dentro de cuevas y se guía por chasquidos.",
+      "Construye con saliva un cuenco diminuto que se recoge para hacer sopa."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae; salangana del sureste asiático.",
+      "Parda oscura, pequeña, con alas muy estrechas, cola cuadrada y patas diminutas.",
+      "Sureste asiático, Indonesia y algunas islas del Índico y el Pacífico; cuevas y acantilados.",
+      "Ecolocaliza para orientarse en la oscuridad de las cuevas y caza insectos en vuelo.",
+      "Otras salanganas hacen el nido con musgo o plumas; esta lo construye con saliva.",
+      "Sus nidos son muy explotados para la sopa de nido, aunque la especie no está amenazada."
+    ]
+  },
+  {
+    "id": "caprimulgus-jotaka",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/caprimulgus-jotaka-1.webp",
+      "img/caprimulgus-jotaka-2.webp"
+    ],
+    "nombre": "Caprimulgus jotaka",
+    "alternativas": [
+      "Chotacabras gris",
+      "Chotacabras de Hodgson"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus jotaka",
+    "pistas": [
+      "Ave nocturna de plumaje moteado que se posa en ramas y pasa casi desapercibida.",
+      "Boca enorme y ojos grandes; caza insectos al anochecer en Asia oriental."
+    ],
+    "info": [
+      "Ave caprimulgiforme, familia Caprimulgidae (chotacabras).",
+      "Plumaje críptico pardo grisáceo con moteado; boca enorme, ojos grandes y patas cortas.",
+      "Asia oriental y meridional: China, India, Japón e Indochina; bosques, claros y bordes.",
+      "Nocturna; caza insectos en vuelo al anochecer y descansa en el suelo o en ramas.",
+      "El chotacabras europeo es más pardo y con manchas blancas en el macho; este es más gris.",
+      "Su canto, un chirrido repetido, es casi la única forma de detectarlo."
+    ]
+  },
+  {
+    "id": "gactornis-enarratus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/gactornis-enarratus-1.webp",
+      "img/gactornis-enarratus-2.webp"
+    ],
+    "nombre": "Gactornis enarratus",
+    "alternativas": [
+      "Caprimulgus enarratus",
+      "Chotacabras de Madagascar"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Gactornis enarratus",
+    "pistas": [
+      "Ave nocturna parda con collar claro, endémica de una gran isla del Índico.",
+      "Se posa a lo largo de las ramas y su camuflaje la hace casi invisible."
+    ],
+    "info": [
+      "Ave caprimulgiforme, familia Caprimulgidae; antes se incluía en el género Caprimulgus.",
+      "Parda con collar claro y manchas; cola larga y alas redondeadas.",
+      "Endémica de Madagascar; bosques secos y húmedos, plantaciones y claros.",
+      "Nocturna y crepuscular; descansa en ramas y caza insectos en vuelo.",
+      "Los chotacabras del género Caprimulgus tienen otra silueta; esta se separó por su plumaje y su canto.",
+      "Su camuflaje es tan bueno que se detecta sobre todo por la voz."
+    ]
+  },
+  {
+    "id": "caprimulgus-madagascariensis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/caprimulgus-madagascariensis-1.webp",
+      "img/caprimulgus-madagascariensis-2.webp"
+    ],
+    "nombre": "Caprimulgus madagascariensis",
+    "alternativas": [
+      "Chotacabras malgache"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus madagascariensis",
+    "pistas": [
+      "Ave nocturna parda y moteada que descansa en el suelo de sabanas y claros.",
+      "Residente en la gran isla del Índico; su canto se oye al anochecer."
+    ],
+    "info": [
+      "Ave caprimulgiforme, familia Caprimulgidae.",
+      "Parda grisácea con manchas claras; alas largas y cola con barras.",
+      "Madagascar y algunas islas vecinas; sabanas, bordes de bosque y zonas abiertas.",
+      "Nocturna; caza insectos al vuelo y descansa en el suelo.",
+      "El chotacabras europeo es migrador y de alas más apuntadas; este es residente y algo menor.",
+      "Es común en zonas abiertas de la isla y se detecta por su canto."
+    ]
+  },
+  {
+    "id": "caprimulgus-affinis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/caprimulgus-affinis-1.webp",
+      "img/caprimulgus-affinis-2.webp"
+    ],
+    "nombre": "Caprimulgus affinis",
+    "alternativas": [
+      "Chotacabras de la India",
+      "Chotacabras javanés"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Caprimulgiformes",
+    "cientifico": "Caprimulgus affinis",
+    "pistas": [
+      "Ave nocturna parda moteada que caza insectos alrededor de las farolas.",
+      "Se posa en el suelo y en tejados del sur y sureste de Asia."
+    ],
+    "info": [
+      "Ave caprimulgiforme, familia Caprimulgidae.",
+      "Parda con moteado y collar claro; alas largas y cola con manchas blancas.",
+      "Asia meridional y sureste asiático: India, Taiwán e Indonesia; campos, bordes de bosque y pueblos.",
+      "Nocturna; caza insectos en vuelo y se ha adaptado a cazar junto a farolas.",
+      "El chotacabras europeo tiene manchas blancas más marcadas; este las muestra más discretas.",
+      "Es de los pocos chotacabras que cría en ciudades y pueblos."
+    ]
+  },
+  {
+    "id": "riparia-chinensis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/riparia-chinensis-1.webp",
+      "img/riparia-chinensis-2.webp"
+    ],
+    "nombre": "Riparia chinensis",
+    "alternativas": [
+      "Avión chino",
+      "Avión de garganta gris"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Riparia chinensis",
+    "pistas": [
+      "Ave parda por arriba y blanquecina por abajo que caza insectos sobre ríos y humedales.",
+      "Anida en taludes y muros, en colonias, en el sur de Asia."
+    ],
+    "info": [
+      "Ave paseriforme, familia Hirundinidae (golondrinas y aviones).",
+      "Parda grisácea por arriba y blanquecina por abajo, con collar oscuro y cola poco ahorquillada.",
+      "Asia meridional y oriental: India, Taiwán y sureste asiático; ríos, humedales y campos.",
+      "Insectívora; caza en vuelo sobre el agua y anida en taludes y muros.",
+      "El avión zapador europeo tiene el collar más marcado; este es más pálido.",
+      "Como otros aviones, aprovecha los insectos que levantan el agua y el ganado."
+    ]
+  },
+  {
+    "id": "apus-niansae",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/apus-niansae.webp"
+    ],
+    "nombre": "Apus niansae",
+    "alternativas": [
+      "Vencejo de Nyanza",
+      "Vencejo pardo africano"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Apus niansae",
+    "pistas": [
+      "Ave parda de alas largas y cola ahorquillada que vuela casi sin parar sobre el este del continente.",
+      "Cría en colonias en grietas de edificios y cortados."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae.",
+      "Parda oscura, de alas largas y estrechas y cola ahorquillada.",
+      "África oriental: Kenia, Etiopía, Tanzania y Uganda; acantilados, riscos y ciudades.",
+      "Vuela casi sin descanso capturando insectos; anida en grietas de rocas y edificios.",
+      "El vencejo común es más oscuro y de alas más estrechas; este es pardo y de cola más profunda.",
+      "Cría en colonias en paredes de edificios y cortados."
+    ]
+  },
+  {
+    "id": "hirundo-tahitica",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/hirundo-tahitica.webp"
+    ],
+    "nombre": "Hirundo tahitica",
+    "alternativas": [
+      "Golondrina del Pacífico",
+      "Golondrina de Tahití"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Passeriformes",
+    "cientifico": "Hirundo tahitica",
+    "pistas": [
+      "Ave de dorso azul negruzco, frente rojiza y partes inferiores blancas, que anida bajo aleros.",
+      "Caza insectos en vuelo en pueblos y acantilados de Oceanía."
+    ],
+    "info": [
+      "Ave paseriforme, familia Hirundinidae.",
+      "Dorso azul negruzco, frente y garganta rojizas y partes inferiores blancas; cola corta.",
+      "Sureste asiático, Taiwán, Indonesia y Oceanía; acantilados, pueblos y campos.",
+      "Insectívora; caza en vuelo y construye nidos de barro bajo aleros y rocas.",
+      "La golondrina común tiene la garganta roja y largas puntas en la cola; esta es de cola más corta.",
+      "Se ha adaptado a vivir cerca del hombre y anida en edificios y puentes."
+    ]
+  }
+]
