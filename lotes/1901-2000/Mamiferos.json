@@ -34,7 +34,6 @@
     "tipo": "animal",
     "categoria": "Mamíferos",
     "imagenes": [
-      "img/marmota-marmota-1.webp",
       "img/marmota-marmota-2.webp"
     ],
     "nombre": "Marmota marmota",

@@ -225,37 +225,6 @@
     ]
   },
   {
-    "id": "musca-domestica",
-    "tipo": "animal",
-    "imagenes": [
-      "img/musca-domestica-1.webp",
-      "img/musca-domestica-3.webp"
-    ],
-    "nombre": "Musca domestica",
-    "alternativas": [
-      "Mosca común",
-      "Mosca"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Diptera",
-    "cientifico": "Musca domestica",
-    "pistas": [
-      "De ojos rojos y una sola par de alas; se posa en la comida y en la basura.",
-      "Sus crías son gusanos blancos que crecen en materia orgánica en pocos días."
-    ],
-    "info": [
-      "Insecto díptero (Diptera), familia Muscidae.",
-      "De 6-7 mm, gris con rayas oscuras en el tórax, ojos rojos grandes y un solo par de alas.",
-      "Cosmopolita: vive junto al ser humano en casas, establos y basuras.",
-      "La hembra pone cientos de huevos en materia orgánica; la larva (cresa) se desarrolla en días.",
-      "Otras moscas parecidas se distinguen por el patrón del tórax y las venas del ala.",
-      "Puede transmitir enfermedades porque pasa de la basura a la comida."
-    ]
-  },
-  {
     "id": "xylocopa-violacea",
     "tipo": "animal",
     "imagenes": [

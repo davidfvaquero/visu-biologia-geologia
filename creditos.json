@@ -9807,12 +9807,6 @@
     "enlace": "",
     "url": ""
   },
-  "marmota-marmota-1": {
-    "autor": "ian_dugdale",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/544317573",
-    "url": "https://www.inaturalist.org/photos/544317573"
-  },
   "marmota-marmota-2": {
     "autor": "hungryholobiont",
     "licencia": "CC BY",
@@ -10451,18 +10445,6 @@
     "enlace": "https://www.inaturalist.org/photos/111984065",
     "url": "https://www.inaturalist.org/photos/111984065"
   },
-  "musca-domestica-1": {
-    "autor": "kenkneidel",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/observations/18888126",
-    "url": "https://www.inaturalist.org/observations/18888126"
-  },
-  "musca-domestica-3": {
-    "autor": "gianni_del_bufalo",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/395961826",
-    "url": "https://www.inaturalist.org/observations/395961826"
-  },
   "musculo-cardiaco-1": {
     "autor": "Alexander G. Cheroske",
     "licencia": "CC BY-SA 4.0",
@@ -10774,12 +10756,6 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:NGC6543.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:NGC6543.jpg"
-  },
-  "nebulosa-ojo-de-gato-2": {
-    "autor": "Arthomnix",
-    "licencia": "CC0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Cat%27s_Eye_Nebula_JWST_MIRI.png",
-    "url": "https://commons.wikimedia.org/wiki/File:Cat%27s_Eye_Nebula_JWST_MIRI.png"
   },
   "nebulosa-omega-1": {
     "autor": "ESO",
