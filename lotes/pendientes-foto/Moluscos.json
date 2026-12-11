@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "haliotis-lamellosa",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [],
+    "nombre": "Haliotis tuberculata",
+    "alternativas": [
+      "Oreja de mar",
+      "Haliotis lamellosa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Gastropoda",
+    "orden": "Haliotidae",
+    "cientifico": "Haliotis tuberculata",
+    "pistas": [
+      "Concha ovalada y deprimida, con una fila de agujeros y nácar brillante por dentro.",
+      "Se agarra a las rocas con un pie musculoso y pasta algas de noche."
+    ],
+    "info": [
+      "Gasterópodo marino de la familia Haliotidae (orejas de mar); especie Haliotis tuberculata.",
+      "Concha auricular con una fila de agujeros y nácar brillante por dentro; exterior con costillas y láminas.",
+      "Rocas con algas del Atlántico nororiental y del Mediterráneo, en aguas someras.",
+      "Herbívoro nocturno; se adhiere con fuerza a la roca y pasta algas con la rádula.",
+      "No es una lapa: conserva una espira y una hilera de agujeros, y el interior es nacarado.",
+      "Haliotis lamellosa es un sinónimo posterior, no una especie válida: designó las poblaciones mediterráneas."
+    ]
+  }
+]

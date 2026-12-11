@@ -1,1 +1,64 @@
-[]
+[
+  {
+    "id": "branchiostoma-lanceolatum",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [],
+    "nombre": "Branchiostoma lanceolatum",
+    "alternativas": [
+      "Anfioxo",
+      "Anfioxo europeo"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Asturias"
+    ],
+    "reino": "Animalia",
+    "grupo": "Cephalochordata",
+    "orden": "Branchiostomidae",
+    "cientifico": "Branchiostoma lanceolatum",
+    "pistas": [
+      "Animal alargado y translúcido, de pocos centímetros, enterrado en arena limpia.",
+      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
+    ],
+    "info": [
+      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
+      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y músculos en forma de V.",
+      "Arenas limpias de la orilla y del submareal del Atlántico noreste y el Mediterráneo.",
+      "Se entierra en la arena con la boca fuera y filtra el agua; nada en tramos cortos.",
+      "Parece un pez, pero no tiene cráneo, mandíbulas ni aletas pares.",
+      "Es clave para estudiar el origen de los vertebrados."
+    ]
+  },
+  {
+    "id": "chaetopterus-variopedatus",
+    "tipo": "animal",
+    "categoria": "Otros invertebrados",
+    "imagenes": [],
+    "nombre": "Chaetopterus variopedatus",
+    "alternativas": [
+      "Gusano pergamino",
+      "Gusano de tubo de pergamino"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Polychaeta",
+    "orden": "Chaetopteridae",
+    "cientifico": "Chaetopterus variopedatus",
+    "pistas": [
+      "Vive enterrado en la arena dentro de una funda blanda, con los dos extremos al descubierto.",
+      "Filtra el agua con una red de mucus; emite luz azul si lo molestan."
+    ],
+    "info": [
+      "Anélido poliqueto de la familia Chaetopteridae.",
+      "Cuerpo de hasta 25 cm en un tubo blando de 30 a 60 cm; dos brazos plumosos y paletas.",
+      "Arenas y fangos del Atlántico y del Mediterráneo.",
+      "Filtra el agua con una red de mucus que mueve con las paletas.",
+      "Su tubo pergaminoide es inconfundible; otros tubícolas lo tienen calcáreo o de arena.",
+      "Produce luz azul y sus tubos aparecen varados en las playas."
+    ]
+  }
+]

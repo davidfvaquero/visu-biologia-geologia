@@ -34,10 +34,7 @@
     "id": "rhinolophus-euryale",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": [
-      "img/rhinolophus-euryale-1.webp",
-      "img/rhinolophus-euryale-2.webp"
-    ],
+    "imagenes": ["img/rhinolophus-euryale-1.webp"],
     "nombre": "Rhinolophus euryale",
     "alternativas": [
       "Murciélago de herradura mediterráneo",
@@ -65,10 +62,7 @@
     "id": "sorex-araneus",
     "tipo": "animal",
     "categoria": "Mamíferos",
-    "imagenes": [
-      "img/sorex-araneus-1.webp",
-      "img/sorex-araneus-2.webp"
-    ],
+    "imagenes": ["img/sorex-araneus-1.webp"],
     "nombre": "Sorex araneus",
     "alternativas": [
       "Musaraña común",

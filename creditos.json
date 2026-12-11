@@ -185,18 +185,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Aequipecten_opercularis_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Aequipecten_opercularis_01.jpg"
   },
-  "aerodramus-fuciphagus-1": {
-    "autor": "avocat",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/393543638",
-    "url": "https://www.inaturalist.org/photos/393543638"
-  },
-  "aerodramus-fuciphagus-2": {
-    "autor": "sucker69420",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/608781867",
-    "url": "https://www.inaturalist.org/photos/608781867"
-  },
   "agaricus-arvensis-1": {
     "autor": "Missvain",
     "licencia": "CC0",
@@ -256,12 +244,6 @@
     "licencia": "CC-BY",
     "enlace": "https://www.inaturalist.org/observations/35737716",
     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56388848/large.jpg"
-  },
-  "alaria-esculenta-2": {
-    "autor": "Ryan Hodnett",
-    "licencia": "cc by-sa 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Dabberlocks_(Alaria_esculenta)_-_Port_Rexton,_Newfoundland_2019-08-14.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Dabberlocks_(Alaria_esculenta)_-_Port_Rexton,_Newfoundland_2019-08-14.jpg"
   },
   "alcedo-atthis-1": {
     "autor": "Wouter Koch",
@@ -773,12 +755,6 @@
     "enlace": "https://www.inaturalist.org/photos/382277341",
     "url": "https://www.inaturalist.org/photos/382277341"
   },
-  "apus-niansae": {
-    "autor": "alanbedfordshaw",
-    "licencia": "CC BY-SA",
-    "enlace": "https://www.inaturalist.org/photos/588172773",
-    "url": "https://www.inaturalist.org/photos/588172773"
-  },
   "apus-pallidus-1": {
     "autor": "Mourad Harzallah",
     "licencia": "CC BY",
@@ -976,12 +952,6 @@
     "licencia": "CC BY-SA",
     "enlace": "https://www.inaturalist.org/photos/35783461",
     "url": "https://www.inaturalist.org/photos/35783461"
-  },
-  "argentina-silus": {
-    "autor": "paalo121",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/208194951",
-    "url": "https://www.inaturalist.org/photos/208194951"
   },
   "argiope-bruennichi-1": {
     "autor": "Laitche",
@@ -1541,12 +1511,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Elaeacrinus_verneuili_(fossil_blastoid_head)_(Columbus_Limestone,_Middle_Devonian;_Ohio,_USA)_1_(34249158356).jpg"
   },
-  "blastoides-2": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Pentremites_meganae_(fossil_blastoid)_(Glen_Dean_Formation,_Upper_Mississippian;_Wax_South_Outcrop,_Rt._88_roadcut,_Hart_County,_Kentucky,_USA)_6_(40546665420).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Pentremites_meganae_(fossil_blastoid)_(Glen_Dean_Formation,_Upper_Mississippian;_Wax_South_Outcrop,_Rt._88_roadcut,_Hart_County,_Kentucky,_USA)_6_(40546665420).jpg"
-  },
   "blenda-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -1757,12 +1721,6 @@
     "enlace": "https://www.inaturalist.org/photos/497041287",
     "url": "https://www.inaturalist.org/photos/497041287"
   },
-  "branchiostoma-lanceolatum-1": {
-    "autor": "michalmanas",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/408457762",
-    "url": "https://www.inaturalist.org/observations/408457762"
-  },
   "branta-leucopsis-1": {
     "autor": "alanawheat",
     "licencia": "CC0",
@@ -1870,12 +1828,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/133457672",
     "url": "https://www.inaturalist.org/photos/133457672"
-  },
-  "brosme-brosme-2": {
-    "autor": "mikaelnyman",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/217329454",
-    "url": "https://www.inaturalist.org/photos/217329454"
   },
   "bryum-argenteum-1": {
     "autor": "Daniel Atha",
@@ -2260,12 +2212,6 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/observations/264727441",
     "url": "https://www.inaturalist.org/observations/264727441"
-  },
-  "caprimulgus-affinis-1": {
-    "autor": "tiluchi",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/332883075",
-    "url": "https://www.inaturalist.org/photos/332883075"
   },
   "caprimulgus-affinis-2": {
     "autor": "studentofhanedakouji",
@@ -2777,12 +2723,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Iceland_moss_thallus_(255_37R)_Thallus_of_iceland_moss_(Cetraria_islandica).jpg"
   },
-  "chaetopterus-variopedatus-1": {
-    "autor": "Katrin Simon",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/636203540",
-    "url": "https://www.inaturalist.org/photos/636203540"
-  },
   "chalcides-bedriagai-1": {
     "autor": "Nanosanchez",
     "licencia": "CC BY-SA 4.0",
@@ -2806,18 +2746,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/62562243",
     "url": "https://www.inaturalist.org/observations/62562243"
-  },
-  "chara-globularis-1": {
-    "autor": "Юлия",
-    "licencia": "cc by 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Chara_globularis_151981750.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Chara_globularis_151981750.jpg"
-  },
-  "chara-globularis-2": {
-    "autor": "Юлия",
-    "licencia": "cc by 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Chara_globularis_151981737.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Chara_globularis_151981737.jpg"
   },
   "chara-globularis-3": {
     "autor": "Юлия",
@@ -4773,12 +4701,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Benign_urothelium_with_large_superficial_cells_--_intermed_mag.jpg"
   },
-  "epsomita-1": {
-    "autor": "Manuel Pina L",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Epsomita_01.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Epsomita_01.jpg"
-  },
   "epsomita-2": {
     "autor": "Mai Seppel",
     "licencia": "CC BY-SA 4.0",
@@ -5169,12 +5091,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1144).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Stibnite_(GeoDIL_number_-_1144).jpg"
   },
-  "estigmaria-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_1.jpg"
-  },
   "estigmaria-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -5312,12 +5228,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/172078377",
     "url": "https://www.inaturalist.org/photos/172078377"
-  },
-  "falco-biarmicus-2": {
-    "autor": "mourad-harzallah",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/260576071",
-    "url": "https://www.inaturalist.org/photos/260576071"
   },
   "falco-cherrug-2": {
     "autor": "Сергей Неклюдов",
@@ -6372,12 +6282,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Halimium_halimifolium_00.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Halimium_halimifolium_00.jpg"
   },
-  "haliotis-lamellosa-1": {
-    "autor": "Mario Garofano",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/observations/419362126",
-    "url": "https://www.inaturalist.org/observations/419362126"
-  },
   "haliotis-tuberculata-1": {
     "autor": "Holger Krisp",
     "licencia": "CC BY 4.0",
@@ -7369,12 +7273,6 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Lepidolite_from_Brazil.jpg"
-  },
-  "lepidorhombus-boscii": {
-    "autor": "karimhaddad",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/117991231",
-    "url": "https://www.inaturalist.org/photos/117991231"
   },
   "lepidorhombus-whiffiagonis-1": {
     "autor": "Sin autor (CC0)",
@@ -8776,12 +8674,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Ordovician_nautiloid_within_limestone.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Ordovician_nautiloid_within_limestone.jpg"
   },
-  "nautiloides-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Geodized_fossil_nautiloid_(Upper_Ordovician;_Caesar_Creek_Lake%27s_emergency_spillway,_Ohio,_USA)_1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Geodized_fossil_nautiloid_(Upper_Ordovician;_Caesar_Creek_Lake%27s_emergency_spillway,_Ohio,_USA)_1.jpg"
-  },
   "nautiloides-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -8986,29 +8878,11 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Neuropteris_(fossil_seed_fern_leaf)_(sandstone_above_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_2_(40972447372).jpg"
   },
-  "nitella-flexilis-1": {
-    "autor": "Stefan.lefnaer",
-    "licencia": "cc by-sa 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Nitella_flexilis_sl11.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Nitella_flexilis_sl11.jpg"
-  },
-  "nitella-flexilis-2": {
-    "autor": "Stefan.lefnaer",
-    "licencia": "cc by-sa 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Nitella_flexilis_sl16.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Nitella_flexilis_sl16.jpg"
-  },
   "nitella-opaca-1": {
     "autor": "Andre Hosper",
     "licencia": "cc by 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Nitella_opaca_in_Greece_188233896.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Nitella_opaca_in_Greece_188233896.jpg"
-  },
-  "nitella-opaca-2": {
-    "autor": "Daniel Castanhal García",
-    "licencia": "cc by 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Nitella_opaca_in_Spain_474152682.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Nitella_opaca_in_Spain_474152682.jpg"
   },
   "noctua-comes-2": {
     "autor": "Drepanostoma",
@@ -9292,12 +9166,6 @@
     "enlace": "https://www.inaturalist.org/observations/151142371",
     "url": "https://www.inaturalist.org/observations/151142371"
   },
-  "orthosia-munda-2": {
-    "autor": "Donald Hobern from Copenhagen, Denmark",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Orthosia_munda_(8673723875).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Orthosia_munda_(8673723875).jpg"
-  },
   "ortosa-1": {
     "autor": "Shannon Heinle",
     "licencia": "CC0",
@@ -9543,12 +9411,6 @@
     "licencia": "CC-BY",
     "enlace": "https://www.inaturalist.org/observations/88981229",
     "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146881831/large.jpeg"
-  },
-  "palmaria-palmata-2": {
-    "autor": "ianmanning",
-    "licencia": "CC-BY",
-    "enlace": "https://www.inaturalist.org/observations/383145802",
-    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701231815/large.jpg"
   },
   "palmaria-palmata-3": {
     "autor": "marilynebdubois",
@@ -10276,12 +10138,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
   },
-  "pirolusita-dendritica-1": {
-    "autor": "Géry PARENT",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Manganese_dendrites.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Manganese_dendrites.jpg"
-  },
   "piroxenita-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -10575,18 +10431,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/412880037",
     "url": "https://www.inaturalist.org/observations/412880037"
-  },
-  "pollachius-virens-1": {
-    "autor": "northross",
-    "licencia": "CC0",
-    "enlace": "https://www.inaturalist.org/photos/686117856",
-    "url": "https://www.inaturalist.org/photos/686117856"
-  },
-  "pollachius-virens-2": {
-    "autor": "le0p0ld_d",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/571118540",
-    "url": "https://www.inaturalist.org/photos/571118540"
   },
   "polybius-depurator-1": {
     "autor": "Bernard Picton",
@@ -11241,12 +11085,6 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/354613246",
     "url": "https://www.inaturalist.org/photos/354613246"
-  },
-  "rhinolophus-euryale-2": {
-    "autor": "demianhiss",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/355659727",
-    "url": "https://www.inaturalist.org/photos/355659727"
   },
   "rhinolophus-ferrumequinum-1": {
     "autor": "Rhinolophusferrumequinum",
@@ -12100,12 +11938,6 @@
     "enlace": "https://www.inaturalist.org/photos/320486387",
     "url": "https://www.inaturalist.org/photos/320486387"
   },
-  "sorex-araneus-2": {
-    "autor": "dmitry_trutsko",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/440831880",
-    "url": "https://www.inaturalist.org/photos/440831880"
-  },
   "sparassis-crispa-1": {
     "autor": "Klaus Krieger",
     "licencia": "CC0",
@@ -12255,12 +12087,6 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Spongia_officinalis_adriatica_MN_01.jpg"
-  },
-  "sprattus-sprattus": {
-    "autor": "ellegaardsnatur",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/222541259",
-    "url": "https://www.inaturalist.org/photos/222541259"
   },
   "squilla-mantis-1": {
     "autor": "desconocido",
@@ -13725,12 +13551,6 @@
     "licencia": "cc by-sa 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Zygnema.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Zygnema.jpg"
-  },
-  "zygnema-sp-2": {
-    "autor": "Sándor Bancsó",
-    "licencia": "cc by 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-11_Zygnema_sp.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_10-11_Zygnema_sp.jpg"
   },
   "zygochlamys-delicatula-1": {
     "autor": "Javier",

@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "pirolusita-dendritica",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "nombre": "Pirolusita dendrítica",
+    "alternativas": [
+      "Dendritas de manganeso"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Óxido negro que dibuja ramificaciones de árbol sobre la roca.",
+      "Se forma al filtrarse aguas ricas en ese metal por las grietas; sirve para pilas."
+    ],
+    "info": [
+      "Óxido de manganeso; MnO2.",
+      "Masas terrosas y negras; cristales aciculares raros; dibuja dendritas sobre calizas y areniscas.",
+      "Dureza variable (2–6), raya negra y brillo mate; mancha los dedos.",
+      "La manganita y la limonita también son negras; solo esta forma los árboles de manganeso.",
+      "Precipita de aguas ricas en manganeso en fracturas y superficies de roca.",
+      "Mena de manganeso para acero y pilas; dendritas famosas en Solnhofen (Alemania)."
+    ],
+    "imagenes": []
+  }
+]

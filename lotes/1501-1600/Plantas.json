@@ -2,7 +2,7 @@
  {
   "id": "alaria-esculenta",
   "tipo": "planta",
-  "imagenes": ["img/alaria-esculenta-1.webp", "img/alaria-esculenta-2.webp"],
+  "imagenes": ["img/alaria-esculenta-1.webp"],
   "nombre": "Alaria esculenta",
   "alternativas": ["Ala de mar", "Dabberlocks"],
   "prioridad": "C",
@@ -26,7 +26,7 @@
  {
   "id": "chara-globularis",
   "tipo": "planta",
-  "imagenes": ["img/chara-globularis-1.webp", "img/chara-globularis-2.webp", "img/chara-globularis-3.webp"],
+  "imagenes": ["img/chara-globularis-3.webp"],
   "nombre": "Chara globularis",
   "alternativas": ["Chara"],
   "prioridad": "C",
@@ -144,33 +144,9 @@
   ]
  },
  {
-  "id": "nitella-flexilis",
-  "tipo": "planta",
-  "imagenes": ["img/nitella-flexilis-1.webp", "img/nitella-flexilis-2.webp"],
-  "nombre": "Nitella flexilis",
-  "alternativas": ["Nitella"],
-  "prioridad": "C",
-  "reino": "Plantae",
-  "grupo": "Carófitos",
-  "orden": "Characeae",
-  "cientifico": "Nitella flexilis",
-  "pistas": [
-   "Alga verde casi transparente, de agua dulce, con ramitas finas agrupadas en verticilos.",
-   "Sus ramas terminan en dos puntas y no tienen corteza; el tallo deja ver el citoplasma girando."
-  ],
-  "info": [
-   "Algas verdes, carófitos, familia Characeae.",
-   "Talo verde y translúcido, sin corteza, con verticilos de ramas bifurcadas.",
-   "Charcas y lagunas de agua dulce, a menudo entre vegetación; Europa y Norteamérica.",
-   "Se reproduce por oosporas; hay poblaciones monoicas y dioicas.",
-   "Chara tiene la superficie cortezada y ramas sin bifurcar; aquí cada rama acaba en dos puntas.",
-   "Sus tallos transparentes permiten ver la ciclosis, el movimiento del citoplasma."
-  ]
- },
- {
   "id": "nitella-opaca",
   "tipo": "planta",
-  "imagenes": ["img/nitella-opaca-1.webp", "img/nitella-opaca-2.webp"],
+  "imagenes": ["img/nitella-opaca-1.webp"],
   "nombre": "Nitella opaca",
   "alternativas": ["Nitela opaca"],
   "prioridad": "C",
@@ -194,7 +170,7 @@
  {
   "id": "palmaria-palmata",
   "tipo": "planta",
-  "imagenes": ["img/palmaria-palmata-1.webp", "img/palmaria-palmata-2.webp", "img/palmaria-palmata-3.webp"],
+  "imagenes": ["img/palmaria-palmata-1.webp", "img/palmaria-palmata-3.webp"],
   "nombre": "Palmaria palmata",
   "alternativas": ["Dulse", "Oreja de mar"],
   "prioridad": "C",
@@ -242,7 +218,7 @@
  {
   "id": "zygnema-sp",
   "tipo": "planta",
-  "imagenes": ["img/zygnema-sp-1.webp", "img/zygnema-sp-2.webp"],
+  "imagenes": ["img/zygnema-sp-1.webp"],
   "nombre": "Zygnema sp.",
   "alternativas": ["Zygnema"],
   "prioridad": "C",

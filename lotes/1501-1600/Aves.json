@@ -3,10 +3,7 @@
     "id": "falco-biarmicus",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": [
-      "img/falco-biarmicus-1.webp",
-      "img/falco-biarmicus-2.webp"
-    ],
+    "imagenes": ["img/falco-biarmicus-1.webp"],
     "nombre": "Falco biarmicus",
     "alternativas": [
       "Halcón borní",
@@ -60,37 +57,6 @@
       "Captura insectos en vuelo y se posa solo para criar; el nido va pegado a una hoja de palmera.",
       "El vencejo común tiene la cola más corta y el plumaje más oscuro; este es pálido y de cola extrema.",
       "Su nido, hecho de plumas y saliva, apenas mide unos centímetros."
-    ]
-  },
-  {
-    "id": "aerodramus-fuciphagus",
-    "tipo": "animal",
-    "categoria": "Aves",
-    "imagenes": [
-      "img/aerodramus-fuciphagus-1.webp",
-      "img/aerodramus-fuciphagus-2.webp"
-    ],
-    "nombre": "Aerodramus fuciphagus",
-    "alternativas": [
-      "Salangana nidificante",
-      "Vencejo de nido comestible"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Aves",
-    "orden": "Apodiformes",
-    "cientifico": "Aerodramus fuciphagus",
-    "pistas": [
-      "Ave pequeña parda de alas finas que cría dentro de cuevas y se guía por chasquidos.",
-      "Construye con saliva un cuenco diminuto que se recoge para hacer sopa."
-    ],
-    "info": [
-      "Ave apodiforme, familia Apodidae; salangana del sureste asiático.",
-      "Parda oscura, pequeña, con alas muy estrechas, cola cuadrada y patas diminutas.",
-      "Sureste asiático, Indonesia y algunas islas del Índico y el Pacífico; cuevas y acantilados.",
-      "Ecolocaliza para orientarse en la oscuridad de las cuevas y caza insectos en vuelo.",
-      "Otras salanganas hacen el nido con musgo o plumas; esta lo construye con saliva.",
-      "Sus nidos son muy explotados para la sopa de nido, aunque la especie no está amenazada."
     ]
   },
   {
@@ -189,10 +155,7 @@
     "id": "caprimulgus-affinis",
     "tipo": "animal",
     "categoria": "Aves",
-    "imagenes": [
-      "img/caprimulgus-affinis-1.webp",
-      "img/caprimulgus-affinis-2.webp"
-    ],
+    "imagenes": ["img/caprimulgus-affinis-2.webp"],
     "nombre": "Caprimulgus affinis",
     "alternativas": [
       "Chotacabras de la India",
@@ -245,36 +208,6 @@
       "Insectívora; caza en vuelo sobre el agua y anida en taludes y muros.",
       "El avión zapador europeo tiene el collar más marcado; este es más pálido.",
       "Como otros aviones, aprovecha los insectos que levantan el agua y el ganado."
-    ]
-  },
-  {
-    "id": "apus-niansae",
-    "tipo": "animal",
-    "categoria": "Aves",
-    "imagenes": [
-      "img/apus-niansae.webp"
-    ],
-    "nombre": "Apus niansae",
-    "alternativas": [
-      "Vencejo de Nyanza",
-      "Vencejo pardo africano"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Aves",
-    "orden": "Apodiformes",
-    "cientifico": "Apus niansae",
-    "pistas": [
-      "Ave parda de alas largas y cola ahorquillada que vuela casi sin parar sobre el este del continente.",
-      "Cría en colonias en grietas de edificios y cortados."
-    ],
-    "info": [
-      "Ave apodiforme, familia Apodidae.",
-      "Parda oscura, de alas largas y estrechas y cola ahorquillada.",
-      "África oriental: Kenia, Etiopía, Tanzania y Uganda; acantilados, riscos y ciudades.",
-      "Vuela casi sin descanso capturando insectos; anida en grietas de rocas y edificios.",
-      "El vencejo común es más oscuro y de alas más estrechas; este es pardo y de cola más profunda.",
-      "Cría en colonias en paredes de edificios y cortados."
     ]
   },
   {

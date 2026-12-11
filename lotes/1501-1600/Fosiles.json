@@ -41,7 +41,7 @@
       "Depredadores y carroñeros marinos de plataforma; la concha se conserva bien.",
       "Fósiles guía del Paleozoico; el género actual Nautilus sobrevive en el Indo-Pacífico."
     ],
-    "imagenes": ["img/nautiloides-1.webp", "img/nautiloides-2.webp"]
+    "imagenes": ["img/nautiloides-2.webp"]
   },
   {
     "id": "estigmaria",
@@ -63,7 +63,7 @@
       "Se conserva en areniscas y arcillas de antiguos suelos pantanosos.",
       "Su presencia señala el suelo donde crecieron los bosques del carbón."
     ],
-    "imagenes": ["img/estigmaria-1.webp", "img/estigmaria-2.webp"]
+    "imagenes": ["img/estigmaria-2.webp"]
   },
   {
     "id": "blastoides",
@@ -85,6 +85,6 @@
       "Filtradores del fondo marino, fijados por un tallo.",
       "Fósiles abundantes en calizas del Carbonífero de EE. UU. y Reino Unido."
     ],
-    "imagenes": ["img/blastoides-1.webp", "img/blastoides-2.webp"]
+    "imagenes": ["img/blastoides-1.webp"]
   }
 ]

@@ -24,31 +24,5 @@
       "La vieira común tiene valvas más iguales y costillas rectas.",
       "Sus valvas aparecen con frecuencia en las playas."
     ]
-  },
-  {
-    "id": "haliotis-lamellosa",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "imagenes": ["img/haliotis-lamellosa-1.webp"],
-    "nombre": "Haliotis lamellosa",
-    "alternativas": ["Oreja de mar"],
-    "prioridad": "B",
-    "comunidades": ["Galicia"],
-    "reino": "Animalia",
-    "grupo": "Gastropoda",
-    "orden": "Haliotidae",
-    "cientifico": "Haliotis lamellosa",
-    "pistas": [
-      "Concha redondeada con una fila de agujeros y nácar brillante por dentro.",
-      "Se agarra a las rocas con un pie musculoso y pasta algas de noche."
-    ],
-    "info": [
-      "Gasterópodo marino de la familia Haliotidae (orejas de mar).",
-      "Concha auricular con una fila de agujeros y nácar brillante por dentro; exterior con costillas.",
-      "Rocas con algas del Mediterráneo y del Atlántico oriental.",
-      "Herbívoro nocturno; se adhiere con fuerza a la roca y pasta algas.",
-      "La especie próxima es mayor, más redonda y con costillas más suaves.",
-      "A veces se considera una forma o subespecie de la oreja de mar común."
-    ]
   }
 ]
