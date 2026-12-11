@@ -36371,10 +36371,10 @@ window.DECK = {
       "info": [
         "Braquiópodos: filo Brachiopoda, concha de dos valvas distintas de las de los bivalvos.",
         "Concha fósil en forma de cúpula con surcos radiales y umbo prominente en el ápice.",
-        "Desde el Cámbrico hasta hoy; ejemplares comunes del Paleozoico y Mesozoico.",
+        "Género registrado del Jurásico superior (Oxfordiense) al Cretácico inferior (Valanginiense, quizá Barremiense).",
         "Los bivalvos tienen valvas simétricas en plano lateral; los braquiópodos no.",
         "Marino: vivió en fondos marinos poco profundos, fijada al sustrato por un pedículo.",
-        "Fósil guía para datar rocas paleozoicas; interés paleontológico y estratigráfico."
+        "Interés paleontológico y estratigráfico; el nombre se aplicó históricamente a muchos braquiópodos hoy en otros géneros."
       ],
       "imagenes": [
         "img/rhynchonella-1.webp",
@@ -36581,7 +36581,7 @@ window.DECK = {
       "info": [
         "Coleóptero de la familia Carabidae (carábidos).",
         "Cuerpo de 14 a 20 mm, elitreas metálicas verde o bronce con estrías y patas fuertes.",
-        "Campos de cultivo, prados y bordes de bosque de Europa y la península ibérica.",
+        "Campos de cultivo, prados y bordes de bosque del norte y centro de Europa.",
         "Activo de noche; acecha y devora otros insectos, caracoles y gusanos.",
         "Carece de alas funcionales y no vuela; otros carábidos sí vuelan y son más pequeños.",
         "Insecto beneficioso para la agricultura al controlar plagas de invertebrados."
@@ -36708,7 +36708,7 @@ window.DECK = {
       ]
     },
     {
-      "id": "vulpes-germanica",
+      "id": "vespula-germanica",
       "tipo": "animal",
       "categoria": "Insectos",
       "nombre": "Vespula germanica",
@@ -36784,7 +36784,7 @@ window.DECK = {
       "info": [
         "Lepidóptero de la familia Nymphalidae (ninfálidos).",
         "Envergadura de 32 a 38 mm; alas pardo-ocres con un ocelo blanco y negro en cada ala anterior.",
-        "Prados, claros y bordes de bosque de Europa, incluida la península ibérica.",
+        "Prados, claros y bordes de bosque del norte y centro de Europa.",
         "Una generación al año; la oruga come gramíneas y la adulta visita flores.",
         "Se distingue de Coenonympha pamphilus por ser más grande y ocre.",
         "Está en regresión en varias regiones por la pérdida de prados."

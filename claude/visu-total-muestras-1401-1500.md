@@ -41,7 +41,7 @@ Todos los ids son nuevos (no están en `deck.js`, `lotes/*/*.json` ni `lotes/pen
 | gonopteryx-rhamni | animal | Gonepteryx rhamni | C | Insectos | 2 |
 | lucanuscervus | animal | Lucanus cervus | C | Insectos | 2 |
 | manjola-jurtina | animal | Maniola jurtina | C | Insectos | 2 |
-| vulpes-germanica | animal | Vespula germanica | C | Insectos | 2 |
+| vespula-germanica | animal | Vespula germanica | C | Insectos | 2 |
 | aphantopus-hyperantus | animal | Aphantopus hyperantus | C | Insectos | 2 |
 | coenonympha-hero | animal | Coenonympha hero | C | Insectos | 2 |
 | bombus-lapidarius | animal | Bombus lapidarius | C | Insectos | 2 |
