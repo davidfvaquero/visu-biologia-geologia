@@ -1,36 +1,5 @@
 [
   {
-    "id": "chaetopterus-variopedatus",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [],
-    "nombre": "Chaetopterus variopedatus",
-    "alternativas": [
-      "Gusano pergamino",
-      "Gusano de tubo de pergamino"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Polychaeta",
-    "orden": "Chaetopteridae",
-    "cientifico": "Chaetopterus variopedatus",
-    "pistas": [
-      "Vive enterrado en la arena dentro de una funda blanda, con los dos extremos al descubierto.",
-      "Filtra el agua con una red de mucus; emite luz azul si lo molestan."
-    ],
-    "info": [
-      "Anélido poliqueto de la familia Chaetopteridae.",
-      "Cuerpo de hasta 25 cm en un tubo blando de 30 a 60 cm; dos brazos plumosos y paletas.",
-      "Arenas y fangos del Atlántico y del Mediterráneo.",
-      "Filtra el agua con una red de mucus que mueve con las paletas.",
-      "Su tubo pergaminoide es inconfundible; otros tubícolas lo tienen calcáreo o de arena.",
-      "Produce luz azul y sus tubos aparecen varados en las playas."
-    ]
-  },
-  {
     "id": "branchiostoma-lanceolatum",
     "tipo": "animal",
     "categoria": "Otros invertebrados",

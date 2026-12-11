@@ -30,36 +30,6 @@
     ]
   },
   {
-    "id": "graphoderus-cinereus",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [],
-    "nombre": "Graphoderus cinereus",
-    "alternativas": [
-      "Graphoderus cinereus"
-    ],
-    "prioridad": "C",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Dytiscidae",
-    "cientifico": "Graphoderus cinereus",
-    "pistas": [
-      "Escarabajo ovalado que nada en charcas; sus élitros pardos llevan puntos y bandas claras.",
-      "Caza renacuajos e insectos bajo el agua y sube a la superficie a tomar aire."
-    ],
-    "info": [
-      "Escarabajo acuático (coleóptero) de la familia Dytiscidae.",
-      "Cuerpo ovalado de unos 14-16 mm; élitros pardos con puntos y bandas amarillentas.",
-      "Aguas quietas con vegetación: lagunas, charcas y remansos de Europa y Asia.",
-      "Adulto y larva son depredadores; respiran aire de la superficie.",
-      "Graphoderus zonatus es parecido pero con otro patrón de manchas.",
-      "Indicador de aguas limpias; vuela de noche para colonizar charcas nuevas."
-    ]
-  },
-  {
     "id": "hydroporus-memnonius",
     "tipo": "animal",
     "categoria": "Insectos",

@@ -759,3 +759,8 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **Grupos agotados en la lista**: las filas B/C libres de Peces, Anfibios, Reptiles, Aves y Mamíferos son
   sinónimos ya publicados con su nombre actual o especies no ibéricas; el detalle está en
   `claude/visu-total-muestras-1801-1900.md`.
+
+## Lote 19 · Invertebrados (t_ad33bdbe, deepseek) — 2026-12-11
+- **Siguen pendientes, sin foto limpia** (con ficha y pistas): `tapinoma-erraticum`, `hydroporus-memnonius` y `hyphydrus-ovatus` (Insectos): en iNaturalist solo hay hormigas sobre dedos y escarabajos en bandeja o cubeta blanca, sobre hielo con hilo o vistos al microscopio; `plicatula-gibbosa` (Moluscos): todas las observaciones con licencia están en la palma de la mano; `branchiostoma-lanceolatum` (Otros invertebrados): solo ejemplares en cubeta, placa de Petri o junto a una regla de colores.
+- **Salen de pendientes y entran en `lotes/1801-1900/`**: `graphoderus-cinereus` (Insectos, una foto en el agua), `zygochlamys-delicatula` (Moluscos, dos conchas sobre arena) y `chaetopterus-variopedatus` (Otros invertebrados, dos tubos vivos en el fondo marino).
+- **Grupos agotados en la lista**: las filas B/C libres de Insectos, Otros artrópodos, Moluscos y Otros invertebrados son sinónimos ya publicados, erratas del PDF de partida, fichas de otros grupos o especies sin foto con licencia válida; el detalle está en `claude/visu-total-muestras-1801-1900.md`.

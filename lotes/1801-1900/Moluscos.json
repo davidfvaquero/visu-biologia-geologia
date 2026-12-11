@@ -1,0 +1,33 @@
+[
+  {
+    "id": "zygochlamys-delicatula",
+    "tipo": "animal",
+    "categoria": "Moluscos",
+    "imagenes": [
+      "img/zygochlamys-delicatula-1.webp",
+      "img/zygochlamys-delicatula-2.webp"
+    ],
+    "nombre": "Zygochlamys delicatula",
+    "alternativas": [],
+    "prioridad": "C",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Bivalvia",
+    "orden": "Pectinidae",
+    "cientifico": "Zygochlamys delicatula",
+    "pistas": [
+      "Concha con costillas radiales y dos valvas desiguales, una cóncava y otra plana.",
+      "Vive en fondos de arena del hemisferio sur y nada batiendo las valvas."
+    ],
+    "info": [
+      "Molusco bivalvo de la familia Pectinidae.",
+      "Concha de 3-5 cm, con costillas radiales y color variable; una valva es cóncava.",
+      "Fondos de arena y fango de Nueva Zelanda y el sur de Australia.",
+      "Vive sobre el fondo y filtra plancton; nada batiendo las valvas.",
+      "Las vieiras europeas del género Pecten tienen valvas más simétricas.",
+      "Su nombre significa vieira delicada; aparece en colecciones de visu."
+    ]
+  }
+]

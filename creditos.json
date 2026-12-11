@@ -3072,6 +3072,18 @@
     "enlace": "https://www.inaturalist.org/observations/39291620",
     "url": "https://www.inaturalist.org/observations/39291620"
   },
+  "chaetopterus-variopedatus-1": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/29951062",
+    "url": "https://www.inaturalist.org/photos/29951062"
+  },
+  "chaetopterus-variopedatus-2": {
+    "autor": "Bernard Picton",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/27006125",
+    "url": "https://www.inaturalist.org/photos/27006125"
+  },
   "chaetopterus-variopedatus-3": {
     "autor": "katrin_simon",
     "licencia": "CC BY",
@@ -6704,10 +6716,10 @@
     "url": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba.004_-_Ponferrada.jpg"
   },
   "ginkgo-biloba-3": {
-    "autor": "Acroterion",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_Frederick_MD1.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_Frederick_MD1.jpg"
+    "autor": "Benjamin Ceci",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:A_golden_Ginkgo_biloba_in_autumn.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:A_golden_Ginkgo_biloba_in_autumn.jpg"
   },
   "glaciar-1": {
     "autor": "Ethan Sahagun",
@@ -6936,6 +6948,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Granulito.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Granulito.jpg"
+  },
+  "graphoderus-cinereus-1": {
+    "autor": "Thomas Gyselinck",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/270130530",
+    "url": "https://www.inaturalist.org/photos/270130530"
   },
   "graphosoma-lineatum-1": {
     "autor": "Quartl",
@@ -7184,22 +7202,28 @@
     "url": "https://commons.wikimedia.org/wiki/File:Harzburgite_Madagascar.JPG"
   },
   "hedera-helix-1": {
-    "autor": "Achim Lammerts (Syntaxys)",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:2026-04-11_Hedera_helix_im_NSG_Jockgrimer_Tongruben_(D500-97386M)_by_Achim_Lammerts.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:2026-04-11_Hedera_helix_im_NSG_Jockgrimer_Tongruben_(D500-97386M)_by_Achim_Lammerts.jpg"
-  },
-  "hedera-helix-2": {
     "autor": "kallerna",
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg"
   },
-  "hedera-helix-3": {
-    "autor": "Marianna Boi",
-    "licencia": "CC BY",
-    "enlace": "https://www.inaturalist.org/photos/38428455",
-    "url": "https://www.inaturalist.org/photos/38428455"
+  "hedera-helix-2": {
+    "autor": "Commonists",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hedera_helix_with_fruits.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hedera_helix_with_fruits.jpg"
+  },
+  "hedera-helix-4": {
+    "autor": "Achim Lammerts (Syntaxys)",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:2026-04-11_Hedera_helix_im_NSG_Jockgrimer_Tongruben_(D500-97386M)_by_Achim_Lammerts.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:2026-04-11_Hedera_helix_im_NSG_Jockgrimer_Tongruben_(D500-97386M)_by_Achim_Lammerts.jpg"
+  },
+  "hedera-helix-5": {
+    "autor": "kallerna",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hedera_helix_Dover.jpg"
   },
   "helichrysum-stoechas-1": {
     "autor": "Héctor Ibáñez Cantero",
@@ -8432,6 +8456,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/172307640",
     "url": "https://www.inaturalist.org/photos/172307640"
+  },
+  "liocarcinus-depurator-1": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/328815048",
+    "url": "https://www.inaturalist.org/photos/328815048"
+  },
+  "liocarcinus-depurator-2": {
+    "autor": "Vsevolod Rudyi",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://www.inaturalist.org/photos/328815051",
+    "url": "https://www.inaturalist.org/photos/328815051"
   },
   "liocarcinus-holsatus-2": {
     "autor": "Japie87",
@@ -15352,10 +15388,10 @@
     "url": "https://www.inaturalist.org/photos/44594153"
   },
   "xylaria-polymorpha-2": {
-    "autor": "Michael Gäbler",
-    "licencia": "CC BY 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Dead_man%27s_fingers_Xylaria_polymorpha.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Dead_man%27s_fingers_Xylaria_polymorpha.jpg"
+    "autor": "Marcel Hospers",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Xylaria_polymorpha_150071433.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Xylaria_polymorpha_150071433.jpg"
   },
   "xylaria-polymorpha-3": {
     "autor": "Holger Krisp",
