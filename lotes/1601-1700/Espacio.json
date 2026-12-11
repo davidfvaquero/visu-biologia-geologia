@@ -1,0 +1,144 @@
+[
+  {
+    "id": "galaxia-de-bode",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/galaxia-de-bode-1.webp",
+      "img/galaxia-de-bode-2.webp"
+    ],
+    "nombre": "Galaxia de Bode",
+    "alternativas": [
+      "M81",
+      "NGC 3031",
+      "Galaxia NGC 3031"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Gran espiral vista casi de frente, con brazos azules y un núcleo amarillento.",
+      "Está en la Osa Mayor y se ve con prismáticos en cielos oscuros; es un objeto clásico de aficionados."
+    ],
+    "info": [
+      "Galaxia espiral (tipo Sb), también llamada M81 o NGC 3031.",
+      "A unos 12 millones de años luz; su disco abarca decenas de miles de años luz.",
+      "Espiral abierta y bien definida, con brazos azulados de estrellas jóvenes y centro amarillento.",
+      "Andrómeda está mucho más cerca y es mayor; la galaxia del Cigarro (M82) es irregular y más pequeña.",
+      "Interacciona gravitatoriamente con M82 y con NGC 3077, que deforman sus brazos.",
+      "Es un laboratorio para estudiar las ondas de densidad que forman los brazos espirales."
+    ]
+  },
+  {
+    "id": "nebulosa-trifida",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/nebulosa-trifida-1.webp",
+      "img/nebulosa-trifida-2.webp"
+    ],
+    "nombre": "Nebulosa Trífida",
+    "alternativas": [
+      "M20",
+      "NGC 6514"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Mancha rosada dividida en tres lóbulos por una banda oscura de polvo.",
+      "En Sagitario; mezcla zonas de emisión rojiza y de reflexión azulada."
+    ],
+    "info": [
+      "Nebulosa de emisión y reflexión, con una banda oscura; también llamada M20.",
+      "A unos 5.200 años luz; mide unos 40 años luz.",
+      "Tres lóbulos rosados separados por una franja oscura, con una parte azul de luz reflejada.",
+      "Orión es mayor y está más cerca; la Laguna también es de emisión, pero sin la triple división.",
+      "Región de formación estelar: el gas brilla por la radiación de estrellas jóvenes y masivas.",
+      "El nombre «trífida» alude a sus tres lóbulos; es un objeto clásico para telescopios de aficionado."
+    ]
+  },
+  {
+    "id": "nebulosa-de-carina",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/nebulosa-de-carina-1.webp",
+      "img/nebulosa-de-carina-2.webp"
+    ],
+    "nombre": "Nebulosa de Carina",
+    "alternativas": [
+      "NGC 3372",
+      "Nebulosa de Eta Carinae"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Enorme nube de gas y polvo con una estrella central inestable y una zona oscura en forma de ojo de cerradura.",
+      "Está en el hemisferio sur y es mucho mayor que la de Orión."
+    ],
+    "info": [
+      "Nebulosa de emisión (región HII) en la constelación de Carina.",
+      "A unos 7.500 años luz; se extiende unos 300 años luz.",
+      "Nubes rojizas y anaranjadas con filamentos oscuros; destaca la «Nebulosa de la Cerradura».",
+      "Orión está mucho más cerca (unos 1.300 años luz) y es menor; esta es una de las mayores de la Vía Láctea.",
+      "Formación estelar intensa, esculpida por los vientos de estrellas masivas.",
+      "Alberga Eta Carinae, una estrella muy luminosa e inestable que sufrió una gran erupción en el siglo XIX."
+    ]
+  },
+  {
+    "id": "galaxia-del-escultor",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/galaxia-del-escultor-1.webp",
+      "img/galaxia-del-escultor-2.webp"
+    ],
+    "nombre": "Galaxia del Escultor",
+    "alternativas": [
+      "NGC 253",
+      "Galaxia NGC 253"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Espiral vista casi de canto, con una gran banda de polvo y brotes de estrellas.",
+      "Brilla mucho en el cielo austral, en la constelación homónima."
+    ],
+    "info": [
+      "Galaxia espiral barrada con brotes intensos de formación estelar (starburst).",
+      "A unos 11 millones de años luz; su disco mide unos 70.000 años luz.",
+      "Disco alargado con mucho polvo oscuro y zonas azules y rosadas de estrellas jóvenes.",
+      "Andrómeda es mayor y está algo más cerca; esta tiene una formación estelar mucho más intensa.",
+      "El gas y el polvo chocan y desencadenan la formación de estrellas a gran ritmo.",
+      "Su gran cantidad de polvo la hace muy brillante en infrarrojo."
+    ]
+  },
+  {
+    "id": "nebulosa-omega",
+    "tipo": "espacio",
+    "categoria": "Espacio",
+    "imagenes": [
+      "img/nebulosa-omega-1.webp",
+      "img/nebulosa-omega-2.webp"
+    ],
+    "nombre": "Nebulosa Omega",
+    "alternativas": [
+      "M17",
+      "Nebulosa del Cisne",
+      "NGC 6618"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Nube de gas brillante con una banda oscura que le da forma de ave o de herradura.",
+      "En Sagitario; una de las regiones de formación de estrellas más activas de la Vía Láctea."
+    ],
+    "info": [
+      "Nebulosa de emisión (región HII), también llamada M17 o nebulosa del Cisne.",
+      "A unos 5.000–6.000 años luz; mide unas decenas de años luz.",
+      "Gas rojizo y anaranjado atravesado por una banda oscura, con cúmulo de estrellas jóvenes.",
+      "La Trífida también es de emisión, pero se divide en tres lóbulos y está algo más cerca.",
+      "Es un vivero de estrellas masivas: la radiación y los vientos esculpen el gas.",
+      "El nombre «omega» viene de su parecido con la letra griega; se ve con prismáticos en cielos oscuros."
+    ]
+  }
+]

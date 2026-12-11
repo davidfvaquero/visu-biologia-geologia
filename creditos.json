@@ -1721,6 +1721,12 @@
     "enlace": "https://www.inaturalist.org/photos/503281478",
     "url": "https://www.inaturalist.org/photos/503281478"
   },
+  "borax-2": {
+    "autor": "Aram Dulyan",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Borax_crystals.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Borax_crystals.jpg"
+  },
   "bornita-1": {
     "autor": "“Jonathan Zander (Digon3)\"",
     "licencia": "CC BY-SA 3.0",
@@ -2069,6 +2075,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Calaverite-255187.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Calaverite-255187.jpg"
   },
+  "calcantita-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chalcanthite-202061.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chalcanthite-202061.jpg"
+  },
+  "calcedonia-1": {
+    "autor": "Shannon Heinle",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chalcedony_(GeoDIL_number_-_847).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chalcedony_(GeoDIL_number_-_847).jpg"
+  },
+  "calcedonia-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Purple_chalcedony_(Ethiopia)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Purple_chalcedony_(Ethiopia)_1.jpg"
+  },
   "calceola-1": {
     "autor": "Gyik Toma (Tommy the paleobear) from Romania",
     "licencia": "CC BY 2.0",
@@ -2122,6 +2146,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Chalcocite-139814.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chalcocite-139814.jpg"
+  },
+  "caldera-volcanica-1": {
+    "autor": "Steve Jurvetson",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Santorini_Caldera.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Santorini_Caldera.jpg"
+  },
+  "caldera-volcanica-2": {
+    "autor": "M. Williams, National Park Service",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Aniakchak-caldera_alaska.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Aniakchak-caldera_alaska.jpg"
   },
   "caliza-1": {
     "autor": "James St. John",
@@ -2928,6 +2964,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Chioglossa_lusitanica.001_-_Fragas_do_Eume.jpg"
   },
+  "chlamydomonas-sp": {
+    "autor": "Dartmouth Electron Microscope Facility, Dartmouth College",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chlamydomonas_(10000x).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chlamydomonas_(10000x).jpg"
+  },
   "chlamys-varius-1": {
     "autor": "Tigerente",
     "licencia": "CC BY-SA 4.0",
@@ -3722,6 +3764,12 @@
     "enlace": "https://www.inaturalist.org/photos/514546585",
     "url": "https://www.inaturalist.org/photos/514546585"
   },
+  "corneana-1": {
+    "autor": "User Fed (ru.wikipedia)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Hornfels.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Hornfels.jpg"
+  },
   "cornu-aspersum-1": {
     "autor": "alin244",
     "licencia": "CC BY",
@@ -4034,6 +4082,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg"
   },
+  "cuarzo-1": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg"
+  },
+  "cuarzo-2": {
+    "autor": "Didier Descouens",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quartz_oisan.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quartz_oisan.jpg"
+  },
   "cuarzo-ahumado-1": {
     "autor": "Elena Ternovaja",
     "licencia": "CC BY-SA 3.0",
@@ -4057,6 +4117,12 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Cuarzo_e_turmalina.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Cuarzo_e_turmalina.jpg"
+  },
+  "cuello-volcanico-1": {
+    "autor": "Fiorenzo Fiorenza",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Neck_di_Motta_Sant%27_Anastasia.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Neck_di_Motta_Sant%27_Anastasia.jpg"
   },
   "cuello-volcanico-2": {
     "autor": "Shadychiri",
@@ -4405,6 +4471,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/111760184",
     "url": "https://www.inaturalist.org/photos/111760184"
+  },
+  "dique-volcanico-1": {
+    "autor": "Fungus Guy",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Diabase_dyke,_Agawa_Rock_1.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Diabase_dyke,_Agawa_Rock_1.JPG"
+  },
+  "dique-volcanico-2": {
+    "autor": "Fungus Guy",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Diabase_dyke,_Agawa_Rock_2.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Diabase_dyke,_Agawa_Rock_2.JPG"
   },
   "discoglossus-galganoi-1": {
     "autor": "djrodriguez13",
@@ -5278,17 +5356,17 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Stigmaria_fossil_root_(Newark,_Ohio,_USA)_2.jpg"
   },
-  "estratificacion-gradada-1": {
-    "autor": "Rygel, M.C.",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Currabubula_057_gradedBed.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Currabubula_057_gradedBed.jpg"
+  "estratificacion-cruzada-1": {
+    "autor": "BLM Nevada",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cross_bedding_in_Aztec_Sandstone,_Muddy_Mountains_Wilderness.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cross_bedding_in_Aztec_Sandstone,_Muddy_Mountains_Wilderness.jpg"
   },
-  "estratificacion-gradada-2": {
-    "autor": "Osumi Akari",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Graded_bedding_in_Osarubatake-no-Ookirigishi.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Graded_bedding_in_Osarubatake-no-Ookirigishi.jpg"
+  "estratificacion-cruzada-2": {
+    "autor": "Zion National Park",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sandstone_Cross-bedding_(5930953092).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sandstone_Cross-bedding_(5930953092).jpg"
   },
   "estromatolitos-1": {
     "autor": "Rubén (laboratorio)",
@@ -5313,6 +5391,18 @@
     "licencia": "Public domain",
     "enlace": "https://commons.wikimedia.org/wiki/File:Eudendrium_ramosum_(Linnaeus,_1758).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Eudendrium_ramosum_(Linnaeus,_1758).jpg"
+  },
+  "euglena-1": {
+    "autor": "Doc. RNDr. Josef Reischig, CSc.",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Euglena_sp_(250_19)_Euglena_sp._(protozoan).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Euglena_sp_(250_19)_Euglena_sp._(protozoan).jpg"
+  },
+  "euglena-2": {
+    "autor": "Doc. RNDr. Josef Reischig, CSc.",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Euglena_sp_(947_12).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Euglena_sp_(947_12).jpg"
   },
   "eulalia-viridis-1": {
     "autor": "Arne Nygren/Sjøfartsmuseet Akvariet Gøteborg",
@@ -5728,6 +5818,12 @@
     "enlace": "https://www.inaturalist.org/observations/396084475",
     "url": "https://www.inaturalist.org/observations/396084475"
   },
+  "fosforita-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Peloidal_phosphorite_Phosphoria_Formation_Simplot_Mine_Idaho.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Peloidal_phosphorite_Phosphoria_Formation_Simplot_Mine_Idaho.jpg"
+  },
   "fragaria-vesca-1": {
     "autor": "Ivar Leidus",
     "licencia": "CC BY-SA 4.0",
@@ -5922,6 +6018,30 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy_Ssc2005-20a1.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy_Ssc2005-20a1.jpg"
   },
+  "galaxia-de-bode-1": {
+    "autor": "Juan lacruz",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:M81_Bode_galaxy_in_Ursa_major.png",
+    "url": "https://commons.wikimedia.org/wiki/File:M81_Bode_galaxy_in_Ursa_major.png"
+  },
+  "galaxia-de-bode-2": {
+    "autor": "Ken Crawford",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:M81.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:M81.jpg"
+  },
+  "galaxia-del-escultor-1": {
+    "autor": "T.A. Rector/University of Alaska Anchorage, NOAO/AURA/NSF",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_Sculptor_Galaxy,_NGC_253_(noao-ngc253).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Sculptor_Galaxy,_NGC_253_(noao-ngc253).jpg"
+  },
+  "galaxia-del-escultor-2": {
+    "autor": "SSRO/PROMPT/CTIO",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sculptor_Galaxy,_NGC_253_(noao-ngc-253).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sculptor_Galaxy,_NGC_253_(noao-ngc-253).jpg"
+  },
   "galaxia-del-triangulo-1": {
     "autor": "ESO",
     "licencia": "CC BY 4.0",
@@ -5988,6 +6108,18 @@
     "licencia": "CC BY-SA",
     "enlace": "https://www.inaturalist.org/photos/262908815",
     "url": "https://www.inaturalist.org/photos/262908815"
+  },
+  "ganglio-espinal-1": {
+    "autor": "Merlin-UK",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E008.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E008.JPG"
+  },
+  "ganglio-espinal-2": {
+    "autor": "Merlin-UK",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E009.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-DOG-SPINAL_GANGLION-H%26E009.JPG"
   },
   "ganimedes-1": {
     "autor": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
@@ -6271,6 +6403,18 @@
     "enlace": "https://www.inaturalist.org/photos/275116351",
     "url": "https://www.inaturalist.org/photos/275116351"
   },
+  "grafito-1": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Graphite-208903.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Graphite-208903.jpg"
+  },
+  "grafito-2": {
+    "autor": "Robert M. Lavinsky",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Graphite-208904.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Graphite-208904.jpg"
+  },
   "granate-1": {
     "autor": "Moha112100",
     "licencia": "CC BY-SA 3.0",
@@ -6348,6 +6492,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Green_Schist_outcrop_of_Kyuragi.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Green_Schist_outcrop_of_Kyuragi.jpg"
+  },
+  "grietas-desecacion-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Mudcracks_(Canyon_de_Chelly_National_Monument,_Arizona,_USA)_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mudcracks_(Canyon_de_Chelly_National_Monument,_Arizona,_USA)_1.jpg"
+  },
+  "grietas-desecacion-2": {
+    "autor": "Mozzihh",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Desiccation_cracks_810-0950_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Desiccation_cracks_810-0950_1.jpg"
   },
   "grimmia-pulvinata-1": {
     "autor": "Piermario Maculan",
@@ -7040,6 +7196,18 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/395577821",
     "url": "https://www.inaturalist.org/observations/395577821"
+  },
+  "intestino-delgado-1": {
+    "autor": "Merlin-UK",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-CAT-JEJUNUM-MASSON001.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-CAT-JEJUNUM-MASSON001.JPG"
+  },
+  "intestino-delgado-2": {
+    "autor": "Merlin-UK",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-CAT-JEJUNUM-MASSON003.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:SFEC-2012-EXP-CAT-JEJUNUM-MASSON003.JPG"
   },
   "io-1": {
     "autor": "NASA / JPL / University of Arizona",
@@ -8349,6 +8517,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg"
   },
+  "medula-espinal-neuronas": {
+    "autor": "Falty14",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Multipol%C3%A1rne_neur%C3%B3ny,_Multipolar_neurons_-_medulla_spinalis.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Multipol%C3%A1rne_neur%C3%B3ny,_Multipolar_neurons_-_medulla_spinalis.jpg"
+  },
+  "megalodon-1": {
+    "autor": "Fred Cherrygarden",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Megalodon_Tooth.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Megalodon_Tooth.jpg"
+  },
+  "megalodon-2": {
+    "autor": "Adam Kelliher / Rubble Rock and Gem",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Megalodon_tooth_fossil,_Florida,_USA.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Megalodon_tooth_fossil,_Florida,_USA.jpg"
+  },
   "megaptera-novaeangliae": {
     "autor": "lwolfartist",
     "licencia": "CC BY 2.0",
@@ -9023,6 +9209,18 @@
     "enlace": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053",
     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000053"
   },
+  "nebulosa-de-carina-1": {
+    "autor": "ESO",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_by_ESO.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_by_ESO.jpg"
+  },
+  "nebulosa-de-carina-2": {
+    "autor": "ESO/IDA/Danish 1.5 m/R. Gendler, J-E.",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg"
+  },
   "nebulosa-helice-2": {
     "autor": "NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO)",
     "licencia": "CC BY 4.0",
@@ -9053,6 +9251,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Butterfly_Nebula_NGC_6302_(Optical_Hubble_image)_(weic2517d).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Butterfly_Nebula_NGC_6302_(Optical_Hubble_image)_(weic2517d).jpg"
   },
+  "nebulosa-omega-1": {
+    "autor": "ESO",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:The_star_formation_region_Messier_17.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_star_formation_region_Messier_17.jpg"
+  },
+  "nebulosa-omega-2": {
+    "autor": "NASA, ESA and J. Hester (ASU)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Omega_Nebula.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Omega_Nebula.jpg"
+  },
   "nebulosa-orion": {
     "autor": "NASA/JPL (Hubble)",
     "licencia": "Dominio publico (NASA)",
@@ -9082,6 +9292,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula_Hubble_combi.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula_Hubble_combi.jpg"
+  },
+  "nebulosa-trifida-1": {
+    "autor": "ESO/Gábor Tóth",
+    "licencia": "CC BY 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Trifid_Nebula_in_visible_light_(eso1504g).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Trifid_Nebula_in_visible_light_(eso1504g).jpg"
+  },
+  "nebulosa-trifida-2": {
+    "autor": "ESO",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:ESO-Trifid_Nebula.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ESO-Trifid_Nebula.jpg"
   },
   "necora-puber-1": {
     "autor": "diegodgd",
@@ -10547,6 +10769,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Pyrolusite_botryoidal.jpg"
   },
+  "pirolusita-dendritica-1": {
+    "autor": "Kuebi = Armin Kübelbeck",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dendrite_01.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Dendrite_01.JPG"
+  },
   "piroxenita-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -10684,6 +10912,18 @@
     "licencia": "CC BY-SA 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Sunset_at_Allt_Wen_-_geograph.org.uk_-_1751729.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sunset_at_Allt_Wen_-_geograph.org.uk_-_1751729.jpg"
+  },
+  "pliegue-chevron-1": {
+    "autor": "Graeme Churchard",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chevron_folds_in_Mallorca_(2).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chevron_folds_in_Mallorca_(2).jpg"
+  },
+  "pliegue-chevron-2": {
+    "autor": "Graeme Churchard",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Chevron_folds_in_Mallorca_(3).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chevron_folds_in_Mallorca_(3).jpg"
   },
   "pliegue-tumbado-1": {
     "autor": "Margaret W. Carruthers",
@@ -11305,6 +11545,18 @@
     "enlace": "https://www.inaturalist.org/observations/346688393",
     "url": "https://www.inaturalist.org/observations/346688393"
   },
+  "pulmon-alveolos-2": {
+    "autor": "Yale Rosen from USA",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Normal_lung;_bronchiole_(3627471928).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_lung;_bronchiole_(3627471928).jpg"
+  },
+  "pulmon-alveolos-3": {
+    "autor": "Yale Rosen from USA",
+    "licencia": "CC BY-SA 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Normal_lung_(3660695207).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Normal_lung_(3660695207).jpg"
+  },
   "pumita": {
     "autor": "Rubén (laboratorio)",
     "licencia": "Foto propia del proyecto",
@@ -11701,6 +11953,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Rosmarin_(Rosmarinus_officinalis)_(13920753747).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Rosmarin_(Rosmarinus_officinalis)_(13920753747).jpg"
   },
+  "rudista-1": {
+    "autor": "Wilson44691",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:RudistCretaceousUAE.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:RudistCretaceousUAE.jpg"
+  },
+  "rudista-2": {
+    "autor": "Bramfab",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Sezione_di_Rudista.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sezione_di_Rudista.jpg"
+  },
   "rumina-decollata-1": {
     "autor": "rodolfosalinas",
     "licencia": "CC BY",
@@ -11796,6 +12060,18 @@
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Saccorhiza_polyschides_2.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Saccorhiza_polyschides_2.jpg"
+  },
+  "sal-gema-1": {
+    "autor": "Lech Darski",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Halit_(NaCl)_-_Kopalnia_soli_Wieliczka,_Polska.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Halit_(NaCl)_-_Kopalnia_soli_Wieliczka,_Polska.jpg"
+  },
+  "sal-gema-2": {
+    "autor": "Zbynek Burival",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Halite-rock-salt-inowroclaw-poland.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Halite-rock-salt-inowroclaw-poland.jpg"
   },
   "salamandra-salamandra-1": {
     "autor": "Diego González Dopico",
@@ -12591,6 +12867,12 @@
     "enlace": "https://www.inaturalist.org/observations/418975499",
     "url": "https://www.inaturalist.org/observations/418975499"
   },
+  "stentor-coeruleus": {
+    "autor": "ValeSer23",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:GH13_Stentor_coeruleus_20X.tif",
+    "url": "https://commons.wikimedia.org/wiki/File:GH13_Stentor_coeruleus_20X.tif"
+  },
   "sterna-paradisaea-1": {
     "autor": "Karsten Ste",
     "licencia": "CC BY",
@@ -12722,6 +13004,12 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/457784722",
     "url": "https://www.inaturalist.org/photos/457784722"
+  },
+  "sustancia-gris-blanca": {
+    "autor": "Nephron",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Grey_matter_and_white_matter_-_very_high_mag.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Grey_matter_and_white_matter_-_very_high_mag.jpg"
   },
   "sycon-ciliatum-1": {
     "autor": "Rebekah Bajkó",
@@ -13256,6 +13544,18 @@
     "licencia": "CC BY 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Detalle_de_una_toba_caliza.JPG"
+  },
+  "toba-volcanica-1": {
+    "autor": "Ivan Fernanadez 1011",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Guadalupe_Tuff.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Guadalupe_Tuff.jpg"
+  },
+  "toba-volcanica-2": {
+    "autor": "Darla Sondrol",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Tuff_(GeoDIL_number_-_463).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Tuff_(GeoDIL_number_-_463).jpg"
   },
   "tombolo-2": {
     "autor": "Mickaël BRUNO",

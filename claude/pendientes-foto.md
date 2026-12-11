@@ -675,3 +675,15 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - **No entran, sin ficha y sin pasar a pendientes**: `macropodia-tenuirostris`, `inachus-leptochirus`, `munida-tenella` y `clibanarius-misanthropus` (Otros artrópodos; solo láminas, fotos sin sujeto claro o ninguna con licencia), `crenella-decussata` y `mytilaster-minimus` (Moluscos; cajas de museo con etiqueta o conchas en la mano), `perumytilus-purpureus` (sin fotos), `turritopsis-nutricula` y `hydroides-norvegicus` (solo grabados antiguos).
 - Los insectos de filas C que el lote 16 descartó (`hydroporus-palustris`, `hydroporus-memnonius`, `hyphydrus-ovatus`, `tapinoma-erraticum`) **sí entran** con fotos nuevas de iNaturalist de ejemplares vivos y limpias (sin regla ni etiqueta), revisadas a tamaño final; se descartó `graphoderus-zonatus` (única observación sin confirmar y tomas con alfiler).
 - `xenostrobus-pulex` y `zygochlamys-delicatula` se guardan como `-3`/`-4` porque `-1`/`-2` ya figuran en el `creditos.json` publicado sin foto asociada.
+
+
+## Lote 17 (tarjeta t_4de7e3 · perfil deepseek)
+- **Resueltas y pasadas a `lotes/1601-1700/`**: `pirolusita-dendritica` (Minerales; dendritas sobre caliza,
+  Commons `File:Dendrite 01.JPG`) y `asteroideos` (Fósiles; `File:Promopalaeaster fossil starfish…`, CC BY 2.0).
+  `lotes/pendientes-foto/Minerales.json` y `Fosiles.json` quedan **vacíos**.
+- **Siguen pendientes**, con ficha y pistas: `klippe` (Estructuras; solo paisajes, monedas o esquemas rotulados)
+  y `makemake` (Espacio; solo recreaciones artísticas y puntos sin detalle).
+- **Rocas descartadas por foto**: `cataclasita` (clips de museo o micrografías con barra de escala), `peperita`
+  (moneda o paisaje), `aglomerado volcánico` (afloramientos con gente o grava), `skarn` (número pintado o corte
+  con escala) y `hialoclastita` (grafitis, martillo o musgo). `dolomita` (Minerales) queda fuera: sus fotos de
+  Commons no llegan a 700 px de lado mayor tras el recorte.

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "caldera-volcanica",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/caldera-volcanica-1.webp",
+      "img/caldera-volcanica-2.webp"
+    ],
+    "nombre": "Caldera volcánica",
+    "alternativas": [
+      "Caldera de colapso",
+      "Depresión volcánica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Gran hoyo circular de paredes altas, a veces con el mar o un lago dentro.",
+      "No es el cráter del cono: se hunde todo el techo de la cámara de magma."
+    ],
+    "info": [
+      "Estructura volcánica: depresión de colapso.",
+      "Tras una gran erupción, la cámara magmática se vacía y el techo se hunde por gravedad.",
+      "Depresión circular u ovalada de varios kilómetros, con paredes escarpadas y fondo plano.",
+      "El cráter es mucho menor y se forma por explosión; el circo glaciar, por el hielo, y tiene forma de anfiteatro.",
+      "En España, la Caldera de Taburiente (La Palma) y la de Tejeda (Gran Canaria).",
+      "Se asocian a volcanes peligrosos: su estudio ayuda a evaluar el riesgo y la geotermia."
+    ]
+  },
+  {
+    "id": "cuello-volcanico",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/cuello-volcanico-1.webp",
+      "img/cuello-volcanico-2.webp"
+    ],
+    "nombre": "Cuello volcánico",
+    "alternativas": [
+      "Chimenea volcánica",
+      "Pitón volcánico",
+      "Volcanic neck"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Torre de roca dura que sobresale del terreno que la rodea.",
+      "Es lo que queda del conducto de un edificio eruptivo cuando la erosión borra el cono."
+    ],
+    "info": [
+      "Estructura volcánica: conducto de alimentación exhumado.",
+      "La lava se enfría y solidifica dentro de la chimenea; después la erosión elimina el cono y deja el relleno.",
+      "Pitón o torre de roca resistente, de paredes verticales, que destaca sobre rocas más blandas.",
+      "El dique es tabular y corta los estratos; el sill se dispone paralelo a las capas.",
+      "En España, el Roque Nublo (Gran Canaria) es un pitón de origen volcánico.",
+      "Demuestra la profundidad a la que llegaba el conducto y cómo actúa la erosión diferencial."
+    ]
+  },
+  {
+    "id": "dique-volcanico",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/dique-volcanico-1.webp",
+      "img/dique-volcanico-2.webp"
+    ],
+    "nombre": "Dique volcánico",
+    "alternativas": [
+      "Dique de magma",
+      "Filón de basalto"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Muro de roca oscura que atraviesa las capas como un tabique.",
+      "La roca fundida se enfrió dentro de una grieta vertical sin llegar a la superficie."
+    ],
+    "info": [
+      "Estructura volcánica: intrusión tabular de magma.",
+      "El magma rellena una fractura y cristaliza en profundidad, antes de llegar a la superficie.",
+      "Pared o tabique de roca que corta perpendicularmente la estratificación; aspecto de muro.",
+      "El sill es paralelo a las capas; el cuello volcánico es un conducto cilíndrico.",
+      "En España abundan en las islas Canarias, donde cortan los apilamientos de lavas.",
+      "Guían la circulación de agua y minerales y revelan la dinámica interna de los volcanes."
+    ]
+  },
+  {
+    "id": "estratificacion-cruzada",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/estratificacion-cruzada-1.webp",
+      "img/estratificacion-cruzada-2.webp"
+    ],
+    "nombre": "Estratificación cruzada",
+    "alternativas": [
+      "Estratificación entrecruzada",
+      "Cross-bedding"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Láminas inclinadas dentro de una capa, cortadas por la capa siguiente.",
+      "Se produce por el avance de dunas y rizaduras en arenas y limos."
+    ],
+    "info": [
+      "Estructura sedimentaria: estratificación interna inclinada.",
+      "Las corrientes de agua o aire desplazan dunas y rizaduras que dejan láminas inclinadas.",
+      "Conjuntos de láminas oblicuas, truncados por la base de la capa superior.",
+      "La estratificación paralela es horizontal; la gradada cambia el tamaño del grano, no la inclinación.",
+      "En España, las areniscas rojas del Triásico (Buntsandstein) de la Cordillera Ibérica.",
+      "Indica la dirección de las corrientes antiguas y el ambiente: dunas, ríos o playas."
+    ]
+  },
+  {
+    "id": "grietas-desecacion",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/grietas-desecacion-1.webp",
+      "img/grietas-desecacion-2.webp"
+    ],
+    "nombre": "Grietas de desecación",
+    "alternativas": [
+      "Grietas de retracción",
+      "Mudcracks",
+      "Policedros de desecación"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Red poligonal sobre barro seco, como las baldosas de un suelo.",
+      "Se forman cuando el lodo húmedo pierde agua y se contrae."
+    ],
+    "info": [
+      "Estructura sedimentaria de superficie (de retracción).",
+      "El barro húmedo se seca, se contrae y se agrieta formando polígonos.",
+      "Red de grietas que se cortan en ángulo, a menudo en forma de V y con bordes levantados.",
+      "La estratificación cruzada marca láminas inclinadas; estas grietas solo afectan a la superficie del sedimento.",
+      "En España aparecen en llanuras de inundación, saladares y orillas de lagunas temporales.",
+      "Indican exposición subaérea: el sedimento quedó al aire y se secó antes de cubrirse."
+    ]
+  },
+  {
+    "id": "pliegue-chevron",
+    "tipo": "estructura-geologica",
+    "categoria": "Estructuras y relieve",
+    "imagenes": [
+      "img/pliegue-chevron-1.webp",
+      "img/pliegue-chevron-2.webp"
+    ],
+    "nombre": "Pliegue en chevrón",
+    "alternativas": [
+      "Pliegue en zigzag",
+      "Chevron fold"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Capas que se doblan en ángulos agudos, con flancos rectos, como un acordeón.",
+      "Aparecen en capas finas y competentes sometidas a una fuerte compresión."
+    ],
+    "info": [
+      "Estructura tectónica: pliegue de charnela angulosa.",
+      "La compresión lateral de capas finas y duras, alternadas con otras blandas, produce estos quiebros.",
+      "Flancos rectos y largos que se cortan en charnelas agudas, formando un zigzag.",
+      "El pliegue redondeado tiene charnelas curvas; el isoclinal, flancos casi paralelos.",
+      "En España, pliegues en chevrón en las calizas y margas de la Sierra de Tramuntana (Mallorca).",
+      "Indican una deformación intensa y permiten medir la dirección de los esfuerzos tectónicos."
+    ]
+  }
+]

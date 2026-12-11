@@ -73,3 +73,44 @@ Ninguna fila B libre quedaba en los dos grupos: en Plantas, las 85 filas B estab
 - `haliotis-lamellosa` se **retira de pendientes**: es sinónimo de `Haliotis tuberculata`, ya publicada en `deck.js` con ese id; no se duplica la especie.
 - Fotos: iNaturalist (CC0/CC BY 4.0) y Commons (CC BY 2.0/3.0/4.0, CC BY-SA 4.0 y dominio público), 700-800 px de lado mayor y ≤90 KB, fondo natural conservado en los seres vivos. Se revisaron en hojas de contacto y a tamaño final. Las fotos de `xenostrobus-pulex` y `zygochlamys-delicatula` se guardan como `-3`/`-4` porque los nombres `-1`/`-2` ya figuran en el `creditos.json` publicado (sin foto asociada) y no se deben pisar. Ninguna pasó a `img/dudosas/`.
 - `python3 herramientas/validar_lote.py 1601-1700`: sin fallos en estas 18 muestras (los avisos del lote son de otros grupos en curso).
+
+## Lote 17 · Geología, espacio y fósiles (tarjeta t_4edde7e3, perfil deepseek)
+
+Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras 6, Espacio 5 (~27). Se entregan **26 muestras y 44 fotos**: Minerales 6, Rocas 4, Fósiles 4, Estructuras 6, Espacio 5.
+
+Las filas B y C libres de Minerales, Rocas y Fósiles estaban casi todas publicadas ya (por id o sinónimo) o eran erratas/duplicados; se completó con minerales y rocas comunes de visu que faltaban en el `deck`, y con objetos reales con imagen NASA/ESA para Espacio (las filas libres de ese grupo solo tienen recreaciones o puntos sin detalle).
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| pirolusita-dendritica | mineral | Minerales | B | 1 | Commons: File:Dendrite 01.JPG (CC BY-SA 3.0, Kuebi = Armin Kübelbeck); parche claro recortado |
+| cuarzo | mineral | Minerales | C | 2 | Commons: File:Quartz Brésil.jpg y File:Quartz oisan.jpg (CC BY-SA 4.0, Didier Descouens); escala recortada en la 2 |
+| grafito | mineral | Minerales | C | 2 | Commons: File:Graphite-208903.jpg y File:Graphite-208904.jpg (CC BY-SA 3.0, Robert M. Lavinsky) |
+| calcedonia | mineral | Minerales | C | 2 | Commons: File:Chalcedony (GeoDIL number - 847).jpg (CC0, Shannon Heinle) y File:Purple chalcedony (Ethiopia) 1.jpg (CC BY 2.0, James St. John) |
+| calcantita | mineral | Minerales | C | 1 | Commons: File:Chalcanthite-202061.jpg (CC BY-SA 3.0, Robert M. Lavinsky) |
+| borax | mineral | Minerales | C | 1 | Commons: File:Borax crystals.jpg (dominio público, Aram Dulyan) |
+| corneana | roca | Rocas | C | 1 | Commons: File:Hornfels.jpg (dominio público, User Fed); regla recortada |
+| sal-gema | roca | Rocas | C | 2 | Commons: File:Halit (NaCl) - Kopalnia soli Wieliczka, Polska.jpg (CC BY-SA 4.0, Lech Darski) y File:Halite-rock-salt-inowroclaw-poland.jpg (CC BY-SA 4.0, Zbynek Burival) |
+| toba-volcanica | roca | Rocas | C | 2 | Commons: File:Guadalupe Tuff.jpg (CC BY-SA 4.0, Ivan Fernanadez 1011) y File:Tuff (GeoDIL number - 463).jpg (CC0, Darla Sondrol) |
+| fosforita | roca | Rocas | C | 1 | Commons: File:Peloidal phosphorite Phosphoria Formation Simplot Mine Idaho.jpg (CC BY 2.0, James St. John) |
+| asteroideos | fosil | Fósiles | C | 1 | Commons: File:Promopalaeaster fossil starfish (…) 1.jpg (CC BY 2.0, James St. John) |
+| diente-de-megalodon | fosil | Fósiles | C | 2 | Commons: File:Megalodon Tooth.jpg (CC BY-SA 4.0, Fred Cherrygarden) y File:Megalodon tooth fossil, Florida, USA.jpg (CC BY-SA 4.0, Adam Kelliher) |
+| rudistas | fosil | Fósiles | C | 2 | Commons: File:RudistCretaceousUAE.jpg (dominio público, Wilson44691; barra roja recortada) y File:Sezione di Rudista.jpg (CC BY-SA 4.0, Bramfab) |
+| icnitas-dinosaurio | fosil | Fósiles | C | 2 | Commons: File:Caririchnium leonardii (…) 31.jpg y 17.jpg (CC BY 2.0, James St. John) |
+| caldera-volcanica | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:The Santorini Caldera.jpg (CC BY 2.0, Steve Jurvetson) y File:Aniakchak-caldera alaska.jpg (dominio público, NPS) |
+| cuello-volcanico | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:Neck di Motta Sant' Anastasia.jpg (CC BY-SA 4.0, Fiorenzo Fiorenza) y File:Fischer's Tower… (CC BY 4.0, Shadychiri; persona recortada) |
+| dique-volcanico | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:Diabase dyke, Agawa Rock 1.JPG y 2.JPG (CC BY-SA 3.0, Fungus Guy) |
+| estratificacion-cruzada | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:Cross bedding in Aztec Sandstone… (CC BY-SA 2.0, BLM Nevada) y File:Sandstone Cross-bedding (5930953092).jpg (dominio público, Zion N.P.) |
+| grietas-desecacion | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:Mudcracks (Canyon de Chelly…) 1.jpg (CC BY 2.0, James St. John) y File:Desiccation cracks 810-0950 1.jpg (CC BY-SA 4.0, Mozzihh) |
+| pliegue-chevron | estructura-geologica | Estructuras y relieve | C | 2 | Commons: File:Chevron folds in Mallorca (2).jpg y (3).jpg (CC BY 2.0, Graeme Churchard) |
+| galaxia-de-bode | espacio | Espacio | C | 2 | Commons: File:M81 Bode galaxy in Ursa major.png (CC BY 4.0, Juan lacruz) y File:M81.jpg (CC BY-SA 4.0, Ken Crawford) |
+| nebulosa-trifida | espacio | Espacio | C | 2 | Commons: File:Trifid Nebula in visible light (eso1504g).jpg (CC BY 4.0, ESO/Gábor Tóth) y File:ESO-Trifid Nebula.jpg (CC BY 3.0, ESO) |
+| nebulosa-de-carina | espacio | Espacio | C | 2 | Commons: File:Carina Nebula by ESO.jpg (CC BY 4.0, ESO) y File:ESO - The Carina Nebula (by).jpg (CC BY 4.0, ESO/IDA/Danish) |
+| galaxia-del-escultor | espacio | Espacio | C | 2 | Commons: File:The Sculptor Galaxy, NGC 253 (noao-ngc253).jpg (CC BY 4.0, T.A. Rector/NOAO) y File:Sculptor Galaxy, NGC 253 (noao-ngc-253).jpg (CC BY 4.0, SSRO/PROMPT/CTIO) |
+| nebulosa-omega | espacio | Espacio | C | 2 | Commons: File:The star formation region Messier 17.jpg (CC BY 4.0, ESO) y File:Omega Nebula.jpg (dominio público, NASA/ESA/J. Hester) |
+
+- **Pendientes que entran**: `pirolusita-dendritica` (dendritas de manganeso) y `asteroideos` (estrella de mar fósil), con la ficha que ya tenían, ahora con foto limpia. Siguen en `lotes/pendientes-foto/` **`klippe`** (solo paisajes, monedas o esquemas) y **`makemake`** (solo recreaciones artísticas).
+- **Rocas**: se quedan en 4 de las 6 pedidas. No había foto limpia de `cataclasita` (clips de museo o micrografías con escala), `peperita` (moneda o paisaje), `aglomerado volcánico`, `skarn` ni `hialoclastita` (grafitis, herramientas o agua); `corneana`, `sal gema`, `toba volcánica` y `fosforita` sí entran.
+- **Minerales**: se completó con `cuarzo`, `grafito`, `calcedonia`, `calcantita` y `bórax`, minerales comunes que faltaban; `dolomita` se descartó porque sus fotos no llegan a 700 px tras el recorte.
+- **Estructuras**: `caldera volcánica`, `cuello volcánico`, `dique volcánico`, `estratificación cruzada`, `pliegue en chevrón` y `grietas de desecación`. La estratificación gradada se cambió por grietas de desecación porque las fotos disponibles llevaban escala o martillo.
+- **Foto dudosa**: ninguna pasó a `img/dudosas/`.
+- `python3 herramientas/validar_lote.py 1601-1700`: «lote correcto» en estas muestras.

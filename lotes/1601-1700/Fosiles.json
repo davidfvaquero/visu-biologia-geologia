@@ -1,0 +1,116 @@
+[
+  {
+    "id": "asteroideos",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [
+      "img/asteroideos-1.webp"
+    ],
+    "nombre": "Asteroideos",
+    "alternativas": [
+      "Estrellas de mar fósiles",
+      "Asteroidea"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Fósil de cinco brazos sobre la roca, a veces deshecho en placas sueltas.",
+      "Vivía en el fondo del mar; se conserva entero solo en yacimientos excepcionales."
+    ],
+    "info": [
+      "Equinodermos: estrellas de mar (clase Asteroidea).",
+      "Desde el Ordovícico hasta hoy, hace más de 450 millones de años.",
+      "Cuerpo en estrella con cinco brazos y un surco ambulacral con pies; se fosiliza como placas calcáreas.",
+      "Los ofiuroideos tienen brazos finos y muy móviles; los crinoideos, un tallo y brazos plumosos.",
+      "Depredadores y carroñeros del fondo marino; su esqueleto se desarticula pronto tras morir.",
+      "Los ejemplares completos son raros y aparecen en yacimientos de conservación excepcional, como Solnhofen."
+    ]
+  },
+  {
+    "id": "diente-de-megalodon",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [
+      "img/megalodon-1.webp",
+      "img/megalodon-2.webp"
+    ],
+    "nombre": "Diente de megalodón",
+    "alternativas": [
+      "Otodus megalodon",
+      "Carcharocles megalodon",
+      "Diente de tiburón fósil"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Pieza triangular de esmalte, grande y con el borde aserrado, sin hueso alrededor.",
+      "Perteneció a un gran pez cartilaginoso; solo se conservan piezas duras de la boca."
+    ],
+    "info": [
+      "Tiburón extinto: Otodus megalodon (antes Carcharocles megalodon).",
+      "Mioceno a Plioceno, hace unos 23 a 3,6 millones de años.",
+      "Diente triangular y robusto, de hasta 18 cm, con esmalte liso y bordes aserrados; a veces con dentículos laterales.",
+      "Los tiburones tienen esqueleto de cartílago, que casi nunca fosiliza: quedan sobre todo dientes y vértebras.",
+      "Vivió en mares cálidos y costeros, donde cazaba ballenas y otros grandes animales.",
+      "Las estimaciones de tamaño varían, pero era mucho mayor que el tiburón blanco actual."
+    ]
+  },
+  {
+    "id": "rudistas",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [
+      "img/rudista-1.webp",
+      "img/rudista-2.webp"
+    ],
+    "nombre": "Rudistas",
+    "alternativas": [
+      "Hippurites",
+      "Bivalvos rudistas",
+      "Conchas de rudista"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Estructuras cónicas y gruesas, a menudo pegadas unas a otras formando un arrecife.",
+      "Moluscos marinos del Cretácico con una valva en forma de tubo."
+    ],
+    "info": [
+      "Moluscos bivalvos del orden Rudistida.",
+      "Cretácico, sobre todo hace unos 130 a 66 millones de años.",
+      "Concha gruesa y cónica: una valva alargada y fija al fondo, con la otra como tapa; a veces con canales y poros.",
+      "Se distinguen de las ostras por su forma cónica y sus dos valvas muy desiguales.",
+      "Vivían en mares cálidos y someros, formando arrecifes en el Cretácico.",
+      "Dominaron los arrecifes antes de las esponjas y corales actuales; se extinguieron al final del Cretácico."
+    ]
+  },
+  {
+    "id": "icnitas-dinosaurio",
+    "tipo": "fosil",
+    "categoria": "Fósiles",
+    "imagenes": [
+      "img/icnitas-3.webp",
+      "img/icnitas-1.webp"
+    ],
+    "nombre": "Icnitas de dinosaurio",
+    "alternativas": [
+      "Huellas de dinosaurio",
+      "Caririchnium leonardii",
+      "Pisadas fósiles"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Marcas de tres dedos hundidas en la roca, sin ningún hueso.",
+      "No es el cuerpo del animal, sino la marca que dejó al caminar sobre un barro que luego se endureció."
+    ],
+    "info": [
+      "Icnofósiles: huellas de dinosaurios ornitópodos (Caririchnium leonardii).",
+      "Cretácico, hace unos 100 millones de años.",
+      "Huellas tridáctilas, con tres dedos anchos y almohadillas; a veces se ve la marca de la mano.",
+      "No son huesos: son moldes del sedimento, y por eso informan del comportamiento, no de la anatomía interna.",
+      "Se formaron en llanuras fangosas costeras y orillas de lagos, luego cubiertas por sedimento.",
+      "Permiten calcular tamaño, velocidad y hábitos de manada; hay yacimientos famosos en La Rioja y Teruel."
+    ]
+  }
+]

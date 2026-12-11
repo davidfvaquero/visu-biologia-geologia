@@ -1,0 +1,116 @@
+[
+  {
+    "id": "corneana",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/corneana-1.webp"
+    ],
+    "nombre": "Corneana",
+    "alternativas": [
+      "Cornubianita",
+      "Hornfels"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Roca dura, de grano muy fino y sin foliación, con aspecto de piedra de afilar.",
+      "Se forma en el contacto entre una intrusión de magma y las rocas que la rodean."
+    ],
+    "info": [
+      "Roca metamórfica de contacto (térmica).",
+      "Composición variable según la roca original: arcillas, areniscas o calizas transformadas.",
+      "Textura corneana: grano muy fino, dura y compacta, sin esquistosidad; puede conservar bandas de la roca original.",
+      "Se distingue de los esquistos y pizarras porque no tiene foliación; de la cuarcita, por su origen y su fractura irregular.",
+      "Se forma por el calor de una intrusión ígnea sobre las rocas encajantes, en una aureola de contacto.",
+      "Aflora en aureolas alrededor de granitos, como en el Sistema Central; se usa como piedra de afilar."
+    ]
+  },
+  {
+    "id": "sal-gema",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/sal-gema-1.webp",
+      "img/sal-gema-2.webp"
+    ],
+    "nombre": "Sal gema",
+    "alternativas": [
+      "Halitita",
+      "Roca de sal"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca blanca o incolora, formada por cristales cúbicos que saben a sal.",
+      "Se forma al evaporarse el agua de lagos salados y mares cerrados."
+    ],
+    "info": [
+      "Roca sedimentaria evaporítica.",
+      "Casi toda es halita (NaCl), con arcillas, anhidrita y otros sulfatos.",
+      "Textura cristalina gruesa, translúcida o blanca; se disuelve en agua y fluye bajo presión.",
+      "La halita es el mineral; la sal gema es la roca formada por muchos cristales de halita.",
+      "Precipita al evaporarse salmueras en cuencas cerradas y lagunas costeras.",
+      "Sal de mesa, industria química y almacenes de gas; en España, minas de Cardona, Remolinos y Cabezón de la Sal."
+    ]
+  },
+  {
+    "id": "toba-volcanica",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/toba-volcanica-1.webp",
+      "img/toba-volcanica-2.webp"
+    ],
+    "nombre": "Toba volcánica",
+    "alternativas": [
+      "Tuf volcánico",
+      "Toba piroclástica"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "ignea",
+    "pistas": [
+      "Roca ligera y porosa formada por ceniza consolidada.",
+      "Se deposita tras una erupción explosiva y se corta fácilmente en bloques."
+    ],
+    "info": [
+      "Roca ígnea piroclástica (volcaniclástica).",
+      "Ceniza, lapilli y fragmentos de vidrio volcánico consolidados; a veces con cristales y rocas sueltas.",
+      "Textura porosa y granulada, color claro y peso bajo; muy blanda para cortar.",
+      "Se distingue de la toba caliza (carbonatada, de fuentes) y de la pumita (más vítrea y ligera).",
+      "Se forma al acumularse y compactarse los productos de erupciones explosivas.",
+      "Cantería y construcción (toba de Lipari, toba de Canarias); algunas se usan como aislante."
+    ]
+  },
+  {
+    "id": "fosforita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [
+      "img/fosforita-1.webp"
+    ],
+    "nombre": "Fosforita",
+    "alternativas": [
+      "Roca fosfática",
+      "Fosforita sedimentaria"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "sedimentaria",
+    "pistas": [
+      "Roca oscura y algo porosa, rica en nutrientes minerales, que se forma en el fondo del mar.",
+      "Materia prima de los fertilizantes; puede contener restos de conchas y huesos."
+    ],
+    "info": [
+      "Roca sedimentaria organógena y química.",
+      "Fosfatos cálcicos del grupo del apatito, con carbonatos, sílice y materia orgánica.",
+      "Textura peloidal o nodular, color gris, pardo o negro, y grano fino.",
+      "Se distingue de la caliza porque no efervesce con ácido diluido y es más pesada y oscura.",
+      "Se forma por acumulación de restos orgánicos y precipitación de fosfato en plataformas marinas.",
+      "Fertilizantes y ácido fosfórico; los grandes yacimientos están en Marruecos y Florida."
+    ]
+  }
+]

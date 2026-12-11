@@ -1,0 +1,168 @@
+[
+  {
+    "id": "pirolusita-dendritica",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/pirolusita-dendritica-1.webp"
+    ],
+    "nombre": "Dendritas de manganeso",
+    "alternativas": [
+      "Dendritas de óxidos de manganeso"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Óxido negro que dibuja ramificaciones de árbol sobre la roca.",
+      "No es un mineral único: varios compuestos oscuros precipitan al circular agua por grietas y poros."
+    ],
+    "info": [
+      "Óxidos e hidróxidos de manganeso, sin fórmula única: hollandita, romanechita, todorokita o birnessita.",
+      "No forma cristales visibles: es una costra nanométrica que crece en ramificaciones de árbol.",
+      "Dureza variable, raya negra y brillo mate; la composición cambia de unas dendritas a otras.",
+      "Se ha llamado pirolusita dendrítica, pero no se ha identificado pirolusita; puede llevar hierro, arcillas y sulfatos.",
+      "Precipita de aguas ricas en manganeso que circulan por grietas y poros de calizas, areniscas o rocas volcánicas.",
+      "Común en rocas alteradas de todo el mundo; las dendritas de Solnhofen (Alemania) son famosas."
+    ]
+  },
+  {
+    "id": "cuarzo",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/cuarzo-1.webp",
+      "img/cuarzo-2.webp"
+    ],
+    "nombre": "Cuarzo",
+    "alternativas": [
+      "Cristal de roca",
+      "Sílice cristalina"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Formas hexagonales, incoloras o blancas, con caras brillantes y puntas en pirámide.",
+      "El mineral más común de la corteza terrestre: no se exfolia y raya el vidrio."
+    ],
+    "info": [
+      "Silicato (tectosilicato): óxido de silicio, SiO2; grupo del cuarzo.",
+      "Cristales prismáticos hexagonales terminados en pirámides, a menudo en drusas o geodas.",
+      "Dureza 7; sin exfoliación, fractura concoidea y brillo vítreo; incoloro o de muchos colores.",
+      "Se distingue de la calcita porque raya el vidrio y no forma romboedros; de la halita, porque no es salado ni soluble.",
+      "Cristaliza de magmas ácidos y fluidos hidrotermales; también en pegmatitas y venas.",
+      "Base del vidrio, la cerámica y la electrónica; los cristales de roca se usan en óptica y relojería."
+    ]
+  },
+  {
+    "id": "grafito",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/grafito-1.webp",
+      "img/grafito-2.webp"
+    ],
+    "nombre": "Grafito",
+    "alternativas": [
+      "Plombagina",
+      "Carbón grafítico"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Láminas y escamas gris-negras de brillo metálico que se manchan al tocarlas.",
+      "Está hecho del mismo elemento que el diamante, pero es blando y deja raya negra."
+    ],
+    "info": [
+      "Elemento nativo: carbono casi puro, con estructura en capas de hexágonos.",
+      "Cristales hexagonales tabulares y escamas; rara vez en formas bien definidas.",
+      "Dureza 1–2; raya negra sobre porcelana, brillo metálico y tacto graso; buen conductor del calor y la electricidad.",
+      "Se distingue de la molibdenita por la raya negra (la molibdenita la da verde grisácea) y por ser más blanda.",
+      "Se forma en rocas metamórficas (esquistos, mármoles) y en venas, a partir de materia orgánica o fluidos carbonosos.",
+      "Lápices, lubricante seco, crisoles y ánodos de baterías; se extrae en China, India, Brasil y México."
+    ]
+  },
+  {
+    "id": "calcedonia",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/calcedonia-1.webp",
+      "img/calcedonia-2.webp"
+    ],
+    "nombre": "Calcedonia",
+    "alternativas": [
+      "Calcedonia (variedad de cuarzo)",
+      "Ágata"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Masa compacta de sílice, translúcida y de brillo céreo, sin caras de cristal visibles.",
+      "Rellena cavidades de rocas volcánicas y puede mostrar bandas de colores."
+    ],
+    "info": [
+      "Variedad microcristalina del cuarzo: SiO2 en fibras microscópicas; el ágata y el ónice son variedades bandeadas.",
+      "No forma cristales visibles: aparece en masas, nódulos y costras con estructura fibrosa.",
+      "Dureza 6,5–7; brillo céreo o mate, fractura concoidea y translucidez; colores muy variados.",
+      "Se distingue del cuarzo cristalino porque no tiene caras ni puntas, y del ópalo porque este es amorfo y más blando.",
+      "Precipita de fluidos ricos en sílice en cavidades de basaltos y lavas, y en venas hidrotermales.",
+      "Gema y piedra ornamental; el ágata se usa en morteros, y el sílex es una calcedonia con usos históricos."
+    ]
+  },
+  {
+    "id": "calcantita",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/calcantita-1.webp"
+    ],
+    "nombre": "Calcantita",
+    "alternativas": [
+      "Sulfato de cobre",
+      "Vitriolo azul"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Costras de tono intenso, a veces en agregados, que se disuelven con facilidad en agua.",
+      "Aparece donde se alteran menas metálicas en zonas áridas y minas."
+    ],
+    "info": [
+      "Sulfato hidratado de cobre: CuSO4·5H2O.",
+      "Cristales triclínicos, normalmente en costras y agregados granulares azul celeste.",
+      "Dureza 2,5; muy soluble en agua, sabor metálico y color azul intenso; pierde agua y se vuelve pálido.",
+      "Se distingue de la azurita (carbonato, efervesce con ácido) y de la malaquita (verde).",
+      "Mineral secundario: se forma por oxidación de sulfuros de cobre en zonas áridas y minas.",
+      "Mena menor de cobre, fungicida (caldo bordelés) y reactivo de laboratorio; es tóxica."
+    ]
+  },
+  {
+    "id": "borax",
+    "tipo": "mineral",
+    "categoria": "Minerales",
+    "imagenes": [
+      "img/borax-2.webp"
+    ],
+    "nombre": "Bórax",
+    "alternativas": [
+      "Borato de sodio",
+      "Tincal"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Cristales blancos y blandos que se rayan con la uña y se disuelven en agua.",
+      "Evaporita que se forma en lagos salados y se usa como fundente y detergente."
+    ],
+    "info": [
+      "Borato hidratado de sodio: Na2B4O7·10H2O.",
+      "Cristales monoclínicos prismáticos, incoloros o blancos; también en masas y eflorescencias.",
+      "Dureza 2–2,5; soluble en agua, sabor alcalino y pérdida de agua al aire (se vuelve polvo blanco).",
+      "Se distingue de la halita por el sabor alcalino y por no ser cúbico, y del yeso por su solubilidad y composición.",
+      "Evaporita: precipita al secarse lagos salados ricos en boro, como los de Turquía y California.",
+      "Detergentes, fundente de soldadura, vidrio borosilicato y conservante; Turquía concentra buena parte de la producción mundial."
+    ]
+  }
+]
