@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "sorex-coronatus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [],
+    "nombre": "Sorex coronatus",
+    "alternativas": [
+      "Musaraña de Millet"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Sorex coronatus",
+    "pistas": [
+      "Pequeño mamífero de hocico largo y dientes rojizos que come insectos sin descanso.",
+      "Vive entre la hierba del oeste de Europa y apenas se distingue de su pariente más común."
+    ],
+    "info": [
+      "Mamífero eulipotiflo, familia Soricidae; una de las musarañas europeas.",
+      "Parda oscura, de 6-8 cm de cuerpo y cola de 4-5 cm; hocico largo y puntas de los dientes rojizas.",
+      "Oeste de Europa: Francia, Bélgica, Suiza, oeste de Alemania y norte de la Península; prados y setos.",
+      "Come insectos, gusanos y caracoles casi sin parar; activa de día y de noche.",
+      "Muy parecida a la musaraña común (S. araneus), de la que apenas se separa a simple vista.",
+      "No está amenazada; su cariotipo distinto la delató como especie separada."
+    ]
+  }
+]

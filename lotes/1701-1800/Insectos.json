@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/hydroporus-palustris-1.webp",
-      "img/hydroporus-palustris-2.webp"
+      "img/hydroporus-palustris-1.webp"
     ],
     "nombre": "Hydroporus palustris",
     "alternativas": [
@@ -33,111 +32,11 @@
     ]
   },
   {
-    "id": "graphoderus-cinereus",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [
-      "img/graphoderus-cinereus-1.webp",
-      "img/graphoderus-cinereus-2.webp"
-    ],
-    "nombre": "Graphoderus cinereus",
-    "alternativas": [
-      "Graphoderus cinereus"
-    ],
-    "prioridad": "C",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Dytiscidae",
-    "cientifico": "Graphoderus cinereus",
-    "pistas": [
-      "Escarabajo ovalado que nada en charcas; sus élitros pardos llevan puntos y bandas claras.",
-      "Caza renacuajos e insectos bajo el agua y sube a la superficie a tomar aire."
-    ],
-    "info": [
-      "Escarabajo acuático (coleóptero) de la familia Dytiscidae.",
-      "Cuerpo ovalado de unos 14-16 mm; élitros pardos con puntos y bandas amarillentas.",
-      "Aguas quietas con vegetación: lagunas, charcas y remansos de Europa y Asia.",
-      "Adulto y larva son depredadores; respiran aire de la superficie.",
-      "Graphoderus zonatus es parecido pero con otro patrón de manchas.",
-      "Indicador de aguas limpias; vuela de noche para colonizar charcas nuevas."
-    ]
-  },
-  {
-    "id": "hydroporus-memnonius",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [
-      "img/hydroporus-memnonius-1.webp",
-      "img/hydroporus-memnonius-2.webp"
-    ],
-    "nombre": "Hydroporus memnonius",
-    "alternativas": [
-      "Hydroporus memnonius"
-    ],
-    "prioridad": "C",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Dytiscidae",
-    "cientifico": "Hydroporus memnonius",
-    "pistas": [
-      "Pequeño buceador pardo de aguas ácidas y turberas, casi esférico y muy convexo.",
-      "Muy parecido a otros de su género; se separa por la forma del pronoto."
-    ],
-    "info": [
-      "Escarabajo acuático de la familia Dytiscidae.",
-      "De 4 a 4,5 mm, ovalado, pardo oscuro y con punteado fino en los élitros.",
-      "Turberas, charcas ácidas y acequias con musgo del oeste de Europa.",
-      "Larva y adulto cazan invertebrados acuáticos.",
-      "Muy parecido a Hydroporus palustris; se distingue por el pronoto y la genitalia.",
-      "Vive en medios ácidos, cada vez más escasos."
-    ]
-  },
-  {
-    "id": "hyphydrus-ovatus",
-    "tipo": "animal",
-    "categoria": "Insectos",
-    "imagenes": [
-      "img/hyphydrus-ovatus-1.webp",
-      "img/hyphydrus-ovatus-2.webp"
-    ],
-    "nombre": "Hyphydrus ovatus",
-    "alternativas": [
-      "Hyphydrus ovatus"
-    ],
-    "prioridad": "C",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Insecta",
-    "orden": "Dytiscidae",
-    "cientifico": "Hyphydrus ovatus",
-    "pistas": [
-      "Escarabajo acuático redondeado como una canica, pardo rojizo y con élitros estriados.",
-      "Se posa en plantas de charcas y lagunas; nada con las patas y vuela de noche."
-    ],
-    "info": [
-      "Escarabajo acuático de la familia Dytiscidae.",
-      "Cuerpo muy convexo y redondeado (4-5 mm), pardo-rojizo con élitros estriados.",
-      "Charcas, lagunas y aguas lentas con vegetación de Europa y Asia.",
-      "Depredador de invertebrados; se posa en plantas acuáticas.",
-      "Su forma casi esférica lo distingue de otros dítiscos pequeños.",
-      "Los adultos vuelan bien y colonizan charcas nuevas."
-    ]
-  },
-  {
     "id": "nido-de-vespa-velutina",
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/nido-de-vespa-velutina-1.webp",
-      "img/nido-de-vespa-velutina-2.webp"
+      "img/nido-de-vespa-velutina-1.webp"
     ],
     "nombre": "Nido de Vespa velutina",
     "alternativas": [
@@ -170,8 +69,7 @@
     "tipo": "animal",
     "categoria": "Insectos",
     "imagenes": [
-      "img/blattella-germanica-1.webp",
-      "img/blattella-germanica-2.webp"
+      "img/blattella-germanica-1.webp"
     ],
     "nombre": "Blattella germanica",
     "alternativas": [

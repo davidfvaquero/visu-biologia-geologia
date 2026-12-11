@@ -55,8 +55,7 @@
     "id": "diaclasa",
     "tipo": "estructura-geologica",
     "imagenes": [
-      "img/diaclasa-1.webp",
-      "img/diaclasa-2.webp"
+      "img/diaclasa-1.webp"
     ],
     "nombre": "Diaclasa",
     "alternativas": [

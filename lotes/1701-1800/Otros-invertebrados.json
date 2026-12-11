@@ -1,44 +1,10 @@
 [
   {
-    "id": "branchiostoma-lanceolatum",
-    "tipo": "animal",
-    "categoria": "Otros invertebrados",
-    "imagenes": [
-      "img/branchiostoma-lanceolatum-1.webp"
-    ],
-    "nombre": "Branchiostoma lanceolatum",
-    "alternativas": [
-      "Anfioxo",
-      "Anfioxo europeo"
-    ],
-    "prioridad": "B",
-    "comunidades": [
-      "Asturias"
-    ],
-    "reino": "Animalia",
-    "grupo": "Cephalochordata",
-    "orden": "Branchiostomidae",
-    "cientifico": "Branchiostoma lanceolatum",
-    "pistas": [
-      "Animal alargado y translúcido, de pocos centímetros, enterrado en arena limpia.",
-      "Filtra el agua con la boca fuera del sedimento; parece un pez pero no tiene cráneo."
-    ],
-    "info": [
-      "Cefalocordado de la familia Branchiostomidae, pariente cercano de los vertebrados.",
-      "Cuerpo de 4 a 6 cm, alargado y translúcido, con notocorda y músculos en forma de V.",
-      "Arenas limpias de la orilla y del submareal del Atlántico noreste y el Mediterráneo.",
-      "Se entierra en la arena con la boca fuera y filtra el agua; nada en tramos cortos.",
-      "Parece un pez, pero no tiene cráneo, mandíbulas ni aletas pares.",
-      "Es clave para estudiar el origen de los vertebrados."
-    ]
-  },
-  {
     "id": "solaster-endeca",
     "tipo": "animal",
     "categoria": "Otros invertebrados",
     "imagenes": [
-      "img/solaster-endeca-1.webp",
-      "img/solaster-endeca-2.webp"
+      "img/solaster-endeca-1.webp"
     ],
     "nombre": "Solaster endeca",
     "alternativas": [

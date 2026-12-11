@@ -1,35 +1,5 @@
 [
   {
-    "id": "zygochlamys-delicatula",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "imagenes": [
-      "img/zygochlamys-delicatula-1.webp"
-    ],
-    "nombre": "Zygochlamys delicatula",
-    "alternativas": [],
-    "prioridad": "C",
-    "comunidades": [
-      "Galicia"
-    ],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Pectinidae",
-    "cientifico": "Zygochlamys delicatula",
-    "pistas": [
-      "Concha con costillas radiales y dos valvas desiguales, una cóncava y otra plana.",
-      "Vive en fondos de arena del hemisferio sur y nada batiendo las valvas."
-    ],
-    "info": [
-      "Molusco bivalvo de la familia Pectinidae.",
-      "Concha de 3-5 cm, con costillas radiales y color variable; una valva es cóncava.",
-      "Fondos de arena y fango de Nueva Zelanda y el sur de Australia.",
-      "Vive sobre el fondo y filtra plancton; nada batiendo las valvas.",
-      "Las vieiras europeas del género Pecten tienen valvas más simétricas.",
-      "Su nombre significa vieira delicada; aparece en colecciones de visu."
-    ]
-  },
-  {
     "id": "cribraria-cribraria",
     "tipo": "animal",
     "categoria": "Moluscos",
@@ -65,7 +35,6 @@
     "tipo": "animal",
     "categoria": "Moluscos",
     "imagenes": [
-      "img/perumytilus-purpureus-1.webp",
       "img/perumytilus-purpureus-2.webp"
     ],
     "nombre": "Perumytilus purpuratus",
@@ -87,36 +56,6 @@
       "Se fija con el biso y filtra plancton; soporta el oleaje y las horas de marea baja.",
       "Otros mejillones son mayores y más azulados; este forma bancos apretados en roca batida.",
       "Sus bancos dan refugio a muchos invertebrados: es una especie ingeniera."
-    ]
-  },
-  {
-    "id": "plica-gibbosa",
-    "tipo": "animal",
-    "categoria": "Moluscos",
-    "imagenes": [
-      "img/plica-tuberculosa-1.webp"
-    ],
-    "nombre": "Plicatula gibbosa",
-    "alternativas": [
-      "Plicatula tuberculosa"
-    ],
-    "prioridad": "C",
-    "comunidades": [],
-    "reino": "Animalia",
-    "grupo": "Bivalvia",
-    "orden": "Plicatulidae",
-    "cientifico": "Plicatula gibbosa",
-    "pistas": [
-      "Bivalvo triangular y pequeño, con costillas que hacen zigzag en el borde.",
-      "Vive pegado a rocas y conchas por una valva, sin poder moverse."
-    ],
-    "info": [
-      "Molusco bivalvo de la familia Plicatulidae.",
-      "Concha triangular de hasta 3 cm, con 5-7 costillas radiales que forman zigzag en el borde.",
-      "Aguas someras del Atlántico occidental, desde Carolina del Norte hasta Brasil.",
-      "Vive cementada por la valva izquierda a rocas, corales o conchas, y filtra plancton.",
-      "Se distingue de las ostras por su tamaño pequeño y sus costillas marcadas.",
-      "Las dos valvas encajan tan bien que cuesta separarlas sin romperlas."
     ]
   }
 ]

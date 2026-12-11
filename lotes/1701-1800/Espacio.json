@@ -61,26 +61,5 @@
       "El viento de una estrella masiva empuja el gas y forma la burbuja dentro de una nube mayor.",
       "La estrella central es unas 40 veces más masiva que el Sol y sopla a miles de km/s."
     ]
-  },
-  {
-    "id": "nebulosa-roseta",
-    "tipo": "espacio",
-    "imagenes": ["img/nebulosa-roseta-1.webp"],
-    "nombre": "Nebulosa Roseta",
-    "alternativas": ["NGC 2237", "Rosette Nebula"],
-    "prioridad": "B",
-    "comunidades": [],
-    "pistas": [
-      "Anillo de gas rosado con un hueco en medio y estrellas jóvenes brillando dentro.",
-      "Los vientos de esas estrellas han vaciado el centro y empujado el gas hacia fuera."
-    ],
-    "info": [
-      "Nebulosa de emisión (región H II) con cúmulo abierto en el centro.",
-      "A unos 5.000 años luz; mide unos 130 años luz de ancho.",
-      "Anillo rosado con una cavidad central vacía y estrellas jóvenes en el centro.",
-      "No es un resto de supernova ni una planetaria: es una guardería de estrellas.",
-      "Los vientos del cúmulo central NGC 2244 han excavado el hueco y empujado el gas.",
-      "Se ve con prismáticos en la constelación del Unicornio; emite sobre todo en H-alfa."
-    ]
   }
 ]

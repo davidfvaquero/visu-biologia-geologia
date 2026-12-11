@@ -4,8 +4,7 @@
     "tipo": "animal",
     "categoria": "Aves",
     "imagenes": [
-      "img/aerodramus-fuciphagus-1.webp",
-      "img/aerodramus-fuciphagus-2.webp"
+      "img/aerodramus-fuciphagus-1.webp"
     ],
     "nombre": "Aerodramus fuciphagus",
     "alternativas": [

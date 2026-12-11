@@ -39,7 +39,6 @@
     "categoria": "Plantas",
     "imagenes": [
       "img/foeniculum-vulgare-1.webp",
-      "img/foeniculum-vulgare-2.webp",
       "img/foeniculum-vulgare-3.webp"
     ],
     "nombre": "Foeniculum vulgare",
@@ -334,7 +333,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/helleborus-foetidus-1.webp",
       "img/helleborus-foetidus-2.webp",
       "img/helleborus-foetidus-3.webp"
     ],
@@ -466,7 +464,6 @@
     "tipo": "planta",
     "categoria": "Plantas",
     "imagenes": [
-      "img/nitella-flexilis-1.webp",
       "img/nitella-flexilis-2.webp"
     ],
     "nombre": "Nitella flexilis",
