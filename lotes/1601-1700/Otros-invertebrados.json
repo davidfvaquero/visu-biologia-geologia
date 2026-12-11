@@ -30,25 +30,25 @@
     "tipo": "animal",
     "categoria": "Otros invertebrados",
     "imagenes": ["img/luidia-sarsi-1.webp", "img/luidia-sarsi-2.webp"],
-    "nombre": "Luidia sarsi",
-    "alternativas": ["Luidia sarsi"],
+    "nombre": "Luidia sarsii",
+    "alternativas": [],
     "prioridad": "C",
     "comunidades": ["Galicia"],
     "reino": "Animalia",
     "grupo": "Asteroidea",
     "orden": "Luidiidae",
-    "cientifico": "Luidia sarsi",
+    "cientifico": "Luidia sarsii",
     "pistas": [
-      "Estrella de mar con muchos brazos largos y estrechos que se entierra en la arena.",
+      "Estrella de mar de cinco brazos largos y estrechos que se entierra en la arena.",
       "Es depredadora y carroñera; si pierde un brazo, le vuelve a crecer."
     ],
     "info": [
-      "Estrella de mar de la familia Luidiidae.",
-      "Disco pequeño con 7-9 brazos largos y estrechos, pardos o grisáceos, con espinas marginales.",
-      "Fondos de arena y fango del Atlántico noreste.",
-      "Depredadora y carroñera; se entierra en la arena.",
-      "Luidia ciliaris es mayor y más rojiza, con más brazos.",
-      "Como otros asteroideos, regenera los brazos perdidos."
+      "Estrella de mar de la familia Luidiidae (orden Paxillosida).",
+      "Hasta 13 cm de diámetro; cinco brazos largos y estrechos, rojizos con puntas blancas y espinas claras.",
+      "Fondos de arena con algo de fango, desde unos 10 m de profundidad, en el Atlántico noreste.",
+      "Se entierra de día y caza de noche ofiuros, gusanos y moluscos; regenera los brazos perdidos.",
+      "Luidia ciliaris es mayor (hasta 40 cm), más rojiza y tiene siete brazos.",
+      "El nombre aceptado es Luidia sarsii; «Luidia sarsi», muy usado, es una falta de ortografía."
     ]
   },
   {
@@ -97,9 +97,9 @@
     "info": [
       "Hidrozoo colonial de la familia Eudendriidae.",
       "Colonia arbustiva de hasta 18 cm, con hidrantes anaranjados y perisarco pardo.",
-      "Sustratos duros desde la orilla hasta unos 200 m; Atlántico y Mediterráneo.",
-      "Los hidrantes capturan plancton con tentáculos; se reproduce por pólipos y medusas.",
-      "Eudendrium glomeratum es parecida, pero con ramas más gruesas.",
+      "Sustratos duros desde la orilla hasta unos 200 m; mares fríos y templados, del Ártico al Mediterráneo.",
+      "Los hidrantes capturan plancton con tentáculos; se reproduce por gonóforos, sin fase de medusa.",
+      "Eudendrium glomeratum se distingue por sus gonóforos y sus 15-27 tentáculos, no por la forma de la colonia.",
       "Los hidrozoos son cnidarios, no plantas ni musgos."
     ]
   }
