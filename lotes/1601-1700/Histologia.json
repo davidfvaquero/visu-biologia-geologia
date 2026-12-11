@@ -1,0 +1,127 @@
+[
+  {
+    "id": "pulmon-alveolos",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/pulmon-alveolos-1.webp", "img/pulmon-alveolos-2.webp", "img/pulmon-alveolos-3.webp"],
+    "nombre": "Pulmón",
+    "alternativas": ["Alvéolos pulmonares", "Tejido pulmonar", "Parénquima pulmonar"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato respiratorio",
+    "orden": "Pulmón",
+    "pistas": [
+      "Órgano esponjoso lleno de huecos separados por tabiques finísimos; por ellos entra y sale el aire.",
+      "Un conducto de pared fina con músculo liso aparece rodeado de esos huecos, y en sus paredes se cambia el oxígeno."
+    ],
+    "info": [
+      "Tejido pulmonar: parénquima alveolar con un bronquiolo.",
+      "Corte teñido con hematoxilina-eosina; vista de conjunto y detalles a mayor aumento.",
+      "Alvéolos como espacios huecos separados por tabiques finos; el bronquiolo tiene epitelio y músculo liso.",
+      "La tráquea y los bronquios tienen cartílago; aquí no lo hay y los tabiques son muy finos.",
+      "En los tabiques alveolares se hace el intercambio de gases entre el aire y la sangre.",
+      "En los pulmones, dentro de la caja torácica."
+    ]
+  },
+  {
+    "id": "ganglio-espinal",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/ganglio-espinal-1.webp", "img/ganglio-espinal-2.webp"],
+    "nombre": "Ganglio espinal",
+    "alternativas": ["Ganglio sensitivo", "Ganglio raquídeo", "Ganglio de la raíz dorsal"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Ganglio sensitivo",
+    "pistas": [
+      "Racimo redondeado de células grandes de núcleo pálido y un punto oscuro, junto a un nervio.",
+      "Cada una recoge un estímulo de la piel o del músculo y lo lleva hacia la parte central del sistema nervioso."
+    ],
+    "info": [
+      "Ganglio nervioso sensitivo (ganglio espinal) de un perro.",
+      "Corte teñido con hematoxilina-eosina; vista de conjunto y detalle.",
+      "Neuronas redondas y grandes, con núcleo pálido y nucléolo oscuro, agrupadas y rodeadas de células satélite.",
+      "En el ganglio simpático las neuronas son multipolares y más pequeñas; aquí son redondas y en racimos.",
+      "Recoge la sensibilidad de la piel y de los músculos y lleva la señal hacia la médula espinal.",
+      "En la raíz dorsal de cada nervio espinal."
+    ]
+  },
+  {
+    "id": "intestino-delgado",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/intestino-delgado-1.webp", "img/intestino-delgado-2.webp"],
+    "nombre": "Intestino delgado",
+    "alternativas": ["Yeyuno", "Corte de intestino delgado", "Vellosidades intestinales"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Aparato digestivo",
+    "orden": "Intestino delgado",
+    "pistas": [
+      "Tubo con proyecciones en dedo hacia la luz y glándulas en la base, rodeado de capas de músculo.",
+      "En esas proyecciones se absorben los alimentos; el azul de la tinción delata el colágeno."
+    ],
+    "info": [
+      "Intestino delgado (yeyuno) de un gato.",
+      "Tinción tricrómica de Masson; vista de conjunto.",
+      "Vellosidades en dedo hacia la luz, criptas en la base y capas de músculo; el colágeno se tiñe de azul.",
+      "El colon carece de vellosidades y el estómago tiene glándulas; aquí hay proyecciones digitiformes.",
+      "Digiere y absorbe los nutrientes de los alimentos.",
+      "En el abdomen, entre el duodeno y el íleon."
+    ]
+  },
+  {
+    "id": "medula-espinal-neuronas",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/medula-espinal-neuronas.webp"],
+    "nombre": "Médula espinal",
+    "alternativas": ["Neuronas multipolares de la médula espinal", "Asta anterior de la médula espinal", "Corte de médula espinal"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Médula espinal",
+    "pistas": [
+      "Células grandes en forma de estrella con varias prolongaciones, dentro de un tejido rosado lleno de puntos.",
+      "Están en la parte central del cordón nervioso; reciben señales y ordenan el movimiento de los músculos."
+    ],
+    "info": [
+      "Médula espinal: sustancia gris del asta anterior.",
+      "Corte teñido con hematoxilina-eosina; aumento alto.",
+      "Neuronas multipolares grandes con núcleo claro y nucléolo, sobre un neuropilo rosado con células gliales.",
+      "En la sustancia blanca no hay cuerpos neuronales; en el ganglio las neuronas son redondas y en racimos.",
+      "Integra reflejos y transmite las órdenes motoras hacia los músculos.",
+      "Dentro del canal vertebral."
+    ]
+  },
+  {
+    "id": "sustancia-gris-blanca",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": ["img/sustancia-gris-blanca.webp"],
+    "nombre": "Sustancia gris y blanca del cerebro",
+    "alternativas": ["Sustancia gris y sustancia blanca", "Corte de cerebro"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Cerebro",
+    "pistas": [
+      "Dos zonas contiguas: una con células provistas de núcleo y otra pálida, con pocos núcleos y muchas fibras.",
+      "La primera procesa la información; la segunda, más clara, conduce los impulsos entre zonas del encéfalo."
+    ],
+    "info": [
+      "Cerebro: sustancia gris de la corteza y sustancia blanca contigua.",
+      "Corte teñido con hematoxilina-eosina; aumento muy alto.",
+      "Zona gris con cuerpos neuronales de núcleo y nucléolo; zona blanca pálida, con pocos núcleos y fibras.",
+      "La gris contiene los somas; la blanca, axones con mielina y oligodendrocitos.",
+      "La gris procesa la información; la blanca conduce los impulsos entre regiones.",
+      "La gris está en la corteza y los núcleos; la blanca, en el interior del encéfalo."
+    ]
+  }
+]

@@ -687,3 +687,20 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
   (moneda o paisaje), `aglomerado volcánico` (afloramientos con gente o grava), `skarn` (número pintado o corte
   con escala) y `hialoclastita` (grafitis, martillo o musgo). `dolomita` (Minerales) queda fuera: sus fotos de
   Commons no llegan a 700 px de lado mayor tras el recorte.
+
+## Lote 17 · Histología y microorganismos (t_9e5ac6e4, deepseek) — 2026-12-11
+- **Entran 8 muestras** en `lotes/1601-1700/`: Histología 5 (`pulmon-alveolos`, `ganglio-espinal`,
+  `intestino-delgado`, `medula-espinal-neuronas`, `sustancia-gris-blanca`) y Microorganismos 3
+  (`euglena-sp`, `stentor-coeruleus`, `chlamydomonas-sp`). Detalle en `claude/visu-total-muestras-1601-1700.md`.
+- **`desmosomas`** (B, Cantabria): sigue pendiente, séptimo lote. Solo hay dos TEM en Commons, de 640 px (mínimo 700),
+  y el resto son esquemas con rótulos TJ/AJ/DS. Permanece con ficha y pistas en `lotes/pendientes-foto/Histologia.json`.
+- **`boton-gustativo`** (B, Galicia): sigue pendiente. Las dos fotos del lote 11 las retiró la verificación y las
+  demás son dibujos, macro de la lengua o cortes donde no se distingue el botón. También con ficha y pistas.
+- **Lista agotada**: todas las filas B y C de Histología y de Microorganismos de `claude/visu-total-lista.md` ya
+  están publicadas (con su id o sinónimo) o no tienen foto limpia: `anclaxe-ou`, `aparato-de-golgi`/`dictiosoma`,
+  `atp-sintetasa`, `espliciosoma`, `inmunoglobulina-m`, `polirribosoma`, `ribozima`, `test-indol` (rótulos, esquemas
+  o EM pequeña), `crispr-cas9` y `tirosina` (moléculas). En Microorganismos, `Providencia rettgeri` no tiene fotos y
+  `Vibrio cholerae` solo placas con manos, rotulador o fondo de ventana. Por eso se completó con cortes clásicos y
+  protistas de microscopio que faltaban en el `deck`.
+- **Ninguna foto dudosa**: no pasó nada a `img/dudosas/`. Se recortaron la viñeta del ocular de `medula-espinal-neuronas`,
+  las barras de 0,1 mm de las dos `euglena` y el pie con escala de `chlamydomonas-sp`.

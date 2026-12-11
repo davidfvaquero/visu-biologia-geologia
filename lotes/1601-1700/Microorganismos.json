@@ -1,0 +1,80 @@
+[
+  {
+    "id": "euglena-sp",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/euglena-1.webp", "img/euglena-2.webp"],
+    "nombre": "Euglena sp.",
+    "alternativas": ["Euglena"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Euglenozoos",
+    "orden": "Euglenales",
+    "cientifico": "Euglena sp.",
+    "pistas": [
+      "Célula alargada y verde que nada con un solo pelo largo y lleva una mancha roja junto a su base.",
+      "En aguas ricas en materia orgánica hace fotosíntesis con luz y, sin ella, absorbe lo que hay disuelto."
+    ],
+    "info": [
+      "Protozoo flagelado fotosintético (reino Protoctista, filo Euglenozoa).",
+      "Microscopía óptica con contraste de interferencia; el individuo mide unos 0,05-0,1 mm.",
+      "Cuerpo alargado y flexible, verde por los cloroplastos, con un flagelo visible y una mancha ocular roja.",
+      "No es un ciliado como el paramecio ni una diatomea: nada con un flagelo, tiene cloroplastos y cambia de forma.",
+      "Hace fotosíntesis con luz y, en la oscuridad, absorbe materia orgánica disuelta.",
+      "En aguas dulces ricas en materia orgánica, sobre todo en charcas y acequias con detritus."
+    ]
+  },
+  {
+    "id": "stentor-coeruleus",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/stentor-coeruleus.webp"],
+    "nombre": "Stentor coeruleus",
+    "alternativas": ["Stentor azul", "Stentor"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Ciliados",
+    "orden": "Heterotrichea",
+    "cientifico": "Stentor coeruleus",
+    "pistas": [
+      "Microorganismo con forma de trompeta o cuerno, de tono verdoso, con una corona de pelillos en el extremo ancho.",
+      "Se fija a plantas acuáticas y se contrae en espiral al tocarlo; el tono verdoso oscuro es propio, no del agua."
+    ],
+    "info": [
+      "Ciliado de gran tamaño y vida libre (reino Protoctista, filo Ciliophora).",
+      "Microscopía óptica con el objetivo de 20 aumentos; extendido mide hasta 1-2 mm.",
+      "Cuerpo en trompeta, con una corona de cilios en el extremo oral y el resto cubierto de estrías.",
+      "El paramecio es ovalado y nada libre; este se ancla, se contrae en espiral y es azulado.",
+      "Filtra bacterias y algas con los cilios de la corona; se reproduce por bipartición y por conjugación.",
+      "En agua dulce limpia, fijo a plantas y restos sumergidos."
+    ]
+  },
+  {
+    "id": "chlamydomonas-sp",
+    "tipo": "histologia",
+    "categoria": "Microorganismos",
+    "imagenes": ["img/chlamydomonas-sp.webp"],
+    "nombre": "Chlamydomonas sp.",
+    "alternativas": ["Chlamydomonas"],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Protoctista",
+    "grupo": "Clorofitas",
+    "orden": "Volvocales",
+    "cientifico": "Chlamydomonas sp.",
+    "pistas": [
+      "Célula redonda u ovalada, verde, con dos pelos largos que salen del mismo polo y la mueven como remos.",
+      "En la foto de barrido se ve su superficie rugosa; vive en suelo húmedo y aguas dulces y hace fotosíntesis."
+    ],
+    "info": [
+      "Alga verde unicelular (reino Protoctista, filo Chlorophyta).",
+      "Microscopía electrónica de barrido, 10.000 aumentos; la célula mide unas 10 µm.",
+      "Célula ovalada con dos flagelos apicales y superficie rugosa; al microscopio óptico se ve verde.",
+      "Volvox es una colonia esférica y Euglena tiene un solo flagelo; esta es una célula suelta con dos.",
+      "Nada con los dos flagelos y hace fotosíntesis; en condiciones duras puede reproducirse sexualmente.",
+      "En suelos húmedos, charcas y aguas con muchos nutrientes."
+    ]
+  }
+]

@@ -114,3 +114,22 @@ Las filas B y C libres de Minerales, Rocas y Fósiles estaban casi todas publica
 - **Estructuras**: `caldera volcánica`, `cuello volcánico`, `dique volcánico`, `estratificación cruzada`, `pliegue en chevrón` y `grietas de desecación`. La estratificación gradada se cambió por grietas de desecación porque las fotos disponibles llevaban escala o martillo.
 - **Foto dudosa**: ninguna pasó a `img/dudosas/`.
 - `python3 herramientas/validar_lote.py 1601-1700`: «lote correcto» en estas muestras.
+
+## Lote 17 · Histología y microorganismos (t_9e5ac6e4)
+
+| Muestra | Tipo | Grupo | Prioridad | Fotos | Fuente y crédito |
+| --- | --- | --- | --- | --- | --- |
+| pulmon-alveolos | histologia | Histología | C | 3 | Commons: File:Normal lung (5414785258).jpg, File:Normal lung; bronchiole (3627471928).jpg y File:Normal lung (3660695207).jpg (CC BY-SA 2.0, Yale Rosen) |
+| ganglio-espinal | histologia | Histología | C | 2 | Commons: File:SFEC-2012-EXP-DOG-SPINAL GANGLION-H&E008.JPG y H&E009.JPG (CC BY-SA 3.0, Merlin-UK) |
+| intestino-delgado | histologia | Histología | C | 2 | Commons: File:SFEC-2012-EXP-CAT-JEJUNUM-MASSON001.JPG y MASSON003.JPG (CC BY-SA 3.0, Merlin-UK) |
+| medula-espinal-neuronas | histologia | Histología | C | 1 | Commons: File:Multipolárne neuróny, Multipolar neurons - medulla spinalis.jpg (CC BY-SA 4.0, Falty14); viñeta del ocular recortada |
+| sustancia-gris-blanca | histologia | Histología | C | 1 | Commons: File:Grey matter and white matter - very high mag.jpg (CC BY-SA 3.0, Nephron) |
+| euglena-sp | histologia | Microorganismos | C | 2 | Commons: File:Euglena sp (250 19) Euglena sp. (protozoan).jpg y File:Euglena sp (947 12).jpg (CC BY-SA 3.0, Josef Reischig); barra de 0,1 mm recortada |
+| stentor-coeruleus | histologia | Microorganismos | C | 1 | Commons: File:GH13 Stentor coeruleus 20X.tif (CC BY-SA 4.0, ValeSer23) |
+| chlamydomonas-sp | histologia | Microorganismos | C | 1 | Commons: File:Chlamydomonas (10000x).jpg (dominio público, Dartmouth Electron Microscope Facility); pie con escala recortado |
+
+- **Lista de Histología**: las filas B y C de `claude/visu-total-lista.md` ya estaban publicadas (con el mismo id o sinónimo) o no tienen foto válida. Quedan fuera por no haber micrografía limpia: `anclaxe-ou`, `aparato-de-golgi`/`dictiosoma`, `atp-sintetasa`, `espliciosoma`, `inmunoglobulina-m`, `polirribosoma`, `ribozima`, `test-indol` (rótulos, esquemas o EM pequeña) y los de tipo molecular (`crispr-cas9`, `tirosina`). Por eso el grupo se completó con cortes clásicos que faltaban en el `deck`: pulmón, ganglio espinal, intestino delgado, médula espinal y sustancia gris/blanca.
+- **Microorganismos**: todas las filas B y C de la lista estaban ya publicadas (E. coli, Klebsiella, Serratia, Shigella, Yersinia, Proteus, Citrobacter, Morganella, Enterobacter, ciliados y virus). `Providencia rettgeri` no tiene fotos en Commons y `Vibrio cholerae` solo placas con manos, rotulador o fondo de ventana. Se completó con tres protistas de microscopio: `Euglena sp.`, `Stentor coeruleus` y `Chlamydomonas sp.`.
+- **Siguen pendientes** en `lotes/pendientes-foto/Histologia.json`: `desmosomas` (TEM de 640 px o con rótulos TJ/AJ/DS) y `boton-gustativo` (las dos fotos del lote 11 se retiraron en verificación; el resto son dibujos o macro de la lengua).
+- **Fotos**: revisadas a tamaño final (hoja de contactos y una a una). Se recortaron la viñeta del ocular de `medula-espinal-neuronas`, las barras de escala de las dos `euglena` y el pie con escala de `chlamydomonas-sp`. Ninguna pasó a `img/dudosas/`.
+- `python3 herramientas/validar_lote.py 1601-1700`: «lote correcto».
