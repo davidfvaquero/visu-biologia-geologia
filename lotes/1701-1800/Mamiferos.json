@@ -1,0 +1,90 @@
+[
+  {
+    "id": "rhinolophus-mehelyi",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/rhinolophus-mehelyi-1.webp"
+    ],
+    "nombre": "Rhinolophus mehelyi",
+    "alternativas": [
+      "Murciélago de herradura mediano",
+      "Murciélago de Mehely"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Chiroptera",
+    "cientifico": "Rhinolophus mehelyi",
+    "pistas": [
+      "Mamífero volador de pelaje gris parduzco que cuelga boca abajo en cuevas mediterráneas.",
+      "Tiene una hoja nasal ancha y caza insectos guiándose por ultrasonidos."
+    ],
+    "info": [
+      "Mamífero quiróptero, familia Rhinolophidae; uno de los murciélagos de herradura.",
+      "Tamaño medio, pelaje gris parduzco y hoja nasal ancha; el trago de la oreja acaba en punta.",
+      "Región mediterránea, del sur de Europa al Magreb y Anatolia; cuevas y refugios subterráneos.",
+      "Caza insectos al vuelo entre la vegetación y emite ultrasonidos de frecuencia constante.",
+      "El de herradura mayor es más grande; el pequeño es mucho menor y de hoja más estrecha.",
+      "Está catalogado como vulnerable: depende de pocas cuevas y le afectan las visitas y los insecticidas."
+    ]
+  },
+  {
+    "id": "sorex-coronatus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/sorex-coronatus-1.webp"
+    ],
+    "nombre": "Sorex coronatus",
+    "alternativas": [
+      "Musaraña de Millet"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Sorex coronatus",
+    "pistas": [
+      "Pequeño mamífero de hocico largo y dientes rojizos que come insectos sin descanso.",
+      "Vive entre la hierba del oeste de Europa y apenas se distingue de su pariente más común."
+    ],
+    "info": [
+      "Mamífero eulipotiflo, familia Soricidae; una de las musarañas europeas.",
+      "Parda oscura, de 6-8 cm de cuerpo y cola de 4-5 cm; hocico largo y puntas de los dientes rojizas.",
+      "Oeste de Europa: Francia, Bélgica, Suiza, oeste de Alemania y norte de la Península; prados y setos.",
+      "Come insectos, gusanos y caracoles casi sin parar; activa de día y de noche.",
+      "Muy parecida a la musaraña común (S. araneus), de la que apenas se separa a simple vista.",
+      "No está amenazada; su cariotipo distinto la delató como especie separada."
+    ]
+  },
+  {
+    "id": "sorex-minutus",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/sorex-minutus-1.webp"
+    ],
+    "nombre": "Sorex minutus",
+    "alternativas": [
+      "Musaraña enana"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Sorex minutus",
+    "pistas": [
+      "Mamífero diminuto de hocico muy puntiagudo que corre entre la hojarasca.",
+      "Pesa solo unos gramos y come casi su propio peso al día en insectos y arañas."
+    ],
+    "info": [
+      "Mamífero eulipotiflo, familia Soricidae; la musaraña más pequeña de Europa.",
+      "Diminuta (3-6 g), parda y de cola larga en proporción; hocico muy puntiagudo y orejas casi ocultas.",
+      "Casi toda Europa y Asia templada; brezales, prados, bosques y dunas con hojarasca.",
+      "Metabolismo muy alto: come casi su propio peso al día, sobre todo insectos y arañas.",
+      "La musaraña común es mayor y de cola más corta en proporción.",
+      "No está amenazada; su tamaño la hace presa fácil de aves rapaces y mustélidos."
+    ]
+  }
+]

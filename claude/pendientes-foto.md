@@ -704,3 +704,11 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
   protistas de microscopio que faltaban en el `deck`.
 - **Ninguna foto dudosa**: no pasó nada a `img/dudosas/`. Se recortaron la viñeta del ocular de `medula-espinal-neuronas`,
   las barras de 0,1 mm de las dos `euglena` y el pie con escala de `chlamydomonas-sp`.
+
+
+## 14. Lote 18, vertebrados (t_86105cca, deepseek) — 2026-12-11
+- **Resueltas y pasadas a `lotes/1701-1800/`**: `pollachius-virens` (Peces, 4.º intento: banco de adultos en el agua y peces bajo un embarcadero, iNaturalist CC BY-SA y CC BY) y `aerodramus-fuciphagus` (Aves, 3.º intento: dos salanganas en vuelo con el cuerpo bien visible, iNaturalist CC BY). Salen de `lotes/pendientes-foto/Peces.json` y `Aves.json`.
+- **Siguen pendientes**: `sprattus-sprattus` (Peces): las tres fotos con licencia de iNaturalist son de ejemplar muerto en mano, sobre un yunque o con regla, y en Commons solo hay láminas y peces de 400 px. `lepidorhombus-boscii` y `argentina-silus` (Peces): únicamente ejemplares muertos en hielo, bandeja o cubierta (Ifremer y particulares). `apus-niansae` (Aves): la única foto de Commons (Zieger M, CC BY 4.0) tiene el vencejo a unos 120 px dentro del original, sin detalle suficiente.
+- **No entran, sin ficha y sin pasar a pendientes**: `gaidropsarus-argentatus` y `molva-dypterygia` (Peces; 1-3 fotos de ejemplar en cubierta), `coilia-dussumieri` (Peces; ejemplares muertos sobre barco), `crocidura-suaveolens` (Mamíferos; todas las fotos son de animal muerto o en mano), `aerodramus-maximus` (Aves; solo colonia en cueva con vigas), `riparia-congica` (Aves; aves diminutas en un talud de arena) y `caprimulgus-badius` (Aves; nombre no válido en iNaturalist, no se pudo comprobar especie).
+- **Grupos agotados**: Anfibios no tiene ninguna fila B/C libre (las cuatro son sinónimos ya publicados o no son anfibios) y Aves tiene 116 de 120 especies publicadas; el resto de filas B/C son erratas de especies ya presentes. Cobertura y causas en `claude/visu-total-muestras-1701-1800.md`.
+- Ninguna foto pasó a `img/dudosas/`: las descartadas eran claramente malas (manos, ejemplar muerto, ave diminuta).

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/pollachius-virens-1.webp",
+      "img/pollachius-virens-2.webp"
+    ],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Carbonero",
+      "Colín",
+      "Saithe",
+      "Fogonero"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "Pez de banco, de cuerpo alargado y dorso oscuro; nada rápido en aguas frías del Atlántico norte.",
+      "Su línea del costado es recta y no lleva filamento bajo la boca; forma grandes grupos."
+    ],
+    "info": [
+      "Pez gadiforme, familia Gadidae; pariente del bacalao y del abadejo.",
+      "Dorso verde oliva y vientre plateado, línea lateral recta, tres aletas dorsales y dos anales.",
+      "Atlántico norte, del Cantábrico al Ártico; los jóvenes en aguas costeras y los adultos hasta unos 200 m.",
+      "Forma cardúmenes, nada rápido y come peces pequeños, krill y calamares; llega a unos 130 cm.",
+      "El abadejo tiene la línea lateral arqueada y el bacalao, un filamento en el mentón.",
+      "Pesquería importante del norte de Europa; en España se vende como carbonero o colín."
+    ]
+  }
+]

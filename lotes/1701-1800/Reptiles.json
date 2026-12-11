@@ -1,0 +1,66 @@
+[
+  {
+    "id": "lacerta-viridis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/lacerta-viridis-3.webp",
+      "img/lacerta-viridis-4.webp"
+    ],
+    "nombre": "Lacerta viridis",
+    "alternativas": [
+      "Lagarto verde",
+      "Lagarto verde oriental"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Lacerta viridis",
+    "pistas": [
+      "Reptil escamoso de tonos esmeralda con moteado negro; los machos tienen la garganta azul.",
+      "Vive en matorrales y taludes soleados del centro y este de Europa; en la Península no aparece."
+    ],
+    "info": [
+      "Reptil escamoso, familia Lacertidae; uno de los grandes lagartos verdes europeos.",
+      "Verde vivo con moteado negro, cabeza grande y cola larga; garganta azul en los machos.",
+      "Centro y este de Europa, del este de Francia a los Balcanes y Turquía; matorral y linderos soleados.",
+      "Diurno e insectívoro; hiberna en otoño e invierno y pone de 6 a 20 huevos en sustrato húmedo.",
+      "En la Península y el oeste de Europa vive el lagarto verde occidental (L. bilineata), muy parecido.",
+      "Protegido por el Convenio de Berna; en España no está presente."
+    ]
+  },
+  {
+    "id": "acanthodactylus-maculatus",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/acanthodactylus-maculatus-1.webp",
+      "img/acanthodactylus-maculatus-2.webp"
+    ],
+    "nombre": "Acanthodactylus maculatus",
+    "alternativas": [
+      "Lagartija de dedos franjeados"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Squamata",
+    "cientifico": "Acanthodactylus maculatus",
+    "pistas": [
+      "Pequeño reptil de cola larguísima que corre entre piedras en zonas áridas del norte de África.",
+      "Sus pies tienen escamas en fleco, como raquetas que le ayudan a correr sobre arena suelta."
+    ],
+    "info": [
+      "Reptil escamoso, familia Lacertidae; género de las lagartijas de dedos flecados.",
+      "Cuerpo esbelto, dorso pardo con manchas claras y cola muy larga; escamas en fleco en los pies.",
+      "Zonas áridas y pedregosas del norte de África: Marruecos, Argelia, Túnez y Libia.",
+      "Diurna y muy rápida; corre entre piedras y se alimenta de insectos y otros invertebrados.",
+      "Las lagartijas ibéricas no tienen los pies flecados; la colirroja es la más parecida.",
+      "Los flecos de los pies le dan más superficie y le ayudan a no hundirse en la arena."
+    ]
+  }
+]

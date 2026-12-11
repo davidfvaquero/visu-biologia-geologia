@@ -30,36 +30,6 @@
     ]
   },
   {
-    "id": "pollachius-virens",
-    "tipo": "animal",
-    "categoria": "Peces",
-    "imagenes": [],
-    "nombre": "Pollachius virens",
-    "alternativas": [
-      "Carbonero",
-      "Colín",
-      "Saithe",
-      "Fogonero"
-    ],
-    "prioridad": "C",
-    "reino": "Animalia",
-    "grupo": "Actinopterygii",
-    "orden": "Gadiformes",
-    "cientifico": "Pollachius virens",
-    "pistas": [
-      "De dorso verde oliva y vientre plateado, con tres aletas dorsales y dos anales.",
-      "Nada en bancos en aguas frías del norte; su línea lateral es recta y clara."
-    ],
-    "info": [
-      "Pez gadiforme, familia Gadidae; pariente del bacalao y del abadejo.",
-      "Dorso verde oliva y vientre plateado, línea lateral recta y clara, tres dorsales y dos anales.",
-      "Atlántico norte, del Cantábrico al Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
-      "De joven come plancton y después peces; hace migraciones y desova en aguas profundas.",
-      "El abadejo tiene la mandíbula inferior más larga y la línea lateral arqueada; el bacalao es más corpulento.",
-      "Pesquería importante del norte de Europa; en España se vende como carbonero o colín."
-    ]
-  },
-  {
     "id": "lepidorhombus-boscii",
     "tipo": "animal",
     "categoria": "Peces",

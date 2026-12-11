@@ -1,0 +1,65 @@
+[
+  {
+    "id": "aerodramus-fuciphagus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aerodramus-fuciphagus-1.webp",
+      "img/aerodramus-fuciphagus-2.webp"
+    ],
+    "nombre": "Aerodramus fuciphagus",
+    "alternativas": [
+      "Salangana de nido comestible",
+      "Vencejo de nido",
+      "Collocalia fuciphaga"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Aerodramus fuciphagus",
+    "pistas": [
+      "Ave parda de alas muy estrechas que casi nunca se posa; caza insectos sin parar.",
+      "Cría en cuevas oscuras, donde se guía por chasquidos, y construye su cuenco con saliva."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae; una de las salanganas del sureste asiático.",
+      "Parda oscura, pequeña, de alas muy estrechas, cola cuadrada y patas diminutas.",
+      "Sureste asiático, Indonesia y Filipinas; cría en cuevas y vuela sobre bosques y cultivos.",
+      "Se orienta en la oscuridad con chasquidos (ecolocación) y caza insectos al vuelo.",
+      "Otras salanganas usan musgo o plumas; esta construye el cuenco casi solo con saliva.",
+      "Sus nidos se explotan para la sopa de nido, aunque la especie no está amenazada."
+    ]
+  },
+  {
+    "id": "aerodramus-vanikorensis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/aerodramus-vanikorensis-1.webp",
+      "img/aerodramus-vanikorensis-2.webp"
+    ],
+    "nombre": "Aerodramus vanikorensis",
+    "alternativas": [
+      "Salangana de Vanikoro",
+      "Collocalia vanikorensis"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Apodiformes",
+    "cientifico": "Aerodramus vanikorensis",
+    "pistas": [
+      "Ave parda y uniforme que vuela sin descanso sobre islas del Pacífico occidental.",
+      "Nidifica en colonias dentro de cuevas y se orienta en la oscuridad con chasquidos."
+    ],
+    "info": [
+      "Ave apodiforme, familia Apodidae; salangana del Pacífico occidental.",
+      "Parda oscura y uniforme, con obispillo algo más claro y cola poco ahorquillada.",
+      "Vanuatu, islas Salomón y Nueva Guinea; cuevas y bosques húmedos.",
+      "Insectívora y aérea; cría en colonias en cuevas y emite chasquidos para orientarse.",
+      "La salangana de nido comestible es más clara y hace el cuenco de saliva; esta usa fibras vegetales.",
+      "Su taxonomía es discutida: algunas poblaciones se consideran especies aparte."
+    ]
+  }
+]
