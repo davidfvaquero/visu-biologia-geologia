@@ -1,0 +1,266 @@
+[
+ {
+  "id": "alaria-esculenta",
+  "tipo": "planta",
+  "imagenes": ["img/alaria-esculenta-1.webp", "img/alaria-esculenta-2.webp"],
+  "nombre": "Alaria esculenta",
+  "alternativas": ["Ala de mar", "Dabberlocks"],
+  "prioridad": "C",
+  "reino": "Chromista",
+  "grupo": "Algas pardas",
+  "orden": "Alariaceae",
+  "cientifico": "Alaria esculenta",
+  "pistas": [
+   "Alga parda de costas muy batidas, con una lámina larga recorrida por un nervio central.",
+   "En la base del tallo lleva hojitas fértiles; en el norte de Europa se come cruda o seca."
+  ],
+  "info": [
+   "Algas pardas (Phaeophyceae), orden Laminariales, familia Alariaceae.",
+   "Talo con nervio central, lámina alargada y varios esporófilos pequeños en la base del estipe.",
+   "Rocas batidas por el oleaje en costas frías del Atlántico norte; en España, litoral cantábrico y gallego, escasa.",
+   "Se fija por un rizoide ramificado; los esporófilos producen las esporas; vive en el submareal somero.",
+   "Su lámina recuerda a un ala; otras laminariales no llevan esos esporófilos en la base.",
+   "Comestible en el norte de Europa; se cosecha en bajamar y se seca al aire."
+  ]
+ },
+ {
+  "id": "chara-globularis",
+  "tipo": "planta",
+  "imagenes": ["img/chara-globularis-1.webp", "img/chara-globularis-2.webp", "img/chara-globularis-3.webp"],
+  "nombre": "Chara globularis",
+  "alternativas": ["Chara"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Carófitos",
+  "orden": "Characeae",
+  "cientifico": "Chara globularis",
+  "pistas": [
+   "Alga verde de agua dulce con el tallo dividido en nudos y verticilos de ramitas cortas.",
+   "Sus órganos reproductores son bolitas oscuras y otras rojizas; huele fuerte al sacarla."
+  ],
+  "info": [
+   "Algas verdes (Chlorophyta), carófitos, familia Characeae.",
+   "Talo verde y frágil, con verticilos de ramas cortas; oogonios oscuros y anteridios rojizos.",
+   "Charcas, acequias y aguas dulces quietas, a veces algo salobres; común en la Península.",
+   "Se reproduce por oosporas tras la fecundación en el agua; forma praderas sumergidas.",
+   "Nitella tiene ramas bifurcadas y sin corteza; otras Chara son mayores y más rígidas.",
+   "Indicadora de aguas limpias; sus oogonios fosilizados (girogonitos) sirven en paleoecología."
+  ]
+ },
+ {
+  "id": "equisetum-ramosissimum",
+  "tipo": "planta",
+  "imagenes": ["img/equisetum-ramosissimum-1.webp", "img/equisetum-ramosissimum-2.webp"],
+  "nombre": "Equisetum ramosissimum",
+  "alternativas": ["Equiseto ramificado", "Cola de caballo ramificada"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Pteridofitas",
+  "orden": "Equisetaceae",
+  "cientifico": "Equisetum ramosissimum",
+  "pistas": [
+   "Planta con tallos verdes estriados y ásperos, sin hojas verdaderas, con ramas finas en verticilos.",
+   "El extremo acaba en una mazorca oscura llena de esporas; crece en cunetas y arenales."
+  ],
+  "info": [
+   "Equisetáceas (Equisetaceae), helechos primitivos sin hojas verdaderas.",
+   "Tallos verdes, estriados y duros, con ramas delgadas en verticilos y estróbilo terminal oscuro.",
+   "Suelos removidos, cunetas, arenales y ramblas; región mediterránea, común en España.",
+   "Perenne, con rizoma subterráneo; se reproduce por esporas que llevan eláteres.",
+   "E. arvense tiene tallos fértiles sin clorofila; aquí todos los tallos son verdes y ramificados.",
+   "Se ha usado como diurético y, por su sílice, para pulir metales."
+  ]
+ },
+ {
+  "id": "isoetes-histrix",
+  "tipo": "planta",
+  "imagenes": ["img/isoetes-histrix-1.webp", "img/isoetes-histrix-2.webp", "img/isoetes-histrix-3.webp"],
+  "nombre": "Isoetes histrix",
+  "alternativas": ["Isoetes"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Pteridofitas",
+  "orden": "Isoetaceae",
+  "cientifico": "Isoetes histrix",
+  "pistas": [
+   "Planta pequeña en roseta, con hojas rígidas y punzantes, en suelos que se encharcan en invierno.",
+   "La base de cada hoja es blanca y ancha y guarda las esporas; el tallo es un cormo de dos lóbulos."
+  ],
+  "info": [
+   "Licopodios (Lycopodiophyta), familia Isoetaceae.",
+   "Roseta de hojas aciculares y rígidas, con base ancha y lígula; cormo bilobado con raíces.",
+   "Suelos arenosos que se inundan en invierno, charcas temporales mediterráneas; oeste de Europa y Mediterráneo.",
+   "Heterosporia: microsporas y megasporas en la base de las hojas; ciclo corto ligado al agua.",
+   "Isoetes velata e I. setaceum son afines; se separan por las megasporas y la forma de las hojas.",
+   "Bioindicador de humedales temporales; varias especies del género están protegidas."
+  ]
+ },
+ {
+  "id": "isoetes-velata",
+  "tipo": "planta",
+  "imagenes": ["img/isoetes-velata-1.webp"],
+  "nombre": "Isoetes velata",
+  "alternativas": ["Isoetes velatum"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Pteridofitas",
+  "orden": "Isoetaceae",
+  "cientifico": "Isoetes velata",
+  "pistas": [
+   "Roseta densa de hojas finas y largas que vive en charcas que se secan en verano.",
+   "Es anual: brota con las lluvias y desaparece al secarse el agua, dejando las esporas en el barro."
+  ],
+  "info": [
+   "Licopodios (Lycopodiophyta), familia Isoetaceae.",
+   "Roseta densa de hojas finas y alargadas, con base blanca; esporangios hundidos en la base.",
+   "Charcas temporales sobre sustrato ácido, en la mitad occidental de la Península y el norte de África.",
+   "Anual: germina con las lluvias, espora y desaparece cuando se seca la charca.",
+   "Se distingue de I. histrix por las megasporas y por el tamaño y la rigidez de las hojas.",
+   "Forma comunidades pioneras en lagunas temporales, hábitat protegido en la Unión Europea."
+  ]
+ },
+ {
+  "id": "mesophyllum-lichenoides",
+  "tipo": "planta",
+  "imagenes": ["img/mesophyllum-lichenoides-1.webp", "img/mesophyllum-lichenoides-2.webp"],
+  "nombre": "Mesophyllum lichenoides",
+  "alternativas": ["Mesofilo"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Algas rojas",
+  "orden": "Hapalidiaceae",
+  "cientifico": "Mesophyllum lichenoides",
+  "pistas": [
+   "Alga roja incrustante, dura y calcificada, de color rosado, pegada a rocas en charcas de marea.",
+   "Forma lóbulos gruesos y levantados; al secarse deja costras blancas sobre la roca."
+  ],
+  "info": [
+   "Algas rojas (Rhodophyta), coralináceas, familia Hapalidiaceae.",
+   "Talo rosado o violáceo, costroso y lobulado, con la superficie dura y calcificada.",
+   "Charcas intermareales y rocas sombreadas del Atlántico noreste y del Mediterráneo.",
+   "Crecimiento muy lento; la calcificación le permite resistir el oleaje y la desecación.",
+   "Otras coralináceas incrustantes son más finas; esta forma lóbulos gruesos y levantados.",
+   "Sus restos calcáreos forman arenas biogénicas y parte de algunas calizas."
+  ]
+ },
+ {
+  "id": "nitella-flexilis",
+  "tipo": "planta",
+  "imagenes": ["img/nitella-flexilis-1.webp", "img/nitella-flexilis-2.webp"],
+  "nombre": "Nitella flexilis",
+  "alternativas": ["Nitella"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Carófitos",
+  "orden": "Characeae",
+  "cientifico": "Nitella flexilis",
+  "pistas": [
+   "Alga verde casi transparente, de agua dulce, con ramitas finas agrupadas en verticilos.",
+   "Sus ramas terminan en dos puntas y no tienen corteza; el tallo deja ver el citoplasma girando."
+  ],
+  "info": [
+   "Algas verdes, carófitos, familia Characeae.",
+   "Talo verde y translúcido, sin corteza, con verticilos de ramas bifurcadas.",
+   "Charcas y lagunas de agua dulce, a menudo entre vegetación; Europa y Norteamérica.",
+   "Se reproduce por oosporas; hay poblaciones monoicas y dioicas.",
+   "Chara tiene la superficie cortezada y ramas sin bifurcar; aquí cada rama acaba en dos puntas.",
+   "Sus tallos transparentes permiten ver la ciclosis, el movimiento del citoplasma."
+  ]
+ },
+ {
+  "id": "nitella-opaca",
+  "tipo": "planta",
+  "imagenes": ["img/nitella-opaca-1.webp", "img/nitella-opaca-2.webp"],
+  "nombre": "Nitella opaca",
+  "alternativas": ["Nitela opaca"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Carófitos",
+  "orden": "Characeae",
+  "cientifico": "Nitella opaca",
+  "pistas": [
+   "Alga verde de agua dulce, fina y sin corteza, con verticilos de ramitas bifurcadas.",
+   "Hay pies macho y hembra separados, con bolitas anaranjadas y otras oscuras en los nudos."
+  ],
+  "info": [
+   "Algas verdes, carófitos, familia Characeae.",
+   "Talo sin corteza, verde oscuro, con ramas verticiladas bifurcadas y anteridios anaranjados.",
+   "Lagos y charcas de agua dulce, sobre todo en aguas profundas y frías; Europa.",
+   "Dioica: hay pies masculinos y femeninos; fructifica en verano.",
+   "Muy parecida a N. flexilis, pero es dioica y sus oogonios son mayores.",
+   "Sensible a la contaminación; se usa como indicadora del estado del agua."
+  ]
+ },
+ {
+  "id": "palmaria-palmata",
+  "tipo": "planta",
+  "imagenes": ["img/palmaria-palmata-1.webp", "img/palmaria-palmata-2.webp", "img/palmaria-palmata-3.webp"],
+  "nombre": "Palmaria palmata",
+  "alternativas": ["Dulse", "Oreja de mar"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Algas rojas",
+  "orden": "Palmariaceae",
+  "cientifico": "Palmaria palmata",
+  "pistas": [
+   "Alga roja oscura, con láminas finas divididas como los dedos de una mano.",
+   "Crece sobre rocas en la franja de las mareas; se come seca o en ensalada en el norte."
+  ],
+  "info": [
+   "Algas rojas (Rhodophyta), familia Palmariaceae.",
+   "Láminas rojo oscuro, membranosas y divididas en forma de mano; sin nervio central.",
+   "Rocas y charcas del intermareal en el Atlántico norte; en España, costa cantábrica y gallega.",
+   "Se fija por un disco; se reproduce por esporas; tolera bien el agua fría.",
+   "Otras algas rojas tienen nervio o ejes cilíndricos; esta es laminar y palmeada.",
+   "Comestible (dulse), rica en proteínas y yodo; se vende seca."
+  ]
+ },
+ {
+  "id": "sargassum-fusiforme",
+  "tipo": "planta",
+  "imagenes": ["img/sargassum-fusiforme-1.webp", "img/sargassum-fusiforme-2.webp", "img/sargassum-fusiforme-3.webp"],
+  "nombre": "Sargassum fusiforme",
+  "alternativas": ["Hijiki"],
+  "prioridad": "C",
+  "reino": "Chromista",
+  "grupo": "Algas pardas",
+  "orden": "Sargassaceae",
+  "cientifico": "Sargassum fusiforme",
+  "pistas": [
+   "Alga parda con ejes ramificados, hojitas carnosas y pequeñas vesículas llenas de gas.",
+   "Vive en costas rocosas de Asia oriental y se vende seca como verdura marina."
+  ],
+  "info": [
+   "Algas pardas (Phaeophyceae), familia Sargassaceae.",
+   "Eje ramificado con hojitas carnosas y vesículas; receptáculos pequeños en las axilas.",
+   "Costas rocosas del Pacífico noroeste (Japón, Corea, China); no es autóctona del Atlántico.",
+   "Forma poblaciones densas en el intermareal; se cultiva y se recolecta en bajamar.",
+   "Otras Sargassum del Atlántico tienen vesículas esféricas y hojas más finas.",
+   "Se come como hijiki, seco y rehidratado; aporta yodo, pero puede acumular arsénico."
+  ]
+ },
+ {
+  "id": "zygnema-sp",
+  "tipo": "planta",
+  "imagenes": ["img/zygnema-sp-1.webp", "img/zygnema-sp-2.webp"],
+  "nombre": "Zygnema sp.",
+  "alternativas": ["Zygnema"],
+  "prioridad": "C",
+  "reino": "Plantae",
+  "grupo": "Clorofitas",
+  "orden": "Zygnemataceae",
+  "cientifico": "Zygnema sp.",
+  "pistas": [
+   "Alga verde filamentosa de agua dulce; cada célula tiene dos masas verdes con forma de estrella.",
+   "Se reproduce por conjugación: dos filamentos se unen y el contenido de uno pasa al otro."
+  ],
+  "info": [
+   "Algas verdes filamentosas (Zygnematophyceae), familia Zygnemataceae.",
+   "Filamentos no ramificados de células cilíndricas, cada una con dos cloroplastos estrellados.",
+   "Aguas dulces quietas, charcas y acequias; cosmopolita.",
+   "Se reproduce por conjugación: se forman tubos y el contenido de una célula pasa a la otra.",
+   "Spirogyra tiene cloroplastos en espiral; Mougeotia, uno plano; aquí hay dos estrellas por célula.",
+   "En primavera forma masas verdes flotantes; sirve de alimento a invertebrados acuáticos."
+  ]
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "id": "caloplaca-cerina",
+  "tipo": "hongo-liquen",
+  "imagenes": ["img/caloplaca-cerina-1.webp", "img/caloplaca-cerina-2.webp"],
+  "nombre": "Caloplaca cerina",
+  "alternativas": ["Caloplaca"],
+  "prioridad": "B",
+  "comunidades": ["Galicia"],
+  "reino": "Fungi",
+  "grupo": "Ascomicetes",
+  "orden": "Teloschistaceae",
+  "cientifico": "Caloplaca cerina",
+  "pistas": [
+   "Liquen de talo gris con discos anaranjados de reborde claro sobre cortezas.",
+   "El color naranja viene de un pigmento; vive en troncos de árboles de hoja caduca."
+  ],
+  "info": [
+   "Líquenes (ascomicetos), familia Teloschistaceae.",
+   "Talo gris y fino con apotecios anaranjados de reborde claro; el color lo da la parietina.",
+   "Cortezas de árboles caducifolios, sobre todo en zonas abiertas; Europa y Norteamérica.",
+   "El hongo va con un alga verde; los apotecios maduran en primavera.",
+   "Caloplaca marina ocupa rocas del litoral; esta vive en cortezas y tiene discos mayores.",
+   "Indicadora de cortezas poco contaminadas; sensible a la acidez y a los fertilizantes."
+  ]
+ }
+]
