@@ -1,23 +1,28 @@
 """Prueba los tipos nuevos y lo añadido a la app (VISU BIOLOGIA Y GEOLOGIA).
 
-Comprueba, con las 332 muestras más las 3 de prueba de `lotes/_prueba/`:
+Comprueba, con las 1514 muestras del deck más las 3 de prueba de `lotes/_prueba/`:
 - el inicio deja elegir de qué se examina (todo mezclado, varios de los 18 grupos, o solo prioridad A);
 - los tipos nuevos pintan su colección y sus 6 rótulos exactos;
 - varias fotos por muestra (campo `imagenes`) y su crédito por foto;
 - la colección por reino › grupo › orden y los filtros por grupo, prioridad y comunidad;
 - deja capturas de móvil 390x844 (pregunta, ficha y colección de un tipo nuevo).
 
-Uso (con el servidor en el puerto 8765 y `lotes/_prueba/prueba.json` copiado al lado):
-  python3 test_nuevos.py
+Uso (arranca él mismo el servidor; no hace falta copiar nada):
+  python3 herramientas/pruebas/test_nuevos.py
 """
 import json
+import os
 import re
 import sys
+from pathlib import Path
 from playwright.sync_api import sync_playwright
+from servidor import arrancar
 
-BASE = "http://127.0.0.1:8765/index.html"
-FONTS_CSS = open("root/fonts.css").read()
-PRUEBA = json.load(open("lotes/_prueba/prueba.json", encoding="utf-8"))
+# Se puede lanzar desde cualquier carpeta: raíz, fuentes y capturas se resuelven aquí.
+RAIZ = Path(__file__).resolve().parents[2]
+BASE = ""
+FONTS_CSS = Path(__file__).with_name("fonts.css").read_text()
+PRUEBA = json.load(open(RAIZ / "lotes/_prueba/prueba.json", encoding="utf-8"))
 fallos = []
 
 
@@ -65,6 +70,10 @@ def responder(page, nombre):
 
 
 def main():
+    global BASE
+    os.chdir(Path(__file__).resolve().parent)
+    Path("shots").mkdir(exist_ok=True)
+    BASE = arrancar() + "/index.html"
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
 

@@ -4,14 +4,20 @@ Además: pistas (2 como máximo, cada una gasta un intento), rondas sin repetir,
 muestras que más fallas, la colección, pistas largas con el teclado abierto, ordenador, el crédito
 de la foto y el módulo de guardado (exportar/importar estadísticas)."""
 import json
+import os
 import re
 import sys
 import time
 import unicodedata
+from pathlib import Path
 from playwright.sync_api import sync_playwright
+from servidor import arrancar
 
-BASE = "http://127.0.0.1:8765/index.html"
-FONTS_CSS = open("root/fonts.css").read()
+# Se puede lanzar desde cualquier carpeta: la raíz del proyecto, las fuentes y las capturas se resuelven aquí.
+RAIZ = Path(__file__).resolve().parents[2]
+BASE = ""
+FONTS_CSS = Path(__file__).with_name("fonts.css").read_text()
+PRUEBA = json.load(open(RAIZ / "lotes/_prueba/prueba.json", encoding="utf-8"))
 CLAVE = "visu-machine:estadisticas:v1"
 fallos = []
 
@@ -103,7 +109,10 @@ def teclado_con_pistas(page, alto, captura, min_vitrina):
 
 
 def main():
-    global FOTO_ID
+    global FOTO_ID, BASE
+    os.chdir(Path(__file__).resolve().parent)
+    Path("shots").mkdir(exist_ok=True)
+    BASE = arrancar() + "/index.html"
     with sync_playwright() as p:
         browser = p.chromium.launch(args=["--no-sandbox"])
         ctx, page, errores = nuevo(browser)
@@ -594,7 +603,6 @@ def main():
         ctx.close()
 
         # ================= S2: modo examen, nombres científicos y simulacro =================
-        PRUEBA = json.load(open("lotes/_prueba/prueba.json", encoding="utf-8"))
         # el lote trae ya insectos reales; se quitan para que el grupo «Insectos» tenga solo la
         # tarjeta de prueba y la sesión empiece siempre por ella
         prueba_extra = (";window.DECK.tarjetas=window.DECK.tarjetas.filter(function(c){return c.categoria!==\"Insectos\";}).concat(%s);"

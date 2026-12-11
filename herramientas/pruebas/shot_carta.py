@@ -3,11 +3,14 @@
 Para que la tarjeta salga enseguida aunque haya cientos, la sesión se juega con un deck.js
 reducido a esa tarjeta y otra más (por eso, en la captura, el número de inventario no es el real)."""
 import re, sys
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 from PIL import Image
+from servidor import arrancar
 
 objetivo = sys.argv[1]
-FONTS_CSS = open("root/fonts.css").read()
+BASE = arrancar() + "/index.html"
+FONTS_CSS = Path(__file__).with_name("fonts.css").read_text()
 RECORTE = """
 ;(function () {
   var t = window.DECK.tarjetas, i = t.findIndex(function (c) { return c.id === %r; });
@@ -26,7 +29,7 @@ def pagina(b, recortar):
             original = route.fetch().text()
             route.fulfill(status=200, content_type="text/javascript", body=original + RECORTE)
         page.route("**/deck.js", deck)
-    page.goto("http://127.0.0.1:8765/index.html"); page.wait_for_timeout(500)
+    page.goto(BASE); page.wait_for_timeout(500)
     return page
 
 

@@ -19,32 +19,25 @@ Los scripts están en **`herramientas/pruebas/`**:
 Las respuestas, las pistas y los grupos salen del propio `deck.js`, así que al añadir muestras no hay que tocar
 los scripts.
 
-## Preparación (una vez por chat)
+## Preparación (una vez por máquina)
 
 ```bash
-mkdir -p ~/visu-test/root/fonts ~/visu-test/shots ~/visu-test/lotes && cd ~/visu-test
-pip install --break-system-packages playwright   # usa el Chrome del sistema (/usr/bin/google-chrome)
-npm install @fontsource/old-standard-tt @fontsource/atkinson-hyperlegible
-cp node_modules/@fontsource/old-standard-tt/files/old-standard-tt-latin-{400-normal,400-italic,700-normal}.woff2 root/fonts/
-cp node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-{400-normal,400-italic,700-normal}.woff2 root/fonts/
-# root/fonts.css: el contenido de abajo (sustituye a Google Fonts, que el entorno no alcanza)
-# root/index.html, root/deck.js, root/creditos.json y root/img/: los archivos de la app
-# los scripts de herramientas/pruebas/ y lotes/_prueba/prueba.json: copiados junto a root/
+pip install --break-system-packages playwright   # usa el Chromium propio de Playwright
+python3 -m playwright install chromium           # si falta el navegador
 ```
 
-Los scripts usan el Chromium propio de Playwright (sin `executable_path`); si falta,
-`python3 -m playwright install chromium`. Si en la máquina sí hay Chrome en `/usr/bin/google-chrome`, se puede
-volver a añadir `executable_path="/usr/bin/google-chrome"`.
+No hay que copiar nada: cada script resuelve la raíz del proyecto con `Path(__file__).parents[2]`,
+lee `fonts.css` y las fuentes de `herramientas/pruebas/` y arranca él mismo un `http.server` en un
+puerto libre (hilo en `herramientas/pruebas/servidor.py`). Las capturas se guardan en
+`herramientas/pruebas/shots/` (ignorada por git).
 
 ## Ejecutar
 
 ```bash
-cd ~/visu-test/root && (python3 -m http.server 8765 --bind 127.0.0.1 &) && cd ..
-python3 revisar_pistas.py root/deck.js   # «RESULTADO: pistas bien»
-python3 test_session.py                  # «RESULTADO: todo bien» (unos minutos): las 332 muestras
-python3 test_nuevos.py                   # «RESULTADO: todo bien»: tipos nuevos y filtros
-python3 shot_carta.py <id>               # shots/hoja-<id>.png, para mirarla antes de publicar
-pkill -f "http.server 8765"
+python3 herramientas/pruebas/revisar_pistas.py deck.js   # «RESULTADO: pistas bien»
+python3 herramientas/pruebas/test_session.py             # «RESULTADO: todo bien» (unos minutos)
+python3 herramientas/pruebas/test_nuevos.py              # «RESULTADO: todo bien»
+python3 herramientas/pruebas/shot_carta.py <id>          # capturas de una tarjeta
 ```
 
 Antes de montar un lote: `python3 herramientas/validar_lote.py <lote>` (debe decir «RESULTADO: lote correcto»);
@@ -62,7 +55,7 @@ python3 herramientas/pruebas/test_categorias.py    # «RESULTADO: categorias bie
 `lotes/_prueba/` es la prueba de la app (tres muestras que ya existen en el deck): el validador la rechaza por
 nombre repetido y es lo esperado; no se valida ni se monta.
 
-## Qué comprueba `test_session.py` (las 332 muestras)
+## Qué comprueba `test_session.py` (las 1514 muestras)
 
 - que todas las tarjetas tengan sus 2 pistas y que el inicio explique las reglas;
 - foco y teclado: sin autocorrector ni mayúsculas, vitrina y campo visibles con el teclado abierto;
@@ -72,7 +65,7 @@ nombre repetido y es lo esperado; no se valida ni se monta.
 - que en esa sesión no se repita ninguna muestra, el zoom, el resumen y «Repasar las falladas», «Mis
   estadísticas», que todo se conserve al recargar y el reinicio;
 - las rondas y la prioridad (con 6 muestras y 20 diapositivas, cada tanda las tiene todas sin repetir; las muy
-  falladas salen antes: se prueba con un subconjunto de 24 muestras, porque con las 332 el sorteo diluye su peso);
+  falladas salen antes: se prueba con un subconjunto de 24 muestras, porque con las 1514 el sorteo diluye su peso);
 - el nombre (portada y título), la colección: cada muestra una vez, en su grupo (rocas ígneas, sedimentarias y
   metamórficas, minerales, fósiles; ninguna sin clasificar) y en orden alfabético; los filtros; la búsqueda sin
   tildes y por otros nombres; la ficha (foto, 6 líneas, posición, otros nombres), Anterior y Siguiente, la
@@ -117,16 +110,10 @@ El lote `lotes/_prueba/` (3 tarjetas, con fotos de muestras que ya existen) **no
 `montar_deck.py` solo monta los lotes que se le nombran, y este no se nombra. `test_nuevos.py` lo añade solo
 para probar.
 
-## root/fonts.css
+## Fuentes para las pruebas
 
-```css
-@font-face { font-family: "Old Standard TT"; font-style: normal; font-weight: 400; src: url(/fonts/old-standard-tt-latin-400-normal.woff2) format("woff2"); }
-@font-face { font-family: "Old Standard TT"; font-style: italic; font-weight: 400; src: url(/fonts/old-standard-tt-latin-400-italic.woff2) format("woff2"); }
-@font-face { font-family: "Old Standard TT"; font-style: normal; font-weight: 700; src: url(/fonts/old-standard-tt-latin-700-normal.woff2) format("woff2"); }
-@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 400; src: url(/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); }
-@font-face { font-family: "Atkinson Hyperlegible"; font-style: italic; font-weight: 400; src: url(/fonts/atkinson-hyperlegible-latin-400-italic.woff2) format("woff2"); }
-@font-face { font-family: "Atkinson Hyperlegible"; font-style: normal; font-weight: 700; src: url(/fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); }
-```
+`herramientas/pruebas/fonts.css` y `herramientas/pruebas/fonts/*.woff2` sustituyen a Google Fonts (que
+el entorno de pruebas no alcanza); los scripts los inyectan con `page.route`. No hay que copiarlos.
 
 ## Las 6 líneas de la ficha, según el tipo
 
