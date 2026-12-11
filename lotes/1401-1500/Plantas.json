@@ -1,0 +1,50 @@
+[
+  {
+    "id": "petrosedum-rupestre",
+    "tipo": "planta",
+    "imagenes": ["img/petrosedum-rupestre-1.webp", "img/petrosedum-rupestre-2.webp"],
+    "nombre": "Petrosedum rupestre",
+    "alternativas": ["Sedum reflexum", "Sedum rupestre", "Umbilico rupestre"],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Crassulaceae",
+    "cientifico": "Petrosedum rupestre",
+    "pistas": [
+      "Suculenta rastrera de hojas carnosas, puntiagudas y azuladas, dispuestas en espiral por el tallo.",
+      "Flores amarillas en estrella que aparecen en verano sobre tallos erguidos."
+    ],
+    "info": [
+      "Crassuláceas (Crassulaceae), la familia de los siemprevivas y los cordados.",
+      "Planta suculenta de tallos rastreros y hojas carnosas, puntiagudas y azuladas en espiral.",
+      "Paredes, matorrales rocosos y suelos secos y soleados de Europa; cultivada y naturalizada en España.",
+      "Perenne y crasulácea: almacena agua en las hojas; florece en verano con flores amarillas estelares.",
+      "Sedum reflexum es el nombre antiguo; el actual es Petrosedum rupestre (o Sedum rupestre).",
+      "Planta de jardín de rocas y cubierta vegetal; sus hojas son comestibles en ensaladas."
+    ]
+  },
+  {
+    "id": "laminaria-hyperborea",
+    "tipo": "planta",
+    "imagenes": ["img/laminaria-hyperborea-1.webp", "img/laminaria-hyperborea-2.webp"],
+    "nombre": "Laminaria hyperborea",
+    "alternativas": ["Laminaria de estipe rígido", "Kelp del Atlántico norte"],
+    "prioridad": "C",
+    "reino": "Chromista",
+    "grupo": "Algas pardas",
+    "orden": "Laminariaceae",
+    "cientifico": "Laminaria hyperborea",
+    "pistas": [
+      "Alga parda de mar con un tallo duro y una hoja ancha partida en tiras largas.",
+      "Forma bosques submarinos en costas rocosas y frías del océano donde anida mucha fauna."
+    ],
+    "info": [
+      "Alga parda (feofita), familia Laminariaceae, del grupo de los kelps.",
+      "Estipe rígido y erguido que se dobla sin romperse, y una lámina ancha dividida en cintas largas.",
+      "Fondos rocosos submareales y fríos del Atlántico nororiental; forma bosques submarinos.",
+      "Se fija con rizoides y crece en bosques que sirven de refugio y cría a peces e invertebrados.",
+      "Laminaria digitata tiene el estipe flexible y liso; el de L. hyperborea es áspero y rígido por anillos de crecimiento.",
+      "Se recoge para abono y alginatos; sus bosques son hábitats marinos protegidos."
+    ]
+  }
+]
