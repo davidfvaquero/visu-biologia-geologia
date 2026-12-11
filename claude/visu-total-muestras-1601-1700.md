@@ -32,3 +32,14 @@ Ninguna fila B libre quedaba en los dos grupos: en Plantas, las 85 filas B estab
 - **Nombres**: todos con el nombre aceptado actual; no hay cambios taxonómicos recientes entre las 18.
 - **Fotos**: 36 imágenes de iNaturalist (CC0 y CC BY), ~700-800 px de lado mayor y ≤90 KB, con el fondo natural conservado (no se recorta el sujeto en seres vivos). Se revisaron a ojo en hojas de contacto de 12 y a tamaño final; se descartaron las tomas con manos, las duplicadas de la misma observación y las de especie dudosa. Las fotos de `castanea-sativa`, `digitalis-purpurea`, `papaver-rhoeas` y `cetraria-islandica` se guardan como `-3`/`-4` porque los nombres `-1`/`-2` ya figuran en `creditos.json` publicado (sin foto ni tarjeta asociada) y no se deben pisar. Ninguna pasó a `img/dudosas/`.
 - `python3 herramientas/validar_lote.py 1601-1700`: sin fallos en estas 18 muestras.
+
+## Lote 17, vertebrados (t_cc75574e, deepseek) — 2026-12-11
+- `pollachius-virens` · Peces · Pollachius virens · prioridad C · 2 fotos · iNaturalist (CC0) y Commons (CC BY-SA 3.0).
+- `lepidorhombus-boscii` · Peces · Lepidorhombus boscii · prioridad C · 2 fotos · Commons, Ifremer (CC BY 4.0).
+- `argentina-silus` · Peces · Argentina silus · prioridad C · 2 fotos · Commons (CC BY 3.0 y CC BY 4.0).
+- `aerodramus-fuciphagus` · Aves · Aerodramus fuciphagus · prioridad C · 2 fotos · Commons (CC BY-SA 4.0 y CC BY 2.0).
+- `aerodramus-salangane` · Aves · Aerodramus salangana · prioridad C · 2 fotos · iNaturalist (CC0).
+- `cecropis-abadia` · Aves · Cecropis abyssinica · prioridad C · 2 fotos · Commons (CC BY-SA 4.0 y CC BY-SA 2.0).
+- `crocidura-leucodon` · Mamíferos · Crocidura leucodon · prioridad C · 2 fotos · iNaturalist (CC BY) y Commons (dominio público).
+- Todas con ficha de 6 líneas, 2 pistas y crédito individual por foto en `creditos.json`. `python3 herramientas/validar_lote.py 1601-1700` sin fallos en estas 7 muestras.
+- No se añaden más por falta de fotos limpias y por agotamiento de las filas libres de estos grupos (detalle en `claude/pendientes-foto.md`, apartado 13).

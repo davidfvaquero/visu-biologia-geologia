@@ -1,0 +1,33 @@
+[
+  {
+    "id": "crocidura-leucodon",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/crocidura-leucodon-1.webp",
+      "img/crocidura-leucodon-2.webp"
+    ],
+    "nombre": "Crocidura leucodon",
+    "alternativas": [
+      "Musaraña bicolor",
+      "Musaraña de vientre blanco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Eulipotyphla",
+    "cientifico": "Crocidura leucodon",
+    "pistas": [
+      "Animal menudo de dorso pardo oscuro y zona ventral clara, con hocico largo y bigotes.",
+      "Caza de noche entre la hierba; el pelo oscuro y el claro se separan en línea recta."
+    ],
+    "info": [
+      "Mamífero eulipotiflo, familia Soricidae: las musarañas.",
+      "Dorso pardo oscuro y vientre blanco con línea de separación neta; hocico largo y rosado; 7-13 g.",
+      "Europa central, oriental y meridional y oeste de Asia; prados, cultivos y setos; falta en la Península Ibérica.",
+      "Nocturna; come insectos, arañas y otros invertebrados pequeños; cría entre abril y septiembre.",
+      "La musaraña común tiene el vientre grisáceo y sí vive en la Península; las de dientes rojos tienen el hocico más corto.",
+      "Reservorio natural del virus de la enfermedad de Borna; no está amenazada."
+    ]
+  }
+]

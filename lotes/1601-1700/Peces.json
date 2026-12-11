@@ -1,0 +1,97 @@
+[
+  {
+    "id": "pollachius-virens",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/pollachius-virens-1.webp",
+      "img/pollachius-virens-2.webp"
+    ],
+    "nombre": "Pollachius virens",
+    "alternativas": [
+      "Carbonero",
+      "Colín",
+      "Saithe",
+      "Fogonero"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Gadiformes",
+    "cientifico": "Pollachius virens",
+    "pistas": [
+      "De dorso verde oliva y vientre plateado, con tres aletas dorsales y dos anales.",
+      "Nada en bancos en aguas frías del norte; su línea lateral es recta y clara."
+    ],
+    "info": [
+      "Pez gadiforme, familia Gadidae; pariente del bacalao y del abadejo.",
+      "Dorso verde oliva y vientre plateado, línea lateral recta y clara, tres dorsales y dos anales.",
+      "Atlántico norte, del Cantábrico al Ártico; aguas frías, a menudo en cardúmenes sobre fondos rocosos.",
+      "De joven come plancton y después peces; hace migraciones y desova en aguas profundas.",
+      "El abadejo tiene la mandíbula inferior más larga y la línea lateral arqueada; el bacalao es más corpulento.",
+      "Pesquería importante del norte de Europa; en España se vende como carbonero o colín."
+    ]
+  },
+  {
+    "id": "lepidorhombus-boscii",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/lepidorhombus-boscii-1.webp",
+      "img/lepidorhombus-boscii-2.webp"
+    ],
+    "nombre": "Lepidorhombus boscii",
+    "alternativas": [
+      "Gallo de cuatro manchas",
+      "Cardina"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Pleuronectiformes",
+    "cientifico": "Lepidorhombus boscii",
+    "pistas": [
+      "Cuerpo plano y ovalado, con los dos ojos en el mismo lado y puntos oscuros al final de las aletas.",
+      "Vive medio enterrado en fango y arena, entre 100 y 400 m, y se pesca con arrastre."
+    ],
+    "info": [
+      "Pez pleuronectiforme, familia Scophthalmidae; un pez plano con los ojos en el lado izquierdo.",
+      "Cuerpo ovalado y alargado, pardo grisáceo, con cuatro manchas oscuras en la parte trasera de la dorsal y de la anal.",
+      "Atlántico nororiental y Mediterráneo, entre unos 100 y 450 m, sobre fondos de fango y arena.",
+      "Depredador de crustáceos y peces pequeños; se entierra en el sedimento; alcanza unos 40 cm.",
+      "El gallo del norte tiene el cuerpo más claro y sin esos cuatro puntos; el rodaballo es mucho mayor y más redondo.",
+      "Se pesca con arrastre de fondo; su carne es apreciada aunque la talla es pequeña."
+    ]
+  },
+  {
+    "id": "argentina-silus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/argentina-silus-1.webp",
+      "img/argentina-silus-2.webp"
+    ],
+    "nombre": "Argentina silus",
+    "alternativas": [
+      "Argentina",
+      "Pejerrey de altura"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Argentiniformes",
+    "cientifico": "Argentina silus",
+    "pistas": [
+      "Pez plateado y alargado, con el ojo muy grande y una aleta dorsal corta a media espalda.",
+      "Vive en fondos de fango del Atlántico frío, a varios cientos de metros, y sube en el arrastre."
+    ],
+    "info": [
+      "Pez teleósteo del orden Argentiniformes, familia Argentinidae; pariente de las otras «argentinas».",
+      "Cuerpo alargado y plateado, ojo muy grande, boca pequeña y dorsal corta a media espalda; hasta unos 70 cm.",
+      "Atlántico norte: de Svalbard a Escocia e Irlanda y de Canadá a Nueva Inglaterra; entre 140 y 1.400 m.",
+      "Forma cardúmenes cerca del fondo y se alimenta de plancton y de peces pequeños.",
+      "La sardina y el arenque son costeros, de dorso oscuro y ojo normal; esta es profunda, pálida y de ojo mayor.",
+      "Se captura con arrastre de fondo y no es una especie comercial importante."
+    ]
+  }
+]
