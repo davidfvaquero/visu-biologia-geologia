@@ -3,9 +3,9 @@
     "id": "pirolusita-dendritica",
     "tipo": "mineral",
     "categoria": "Minerales",
-    "nombre": "Pirolusita dendrítica",
+    "nombre": "Dendritas de manganeso",
     "alternativas": [
-      "Dendritas de manganeso"
+      "Dendritas de óxidos de manganeso"
     ],
     "prioridad": "B",
     "comunidades": [
@@ -13,15 +13,15 @@
     ],
     "pistas": [
       "Óxido negro que dibuja ramificaciones de árbol sobre la roca.",
-      "Se forma al filtrarse aguas ricas en ese metal por las grietas; sirve para pilas."
+      "No es un mineral único: varios compuestos oscuros precipitan al circular agua por grietas y poros."
     ],
     "info": [
-      "Óxido de manganeso; MnO2.",
-      "Masas terrosas y negras; cristales aciculares raros; dibuja dendritas sobre calizas y areniscas.",
-      "Dureza variable (2–6), raya negra y brillo mate; mancha los dedos.",
-      "La manganita y la limonita también son negras; solo esta forma los árboles de manganeso.",
-      "Precipita de aguas ricas en manganeso en fracturas y superficies de roca.",
-      "Mena de manganeso para acero y pilas; dendritas famosas en Solnhofen (Alemania)."
+      "Óxidos e hidróxidos de manganeso, sin fórmula única: hollandita, romanechita, todorokita o birnessita.",
+      "No forma cristales visibles: es una costra nanométrica que crece en ramificaciones de árbol.",
+      "Dureza variable, raya negra y brillo mate; la composición cambia de unas dendritas a otras.",
+      "Se ha llamado pirolusita dendrítica, pero no se ha identificado pirolusita; puede llevar hierro, arcillas y sulfatos.",
+      "Precipita de aguas ricas en manganeso que circulan por grietas y poros de calizas, areniscas o rocas volcánicas.",
+      "Común en rocas alteradas de todo el mundo; las dendritas de Solnhofen (Alemania) son famosas."
     ],
     "imagenes": []
   }
