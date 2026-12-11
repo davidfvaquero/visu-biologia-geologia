@@ -1,0 +1,124 @@
+[
+  {
+    "id": "amanita-citrina",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/amanita-citrina-1.webp",
+      "img/amanita-citrina-2.webp",
+      "img/amanita-citrina-3.webp"
+    ],
+    "nombre": "Amanita citrina",
+    "alternativas": [
+      "Amanita cetrina",
+      "Falsa oronja"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Amanitaceae",
+    "cientifico": "Amanita citrina",
+    "pistas": [
+      "Seta de sombrero pálido con verrugas blancas, láminas blancas y bulbo redondeado.",
+      "Crece en bosques en otoño; su olor recuerda al de una patata cruda."
+    ],
+    "info": [
+      "Basidiomicete de la familia Amanitaceae; seta con sombrero, láminas y pie.",
+      "Sombrero amarillo pálido con verrugas blanquecinas; láminas blancas; pie con anillo y bulbo redondeado.",
+      "Bosques de planifolios y coníferas, sobre todo en suelos ácidos; común en otoño.",
+      "Micorriza con árboles; el velo universal deja las verrugas del sombrero y el bulbo de la base.",
+      "La oronja tiene sombrero anaranjado sin verrugas; la cicuta verde tiene volva en saco y es mortal.",
+      "Tóxica: contiene bufotenina; no se consume, aunque rara vez resulta mortal."
+    ]
+  },
+  {
+    "id": "pleurotus-eryngii",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/pleurotus-eryngii-1.webp",
+      "img/pleurotus-eryngii-2.webp",
+      "img/pleurotus-eryngii-3.webp"
+    ],
+    "nombre": "Pleurotus eryngii",
+    "alternativas": [
+      "Seta de cardo",
+      "Gírgola de cardo"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Basidiomicetes",
+    "orden": "Pleurotaceae",
+    "cientifico": "Pleurotus eryngii",
+    "pistas": [
+      "Cuerpo fructífero carnoso de sombrero parduzco, pie corto y láminas blancas que bajan por el pie.",
+      "Sale del suelo junto a umbelíferas secas en pastizales; muy buscada en cocina."
+    ],
+    "info": [
+      "Basidiomicete de la familia Pleurotaceae; seta carnosa y robusta.",
+      "Sombrero pardo-grisáceo, convexo y algo lobulado; láminas decurrentes blancas; pie corto y grueso.",
+      "Sobre raíces y restos de cardos en pastizales y bordes de cultivo; en otoño y primavera.",
+      "Vive sobre raíces de umbelíferas; forma grupos de pocos ejemplares.",
+      "La seta de ostra crece sobre madera y tiene el sombrero más fino; aquí sale del suelo junto a cardos.",
+      "Muy apreciada en la cocina; se cultiva y es una de las setas comerciales más comunes."
+    ]
+  },
+  {
+    "id": "ramalina-farinacea",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/ramalina-farinacea-1.webp",
+      "img/ramalina-farinacea-2.webp",
+      "img/ramalina-farinacea-3.webp"
+    ],
+    "nombre": "Ramalina farinacea",
+    "alternativas": [
+      "Liquen de penacho"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Ramalinaceae",
+    "cientifico": "Ramalina farinacea",
+    "pistas": [
+      "Mata gris-verdosa de ramas finas y aplastadas que cuelga de las ramas de los árboles.",
+      "No es un musgo: el hongo y el alga viven juntos; indica aire limpio."
+    ],
+    "info": [
+      "Liquen ascomicete de la familia Ramalinaceae; talo fruticuloso.",
+      "Talo gris-verdoso de ramas finas y aplastadas, colgante o en penachos; soralios blancos en los bordes.",
+      "Sobre ramas y cortezas de árboles, sobre todo en ambientes húmedos y poco contaminados.",
+      "Simbiosis de un hongo y un alga verde; crece despacio y se reproduce por fragmentos y soredios.",
+      "Otras especies del género tienen el talo más plano o sin soralios; los musgos tienen hojas verdaderas.",
+      "Bioindicador de aire limpio: su presencia indica baja contaminación."
+    ]
+  },
+  {
+    "id": "flavoparmelia-caperata",
+    "tipo": "hongo-liquen",
+    "imagenes": [
+      "img/flavoparmelia-caperata-1.webp",
+      "img/flavoparmelia-caperata-2.webp",
+      "img/flavoparmelia-caperata-3.webp"
+    ],
+    "nombre": "Flavoparmelia caperata",
+    "alternativas": [
+      "Parmelia verde"
+    ],
+    "prioridad": "C",
+    "reino": "Fungi",
+    "grupo": "Ascomicetes",
+    "orden": "Parmeliaceae",
+    "cientifico": "Flavoparmelia caperata",
+    "pistas": [
+      "Mancha pajiza pegada a la corteza, con lóbulos redondeados y superficie harinosa.",
+      "Forma rosetas sobre troncos; resiste algo de contaminación y aparece en parques."
+    ],
+    "info": [
+      "Liquen ascomicete de la familia Parmeliaceae; talo foliáceo.",
+      "Talo verde-amarillento, lobulado y pegado a la corteza; superficie con soredios y a veces isidios.",
+      "Sobre cortezas de planifolios y coníferas, también sobre rocas; común en zonas templadas.",
+      "Simbiosis de un hongo y un alga; crece en rosetas y se dispersa por soredios.",
+      "La parietina es anaranjada; este liquen es verde-amarillento y forma rosetas pegadas.",
+      "Tolera algo de contaminación; se usa como bioindicador y aparece en jardines y bosques."
+    ]
+  }
+]

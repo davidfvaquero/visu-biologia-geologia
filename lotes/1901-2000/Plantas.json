@@ -1,0 +1,431 @@
+[
+  {
+    "id": "pinus-uncinata",
+    "tipo": "planta",
+    "imagenes": [
+      "img/pinus-uncinata-1.webp",
+      "img/pinus-uncinata-2.webp",
+      "img/pinus-uncinata-3.webp"
+    ],
+    "nombre": "Pinus uncinata",
+    "alternativas": [
+      "Pino negro",
+      "Pino de montaña"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Pinus uncinata",
+    "pistas": [
+      "Conífera de alta cota, con acículas cortas agrupadas de dos en dos y copa a veces torcida por el viento.",
+      "Sus piñas son pequeñas y asimétricas, con escamas acabadas en gancho; abunda en el Pirineo."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), conífera de montaña.",
+      "Acículas de dos en dos, cortas y rígidas; piñas pequeñas y asimétricas, con escamas ganchudas.",
+      "Pirineos y Prepirineos, entre unos 1.600 y 2.400 m; forma bosques en laderas y crestas.",
+      "Gimnosperma monoica; crece muy despacio y puede vivir siglos; resiste el frío y el viento.",
+      "El pino silvestre tiene piñas simétricas y acículas más largas; aquí las escamas acaban en gancho.",
+      "Su madera se usa en construcción; sus bosques protegen el suelo de las laderas frente a la erosión."
+    ]
+  },
+  {
+    "id": "abies-pinsapo",
+    "tipo": "planta",
+    "imagenes": [
+      "img/abies-pinsapo-1.webp",
+      "img/abies-pinsapo-2.webp",
+      "img/abies-pinsapo-3.webp"
+    ],
+    "nombre": "Abies pinsapo",
+    "alternativas": [
+      "Pinsapo",
+      "Abeto pinsapo"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Pinaceae",
+    "cientifico": "Abies pinsapo",
+    "pistas": [
+      "Conífera de sierra caliza del sur: hojas punzantes alrededor del ramillo y copa estrecha.",
+      "Sus piñas se alzan en lo alto y se deshacen en el árbol al madurar."
+    ],
+    "info": [
+      "Pináceas (Pinaceae), abeto endémico del sur de la Península.",
+      "Acículas cortas, rígidas y punzantes, dispuestas alrededor del ramillo; piñas erguidas que se deshacen en el árbol.",
+      "Sierras de Grazalema y de las Nieves (Málaga y Cádiz), en suelos calizos y ambiente húmedo.",
+      "Gimnosperma monoica de crecimiento lento; los pies adultos pierden las ramas bajas.",
+      "El abeto blanco tiene hojas no punzantes y piñas que caen enteras; las del pinsapo se desintegran.",
+      "Especie protegida y símbolo de la serranía; sus bosques son un relicto de épocas más frías."
+    ]
+  },
+  {
+    "id": "ceratonia-siliqua",
+    "tipo": "planta",
+    "imagenes": [
+      "img/ceratonia-siliqua-1.webp",
+      "img/ceratonia-siliqua-2.webp",
+      "img/ceratonia-siliqua-3.webp"
+    ],
+    "nombre": "Ceratonia siliqua",
+    "alternativas": [
+      "Algarrobo",
+      "Garrofera"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Fabaceae",
+    "cientifico": "Ceratonia siliqua",
+    "pistas": [
+      "Árbol mediterráneo de copa densa y hojas oscuras; sus frutos son vainas pardas y dulces.",
+      "Florece en otoño; de sus semillas se saca un espesante usado en helados y salsas."
+    ],
+    "info": [
+      "Fabáceas (Fabaceae), árbol de copa densa y hoja perenne.",
+      "Hojas paripinnadas, coriáceas y oscuras; flores pequeñas sin pétalos; vainas pardas de hasta 20 cm.",
+      "Mediterráneo occidental; cultivado y asilvestrado en el este y sur peninsular y en Baleares.",
+      "Dioico o polígamo; florece en otoño y las vainas maduran al año siguiente.",
+      "Se reconoce por sus vainas gruesas y dulces; el acebuche tiene hojas más pequeñas y aceitunas.",
+      "Las vainas sirven de pienso y de su harina se obtiene la goma de garrofín, espesante alimentario."
+    ]
+  },
+  {
+    "id": "rubus-ulmifolius",
+    "tipo": "planta",
+    "imagenes": [
+      "img/rubus-ulmifolius-1.webp",
+      "img/rubus-ulmifolius-2.webp",
+      "img/rubus-ulmifolius-3.webp"
+    ],
+    "nombre": "Rubus ulmifolius",
+    "alternativas": [
+      "Zarzamora",
+      "Mora"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rosaceae",
+    "cientifico": "Rubus ulmifolius",
+    "pistas": [
+      "Arbusto espinoso de setos y cunetas; flores blancas o rosadas y frutos negros formados por granos.",
+      "Sus tallos arqueados enraízan al tocar el suelo y forman matorrales impenetrables."
+    ],
+    "info": [
+      "Rosáceas (Rosaceae), arbusto trepador de tallos arqueados.",
+      "Hojas compuestas con 3-5 foliolos y espinas curvas; flores blancas o rosadas; fruto en drupa múltiple.",
+      "Común en setos, orlas y cunetas de toda la Península y Baleares, hasta unos 1.500 m.",
+      "Perenne de crecimiento rápido; se multiplica por estolones y raíces; florece de mayo a julio.",
+      "Otras especies del género tienen tallos sin espinas o frutos con pocos granos; aquí la mora madura en negro.",
+      "Sus moras son comestibles y se usan en mermeladas y licores; forma setos impenetrables."
+    ]
+  },
+  {
+    "id": "rosa-canina",
+    "tipo": "planta",
+    "imagenes": [
+      "img/rosa-canina-1.webp",
+      "img/rosa-canina-2.webp",
+      "img/rosa-canina-3.webp"
+    ],
+    "nombre": "Rosa canina",
+    "alternativas": [
+      "Escaramujo",
+      "Rosal silvestre"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rosaceae",
+    "cientifico": "Rosa canina",
+    "pistas": [
+      "Arbusto de setos con espinas curvas, hojas compuestas y flores blancas o apenas coloreadas.",
+      "En otoño maduran frutos rojos ricos en vitamina C, usados en infusiones."
+    ],
+    "info": [
+      "Rosáceas (Rosaceae), arbusto espinoso de tallos arqueados.",
+      "Hojas compuestas con 5-7 foliolos aserrados; flores blancas o rosadas; fruto rojo (escaramujo).",
+      "Setos, claros y bordes de bosque de Europa, norte de África y Asia occidental; común en la Península.",
+      "Florece en mayo y junio; los frutos maduran en otoño y alimentan a aves y mamíferos.",
+      "Otras rosas silvestres tienen foliolos glandulosos o flores amarillas; esta destaca por sus frutos rojos.",
+      "Los escaramujos son ricos en vitamina C; se usan en infusiones y mermeladas."
+    ]
+  },
+  {
+    "id": "viburnum-tinus",
+    "tipo": "planta",
+    "imagenes": [
+      "img/viburnum-tinus-1.webp",
+      "img/viburnum-tinus-2.webp",
+      "img/viburnum-tinus-3.webp"
+    ],
+    "nombre": "Viburnum tinus",
+    "alternativas": [
+      "Durillo",
+      "Tino"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Adoxaceae",
+    "cientifico": "Viburnum tinus",
+    "pistas": [
+      "Arbusto de hoja lustrosa con flores blancas en ramilletes y botones rosados en invierno.",
+      "Sus frutos azulados oscuros son tóxicos; se planta mucho en setos y parques."
+    ],
+    "info": [
+      "Adoxáceas (Adoxaceae), arbusto perenne de hoja lustrosa.",
+      "Hojas ovales, enteras, coriáceas y opuestas; flores blancas en corimbos; frutos azul-negruzcos.",
+      "Matorrales y bosques mediterráneos del este y sur peninsular y de Baleares.",
+      "Florece de otoño a primavera; los botones rosados se abren en flores blancas.",
+      "El laurel tiene hojas aromáticas y frutos negros; aquí las hojas no huelen y son opuestas.",
+      "Muy usado en jardinería por su follaje y su floración invernal; los frutos son tóxicos para las personas."
+    ]
+  },
+  {
+    "id": "smilax-aspera",
+    "tipo": "planta",
+    "imagenes": [
+      "img/smilax-aspera-1.webp",
+      "img/smilax-aspera-2.webp"
+    ],
+    "nombre": "Smilax aspera",
+    "alternativas": [
+      "Zarzaparrilla"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Smilacaceae",
+    "cientifico": "Smilax aspera",
+    "pistas": [
+      "Liana mediterránea de hojas acorazonadas con espinas en el borde y zarcillos para trepar.",
+      "Sus flores pequeñas huelen bien y dan bayas rojas o negras en otoño."
+    ],
+    "info": [
+      "Smilacáceas (Smilacaceae), liana perenne trepadora.",
+      "Hojas acorazonadas y coriáceas con espinas en el borde; flores pequeñas en racimos; frutos en baya roja o negra.",
+      "Matorrales y bosques mediterráneos de la Península y Baleares, también en Canarias.",
+      "Trepadora con zarcillos y tallos espinosos; dioica; florece en otoño.",
+      "El rusco tiene falsas hojas acabadas en punta y frutos rojos; aquí la planta trepa con hojas anchas.",
+      "Sus raíces se usaron como diurético; el nombre alude a su uso antiguo contra la sarna."
+    ]
+  },
+  {
+    "id": "nymphaea-alba",
+    "tipo": "planta",
+    "imagenes": [
+      "img/nymphaea-alba-1.webp",
+      "img/nymphaea-alba-2.webp",
+      "img/nymphaea-alba-3.webp"
+    ],
+    "nombre": "Nymphaea alba",
+    "alternativas": [
+      "Nenúfar blanco",
+      "Ninfea"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Nymphaeaceae",
+    "cientifico": "Nymphaea alba",
+    "pistas": [
+      "Planta acuática de hojas redondeadas flotantes y gran flor blanca con centro amarillo.",
+      "Vive en aguas quietas; su rizoma arraiga en el fondo y da sombra a peces y anfibios."
+    ],
+    "info": [
+      "Ninfáceas (Nymphaeaceae), planta acuática flotante.",
+      "Hojas redondeadas, con una muesca, flotantes; flores blancas de pétalos numerosos y centro amarillo.",
+      "Aguas quietas y poco profundas de Europa y norte de África; en España en lagunas y remansos dispersos.",
+      "Rizoma en el fondo del que salen peciolos largos; florece de junio a septiembre.",
+      "El nenúfar amarillo tiene flores amarillas y hojas menores; aquí la flor es blanca y grande.",
+      "Da sombra y refugio a peces y anfibios; sus semillas y rizomas han servido de alimento."
+    ]
+  },
+  {
+    "id": "platanus-hispanica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/platanus-hispanica-1.webp",
+      "img/platanus-hispanica-2.webp",
+      "img/platanus-hispanica-3.webp"
+    ],
+    "nombre": "Platanus x hispanica",
+    "alternativas": [
+      "Plátano de sombra"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Platanaceae",
+    "cientifico": "Platanus x hispanica",
+    "pistas": [
+      "Árbol de paseos con corteza que se desprende en placas y hojas palmeadas de varios lóbulos.",
+      "Cuelga sus frutos en bolas redondas; es un híbrido plantado, no un árbol de bosque."
+    ],
+    "info": [
+      "Platanáceas (Platanaceae), árbol híbrido de gran porte.",
+      "Hojas palmeadas de 3-5 lóbulos; corteza que se desprende en placas; frutos en bolas colgantes.",
+      "Muy plantado en calles, parques y paseos de toda España; no forma bosques naturales.",
+      "Híbrido entre P. orientalis y P. occidentalis; crece rápido y tolera la poda y la contaminación.",
+      "El arce tiene hojas palmeadas pero corteza lisa y frutos alados; aquí cuelgan bolas de aquenios.",
+      "Su madera se usa poco; su sombra y su corteza moteada lo hacen árbol de alineación."
+    ]
+  },
+  {
+    "id": "acer-monspessulanum",
+    "tipo": "planta",
+    "imagenes": [
+      "img/acer-monspessulanum-1.webp",
+      "img/acer-monspessulanum-2.webp"
+    ],
+    "nombre": "Acer monspessulanum",
+    "alternativas": [
+      "Arce de Montpellier",
+      "Arce menor"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Sapindaceae",
+    "cientifico": "Acer monspessulanum",
+    "pistas": [
+      "Arbolillo de cota caliza con hojas pequeñas de tres lóbulos y frutos alados en doble sámara.",
+      "En otoño sus hojas se vuelven amarillas y rojas; su madera dura se aprecia en tornería."
+    ],
+    "info": [
+      "Sapindáceas (Sapindaceae), arbolillo de hoja caduca.",
+      "Hojas pequeñas, trilobuladas y coriáceas; flores verdosas en corimbos; frutos alados en doble sámara.",
+      "Bosques y matorrales calizos del Mediterráneo; en la Península en montañas del este, centro y sur.",
+      "Florece a la vez que brota, en primavera; en otoño toma colores amarillos y rojos.",
+      "Otros arces tienen hojas mayores y menos duras; aquí son pequeñas, trilobuladas y coriáceas.",
+      "Su madera se aprecia para tornería; resiste bien la sequía y los suelos pedregosos."
+    ]
+  },
+  {
+    "id": "salix-alba",
+    "tipo": "planta",
+    "imagenes": [
+      "img/salix-alba-1.webp",
+      "img/salix-alba-2.webp",
+      "img/salix-alba-3.webp"
+    ],
+    "nombre": "Salix alba",
+    "alternativas": [
+      "Sauce blanco",
+      "Sarga"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Salicaceae",
+    "cientifico": "Salix alba",
+    "pistas": [
+      "Árbol de ribera con hojas largas y plateadas por debajo y amentos erguidos en primavera.",
+      "Sus ramas flexibles sirven para cestas; de su corteza salió el compuesto que inspiró la aspirina."
+    ],
+    "info": [
+      "Salicáceas (Salicaceae), árbol de ribera de copa amplia.",
+      "Hojas lanceoladas, alargadas y plateadas por el envés; amentos erectos; semillas con pelos.",
+      "Orillas de ríos y suelos húmedos de Europa y Asia; frecuente en la Península.",
+      "Dioico y de crecimiento rápido; florece en primavera y se multiplica bien por estaquilla.",
+      "Otros sauces tienen hojas más anchas o ramillas colgantes; aquí el envés es plateado.",
+      "Sus ramas flexibles se usan en cestería; de su corteza se obtuvo la salicina, origen de la aspirina."
+    ]
+  },
+  {
+    "id": "prunus-dulcis",
+    "tipo": "planta",
+    "imagenes": [
+      "img/prunus-dulcis-1.webp",
+      "img/prunus-dulcis-2.webp",
+      "img/prunus-dulcis-3.webp"
+    ],
+    "nombre": "Prunus dulcis",
+    "alternativas": [
+      "Almendro",
+      "Prunus amygdalus"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Rosaceae",
+    "cientifico": "Prunus dulcis",
+    "pistas": [
+      "Árbol que florece en invierno, antes de sacar hojas, con flores blancas o rosadas.",
+      "Su fruto es una drupa con hueso: la semilla tierna se come como fruto seco."
+    ],
+    "info": [
+      "Rosáceas (Rosaceae), árbol caducifolio cultivado.",
+      "Hojas lanceoladas y aserradas; flores blancas o rosadas antes que las hojas; fruto en drupa con hueso.",
+      "Cultivado en el Mediterráneo; en España sobre todo en el este, sur y Baleares.",
+      "Florece muy pronto, a finales de invierno; la semilla del fruto es el fruto seco comestible.",
+      "El melocotonero tiene flores rosadas y fruto carnoso; aquí el fruto es una cáscara con semilla.",
+      "España es uno de los mayores productores mundiales; la floración temprana sufre las heladas."
+    ]
+  },
+  {
+    "id": "tamarix-gallica",
+    "tipo": "planta",
+    "imagenes": [
+      "img/tamarix-gallica-1.webp",
+      "img/tamarix-gallica-2.webp",
+      "img/tamarix-gallica-3.webp"
+    ],
+    "nombre": "Tamarix gallica",
+    "alternativas": [
+      "Taray",
+      "Taraje"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Angiospermas",
+    "orden": "Tamaricaceae",
+    "cientifico": "Tamarix gallica",
+    "pistas": [
+      "Arbusto de ramillas finas, hojas como escamas y espigas de flores rosadas.",
+      "Crece en ramblas y suelos salinos; resiste la sequía y fija el suelo."
+    ],
+    "info": [
+      "Tamaricáceas (Tamaricaceae), arbusto o arbolillo de ramillas finas.",
+      "Hojas escuamiformes pegadas al tallo; flores rosadas en espigas; cápsulas pequeñas.",
+      "Ramblas, orillas y suelos salinos del Mediterráneo occidental; en el sur y este peninsular.",
+      "Resiste la sequía y la salinidad; florece en primavera y verano y se multiplica por estaquilla.",
+      "Otros tarajes se distinguen por el número de pétalos y el porte; sus flores son muy parecidas.",
+      "Fija suelos y sirve de cortavientos; se usa en jardinería y para estabilizar ramblas y dunas."
+    ]
+  },
+  {
+    "id": "juniperus-sabina",
+    "tipo": "planta",
+    "imagenes": [
+      "img/juniperus-sabina-1.webp",
+      "img/juniperus-sabina-2.webp",
+      "img/juniperus-sabina-3.webp"
+    ],
+    "nombre": "Juniperus sabina",
+    "alternativas": [
+      "Sabina rastrera"
+    ],
+    "prioridad": "C",
+    "reino": "Plantae",
+    "grupo": "Gimnospermas",
+    "orden": "Cupressaceae",
+    "cientifico": "Juniperus sabina",
+    "pistas": [
+      "Matilla de cota alta con hojas escamosas de olor fuerte y gálbulos azulados.",
+      "Sus ramas se arrastran por el suelo y enraízan; es tóxica si se come."
+    ],
+    "info": [
+      "Cupresáceas (Cupressaceae), arbusto rastrero de montaña.",
+      "Hojas escuamiformes muy pegadas, de olor fuerte; gálbulos pequeños, azulados y harinosos.",
+      "Pirineos, Cordillera Cantábrica, Sistema Ibérico y sierras béticas, en suelos pedregosos.",
+      "Dioico y de crecimiento lento; extiende ramas por el suelo y enraíza donde tocan.",
+      "La sabina albar es un árbol con hojas escamosas y gálbulos mayores; aquí la planta queda pegada al suelo.",
+      "Sus ramas se han usado como medicinal y para ahumar; es tóxica si se ingiere."
+    ]
+  }
+]

@@ -780,3 +780,11 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - Ninguna foto nueva ha quedado en `img/dudosas/`: las descartadas eran claramente malas (rótulos, reglas, puntadores, viñetas).
 
 - **Lote 19 (geología, espacio y fósiles, t_fd45a073)**: entra `nebulosa-roseta` (dos fotos de NOIRLab/NSF/AURA, CC BY 4.0) y sale de pendientes. **Siguen pendientes** `klippe` (Estructuras; no hay foto limpia de un klippe tectónico en Commons) y `makemake` (Espacio; solo tomas del objeto como un punto). Las filas B/C libres del resto de los grupos eran sinónimos ya publicados, erratas o microfósiles sin foto limpia; el detalle va en `claude/visu-total-muestras-1801-1900.md`.
+
+## Lote 20 · Plantas, hongos y líquenes (t_4168ee57, deepseek) — 2026-12-11
+
+- `lotes/pendientes-foto/Plantas.json` y `Hongos.json` estaban **vacíos** y siguen vacíos: no había fichas que recuperar.
+- Las filas B y C libres de la lista están agotadas para estos grupos: son erratas o sinónimos ya publicados (`drosera-rotudifolia`, `gramínea:-bromus`, `phyllitis-scolopendrium.`, `vaccinum-mytilus`, `callophyllis-laciniata`, `corema-álbum`, `scenedesmus-sp.`, `atrishum-undulatum`, `aspergillus-sp`, `penicillium-sp`, `oidium-quercinum`, `emandinea-punctata`, `caloplaca`, `garantiana-sp.`, `ramalina-delicata`), algas alimentarias sin especie comprobable (`arame`, `hijiki`, `kombu`, `nori`, `wakame`, `dulse-palmata`), microalgas sin foto limpia (`mougeotia-sp`, `lingulodinium-polyedra`, `oscillatoria-limosa`) o filas sin nombre de especie (`plantas-complementaria-1…89`). `jacinto-de` es cuarzo, no una planta.
+- `isoetes-setacea` (C) sigue sin fotos utilizables, como ya se documentó en el lote 14.
+- `Tuber melanosporum` se probó como hongo del lote y se descarta: solo hay fotos de mercado (carteles, platos, cestas y manos).
+- Se entregan 14 plantas y 4 hongos/líquenes de prioridad C como especies ibéricas habituales de visu que faltaban en `deck.js` (detalle en `claude/visu-total-muestras-1901-2000.md`). Ninguna foto pasó a `img/dudosas/`.

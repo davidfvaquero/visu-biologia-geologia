@@ -3414,6 +3414,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Disth%C3%A8ne1_(%3Dcyanite)_(Br%C3%A9sil).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Disth%C3%A8ne1_(%3Dcyanite)_(Br%C3%A9sil).jpg"
   },
+  "cicada-orni-1": {
+    "autor": "pavel_kacl",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/97378519",
+    "url": "https://www.inaturalist.org/observations/97378519"
+  },
+  "cicada-orni-2": {
+    "autor": "simun_a",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/392346889",
+    "url": "https://www.inaturalist.org/observations/392346889"
+  },
+  "cicada-orni-3": {
+    "autor": "johannesclaudius",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/88935981",
+    "url": "https://www.inaturalist.org/observations/88935981"
+  },
   "cicindela-campestris-1": {
     "autor": "exonie",
     "licencia": "cc-by",
@@ -6472,6 +6490,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Foram-globigerina_hg.jpg"
   },
+  "forficula-auricularia-1": {
+    "autor": "emilylowe",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/307843554",
+    "url": "https://www.inaturalist.org/observations/307843554"
+  },
+  "forficula-auricularia-2": {
+    "autor": "ivan_humljani",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/21550298",
+    "url": "https://www.inaturalist.org/observations/21550298"
+  },
+  "forficula-auricularia-3": {
+    "autor": "argonauta",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/342166526",
+    "url": "https://www.inaturalist.org/observations/342166526"
+  },
   "formacion-hierro-bandeado-1": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
@@ -7861,6 +7897,12 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Hydnum_repandum_semmelstoppelpilz.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hydnum_repandum_semmelstoppelpilz.jpg"
   },
+  "hydroporus-memnonius-1": {
+    "autor": "kimps",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/310721836",
+    "url": "https://www.inaturalist.org/observations/310721836"
+  },
   "hydroporus-palustris-1": {
     "autor": "f_biguzzi",
     "licencia": "CC0",
@@ -7926,6 +7968,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Hypholoma_fasciculare_in_Haute-Savoie_(8).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Hypholoma_fasciculare_in_Haute-Savoie_(8).jpg"
+  },
+  "hyphydrus-ovatus-1": {
+    "autor": "hanjohan",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/213561069",
+    "url": "https://www.inaturalist.org/observations/213561069"
+  },
+  "hyphydrus-ovatus-2": {
+    "autor": "dmitry_trutsko",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/349374212",
+    "url": "https://www.inaturalist.org/observations/349374212"
   },
   "hypogymnia-physodes-1": {
     "autor": "Norbert Nagel",
@@ -9638,6 +9692,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/observations/223706567",
     "url": "https://www.inaturalist.org/observations/223706567"
+  },
+  "melolontha-melolontha-1": {
+    "autor": "codrin_bucur",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/120816107",
+    "url": "https://www.inaturalist.org/observations/120816107"
+  },
+  "melolontha-melolontha-2": {
+    "autor": "alexis_orion",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/114331823",
+    "url": "https://www.inaturalist.org/observations/114331823"
+  },
+  "melolontha-melolontha-3": {
+    "autor": "frank103",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/45472772",
+    "url": "https://www.inaturalist.org/observations/45472772"
   },
   "mentha-pulegium-1": {
     "autor": "hortonf",
@@ -14876,6 +14948,18 @@
     "licencia": "CC0",
     "enlace": "https://www.inaturalist.org/photos/579270357",
     "url": "https://www.inaturalist.org/photos/579270357"
+  },
+  "tapinoma-erraticum-1": {
+    "autor": "clurarit",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/242538870",
+    "url": "https://www.inaturalist.org/observations/242538870"
+  },
+  "tapinoma-erraticum-2": {
+    "autor": "theworldofpaolo",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/273932511",
+    "url": "https://www.inaturalist.org/observations/273932511"
   },
   "taraxacum-officinale-1": {
     "autor": "Dietmar Rabich",
