@@ -80,7 +80,7 @@
     "categoria": "Histología",
     "imagenes": ["img/timo-1.webp", "img/timo-2.webp"],
     "nombre": "Timo",
-    "alternativas": ["Lobulillo tímica", "Corpúsculo de Hassall", "Glándula tímica"],
+    "alternativas": ["Lobulillo tímico", "Corpúsculo de Hassall", "Glándula tímica"],
     "prioridad": "C",
     "comunidades": [],
     "reino": "Animalia",
