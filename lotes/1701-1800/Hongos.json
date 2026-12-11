@@ -16,7 +16,7 @@
     "comunidades": [],
     "reino": "Fungi",
     "grupo": "Basidiomicetos",
-    "orden": "Suillaceae",
+    "orden": "Boletales",
     "cientifico": "Suillus luteus",
     "pistas": [
       "Sombrero pegajoso y parduzco, con poros amarillos debajo y un anillo en el pie.",
@@ -49,7 +49,7 @@
     "comunidades": [],
     "reino": "Fungi",
     "grupo": "Basidiomicetos",
-    "orden": "Tricholomataceae",
+    "orden": "Agaricales",
     "cientifico": "Tricholoma terreum",
     "pistas": [
       "Sombrero gris ceniza y escamoso, láminas claras y pie blanco sin anillo.",
@@ -81,7 +81,7 @@
     "comunidades": [],
     "reino": "Fungi",
     "grupo": "Basidiomicetos",
-    "orden": "Marasmiaceae",
+    "orden": "Agaricales",
     "cientifico": "Marasmius oreades",
     "pistas": [
       "Setitas de sombrero pardo claro con un bultito central y pie duro y flexible, en anillos sobre el césped.",
@@ -112,7 +112,7 @@
     "comunidades": [],
     "reino": "Fungi",
     "grupo": "Ascomicetes",
-    "orden": "Cladoniaceae",
+    "orden": "Lecanorales",
     "cientifico": "Cladonia pyxidata",
     "pistas": [
       "Costra verde grisácea con forma de copas o embuditos sobre el suelo y la madera muerta.",
