@@ -788,3 +788,16 @@ equivalentes del grupo que faltaban en el deck: *Agaricus campestris*, *Parmelia
 - `isoetes-setacea` (C) sigue sin fotos utilizables, como ya se documentó en el lote 14.
 - `Tuber melanosporum` se probó como hongo del lote y se descarta: solo hay fotos de mercado (carteles, platos, cestas y manos).
 - Se entregan 14 plantas y 4 hongos/líquenes de prioridad C como especies ibéricas habituales de visu que faltaban en `deck.js` (detalle en `claude/visu-total-muestras-1901-2000.md`). Ninguna foto pasó a `img/dudosas/`.
+
+## Lote 20 · Vertebrados (t_f0e472b9, deepseek) — 2026-12-11
+
+- **Siguen pendientes, sin foto limpia y segura**: `sprattus-sprattus`, `lepidorhombus-boscii`,
+  `argentina-silus` y `pollachius-virens` (Peces), `apus-niansae` (Aves) y `sorex-coronatus`
+  (Mamíferos). No se añaden entradas nuevas.
+- `pollachius-virens`: nuevo intento con las 51 fotos con licencia de iNaturalist (antes solo había
+  tres observaciones). Todas son ejemplares muertos sobre cubierta o grava, peces en mano con regla,
+  en cajón o un banco azul donde no se distingue el animal. Sigue pendiente.
+- `apus-niansae`: siguen 0 observaciones con licencia válida en iNaturalist; en Commons, la única foto
+  es un punto en el cielo. `sprattus-sprattus`, `lepidorhombus-boscii`, `argentina-silus` y
+  `sorex-coronatus`: menos de diez fotos con licencia y todas de ejemplar capturado o muerto.
+- No hay pendientes nuevos: el resto de muestras del lote son especies nuevas que sí tenían foto limpia.
