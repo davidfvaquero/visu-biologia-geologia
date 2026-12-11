@@ -1,0 +1,188 @@
+[
+  {
+    "id": "thalassoma-pavo",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/thalassoma-pavo-1.webp",
+      "img/thalassoma-pavo-2.webp"
+    ],
+    "nombre": "Thalassoma pavo",
+    "alternativas": [
+      "Doncella",
+      "Doncella verde"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Labridae",
+    "cientifico": "Thalassoma pavo",
+    "pistas": [
+      "Pez esbelto y colorido de fondos rocosos; el macho luce franjas rojizas y líneas azules en la cabeza.",
+      "Nada entre algas del litoral cálido y puede cambiar de sexo a lo largo de su vida."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los lábridos (Labridae), los tordos.",
+      "Cuerpo alargado y comprimido, hocico puntiagudo; el macho es verde con bandas rojizas y líneas azules en la cabeza, la hembra más parda.",
+      "Fondos rocosos con algas del Mediterráneo y del Atlántico oriental cálido, entre 1 y 50 m.",
+      "Activo de día; come pequeños invertebrados, gusanos y moluscos, en solitario o en grupitos.",
+      "Los tordos del género Symphodus son más rechonchos y pardos; esta doncella es más estilizada y vistosa.",
+      "Es hermafrodita: muchas nacen hembra y algunas se transforman en macho; es común en el litoral mediterráneo."
+    ]
+  },
+  {
+    "id": "oblada-melanura",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/oblada-melanura-1.webp",
+      "img/oblada-melanura-2.webp"
+    ],
+    "nombre": "Oblada melanura",
+    "alternativas": [
+      "Oblada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sparidae",
+    "cientifico": "Oblada melanura",
+    "pistas": [
+      "Pez plateado y ovalado que va en bancos, con una mancha negra de borde claro justo antes de la cola.",
+      "Abunda en costas mediterráneas y se pesca con caña desde muelles y escolleras."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los espáridos (Sparidae), como el sargo y la dorada.",
+      "Cuerpo ovalado y plateado, con una mancha negra rodeada de blanco en el pedúnculo de la cola.",
+      "Aguas costeras del Mediterráneo y del Atlántico oriental, sobre fondos rocosos y praderas, hasta unos 30 m.",
+      "Forma bancos; come pequeños invertebrados y algas; desova en primavera y verano.",
+      "La boga tiene el cuerpo más alargado y varias líneas amarillas; esta es más ovalada y lleva una sola mancha oscura en la cola.",
+      "La mancha de la cola ayuda a que el banco se mantenga unido; es muy buscada por pescadores y buceadores."
+    ]
+  },
+  {
+    "id": "symphodus-tinca",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/symphodus-tinca-1.webp",
+      "img/symphodus-tinca-2.webp"
+    ],
+    "nombre": "Symphodus tinca",
+    "alternativas": [
+      "Tordo",
+      "Tordo común",
+      "Tordo verde"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Labridae",
+    "cientifico": "Symphodus tinca",
+    "pistas": [
+      "Pez rechoncho de labios carnosos y tonos verdosos con líneas azules, frecuente entre rocas y praderas.",
+      "El macho construye un nido de algas y vigila la puesta; otros peces intentan colarse a desovar."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los lábridos (Labridae).",
+      "Cuerpo ovalado y de labios gruesos; los machos grandes son verdosos con líneas azules y rojizas, las hembras pardas.",
+      "Fondos rocosos y praderas marinas del Mediterráneo y del Atlántico oriental, hasta unos 50 m.",
+      "Come moluscos, crustáceos y erizos pequeños; el macho prepara un nido de algas y cuida los huevos.",
+      "La doncella (Thalassoma pavo) es más esbelta y vistosa; este tordo es más redondeado y de cabeza grande.",
+      "Cambia de color y de sexo con la edad; los machos que cuidan el nido lo defienden con empujones."
+    ]
+  },
+  {
+    "id": "epinephelus-marginatus",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/epinephelus-marginatus-1.webp",
+      "img/epinephelus-marginatus-2.webp"
+    ],
+    "nombre": "Epinephelus marginatus",
+    "alternativas": [
+      "Mero",
+      "Mero común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Serranidae",
+    "cientifico": "Epinephelus marginatus",
+    "pistas": [
+      "Gran depredador pardo oscuro de cuevas y roquedos, con manchas y bandas más claras.",
+      "Acecha inmóvil y abre la boca para aspirar a sus presas; crece muy despacio."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los serránidos (Serranidae).",
+      "Cuerpo robusto y oscuro con manchas y bandas claras; cabeza grande, boca amplia y aleta redondeada.",
+      "Fondos rocosos y cuevas del Mediterráneo y del Atlántico oriental, entre 5 y 50 m.",
+      "Depredador de emboscada: come peces, pulpos y crustáceos; crece despacio y vive muchos años.",
+      "Los serranos del género Serranus son pequeños y con bandas; el mero es mucho mayor y de color pardo muy oscuro.",
+      "Puede pasar del metro y los 40 kg; su crecimiento lento lo hace vulnerable a la sobrepesca."
+    ]
+  },
+  {
+    "id": "sparisoma-cretense",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/sparisoma-cretense-1.webp",
+      "img/sparisoma-cretense-2.webp"
+    ],
+    "nombre": "Sparisoma cretense",
+    "alternativas": [
+      "Vieja",
+      "Vieja colorada"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Scaridae",
+    "cientifico": "Sparisoma cretense",
+    "pistas": [
+      "Pez de colores vivos con el hocico en forma de pico, que raspa algas de las rocas.",
+      "La hembra es roja con una mancha gris y una franja amarilla; el macho es gris. Vive en costas cálidas."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los escáridos (Scaridae), los peces loro.",
+      "Hocico con dientes soldados en forma de pico; la hembra es roja con una gran mancha gris y banda amarilla, el macho gris con tonos rojizos.",
+      "Fondos rocosos someros del Mediterráneo y del Atlántico oriental (Canarias, Madeira, Azores), hasta unos 50 m.",
+      "Herbívora: raspa algas de las rocas; vive en parejas o en grupos y desova en verano.",
+      "Los tordos y doncellas tienen dientes normales; esta lleva un pico y colores muy distintos entre macho y hembra.",
+      "Es uno de los pocos peces que raspa la roca para comer algas; en Canarias es apreciada en la cocina."
+    ]
+  },
+  {
+    "id": "sciaena-umbra",
+    "tipo": "animal",
+    "categoria": "Peces",
+    "imagenes": [
+      "img/sciaena-umbra-1.webp",
+      "img/sciaena-umbra-2.webp"
+    ],
+    "nombre": "Sciaena umbra",
+    "alternativas": [
+      "Corvina",
+      "Corvina negra"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Actinopterygii",
+    "orden": "Sciaenidae",
+    "cientifico": "Sciaena umbra",
+    "pistas": [
+      "Pez pardo oscuro de las cuevas, con aletas amarillas y reflejos plateados.",
+      "De noche sale a cazar crustáceos y emite sonidos con la vejiga natatoria."
+    ],
+    "info": [
+      "Pez perciforme de la familia de los esciénidos (Sciaenidae).",
+      "Cuerpo alargado y comprimido, pardo oscuro con reflejos plateados y aletas amarillentas.",
+      "Fondos rocosos y cuevas del Mediterráneo y del Atlántico oriental, entre 5 y 40 m.",
+      "De hábitos nocturnos; come crustáceos y peces pequeños; produce sonidos con la vejiga natatoria.",
+      "El mero y los serranos no tienen las aletas amarillas; esta corvina es más esbelta y de color pardo con brillo.",
+      "Es muy sensible a la pesca y al buceo; en primavera los machos croan para atraer hembras."
+    ]
+  }
+]

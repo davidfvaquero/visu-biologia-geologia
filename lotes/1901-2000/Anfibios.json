@@ -1,0 +1,64 @@
+[
+  {
+    "id": "triturus-pygmaeus",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/triturus-pygmaeus-1.webp",
+      "img/triturus-pygmaeus-2.webp"
+    ],
+    "nombre": "Triturus pygmaeus",
+    "alternativas": [
+      "Tritón pigmeo",
+      "Tritón jaspeado meridional"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Salamandridae",
+    "cientifico": "Triturus pygmaeus",
+    "pistas": [
+      "Anfibio pequeño de tonos pardos y verdosos que en celo luce cresta y flancos plateados.",
+      "Cría en invierno en charcas y acequias del suroeste peninsular y pone los huevos de uno en uno."
+    ],
+    "info": [
+      "Anfibio urodelo de la familia Salamandridae, la de las salamandras y tritones.",
+      "Pequeño, pardo verdoso con manchas oscuras; en celo el macho luce cresta y una banda azul plateada en los flancos.",
+      "Charcas, acequias y balsas de agua quieta del suroeste de la Península (Portugal, Extremadura y Andalucía occidental).",
+      "Se reproduce en invierno y primavera; la hembra pone los huevos uno a uno, doblados en hojas de plantas acuáticas.",
+      "El tritón jaspeado es mayor y verde con manchas negras; este es más pequeño y de tonos pardos.",
+      "Se separó del tritón jaspeado como especie propia; es endémico del suroeste ibérico."
+    ]
+  },
+  {
+    "id": "alytes-cisternasii",
+    "tipo": "animal",
+    "categoria": "Anfibios",
+    "imagenes": [
+      "img/alytes-cisternasii-1.webp",
+      "img/alytes-cisternasii-2.webp"
+    ],
+    "nombre": "Alytes cisternasii",
+    "alternativas": [
+      "Sapo partero ibérico",
+      "Sapo partero meridional"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Amphibia",
+    "orden": "Alytidae",
+    "cientifico": "Alytes cisternasii",
+    "pistas": [
+      "Anfibio rechoncho de ojos saltones que cría en charcas temporales y cuya voz suena a un 'po' repetido.",
+      "El padre carga la puesta enrollada en las patas hasta que llueve lo bastante para soltarla."
+    ],
+    "info": [
+      "Anfibio anuro de la familia Alytidae, los sapos parteros.",
+      "Pequeño y rechoncho, pardo o rojizo con verrugas, ojos grandes de pupila vertical y glándulas parótidas poco marcadas.",
+      "Dehesas, encinares y matorrales del oeste y suroeste ibérico; cría en arroyos temporales y charcas.",
+      "El macho lleva los huevos enrollados en las patas traseras hasta que eclosionan en el agua.",
+      "El sapo partero común tiene las glándulas parótidas más marcadas y vive más al norte; este es menor y más pardo.",
+      "Su canto, un 'po' corto y repetido, delata su presencia en las noches húmedas."
+    ]
+  }
+]

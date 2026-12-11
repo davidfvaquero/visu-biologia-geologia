@@ -263,6 +263,24 @@
     "enlace": "https://www.inaturalist.org/photos/334454280",
     "url": "https://www.inaturalist.org/photos/334454280"
   },
+  "aeshna-cyanea-1": {
+    "autor": "oisin_dd",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/180966201",
+    "url": "https://www.inaturalist.org/observations/180966201"
+  },
+  "aeshna-cyanea-2": {
+    "autor": "demianhiss",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/56310927",
+    "url": "https://www.inaturalist.org/observations/56310927"
+  },
+  "aeshna-cyanea-3": {
+    "autor": "genghisattenborough",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/75473371",
+    "url": "https://www.inaturalist.org/observations/75473371"
+  },
   "agaricus-arvensis-1": {
     "autor": "Missvain",
     "licencia": "CC0",
@@ -2567,6 +2585,24 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Camponotus_sideview.jpg"
   },
+  "cancer-pagurus-1": {
+    "autor": "biocelt",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/213414455",
+    "url": "https://www.inaturalist.org/observations/213414455"
+  },
+  "cancer-pagurus-2": {
+    "autor": "kkkristensen",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/48468094",
+    "url": "https://www.inaturalist.org/observations/48468094"
+  },
+  "cancer-pagurus-3": {
+    "autor": "swimjamie",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/203723100",
+    "url": "https://www.inaturalist.org/observations/203723100"
+  },
   "canis-lupus": {
     "autor": "Bernard Landgraf",
     "licencia": "CC BY-SA 3.0",
@@ -4765,6 +4801,18 @@
     "licencia": "CC BY 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File%3AAntlers_with_autumn_fire_-_Flickr_-_sagesolar.jpg",
     "url": "https://commons.wikimedia.org/wiki/File%3AAntlers_with_autumn_fire_-_Flickr_-_sagesolar.jpg"
+  },
+  "daphnia-pulex-1": {
+    "autor": "tomegatherion",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/299670459",
+    "url": "https://www.inaturalist.org/observations/299670459"
+  },
+  "daphnia-pulex-2": {
+    "autor": "ch_berg",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/275005147",
+    "url": "https://www.inaturalist.org/observations/275005147"
   },
   "dasypogon-diadema-1": {
     "autor": "Andreas Eichler",
@@ -10151,6 +10199,24 @@
     "enlace": "https://www.inaturalist.org/photos/111984065",
     "url": "https://www.inaturalist.org/photos/111984065"
   },
+  "musca-domestica-1": {
+    "autor": "kenkneidel",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/18888126",
+    "url": "https://www.inaturalist.org/observations/18888126"
+  },
+  "musca-domestica-2": {
+    "autor": "edanko",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/19467128",
+    "url": "https://www.inaturalist.org/observations/19467128"
+  },
+  "musca-domestica-3": {
+    "autor": "gianni_del_bufalo",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/395961826",
+    "url": "https://www.inaturalist.org/observations/395961826"
+  },
   "musculo-cardiaco-1": {
     "autor": "Alexander G. Cheroske",
     "licencia": "CC BY-SA 4.0",
@@ -14109,11 +14175,47 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Sedum_album_183138951.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Sedum_album_183138951.jpg"
   },
+  "segestria-florentina-1": {
+    "autor": "theworldofpaolo",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/70888880",
+    "url": "https://www.inaturalist.org/observations/70888880"
+  },
+  "segestria-florentina-2": {
+    "autor": "tutormax",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/52171451",
+    "url": "https://www.inaturalist.org/observations/52171451"
+  },
+  "segestria-florentina-3": {
+    "autor": "lynluc",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/284083111",
+    "url": "https://www.inaturalist.org/observations/284083111"
+  },
   "selaginella-denticulata-2": {
     "autor": "Tigerente",
     "licencia": "CC BY-SA 3.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Selaginella_denticulata_La_Palma01.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Selaginella_denticulata_La_Palma01.jpg"
+  },
+  "semibalanus-balanoides-1": {
+    "autor": "donalddavesne",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/222787343",
+    "url": "https://www.inaturalist.org/observations/222787343"
+  },
+  "semibalanus-balanoides-2": {
+    "autor": "mmulqueen",
+    "licencia": "CC0",
+    "enlace": "https://www.inaturalist.org/observations/7211228",
+    "url": "https://www.inaturalist.org/observations/7211228"
+  },
+  "semibalanus-balanoides-3": {
+    "autor": "maureen_c-m",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/13749772",
+    "url": "https://www.inaturalist.org/observations/13749772"
   },
   "sempervivum-arachnoideum-1": {
     "autor": "Neilhunt",
@@ -16029,6 +16131,24 @@
     "enlace": "https://www.inaturalist.org/photos/40447908",
     "url": "https://www.inaturalist.org/photos/40447908"
   },
+  "vespula-vulgaris-1": {
+    "autor": "cf125",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/132842991",
+    "url": "https://www.inaturalist.org/observations/132842991"
+  },
+  "vespula-vulgaris-2": {
+    "autor": "rkl",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/338880569",
+    "url": "https://www.inaturalist.org/observations/338880569"
+  },
+  "vespula-vulgaris-3": {
+    "autor": "scottshanks",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/251567057",
+    "url": "https://www.inaturalist.org/observations/251567057"
+  },
   "viburnum-tinus-1": {
     "autor": "zebedeugalinha",
     "licencia": "CC BY",
@@ -16328,6 +16448,24 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/2215238",
     "url": "https://www.inaturalist.org/photos/2215238"
+  },
+  "xylocopa-violacea-1": {
+    "autor": "cli",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/243310272",
+    "url": "https://www.inaturalist.org/observations/243310272"
+  },
+  "xylocopa-violacea-2": {
+    "autor": "gillessanmartin",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/observations/227880034",
+    "url": "https://www.inaturalist.org/observations/227880034"
+  },
+  "xylocopa-violacea-3": {
+    "autor": "stevem4560",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/observations/202290024",
+    "url": "https://www.inaturalist.org/observations/202290024"
   },
   "yersinia-enterocolitica-1": {
     "autor": "CDC",

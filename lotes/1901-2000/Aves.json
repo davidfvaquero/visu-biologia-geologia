@@ -1,0 +1,311 @@
+[
+  {
+    "id": "tachybaptus-ruficollis",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/tachybaptus-ruficollis-1.webp",
+      "img/tachybaptus-ruficollis-2.webp"
+    ],
+    "nombre": "Tachybaptus ruficollis",
+    "alternativas": [
+      "Zampullín común",
+      "Zampullín chico"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Podicipedidae",
+    "cientifico": "Tachybaptus ruficollis",
+    "pistas": [
+      "Ave acuática pequeña y redondeada que bucea y nada con el cuerpo muy hundido.",
+      "En primavera luce cuello castaño y una mancha amarilla en la base del pico; su voz parece un relincho."
+    ],
+    "info": [
+      "Ave podicipediforme de la familia Podicipedidae.",
+      "Pequeña y redondeada, parda oscura con cuello castaño y mancha amarilla en la base del pico.",
+      "Charcas, lagunas y ríos lentos con vegetación de Europa, África y Asia; en Iberia en cualquier humedal.",
+      "Bucea para pescar insectos y pececillos; construye un nido flotante de vegetación.",
+      "El somormujo lavanco es mucho mayor y con penachos; el zampullín es pequeño y sin adornos.",
+      "En invierno pierde el castaño y se vuelve pálido; su trino suena a un caballo relinchando."
+    ]
+  },
+  {
+    "id": "podiceps-cristatus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/podiceps-cristatus-1.webp",
+      "img/podiceps-cristatus-2.webp"
+    ],
+    "nombre": "Podiceps cristatus",
+    "alternativas": [
+      "Somormujo lavanco",
+      "Somormujo"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Podicipedidae",
+    "cientifico": "Podiceps cristatus",
+    "pistas": [
+      "Ave buceadora grande de cuello blanco y largo, con gorro oscuro y penachos rojizos en celo.",
+      "Lleva a sus crías sobre el lomo y construye un nido flotante entre juncos."
+    ],
+    "info": [
+      "Ave podicipediforme de la familia Podicipedidae.",
+      "Grande y esbelta, con cuello blanco y largo, gorro negro y penachos rojizos en la cabeza en primavera.",
+      "Lagos, embalses y lagunas de Eurasia, África y Australia; en Iberia cría en humedales grandes.",
+      "Pesca buceando; hace un nido flotante y transporta a los pollos sobre el dorso.",
+      "El zampullín común es mucho menor y sin penachos; este tiene el cuello blanco y muy largo.",
+      "Su cortejo incluye un baile de cabeza a cabeza famoso; en invierno pierde los penachos."
+    ]
+  },
+  {
+    "id": "phalacrocorax-carbo",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/phalacrocorax-carbo-1.webp",
+      "img/phalacrocorax-carbo-2.webp"
+    ],
+    "nombre": "Phalacrocorax carbo",
+    "alternativas": [
+      "Cormorán grande",
+      "Cormorán"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Phalacrocoracidae",
+    "cientifico": "Phalacrocorax carbo",
+    "pistas": [
+      "Ave negra y corpulenta que nada con el cuerpo hundido y seca las alas al sol con ellas abiertas.",
+      "Pico largo con gancho y mancha blanca en la garganta; pesca buceando en ríos y costas."
+    ],
+    "info": [
+      "Ave suliforme de la familia Phalacrocoracidae.",
+      "Negra y robusta, con pico largo ganchudo, cuello flexible y manchas blancas en la garganta y el muslo.",
+      "Costas, ríos, embalses y lagunas de casi todo el mundo; en Iberia en costas y grandes ríos.",
+      "Pesca buceando y luego seca las alas al sol, con las plumas abiertas.",
+      "El cormorán moñudo es menor, marino y con penacho; este es mayor y también vive en agua dulce.",
+      "Sus plumas se mojan, y por eso bucea mejor, pero tiene que secarlas; a menudo pesca en grupo."
+    ]
+  },
+  {
+    "id": "nycticorax-nycticorax",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/nycticorax-nycticorax-1.webp",
+      "img/nycticorax-nycticorax-2.webp"
+    ],
+    "nombre": "Nycticorax nycticorax",
+    "alternativas": [
+      "Martinete común",
+      "Martinete"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Ardeidae",
+    "cientifico": "Nycticorax nycticorax",
+    "pistas": [
+      "Garza rechoncha de cuello corto que duerme de día en los árboles y caza al anochecer.",
+      "De adulto tiene gorro negro y ojos rojos; los jóvenes son pardos con motas claras."
+    ],
+    "info": [
+      "Ave pelecaniforme de la familia Ardeidae, las garzas.",
+      "Garza rechoncha y de cuello corto, con gorro y dorso negros, alas grises y ojos rojos.",
+      "Sotos, carrizales y orillas con árboles de Eurasia, África y América; en Iberia cría en humedales.",
+      "Caza al atardecer y de noche peces, anfibios e insectos; nidifica en colonias en los árboles.",
+      "Las garzas diurnas tienen el cuello largo y son esbeltas; el martinete es compacto y de ojos rojos.",
+      "Los jóvenes son pardos y moteados; de día duerme inmóvil entre las ramas."
+    ]
+  },
+  {
+    "id": "ardea-purpurea",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/ardea-purpurea-1.webp",
+      "img/ardea-purpurea-2.webp"
+    ],
+    "nombre": "Ardea purpurea",
+    "alternativas": [
+      "Garza imperial"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Ardeidae",
+    "cientifico": "Ardea purpurea",
+    "pistas": [
+      "Ave castaña y estilizada que acecha inmóvil entre juncos y carrizales.",
+      "Cuello muy largo y pico afilado; al sentirse vista se queda quieta y se confunde con la vegetación."
+    ],
+    "info": [
+      "Ave pelecaniforme de la familia Ardeidae.",
+      "Garza esbelta de cuello largo y tonos castaños y grises, con franjas oscuras y pico amarillento.",
+      "Carrizales y marismas de aguas someras del sur de Europa, África y Asia; en Iberia cría en humedales.",
+      "Pesca al acecho, inmóvil, peces, anfibios y reptiles; nidifica en carrizales y arbustos.",
+      "La garza real es gris con cuello blanco; la imperial es castaña y más estilizada.",
+      "Cuando se siente observada estira el cuello y se camufla entre los juncos."
+    ]
+  },
+  {
+    "id": "platalea-leucorodia",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/platalea-leucorodia-1.webp",
+      "img/platalea-leucorodia-2.webp"
+    ],
+    "nombre": "Platalea leucorodia",
+    "alternativas": [
+      "Espátula común",
+      "Espátula"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Threskiornithidae",
+    "cientifico": "Platalea leucorodia",
+    "pistas": [
+      "Ave blanca y alta cuyo pico termina en una pala plana que usa como colador en el agua.",
+      "Barre con el pico de un lado a otro en marismas y lagunas someras."
+    ],
+    "info": [
+      "Ave pelecaniforme de la familia Threskiornithidae.",
+      "Blanca y alta, con pico largo y plano que se ensancha en la punta; en celo luce un penacho.",
+      "Marismas, lagunas y estuarios de Europa, África y Asia; en Iberia cría en Doñana y otros humedales.",
+      "Barre el agua con el pico de lado a lado para capturar peces e invertebrados.",
+      "Las garcetas son blancas pero de pico puntiagudo; la espátula lo tiene plano y ancho en la punta.",
+      "Su pico funciona como un colador; vuela con el cuello estirado y en formación."
+    ]
+  },
+  {
+    "id": "grus-grus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/grus-grus-1.webp",
+      "img/grus-grus-2.webp"
+    ],
+    "nombre": "Grus grus",
+    "alternativas": [
+      "Grulla común",
+      "Grulla"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Gruidae",
+    "cientifico": "Grus grus",
+    "pistas": [
+      "Ave gris muy grande de patas largas que vuela en V y cruza el cielo trompeteando.",
+      "En invierno se concentra en dehesas y lagunas; duerme de pie en el agua."
+    ],
+    "info": [
+      "Ave gruiforme de la familia Gruidae.",
+      "Muy grande y gris, con cuello largo, patas negras, gorro rojo y plumas colgantes sobre la cola.",
+      "Humedales, campos y dehesas de Europa y Asia; en Iberia inverna en dehesas y lagunas.",
+      "Omnívora: come granos, brotes, insectos y pequeños vertebrados; migra en grandes bandadas.",
+      "Las garzas vuelan con el cuello recogido; la grulla lo lleva estirado y vuela en V.",
+      "Su trompeteo se oye a kilómetros; cada invierno miles cruzan España hacia el sur."
+    ]
+  },
+  {
+    "id": "recurvirostra-avosetta",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/recurvirostra-avosetta-1.webp",
+      "img/recurvirostra-avosetta-2.webp"
+    ],
+    "nombre": "Recurvirostra avosetta",
+    "alternativas": [
+      "Avoceta común",
+      "Avoceta"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Recurvirostridae",
+    "cientifico": "Recurvirostra avosetta",
+    "pistas": [
+      "Ave blanca y negra de patas largas cuyo pico se curva hacia arriba.",
+      "Avanza por aguas someras moviendo el pico de lado a lado; cría en colonias en salinas."
+    ],
+    "info": [
+      "Ave caradriforme de la familia Recurvirostridae.",
+      "Blanca y negra, con patas largas azuladas y pico fino curvado hacia arriba.",
+      "Salinas, lagunas y marismas someras de Europa, África y Asia; en Iberia cría en humedales salinos.",
+      "Barre el agua con el pico curvo para capturar invertebrados; nidifica en colonias en el suelo.",
+      "Las cigüeñuelas tienen el pico recto; la avoceta lo tiene curvado hacia arriba.",
+      "Sus pollos nacen con el pico recto y se les curva al crecer; nada bien."
+    ]
+  },
+  {
+    "id": "cuculus-canorus",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/cuculus-canorus-1.webp",
+      "img/cuculus-canorus-2.webp"
+    ],
+    "nombre": "Cuculus canorus",
+    "alternativas": [
+      "Cuco común",
+      "Cuco"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Cuculidae",
+    "cientifico": "Cuculus canorus",
+    "pistas": [
+      "Ave gris de cola larga y vuelo rápido cuyo canto de dos notas anuncia la primavera.",
+      "No construye nido: pone el huevo en el nido de otra ave y el pollo crece con los dueños."
+    ],
+    "info": [
+      "Ave cuculiforme de la familia Cuculidae.",
+      "Gris azulada por arriba y barrada por abajo, con cola larga y alas puntiagudas; la hembra puede ser parda.",
+      "Bosques, sotos y campiñas de Eurasia; en Iberia cría en casi toda la Península.",
+      "Parásito de nido: pone sus huevos en nidos de otras aves insectívoras.",
+      "El críalo tiene el pico oscuro y franja blanca en la cola; el cuco es más gris y de vientre barrado.",
+      "No cría a sus pollos; el joven cuco empuja fuera los huevos del nido que lo acoge."
+    ]
+  },
+  {
+    "id": "luscinia-megarhynchos",
+    "tipo": "animal",
+    "categoria": "Aves",
+    "imagenes": [
+      "img/luscinia-megarhynchos-1.webp",
+      "img/luscinia-megarhynchos-2.webp"
+    ],
+    "nombre": "Luscinia megarhynchos",
+    "alternativas": [
+      "Ruiseñor común",
+      "Ruiseñor"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Aves",
+    "orden": "Muscicapidae",
+    "cientifico": "Luscinia megarhynchos",
+    "pistas": [
+      "Pájaro pardo de aspecto discreto cuyo canto potente se oye de noche en primavera.",
+      "Vive escondido entre setos y sotos; se delata por su voz, no por su plumaje."
+    ],
+    "info": [
+      "Ave paseriforme de la familia Muscicapidae.",
+      "Pardo rojizo por arriba y crema por abajo, con cola rojiza y ojos grandes y oscuros.",
+      "Sotos, setos y bosques con matorral de Europa, Asia y norte de África; en Iberia cría en el norte y el oeste.",
+      "Insectívoro; canta al amanecer y de noche desde ramas ocultas.",
+      "El petirrojo tiene el pecho naranja; el ruiseñor es pardo y sin manchas llamativas.",
+      "Su canto es uno de los más variados y potentes; los machos aprenden de otros y compiten cantando."
+    ]
+  }
+]

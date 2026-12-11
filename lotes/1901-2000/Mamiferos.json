@@ -1,0 +1,94 @@
+[
+  {
+    "id": "delphinus-delphis",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/delphinus-delphis-1.webp",
+      "img/delphinus-delphis-2.webp"
+    ],
+    "nombre": "Delphinus delphis",
+    "alternativas": [
+      "Delfín común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Delphinidae",
+    "cientifico": "Delphinus delphis",
+    "pistas": [
+      "Cetáceo pequeño y esbelto de flancos bicolores que suele saltar y nadar en manada.",
+      "Hocico largo y aleta dorsal curvada; persigue a los barcos y emite silbidos."
+    ],
+    "info": [
+      "Mamífero cetáceo de la familia Delphinidae.",
+      "Esbelto, con dorso oscuro y flancos con un dibujo claro en forma de reloj de arena; hocico largo y aleta dorsal curvada.",
+      "Aguas templadas y cálidas del Atlántico, el Pacífico y el Mediterráneo; en España en costas y el golfo de Cádiz.",
+      "Vive en manadas; come peces y calamares; se comunica con silbidos y salta a menudo.",
+      "El delfín mular es más corpulento y de color uniforme; el común es menor y con flancos bicolores.",
+      "Se acerca a los barcos y salta en grupo; algunas poblaciones del Mediterráneo están en regresión."
+    ]
+  },
+  {
+    "id": "marmota-marmota",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/marmota-marmota-1.webp",
+      "img/marmota-marmota-2.webp"
+    ],
+    "nombre": "Marmota marmota",
+    "alternativas": [
+      "Marmota alpina",
+      "Marmota"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Sciuridae",
+    "cientifico": "Marmota marmota",
+    "pistas": [
+      "Roedor rechoncho de montaña que se pasa el invierno hibernando en su madriguera.",
+      "Se yergue sobre las patas traseras y silba para avisar de un peligro; vive en colonias en praderas de altura."
+    ],
+    "info": [
+      "Mamífero roedor de la familia Sciuridae, la de las ardillas.",
+      "Grande y rechoncho, pardo grisáceo, con cola peluda y orejas pequeñas y redondeadas.",
+      "Praderas de alta montaña de los Alpes y, desde su reintroducción, de los Pirineos.",
+      "Herbívora; vive en colonias con madrigueras y pasa el invierno en hibernación.",
+      "La ardilla es arborícola y de cola muy larga; la marmota es terrestre, más pesada y de orejas sin penachos.",
+      "Se reintrodujo en los Pirineos en el siglo XX; sus silbidos avisan de la presencia de depredadores."
+    ]
+  },
+  {
+    "id": "dama-dama",
+    "tipo": "animal",
+    "categoria": "Mamíferos",
+    "imagenes": [
+      "img/dama-dama-1.webp",
+      "img/dama-dama-2.webp"
+    ],
+    "nombre": "Dama dama",
+    "alternativas": [
+      "Gamo",
+      "Gamo común"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Mammalia",
+    "orden": "Cervidae",
+    "cientifico": "Dama dama",
+    "pistas": [
+      "Cérvido moteado cuya cornamenta se abre en pala; los machos braman en otoño.",
+      "Mantiene las motas blancas de adulto y vive en dehesas y bosques abiertos."
+    ],
+    "info": [
+      "Mamífero artiodáctilo de la familia Cervidae.",
+      "Pelaje pardo rojizo con motas blancas; los machos llevan una cornamenta ancha y palmeada que mudan cada año.",
+      "Bosques y dehesas abiertas de Europa y Asia Menor; en España vive en fincas y montes, a menudo introducido.",
+      "Herbívoro: pasta hierba y ramonea; los machos se enfrentan en la berrea de otoño.",
+      "El ciervo tiene cuernas ramificadas y no palmeadas; el gamo las tiene aplanadas y conserva las motas.",
+      "Su cornamenta se renueva cada año; es un animal de caza mayor muy apreciado."
+    ]
+  }
+]

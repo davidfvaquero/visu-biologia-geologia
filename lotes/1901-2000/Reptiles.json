@@ -1,0 +1,64 @@
+[
+  {
+    "id": "vipera-aspis",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/vipera-aspis-1.webp",
+      "img/vipera-aspis-2.webp"
+    ],
+    "nombre": "Vipera aspis",
+    "alternativas": [
+      "Víbora áspid",
+      "Áspid"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Viperidae",
+    "cientifico": "Vipera aspis",
+    "pistas": [
+      "Serpiente robusta de cabeza triangular y dibujo en zigzag, típica de montañas del nordeste peninsular.",
+      "Es vivípara: las crías nacen ya formadas. Se queda quieta y confía en su camuflaje."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Viperidae, las víboras.",
+      "Cabeza triangular, pupila vertical y cuerpo robusto con un zigzag oscuro en el dorso; el hocico se levanta un poco.",
+      "Laderas secas, matorrales y bosques de montaña; en España vive en los Pirineos y el prepirineo.",
+      "Vivípara: pare crías vivas a finales de verano; caza ratones, lagartijas y aves al acecho.",
+      "La víbora de Seoane es menor y con manchas; las culebras tienen pupila redonda y cabeza menos triangular.",
+      "Su mordedura es venenosa pero rara vez mortal; conviene no manipularla y dejarle espacio."
+    ]
+  },
+  {
+    "id": "coronella-austriaca",
+    "tipo": "animal",
+    "categoria": "Reptiles",
+    "imagenes": [
+      "img/coronella-austriaca-1.webp",
+      "img/coronella-austriaca-2.webp"
+    ],
+    "nombre": "Coronella austriaca",
+    "alternativas": [
+      "Culebra lisa europea",
+      "Culebra lisa"
+    ],
+    "prioridad": "C",
+    "reino": "Animalia",
+    "grupo": "Reptilia",
+    "orden": "Colubridae",
+    "cientifico": "Coronella austriaca",
+    "pistas": [
+      "Serpiente parda no venenosa con dos hileras de manchas y una banda oscura en la nuca.",
+      "Aprieta a sus presas con el cuerpo en vez de morderlas con veneno; le gustan lagartijas y crías de ratón."
+    ],
+    "info": [
+      "Reptil escamoso de la familia Colubridae, las culebras típicas.",
+      "Cuerpo esbelto y liso, pardo o grisáceo, con dos hileras de manchas y una banda oscura detrás de la cabeza; pupila redonda.",
+      "Bosques, setos y matorrales frescos de Europa hasta Asia central; en Iberia, en la mitad norte.",
+      "No es venenosa: constriñe a sus presas, sobre todo lagartijas, pequeños roedores y crías de ave.",
+      "La culebra de collar lleva anillos amarillos en la nuca; esta tiene una banda oscura y manchas dobles.",
+      "Se calienta al sol sobre piedras y troncos; acorralada, aplana la cabeza y bufa como una víbora."
+    ]
+  }
+]

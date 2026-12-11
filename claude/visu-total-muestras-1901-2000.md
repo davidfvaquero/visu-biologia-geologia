@@ -49,3 +49,39 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Se entregan **18 mue
 - **Ninguna muestra queda pendiente por falta de foto** en este lote y ninguna foto ha pasado a `img/dudosas/`. Se descartaron candidatas con manos, bordes de mesa, fondo negro de flash, ramas secas sin sujeto claro o fotos casi iguales.
 - **Comprobación de duplicados:** ninguno de los 18 ids existe en `deck.js`, en `lotes/*/*.json` ni en `lotes/pendientes-foto/`, y se comprobaron los sinónimos de la lista (`Pinus mugo subsp. uncinata`, `Prunus amygdalus`, `Platanus hispanica`) antes de redactar.
 - `python3 herramientas/validar_lote.py 1901-2000`: las 18 muestras pasan sin fallos (el recuento global incluye los ficheros de otras tarjetas).
+
+## Lote 20 · Vertebrados (t_f0e472b9, deepseek) — 2026-12-11
+
+Cupo de la tarjeta: Peces 6, Anfibios y Reptiles 4, Aves 10, Mamíferos 3 (~23). Se entregan **23 muestras y 46 fotos**, todas de prioridad C, con dos fotos cada una. Las filas B y C libres de la lista para estos grupos están **agotadas**: todas aparecen ya publicadas (por id o sinónimo) o no son especies ibéricas. Por eso se completó con especies ibéricas habituales de visu que no estaban en `deck.js`, como en los lotes 13, 17 y 19.
+
+| id | tipo | Grupo | Prioridad | Fotos | Origen de las fotos |
+| --- | --- | --- | --- | --- | --- |
+| thalassoma-pavo | animal | Peces | C | 2 | iNaturalist: esant (CC BY-SA); hyacinthus (CC BY) |
+| oblada-melanura | animal | Peces | C | 2 | iNaturalist: opisska (CC BY); ruseva (CC BY) |
+| symphodus-tinca | animal | Peces | C | 2 | iNaturalist: donalddavesne (CC BY); amfstocker (CC BY) |
+| epinephelus-marginatus | animal | Peces | C | 2 | iNaturalist: jeyre (CC BY); michael_bommerer (CC BY) |
+| sparisoma-cretense | animal | Peces | C | 2 | iNaturalist: jeanpaulboerekamps (CC0); michael_bommerer (CC BY) |
+| sciaena-umbra | animal | Peces | C | 2 | iNaturalist: shaharchaikin (CC BY) |
+| triturus-pygmaeus | animal | Anfibios | C | 2 | iNaturalist: opisska (CC BY); wouterbeukema (CC BY) |
+| alytes-cisternasii | animal | Anfibios | C | 2 | Commons: Benny Trapp (CC BY 3.0); FOTO-ARDEIDAS (CC BY-SA 3.0) |
+| vipera-aspis | animal | Reptiles | C | 2 | iNaturalist: paologiampaoletti (CC0); gillessanmartin (CC BY-SA) |
+| coronella-austriaca | animal | Reptiles | C | 2 | iNaturalist: adam1544 (CC BY); brentwhite1213 (CC BY-SA) |
+| tachybaptus-ruficollis | animal | Aves | C | 2 | iNaturalist: bko98212 (CC0); ludaalimova (CC BY) |
+| podiceps-cristatus | animal | Aves | C | 2 | iNaturalist: nathimble (CC BY); diegodgd (CC BY) |
+| phalacrocorax-carbo | animal | Aves | C | 2 | iNaturalist: frank103 (CC BY); diegodgd (CC BY) |
+| nycticorax-nycticorax | animal | Aves | C | 2 | iNaturalist: kylenessen (CC0); urusovaalina (CC BY) |
+| ardea-purpurea | animal | Aves | C | 2 | iNaturalist: william_stephens (CC BY); oscaryin (CC BY-SA) |
+| platalea-leucorodia | animal | Aves | C | 2 | iNaturalist: diegodgd (CC BY); alin244 (CC BY) |
+| grus-grus | animal | Aves | C | 2 | Commons: Andreas Eichler (CC BY-SA 4.0) |
+| recurvirostra-avosetta | animal | Aves | C | 2 | iNaturalist: urusovaalina (CC BY); christoph_moning (CC BY) |
+| cuculus-canorus | animal | Aves | C | 2 | iNaturalist: ram_k (CC BY); chickenparmesan24 (CC BY) |
+| luscinia-megarhynchos | animal | Aves | C | 2 | iNaturalist: little-grey-bird (CC BY); rober025 (CC BY) |
+| delphinus-delphis | animal | Mamíferos | C | 2 | iNaturalist: chilipossum (CC BY); gavin_skeen (CC BY) |
+| marmota-marmota | animal | Mamíferos | C | 2 | iNaturalist: ian_dugdale (CC BY); hungryholobiont (CC BY) |
+| dama-dama | animal | Mamíferos | C | 2 | Commons: Fred Twisk (CC BY-SA 4.0); sagesolar (CC BY 4.0) |
+
+- **Filas de la lista agotadas.** En los cinco grupos no queda ninguna fila B ni C libre: el filtro por id y por nombre científico devuelve 0 filas sin publicar. Las que parecían libres son sinónimos ya publicados (`lacerta-lepida` = `timon-lepidus`, `morus-basana`, `bureo-bureo`, `osphranter-rufus`) o especies no ibéricas (pájaros de Asia, reptiles de islas mediterráneas, peces abisales).
+- **`lotes/pendientes-foto/`** sigue con `sprattus-sprattus`, `lepidorhombus-boscii`, `argentina-silus` y `pollachius-virens` (Peces), `apus-niansae` (Aves) y `sorex-coronatus` (Mamíferos). Nuevo intento en este lote: en iNaturalist `Pollachius virens` tiene ya 51 fotos con licencia, pero todas son ejemplares muertos sobre cubierta o grava, en mano con regla, en cajón, o un banco azul donde no se distingue el pez; `Apus niansae` sigue con 0 observaciones; los demás siguen por debajo de 10 fotos, todas de ejemplar capturado. Sin foto limpia y segura, no entran.
+- **Sustituciones durante la revisión**: `Chromis chromis` y `Perca fluviatilis` se descartaron (solo tomas de cardumen diminuto o peces muertos sobre papel), `Boops boops` (las mejores fotos eran de insectos comiendo un pez) y `Grus grus`, `Dama dama` y `Alytes cisternasii` se resolvieron con Commons porque las primeras candidatas de iNaturalist eran otra especie, un macho de otra subespecie o dos fotos del mismo sapo. `Alytes cisternasii` lleva las dos fotos de Commons porque las diez de iNaturalist con licencia eran el mismo ejemplar de la misma serie.
+- **Fotos**: dos por muestra, todas con el fondo natural conservado (seres vivos), sin manos, reglas, rótulos, marcas de agua ni bordes de recipiente. Se revisaron las hojas de contactos de candidatas y luego cada foto final a tamaño completo.
+- `python3 herramientas/validar_lote.py 1901-2000` → «lote correcto» (validado antes de montar; el recuento incluye los fragmentos de las otras tarjetas).
