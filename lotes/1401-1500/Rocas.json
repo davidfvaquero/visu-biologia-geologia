@@ -1,0 +1,178 @@
+[
+  {
+    "id": "basalto-con",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Basalto con olivino",
+    "alternativas": [
+      "Basalto olivínico"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca ígnea oscura con pequeños granos verdes incrustados en la masa oscura.",
+      "Textura porfídica con cristales verdes visibles en una base negra de grano fino."
+    ],
+    "info": [
+      "Ígnea extrusiva: silicato rico en hierro y magnesio, con olivino y piroxeno.",
+      "Roca negra de grano fino con fenocristales verdes de olivino en una matriz basáltica.",
+      "Textura porfídica a vidriosa; grano fino por enfriamiento rápido en superficie.",
+      "La peridotita tiene mucho más olivino y es ultramáfica; el basalto común carece de fenocristales visibles.",
+      "Ígnea extrusiva: se forma por enfriamiento rápido de lava basáltica en erupciones volcánicas.",
+      "Piedra de construcción y agregados; afloramientos en zonas volcánicas de Canarias y España."
+    ],
+    "imagenes": [
+      "img/basalto-con-1.webp",
+      "img/basalto-con-2.webp"
+    ],
+    "grupo": "ignea"
+  },
+  {
+    "id": "areisca-pedra",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Arkosa",
+    "alternativas": [
+      "Piedra de grano arcosa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Arenisca arenosa con abundante feldespato y cristales de cuarzo de tamaño medio a grueso.",
+      "Roca sedimentaria arenosa con cristales angulares de feldespato y cuarzo bien visibles."
+    ],
+    "info": [
+      "Sedimentaria: arenisca con más de un 25 % de feldespato y granos de cuarzo.",
+      "Arenisca de color rosado a gris, con granos angulares y poco maduros de feldespato y cuarzo.",
+      "Granos de tamaño medio a grueso, angulares; cemento de sílice o carbonato de calcio.",
+      "La arenisca cuarcita tiene casi solo cuarzo; esta variedad destaca por su alto contenido en feldespato.",
+      "Sedimentaria: se forma por desmantelamiento rápido de granitos en climas áridos o fríos.",
+      "Piedra de construcción; afloramientos en el Paleozoico y cuencas sedimentarias de Europa."
+    ],
+    "imagenes": [
+      "img/areisca-pedra-1.webp",
+      "img/areisca-pedra-2.webp"
+    ],
+    "grupo": "sedimentaria"
+  },
+  {
+    "id": "dunite",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Dunita",
+    "alternativas": [
+      "Dunite"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca ígnea ultramáfica casi totalmente de olivino, de color verde oliva.",
+      "Roca plutónica de grano medio compuesta casi exclusivamente por olivino."
+    ],
+    "info": [
+      "Ígnea intrusiva: roca ultramáfica compuesta casi exclusivamente por olivino.",
+      "Roca de color verde oliva a verde oscuro, de grano medio y textura granular equigranular.",
+      "Grano medio; casi el 90 % o más de olivino; pocos otros minerales visibles.",
+      "La peridotita tiene más piroxeno; la dunita es casi pura olivino.",
+      "Ígnea intrusiva: se forma en el manto profundo y aflora en ofiolitas y cuellos volcánicos.",
+      "Roca del manto terrestre; afloramientos en ofiolitas de los Pirineos y zones hercinianas."
+    ],
+    "imagenes": [
+      "img/dunite-1.webp",
+      "img/dunite-2.webp"
+    ],
+    "grupo": "ignea"
+  },
+  {
+    "id": "greenschist",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Greenschist",
+    "alternativas": [
+      "Esquista verde"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "pistas": [
+      "Roca metamórfica de tono claro de grano fino con clorita y anfíbola.",
+      "Se forma por metamorfismo de basaltas y rocas básicas del fondo oceánico."
+    ],
+    "info": [
+      "Metamórfica: roca verde de grano fino compuesta principalmente por clorita.",
+      "Roca verde oscura de grano fino con clorita, anfíbola y epidota bien visibles.",
+      "Textura esquistosa fina; color verde por la clorita; grano muy fino.",
+      "La anfibolita es más gruesa y de color más oscuro; el esquisto es más foliado.",
+      "Metamórfica de bajo grado: se forma por metamorfismo de basaltas y rocas básicas oceánicas.",
+      "Afloramientos en ofiolitas y zonas hercinianas de Galicia y los Pirineos."
+    ],
+    "imagenes": [
+      "img/greenschist-1.webp",
+      "img/greenschist-2.webp"
+    ],
+    "grupo": "metamorfica"
+  },
+  {
+    "id": "gneis-neis",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Gneis",
+    "alternativas": [
+      "Neis"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca metamórfica con bandas alternadas de minerales claros y oscuros bien marcadas.",
+      "Capas alternadas de minerales claros y oscuros en una roca de grano medio a grueso."
+    ],
+    "info": [
+      "Metamórfica: roca de bandas alternadas de minerales fésicos claros y máficos oscuros.",
+      "Roca de grano medio a grueso con foliación de bandas claras y oscuras.",
+      "Textura con bandas bien desarrolladas; granos visibles de cuarzo, feldespato y mica.",
+      "El esquisto tiene foliación más fina; el granito no tiene bandas alternadas de minerales.",
+      "Metamórfica regional de alto grado: se forma por metamorfismo intenso de granitos o lutitas.",
+      "Piedra de construcción y ornamental; afloramientos en Galicia y el Macizo Hercínico."
+    ],
+    "imagenes": [
+      "img/gneis-neis-1.webp",
+      "img/gneis-neis-2.webp"
+    ],
+    "grupo": "metamorfica"
+  },
+  {
+    "id": "dolerita",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "nombre": "Dolerita",
+    "alternativas": [
+      "Diabasa"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Roca ígnea oscura de grano medio con cristales visibles de piroxeno y feldespato.",
+      "Roca filoniana oscura con textura de grano medio, más gruesa que el basalto."
+    ],
+    "info": [
+      "Ígnea intrusiva: silicato básico rico en piroxeno y feldespato, equivalente del basalto.",
+      "Roca oscura de grano medio con textura de cristales alargados entrelazados.",
+      "Grano medio; textura de cristales entrelazados; más gruesa que el basalto pero más fina que el gabro.",
+      "El gabro es más grueso y granular; el basalto es de grano fino y extrusivo.",
+      "Ígnea intrusiva: se forma en filones y diques por enfriamiento lento bajo la superficie.",
+      "Piedra de construcción y agregados; comunes en zonas volcánicas y filones diabásicos."
+    ],
+    "imagenes": [
+      "img/dolerita-1.webp",
+      "img/dolerita-2.webp"
+    ],
+    "grupo": "ignea"
+  }
+]

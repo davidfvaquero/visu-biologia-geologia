@@ -497,6 +497,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Anhydrite-rom39a.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Anhydrite-rom39a.jpg"
   },
+  "annularia-1": {
+    "autor": "Woudloper",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia_Stellata.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia_Stellata.jpg"
+  },
+  "annularia-2": {
+    "autor": "Daderot",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Annularia_stellata_fossil_-_Botanischer_Garten,_Dresden,_Germany_-_DSC08496.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Annularia_stellata_fossil_-_Botanischer_Garten,_Dresden,_Germany_-_DSC08496.JPG"
+  },
   "annularia-stellata-1": {
     "autor": "Woudloper",
     "licencia": "Public domain",
@@ -1272,10 +1284,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Basalt_with_pyroxene_and_olivine_(GeoDIL_number_-_390).jpg"
   },
   "basanita-1": {
+    "autor": "Chmee2",
+    "licencia": "CC BY 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Basanite_in_Geopark_on_Albertov.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Basanite_in_Geopark_on_Albertov.JPG"
+  },
+  "basanita-2": {
     "autor": "B.navez",
     "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Basanite%26Dunite_bomb.JPG",
-    "url": "https://commons.wikimedia.org/wiki/File:Basanite%26Dunite_bomb.JPG"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Basanite&Dunite_bomb.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Basanite&Dunite_bomb.JPG"
   },
   "belone-belone-1": {
     "autor": "Sarah Faulwetter",
@@ -1590,10 +1608,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Fossil_Brachiopod_(Strophomena_filitexta).jpg"
   },
   "brecha-tectonica-1": {
-    "autor": "Piotr Sosnowski",
-    "licencia": "CC BY-SA 4.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Brekcja_tektoniczna.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Brekcja_tektoniczna.jpg"
+    "autor": "Alberto C. Vázquez https://www.flickr.com/photos/albertocvazquez/",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fault_Breccia_from_Galicia_Spain_1.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fault_Breccia_from_Galicia_Spain_1.jpg"
+  },
+  "brecha-tectonica-2": {
+    "autor": "Alberto C. Vázquez https://www.flickr.com/photos/albertocvazquez/",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fault_Breccia_from_Galicia_Spain_2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fault_Breccia_from_Galicia_Spain_2.jpg"
   },
   "brintesia-circe-1": {
     "autor": "Zeynel Cebeci",
@@ -2448,6 +2472,18 @@
     "enlace": "https://www.inaturalist.org/photos/36416515",
     "url": "https://www.inaturalist.org/photos/36416515"
   },
+  "chimeneas-de-1": {
+    "autor": "Fe3Al2Si3O12 (talk) (Uploads)",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Fairy_Chimneys,_Cappadocia_region,_Turkey.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fairy_Chimneys,_Cappadocia_region,_Turkey.jpg"
+  },
+  "chimeneas-de-2": {
+    "autor": "Brocken Inaglory",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg"
+  },
   "chimeneas-de-hadas-1": {
     "autor": "Wolfgang Staudt from Saarbruecken, Germany",
     "licencia": "CC BY 2.0",
@@ -3045,10 +3081,16 @@
     "url": "https://www.inaturalist.org/observations/312631512"
   },
   "conglomerado-1": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Ferruginous_quartz-pebble_conglomerate_(derived_from_boulder_in_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_30.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Ferruginous_quartz-pebble_conglomerate_(derived_from_boulder_in_%22Sharon_Conglomerate%22,_Lower_Pennsylvanian;_Jackson_North_roadcut,_Ohio,_USA)_30.jpg"
+    "autor": "Dexter Perkins",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Conglomerate_(GeoDIL_number_-_10).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Conglomerate_(GeoDIL_number_-_10).jpg"
+  },
+  "conglomerado-2": {
+    "autor": "Jstuby at en.wikipedia",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Lehigh_conglom.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lehigh_conglom.jpg"
   },
   "conistra-vaccinii-1": {
     "autor": "stevem4560",
@@ -3446,11 +3488,17 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Crucibulum_laeve_96590578.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Crucibulum_laeve_96590578.jpg"
   },
+  "cuarcita-arenisca-1": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_10.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_10.jpg"
+  },
   "cuarcita-arenisca-2": {
     "autor": "James St. John",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Interbedded_specularite-quartzite_(meta-BIF)_(Negaunee_Iron-Formation,_Paleoproterozoic,_1.874_or_2.11_Ga;_Republic_Mine,_Marquette_County,_Upper_Peninsula_of_Michigan,_USA)_6.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Interbedded_specularite-quartzite_(meta-BIF)_(Negaunee_Iron-Formation,_Paleoproterozoic,_1.874_or_2.11_Ga;_Republic_Mine,_Marquette_County,_Upper_Peninsula_of_Michigan,_USA)_6.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg"
   },
   "cuarzo-ahumado-1": {
     "autor": "Elena Ternovaja",
@@ -3608,6 +3656,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus_trilobite_silurian.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus_trilobite_silurian.jpg"
   },
+  "dalmanites-sociales-1": {
+    "autor": "Ghedoghedo",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus.JPG"
+  },
+  "dalmanites-sociales-2": {
+    "autor": "DanielCD",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus_trilobite_silurian.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dalmanites_limulurus_trilobite_silurian.jpg"
+  },
   "dasypogon-diadema-1": {
     "autor": "Andreas Eichler",
     "licencia": "CC BY-SA 4.0",
@@ -3721,6 +3781,12 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Didymograptus_fossil_graptolites_in_black_shale_(Ledbetter_Shale,_Ordovician;_Oreille_County,_Washington_State,_USA)_(16769139434).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Didymograptus_fossil_graptolites_in_black_shale_(Ledbetter_Shale,_Ordovician;_Oreille_County,_Washington_State,_USA)_(16769139434).jpg"
+  },
+  "didymograptus-murchisoni-1": {
+    "autor": "Kevin Walsh from Oxford, England",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Didymograptus_murchisoni.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Didymograptus_murchisoni.jpg"
   },
   "diogenes-pugilator-2": {
     "autor": "Gilles San Martin",
@@ -3963,6 +4029,18 @@
     "licencia": "CC BY 2.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_4.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_4.jpg"
+  },
+  "dunite-1": {
+    "autor": "Mike Davis",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Dunite_(olivine_peridotite)_(GeoDIL_number_-_204).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Dunite_(olivine_peridotite)_(GeoDIL_number_-_204).jpg"
+  },
+  "dunite-2": {
+    "autor": "James St. John",
+    "licencia": "CC BY 2.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_11.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Peridotite_(Dunite)_11.jpg"
   },
   "dytiscus-marginalis-1": {
     "autor": "Fyodor Pudovikov",
@@ -4882,6 +4960,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg"
   },
+  "flysch-plataforma-1": {
+    "autor": "TheFurther21",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Cretaceous_flysch_Playa_de_Sakoneta.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Cretaceous_flysch_Playa_de_Sakoneta.jpg"
+  },
+  "flysch-plataforma-2": {
+    "autor": "Jörg Braukmann",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Flysch_formation_at_Sakoneta_Beach.jpg"
+  },
   "foliculo-piloso-1": {
     "autor": "Mikael Häggström",
     "licencia": "CC0",
@@ -5496,6 +5586,18 @@
     "licencia": "CC0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Graywacke_(GeoDIL_number_-_477).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Graywacke_(GeoDIL_number_-_477).jpg"
+  },
+  "greenschist-1": {
+    "autor": "Peka",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Green_Schist_outcrop_of_Kyuragi.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Green_Schist_outcrop_of_Kyuragi.jpg"
+  },
+  "greenschist-2": {
+    "autor": "André Richard Chalmers",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Greenstone-Hut-in-the-morning.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Greenstone-Hut-in-the-morning.jpg"
   },
   "grimmia-pulvinata-1": {
     "autor": "Piermario Maculan",
@@ -7126,16 +7228,16 @@
     "url": "https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg"
   },
   "marcasita-cresta-1": {
-    "autor": "James St. John",
+    "autor": "jsj1771",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Marcasite_(Julcani_Mining_District,_southern_Peru)_2.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Marcasite_(Julcani_Mining_District,_southern_Peru)_2.jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Marcasite_nodule_(Ohio,_USA)_1_-_54102491270.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Marcasite_nodule_(Ohio,_USA)_1_-_54102491270.jpg"
   },
   "marcasita-cresta-2": {
-    "autor": "James St. John",
+    "autor": "jsj1771",
     "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Marcasite_(Vulcan_Materials_quarry,_Racine,_Wisconsin,_USA).jpg"
+    "enlace": "https://commons.wikimedia.org/wiki/File:Marcasite_nodule_(Ohio,_USA)_2_-_54102033446.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Marcasite_nodule_(Ohio,_USA)_2_-_54102033446.jpg"
   },
   "marchantia-polymorpha-1": {
     "autor": "alex_abair",
@@ -9553,6 +9655,18 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Beaver_dam_(32500420713).jpg"
   },
+  "presa-de-1": {
+    "autor": "Hirgax",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_Dam_in_Driftwood_Provincial_Park.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Beaver_Dam_in_Driftwood_Provincial_Park.jpg"
+  },
+  "presa-de-2": {
+    "autor": "NashBridges8000",
+    "licencia": "CC BY-SA 4.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Beaver_dam,_Montcalm,_Quebec,_Canada.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Beaver_dam,_Montcalm,_Quebec,_Canada.JPG"
+  },
   "profase-1": {
     "autor": "Natalierussell77",
     "licencia": "CC BY-SA 4.0",
@@ -11918,6 +12032,18 @@
     "licencia": "CC BY-SA 4.0",
     "enlace": "https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus_-_Bilberry_03.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Vaccinium_myrtillus_-_Bilberry_03.jpg"
+  },
+  "valle-en-1": {
+    "autor": "Wilson44691",
+    "licencia": "CC0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Glacial_Valley_Ardara_Glengesh_Pass.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Glacial_Valley_Ardara_Glengesh_Pass.jpg"
+  },
+  "valle-en-2": {
+    "autor": "National Park Service, Alaska Region",
+    "licencia": "Public domain",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Oolah_Valley_(16089307144).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Oolah_Valley_(16089307144).jpg"
   },
   "valle-en-u-1": {
     "autor": "DanHobley",

@@ -64,3 +64,47 @@ Fichas de 6 líneas según el tipo `animal` (Clasificación · Rasgos · Hábita
 
 `python3 herramientas/validar_lote.py 1401-1500` da «RESULTADO: lote correcto».
 
+## Lote 15 · Geología, espacio y fósiles (tarjeta t_2baf51d5, perfil gratis)
+
+**24 muestras y 46 fotos** en `lotes/1401-1500/`:
+- Minerales 6 (12 fotos)
+- Rocas 6 (12 fotos)
+- Fósiles 4 (8 fotos)
+- Estructuras geológicas y geomorfología 6 (12 fotos)
+- Espacio 2 (2 fotos — una por muestra, no se consiguió segunda toma limpia)
+
+| id | Grupo | Prioridad | Fotos |
+|----|-------|-----------|-------|
+| cuarzo-con | Minerales | B | 2 |
+| espato-de | Minerales | B | 2 |
+| quiastolita | Minerales | B | 2 |
+| yeso-rosa | Minerales | B | 2 |
+| aragonito-en | Minerales | B | 2 |
+| marcasita-cresta | Minerales | B | 2 |
+| basalto-con | Rocas | B | 2 |
+| areisca-pedra | Rocas | B | 2 |
+| dunite | Rocas | C | 2 |
+| greenschist | Rocas | C | 2 |
+| gneis-neis | Rocas | B | 2 |
+| dolerita | Rocas | B | 2 |
+| rhynchonella-sp | Fósiles | B | 2 |
+| dalmanites-sociales | Fósiles | B | 2 |
+| annularia | Fósiles | B | 2 |
+| didymograptus | Fósiles | B | 2 |
+| disyunion-columnar | Estructuras y relieve | B | 2 |
+| chimeneas-de | Estructuras y relieve | B | 2 |
+| flysch-plataforma | Estructuras y relieve | B | 2 |
+| valle-en | Estructuras y relieve | B | 2 |
+| presa-de | Estructuras y relieve | B | 2 |
+| filon-de | Estructuras y relieve | B | 2 |
+| cinturon-kuiper | Espacio | C | 1 |
+| makemake | Espacio | C | 1 |
+
+Todas las fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA, dominio público), depuradas con `herramientas/depurar_foto.py` (modo `sin_fondo` para rocas, minerales y fósiles), ~800 px de lado mayor y ≤80 KB, con crédito individual en `creditos.json`. Las vistas `.vista.png` se borraron tras la revisión. Ninguna foto pasó a `img/dudosas/`.
+
+Fichas de 6 líneas según el tipo (mineral: Clase y fórmula · Cristales · Propiedades · Diferencias · Génesis · Usos y yacimientos; roca: Tipo · Composición · Textura · Origen · Diferencias · Usos y afloramientos; fósil: Grupo · Edad · Rasgos · Diferencias · Vida y ambiente · Interés; estructura-geológica: Tipo · Cómo se forma · Rasgos para reconocerla · Diferencias · Ejemplo en España · Interés; espacio: Tipo de objeto · Distancia y tamaño · Rasgos en la imagen · Diferencias · Origen y evolución · Curiosidad). 2 pistas de ≤120 caracteres sin el nombre ni palabras de su familia.
+
+`python3 herramientas/validar_lote.py 1401-1500` da «RESULTADO: lote correcto».
+
+Sinónimos comprobados contra `deck.js`, `lotes/*/*.json` y `lotes/pendientes-foto/`: ningún id duplicado. `greenschist` sustituye a `conglomerado` (ya en `deck.js`).
+
