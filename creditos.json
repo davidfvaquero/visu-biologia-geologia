@@ -4574,12 +4574,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_10.jpg",
     "url": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_10.jpg"
   },
-  "cuarcita-arenisca-2": {
-    "autor": "James St. John",
-    "licencia": "CC BY 2.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Quartzite_(Sioux_Quartzite,_Paleoproterozoic,_1.65_to_1.70_Ga;_city_of_Sioux_Falls,_Transcontinental_Arch,_South_Dakota,_USA)_6.jpg"
-  },
   "cuarzo-1": {
     "autor": "Didier Descouens",
     "licencia": "CC BY-SA 4.0",
@@ -10004,12 +9998,6 @@
     "licencia": "Foto propia del proyecto",
     "enlace": "",
     "url": ""
-  },
-  "micriglia-1": {
-    "autor": "GerryShaw",
-    "licencia": "CC BY-SA 3.0",
-    "enlace": "https://commons.wikimedia.org/wiki/File:Microglia_and_neurons.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:Microglia_and_neurons.jpg"
   },
   "microlinyphia-pusilla-2": {
     "autor": "Ludivine Lamare",
@@ -16425,12 +16413,6 @@
     "enlace": "https://commons.wikimedia.org/wiki/File:Marburg_virus_EM_PHIL_1873_lores.JPG",
     "url": "https://commons.wikimedia.org/wiki/File:Marburg_virus_EM_PHIL_1873_lores.JPG"
   },
-  "virus-mosaico-tabaco-1": {
-    "autor": "Autor desconocido, USDA",
-    "licencia": "Dominio público",
-    "enlace": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg",
-    "url": "https://commons.wikimedia.org/wiki/File:TobaccoMosaicVirus.jpg"
-  },
   "vitis-vinifera-1": {
     "autor": "Gianni Del Bufalo bygdb",
     "licencia": "CC BY",
@@ -16778,5 +16760,11 @@
     "licencia": "CC BY",
     "enlace": "https://www.inaturalist.org/photos/44914319",
     "url": "https://www.inaturalist.org/photos/44914319"
+  },
+  "traqueidas-2": {
+    "autor": "John Alan Elson",
+    "licencia": "CC BY-SA 3.0",
+    "enlace": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Stem-Tracheid400x5.jpg"
   }
 }

@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "cuarcita-arenisca",
+    "tipo": "roca",
+    "categoria": "Rocas",
+    "imagenes": [],
+    "nombre": "Cuarcita arenisca",
+    "alternativas": [
+      "cuarcita"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "grupo": "metamorfica",
+    "pistas": [
+      "Cuarzo recristalizado en un 90 % o más, de grano fino a medio y muy dura.",
+      "Nace del metamorfismo de rocas arenosas cuarzosas por calor y presión dirigidas."
+    ],
+    "info": [
+      "Metamórfica: arenisca cuarzosa recristalizada (más del 90 % de cuarzo).",
+      "Cuarzo recristalizado; grano fino-medio, con granos entrelazados.",
+      "Blanca, gris o rosada; brillo vítreo, dureza 7, fracturea a través de los granos.",
+      "La arenisca común tiene granos sueltos con cemento; esta los fusionó.",
+      "Metamorfismo regional o de contacto sobre cuarzolitas y areniscas.",
+      "Piedra de canto, canto rodado y colección; cuarcitas precámbricas de España."
+    ]
+  }
+]

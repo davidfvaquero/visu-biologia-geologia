@@ -58,5 +58,33 @@
       "Reconoce sustancias disueltas (dulce, salado, ácido, amargo y umami) y envía la señal al cerebro.",
       "En la lengua y el paladar de los mamíferos, dentro de las papilas gustativas."
     ]
+  },
+  {
+    "id": "micriglia",
+    "tipo": "histologia",
+    "categoria": "Histología",
+    "imagenes": [],
+    "nombre": "Microglía",
+    "alternativas": [
+      "Micriglia",
+      "Microglia"
+    ],
+    "prioridad": "C",
+    "comunidades": [],
+    "reino": "Animalia",
+    "grupo": "Tejido nervioso",
+    "orden": "Neuroglía",
+    "pistas": [
+      "Célula menuda de ramas finas y espinosas que patrulla el tejido nervioso.",
+      "Hace de defensa: come restos y microbios y aviva la inflamación."
+    ],
+    "info": [
+      "Célula glial pequeña: el macrófago residente del sistema nervioso central.",
+      "Inmunofluorescencia con células marcadas en verde y neuronas en rojo; objetivo de 40x.",
+      "Cuerpo alargado con muchas prolongaciones finas y espinosas, más pequeña que una neurona.",
+      "El astrocito tiene prolongaciones gruesas y forma la barrera hematoencefálica; esta célula las tiene finas.",
+      "Vigila el tejido, fagocita restos y microbios y participa en la inflamación.",
+      "En todo el encéfalo y la médula espinal, en reposo o activada tras una lesión."
+    ]
   }
 ]
