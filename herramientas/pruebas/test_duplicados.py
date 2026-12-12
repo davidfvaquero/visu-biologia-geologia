@@ -8,6 +8,8 @@
    histología con científico («Homo sapiens») que debe pasar.
 4) Las 1514 tarjetas del deck no pueden compartir nombre normalizado (con la norm() nueva, la misma
    que usa la app).
+5) La misma foto no puede estar en dos muestras: la copia de una foto del lote bajo otro nombre da
+   FALLO, y en el deck no hay grupos de fotos (md5 ni enlace del crédito) con más de un id.
 
 Los lotes son temporales (se borran al acabar) y empiezan por «_», así que montar_deck.py no los monta.
 Uso: python3 herramientas/pruebas/test_duplicados.py
@@ -23,6 +25,7 @@ VALIDADOR = os.path.join(RAIZ, "herramientas", "validar_lote.py")
 PLANTILLA = os.path.join(RAIZ, "lotes", "_prueba", "prueba.json")
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
 from deck import norm, tarjetas as deck_tarjetas  # noqa: E402
+from validar_lote import fotos_usadas  # noqa: E402
 
 HISTOLOGIA_INFO = [
     "Epitelio de revestimiento.",
@@ -47,13 +50,16 @@ def correr(lote):
     return r.returncode, r.stdout + r.stderr
 
 
-def ficha(nombre, cientifico=None, ident="prueba-nebulosa-laguna", tipo=None, alternativas=None):
+def ficha(nombre, cientifico=None, ident="prueba-nebulosa-laguna", tipo=None, alternativas=None, imagenes=None):
     """Una ficha válida (la del lote _prueba) con otro nombre, id y lo que se le pase."""
     base = json.load(open(PLANTILLA, encoding="utf-8"))[0]
     base["id"] = ident
     base["nombre"] = nombre
     base["alternativas"] = alternativas or []
     base.pop("cientifico", None)
+    if imagenes:
+        base["imagenes"] = imagenes
+        base.pop("imagen", None)
     if cientifico:
         base["cientifico"] = cientifico
     if tipo:
@@ -133,6 +139,34 @@ def main():
         else:
             problemas += 1
             print("MAL: el científico de una histología no debería chocar; salida:\n%s" % salida)
+
+        # Caso 5 de la tabla: una copia de img/fluorita.webp con otro nombre en otra muestra del lote.
+        copia = os.path.join(RAIZ, "img", "_prueba_fluorita_copia.webp")
+        shutil.copyfile(os.path.join(RAIZ, "img", "fluorita.webp"), copia)
+        try:
+            escribir("_prueba_duplicada", [
+                ficha("Nebulosa con foto", ident="prueba-foto-a"),
+                ficha("Nebulosa copiada", ident="prueba-foto-b", imagenes=["img/_prueba_fluorita_copia.webp"]),
+            ])
+            rc, salida = correr("_prueba_duplicada")
+        finally:
+            os.remove(copia)
+        if rc == 1 and "es la misma que la de la muestra prueba-foto-a del propio lote" in salida:
+            print("bien: la foto copiada con otro nombre da FALLO -> %s" % fallos(salida)[0])
+        else:
+            problemas += 1
+            print("MAL: la foto copiada con otro nombre debería dar FALLO; salida:\n%s" % salida)
+
+        # Las fotos del deck: ningún grupo por md5 ni por enlace del crédito con más de un id.
+        creditos = json.load(open(os.path.join(RAIZ, "creditos.json"), encoding="utf-8"))
+        por_md5, por_enlace = fotos_usadas(deck_tarjetas(), creditos)
+        for etiqueta, indice in (("md5", por_md5), ("enlace del crédito", por_enlace)):
+            grupos = {k: v for k, v in indice.items() if len(v) > 1}
+            if grupos:
+                problemas += 1
+                print("MAL: %d fotos del deck compartidas por dos muestras (%s): %r" % (len(grupos), etiqueta, grupos))
+            else:
+                print("bien: 0 fotos del deck compartidas por dos muestras (%s)" % etiqueta)
 
         # Las 1514 tarjetas actuales: ningún nombre normalizado compartido por dos muestras.
         por_nombre = {}

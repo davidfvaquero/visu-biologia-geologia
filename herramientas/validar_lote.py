@@ -12,11 +12,14 @@ Comprueba por muestra:
 - 2 pistas de 120 caracteres como máximo, sin el nombre ni palabras de su familia (reutiliza
   herramientas/pruebas/revisar_pistas.py);
 - que la(s) foto(s) existan en img/, no pasen de ~90 KB ni de ~800 px de lado mayor;
+- que la foto no esté ya en otra muestra del deck ni de este lote: se compara el md5 del fichero y
+  el `enlace` de su crédito (la app enseña una foto y espera una sola respuesta);
 - crédito con autor, licencia y enlace (o url) en creditos.json;
 - prioridad en {A, B, C}; las rocas, con grupo ígnea/sedimentaria/metamórfica; los seres vivos,
   con su grupo (filo o clase);
 - que se pueda saber la `categoria` (los 18 grupos del encargo) a partir del tipo y del grupo.
 """
+import hashlib
 import json
 import os
 import re
@@ -67,6 +70,41 @@ def nombres_deck(tarjetas):
 
 
 
+def imagenes_de(t):
+    imagenes = t.get("imagenes") if isinstance(t.get("imagenes"), list) and t.get("imagenes") else ([t["imagen"]] if t.get("imagen") else [])
+    return imagenes
+
+
+def enlace_de(src, tid, creditos):
+    """El `enlace` (o `url`) del crédito de una foto, con la misma clave que usa el bucle de abajo."""
+    clave = str(src).split("?")[0].split("/")[-1].rsplit(".", 1)[0]
+    c = creditos.get(clave) or creditos.get(tid) or {}
+    return (c.get("enlace") or c.get("url")) if isinstance(c, dict) else None
+
+
+def md5_de(src):
+    ruta = os.path.join(RAIZ, str(src).split("?")[0])
+    if not os.path.exists(ruta):
+        return None
+    with open(ruta, "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()
+
+
+def fotos_usadas(tarjetas, creditos):
+    """md5 -> ids y enlace del crédito -> ids de las fotos que ya usan estas tarjetas."""
+    por_md5, por_enlace = {}, {}
+    for t in tarjetas:
+        tid = str(t.get("id"))
+        for src in imagenes_de(t):
+            md5 = md5_de(src)
+            if md5:
+                por_md5.setdefault(md5, set()).add(tid)
+            enlace = enlace_de(src, tid, creditos)
+            if enlace:
+                por_enlace.setdefault(enlace, set()).add(tid)
+    return por_md5, por_enlace
+
+
 def tarjetas_lote(lote):
     d = os.path.join(RAIZ, "lotes", lote)
     if not os.path.isdir(d):
@@ -89,6 +127,8 @@ def main():
     tarjetas_deck = deck_tarjetas()
     en_deck = {t["id"] for t in tarjetas_deck}
     nombres = nombres_deck(tarjetas_deck)
+    fotos_deck_md5, fotos_deck_enlace = fotos_usadas(tarjetas_deck, creditos)
+    fotos_lote_md5, fotos_lote_enlace = {}, {}  # md5 y enlace -> ids de las fotos del lote ya vistas
     del_lote = {}  # norm(nombre/científico/alternativa) -> [(id, dónde), ...] de las tarjetas ya vistas del lote
     vistos = set()
     problemas = 0
@@ -141,7 +181,7 @@ def main():
         for p in revisar_pistas.problemas(t):
             err(tid, p)
 
-        imagenes = t.get("imagenes") if isinstance(t.get("imagenes"), list) and t.get("imagenes") else ([t["imagen"]] if t.get("imagen") else [])
+        imagenes = imagenes_de(t)
         if not imagenes:
             err(tid, "sin foto (falta `imagen` o `imagenes`)")
         for src in imagenes:
@@ -149,6 +189,18 @@ def main():
             if not os.path.exists(ruta):
                 err(tid, "no existe la foto %s" % src)
                 continue
+            # La misma foto en dos muestras distintas rompe el juego: una foto, una respuesta.
+            md5 = md5_de(src)
+            enlace = enlace_de(src, tid, creditos)
+            for indice, clave, que in ((fotos_deck_md5, md5, "md5"), (fotos_deck_enlace, enlace, "el enlace del crédito")):
+                otros = sorted(o for o in indice.get(clave, ()) if o != tid) if clave else []
+                if otros:
+                    err(tid, "la foto %s es la misma que la de la muestra %s del deck (%s igual)" % (src, otros[0], que))
+            for indice, clave, que in ((fotos_lote_md5, md5, "md5"), (fotos_lote_enlace, enlace, "el enlace del crédito")):
+                if clave and clave in indice and tid not in indice[clave]:
+                    err(tid, "la foto %s es la misma que la de la muestra %s del propio lote (%s igual)" % (src, sorted(indice[clave])[0], que))
+                if clave:
+                    indice.setdefault(clave, set()).add(tid)
             kb = os.path.getsize(ruta) / 1024
             if kb > MAX_KB:
                 err(tid, "la foto %s pesa %.0f KB (tope ~%d KB)" % (src, kb, MAX_KB))

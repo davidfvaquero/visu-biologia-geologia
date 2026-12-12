@@ -13270,36 +13270,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "falla-inversa",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "imagenes": [
-        "img/falla-inversa-1.webp",
-        "img/falla-inversa-2.webp"
-      ],
-      "nombre": "Falla inversa",
-      "alternativas": [
-        "Falla de compresión",
-        "Cabalgamiento"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Un bloque de rocas monta sobre otro a lo largo de un plano inclinado.",
-        "Se origina al acortarse la corteza; el labio superior sube respecto al inferior."
-      ],
-      "info": [
-        "Estructura tectónica frágil: falla con movimiento inverso de los bloques.",
-        "Se forma por esfuerzos compresivos; el bloque de techo asciende sobre el de muro.",
-        "Plano de falla inclinado, estratos cortados y desplazados, brecha y espejos de falla.",
-        "En la falla normal el bloque de techo baja (extensión); en la de desgarre el movimiento es horizontal.",
-        "En España, cabalgamientos del Pirineo y fallas inversas de la Cordillera Bética.",
-        "Genera relieve y sismicidad y concentra recursos minerales en el plano de falla."
-      ]
-    },
-    {
       "id": "cerro-testigo",
       "tipo": "estructura-geologica",
       "categoria": "Estructuras y relieve",
@@ -25298,8 +25268,7 @@ window.DECK = {
       "tipo": "histologia",
       "categoria": "Histología",
       "imagenes": [
-        "img/pared-celular-1.webp",
-        "img/pared-celular-2.webp"
+        "img/pared-celular-1.webp"
       ],
       "nombre": "Pared celular vegetal",
       "alternativas": [
@@ -29030,8 +28999,7 @@ window.DECK = {
       "tipo": "estructura-geologica",
       "categoria": "Estructuras y relieve",
       "imagenes": [
-        "img/cono-de-deyeccion-1.webp",
-        "img/cono-de-deyeccion-2.webp"
+        "img/cono-de-deyeccion-1.webp"
       ],
       "nombre": "Cono de deyección",
       "alternativas": [
@@ -35630,34 +35598,6 @@ window.DECK = {
       ]
     },
     {
-      "id": "filon-de",
-      "tipo": "estructura-geologica",
-      "categoria": "Estructuras y relieve",
-      "nombre": "Filón",
-      "alternativas": [
-        "Dique rocoso"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Cuerpo de roca ígnea intrusiva que corta las rocas existentes en forma de lámina o pared.",
-        "Inyección de magma que se solidificó dentro de una fractura, formando una pared de roca distinta."
-      ],
-      "info": [
-        "Relleno mineral de una fractura: el filón es la grieta sellada por minerales, no una intrusión de roca ígnea.",
-        "El cuarzo puede precipitar de fluidos hidrotermales que circulan por la fractura al enfriarse o descomprimirse, sin inyección de roca ígnea; un dique, en cambio, es magma que se solidifica.",
-        "Cuerpo alargado y tabular con bordes rectos, de litología diferente a las rocas que atraviesa.",
-        "El estrato es sedimentario y no corta; el filón corta todas las rocas que encuentra a su paso.",
-        "Filones en Galicia y zonas hercinianas de la Península Ibérica.",
-        "Interés estructural: indica fracturas antiguas y ayuda a interpretar la historia geológica."
-      ],
-      "imagenes": [
-        "img/filon-de-cuarzo-1.webp"
-      ]
-    },
-    {
       "id": "dalmanites-sociales",
       "tipo": "fosil",
       "categoria": "Fósiles",
@@ -35682,8 +35622,7 @@ window.DECK = {
         "Fósil guía del Silúrico; interés paleontológico para datar rocas marinas."
       ],
       "imagenes": [
-        "img/dalmanites-sociales-1.webp",
-        "img/dalmanites-sociales-2.webp"
+        "img/dalmanites-sociales-1.webp"
       ]
     },
     {
@@ -35712,34 +35651,6 @@ window.DECK = {
       ],
       "imagenes": [
         "img/annularia-2.webp"
-      ]
-    },
-    {
-      "id": "didymograptus",
-      "tipo": "fosil",
-      "categoria": "Fósiles",
-      "nombre": "Didymograptus",
-      "alternativas": [
-        "Graptolito Didymograptus"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "pistas": [
-        "Fósil marino con dos ramas unidas que forman una estructura parecida a un peine.",
-        "Fósil en forma de dos láminas paralelas con dientes, como un peine de dos cabezas."
-      ],
-      "info": [
-        "Graptolitos: hemicordados marinos fósiles con colonias en estructuras parecidas a plumas o lápices.",
-        "Fósil con dos ramas simétricas unidas, cada una con dientes o tecas dispuestas en hileras.",
-        "Ordovícico (hace unos 470–450 millones de años), fósil guía típico de este periodo.",
-        "Los graptolitos de una rama son monograptos; Didymograptus tiene dos ramas distintas.",
-        "Marino planctónico: flotaba en columnas de agua marina unido a filamentos.",
-        "Fósil guía esencial para datar rocas del Ordovícico en todo el mundo."
-      ],
-      "imagenes": [
-        "img/didymograptus-2.webp"
       ]
     },
     {
@@ -36649,8 +36560,7 @@ window.DECK = {
       "tipo": "animal",
       "categoria": "Reptiles",
       "imagenes": [
-        "img/psammodromus-manuelae-1.webp",
-        "img/psammodromus-manuelae-2.webp"
+        "img/psammodromus-manuelae-1.webp"
       ],
       "nombre": "Psammodromus manuelae",
       "alternativas": [

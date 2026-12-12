@@ -47,5 +47,32 @@
       "Las estrías indican el sentido del movimiento: son una brújula del terremoto."
     ],
     "nota_verificacion": "Fotos quitadas por dudosas (img/dudosas/espejo-de-falla-1.webp y -2.webp: no se aprecian estrías ni superficie pulida). Buscar foto nueva."
+  },
+  {
+    "id": "falla-inversa",
+    "tipo": "estructura-geologica",
+    "imagenes": [],
+    "nombre": "Falla inversa",
+    "alternativas": [
+      "Falla de compresión",
+      "Cabalgamiento"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Un bloque de rocas monta sobre otro a lo largo de un plano inclinado.",
+      "Se origina al acortarse la corteza; el labio superior sube respecto al inferior."
+    ],
+    "info": [
+      "Estructura tectónica frágil: falla con movimiento inverso de los bloques.",
+      "Se forma por esfuerzos compresivos; el bloque de techo asciende sobre el de muro.",
+      "Plano de falla inclinado, estratos cortados y desplazados, brecha y espejos de falla.",
+      "En la falla normal el bloque de techo baja (extensión); en la de desgarre el movimiento es horizontal.",
+      "En España, cabalgamientos del Pirineo y fallas inversas de la Cordillera Bética.",
+      "Genera relieve y sismicidad y concentra recursos minerales en el plano de falla."
+    ],
+    "nota_verificacion": "Sin foto propia: sus dos fotos (Glencoul Thrust y Champlain Thrust) son cabalgamientos y se quedan en la muestra `cabalgamiento`. Buscar una falla inversa de ángulo alto (p. ej. falla normal invertida) o un corte de bloque con desplazamiento inverso."
   }
 ]

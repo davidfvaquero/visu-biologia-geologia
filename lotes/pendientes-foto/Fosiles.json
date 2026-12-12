@@ -48,5 +48,31 @@
       "Fósil guía del Silúrico, muy frecuente en las calizas de Gotland (Suecia)."
     ],
     "nota_verificacion": "Fotos quitadas: halysites-2 (cantera con llave inglesa, no muestra coral) y halysites-1 (patrón en red que podría ser Favosites). Buscar foto nueva de Halysites."
+  },
+  {
+    "id": "didymograptus",
+    "tipo": "fosil",
+    "imagenes": [],
+    "nombre": "Didymograptus",
+    "alternativas": [
+      "Graptolito Didymograptus"
+    ],
+    "prioridad": "B",
+    "comunidades": [
+      "Galicia"
+    ],
+    "pistas": [
+      "Fósil marino con dos ramas unidas que forman una estructura parecida a un peine.",
+      "Fósil en forma de dos láminas paralelas con dientes, como un peine de dos cabezas."
+    ],
+    "info": [
+      "Graptolitos: hemicordados marinos fósiles con colonias en estructuras parecidas a plumas o lápices.",
+      "Fósil con dos ramas simétricas unidas, cada una con dientes o tecas dispuestas en hileras.",
+      "Ordovícico (hace unos 470–450 millones de años), fósil guía típico de este periodo.",
+      "Los graptolitos de una rama son monograptos; Didymograptus tiene dos ramas distintas.",
+      "Marino planctónico: flotaba en columnas de agua marina unido a filamentos.",
+      "Fósil guía esencial para datar rocas del Ordovícico en todo el mundo."
+    ],
+    "nota_verificacion": "Sin foto propia: `img/didymograptus-2.webp` es la foto de la especie y se queda en `didymograptus-murchisoni`. Buscar una foto de graptolito identificada solo a nivel de género."
   }
 ]
