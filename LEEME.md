@@ -39,7 +39,7 @@ python3 herramientas/publicar.py /tmp/publicar-visu
 cd /tmp/publicar-visu && git add -A && git commit -m "Lote: <descripción>" && git push origin gh-pages
 ```
 
-`herramientas/publicar.py` copia `index.html`, `deck.js`, `creditos.json` y **solo** las fotos que usa `deck.js` (no copia `img/dudosas/` ni las fotos que ningún deck referencia). No hace commit ni push: eso va a mano en el clon, como arriba. Si falta alguna foto, la lista y termina con error (no publica a medias).
+`herramientas/publicar.py` copia `index.html`, `deck.js`, `creditos.json`, `revision/` y **solo** las fotos que usa `deck.js` (no copia `img/dudosas/` ni las fotos que ningún deck referencia), y **borra del clon** las fotos que el deck ya no usa. Antes de copiar comprueba que el clon esté en la rama `gh-pages` y que `creditos.json` sea JSON válido; al final pasa `guardia_publicadas.py --sin-red` y no publica si falla (salvo con `--retirada-decidida`). No hace commit ni push: eso va a mano en el clon, como arriba. Si falta alguna foto, la lista y termina con error (no publica a medias).
 
 Después, `gh run list` o `gh api repos/davidfvaquero/visu-biologia-geologia/pages` debe dar `built`. Luego comprobar la URL con el navegador en móvil. Borrar la copia temporal cuando termine.
 
