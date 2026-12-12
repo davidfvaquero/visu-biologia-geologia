@@ -42,7 +42,7 @@ BLANCA = {
 }
 MAX_KB = 90
 MAX_PX = 800
-ETIQUETA = {"nombre": "nombre", "cientifico": "científico"}
+ETIQUETA = {"nombre": "el nombre", "cientifico": "el científico", "alternativa": "la alternativa"}
 # Formas canónicas de licencia que hay en creditos.json (27). Para una nueva, añádela aquí.
 LICENCIAS = {
     "Attribution", "CC BY", "CC BY 2.0", "CC BY 2.5", "CC BY 3.0", "CC BY 4.0", "CC BY 3.0 de",
@@ -89,6 +89,7 @@ def main():
     tarjetas_deck = deck_tarjetas()
     en_deck = {t["id"] for t in tarjetas_deck}
     nombres = nombres_deck(tarjetas_deck)
+    del_lote = {}  # norm(nombre/científico/alternativa) -> [(id, dónde), ...] de las tarjetas ya vistas del lote
     vistos = set()
     problemas = 0
 
@@ -107,17 +108,30 @@ def main():
             err(tid, "el id ya está en deck.js")
         vistos.add(tid)
 
+        # Un nombre, un científico o una alternativa valen como «la misma respuesta»: se comparan con
+        # el deck y con las tarjetas del propio lote ya vistas. En histología el científico es la
+        # especie del tejido, no la muestra, así que no identifica nada y no se compara.
+        campos = [("nombre", t.get("nombre"))]
+        if t.get("tipo") != "histologia":
+            campos.append(("cientifico", t.get("cientifico")))
+        campos += [("alternativa", a) for a in t.get("alternativas") or []]
+
         choques = []
-        for campo in ("nombre", "cientifico"):
-            valor = t.get(campo)
+        for campo, valor in campos:
             if not valor:
                 continue
-            for otro, donde in nombres.get(norm(valor), []):
-                if otro == tid or (tid, otro) in BLANCA or (otro, tid) in BLANCA:
-                    continue
-                choques.append("el %s «%s» ya está en deck.js en la muestra %s (como %s)" % (ETIQUETA[campo], valor, otro, donde))
+            for indice, sitio in ((nombres, "el deck"), (del_lote, "el lote mismo")):
+                for otro, donde in indice.get(norm(valor), []):
+                    if otro == tid or (tid, otro) in BLANCA or (otro, tid) in BLANCA:
+                        continue
+                    choques.append("%s «%s» ya está en %s en la muestra %s (como %s)" % (
+                        ETIQUETA[campo], valor, sitio, otro, donde))
         if choques:
             err(tid, choques[0])
+
+        for campo, valor in campos:
+            if valor:
+                del_lote.setdefault(norm(valor), []).append((tid, campo))
 
         if t.get("tipo") not in TIPOS:
             err(tid, "tipo inválido: %r" % t.get("tipo"))

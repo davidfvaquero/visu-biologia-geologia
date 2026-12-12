@@ -17,7 +17,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def norm(s):
     s = unicodedata.normalize("NFD", str(s or ""))
     s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+    s = re.sub(r"[^a-z0-9]+", " ", s).strip()
+    # Mismos artículos que norm() de index.html (^(el|la|los|las|un|una|unos|unas|lo)\s+): si cambian
+    # en un sitio, cambian en el otro; la app y el validador tienen que ver «es la misma respuesta».
+    return re.sub(r"^(el|la|los|las|un|una|unos|unas|lo)\s+", "", s)
 
 
 def cargar(ruta=None):

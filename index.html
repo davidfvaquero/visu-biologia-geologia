@@ -478,6 +478,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 
   // ---------- colección ----------
   function norm(s) {
+    // Mismos artículos que norm() de herramientas/deck.py: si cambian en un sitio, cambian en el otro.
     return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
       .replace(/[^a-z0-9]+/g, " ").trim()
       .replace(/^(el|la|los|las|un|una|unos|unas|lo)\s+/, "").replace(/\s+/g, " ");
