@@ -2,7 +2,7 @@
 
 ## Publicadas en lotes/1401-1500/Histologia.json
 - `tecidos-vasculares` — Tejidos vasculares vegetales — Histología — prioridad B — Galicia — 2 fotos (Tilia y Cucurbita, Berkshire Community College, CC0).
-- `tricomas-de` — Tricomas de Olea europaea — Histología — prioridad B — Galicia — 1 foto (hoja con tricomas glandulares, Thisisunmesh, CC BY 4.0).
+- `tricomas-de` — Tricomas de Olea europaea — Histología — prioridad B — Galicia — 1 foto (micrografía óptica de tricoma peltado de olivo, Ganímedes, CC BY-SA 4.0).
 
 ## No publicadas este lote (falta de foto limpia y segura)
 - **Histología**: el resto de filas B/C libres no tiene una micrografía limpia ≥700 px sin rótulos, barras de escala ni flechas en Commons. Se dejan fuera (mejor menos muestras que fotos dudosas). Ninguna se añade a `lotes/pendientes-foto/` porque no tienen ficha ni pistas escritas.

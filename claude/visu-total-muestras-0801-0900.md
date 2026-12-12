@@ -4,7 +4,6 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Primera prioridad B 
 
 | id | tipo | nombre | prioridad | grupo/lista | fotos | créditos |
 |----|------|--------|-----------|-------------|-------|----------|
-| drosera-rotudifolia | planta | Drosera rotundifolia | B | Plantas | 2 | OK |
 | eringium-maritimum | planta | Eryngium maritimum | B | Plantas | 2 | OK |
 | phyllitis-scolopendrium | planta | Asplenium scolopendrium | B | Plantas | 2 | OK |
 | convalaria-majalis | planta | Convallaria majalis | B | Plantas | 2 | OK |
@@ -23,7 +22,7 @@ Cupo de la tarjeta: Plantas 14, Hongos y líquenes 4 (~18). Primera prioridad B 
 | schistostega-pennata | hongo-liquen | Schistostega pennata | B | Hongos y líquenes | 2 | OK |
 | protoparmelia-montagnei | hongo-liquen | Protoparmelia montagnei | B | Hongos y líquenes | 2 | OK |
 
-Notas: `phyllitis-scolopendrium` (nombre antiguo Phyllitis scolopendrium), `callophyllis-laciniata` (antiguo Callophyllis laciniata) y `gelidium-sesquipedale` (ahora Gelidium corneum) llevan el nombre actual como `nombre`, el antiguo en `alternativas` y una línea aclaratoria en la ficha. Todas las fotos son CC0/CC BY de iNaturalist, depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ~80 KB.
+Notas: `phyllitis-scolopendrium` (nombre antiguo Phyllitis scolopendrium), `callophyllis-laciniata` (antiguo Callophyllis laciniata) y `gelidium-sesquipedale` (ahora Gelidium corneum) llevan el nombre actual como `nombre`, el antiguo en `alternativas` y una línea aclaratoria en la ficha. Todas las fotos son CC0/CC BY de iNaturalist, depuradas con `herramientas/depurar_foto.py` en modo recorte (fondo natural conservado), ~800 px y ~80 KB. `drosera-rotudifolia` se retiró (repaso factual): *Drosera rotundifolia* L. ya está publicada como `drosera-rotundifolia` (lote 0201-0300), y ese id no puede repetirse en `deck.js`; el nombre correcto está aceptado en POWO (urn:lsid:ipni.org:names:319182-2) y GBIF (37QVY), y la ficha que vale es la publicada. Se quitaron sus dos fotos y sus créditos.
 
 # Muestras del lote 0801-0900 — Geología, espacio y fósiles (grupo: gratis)
 
@@ -45,8 +44,6 @@ Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras y relieve 6, E
 | piroxenita | roca | Piroxenita | C | Rocas | 1 | OK |
 | calceola | fosil | Calceola | B | Fósiles | 1 | OK |
 | equiseto-fosil | fosil | Equiseto fósil | B | Fósiles | 1 | OK |
-| planorbis | fosil | Planorbis | B | Fósiles | 2 | OK |
-| stigmaria | fosil | Stigmaria | C | Fósiles | 1 | OK |
 | seccion-estalactita | estructura-geologica | Sección estalactita | B | Estructuras y relieve | 1 | OK |
 | anticlinorio | estructura-geologica | Anticlinorio | B | Estructuras y relieve | 1 | OK |
 | pregamento-tumbado | estructura-geologica | Pregamento tumbado | B | Estructuras y relieve | 1 | OK |
@@ -59,7 +56,7 @@ Cupo de la tarjeta: Minerales 6, Rocas 6, Fósiles 4, Estructuras y relieve 6, E
 | galaxia-remolino | espacio | Galaxia del Remolino | C | Espacio | 1 | OK |
 | pilares-de-creacion | espacio | Pilares de la Creación | C | Espacio | 1 | OK |
 
-Notas: Espacio tiene todas sus filas de lista ya publicadas en `deck.js`; se añaden cinco objetos representativos con foto real de NASA/ESA (dominio público) para completar el cupo del lote. `equiseto-fosil` y `stigmaria` se publican con una foto limpia y segura cada uno (precedente de lotes anteriores: muestra con una sola foto antes que foto dudosa).
+Notas: Espacio tiene todas sus filas de lista ya publicadas en `deck.js`; se añaden cinco objetos representativos con foto real de NASA/ESA (dominio público) para completar el cupo del lote. `equiseto-fosil` se publica con una foto limpia y segura (precedente de lotes anteriores: muestra con una sola foto antes que foto dudosa). `planorbis` y `stigmaria` se retiraron (repaso factual): el amonito *Psiloceras planorbis* ya está publicado como `psiloceras-planorbis` (lote 0301-0400) —PBDB taxón 348179— y el género de caracol *Planorbis* es otro animal (la foto 1 era *Planorbis sibiricus*, un gasterópodo, no un amonito); *Stigmaria* ya está publicado como `stigmaria-sp` (lote 0101-0200) y su foto era el mismo archivo. Se quitaron sus fotos y créditos.
 
 # Muestras del lote 0801-0900 — Vertebrados (grupo: gratis)
 
