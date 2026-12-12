@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Copia a un clon de gh-pages SOLO lo que usa el deck: las fotos referenciadas en deck.js
-(quitando el sufijo ?v=...) mas index.html, deck.js, creditos.json y revision/. Borra del clon
+(quitando el sufijo ?v=...) mas index.html, deck.js, creditos.json, fonts.css, fonts/ y revision/. Borra del clon
 las fotos que el deck ya no usa. No hace commit ni push.
 
 Uso: python3 herramientas/publicar.py [clon_gh_pages] [--retirada-decidida]
@@ -44,11 +44,12 @@ for f in sobran:
     os.remove(f)
 
 json.load(open(os.path.join(RAIZ, "creditos.json"), encoding="utf-8"))  # JSON valido o revienta
-for nombre in ("index.html", "deck.js", "creditos.json"):
+for nombre in ("index.html", "deck.js", "creditos.json", "fonts.css"):
     shutil.copy2(os.path.join(RAIZ, nombre), os.path.join(destino, nombre))
+shutil.copytree(os.path.join(RAIZ, "fonts"), os.path.join(destino, "fonts"), dirs_exist_ok=True)
 shutil.copytree(os.path.join(RAIZ, "revision"), os.path.join(destino, "revision"), dirs_exist_ok=True)
 
-print(f"copiadas {len(fotos) - len(faltan)} de {len(fotos)} fotos + index.html, deck.js, creditos.json, revision/ en {destino}")
+print(f"copiadas {len(fotos) - len(faltan)} de {len(fotos)} fotos + index.html, deck.js, creditos.json, fonts.css, fonts/, revision/ en {destino}")
 print(f"borradas {len(sobran)} fotos que el deck ya no usa")
 for ruta in faltan:
     print("FALTA:", ruta)

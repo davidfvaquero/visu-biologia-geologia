@@ -5,7 +5,7 @@ Adaptación estática de «VISU ROCAS Y MINERALES» para GitHub Pages.
 **Web publicada:** https://davidfvaquero.github.io/visu-biologia-geologia/
 **Repositorio:** https://github.com/davidfvaquero/visu-biologia-geologia (público)
 
-Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `img/` (solo las fotos que usa el deck), `revision/` y `.nojekyll`.
+Pages sirve la rama `gh-pages`, que solo contiene la app: `index.html`, `deck.js`, `creditos.json`, `fonts.css`, `fonts/` (las tipografías autoalojadas), `img/` (solo las fotos que usa el deck), `revision/` y `.nojekyll`.
 Ojo: el repositorio es **público**, así que la rama `main` la ve cualquiera aunque no salga en Pages. Por eso los PDF de exámenes **no están en el repositorio**: viven fuera, en `/home/homelab/visu-docs-local/` (por eso `*.pdf` está en `.gitignore`).
 
 ## Qué hay en el proyecto
@@ -39,7 +39,7 @@ python3 herramientas/publicar.py /tmp/publicar-visu
 cd /tmp/publicar-visu && git add -A && git commit -m "Lote: <descripción>" && git push origin gh-pages
 ```
 
-`herramientas/publicar.py` copia `index.html`, `deck.js`, `creditos.json`, `revision/` y **solo** las fotos que usa `deck.js` (no copia `img/dudosas/` ni las fotos que ningún deck referencia), y **borra del clon** las fotos que el deck ya no usa. Antes de copiar comprueba que el clon esté en la rama `gh-pages` y que `creditos.json` sea JSON válido; al final pasa `guardia_publicadas.py --sin-red` y no publica si falla (salvo con `--retirada-decidida`). No hace commit ni push: eso va a mano en el clon, como arriba. Si falta alguna foto, la lista y termina con error (no publica a medias).
+`herramientas/publicar.py` copia `index.html`, `deck.js`, `creditos.json`, `fonts.css`, `fonts/`, `revision/` y **solo** las fotos que usa `deck.js` (no copia `img/dudosas/` ni las fotos que ningún deck referencia), y **borra del clon** las fotos que el deck ya no usa. Antes de copiar comprueba que el clon esté en la rama `gh-pages` y que `creditos.json` sea JSON válido; al final pasa `guardia_publicadas.py --sin-red` y no publica si falla (salvo con `--retirada-decidida`). No hace commit ni push: eso va a mano en el clon, como arriba. Si falta alguna foto, la lista y termina con error (no publica a medias).
 
 Después, `gh run list` o `gh api repos/davidfvaquero/visu-biologia-geologia/pages` debe dar `built`. Luego comprobar la URL con el navegador en móvil. Borrar la copia temporal cuando termine.
 
