@@ -13579,7 +13579,8 @@ window.DECK = {
       "tipo": "histologia",
       "categoria": "Histología",
       "imagenes": [
-        "img/traqueidas-1.webp"
+        "img/traqueidas-1.webp",
+        "img/traqueidas-2.webp"
       ],
       "nombre": "Traqueidas",
       "alternativas": [
@@ -16552,40 +16553,7 @@ window.DECK = {
         "Su saliva es venenosa para pequeños invertebrados; es uno de los pocos mamíferos venenosos de Europa."
       ]
     },
-    {
-      "id": "tobamovirus-tabaci",
-      "tipo": "histologia",
-      "categoria": "Microorganismos",
-      "imagenes": [
-        "img/virus-mosaico-tabaco-1.webp"
-      ],
-      "nombre": "Tobamovirus tabaci",
-      "alternativas": [
-        "Virus del mosaico del tabaco",
-        "Tobacco mosaic virus",
-        "TMV"
-      ],
-      "prioridad": "B",
-      "comunidades": [
-        "Galicia"
-      ],
-      "reino": "Orthornavirae",
-      "grupo": "Alsuviricetes",
-      "orden": "Martellivirales",
-      "cientifico": "Tobamovirus tabaci",
-      "pistas": [
-        "Partícula en forma de bastoncillo rígido, solo visible al microscopio electrónico.",
-        "Infecta hojas de plantas y provoca manchas claras y oscuras sobre ellas."
-      ],
-      "info": [
-        "Virus vegetal de la especie Tobamovirus tabaci, antes llamada Tobacco mosaic virus.",
-        "Microscopía electrónica de transmisión con tinción negativa; 160 000×.",
-        "Partículas rígidas en forma de bastón, de unos 300 nm, con ARN y cápside proteica.",
-        "No presenta envoltura lipídica, a diferencia de muchos virus animales.",
-        "Se multiplica dentro de células vegetales.",
-        "Infecta plantas como el tabaco; se transmite por contacto mecánico."
-      ]
-    },
+
     {
       "id": "anglesita",
       "tipo": "mineral",
@@ -24777,33 +24745,7 @@ window.DECK = {
         "Antiguamente se usaba contra los parásitos intestinales; es tóxica en exceso."
       ]
     },
-    {
-      "id": "cuarcita-arenisca",
-      "tipo": "roca",
-      "categoria": "Rocas",
-      "imagenes": [
-        "img/cuarcita-arenisca-2.webp"
-      ],
-      "nombre": "Cuarcita arenisca",
-      "alternativas": [
-        "cuarcita"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "grupo": "metamorfica",
-      "pistas": [
-        "Cuarzo recristalizado en un 90 % o más, de grano fino a medio y muy dura.",
-        "Nace del metamorfismo de rocas arenosas cuarzosas por calor y presión dirigidas."
-      ],
-      "info": [
-        "Metamórfica: arenisca cuarzosa recristalizada (más del 90 % de cuarzo).",
-        "Cuarzo recristalizado; grano fino-medio, con granos entrelazados.",
-        "Blanca, gris o rosada; brillo vítreo, dureza 7, fracturea a través de los granos.",
-        "La arenisca común tiene granos sueltos con cemento; esta los fusionó.",
-        "Metamorfismo regional o de contacto sobre cuarzolitas y areniscas.",
-        "Piedra de canto, canto rodado y colección; cuarcitas precámbricas de España."
-      ]
-    },
+
     {
       "id": "pelobates-fuscus",
       "tipo": "animal",
@@ -31638,36 +31580,7 @@ window.DECK = {
         "En la sustancia blanca del encéfalo y de la médula espinal."
       ]
     },
-    {
-      "id": "micriglia",
-      "tipo": "histologia",
-      "categoria": "Histología",
-      "imagenes": [
-        "img/micriglia-1.webp"
-      ],
-      "nombre": "Microglía",
-      "alternativas": [
-        "Micriglia",
-        "Microglia"
-      ],
-      "prioridad": "C",
-      "comunidades": [],
-      "reino": "Animalia",
-      "grupo": "Tejido nervioso",
-      "orden": "Neuroglía",
-      "pistas": [
-        "Célula menuda de ramas finas y espinosas que patrulla el tejido nervioso.",
-        "Hace de defensa: come restos y microbios y aviva la inflamación."
-      ],
-      "info": [
-        "Célula glial pequeña: el macrófago residente del sistema nervioso central.",
-        "Inmunofluorescencia con células marcadas en verde y neuronas en rojo; objetivo de 40x.",
-        "Cuerpo alargado con muchas prolongaciones finas y espinosas, más pequeña que una neurona.",
-        "El astrocito tiene prolongaciones gruesas y forma la barrera hematoencefálica; esta célula las tiene finas.",
-        "Vigila el tejido, fagocita restos y microbios y participa en la inflamación.",
-        "En todo el encéfalo y la médula espinal, en reposo o activada tras una lesión."
-      ]
-    },
+
     {
       "id": "plasmodesmos",
       "tipo": "histologia",

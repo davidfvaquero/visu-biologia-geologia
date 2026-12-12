@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
 <title>VISU BIOLOGIA Y GEOLOGIA</title>
 <link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="fonts.css" rel="stylesheet">
 <style>
 :root {
   /* Vitrina de museo en penumbra: la pieza iluminada sobre fieltro verde y, debajo, su etiqueta de colección en cartulina.
@@ -465,9 +463,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   </div>
 </div>
 
-<script src="deck.js"></script>
+<script src="deck.js" defer></script>
 <script>
-(function () {
+// Se arranca al terminar de leer la página: deck.js llega con `defer` y tiene que estar ya cargado.
+document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   const $ = (id) => document.getElementById(id);
   const app = $("app");
@@ -478,6 +477,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 
   // ---------- colección ----------
   function norm(s) {
+    // Mismos artículos que norm() de herramientas/deck.py: si cambian en un sitio, cambian en el otro.
     return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
       .replace(/[^a-z0-9]+/g, " ").trim()
       .replace(/^(el|la|los|las|un|una|unos|unas|lo)\s+/, "").replace(/\s+/g, " ");
@@ -611,6 +611,51 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   const CLAVE = "visu-machine:estadisticas:v1";
   const vacio = () => ({ v: 1, reinicio: 0, muestras: {} });
   const num = (x) => (Number.isFinite(+x) && +x > 0 ? Math.floor(+x) : 0);
+  // Ids que se fusionaron en otro (docs/REVIEW-2.md, N5): el progreso guardado con el id viejo pasa al que queda.
+  const RENOMBRADOS = {
+    apismellifera: "apis-mellifera",
+    lucanuscervus: "lucanus-cervus",
+    "gonopteryx-rhamni": "gonepteryx-rhamni",
+    "scophthalmus-rhomus": "scophthalmus-rhombus",
+    "convalaria-majalis": "convallaria-majalis",
+    "manjola-jurtina": "maniola-jurtina",
+    "carcinus-aesturii": "carcinus-aestuarii",
+    "dytsicus-marginalis": "dytiscus-marginalis",
+    "eringium-maritimum": "eryngium-maritimum",
+    enantita: "enargita",
+    "fallas-normal": "falla-normal",
+    dunite: "dunita",
+    blueschist: "esquisto-azul",
+    greenschist: "esquisto-verde",
+    "gneis-neis": "gneis",
+    "esquisto-granate": "esquisto-granatifero",
+    "yeso-rosa": "rosa-del-desierto",
+    "lapiaz-estructural": "lapiaz",
+    "pelota-de": "posidonia-oceanica",
+    "ooteca-de": "ooteca-de-cucaracha",
+    "espato-de": "espato-de-islandia",
+    "cuarzo-con": "cuarzo-con-turmalina",
+    "phyllitis-scolopendrium": "asplenium-scolopendrium",
+    "laminaria-saccharina": "saccharina-latissima",
+    "tellina-tenuis": "macomangulus-tenuis",
+    "gelidium-sesquipedale": "gelidium-corneum",
+    "liocarcinus-depurator": "polybius-depurator",
+    "tellina-donacina": "moerella-donacina",
+    "tellina-fabula": "fabulina-fabula",
+    "chlamys-varius": "mimachlamys-varia",
+    "balanus-perforatus": "perforatus-perforatus",
+    blenda: "esfalerita",
+    "blenda-acaramelada": "esfalerita",
+    dolerita: "diabasa",
+    "basalto-olivino": "basalto-olivinico",
+    nautiloides: "nautiloideos",
+    blastoides: "blastoideos",
+    "rhynchonella-sp": "rhynchonella",
+    "turritella-fosil": "turritella",
+    "madera-fosil": "madera",
+    "madera-fosilizada": "madera",
+    estigmaria: "stigmaria-sp",
+  };
   function sanear(o) {
     const r = vacio();
     if (!o || typeof o !== "object") return r;
@@ -619,7 +664,10 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     for (const id of Object.keys(ms)) {
       const m = ms[id];
       if (!m || typeof m !== "object") continue;
-      r.muestras[id] = { nivel: Math.min(5, num(m.nivel)), vistas: num(m.vistas), primera: num(m.primera), luego: num(m.luego), falladas: num(m.falladas), t: num(m.t) };
+      const destino = RENOMBRADOS[id] || id;
+      const limpio = { nivel: Math.min(5, num(m.nivel)), vistas: num(m.vistas), primera: num(m.primera), luego: num(m.luego), falladas: num(m.falladas), t: num(m.t) };
+      const previo = r.muestras[destino];
+      if (!previo || limpio.t > previo.t) r.muestras[destino] = limpio;
     }
     return r;
   }
@@ -697,6 +745,16 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
   // Claves: el nombre del fichero de la foto sin extensión (p. ej. «fluorita» o «animal-x-2»); si no está,
   // se usa el id de la muestra. Así una muestra con varias fotos puede acreditar cada una por separado.
   let CREDITOS = {};
+  let creditosPedidos = false;
+  // creditos.json es grande (711 KB): no se descarga al arrancar, solo cuando hace falta enseñar una ficha.
+  function cargarCreditos() {
+    if (creditosPedidos) return;
+    creditosPedidos = true;
+    fetch("creditos.json").then((r) => (r.ok ? r.json() : {})).then((j) => {
+      CREDITOS = j && typeof j === "object" ? j : {};
+      refrescarDatos();
+    }).catch(() => {});
+  }
   function claveCredito(src) {
     return String(src || "").split("?")[0].split("/").pop().replace(/\.[^.]+$/, "");
   }
@@ -717,6 +775,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     return partes;
   }
   function pintarCredito(el, c, src) {
+    cargarCreditos();
     el.textContent = "";
     el.hidden = true;
     const contenido = creditoDe(c, src);
@@ -726,10 +785,6 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     else el.appendChild(document.createTextNode(contenido));
     el.hidden = false;
   }
-  fetch("creditos.json").then((r) => (r.ok ? r.json() : {})).then((j) => {
-    CREDITOS = j && typeof j === "object" ? j : {};
-    refrescarDatos();
-  }).catch(() => {});
 
   // ---------- vistas ----------
   let vista = "inicio", volverA = "inicio";
@@ -746,6 +801,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     else if (vista === "inicio") pintarInicio();
     else if (vista === "coleccion") actualizarPips();
     else if (vista === "muestra") { const c = porId.get(col.lista[col.pos]); if (c) { pintarEstadoMuestra(c); pintarCredito($("m-credito"), c, c.imagen); } }
+    else if (vista === "sesion" && ses && ses.fase === "ficha") { const c = porId.get(ses.actual); if (c) pintarCredito($("f-credito"), c, ses.img); }
   }
   function pintarPips(n) {
     const s = document.createElement("span");
@@ -763,14 +819,19 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
     return m;
   }
 
+  // Vitrina del inicio: 8 fotos ligeras y variadas (menos de 60 KB cada una, ~200 KB en total).
+  // Antes salían las 8 primeras del deck (las más pesadas): 1,2 MB antes de poder jugar.
+  const VITRINA_IDS = ["squilla-mantis", "clostridium-tetani", "zygnema-sp", "cariotipo-masculino",
+                       "saturno", "neptunea-contraria", "apus-apus", "amatista"];
   function pintarInicio() {
     const caja = $("coleccion");
     caja.textContent = "";
-    tarjetas.slice(0, 8).forEach((c) => {
+    const ligeras = VITRINA_IDS.map((id) => porId.get(id)).filter(Boolean);
+    (ligeras.length ? ligeras : tarjetas.slice(0, 8)).forEach((c) => {
       const f = document.createElement("span");
       f.className = "hueco";
       const img = document.createElement("img");
-      img.src = c.imagen; img.alt = ""; img.decoding = "async";
+      img.src = c.imagen; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
       f.appendChild(img); caja.appendChild(f);
     });
     if (!tarjetas.length) { const p = document.createElement("span"); p.className = "vacia"; p.textContent = "La vitrina está vacía."; caja.appendChild(p); }
@@ -1691,7 +1752,7 @@ button.coleccion:hover { box-shadow: inset 0 0 0 1px rgba(185, 162, 108, .7), in
 
   pintarInicio();
   mostrar("inicio");
-})();
+});
 </script>
 </body>
 </html>
