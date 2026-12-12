@@ -20,3 +20,8 @@ __pycache__/
 # PDF de examenes: el repo es publico y no pueden ir dentro (viven en /home/homelab/visu-docs-local/)
 *.pdf
 visu-docs-local/
+
+# material de examenes: solo en local (/home/homelab/visu-docs-local/)
+claude/visus-textos/
+claude/visu-docs/
+*.docx
