@@ -602,6 +602,21 @@ def main():
         check(not errores, "errores en la consola (exportar/importar): " + "; ".join(errores))
         ctx.close()
 
+        # --- N5: el progreso guardado con un id fusionado pasa al id que queda (gana el `t` más reciente) ---
+        ahora = int(time.time() * 1000)
+        fusionado = {"v": 1, "reinicio": 0, "muestras": {
+            "apismellifera": {"nivel": 3, "vistas": 7, "primera": 5, "luego": 1, "falladas": 1, "t": ahora},
+            "apis-mellifera": {"nivel": 1, "vistas": 2, "primera": 1, "luego": 1, "falladas": 0, "t": ahora - 1000}}}
+        init = "try { localStorage.setItem(%s, %s); } catch (e) {}" % (json.dumps(CLAVE), json.dumps(json.dumps(fusionado)))
+        ctx, page, errores = nuevo(browser, init=init)
+        page.tap("#ir-estadisticas"); page.wait_for_timeout(250)
+        page.tap("#e-exportar"); page.wait_for_timeout(150)
+        exportado = json.loads(page.input_value("#e-exportar-texto"))
+        check(exportado["muestras"].get("apis-mellifera", {}).get("nivel") == 3, "N5: el progreso de un id fusionado no pasa al id que queda")
+        check("apismellifera" not in exportado["muestras"], "N5: el id fusionado sigue en las estadísticas")
+        check(not errores, "errores en la consola (ids fusionados): " + "; ".join(errores))
+        ctx.close()
+
         # ================= S2: modo examen, nombres científicos y simulacro =================
         # el lote trae ya insectos reales; se quitan para que el grupo «Insectos» tenga solo la
         # tarjeta de prueba y la sesión empiece siempre por ella

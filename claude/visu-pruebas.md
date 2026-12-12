@@ -14,7 +14,6 @@ Los scripts están en **`herramientas/pruebas/`**:
 | `shot_carta.py <id>` | Capturas a tamaño móvil de una tarjeta: inicio, pregunta, pistas, ficha y su ficha en la colección. |
 | `test_categorias.py` | Comprueba que la regla de categorías tiene una sola dueña (`montar_deck.py`): la lista `CATEGORIAS` de `index.html` coincide y todas las tarjetas de `deck.js` traen la categoría que da la regla. |
 | `test_duplicados.py` | Prueba de `herramientas/validar_lote.py`: da FALLO con una muestra nueva cuyo nombre o científico ya está en `deck.js` y «lote correcto» con un lote limpio. |
-| `comprobar_fusion.py` | Comprueba que la fusión de muestras repetidas no perdió ningún id, foto, alternativa ni crédito, contra la foto fija `fusion_antes.json`. |
 
 Las respuestas, las pistas y los grupos salen del propio `deck.js`, así que al añadir muestras no hay que tocar
 los scripts.
@@ -48,7 +47,6 @@ Desde la raíz del proyecto, las dos comprobaciones de datos (no necesitan servi
 
 ```bash
 python3 herramientas/pruebas/test_duplicados.py    # «RESULTADO: todo bien»: el validador falla con nombres repetidos
-python3 herramientas/pruebas/comprobar_fusion.py   # «RESULTADO: fusión correcta»: la fusión no perdió nada
 python3 herramientas/pruebas/test_categorias.py    # «RESULTADO: categorias bien»: una sola regla de categorías
 ```
 
