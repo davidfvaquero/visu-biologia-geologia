@@ -5,6 +5,11 @@ Convierte una foto (de un enlace o de un fichero) en una foto final de estilo
 galería — webp con fondo transparente, ~800 px de lado mayor y ~80 KB — y apunta
 su enlace, autor y licencia en creditos.json. No guarda el original.
 
+`--autor` y `--licencia` son obligatorios (con `--commons` los rellena solos) y el
+script se niega si quedan como «desconocido» o «ver enlace». No pisa un img/<id>.webp
+ya publicado en gh-pages salvo con `--forzar`. Los créditos se escriben con bloqueo
+(creditos.json.lock) y de forma atómica, porque varios chats escriben a la vez.
+
 Procedimiento completo y criterios de descarte: claude/visu-depurar-foto.md
 
 Uso típico (mineral o roca: se recorta el fondo):
@@ -24,10 +29,12 @@ Autocomprobación (imagen de prueba, sin red):
   python3 herramientas/depurar_foto.py --autotest
 """
 import argparse
+import fcntl
 import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 
@@ -125,9 +132,15 @@ def _guardar_webp(im, destino, kb):
 
 
 def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
-            app, modelo, vista):
+            app, modelo, vista, forzar=False):
     app = os.path.abspath(app)
     os.makedirs(os.path.join(app, "img"), exist_ok=True)
+
+    # 0. no pisar una foto ya publicada (regla del proyecto: nombre nuevo, -2, -3…)
+    destino = os.path.join(app, "img", f"{id_}.webp")
+    if not forzar and os.path.exists(destino) and f"{id_}.webp" in publicadas(app):
+        raise SystemExit(f"{destino} es una foto ya publicada: usa otro nombre (-2, -3…) "
+                         "o, si de verdad hay que cambiarla, --forzar.")
 
     # 1. traer la imagen (sin guardar el original: va a un temporal que se borra)
     tmp = None
@@ -156,7 +169,6 @@ def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
         im = _encajar(im, lado, MARGEN if modo == "sin_fondo" else 0)
 
         # 4. webp del tamaño pedido
-        destino = os.path.join(app, "img", f"{id_}.webp")
         nbytes, q = _guardar_webp(im, destino, kb)
     finally:
         if tmp and os.path.exists(tmp):
@@ -168,15 +180,9 @@ def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
             os.path.join(app, "img", f"{id_}.vista.png"))
 
     # 5. créditos: la app lee {autor, licencia, enlace}; se repite como url
-    ruta_cred = os.path.join(app, "creditos.json")
-    datos = {}
-    if os.path.exists(ruta_cred):
-        with open(ruta_cred, encoding="utf-8") as f:
-            datos = json.load(f)
     enl = enlace or origen
-    datos[id_] = {"autor": autor, "licencia": licencia, "enlace": enl, "url": enl}
-    with open(ruta_cred, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(datos.items())), f, ensure_ascii=False, indent=2)
+    guardar_credito(os.path.join(app, "creditos.json"), id_,
+                    {"autor": autor, "licencia": licencia, "enlace": enl, "url": enl})
 
     print(f"{id_}.webp  {im.size[0]}x{im.size[1]} px  {nbytes/1024:.1f} KB  "
           f"(calidad {q})  →  {destino}")
@@ -186,6 +192,34 @@ def depurar(id_, origen, autor, licencia, enlace, modo, recorte, lado, kb,
 
 def fuente_url(s):
     return isinstance(s, str) and s.lower().startswith(("http://", "https://"))
+
+
+def publicadas(app):
+    """Nombres de img/*.webp que ya están publicados en origin/gh-pages (vacío si no hay git)."""
+    try:
+        r = subprocess.run(["git", "-C", app, "ls-tree", "-r", "--name-only",
+                            "origin/gh-pages", "img"], capture_output=True, text=True)
+    except OSError:
+        return set()
+    if r.returncode:
+        return set()
+    return {os.path.basename(l) for l in r.stdout.splitlines() if l.endswith(".webp")}
+
+
+def guardar_credito(ruta_cred, id_, credito):
+    """Apunta un crédito con bloqueo y escritura atómica (varios agentes escriben a la vez)."""
+    with open(ruta_cred + ".lock", "w") as cerrojo:
+        fcntl.flock(cerrojo, fcntl.LOCK_EX)
+        datos = {}
+        if os.path.exists(ruta_cred):
+            with open(ruta_cred, encoding="utf-8") as f:
+                datos = json.load(f)
+        datos[id_] = credito
+        tmp = ruta_cred + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(datos, f, ensure_ascii=False, indent=2)
+        os.replace(tmp, ruta_cred)
+        fcntl.flock(cerrojo, fcntl.LOCK_UN)
 
 
 # --- autocomprobación --------------------------------------------------------
@@ -224,8 +258,8 @@ def main():
     p.add_argument("--url", help="enlace directo a la imagen")
     p.add_argument("--archivo", help="ruta a un fichero local")
     p.add_argument("--commons", help="«File:...» de Wikimedia Commons: rellena url/autor/licencia")
-    p.add_argument("--autor", default="desconocido")
-    p.add_argument("--licencia", default="ver enlace")
+    p.add_argument("--autor", help="autor de la foto (obligatorio; con --commons sale de Commons)")
+    p.add_argument("--licencia", help="licencia exacta, p. ej. «CC BY-SA 4.0» (obligatoria)")
     p.add_argument("--enlace", help="página de origen (por defecto, el enlace de la imagen)")
     p.add_argument("--modo", choices=["sin_fondo", "recorte"], default="sin_fondo",
                    help="sin_fondo = recorta el fondo (muestras); recorte = lo conserva (seres vivos)")
@@ -236,6 +270,8 @@ def main():
                    help="carpeta de la app (con img/ y creditos.json)")
     p.add_argument("--modelo", default="u2net", help="modelo de rembg")
     p.add_argument("--vista", action="store_true", help="escribe también <id>.vista.png para revisar")
+    p.add_argument("--forzar", action="store_true",
+                   help="deja pisar una foto ya publicada en gh-pages (normal: nombre nuevo)")
     p.add_argument("--autotest", action="store_true", help="comprueba el script sin red")
     a = p.parse_args()
 
@@ -248,15 +284,24 @@ def main():
     if a.commons:
         c = creditos_commons(a.commons)
         a.url = a.url or c.get("imagen")
-        a.autor = a.autor if a.autor != "desconocido" else c["autor"]
-        a.licencia = a.licencia if a.licencia != "ver enlace" else c["licencia"]
+        a.autor = a.autor or c["autor"]
+        a.licencia = a.licencia or c["licencia"]
         a.enlace = a.enlace or c["url"]
+
+    # los créditos no se inventan: sin autor y licencia exactos, no hay foto
+    autor = (a.autor or "").strip()
+    licencia = (a.licencia or "").strip()
+    if not autor or not licencia:
+        p.error("hacen falta --autor y --licencia (con --commons salen de Commons)")
+    if autor.lower() == "desconocido" or licencia.lower() == "ver enlace":
+        p.error("autor o licencia sin rellenar: apunta el autor y la licencia exactos "
+                "que figuran en la página de origen (si no está claro, no se usa la foto)")
 
     origen = a.url or a.archivo
     if not origen:
         p.error("hace falta --url, --archivo o --commons")
-    depurar(_slug(a.id), origen, a.autor, a.licencia, a.enlace, a.modo, a.recorte,
-            a.lado, a.kb, a.app, a.modelo, a.vista)
+    depurar(_slug(a.id), origen, autor, licencia, a.enlace, a.modo, a.recorte,
+            a.lado, a.kb, a.app, a.modelo, a.vista, a.forzar)
 
 
 if __name__ == "__main__":

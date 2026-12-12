@@ -63,7 +63,10 @@ Opciones útiles:
 - `--recorte x1,y1,x2,y2`: recorta antes de nada. En fracciones (`0,0,1,0.5` = mitad de arriba) o en píxeles.
 - `--lado 800` y `--kb 80`: tamaño y peso objetivo (lo normal es no tocarlos).
 - `--app <carpeta>`: carpeta de la app (la que tiene `img/` y `creditos.json`). Por defecto, la raíz del proyecto.
+- `--forzar`: permite pisar un `img/<id>.webp` que ya está publicado en `gh-pages`. Sin él el script se niega: lo normal es usar un nombre nuevo (`-2`, `-3`…).
 - `--vista`: escribe además `<id>.vista.png` (la foto sobre fondo blanco) para revisarla a ojo. **Se borra al terminar la revisión.**
+
+`--autor` y `--licencia` son **obligatorios** (con `--commons` los rellena el script) y se rechazan los valores de relleno «desconocido» y «ver enlace»: si la página de origen no deja clara la autoría o la licencia, la foto no se usa. Los créditos se apuntan con bloqueo (`creditos.json.lock`) y escritura atómica (`creditos.json.tmp` + `os.replace`), porque varios chats pueden escribir `creditos.json` a la vez; el fichero se guarda tal cual venía, sin reordenar, para que el diff sea solo la línea nueva.
 
 Salida: `img/<id>.webp` y una línea nueva en `creditos.json`:
 

@@ -6,6 +6,10 @@
 /add_*.py
 claude/visus-fuentes/
 
+# cerrojo y temporal de creditos.json (depurar_foto.py escribe con flock + os.replace)
+/creditos.json.lock
+/creditos.json.tmp
+
 # caches de Python de las herramientas
 __pycache__/
 /herramientas/pruebas/shots/
